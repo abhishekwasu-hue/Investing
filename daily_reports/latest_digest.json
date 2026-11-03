@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-02T20:41:50.696427",
-  "generated_date": "2026-11-02",
+  "generated_at": "2026-11-03T18:19:35.283634",
+  "generated_date": "2026-11-03",
   "ai_commentary": "⚠️ ANTHROPIC_API_KEY सेट नाही — AI समालोचन तयार करता आलं नाही (फक्त खालचा quant डेटा उपलब्ध).",
   "sectors": [
     {
@@ -340,9 +340,9 @@
           "supertrend_direction": null
         }
       ],
-      "score_change": 5.0,
+      "score_change": 0.0,
       "reversal_pct_change": 0.0,
-      "trend": "UP"
+      "trend": "FLAT"
     },
     {
       "sector": "Infrastructure_CapG",
@@ -482,12 +482,23 @@
     },
     {
       "sector": "Alcoholic_Beverages",
-      "total_tickers_scanned": 4,
-      "reversal_pct": 25.0,
-      "good_regime_pct": 75.0,
+      "total_tickers_scanned": 5,
+      "reversal_pct": 20.0,
+      "good_regime_pct": 80.0,
       "breakout_pct": 0.0,
-      "avg_quant_score": 51.2,
+      "avg_quant_score": 56.0,
       "top_tickers": [
+        {
+          "ticker": "MCDOWELL-N.NS",
+          "score": 75,
+          "regime": "STABLE_ACCUMULATION",
+          "wyckoff_phase": "PHASE_B (Consolidation Zone)",
+          "delivery_15d": 54.9,
+          "is_breakout": false,
+          "volume_ratio": 0.54,
+          "supertrend_flipped": false,
+          "supertrend_direction": null
+        },
         {
           "ticker": "SULA.NS",
           "score": 65,
@@ -533,9 +544,9 @@
           "supertrend_direction": null
         }
       ],
-      "score_change": 0.0,
-      "reversal_pct_change": 0.0,
-      "trend": "FLAT"
+      "score_change": 4.8,
+      "reversal_pct_change": -5.0,
+      "trend": "UP"
     },
     {
       "sector": "Railway_Infra",

@@ -1,0 +1,62 @@
+# Chapter 4: The Weekly Operating Routine
+
+A one-person company fails more often from disorganisation than from lack of skill. Work arrives in bursts, admin accumulates, and the owner spends the best hours on whatever is most urgent. A fixed weekly routine protects planning, delivery and review time, and gives every task a place.
+
+## The four blocks
+
+Build your week around four blocks. The exact times depend on your life; the order matters more.
+
+1. **Plan (30–45 minutes, start of week).** Review the pipeline, deadlines and capacity. Confirm the week's three priorities.
+2. **Deliver (the main working blocks).** Protected time for client or product work. Keep this free of admin.
+3. **Administer (one fixed session, two or three times a week).** Invoices, replies, filing, supplier orders.
+4. **Review (30 minutes, end of week).** Compare the plan with what happened. Record the reason for every missed priority.
+
+## The unplanned reserve
+
+Plan only about 70% of your sellable hours. Keep the rest as a reserve for urgent requests, rework and errors. A reserve that is never used is still worth keeping; the alternative is a week that collapses at the first surprise.
+
+## Weekly planning prompt
+
+**Prompt (untested in this environment):**
+
+```
+My sellable hours this week: [number]. Reserve to keep: 30%.
+Open items (paste list with deadline, estimated hours, and value):
+[paste]
+1. Rank items by deadline and value. Show the ranking.
+2. Select items that fit within the sellable hours after the reserve.
+3. List items that do not fit and suggest a new date for each, based only on the deadlines given.
+Do not estimate hours that are not in the list; write "NO ESTIMATE" instead.
+```
+
+Check the arithmetic yourself. Planning tools can misadd hours.
+
+## Review questions
+
+At the end of each week, answer these in writing:
+
+- Which planned priority did not finish, and why?
+- How many hours went to unplanned work, and what caused it?
+- Which check step caught an error this week?
+- What will I change next week, in one sentence?
+
+## Measuring the routine
+
+Track four numbers each week: planned hours, actual billable hours, reserve used, and priorities completed. After six to eight weeks, you will see whether the routine is realistic. If you never reach the planned billable hours, reduce the plan, not your standard of work.
+
+## Hypothetical example
+
+*A hypothetical copywriter ("Ana Ruiz", a fictional name) planned 26 billable hours a week. For the first month she met the plan in only two of four weeks. The review notes showed that client revisions consumed most of the reserve. She changed her scope to include two revision rounds, which cut the unplanned work and made the plan achievable.*
+
+## Checklist
+
+- [ ] I have a fixed weekly plan session and review session.
+- [ ] I plan no more than 70% of sellable hours.
+- [ ] Admin happens in fixed sessions, not whenever it arrives.
+- [ ] I review the plan against actual hours each week.
+
+## Common mistakes
+
+- **Planning 100% of your hours.** Any surprise breaks the week.
+- **Mixing admin into delivery blocks.** Both suffer.
+- **No written review.** The same problem returns each week.

@@ -1,0 +1,1313 @@
+
+# About this book
+
+This guide is for owners and managers of small businesses who want to use AI tools for everyday work: replies, drafts, sorting, summaries, bookkeeping support and simple automation. It is written for an international readership. Where India-specific MSME content is needed, it belongs to a separate book (EB010) and is not included here.
+
+**How to use it.** Read Chapters 1–4 first. Then work through the chapter for the process you chose in Chapter 2. Every chapter ends with a checklist and a hypothetical example.
+
+**What this book is not.** It is not legal, tax, accounting, financial or investment advice. It does not recommend a single AI product, and its prices and features are dated snapshots that you must verify on the vendor's website.
+
+# Copyright and disclaimer
+
+Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+
+Hypothetical examples are labelled as such. Named companies in examples are not real businesses. Survey figures are quoted from the cited sources with their stated limitations; see the References section.
+
+Prompts in this book were drafted for this edition and were **not tested against live AI services** during production. Test each prompt on your own examples before relying on it.
+
+Trademarks belong to their owners. The mention of a tool does not imply endorsement.
+
+
+# Chapter 1: Understanding AI
+
+Most small business owners do not need a definition of artificial intelligence. They need to know what it can do for a Tuesday afternoon with a backlog of customer emails, a supplier invoice that does not match the purchase order, and a social media calendar that never gets filled. This chapter gives you the working model you will use for the rest of the book.
+
+## What "AI" means in this book
+
+In this book, AI means software that can read, write, summarise, classify, predict or generate content based on patterns learned from large amounts of data. The tools you are most likely to use are:
+
+- **Chat assistants** (for example ChatGPT, Claude, Gemini, Microsoft Copilot), which take text or files as input and return text.
+- **AI features inside tools you already use**, such as email, spreadsheet, customer relationship management (CRM), accounting and design software. Many now include summarising, drafting or suggestion features.
+- **Automation tools** that connect apps and can call an AI model in the middle of a workflow (covered in Chapter 12).
+
+AI is not a single product, and it is not a person. It does not know your business unless you give it information. It can produce confident-sounding text that is wrong. Both facts shape every good practice in this book.
+
+## The four things AI does well for a small business
+
+1. **Turns rough input into a first draft.** A list of product features becomes a product description. Meeting notes become an action list.
+2. **Sorts and labels.** Hundreds of enquiries can be tagged as "pricing", "delivery", "complaint" or "spam" for review.
+3. **Explains and summarises.** A 40-page supplier contract can be summarised so you know which clauses to read yourself.
+4. **Reformats.** A spreadsheet export becomes a clean table; a long document becomes three bullet points and a one-paragraph email.
+
+## Where AI is unreliable
+
+- **Facts and figures.** Language models can invent dates, statistics, product specifications and legal references. Always check numbers against a source you trust.
+- **Your private context.** The tool does not know last quarter's sales unless you supply them, and you must decide what data is safe to share (see Chapter 13).
+- **Judgement and accountability.** Pricing, hiring, refunds, credit decisions and legal wording need a human owner.
+- **Changing products.** Tool features, plans and data-use terms change. Treat any price or feature you read in a book, including this one, as a dated snapshot.
+
+## The working rule: draft, check, decide
+
+Every AI task in this book follows three steps:
+
+| Step | Who does it | Example |
+|---|---|---|
+| **Draft** | AI | Writes a reply to a customer complaint |
+| **Check** | You or a colleague | Confirms the refund amount and the policy wording |
+| **Decide** | You | Sends the reply, or changes it first |
+
+Write the "check" step into your process. Small businesses that skip it usually discover the problem through a customer complaint.
+
+## A hypothetical example (not a real business)
+
+*Priya runs a three-person online shop selling handmade candles. Each week she receives around 60 customer emails. Before using AI she spent about two hours per week sorting them. She tried a chat assistant with a simple instruction: "Sort these emails into five categories and draft a reply for each." The categories were correct for about 9 in 10 emails she checked by hand. The drafted replies quoted a shipping time that was out of date, so she added the current shipping policy to every request. The result she now uses: sorting takes about 30 minutes, and every reply is checked before sending.*
+
+This example is hypothetical. Priya's figures are illustrative; measure your own results as described in Chapter 14.
+
+## What the research says about adoption, and what it does not say
+
+- The Federal Reserve Bank of San Francisco's 2026 brief on its 2024 Small Business Credit Survey reports that **nearly 40% of respondents** said they were using or planning to use AI. The brief describes this as a qualitative baseline from survey respondents, not a weighted estimate for all small businesses.
+- A 2026 survey by Bookipi of 2,121 small business owners in 17 industries, collected in October 2025, found the highest use in marketing (36.2%) and customer service (36.1%), and lower use in finance (16.4%), inventory (10.9%) and HR (6.4%). It is a self-reported survey, and the sample is not stated to be representative of all small businesses.
+
+These numbers show that adoption is common but concentrated in a few areas. They do not show that AI will improve your profit. Chapter 14 explains how to measure that for yourself.
+
+## Checklist: before you start using AI
+
+- [ ] I can name the one business task I want AI to help with first.
+- [ ] I know which tool I will use, and I have read its data-use terms.
+- [ ] I know who in my business checks AI output before it reaches a customer, supplier or bank.
+- [ ] I will not paste customer personal data, passwords or confidential contracts into a tool until I have confirmed that is allowed.
+- [ ] I will record the time the task takes before and after AI use.
+
+## Common mistakes
+
+- **Starting with the most ambitious task.** Begin with a repetitive, low-risk task you already understand.
+- **Treating the first answer as final.** Ask for a revision, or give the tool your own examples.
+- **Trusting tool claims without a test.** Run the task on five real examples before you rely on it.
+
+
+# Chapter 2: Business Readiness Assessment
+
+Before you buy a tool or write a prompt, you need an honest picture of how your business works today. This chapter gives you a short assessment that takes about an hour. It shows where AI could help, where it would add risk, and what must be fixed first.
+
+## Step 1: List your recurring tasks
+
+Write down every task that happens more than once a month. Include small ones. A typical list for a small service business might include: answering enquiries, sending quotes, chasing unpaid invoices, posting on social media, updating a stock sheet, preparing a weekly report, and writing job descriptions.
+
+For each task, record:
+
+- **Frequency** (daily, weekly, monthly)
+- **Time taken** per occurrence (estimate, then check with a timer for one week)
+- **Who does it**
+- **What goes wrong** when it is done badly
+- **Whether it involves customer, staff or financial data**
+
+## Step 2: Score each task
+
+Score each task from 1 to 5 on these four factors.
+
+| Factor | Score 1 | Score 5 |
+|---|---|---|
+| Time spent | Rare, minutes | Frequent, hours per week |
+| Repeatability | Different every time | Same structure each time |
+| Error cost | Mistakes are harmless | Mistakes cost money, reputation or legal exposure |
+| Data sensitivity | Public information only | Personal, financial or confidential data |
+
+A useful first AI task scores **high on time and repeatability, and low on error cost and data sensitivity**. Tasks scoring high on sensitivity and error cost are not forbidden, but they need a stricter review process and should not be your first use of AI.
+
+## Step 3: Check your data and records
+
+AI tools work best with clean, accessible information. Ask:
+
+- Are customer names, product names and prices stored in one place, or spread across notebooks, chats and personal phones?
+- Is your product or service information written down in a current document?
+- Do you have a standard reply for common questions, such as delivery times and returns?
+- Can you export your sales, inventory or booking data as a spreadsheet or CSV file?
+
+If the answer to most of these is "no", your first project is a simple information document, not an AI tool. A one-page "business facts" sheet (see the template in Chapter 4) is often the most valuable first step.
+
+## Step 4: Check your readiness for responsibility
+
+Answer these questions honestly:
+
+1. Who approves an AI-drafted message before it is sent?
+2. Who is responsible if an AI-generated quote contains an error?
+3. Do you know which of your tools store data outside your country, and what their terms say?
+4. Do you have a backup of key business records?
+5. Do your staff know what they may and may not paste into an AI tool?
+
+If you cannot answer questions 1, 2 or 5, write those answers down before using AI for customer-facing work.
+
+## Step 5: Set one measurable goal
+
+A goal such as "use AI more" cannot be measured. A usable goal looks like this:
+
+- "Reduce the time to answer routine enquiries from about 20 minutes to under 8 minutes, with no increase in complaints, within six weeks."
+- "Produce a weekly sales summary in 15 minutes instead of 90 minutes, checked against the till totals."
+
+Your goal should name the task, the current baseline, the target, the check and the deadline. Baselines come from Step 1; if you have none, measure for one week first.
+
+## Worked example (hypothetical)
+
+*A hypothetical bakery, "Hearth & Crumb", with four staff, scored its recurring tasks. Weekly supplier order emails scored high on time (4), high on repeatability (5), low on error cost (2) and low on sensitivity (2). The bakery's chosen first task was drafting supplier order emails from a standard template, with the owner checking quantities before sending. Monthly staff rostering scored high on sensitivity, so it was deferred.*
+
+## Readiness checklist
+
+- [ ] I have listed at least 10 recurring tasks.
+- [ ] I have scored my top five tasks on the four factors.
+- [ ] I have one task with a high score for time and repeatability, and a low score for error cost.
+- [ ] My product, price and policy information is written in one current document.
+- [ ] I have named a person who checks AI output before it reaches a customer.
+- [ ] I have a baseline measurement for the task I chose.
+
+## Common mistakes
+
+- **Choosing by excitement.** The most exciting task is often the riskiest.
+- **Skipping the baseline.** Without a starting figure you cannot tell whether AI helped (see Chapter 14).
+- **Assuming clean data.** Inconsistent records produce inconsistent AI output.
+
+
+# Chapter 3: Choosing AI Tools
+
+There are hundreds of AI tools aimed at small businesses, and their names, plans and features change often. This chapter does not recommend a single product. It gives you a method for choosing, and a short list of what to verify on the vendor's own site on the day you decide.
+
+## The four questions
+
+Before you compare products, answer these:
+
+1. **What task is this tool for?** Write the task in one sentence from Chapter 2.
+2. **What data will I put into it?** Public text only, internal documents, customer personal data, or financial records?
+3. **Who will use it?** One owner, a team, or customers through a chatbot?
+4. **What must it connect to?** Email, spreadsheet, accounting, shop platform or nothing?
+
+Your answers narrow the field quickly. A tool for drafting public social posts has different requirements from one that handles customer records.
+
+## Tool categories
+
+| Category | Typical use | What to check |
+|---|---|---|
+| General chat assistant | Drafting, summarising, research questions, reformatting | Data-use and training settings, file upload limits, team admin controls |
+| AI inside existing software | Summaries and suggestions inside your email, CRM or spreadsheet | Whether it is included in your current plan or costs extra |
+| Customer chat or helpdesk AI | Answers customer questions from your help content | Source control, escalation to humans, data storage location |
+| Automation platform | Connecting apps and calling AI in a workflow | Pricing by task or by operation, error handling, logs |
+| Specialist tool | Accounting, design, scheduling, invoicing | Local tax and regional support, export options |
+
+## Pricing: what to record and verify
+
+Prices and plan names change. On the date this chapter was researched (28 November 2026), the following snapshots were found on official help and pricing pages, as summarised in search results; open the official page before you budget:
+
+- **ChatGPT Business** (OpenAI): Standard seat listed at US$25 per user per month, or US$20 per user per month billed annually; Premium seat at US$125 monthly or US$100 annually; a two-seat minimum per workspace. Pricing varies by country.
+- **Claude Team** (Anthropic): Standard seat listed at US$25 per seat per month, or US$20 billed annually; Premium seat at US$125 monthly or US$100 annually; Claude Code included.
+
+Record for each tool:
+
+- The price per user, per month, in your currency, on the date you check
+- Any seat minimum
+- Whether the price includes tax (it often does not)
+- Usage limits or credit charges, if any
+- The date you checked and the URL
+
+## Data-use checklist (verify on the vendor page)
+
+- [ ] Does the vendor use my inputs to train its models by default? Is there an opt-out, and is it on?
+- [ ] Where is data stored, and for how long?
+- [ ] Can I delete my data, and how?
+- [ ] Does the business plan provide an admin console, user removal and audit logs?
+- [ ] Does the vendor sign a data processing agreement if I need one? (Ask a qualified adviser if you are unsure of your obligations.)
+
+## How to run a fair trial
+
+1. Pick one task and three to five real examples from your records. Remove or replace personal data.
+2. Write the same instruction for every tool you test (use the prompt in Chapter 4).
+3. Score each output for accuracy, completeness, tone and time, using a 1–5 scale.
+4. Record the total time, including your checking time.
+5. Choose the tool with the best accuracy-to-effort result, not the most features.
+
+**Trial note:** the scoring above is a method, not a result. This book does not report trial scores for specific products because they were not run in this production process.
+
+## Comparison worksheet
+
+| Criterion | Tool A | Tool B | Notes |
+|---|---|---|---|
+| Task fit (1–5) | | | |
+| Accuracy on my examples (1–5) | | | |
+| Time per task incl. checking (minutes) | | | |
+| Price per user per month (date checked) | | | |
+| Data-use default and opt-out | | | |
+| Admin controls for my team | | | |
+| Export and exit (can I take my data out?) | | | |
+
+## Common mistakes
+
+- **Buying for a future task.** Start with the current one.
+- **Choosing by brand alone.** A well-known tool can be the wrong fit for your data rules.
+- **Signing up for several tools at once.** Test one at a time so you know what worked.
+- **Ignoring exit costs.** Check how you would export your prompts, documents and history.
+
+
+# Chapter 4: Practical Prompt Engineering
+
+A prompt is the instruction you give an AI tool. Good prompts are not clever; they are complete. This chapter shows a simple structure you can reuse for almost any business task, and a set of tested-by-design patterns you can adapt. **Note on testing:** the prompts in this book were drafted for this production run and were not executed against live AI tools in this environment. Run each one on your own examples before relying on it, and record the result.
+
+## The five-part prompt
+
+| Part | What it contains | Example |
+|---|---|---|
+| **Role** | Who the tool should act as | "You are a customer service assistant for a small hardware shop." |
+| **Context** | Facts the tool needs | "Store hours are 9–6, Monday to Saturday. Returns are accepted within 14 days with receipt." |
+| **Task** | The exact job | "Reply to the customer message below." |
+| **Constraints** | Limits and rules | "Under 120 words. Do not promise refunds. If the question is about a damaged item, say a team member will call." |
+| **Format** | How the output should look | "Plain text email with greeting and sign-off." |
+
+You do not need all five parts for every task, but context and constraints matter most. Most poor AI output comes from missing context.
+
+## Keep a business facts sheet
+
+Create one document with your permanent facts: business name, opening hours, services, prices (with date), delivery areas and times, returns policy, team roles and approved phrases. Paste the relevant part into each prompt. This single habit improves output quality more than any clever wording.
+
+## Prompt pattern 1: Rewrite for a specific reader
+
+**Prompt (untested in this environment):**
+
+```
+You are an assistant helping a small business owner write clearly.
+Rewrite the text below for a customer who is not an expert. Keep every fact unchanged.
+Use short sentences. Maximum 150 words. Do not add new information.
+If a fact seems missing, list it under "Questions" after the rewrite.
+
+Text:
+[paste text]
+```
+
+**Input example (hypothetical):** "Our standard lead time is 5–7 working days, subject to stock availability; express options are available at checkout."
+
+**Expected output shape:** a plain rewrite, followed by a Questions line if any fact is missing (for example, "Is the express option charged extra?").
+
+## Prompt pattern 2: Sort and draft replies
+
+**Prompt (untested in this environment):**
+
+```
+Context: [paste business facts sheet section]
+For each customer message below:
+1. Label it as one of: PRICING, DELIVERY, RETURNS, COMPLAINT, OTHER.
+2. Draft a reply in under 100 words using only the context above.
+3. If the context does not answer the question, write "NEEDS HUMAN" and do not draft.
+Output as a table with columns: Message number, Label, Draft reply, Flag.
+
+Messages:
+1. [message]
+2. [message]
+```
+
+**Input example (hypothetical):** "Can I get my order delivered on Sunday?" with no Sunday delivery in the facts sheet. **Expected behaviour:** label DELIVERY, flag NEEDS HUMAN.
+
+## Prompt pattern 3: Summarise with citations to your own text
+
+**Prompt (untested in this environment):**
+
+```
+Summarise the document below in five bullet points for a business owner.
+After each bullet, quote the sentence from the document that supports it.
+If you cannot find support, write "NOT IN DOCUMENT" instead of guessing.
+
+Document:
+[paste text]
+```
+
+The quote requirement is important. It lets you verify each point in seconds.
+
+## Prompt pattern 4: Turn a list into a structured table
+
+**Prompt (untested in this environment):**
+
+```
+Convert the notes below into a table with columns: Date, Customer, Item, Amount, Status.
+Do not calculate totals. If a field is missing, write "?" in that cell.
+
+Notes:
+[paste notes]
+```
+
+## Iterating: the second message matters
+
+Treat the first answer as a draft. Useful follow-ups:
+
+- "Shorter, and remove the apology."
+- "Use the same facts, but make it friendlier for a repeat customer."
+- "List the assumptions you made."
+
+## A prompt library
+
+Save each prompt that works in a single document with four fields: purpose, prompt text, example input, date last tested and result. Review the library every quarter, because tool behaviour changes.
+
+## Checklist: is my prompt ready?
+
+- [ ] It states the role or purpose.
+- [ ] It includes the facts the tool needs, and nothing more sensitive than necessary.
+- [ ] It states what the tool must not do.
+- [ ] It defines the output format.
+- [ ] It tells the tool what to do when information is missing.
+- [ ] I have tested it on at least three real examples.
+
+## Common mistakes
+
+- **Vague tasks.** "Improve this" gives unpredictable results; "shorten to 100 words and keep the prices" does not.
+- **Missing context.** The tool cannot know your return policy.
+- **No "do not guess" rule.** Always tell the tool to flag gaps.
+- **Pasting sensitive data casually.** See Chapter 13 before pasting customer records.
+
+
+# Chapter 5: AI Market Research
+
+Market research for a small business means answering three questions: who buys from you, what they are comparing you with, and what they are willing to pay. AI can help you gather and organise public information quickly. It cannot replace direct customer conversations, and it can invent facts if you let it. This chapter shows how to use AI for research while keeping every claim traceable.
+
+## The research rule for this chapter
+
+**No source, no claim.** Every market fact you use must have a link or document you have opened and read yourself. AI summaries are a way to find and organise sources, not a source.
+
+## Step 1: Define the question
+
+Write one question before you start. Examples:
+
+- "Which three competitors appear first when a local customer searches for my service?"
+- "What do customers in my category complain about most in public reviews?"
+- "Is there a gap in price or delivery time I can fill?"
+
+## Step 2: Gather public sources yourself
+
+Use these sources, in this order:
+
+1. **Your own records:** enquiries, reviews, returns, support emails from the last six months.
+2. **Competitor websites and listings:** price, delivery terms, features, guarantees. Save a dated screenshot or PDF.
+3. **Public reviews:** read at least 20 reviews of each competitor, both positive and negative. Record the recurring themes.
+4. **Trade bodies, government statistics and industry reports:** check the publication date and sample.
+5. **Direct customer questions:** a short survey of five to ten past customers.
+
+Record each source in a table: source name, URL, date you accessed it, the claim, and whether you verified it.
+
+## Step 3: Use AI to organise, not to invent
+
+**Prompt (untested in this environment):**
+
+```
+I have pasted the text of 20 customer reviews for a competitor below.
+Task: group the reviews by theme (for example: price, delivery speed, staff, product quality).
+For each theme, give a count of reviews that mention it, and quote one short phrase from a review.
+Do not estimate counts if you cannot count them; say "cannot count" instead.
+Do not add any information that is not in the reviews.
+
+Reviews:
+[paste reviews]
+```
+
+**Hypothetical input and output:** if 9 of 20 reviews mention delivery, the output should show a count of 9 and quote a phrase from one of those reviews. You then check the count yourself.
+
+## Step 4: Build a competitor comparison
+
+| Competitor | Price for my product/service (with date) | Delivery or response time | Key guarantee | Recurring complaint | Recurring praise | Source and date |
+|---|---|---|---|---|---|---|
+| Competitor A | | | | | | |
+| Competitor B | | | | | | |
+| My business | | | | | | |
+
+Fill every cell from a source you have opened. Leave blank any cell you cannot verify and mark it "unknown".
+
+## Step 5: Identify a gap
+
+A gap is a need that customers express and that competitors do not meet well. It is not an opinion about what you think customers want. Write the gap as a sentence:
+
+> "Customers in [segment] repeatedly complain about [problem] when they buy from [competitors]; [my business] can address it by [specific change], which I can test by [measure]."
+
+## Worked example (hypothetical)
+
+*A hypothetical home-cleaning company reviewed 40 public reviews from three local competitors. Three themes appeared often: late arrivals, inconsistent staff and unclear pricing for extra rooms. The owner could only confirm the late-arrival theme in the reviews she read in full; the other two counts were checked by hand and were lower than the AI's first estimate. Her gap decision was based on the verified late-arrival theme, and she tested a 15-minute arrival window with a written extra-room price list.*
+
+This example is hypothetical. It shows the method, not a real market finding.
+
+## Step 6: Test before you commit
+
+Market research ends with a small test: a price page, a new offer for five customers, or a short survey. Record the results and compare them with your baseline.
+
+## Checklist
+
+- [ ] My research question is written down.
+- [ ] Every market fact has a source I opened, with a date.
+- [ ] AI output was checked against the original text for counts and quotes.
+- [ ] Unknown values are marked "unknown", not estimated.
+- [ ] My gap is one sentence that can be tested.
+
+## Common mistakes
+
+- **Accepting AI estimates of market size.** Ask where the number came from, then check it. If it has no source, do not use it.
+- **Over-reading small samples.** Twenty reviews show themes, not market share.
+- **Confusing competitors' marketing with their results.** Their promises are not proof of performance.
+
+
+# Chapter 6: AI Marketing
+
+Marketing is where many small businesses first use AI, and the Bookipi survey (2,121 owners, collected October 2025) found marketing to be the most common function, at 36.2%. Most of that use is drafting content. This chapter covers how to draft marketing material faster without losing accuracy, tone or your customers' trust. Detailed marketing strategy for a specific channel is covered in EB004.
+
+## Where AI saves time in marketing
+
+- Turning one product fact sheet into posts for three channels
+- Drafting email newsletters from a list of updates
+- Creating variations of an ad or headline for testing
+- Summarising customer reviews into themes (see Chapter 5)
+- Producing a monthly content calendar from your own calendar of events
+
+## Where AI creates risk
+
+- **Claims.** AI writes superlatives such as "best", "guaranteed" or "clinically proven" unless told not to. Those claims may be illegal or misleading in many markets.
+- **Invented facts.** Statistics, awards and testimonials can be fabricated. Never publish a number you have not verified.
+- **Voice drift.** Over time, generic AI wording makes many brands sound alike.
+- **Image and music rights.** Check the licence for any generated image or sound you publish.
+
+## The brand facts sheet for marketing
+
+Extend your business facts sheet (Chapter 4) with:
+
+- Three to five brand voice words, and three words you never use
+- Approved product claims, each with its evidence
+- Forbidden claims (for example, "lowest price" unless you can verify it)
+- Customer-approved testimonials, with written permission on file
+
+## Prompt: Adapt one fact sheet into channel-specific posts
+
+**Prompt (untested in this environment):**
+
+```
+Brand facts (use only these facts): [paste]
+Brand voice: [three words]. Avoid: [three words].
+Forbidden claims: [list].
+
+Create:
+1. One Instagram caption under 80 words with a question at the end.
+2. One Facebook post under 120 words.
+3. One email subject line and preview text under 90 characters total.
+
+Do not add any statistic, award or testimonial that is not in the brand facts.
+If a requested detail is missing, write "MISSING: [detail]" instead.
+```
+
+**Hypothetical input:** a new flavour of tea launched; facts list only the name, ingredients and launch date. **Expected output:** three drafts using only those facts; any "price" or "discount" would be flagged as MISSING.
+
+## Prompt: Monthly content calendar from your own events
+
+**Prompt (untested in this environment):**
+
+```
+Our events and launches this month: [paste list with dates].
+Create a four-week posting plan for one channel. Each week: 2 posts, with topic, format (photo, short video, text), and the source fact from the list above. Do not invent events.
+```
+
+## Checking marketing output: a five-point review
+
+1. **Accuracy:** every fact matches the facts sheet.
+2. **Claims:** no superlative or guarantee you cannot prove.
+3. **Permission:** no customer name, photo or testimonial without written consent.
+4. **Rights:** any image or audio has a licence you have kept.
+5. **Voice:** it sounds like you, not like a generic advert.
+
+## Measuring marketing with AI
+
+Track, for each piece of content: publish date, channel, reach or impressions as shown by the platform, clicks or enquiries, and the time you spent creating and checking it. Compare the time per piece before and after AI use. A faster process that produces fewer enquiries is not an improvement; measure both (see Chapter 14).
+
+## Hypothetical example
+
+*A hypothetical garden-centre owner used a prompt to draft two posts a week from a single fact sheet. Creation time fell from about 45 minutes to 15 minutes per post, including checking. After six weeks, the owner compared enquiry counts with the previous six weeks; the comparison showed no clear change in enquiries, so she reduced posting frequency and tested a seasonal offer instead. This example is hypothetical and illustrates measuring, not a result.*
+
+## Checklist
+
+- [ ] Brand facts and forbidden claims are written down.
+- [ ] Every statistic or testimonial is verified and permitted.
+- [ ] Each draft passed the five-point review.
+- [ ] I track time and results per piece.
+
+## Common mistakes
+
+- **Publishing first drafts.** Always edit for voice.
+- **Letting volume replace strategy.** More posts do not fix a weak offer.
+- **Using AI-generated images without checking the licence.**
+
+
+# Chapter 7: AI Sales Management
+
+Sales for a small business is a sequence: a lead arrives, someone responds, a quote is sent, the customer decides, and the relationship continues. AI can help at each step, but it works best on the routine parts of the sequence. This chapter covers lead handling, quotes, follow-up and a weekly pipeline review. The sales-specific playbook for a team is covered in EB005.
+
+## Map your sales sequence
+
+Write each step in your current process with the time it takes and the typical wait:
+
+| Step | Current owner | Typical time | Where things get stuck |
+|---|---|---|---|
+| Lead received | | | |
+| First reply | | | |
+| Qualifying questions | | | |
+| Quote | | | |
+| Follow-up | | | |
+| Decision and payment | | | |
+
+Most small businesses find that the **first reply** and the **follow-up** are the slowest steps, and the easiest to automate with human approval.
+
+## Prompt: First reply to an enquiry
+
+**Prompt (untested in this environment):**
+
+```
+Business facts: [paste price list, lead times and service areas].
+An enquiry has arrived: [paste enquiry].
+Write a reply that:
+- thanks the customer in one sentence,
+- answers only the questions covered by the facts,
+- asks up to two qualifying questions (budget range, deadline),
+- states that a person will confirm the quote within [time].
+Under 120 words. If the enquiry asks for something not in the facts, write "NEEDS HUMAN" and list what is missing.
+```
+
+## Prompt: Qualifying questions
+
+Qualifying means finding out whether a lead fits what you sell. Use AI to draft questions, not to decide. Ask for the question list, then choose the ones you will use.
+
+## Prompt: Follow-up sequence
+
+**Prompt (untested in this environment):**
+
+```
+Customer: [first name only]. Quote sent on [date] for [item], value [amount in your currency].
+Write three follow-up messages:
+1. Day 3: short check-in, offer to answer questions.
+2. Day 7: mention one specific benefit from the quote. No pressure.
+3. Day 14: final message, offer to close the enquiry if they are no longer interested.
+Use only the facts above. Under 80 words each.
+```
+
+Send each message yourself after review. Automated sequences are covered in Chapter 12 and carry more risk of sending to the wrong person.
+
+## Pipeline review with AI
+
+Once a week, export your open leads from your CRM or spreadsheet with four columns: name, stage, last contact date and value. Then:
+
+**Prompt (untested in this environment):**
+
+```
+Here is my pipeline export (CSV below). Today's date is [date].
+1. List leads with no contact in the last 7 days.
+2. Count leads and total value by stage. Show your arithmetic.
+3. Suggest one action per lead, limited to: call, send follow-up, close, or no action.
+Do not invent any value not in the export.
+[paste CSV]
+```
+
+**Check the output:** recompute the totals in your spreadsheet. AI can misadd numbers; the totals are only trusted after you have checked them.
+
+## Sales metrics to track
+
+- Time from enquiry to first reply
+- Share of enquiries that receive a quote
+- Share of quotes accepted
+- Average value of an accepted quote (in your currency)
+- Number of follow-ups before a decision
+
+Use the same definitions each week, so trends mean something.
+
+## Hypothetical example
+
+*A hypothetical plumbing business received about 30 enquiries a week, and first replies often took a day. After using the first-reply prompt with the owner's approval step, the median first reply fell to under two hours during working hours. The owner then measured quote acceptance over the next month and found it unchanged, which meant speed alone did not change the outcome; the next test was a clearer price range on the quote itself. This example is hypothetical.*
+
+## Checklist
+
+- [ ] Every AI reply is reviewed before it is sent.
+- [ ] Follow-ups are personal and reference only facts I have confirmed.
+- [ ] I recompute pipeline totals myself.
+- [ ] I track response time and acceptance rate weekly.
+
+## Common mistakes
+
+- **Automatic follow-ups to customers who already replied.**
+- **Promising availability or delivery dates the business cannot meet.**
+- **Using AI pipeline summaries without checking the data.**
+
+
+# Chapter 8: AI Customer Service
+
+Customer service is the second most common AI use in the Bookipi survey (36.1%), after marketing. It is also where a mistake reaches a customer directly. This chapter explains how to answer routine questions faster, how to decide what AI must never answer alone, and how to keep a human in control of complaints. Customer service for a team is covered in depth in EB005.
+
+## Sort enquiries into three lanes
+
+| Lane | Examples | Who answers |
+|---|---|---|
+| **Routine** | Opening hours, standard delivery time, how to reset a password | AI draft, human sends (or auto-reply with clear disclosure) |
+| **Judgement** | Refund requests within policy, changed orders, product fit | AI drafts, human decides |
+| **Escalate** | Injury, legal threat, fraud, data request, anger | Human only, same day |
+
+Write your lane rules in one page. The AI tool should never decide the lane; it may suggest one, but a person owns the rule list.
+
+## Build a knowledge base
+
+Your AI replies are only as good as your facts. Create a document with:
+
+- Opening hours and holiday closures (with dates)
+- Delivery areas and times
+- Returns and refund conditions, in full
+- Warranty terms
+- Contact details for escalation
+- Ten most frequent questions, with approved answers
+
+Update the document when a policy changes, and date every change.
+
+## Prompt: Draft a routine reply
+
+**Prompt (untested in this environment):**
+
+```
+Knowledge base (use only this): [paste relevant section].
+Customer message: [paste].
+Write a reply under 100 words. Use a friendly, professional tone with no slang.
+If the answer is not in the knowledge base, reply with exactly: "ESCALATE: [reason]".
+Do not promise refunds, compensation or dates that are not in the knowledge base.
+```
+
+## Prompt: Summarise a long complaint for a human
+
+**Prompt (untested in this environment):**
+
+```
+Summarise this complaint thread for the manager in five lines:
+1. What happened (dates and facts only)
+2. What the customer asked for
+3. What we have already offered
+4. Risk level: low, medium, high, with one reason
+5. Suggested next step for a human
+Quote the customer's exact words for any claim about what they said.
+Thread: [paste]
+```
+
+This prompt helps a manager read faster. The manager still writes the reply.
+
+## Tone guidance for complaints
+
+- Acknowledge the problem in one sentence without arguing.
+- State the next step and when the customer will hear back.
+- Do not use words such as "unfortunately" as a shield, or blame the customer.
+- Never send an AI-generated apology that admits legal liability; escalate instead.
+
+## Measuring customer service
+
+Track, weekly: median first response time, number of escalations, number of AI drafts sent without changes, number of complaints received, and repeat-contact rate for the same issue. The number of drafts sent without changes is a warning sign: if it is high, your review step is probably too quick.
+
+## Hypothetical example
+
+*A hypothetical online sports-shoe shop added a knowledge base and a routine-reply prompt. Staff reviewed every draft for the first two weeks, and found that about one in six drafts quoted an old returns period. After the knowledge base was corrected and dated, the error rate in the next two weeks dropped to zero in the sample of 50 reviewed drafts. This is a hypothetical account of the review process; it is not a measured result for any real shop.*
+
+## Checklist
+
+- [ ] Each enquiry is assigned to a lane.
+- [ ] The knowledge base is current and dated.
+- [ ] Escalation contacts are named.
+- [ ] A human reviews each draft until the error rate is known and acceptable.
+- [ ] Complaints are never answered by AI alone.
+
+## Common mistakes
+
+- **Letting a chatbot answer legal or safety questions.**
+- **Hiding that a reply was AI-assisted** where local rules require disclosure. Check the rules for your market.
+- **Not updating the knowledge base** after a policy change.
+
+
+# Chapter 9: AI Financial Management
+
+Finance is the least common AI use in the Bookipi survey (16.4%), which suggests many owners are cautious about it, and they are right to be. Money decisions carry legal and tax consequences. This chapter is **general educational guidance only**. It is not tax, accounting, legal or investment advice. Bookkeeping, tax and accounting automation are covered in more depth in EB006, and you should involve a qualified accountant for filings and tax positions.
+
+## What AI can responsibly help with
+
+- Turning a bank export into a categorised list for a bookkeeper to review
+- Explaining an unfamiliar invoice line in plain language
+- Building a cash-flow forecast template and testing "what if" scenarios you define
+- Drafting a payment reminder for an overdue invoice you have verified
+- Summarising a monthly profit-and-loss statement for an owner's meeting
+
+## What AI must not decide alone
+
+- Tax treatment of any expense, or which tax rate applies
+- Whether an expense is deductible
+- Payroll amounts and statutory deductions
+- Loan, insurance or investment decisions
+- Anything that changes the books without human approval
+
+## Step 1: Build a cash-flow view
+
+Use a simple table you can check by hand:
+
+| Week | Opening cash | Money in (expected) | Money out (committed) | Closing cash |
+|---|---|---|---|---|
+| 1 | 5,000 | 2,000 | 3,200 | 3,800 |
+| 2 | 3,800 | 1,500 | 2,000 | 3,300 |
+
+*Example figures are hypothetical and in no currency. Closing cash = opening + in − out.*
+
+The closing-cash formula is simple enough to check on a calculator. If an AI tool gives a different number, the tool is wrong, not the arithmetic.
+
+## Prompt: Categorise a bank export for review
+
+**Prompt (untested in this environment):**
+
+```
+Categories (use only these): Sales, Supplies, Rent, Utilities, Software, Travel, Bank charges, Owner transfer, Unknown.
+For each transaction row below, return: Date, Description (unchanged), Suggested category, Confidence (High/Medium/Low), Reason in 10 words.
+Mark Low confidence whenever the description is unclear. Do not decide tax treatment.
+Rows:
+[paste rows with personal account details removed]
+```
+
+**Check:** a bookkeeper or you must review every Low and Medium line. Remove account numbers and personal identifiers before pasting.
+
+## Prompt: Plain-language invoice explanation
+
+**Prompt (untested in this environment):**
+
+```
+Explain this supplier invoice line in plain language for a non-accountant. Do not state whether it is tax deductible.
+Line: [paste with personal details removed]
+If a term is unclear, say what you need to check with the supplier.
+```
+
+## Prompt: Overdue payment reminder
+
+**Prompt (untested in this environment):**
+
+```
+Customer name: [name]. Invoice number: [number]. Amount due: [amount, currency]. Due date: [date]. Days overdue: [number].
+Write a polite reminder under 90 words. Do not add late fees or interest unless the terms below state them: [paste payment terms or write NONE].
+Include the payment method from: [paste].
+```
+
+## Monthly review routine
+
+1. Export the month's bank transactions.
+2. Use the categorisation prompt and review all Low and Medium lines.
+3. Reconcile the total with the bank statement (must match to the cent).
+4. Record unusual items for your accountant.
+5. Ask the summary prompt for a one-page profit-and-loss read-out, and check each total against your reconciled figures.
+
+## Hypothetical example
+
+*A hypothetical café owner categorised one month of bank transactions with AI. Of 212 lines, the tool gave High confidence to 170; the owner checked all 42 Medium and Low lines, correcting 9 category errors, including a payment to a delivery app marked as Supplies. The bookkeeper reviewed the corrected list before filing. This is a hypothetical example of the review step; the counts are illustrative.*
+
+## Checklist
+
+- [ ] Personal and account identifiers are removed before any upload.
+- [ ] Every Low and Medium category is reviewed by a person.
+- [ ] Totals reconcile to the bank statement.
+- [ ] Tax and legal questions go to a qualified professional.
+
+## Common mistakes
+
+- **Trusting AI totals without reconciliation.**
+- **Asking AI whether an expense is deductible** and acting on the answer.
+- **Pasting full bank details** into a tool.
+
+
+# Chapter 10: AI Business Operations
+
+Operations is everything that makes the product or service happen: ordering stock, scheduling jobs, tracking deliveries, managing suppliers and keeping records. AI helps most when the process is written down and the data is consistent. This chapter shows how to use AI for stock notes, supplier messages, standard operating procedures (SOPs) and exception reports.
+
+## Start with a written process
+
+AI can draft a procedure, but it cannot discover how your business really works. Watch one person do the task, write each step, and note the exceptions. Then turn that into an SOP with four parts: purpose, steps, owner, and what to do when something goes wrong.
+
+## Prompt: Draft an SOP from your notes
+
+**Prompt (untested in this environment):**
+
+```
+Here are my rough notes on how we [describe task]: [paste notes].
+Turn them into a one-page SOP with these headings: Purpose, Owner, Steps (numbered), Checks (what must be true before the next step), Exceptions (what to do when something is wrong).
+Do not add steps that are not in my notes. Put any missing information in a list called "To confirm".
+```
+
+Review the result with the person who does the task. The "To confirm" list is often the most useful part.
+
+## Prompt: Supplier order email
+
+**Prompt (untested in this environment):**
+
+```
+Supplier: [name]. Our account number: [number].
+Order items (use exactly these quantities): [list].
+Requested delivery date: [date]. Delivery address: [address].
+Write a short order email under 100 words. Do not change quantities or prices. Ask the supplier to confirm receipt and any shortfall by [time].
+```
+
+**Check:** compare quantities in the email with your order list before sending.
+
+## Prompt: Exception report from a stock sheet
+
+**Prompt (untested in this environment):**
+
+```
+Stock sheet (CSV): [paste columns: Item, Opening, In, Out, Closing].
+Recalculate Closing = Opening + In − Out for each row. Report rows where the recalculated value differs from the sheet's Closing value.
+Report items where Closing is below the reorder level: [paste reorder levels].
+Do not estimate missing values; list them as "MISSING".
+```
+
+Recalculation matters because spreadsheets often contain manual errors. Check the report against the sheet yourself for the first few weeks.
+
+## Build a weekly operations checklist
+
+- [ ] Stock count reconciled to the sheet
+- [ ] Open orders reviewed; late ones chased
+- [ ] Supplier confirmations received
+- [ ] Exceptions reviewed by the owner
+- [ ] SOP changes logged with a date
+
+## Measuring operations
+
+Track: time per routine task before and after the change, number of order errors per month, number of stock discrepancies, and days from order to delivery. These numbers are your evidence; the AI tool's own estimate of improvement is not evidence.
+
+## Hypothetical example
+
+*A hypothetical florist drafted five SOPs with an AI tool from her notes. Staff found the "To confirm" list had nine items, including a missing cut-off time for same-day orders. After she supplied the answer and checked the SOP with each staff member, the number of same-day order errors in the following month fell from four to one in a hypothetical log. The numbers are illustrative, not a recorded result.*
+
+## Checklist
+
+- [ ] Every routine task has a written SOP with an owner.
+- [ ] Stock and order calculations are checked by a person.
+- [ ] Exceptions have a named person and a response time.
+- [ ] SOP changes are dated.
+
+## Common mistakes
+
+- **Writing SOPs from imagination** instead of observation.
+- **Letting AI change quantities or prices** in supplier messages.
+- **Keeping SOPs in one person's head or chat history**, where they cannot be found when that person is away.
+
+
+# Chapter 11: AI Productivity
+
+Productivity with AI is not about working faster on everything. It is about removing the small, repeated frictions that eat your day: writing the same email three times, rereading long documents, turning meeting notes into tasks, and preparing for the same weekly meeting from scratch. Personal productivity for entrepreneurs is covered in EB008; this chapter focuses on the business tasks that most small owners share.
+
+## Choose three friction points
+
+Pick the three tasks that cost you the most time each week and that have a clear end result. Examples: writing weekly team updates, preparing supplier comparisons, and summarising long industry news. Ignore everything else for now.
+
+## Prompt: Meeting notes to actions
+
+**Prompt (untested in this environment):**
+
+```
+Meeting notes (raw): [paste].
+Produce:
+1. Decisions made (one line each, quoting the note).
+2. Action items in a table: Task, Owner (as written in the notes; write "NOT STATED" if missing), Due date (write "NOT STATED" if missing).
+3. Open questions.
+Do not add any decision or owner that is not in the notes.
+```
+
+**Check:** owners and dates must come from the notes. If the notes are unclear, the output should say so; that is a useful signal to improve how meetings are recorded.
+
+## Prompt: Summarise a long document with page references
+
+**Prompt (untested in this environment):**
+
+```
+Summarise the document below for a decision. Give five bullet points. After each bullet, add the section heading or page number where the point appears. If a point is not supported by the text, do not include it.
+Document: [paste].
+```
+
+## Prompt: Weekly update for the team
+
+**Prompt (untested in this environment):**
+
+```
+This week's facts (use only these): [paste bullet list of completed work, sales, issues].
+Write a team update under 200 words with three headings: Done, Next week, Need help with.
+Use a neutral, concise tone. Do not add thanks or praise unless it appears in the facts.
+```
+
+## Build a personal AI routine
+
+- **Daily (10 minutes):** review AI-drafted messages you flagged yesterday.
+- **Weekly (30 minutes):** update your business facts sheet with any changes.
+- **Monthly (60 minutes):** review your prompt library; remove prompts that did not work.
+
+Limit the number of tools you use. Two good tools used consistently beat six used sporadically.
+
+## Tool features to check, not assume
+
+Many productivity tools now include summarising or task extraction inside email, documents and meeting software. Before you rely on one, check on the vendor's own help page: what data it processes, whether it stores transcripts, and whether the feature is included in your plan. This book does not list current feature availability for specific products, because it was not verified for this edition.
+
+## Measuring productivity
+
+Record for each friction point: time per task before the change (from a one-week timer) and after (from the same timer for one week), plus the number of corrections you had to make. Time saved minus correction time is the real gain.
+
+## Hypothetical example
+
+*A hypothetical marketing consultant used the weekly-update prompt. Writing time fell from about 40 minutes to 20 minutes, but he noticed that the tool added phrases of praise that were not in his facts. He added the rule "do not add praise unless in the facts", and the corrections fell to nearly zero in the following week. The figures are hypothetical.*
+
+## Checklist
+
+- [ ] Three friction points are named, with a baseline time.
+- [ ] Each prompt has a rule against adding information not in the source.
+- [ ] Routine reviews are in my calendar.
+- [ ] Time saved is measured net of correction time.
+
+## Common mistakes
+
+- **Using many tools at once**, so no habit forms.
+- **Forgetting to check summaries** against the original.
+- **Counting drafting time as saved** when review time has grown.
+
+
+# Chapter 12: Business Automation
+
+Automation means a process runs with less manual work: when a form is submitted, a row is added to a spreadsheet and a confirmation is sent. AI can sit inside an automation, for example to classify a message before it is routed. Automation without coding, and the testing approach needed for it, are covered in more depth in EB009. This chapter sets the principles you need before you connect anything.
+
+## Automate only a process you already run well by hand
+
+If the manual version fails often, automation will fail faster and more quietly. Run the process by hand for two weeks and record errors. Automate only when the error rate is low and understood.
+
+## The four-step automation rule
+
+1. **Trigger:** what starts the process (a new email, a form submission, a new order).
+2. **Action:** what should happen (add a row, send a reply, create a task).
+3. **Check:** what must be true before the action runs (required fields present, amount under a limit).
+4. **Log:** where each run is recorded, so you can find failures.
+
+If you cannot write all four steps on one page, the process is not ready.
+
+## Where a human must stay in the loop
+
+- Any message sent to a customer for the first time
+- Any payment, refund or change to a price
+- Any change to a customer record
+- Any decision about a complaint, a legal matter or a person's employment
+
+A safe pattern: the automation drafts, a person approves with one click, and the approved draft is sent.
+
+## Testing an automation
+
+Before you turn on any automation, test it with at least:
+
+- [ ] A normal case
+- [ ] A missing field
+- [ ] A duplicate submission
+- [ ] A case that should be routed to a human
+- [ ] A test that the failure log records an error
+
+Record each test with the date, input, expected result and actual result. Keep this record with the process document.
+
+## Prompt: Design a workflow (for planning, not execution)
+
+**Prompt (untested in this environment):**
+
+```
+Process: [describe current manual steps].
+Design a simple automation plan with four labelled sections: Trigger, Action, Check, Log.
+List every point where a human must approve. List any data fields that contain personal information.
+Do not recommend a specific product unless I ask. Flag any step that could send money or change a customer record.
+```
+
+The output is a plan for you to review. It is not a working automation.
+
+## Cost and limits to check
+
+Automation platforms often charge by task, run or operation. Before you build, calculate the expected monthly count: runs per day multiplied by the number of steps that count as billable operations, using the platform's current price page. Record the date you checked the price.
+
+## Measuring automation
+
+Track: number of runs, number of failures, time saved per run (from your baseline), and the number of manual corrections. A failure that needs a fix within a day is a process risk; track it separately.
+
+## Hypothetical example
+
+*A hypothetical dental-supplies seller planned to route website enquiries to the right person by product type. The first test sent three of ten test enquiries to the wrong person, because the product-type field was free text. The owner changed the field to a drop-down list, retested with ten enquiries, and all ten were routed correctly. The example illustrates testing; the numbers are hypothetical.*
+
+## Checklist
+
+- [ ] The manual process ran well for two weeks.
+- [ ] Trigger, action, check and log are written.
+- [ ] Human approval points are listed.
+- [ ] Every test case in the list has been run and recorded.
+- [ ] The monthly operation count and cost have been checked on the vendor's current price page.
+
+## Common mistakes
+
+- **Automating a broken process.**
+- **Sending automatic messages without a test to a real address.**
+- **No log**, so failures are discovered by customers.
+
+
+# Chapter 13: Data Privacy and Security
+
+Every time you paste text into an AI tool, you are making a decision about data. This chapter gives general educational guidance on handling customer, employee and business information when using AI. It is not legal advice. Privacy law differs by country and by sector, and it changes; take advice from a qualified professional for your jurisdiction, especially for health, financial or children's data.
+
+## Classify your data
+
+| Class | Examples | Default rule for AI tools |
+|---|---|---|
+| **Public** | Published product descriptions, public opening hours | Allowed, subject to the tool's terms |
+| **Internal** | Internal SOPs, price lists not yet public | Only in a business-approved tool with data-use controls checked |
+| **Personal** | Customer names, phone numbers, addresses, order histories | Remove identifiers first, or do not use AI |
+| **Sensitive or regulated** | Health information, payment card data, government ID numbers, bank account details, passwords | Do not paste into general AI tools |
+
+When in doubt, treat data as the stricter class.
+
+## Redaction before you paste
+
+Replace identifiers with placeholders before using any tool:
+
+- "Ms. Anita Rao, +1 555 0100, 12 Park Lane" becomes "[CUSTOMER_1], [PHONE], [ADDRESS]".
+- Order numbers become "[ORDER]" unless the tool needs them to match.
+- Account numbers and card numbers are removed entirely.
+
+Redact in a copy of the file, never in the original.
+
+## Vendor settings checklist
+
+- [ ] I have read the vendor's data-use and retention terms on its own website, dated when I read them.
+- [ ] Model training on my inputs is turned off, if the vendor offers that setting and my business requires it.
+- [ ] Team accounts are used for business work, not personal accounts.
+- [ ] Shared links, chat histories and exported files are reviewed for personal data before sharing.
+- [ ] Former staff access is removed on leaving.
+
+## Access and account security
+
+- Use a password manager and unique passwords for AI accounts.
+- Turn on two-factor authentication where offered.
+- Do not share one login among several people.
+- Store prompt libraries without credentials or customer data.
+
+## Staff rules (one page, signed)
+
+1. Which tools are approved for business use.
+2. Which data classes may be pasted into each tool.
+3. The redaction rule.
+4. What to do if personal data is pasted by mistake: tell the owner the same day and note the tool and the time.
+5. Who to contact with a question.
+
+## Prompt: Find personal data before you share a file
+
+**Prompt (untested in this environment):**
+
+```
+Scan the text below for personal data: names, phone numbers, email addresses, postal addresses, account numbers, ID numbers, dates of birth.
+Return a list of each item with its line number and a suggested placeholder. Do not return the original values in full; show only the first two characters followed by asterisks.
+Text: [paste]
+```
+
+Scanning with AI is a helper, not a guarantee. Read the output and check the file yourself.
+
+## Hypothetical example
+
+*A hypothetical clinic-supplies company discovered that a staff member had pasted a list of 30 customer names and phone numbers into a personal chat account. The owner recorded the incident, removed the chat history where the tool allowed it, informed the affected customers as required by the applicable rules (checked with an adviser), and added a redaction step to the staff rules. This example is hypothetical; the response steps are general guidance, not legal advice.*
+
+## Checklist
+
+- [ ] Each data class is named in our staff rules.
+- [ ] Redaction happens before any personal data is pasted.
+- [ ] Vendor data terms were read and dated.
+- [ ] An incident route is written down.
+
+## Common mistakes
+
+- **Using personal accounts for business data.**
+- **Assuming "private" mode means no data is kept.** Read the vendor's definition.
+- **Forgetting that screenshots and exported chats contain personal data.**
+
+
+# Chapter 14: Measuring AI ROI
+
+Return on investment (ROI) from AI means the net benefit compared with the cost, over a period you have defined. Many small businesses either assume AI pays off or stop using it after one bad week. Neither is a measurement. This chapter gives a simple method you can run with a spreadsheet and a timer.
+
+## Step 1: Define the cost
+
+Include all of these, in your currency:
+
+- Subscription or seat fees (monthly equivalent)
+- Usage or credit charges
+- Setup time (hours × your hourly cost)
+- Training time
+- Checking time for AI output (this is often the largest and most forgotten cost)
+- Tax on the subscription, where applicable
+
+## Step 2: Define the benefit
+
+Benefits must be measurable. Use one of:
+
+- Hours saved per week (baseline minus new time, net of checking time)
+- Fewer errors (count per month, before and after)
+- Faster response (median minutes, before and after)
+- Revenue change that you can attribute to a specific change (be cautious; many factors change at once)
+
+## Step 3: Measure a baseline
+
+Measure the current process for at least two weeks before you change anything. Use the same definitions afterwards. Keep a log: date, task, start time, end time, errors, who did it.
+
+## Step 4: Run the test for a fixed period
+
+Six to eight weeks is a common minimum for a process that happens weekly. Shorter tests can mislead, especially for sales, where a slow month is normal. Do not change the prompt, tool and process all at once; you will not know what caused the change.
+
+## The ROI worksheet
+
+| Item | Before | After | Notes |
+|---|---|---|---|
+| Hours per week on the task | | | From timed log |
+| Checking time per week | 0 | | Include review time |
+| Net hours saved per week | | | Before − (after + checking) |
+| Value of an hour (your cost) | | | Your own figure |
+| Weekly value of time saved | | | Net hours × value |
+| Monthly tool cost | | | Include tax if applicable |
+| Error count per month | | | Same definition both periods |
+| Errors cost (your estimate, with basis) | | | Keep the basis written |
+
+**Monthly net benefit** = (weekly value of time saved × 4.33) − monthly tool cost − other monthly costs.
+
+*Example arithmetic (hypothetical, in no currency):* if net hours saved are 5 per week, the hour value is 20, and the tool costs 40 per month, then weekly value = 100; monthly value ≈ 100 × 4.33 = 433; net = 433 − 40 = 393. The result is only as reliable as the timed log behind the 5 hours.
+
+## The decision rule
+
+- **Continue** when net benefit is positive for two consecutive measurement periods and error count has not risen.
+- **Revise** when time is saved but errors rose, or when the benefit depends on unpaid checking.
+- **Stop** when net benefit is negative after the test period with a clean measurement.
+
+## Prompt: Analyse your log (use with your own data)
+
+**Prompt (untested in this environment):**
+
+```
+Here is my weekly time log for [task], before and after AI use (CSV below).
+1. Calculate the average minutes per week for each period. Show the arithmetic.
+2. Calculate the net saving after checking time.
+3. State whether the sample (number of weeks) is enough to draw a conclusion, and why.
+Do not extrapolate beyond the data.
+[paste CSV]
+```
+
+Recompute the averages yourself. Also ask whether the difference could be normal week-to-week variation.
+
+## Hypothetical example
+
+*A hypothetical printing shop logged email-quote preparation for six weeks before and six weeks after using a drafting prompt. The average fell from 210 to 130 minutes per week, but checking time was 35 minutes, so the net saving was 45 minutes a week. The shop's monthly tool cost was small compared with that saving, so it continued and measured error counts for another six weeks. All figures are hypothetical.*
+
+## Checklist
+
+- [ ] Total cost includes checking time.
+- [ ] Baseline was measured before the change.
+- [ ] Measurement period is fixed in advance.
+- [ ] Benefits use the same definitions before and after.
+- [ ] A continue, revise or stop decision is written with the date.
+
+## Common mistakes
+
+- **Counting only subscription cost.**
+- **Measuring for a single week.**
+- **Attributing sales changes to AI** without a comparison group or other controls.
+
+
+# Chapter 15: Business Implementation Roadmap
+
+This final chapter brings the book together into a 90-day plan. It assumes you have worked through the earlier chapters, or you are ready to use the tools in them. The plan is deliberately small: one process at a time, measured, then extended.
+
+## The principle: one process, then the next
+
+Most failed AI projects try too many things at once. Your roadmap should have one active process at any time, with a clear decision point before the next begins.
+
+## Days 1–14: Assess and choose
+
+- Complete the readiness assessment (Chapter 2).
+- Choose one task and record its baseline for at least one week.
+- Write the business facts sheet (Chapter 4) and the data classification rules (Chapter 13).
+- Choose a tool using the method in Chapter 3, and record its price and data-use terms with the date.
+
+**Exit check:** one task, one baseline, one tool, one named reviewer.
+
+## Days 15–45: Pilot
+
+- Run the prompt or workflow on five to ten real examples, with a person reviewing every output.
+- Log time, errors and corrections.
+- Update the prompt and the facts sheet after each error.
+
+**Exit check:** the reviewed error rate is known, and the net time saving is measured, including checking time.
+
+## Days 46–75: Operate and measure
+
+- Use the process for all relevant cases, keeping review in place.
+- Continue the measurement log.
+- Write the first SOP for the process (Chapter 10).
+
+**Exit check:** the continue, revise or stop decision (Chapter 14) is written for this process.
+
+## Days 76–90: Extend or stop
+
+- If the decision is "continue", choose the next process from your Chapter 2 list and repeat from Day 1 with the same method.
+- If the decision is "revise", change one variable and run a second measurement period.
+- If the decision is "stop", record why, and keep the facts sheet and redaction rules, which are useful regardless.
+
+## The governance page
+
+Keep one page with:
+
+1. Approved tools and the data classes each may receive
+2. The reviewer for each AI-assisted process
+3. The measurement log location
+4. The review schedule (monthly is a sensible default)
+5. The name of the person who decides to continue, revise or stop
+
+## Budget planning
+
+Plan the budget before the pilot: subscriptions, usage charges, your time for setup and review, and professional fees for any tax, legal or privacy question. Record each figure with its date and source. Do not commit to a budget based on any single vendor's claim.
+
+## Roadmap checklist
+
+- [ ] One process is chosen and measured.
+- [ ] Tool price and data terms are recorded with the date.
+- [ ] Reviewer and escalation are named.
+- [ ] Measurement log is running.
+- [ ] Decision date is in the calendar.
+
+## Final word
+
+AI is most useful to a small business when it is treated like a capable but inexperienced assistant: quick at drafting, sorting and summarising, and always supervised. The methods in this book are designed so that you can check every result yourself, and that is the habit to keep.
+
+*This book provides general educational guidance. It does not provide legal, tax, accounting, financial or investment advice. Consult a qualified professional for decisions in those areas.*
+
+
+# References
+
+Accessed 28 November 2026 unless stated. "Verified" means the page or document was opened and read on that date. "Snippet" means the figure appeared only in search results or a retailer listing and must be rechecked before reuse.
+
+1. Federal Reserve Bank of San Francisco. *AI Adoption Among Small Businesses: Qualitative Insights from the Small Business Credit Survey.* Community Development Research Brief 2026-01, 15 July 2026. https://www.frbsf.org/research-and-insights/publications/community-development-research-briefs/2026/07/ai-adoption-in-small-businesses-2024-sbcs/ — *Verified (HTML page).* Used for "nearly 40% of respondents" using or planning to use AI in the 2024 Small Business Credit Survey. Qualitative baseline; not a weighted population estimate.
+2. Bookipi. *The 2026 AI Adoption Report: Global Small Business Survey.* https://bookipi.com/ai-adoption/ — *Verified (HTML page).* Online survey of 2,121 small business owners and operators in 17 industries, collected October 2025. Function use: marketing 36.2%, customer service 36.1%, finance 16.4%, inventory 10.9%, HR 6.4%. Barrier question asked of a subset (280 responses): 22.9% cost or unclear ROI; 18.2% integration; 12.1% data or privacy. Spending: 48% plan to increase AI budgets; 11.8% plan a 30–50% increase. Self-reported; not stated as representative.
+3. OpenAI Help Center. *ChatGPT Business overview* (article 8792828) and ChatGPT pricing page. https://help.openai.com/en/articles/8792828-chatgpt-business-overview — *Snippet only.* Standard seat USD 25 per user per month or USD 20 billed annually; Premium seat USD 125 or USD 100 annually; two-seat minimum; pricing varies by country.
+4. Anthropic. *Claude Team plan* pricing. https://claude.com/get-claude-team-plan — *Snippet only.* Standard seat USD 25 monthly or USD 20 annually; Premium seat USD 125 or USD 100 annually; Claude Code included.
+5. Simon & Schuster. *AI for Small Business* by Phil Pallen (AI Advantage series). https://www.simonandschuster.com/books/AI-for-Small-Business/Phil-Pallen/AI-Advantage/9781507222904 — *Snippet only.* Competitor reference; price shown varies by retailer.
+6. Organisation for Economic Co-operation and Development. *Empowering SMEs in the age of AI.* https://www.oecd.org/en/publications/empowering-smes-in-the-age-of-ai_bf5a9816-en.html — **Not read** (HTTP 403 in this production run). Not cited for any figure in this book.
+
+**Excluded sources.** Figures attributed to the OECD and to an Indian MSME survey (via Business Standard) were not readable in this production run and are not used. A JPMorgan Chase Institute page and a LinkedIn–Zoho resource were listed in earlier research but were not opened; they are not cited.
+
+# Glossary
+
+**AI (artificial intelligence).** Software that reads, writes, classifies, summarises or generates content from patterns learned in data.
+
+**Automation.** A process that runs when a trigger occurs, with defined actions, checks and logs.
+
+**Baseline.** A measured starting value (time, errors, cost) against which change is compared.
+
+**CRM (customer relationship management).** Software for tracking customers, enquiries and sales.
+
+**Data-use terms.** The vendor's written rules on how it stores, uses and deletes the data you submit.
+
+**Hallucination.** An AI output that is confident but false or unsupported by the input.
+
+**Knowledge base.** A dated document of approved facts that an AI tool may use to answer questions.
+
+**Net benefit.** Benefit minus all costs, including checking time, over a defined period.
+
+**Prompt.** The instruction given to an AI tool, usually including role, context, task, constraints and format.
+
+**Redaction.** Removing or replacing identifying information before it is shared.
+
+**ROI (return on investment).** Net benefit divided by cost, or net benefit over a period; this book uses net monthly benefit in currency terms.
+
+**SOP (standard operating procedure).** A written, dated set of steps for a recurring task, with an owner and exception handling.

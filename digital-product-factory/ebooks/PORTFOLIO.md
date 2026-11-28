@@ -2,7 +2,7 @@
 All ten titles initiated at research stage, not manuscript complete. User chooses trial-and-error sales rather than limiting portfolio to three. No unsupported claims, no invented sales data. Titles and scope below are working hypotheses.
 | ID | Working title | Proposed scope | Status |
 |---|---|---|---|
-| EB001 | AI for Small Business Owners | Everyday SME workflows and safe adoption | Research queued |
+| EB001 | AI for Small Business Owners | Everyday SME workflows and safe adoption | Build complete; human QA pending (see ebooks/EB001/STATUS.md) |
 | EB002 | The One-Person AI Company | Solo business operating model | Research queued |
 | EB003 | 100 Practical AI Workflows for Business | Tested workflow recipes | Research queued |
 | EB004 | AI Marketing Playbook | Marketing content and measurement | Research queued |

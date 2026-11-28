@@ -17,3 +17,9 @@
 - NOT done for EB001: competitor scan (Kindle, Gumroad, Play Books, Etsy; INR and USD separately), AI tool feature/pricing verification, chapter manuscript, tested prompts, PDF/EPUB/DOCX/Markdown, covers, bonus PDFs, QA reports, ZIP. No output is marked passed.
 - EB002–EB010: research tracks not started in this checkpoint.
 - Next action: open the primary sources in SOURCE_REGISTER.md open tasks 1–4, then the EB001 competitor scan.
+
+## 2026-11-28 — EB001 build checkpoint (session ccr-0b0b0dcc-uue4vt)
+- EB001 manuscript (15 chapters), references, glossary, prompt pack, XLSX worksheets, PDF/EPUB/DOCX/Markdown, covers and ZIP built. See ebooks/EB001/STATUS.md and ebooks/EB001/qa/QA_REPORT.md.
+- NOT approved for publication: human editorial QA, price decision (no verified INR Kindle price), live prompt testing and vendor re-verification pending.
+- OECD and CII–ISB figures excluded because the primary pages returned HTTP 403.
+- EB002–EB010: not started in this checkpoint.

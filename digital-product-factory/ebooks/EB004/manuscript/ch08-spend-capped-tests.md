@@ -1,0 +1,60 @@
+# Chapter 8: Spend-Capped Tests
+
+A test is a deliberate comparison: one change, one measure, one period, one stop rule. Paid promotion can make a test faster, but it can also spend money on noise. This chapter sets out how to design a small paid test with a spend cap, how to avoid reading noise as signal, and how to stop when the rule says stop.
+
+Platform advertising tools, their policies and their reporting definitions change often. This chapter describes the design method only. Check the current documentation of any platform before setting up a campaign, and do not run paid promotion until the offer, claims register and measurement plan are complete.
+
+## The test card
+
+Write one card per test:
+
+- **Hypothesis:** "If [change], then [measure] will be higher than [baseline] over [period]."
+- **Change:** the single thing that differs between versions.
+- **Audience and budget:** the audience definition and the spend cap for the whole test.
+- **Measure and threshold:** the measure, its definition, and the threshold that counts as a useful result.
+- **Minimum volume:** the number of responses needed before reading the result.
+- **Stop rule:** the condition that ends the test early, such as a compliance problem or spend beyond the cap.
+
+## Why a minimum volume matters
+
+A test with ten clicks cannot tell you much. Before you start, decide how many responses you need to read the result. If your budget will not reach that volume, the test is not yet worth running; choose a cheaper test, such as an email to your list.
+
+## The spend cap
+
+Set the total cap before the test. Divide it into fixed daily or weekly limits if the platform allows. Never raise a cap during a test to chase a result. A new test with a new cap is the honest option.
+
+## Reading the result
+
+- Compare the two versions over the same period and the same audience.
+- Use the measure exactly as defined.
+- Ask whether the difference is larger than the normal week-to-week variation in your records.
+- Record the result whether it is positive, negative or unclear.
+
+An unclear result is a result. It means the change did not matter enough to detect at that volume.
+
+## Prompt: Design a test card
+
+**Prompt (untested in this environment):**
+
+```
+Design a test card for this idea: [describe]. Audience: [describe]. Total spend cap: [amount in your currency]. Baseline measure value: [number, from my records]. Output: hypothesis, single change, measure with definition, threshold, minimum volume (explain how you arrived at it), stop rule. Do not predict the result.
+```
+
+Check the minimum volume yourself; the tool does not know your conversion rate.
+
+## Hypothetical example
+
+*A hypothetical dog-grooming studio ("Paws & Brush", a fictional name) tested two headlines for a booking page with a fixed cap set in advance. The test ran for the planned period. Neither version reached the minimum number of bookings, so the owner recorded the result as unclear and kept the original headline, rather than declaring a winner from a small difference.*
+
+## Checklist
+
+- [ ] Each test has a complete test card before it starts.
+- [ ] The spend cap is set in advance and not raised during the test.
+- [ ] The minimum volume is written and realistic for the budget.
+- [ ] Results are recorded whether positive, negative or unclear.
+
+## Common mistakes
+
+- **Testing several changes at once.**
+- **Stopping early because one version looks ahead.**
+- **Raising the budget mid-test to reach a result.**

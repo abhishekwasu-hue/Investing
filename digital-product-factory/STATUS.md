@@ -31,3 +31,7 @@
 ## EB003 build checkpoint (28 Nov 2026)
 - EB003: 100 workflows across 10 chapters, 100 prompts (untested), budget worksheet (formulas verified), PDF 77 pp, EPUB, DOCX, bonus prompt PDF, sample, covers, ZIP. QA: ebooks/EB003/qa/QA_REPORT.md. Not approved for sale.
 - Next: EB004 with the same tool.
+
+## EB004 build checkpoint (28 Nov 2026)
+- EB004 (AI Marketing Playbook): 10 chapters, measurement worksheet (formulas verified), build outputs and QA report. Not approved for sale.
+- Next: EB005.

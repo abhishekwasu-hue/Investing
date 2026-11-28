@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AI Marketing Playbook — Sample</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{--ink:#1d2433;--muted:#5b6475;--accent:#1d6f6a;--soft:#f3f6fa}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.5pt;background:#fff;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:22pt;margin:0 0 14pt;border-bottom:3px solid var(--accent);padding-bottom:8pt;page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 7pt}
+a{color:var(--accent);text-decoration:none}
+pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:9pt;background:var(--soft);padding:0 2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:8pt 0 10pt;font-size:9pt}
+th{background:var(--accent);color:#fff;text-align:left;padding:4pt 6pt;font-family:"Helvetica Neue",Arial,sans-serif}
+td{border-bottom:1px solid #d8dee8;padding:4pt 6pt;vertical-align:top}
+tr{page-break-inside:avoid}
+blockquote{border-left:3px solid #1b7f4b;margin:8pt 0;padding:4pt 10pt;background:#eef7f1}
+ul,ol{margin:0 0 8pt 18pt;padding:0}li{margin-bottom:3pt}
+nav#TOC ul{list-style:none;margin-left:0;padding-left:0}
+nav#TOC>ul>li{margin:4pt 0;font-family:"Helvetica Neue",Arial,sans-serif}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">AI Marketing Playbook — Sample</h1>
+</header>
+<h1 id="about-this-book">About this book</h1>
+<p>This playbook is a system for small business marketing with AI
+support. It covers the whole cycle: who the audience is, what the offer
+says, how content is produced and distributed, how measurement is set
+up, and how claims and brand standards are governed.</p>
+<p>It goes beyond the function overview in EB001 (Chapter 6) and the
+workflow recipes in EB003. Where those show single tasks, this book
+shows how the tasks fit together into a repeatable marketing cycle with
+decisions and limits.</p>
+<p><strong>How to use it.</strong> Read Chapters 1–3 before producing
+anything. Then run the 90-day plan in Chapter 10, one channel at a time,
+and make the keep, change or stop decision with the measures set up in
+Chapter 8.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>Hypothetical examples are labelled as such. Named companies in
+examples are not real businesses. Figures are quoted from cited sources
+with their stated limitations (see References).</p>
+<p>Prompts in this book were drafted for this edition. Prompts are
+marked <strong>untested</strong> unless a test record is given in the QA
+report. Test each prompt on your own examples before relying on it.</p>
+<p>This book provides general educational guidance on marketing.
+Advertising rules, data-protection and consumer-protection requirements,
+and platform policies differ by country and change over time. Check the
+current rules and platform documentation before running any campaign,
+and take professional advice where needed.</p>
+<p>Trademarks belong to their owners. Mention of a tool does not imply
+endorsement.</p>
+<h1 id="chapter-1-the-marketing-system">Chapter 1: The Marketing
+System</h1>
+<p>Most small businesses do marketing in bursts. A post goes out, a
+promotion runs for a week, a few enquiries arrive, and then nothing is
+done for a month. The burst feels productive, but no one can say what it
+produced. AI makes the bursts faster, which makes the problem worse:
+more content in less time, with no system behind it.</p>
+<p>This playbook treats marketing as a system with five parts: audience,
+offer, content, distribution and measurement, held together by a
+governance rule for claims and brand standards. This chapter introduces
+the system and the rule that governs it.</p>
+<h2 id="the-five-parts">The five parts</h2>
+<ol type="1">
+<li><strong>Audience.</strong> A written description of the people you
+want to reach, what they are trying to do, and where they already look
+for help.</li>
+<li><strong>Offer.</strong> What you sell, the outcome it provides, the
+price basis, and the next step you ask for.</li>
+<li><strong>Content.</strong> A small set of recurring formats that
+explain the offer to the audience.</li>
+<li><strong>Distribution.</strong> The channels you use, a fixed cadence
+for each, and who does what.</li>
+<li><strong>Measurement.</strong> A short list of measures agreed before
+you start, with a review date.</li>
+</ol>
+<p>Governance sits across all five: who approves a claim, how brand
+voice is kept, and what is never published.</p>
+<h2 id="why-one-channel-at-a-time">Why one channel at a time</h2>
+<p>Running five channels at once makes it impossible to see what works.
+Choose one primary channel for a 90-day cycle, plus one secondary
+channel that supports it. Add a channel only when the primary one has a
+measured result, positive or negative.</p>
+<h2 id="the-governing-rule-no-claim-without-a-source">The governing
+rule: no claim without a source</h2>
+<p>Every factual claim in marketing material must trace to one of three
+sources:</p>
+<ul>
+<li>your own records (sales, reviews you have permission to quote,
+operational facts);</li>
+<li>a document you have read and can cite (a product specification, an
+official policy);</li>
+<li>a statement you have verified on a primary page, with its date.</li>
+</ul>
+<p>Anything else is removed or replaced with a question for the owner.
+AI tools generate plausible claims readily; this rule is what prevents
+them reaching customers. Chapter 6 gives the claims register.</p>
+<h2 id="a-hypothetical-example">A hypothetical example</h2>
+<p><em>A hypothetical home-baking supplies shop (“Crumb &amp; Tin”, a
+fictional name) ran three promotions in a month with no common audience
+definition. The owner wrote one audience paragraph: home bakers who buy
+monthly, mostly through a phone, and who ask about delivery before
+buying. The next promotion used that paragraph in every prompt, and the
+offer was restated to answer the delivery question. Results are not
+reported here, because this example is hypothetical.</em></p>
+<h2 id="checklist">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I can describe my five parts in
+writing.</label></li>
+<li><label><input type="checkbox"></input>I have chosen one primary channel
+for the next 90 days.</label></li>
+<li><label><input type="checkbox"></input>Every claim in my current material
+traces to a source.</label></li>
+<li><label><input type="checkbox"></input>I have named the person who approves
+claims.</label></li>
+</ul>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Starting with channels.</strong> Start with the audience;
+channels follow.</li>
+<li><strong>Changing the offer every week.</strong> It makes measurement
+meaningless.</li>
+<li><strong>Treating AI output as approved copy.</strong> Approval is a
+human step.</li>
+</ul>
+<h1 id="chapter-2-defining-the-audience">Chapter 2: Defining the
+Audience</h1>
+<p>An audience definition is useful when it changes what you write,
+where you publish and what you measure. Demographic labels alone rarely
+do that. This chapter builds a working audience definition from
+behaviour, questions and objections, which AI can help organise but
+cannot invent.</p>
+<h2 id="the-audience-card">The audience card</h2>
+<p>Write one card for your primary audience with six fields:</p>
+<ol type="1">
+<li><strong>Role or situation:</strong> who they are in the moment they
+search or buy.</li>
+<li><strong>Goal:</strong> the outcome they want, in their own
+words.</li>
+<li><strong>Current workaround:</strong> what they do now and what it
+costs them in time or money.</li>
+<li><strong>Questions before buying:</strong> the three things they ask
+before they commit.</li>
+<li><strong>Objections:</strong> the two reasons they hesitate.</li>
+<li><strong>Where they look:</strong> the places they already get
+information.</li>
+</ol>
+<p>Keep the card to one page. Every later decision refers back to
+it.</p>
+<h2 id="building-the-card-from-real-material">Building the card from
+real material</h2>
+<p>Do not start from imagination. Use material you already have:</p>
+<ul>
+<li>customer emails and chat logs (anonymised);</li>
+<li>reviews and questions from marketplaces you sell through;</li>
+<li>sales call or enquiry notes;</li>
+<li>search queries from your website or search console.</li>
+</ul>
+<p>Read at least twenty items yourself. AI summarisation can help you
+group them, but you must read the originals to avoid building the card
+on the tool’s assumptions.</p>
+<h2 id="prompt-group-questions-from-your-material">Prompt: Group
+questions from your material</h2>
+<p><strong>Prompt (untested in this environment):</strong></p>
+<pre><code>Below are 20 anonymised customer questions. Group them into themes. For each theme: a short name, the count of questions in that theme (count them, show the list of item numbers), and one verbatim phrase. Do not create a theme from a single question unless marked &quot;single&quot;. Questions: [paste]</code></pre>
+<p>Check the counts yourself for the two largest themes before using
+them.</p>
+<h2 id="choosing-one-primary-audience">Choosing one primary
+audience</h2>
+<p>If you have several audiences, pick one for the 90-day cycle. Use
+these criteria:</p>
+<ul>
+<li>the audience buys the product you have most margin or stock on;</li>
+<li>you can reach them through a channel you can sustain;</li>
+<li>you already have evidence of their questions.</li>
+</ul>
+<p>Record the choice and the reason. Revisit it at the end of the
+cycle.</p>
+<h2 id="hypothetical-example">Hypothetical example</h2>
+<p><em>A hypothetical independent bookbinder (“Ruth Adeyemi”, a
+fictional name) had two audiences: gift buyers and writers who
+self-publish. She read 25 enquiries. Gift buyers asked about delivery
+dates and personalisation; writers asked about paper weights and cost
+per copy. She chose gift buyers for the first cycle because her delivery
+questions were answerable from her existing policy, while the paper
+questions needed a supplier conversation she had not yet had.</em></p>
+<h2 id="checklist-1">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The audience card is complete and
+fits on one page.</label></li>
+<li><label><input type="checkbox"></input>I have read at least twenty original
+items for the card.</label></li>
+<li><label><input type="checkbox"></input>Questions before buying are listed
+from real material.</label></li>
+<li><label><input type="checkbox"></input>One primary audience is chosen with
+a written reason.</label></li>
+</ul>
+<h2 id="common-mistakes-1">Common mistakes</h2>
+<ul>
+<li><strong>Writing for everyone.</strong> A card with five audiences is
+no card.</li>
+<li><strong>Using a persona from a template.</strong> It describes
+nobody in particular.</li>
+<li><strong>Ignoring objections.</strong> Most content should answer
+them.</li>
+</ul>
+<hr />
+<p><em>This is a sample of AI Marketing Playbook. The full book contains
+all chapters, references and a glossary.</em></p>
+</body>
+</html>

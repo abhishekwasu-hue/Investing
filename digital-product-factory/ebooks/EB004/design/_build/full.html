@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AI Marketing Playbook</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{--ink:#1d2433;--muted:#5b6475;--accent:#1d6f6a;--soft:#f3f6fa}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.5pt;background:#fff;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:22pt;margin:0 0 14pt;border-bottom:3px solid var(--accent);padding-bottom:8pt;page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 7pt}
+a{color:var(--accent);text-decoration:none}
+pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:9pt;background:var(--soft);padding:0 2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:8pt 0 10pt;font-size:9pt}
+th{background:var(--accent);color:#fff;text-align:left;padding:4pt 6pt;font-family:"Helvetica Neue",Arial,sans-serif}
+td{border-bottom:1px solid #d8dee8;padding:4pt 6pt;vertical-align:top}
+tr{page-break-inside:avoid}
+blockquote{border-left:3px solid #1b7f4b;margin:8pt 0;padding:4pt 10pt;background:#eef7f1}
+ul,ol{margin:0 0 8pt 18pt;padding:0}li{margin-bottom:3pt}
+nav#TOC ul{list-style:none;margin-left:0;padding-left:0}
+nav#TOC>ul>li{margin:4pt 0;font-family:"Helvetica Neue",Arial,sans-serif}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">AI Marketing Playbook</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#about-this-book" id="toc-about-this-book">About this
+book</a></li>
+<li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
+<li><a href="#chapter-1-the-marketing-system" id="toc-chapter-1-the-marketing-system">Chapter 1: The Marketing
+System</a></li>
+<li><a href="#chapter-2-defining-the-audience" id="toc-chapter-2-defining-the-audience">Chapter 2: Defining the
+Audience</a></li>
+<li><a href="#chapter-3-offer-and-positioning" id="toc-chapter-3-offer-and-positioning">Chapter 3: Offer and
+Positioning</a></li>
+<li><a href="#chapter-4-the-content-engine" id="toc-chapter-4-the-content-engine">Chapter 4: The Content
+Engine</a></li>
+<li><a href="#chapter-5-channels-and-cadence" id="toc-chapter-5-channels-and-cadence">Chapter 5: Channels and
+Cadence</a></li>
+<li><a href="#chapter-6-claims-and-governance" id="toc-chapter-6-claims-and-governance">Chapter 6: Claims and
+Governance</a></li>
+<li><a href="#chapter-7-measurement" id="toc-chapter-7-measurement">Chapter 7: Measurement</a></li>
+<li><a href="#chapter-8-spend-capped-tests" id="toc-chapter-8-spend-capped-tests">Chapter 8: Spend-Capped
+Tests</a></li>
+<li><a href="#chapter-9-brand-voice-and-review" id="toc-chapter-9-brand-voice-and-review">Chapter 9: Brand Voice and
+Review</a></li>
+<li><a href="#chapter-10-the-90-day-playbook" id="toc-chapter-10-the-90-day-playbook">Chapter 10: The 90-Day
+Playbook</a></li>
+<li><a href="#references" id="toc-references">References</a></li>
+<li><a href="#glossary" id="toc-glossary">Glossary</a></li>
+</ul>
+</nav>
+<h1 id="about-this-book">About this book</h1>
+<p>This playbook is a system for small business marketing with AI
+support. It covers the whole cycle: who the audience is, what the offer
+says, how content is produced and distributed, how measurement is set
+up, and how claims and brand standards are governed.</p>
+<p>It goes beyond the function overview in EB001 (Chapter 6) and the
+workflow recipes in EB003. Where those show single tasks, this book
+shows how the tasks fit together into a repeatable marketing cycle with
+decisions and limits.</p>
+<p><strong>How to use it.</strong> Read Chapters 1–3 before producing
+anything. Then run the 90-day plan in Chapter 10, one channel at a time,
+and make the keep, change or stop decision with the measures set up in
+Chapter 8.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>Hypothetical examples are labelled as such. Named companies in
+examples are not real businesses. Figures are quoted from cited sources
+with their stated limitations (see References).</p>
+<p>Prompts in this book were drafted for this edition. Prompts are
+marked <strong>untested</strong> unless a test record is given in the QA
+report. Test each prompt on your own examples before relying on it.</p>
+<p>This book provides general educational guidance on marketing.
+Advertising rules, data-protection and consumer-protection requirements,
+and platform policies differ by country and change over time. Check the
+current rules and platform documentation before running any campaign,
+and take professional advice where needed.</p>
+<p>Trademarks belong to their owners. Mention of a tool does not imply
+endorsement.</p>
+<h1 id="chapter-1-the-marketing-system">Chapter 1: The Marketing
+System</h1>
+<p>Most small businesses do marketing in bursts. A post goes out, a
+promotion runs for a week, a few enquiries arrive, and then nothing is
+done for a month. The burst feels productive, but no one can say what it
+produced. AI makes the bursts faster, which makes the problem worse:
+more content in less time, with no system behind it.</p>
+<p>This playbook treats marketing as a system with five parts: audience,
+offer, content, distribution and measurement, held together by a
+governance rule for claims and brand standards. This chapter introduces
+the system and the rule that governs it.</p>
+<h2 id="the-five-parts">The five parts</h2>
+<ol type="1">
+<li><strong>Audience.</strong> A written description of the people you
+want to reach, what they are trying to do, and where they already look
+for help.</li>
+<li><strong>Offer.</strong> What you sell, the outcome it provides, the
+price basis, and the next step you ask for.</li>
+<li><strong>Content.</strong> A small set of recurring formats that
+explain the offer to the audience.</li>
+<li><strong>Distribution.</strong> The channels you use, a fixed cadence
+for each, and who does what.</li>
+<li><strong>Measurement.</strong> A short list of measures agreed before
+you start, with a review date.</li>
+</ol>
+<p>Governance sits across all five: who approves a claim, how brand
+voice is kept, and what is never published.</p>
+<h2 id="why-one-channel-at-a-time">Why one channel at a time</h2>
+<p>Running five channels at once makes it impossible to see what works.
+Choose one primary channel for a 90-day cycle, plus one secondary
+channel that supports it. Add a channel only when the primary one has a
+measured result, positive or negative.</p>
+<h2 id="the-governing-rule-no-claim-without-a-source">The governing
+rule: no claim without a source</h2>
+<p>Every factual claim in marketing material must trace to one of three
+sources:</p>
+<ul>
+<li>your own records (sales, reviews you have permission to quote,
+operational facts);</li>
+<li>a document you have read and can cite (a product specification, an
+official policy);</li>
+<li>a statement you have verified on a primary page, with its date.</li>
+</ul>
+<p>Anything else is removed or replaced with a question for the owner.
+AI tools generate plausible claims readily; this rule is what prevents
+them reaching customers. Chapter 6 gives the claims register.</p>
+<h2 id="a-hypothetical-example">A hypothetical example</h2>
+<p><em>A hypothetical home-baking supplies shop (“Crumb &amp; Tin”, a
+fictional name) ran three promotions in a month with no common audience
+definition. The owner wrote one audience paragraph: home bakers who buy
+monthly, mostly through a phone, and who ask about delivery before
+buying. The next promotion used that paragraph in every prompt, and the
+offer was restated to answer the delivery question. Results are not
+reported here, because this example is hypothetical.</em></p>
+<h2 id="checklist">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I can describe my five parts in
+writing.</label></li>
+<li><label><input type="checkbox"></input>I have chosen one primary channel
+for the next 90 days.</label></li>
+<li><label><input type="checkbox"></input>Every claim in my current material
+traces to a source.</label></li>
+<li><label><input type="checkbox"></input>I have named the person who approves
+claims.</label></li>
+</ul>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Starting with channels.</strong> Start with the audience;
+channels follow.</li>
+<li><strong>Changing the offer every week.</strong> It makes measurement
+meaningless.</li>
+<li><strong>Treating AI output as approved copy.</strong> Approval is a
+human step.</li>
+</ul>
+<h1 id="chapter-2-defining-the-audience">Chapter 2: Defining the
+Audience</h1>
+<p>An audience definition is useful when it changes what you write,
+where you publish and what you measure. Demographic labels alone rarely
+do that. This chapter builds a working audience definition from
+behaviour, questions and objections, which AI can help organise but
+cannot invent.</p>
+<h2 id="the-audience-card">The audience card</h2>
+<p>Write one card for your primary audience with six fields:</p>
+<ol type="1">
+<li><strong>Role or situation:</strong> who they are in the moment they
+search or buy.</li>
+<li><strong>Goal:</strong> the outcome they want, in their own
+words.</li>
+<li><strong>Current workaround:</strong> what they do now and what it
+costs them in time or money.</li>
+<li><strong>Questions before buying:</strong> the three things they ask
+before they commit.</li>
+<li><strong>Objections:</strong> the two reasons they hesitate.</li>
+<li><strong>Where they look:</strong> the places they already get
+information.</li>
+</ol>
+<p>Keep the card to one page. Every later decision refers back to
+it.</p>
+<h2 id="building-the-card-from-real-material">Building the card from
+real material</h2>
+<p>Do not start from imagination. Use material you already have:</p>
+<ul>
+<li>customer emails and chat logs (anonymised);</li>
+<li>reviews and questions from marketplaces you sell through;</li>
+<li>sales call or enquiry notes;</li>
+<li>search queries from your website or search console.</li>
+</ul>
+<p>Read at least twenty items yourself. AI summarisation can help you
+group them, but you must read the originals to avoid building the card
+on the tool’s assumptions.</p>
+<h2 id="prompt-group-questions-from-your-material">Prompt: Group
+questions from your material</h2>
+<h4 id="prompt-untested-in-this-environment">Prompt (untested in this
+environment)</h4>
+<pre><code>Below are 20 anonymised customer questions. Group them into themes. For each theme: a short name, the count of questions in that theme (count them, show the list of item numbers), and one verbatim phrase. Do not create a theme from a single question unless marked &quot;single&quot;. Questions: [paste]</code></pre>
+<p>Check the counts yourself for the two largest themes before using
+them.</p>
+<h2 id="choosing-one-primary-audience">Choosing one primary
+audience</h2>
+<p>If you have several audiences, pick one for the 90-day cycle. Use
+these criteria:</p>
+<ul>
+<li>the audience buys the product you have most margin or stock on;</li>
+<li>you can reach them through a channel you can sustain;</li>
+<li>you already have evidence of their questions.</li>
+</ul>
+<p>Record the choice and the reason. Revisit it at the end of the
+cycle.</p>
+<h2 id="hypothetical-example">Hypothetical example</h2>
+<p><em>A hypothetical independent bookbinder (“Ruth Adeyemi”, a
+fictional name) had two audiences: gift buyers and writers who
+self-publish. She read 25 enquiries. Gift buyers asked about delivery
+dates and personalisation; writers asked about paper weights and cost
+per copy. She chose gift buyers for the first cycle because her delivery
+questions were answerable from her existing policy, while the paper
+questions needed a supplier conversation she had not yet had.</em></p>
+<h2 id="checklist-1">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The audience card is complete and
+fits on one page.</label></li>
+<li><label><input type="checkbox"></input>I have read at least twenty original
+items for the card.</label></li>
+<li><label><input type="checkbox"></input>Questions before buying are listed
+from real material.</label></li>
+<li><label><input type="checkbox"></input>One primary audience is chosen with
+a written reason.</label></li>
+</ul>
+<h2 id="common-mistakes-1">Common mistakes</h2>
+<ul>
+<li><strong>Writing for everyone.</strong> A card with five audiences is
+no card.</li>
+<li><strong>Using a persona from a template.</strong> It describes
+nobody in particular.</li>
+<li><strong>Ignoring objections.</strong> Most content should answer
+them.</li>
+</ul>
+<h1 id="chapter-3-offer-and-positioning">Chapter 3: Offer and
+Positioning</h1>
+<p>Marketing cannot fix an unclear offer. If a prospect cannot say in
+one sentence what they get, when, and what to do next, no amount of
+content will make them buy. This chapter sets out how to write an offer
+statement that every piece of marketing can reuse, and how to position
+it against alternatives without making claims you cannot support.</p>
+<h2 id="the-offer-statement">The offer statement</h2>
+<p>Write the offer in five fields:</p>
+<ul>
+<li><strong>Who it is for:</strong> the audience card in one line.</li>
+<li><strong>The outcome:</strong> what changes for them, in their
+terms.</li>
+<li><strong>What is included:</strong> the deliverables or products,
+counted.</li>
+<li><strong>Price basis:</strong> the price and what it covers. Do not
+state a price in this statement if it may change; state the basis
+instead.</li>
+<li><strong>Next step:</strong> the single action you want, such as
+“request a quote” or “order a sample”.</li>
+</ul>
+<h2 id="positioning-against-alternatives">Positioning against
+alternatives</h2>
+<p>Positioning answers: what does the prospect do instead of buying from
+you? The alternatives are usually doing nothing, doing it themselves, or
+buying a cheaper or different product. For each alternative write:</p>
+<ul>
+<li>what it costs the prospect in time or money (only what you can
+support);</li>
+<li>what it lacks compared with your offer;</li>
+<li>what you do not claim.</li>
+</ul>
+<p>The last line matters. A positioning statement that claims everything
+is not believed.</p>
+<h2 id="proof-you-may-use">Proof you may use</h2>
+<p>Proof is any evidence that the offer works. Rank it:</p>
+<ol type="1">
+<li>Measured results from your own records, with the period and the
+method.</li>
+<li>Customer quotes you have written permission to publish.</li>
+<li>Verified third-party facts, with source and date.</li>
+<li>Descriptions of your process, which are facts about what you
+do.</li>
+</ol>
+<p>Do not use proof you cannot trace. If you have none yet, say what you
+do and do not claim results.</p>
+<h2 id="prompt-test-an-offer-statement">Prompt: Test an offer
+statement</h2>
+<h4 id="prompt-untested-in-this-environment-1">Prompt (untested in this
+environment)</h4>
+<pre><code>Here is my offer statement in five fields (below) and my audience card. 1) Check each field for a claim that is not supported by the fields given. List those claims. 2) Rewrite the outcome field so it describes change for the audience, using only facts in the offer statement. 3) List any field that is missing. Do not add any proof. Statement: [paste] Audience: [paste]</code></pre>
+<h2 id="hypothetical-example-1">Hypothetical example</h2>
+<p><em>A hypothetical bookkeeping service for food trucks (“Route &amp;
+Ledger”, a fictional name) wrote its first offer as “the best
+bookkeeping for busy owners”. The AI-assisted test flagged “best” as an
+unsupported claim. The revised statement named the outcome (a monthly
+statement reconciled to the bank by a set date), the included items
+(three reconciliations, one report) and the next step (a free trial
+month, if offered). The owner kept the trial only after confirming the
+terms.</em></p>
+<h2 id="checklist-2">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The offer statement has all five
+fields.</label></li>
+<li><label><input type="checkbox"></input>Each alternative has a cost, a gap
+and a “not claimed” line.</label></li>
+<li><label><input type="checkbox"></input>Every proof item is traceable and
+dated where relevant.</label></li>
+<li><label><input type="checkbox"></input>No superlative appears without
+evidence.</label></li>
+</ul>
+<h2 id="common-mistakes-2">Common mistakes</h2>
+<ul>
+<li><strong>Price in the statement that changes often.</strong></li>
+<li><strong>Comparing with competitors you have not read.</strong></li>
+<li><strong>Leaving out the “not claimed” line.</strong></li>
+</ul>
+<h1 id="chapter-4-the-content-engine">Chapter 4: The Content Engine</h1>
+<p>A content engine is a small, repeatable production system: a fixed
+set of formats, a source of facts, a drafting step, a review step and a
+publishing schedule. AI can make drafting fast. It cannot decide what is
+worth saying, and it cannot check facts on its own. The engine is
+designed so that people do the deciding and checking, and the tool does
+the drafting inside a known structure.</p>
+<h2 id="three-to-five-content-pillars">Three to five content
+pillars</h2>
+<p>Choose three to five themes that answer the audience’s questions from
+Chapter 2. Each pillar gets:</p>
+<ul>
+<li>a name in the audience’s language;</li>
+<li>the questions it answers;</li>
+<li>the source material it draws on (product facts, customer questions,
+process notes);</li>
+<li>the formats it uses (for example, a short guide, a checklist, a
+short video script, a newsletter item).</li>
+</ul>
+<p>Do not add a pillar until the existing ones have been published for a
+measured period.</p>
+<h2 id="the-production-cycle">The production cycle</h2>
+<ol type="1">
+<li><strong>Brief.</strong> One page per piece: pillar, question
+answered, facts to use, next step, approver.</li>
+<li><strong>Draft.</strong> AI drafts inside the format template, using
+only the brief’s facts.</li>
+<li><strong>Claims check.</strong> Every factual sentence is marked and
+traced to a source (see Chapter 6).</li>
+<li><strong>Edit.</strong> The owner edits for voice, accuracy and
+length.</li>
+<li><strong>Approve.</strong> The named approver signs off.</li>
+<li><strong>Publish and log.</strong> The piece is published and its
+URL, date and pillar are logged.</li>
+</ol>
+<p>The log is what makes measurement possible in Chapter 8.</p>
+<h2 id="prompt-draft-inside-a-format-template">Prompt: Draft inside a
+format template</h2>
+<h4 id="prompt-untested-in-this-environment-2">Prompt (untested in this
+environment)</h4>
+<pre><code>Format: [name of format, e.g. checklist of six items]. Pillar: [name]. Question answered: [question]. Facts you may use (only these): [paste]. Write the draft in the format. Mark every sentence that states a fact with [FACT n] and number the facts. If a fact you need is missing, write [NEEDED: description] instead of inventing it.</code></pre>
+<p>The [FACT n] marks give the checker a direct route to each
+source.</p>
+<h2 id="repurposing-without-copying">Repurposing without copying</h2>
+<p>One well-made piece can become several formats. Repurpose by changing
+the format and the depth for each channel, not by reposting the same
+words. A checklist can become an email, a short video script and a
+social post, each answering a different part of the same question.</p>
+<h2 id="hypothetical-example-2">Hypothetical example</h2>
+<p><em>A hypothetical online spice merchant (“Saffron Lane”, a fictional
+name) chose three pillars: storing spices, cooking with whole spices,
+and ordering in bulk. Each piece had a brief and a [FACT] list. The
+owner removed two drafts because their facts could not be traced to
+product data. The remaining pieces were logged with dates so that
+enquiries could be compared by pillar in the review.</em></p>
+<h2 id="checklist-3">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each pillar answers a question from
+the audience card.</label></li>
+<li><label><input type="checkbox"></input>Every piece has a brief with facts
+listed.</label></li>
+<li><label><input type="checkbox"></input>Factual sentences are marked and
+checked.</label></li>
+<li><label><input type="checkbox"></input>The publishing log records pillar,
+date and URL.</label></li>
+</ul>
+<h2 id="common-mistakes-3">Common mistakes</h2>
+<ul>
+<li><strong>Publishing before the claims check.</strong></li>
+<li><strong>Adding pillars to fill a calendar.</strong></li>
+<li><strong>Reposting identical text across channels.</strong></li>
+</ul>
+<h1 id="chapter-5-channels-and-cadence">Chapter 5: Channels and
+Cadence</h1>
+<p>A channel is a place where your audience sees your content. The right
+channel is the one where your audience already looks, and where you can
+keep a schedule. This chapter explains how to choose a primary channel
+and a supporting one, how to set a cadence you can sustain, and how to
+decide when to add another channel.</p>
+<h2 id="channel-selection-rules">Channel selection rules</h2>
+<p>Score each candidate channel from 1 to 3 on four rules:</p>
+<ol type="1">
+<li><strong>Audience presence:</strong> do your audience members use it
+for the decision you serve?</li>
+<li><strong>Sustainability:</strong> can you publish on the cadence you
+commit to for 90 days?</li>
+<li><strong>Measurability:</strong> can you see the reach, clicks and
+enquiries it produces in your own records?</li>
+<li><strong>Ownership:</strong> can you keep a list of people you can
+contact outside the platform? (A mailing list is the clearest
+example.)</li>
+</ol>
+<p>Choose the channel with the highest total. Break ties with ownership:
+a channel where you own the contact list is safer to rely on.</p>
+<h2 id="cadence">Cadence</h2>
+<p>Set a cadence you can keep when you are busy. A realistic cadence is
+one core piece a week plus short supporting posts, or two core pieces a
+month with a newsletter. Write the cadence as a number and a day: “one
+checklist every Tuesday; one email every second Thursday”.</p>
+<p>A missed cadence is information. Record it in the log and find the
+cause: too many steps, too little time, or unclear approval.</p>
+<h2 id="email-as-the-owned-channel">Email as the owned channel</h2>
+<p>For most small businesses, a mailing list is the most reliable owned
+channel. Practical basics:</p>
+<ul>
+<li>Collect addresses only with clear consent and a stated purpose.</li>
+<li>Send to people who asked to hear from you, and make unsubscribing
+easy.</li>
+<li>Keep an address list separate from your other business files, with
+access limited to those who need it.</li>
+<li>Check the data-protection rules that apply to your audience’s
+country before collecting data.</li>
+</ul>
+<p>Email performance depends on the list you have. A small, engaged list
+is worth more than a large list of people who never open the messages.
+Measure opens and clicks as your email tool reports them, and compare
+over the same period.</p>
+<h2 id="search-visibility">Search visibility</h2>
+<p>Search visibility grows slowly and rewards pages that answer specific
+questions well. Basics:</p>
+<ul>
+<li>Use the questions from your audience card as page headings.</li>
+<li>Write the answer near the top of the page, then the detail.</li>
+<li>Keep page titles and descriptions accurate to the content.</li>
+<li>Check the search engine’s own guidance for current requirements; do
+not rely on any tool’s claim about ranking factors.</li>
+</ul>
+<h2 id="paid-channels">Paid channels</h2>
+<p>Paid promotion can test an offer quickly, but it is covered in
+Chapter 7 with spend caps, test design and stop rules. Do not start paid
+promotion before the offer statement and the measurement plan are
+complete.</p>
+<h2 id="hypothetical-example-3">Hypothetical example</h2>
+<p><em>A hypothetical tailor (“Anil Verma”, a fictional name) scored
+channels and chose a mailing list as the primary channel and his
+Instagram posts as secondary. He committed to one email every second
+Thursday, and to two posts a week showing finished garments with the
+fabric source noted. In the first cycle he missed three emails; the log
+showed that he had been waiting for photos. He changed the process to
+take photos at fitting, not later.</em></p>
+<h2 id="checklist-4">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each channel is scored against the
+four rules.</label></li>
+<li><label><input type="checkbox"></input>One primary and one secondary
+channel are chosen for the cycle.</label></li>
+<li><label><input type="checkbox"></input>The cadence is written as a number
+and a day.</label></li>
+<li><label><input type="checkbox"></input>Mailing list consent and data rules
+are checked.</label></li>
+</ul>
+<h2 id="common-mistakes-4">Common mistakes</h2>
+<ul>
+<li><strong>Choosing a channel because competitors are on
+it.</strong></li>
+<li><strong>Setting a cadence you cannot keep.</strong></li>
+<li><strong>Ignoring the email list because it feels
+old-fashioned.</strong></li>
+</ul>
+<h1 id="chapter-6-claims-and-governance">Chapter 6: Claims and
+Governance</h1>
+<p>Governance is the part of marketing most small businesses skip, and
+the part that causes the most damage when it fails. A wrong claim in an
+advertisement, a testimonial used without permission, or a statistic
+that cannot be traced can lead to complaints, platform rejections or
+legal action. This chapter sets up the claims register, the approval
+step, and the brand standards that keep AI-assisted output consistent
+and accountable.</p>
+<p>This is general guidance. Advertising standards, consumer-protection
+law and data-protection rules differ by country and sector. Take
+professional advice for regulated products or claims about health,
+finance, safety or environmental impact.</p>
+<h2 id="the-claims-register">The claims register</h2>
+<p>Keep one register for all marketing claims. Each row has:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>What to record</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Claim (exact wording)</td>
+<td>The sentence as published</td>
+</tr>
+<tr class="even">
+<td>Type</td>
+<td>Product fact, price, comparison, result, testimonial, third-party
+statistic</td>
+</tr>
+<tr class="odd">
+<td>Source</td>
+<td>Document, record or page, with the date you read it</td>
+</tr>
+<tr class="even">
+<td>Permission</td>
+<td>For testimonials and names: written permission and its date</td>
+</tr>
+<tr class="odd">
+<td>Approver</td>
+<td>The person who signed off</td>
+</tr>
+<tr class="even">
+<td>Status</td>
+<td>Approved, changed, withdrawn</td>
+</tr>
+<tr class="odd">
+<td>Where used</td>
+<td>Channels and URLs</td>
+</tr>
+</tbody>
+</table>
+<p>When a claim is withdrawn, mark it and check every place it was
+used.</p>
+<h2 id="claims-that-need-extra-care">Claims that need extra care</h2>
+<ul>
+<li>Comparisons with named competitors (only use what you have verified
+on their public pages, with the date).</li>
+<li>Superlatives (“best”, “cheapest”, “only”).</li>
+<li>Results (“increases sales by”, “saves hours”), unless measured in
+your own records with the method stated.</li>
+<li>Health, safety, financial or environmental claims.</li>
+<li>Anything that implies an endorsement from a person or organisation
+you do not represent.</li>
+</ul>
+<h2 id="the-approval-step">The approval step</h2>
+<p>Name one approver for marketing claims. The approver checks every row
+of the register against the source before publication. AI output is
+never an approval source: a tool can state a claim fluently and still be
+wrong.</p>
+<h2 id="brand-standards">Brand standards</h2>
+<p>Write one page of standards:</p>
+<ul>
+<li>three words that describe the brand voice, and three that it never
+uses;</li>
+<li>the names of products and services used exactly as written in the
+price list;</li>
+<li>image rules: only images you own or have a licence for, with the
+licence kept;</li>
+<li>disclosure rules: how you show paid promotion and affiliate links,
+where your market requires it.</li>
+</ul>
+<h2 id="prompt-audit-a-draft-against-the-claims-register">Prompt: Audit
+a draft against the claims register</h2>
+<h4 id="prompt-untested-in-this-environment-3">Prompt (untested in this
+environment)</h4>
+<pre><code>Here is my claims register (below) and a draft post. 1) List every factual sentence in the draft. 2) For each, state whether it appears in the register (YES, NO). 3) For each NO, write &quot;UNREGISTERED CLAIM&quot; and quote it. Do not rewrite the draft. Register: [paste] Draft: [paste]</code></pre>
+<h2 id="hypothetical-example-4">Hypothetical example</h2>
+<p><em>A hypothetical skincare seller (“Lumen Botanicals”, a fictional
+name) drafted a post stating that a product “reduces dryness in one
+week”. The register check found no source for that sentence. The owner
+removed the claim, kept the product’s listed ingredients and directions,
+and added a register row for each remaining fact. The same check later
+caught an outdated price in another draft.</em></p>
+<h2 id="checklist-5">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The claims register exists and is
+used for every published claim.</label></li>
+<li><label><input type="checkbox"></input>One named approver signs off every
+claim.</label></li>
+<li><label><input type="checkbox"></input>Testimonials have written permission
+on file.</label></li>
+<li><label><input type="checkbox"></input>Brand standards and image licences
+are written down.</label></li>
+</ul>
+<h2 id="common-mistakes-5">Common mistakes</h2>
+<ul>
+<li><strong>Treating a tool’s claim as a source.</strong></li>
+<li><strong>Using customer photos or names without
+permission.</strong></li>
+<li><strong>No record of withdrawn claims</strong>, so they reappear
+later.</li>
+</ul>
+<h1 id="chapter-7-measurement">Chapter 7: Measurement</h1>
+<p>Measurement tells you whether the system works. Without it, a busy
+month and a good month look the same, and every decision is an opinion.
+This chapter sets up a small measurement plan: a few measures tied to
+the offer, defined before the cycle begins, recorded in the same way
+each week, and reviewed against a decision rule.</p>
+<h2 id="measures-in-three-layers">Measures in three layers</h2>
+<ul>
+<li><strong>Activity:</strong> what you did (pieces published, emails
+sent, posts made). Useful for keeping the cadence; it does not prove
+results.</li>
+<li><strong>Response:</strong> what people did in reply (visits, clicks,
+replies, enquiries, sign-ups). Recorded by the tool that counts
+them.</li>
+<li><strong>Outcome:</strong> what matters to the business (quotes,
+orders, repeat customers, revenue), recorded in your sales records.</li>
+</ul>
+<p>Pick two or three measures from the response and outcome layers for
+each cycle. Do not track ten measures; you will not review them.</p>
+<h2 id="define-each-measure-in-writing">Define each measure in
+writing</h2>
+<p>For every measure, write:</p>
+<ul>
+<li>its name;</li>
+<li>its exact formula (for example, “enquiries = new contact forms
+received in the period, excluding spam”);</li>
+<li>its source (which tool or record);</li>
+<li>its period and the day it is recorded.</li>
+</ul>
+<p>Changing a definition in the middle of a cycle breaks the comparison.
+If you must change one, note the change and its date.</p>
+<h2 id="attribution-in-plain-terms">Attribution in plain terms</h2>
+<p>Attribution means connecting an outcome to the action that caused it.
+Small businesses rarely have perfect attribution. Use simple, honest
+methods:</p>
+<ul>
+<li>a different link or code for each channel where the platform
+allows;</li>
+<li>a question on the enquiry form asking “where did you hear about
+us?”, recorded as the answer given;</li>
+<li>a before-and-after comparison that names the other changes made in
+the same period.</li>
+</ul>
+<p>Report attribution as “reported by the customer” or “tracked by the
+link”, not as proven cause.</p>
+<h2 id="the-review">The review</h2>
+<p>Hold a weekly ten-minute review of the measures and a monthly review
+of the decision rule. At the monthly review, choose one outcome for the
+cycle:</p>
+<ul>
+<li><strong>Keep</strong> when the outcome measure is at or above the
+agreed threshold for the period.</li>
+<li><strong>Change</strong> when response is healthy but outcome is
+weak; change the offer or the next step first, not the channel.</li>
+<li><strong>Stop</strong> when both response and outcome stay weak after
+two changes.</li>
+</ul>
+<h2 id="prompt-summarise-the-weekly-measures">Prompt: Summarise the
+weekly measures</h2>
+<h4 id="prompt-untested-in-this-environment-4">Prompt (untested in this
+environment)</h4>
+<pre><code>Here are my measures for eight weeks (table below), with each measure&#39;s definition. For each measure: the value for each week, the average over the eight weeks (show the arithmetic), and the direction of change between the first four and last four weeks. Do not state causes. Table: [paste]</code></pre>
+<p>Recalculate the averages yourself, using the worksheet in this
+package.</p>
+<h2 id="hypothetical-example-5">Hypothetical example</h2>
+<p><em>A hypothetical florist (“Petal &amp; Post”, a fictional name)
+defined “enquiries” as contact-form messages excluding repeats and spam.
+Over eight weeks, form enquiries rose slightly while quotes stayed flat.
+The owner changed the quote response from a template to a same-day phone
+call for the next four weeks, leaving the channel unchanged. Quotes rose
+in the next period. The example is hypothetical and shows the decision
+order (change the process before the channel), not a result.</em></p>
+<h2 id="checklist-6">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Two or three measures are chosen,
+one from response and one from outcome.</label></li>
+<li><label><input type="checkbox"></input>Each measure has a written
+definition and source.</label></li>
+<li><label><input type="checkbox"></input>Attribution is described
+honestly.</label></li>
+<li><label><input type="checkbox"></input>A keep, change or stop rule is
+agreed before the cycle starts.</label></li>
+</ul>
+<h2 id="common-mistakes-6">Common mistakes</h2>
+<ul>
+<li><strong>Measuring only activity.</strong></li>
+<li><strong>Changing definitions mid-cycle.</strong></li>
+<li><strong>Crediting one channel for the whole result.</strong></li>
+</ul>
+<h1 id="chapter-8-spend-capped-tests">Chapter 8: Spend-Capped Tests</h1>
+<p>A test is a deliberate comparison: one change, one measure, one
+period, one stop rule. Paid promotion can make a test faster, but it can
+also spend money on noise. This chapter sets out how to design a small
+paid test with a spend cap, how to avoid reading noise as signal, and
+how to stop when the rule says stop.</p>
+<p>Platform advertising tools, their policies and their reporting
+definitions change often. This chapter describes the design method only.
+Check the current documentation of any platform before setting up a
+campaign, and do not run paid promotion until the offer, claims register
+and measurement plan are complete.</p>
+<h2 id="the-test-card">The test card</h2>
+<p>Write one card per test:</p>
+<ul>
+<li><strong>Hypothesis:</strong> “If [change], then [measure] will be
+higher than [baseline] over [period].”</li>
+<li><strong>Change:</strong> the single thing that differs between
+versions.</li>
+<li><strong>Audience and budget:</strong> the audience definition and
+the spend cap for the whole test.</li>
+<li><strong>Measure and threshold:</strong> the measure, its definition,
+and the threshold that counts as a useful result.</li>
+<li><strong>Minimum volume:</strong> the number of responses needed
+before reading the result.</li>
+<li><strong>Stop rule:</strong> the condition that ends the test early,
+such as a compliance problem or spend beyond the cap.</li>
+</ul>
+<h2 id="why-a-minimum-volume-matters">Why a minimum volume matters</h2>
+<p>A test with ten clicks cannot tell you much. Before you start, decide
+how many responses you need to read the result. If your budget will not
+reach that volume, the test is not yet worth running; choose a cheaper
+test, such as an email to your list.</p>
+<h2 id="the-spend-cap">The spend cap</h2>
+<p>Set the total cap before the test. Divide it into fixed daily or
+weekly limits if the platform allows. Never raise a cap during a test to
+chase a result. A new test with a new cap is the honest option.</p>
+<h2 id="reading-the-result">Reading the result</h2>
+<ul>
+<li>Compare the two versions over the same period and the same
+audience.</li>
+<li>Use the measure exactly as defined.</li>
+<li>Ask whether the difference is larger than the normal week-to-week
+variation in your records.</li>
+<li>Record the result whether it is positive, negative or unclear.</li>
+</ul>
+<p>An unclear result is a result. It means the change did not matter
+enough to detect at that volume.</p>
+<h2 id="prompt-design-a-test-card">Prompt: Design a test card</h2>
+<h4 id="prompt-untested-in-this-environment-5">Prompt (untested in this
+environment)</h4>
+<pre><code>Design a test card for this idea: [describe]. Audience: [describe]. Total spend cap: [amount in your currency]. Baseline measure value: [number, from my records]. Output: hypothesis, single change, measure with definition, threshold, minimum volume (explain how you arrived at it), stop rule. Do not predict the result.</code></pre>
+<p>Check the minimum volume yourself; the tool does not know your
+conversion rate.</p>
+<h2 id="hypothetical-example-6">Hypothetical example</h2>
+<p><em>A hypothetical dog-grooming studio (“Paws &amp; Brush”, a
+fictional name) tested two headlines for a booking page with a fixed cap
+set in advance. The test ran for the planned period. Neither version
+reached the minimum number of bookings, so the owner recorded the result
+as unclear and kept the original headline, rather than declaring a
+winner from a small difference.</em></p>
+<h2 id="checklist-7">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each test has a complete test card
+before it starts.</label></li>
+<li><label><input type="checkbox"></input>The spend cap is set in advance and
+not raised during the test.</label></li>
+<li><label><input type="checkbox"></input>The minimum volume is written and
+realistic for the budget.</label></li>
+<li><label><input type="checkbox"></input>Results are recorded whether
+positive, negative or unclear.</label></li>
+</ul>
+<h2 id="common-mistakes-7">Common mistakes</h2>
+<ul>
+<li><strong>Testing several changes at once.</strong></li>
+<li><strong>Stopping early because one version looks
+ahead.</strong></li>
+<li><strong>Raising the budget mid-test to reach a result.</strong></li>
+</ul>
+<h1 id="chapter-9-brand-voice-and-review">Chapter 9: Brand Voice and
+Review</h1>
+<p>Brand voice is the way a business sounds across every piece of
+content. When AI drafts are published with little editing, voice drifts
+toward generic phrasing that many businesses share. This chapter gives a
+practical method to keep a recognisable voice: a voice card, an editing
+pass, and a review of drift over time.</p>
+<h2 id="the-voice-card">The voice card</h2>
+<p>Write the voice card in one page:</p>
+<ul>
+<li><strong>Three traits</strong> with a sentence each, such as
+“plain-spoken: short sentences; no jargon unless the audience uses
+it”.</li>
+<li><strong>Three things we never do</strong>, such as “no exclamation
+marks in offers”, “no comparisons with named competitors”, “no promises
+about outcomes”.</li>
+<li><strong>Five sample sentences</strong> from your best existing work,
+marked as examples.</li>
+<li><strong>Words we use</strong> and <strong>words we avoid</strong>,
+with the reason.</li>
+</ul>
+<p>Give the voice card to the drafting tool with every brief. It is the
+most useful single input for consistency.</p>
+<h2 id="the-editing-pass">The editing pass</h2>
+<p>Every AI draft gets a human editing pass with four questions:</p>
+<ol type="1">
+<li>Does it sound like the voice card, read aloud?</li>
+<li>Is every claim in the register (Chapter 6)?</li>
+<li>Does it ask for one clear next step?</li>
+<li>Is any sentence a generic filler phrase that could appear in any
+business’s content? If so, replace it with a specific detail from your
+records or remove it.</li>
+</ol>
+<h2 id="drift-review">Drift review</h2>
+<p>Once a month, read the last five published pieces side by side with
+the voice card. Note any phrase that appears in more than one piece and
+is not in the card. Remove it from the drafting prompt and from future
+briefs.</p>
+<h2 id="prompt-draft-in-the-voice-card">Prompt: Draft in the voice
+card</h2>
+<h4 id="prompt-untested-in-this-environment-6">Prompt (untested in this
+environment)</h4>
+<pre><code>Voice card (follow it): [paste]. Brief: [paste pillar, question, facts list]. Write the draft in under [word limit] words. Use only the facts listed. Avoid any word in the &quot;words we avoid&quot; list. After the draft, list any sentence you think may not match the voice card, and why.</code></pre>
+<p>The last instruction gives the editor a starting point, but the
+editor still decides.</p>
+<h2 id="hypothetical-example-7">Hypothetical example</h2>
+<p><em>A hypothetical dental-supplies distributor (“Clearline Supply”, a
+fictional name) found in a monthly drift review that four of five posts
+used the phrase “elevate your practice”. The phrase was not in the voice
+card. The owner added it to the words-we-avoid list, changed the
+drafting prompt, and replaced the phrase with the specific product
+detail each post was about.</em></p>
+<h2 id="checklist-8">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>A one-page voice card exists and is
+attached to every brief.</label></li>
+<li><label><input type="checkbox"></input>Every draft gets the four-question
+editing pass.</label></li>
+<li><label><input type="checkbox"></input>A monthly drift review is in the
+calendar.</label></li>
+<li><label><input type="checkbox"></input>The words-we-avoid list is updated
+after each review.</label></li>
+</ul>
+<h2 id="common-mistakes-8">Common mistakes</h2>
+<ul>
+<li><strong>Publishing first drafts for speed.</strong></li>
+<li><strong>Writing a voice card no one uses.</strong></li>
+<li><strong>Confusing voice with tone changes for each channel</strong>,
+which should be small adjustments.</li>
+</ul>
+<h1 id="chapter-10-the-90-day-playbook">Chapter 10: The 90-Day
+Playbook</h1>
+<p>This final chapter puts the system together into a 90-day cycle. Each
+phase has a purpose, a set of outputs and an exit check. Do not skip an
+exit check to move faster; the checks are what make the next phase
+informed.</p>
+<h2 id="phase-1-days-114-foundation">Phase 1: Days 1–14, Foundation</h2>
+<p><strong>Purpose:</strong> define what you are marketing and to
+whom.</p>
+<ul>
+<li>Complete the audience card (Chapter 2).</li>
+<li>Write the offer statement and the alternatives table (Chapter
+3).</li>
+<li>Set up the claims register and approver (Chapter 6).</li>
+<li>Choose the primary and secondary channels and the cadence (Chapter
+5).</li>
+<li>Write the measurement plan with two or three measures and
+definitions (Chapter 7).</li>
+</ul>
+<p><strong>Exit check:</strong> every field of the audience card and
+offer statement is filled, and the measurement definitions are
+written.</p>
+<h2 id="phase-2-days-1545-production-and-publishing">Phase 2: Days
+15–45, Production and Publishing</h2>
+<p><strong>Purpose:</strong> run the content engine on the chosen
+cadence.</p>
+<ul>
+<li>Produce three content pillars’ first pieces through the production
+cycle (Chapter 4).</li>
+<li>Publish on the cadence and log each piece.</li>
+<li>Hold the weekly measurement review.</li>
+<li>Run the first drift review at day 30 (Chapter 9).</li>
+</ul>
+<p><strong>Exit check:</strong> at least 80% of the planned cadence was
+published, every published claim is in the register, and the log is
+complete.</p>
+<h2 id="phase-3-days-4675-test-and-learn">Phase 3: Days 46–75, Test and
+Learn</h2>
+<p><strong>Purpose:</strong> test one change at a time.</p>
+<ul>
+<li>Choose one test from the most important weak point in the
+measurement review.</li>
+<li>Write a test card (Chapter 8) and set a spend cap, if paid promotion
+is part of the plan and the platform rules allow it.</li>
+<li>Run the test for the planned period, without stopping early.</li>
+</ul>
+<p><strong>Exit check:</strong> the result is recorded as positive,
+negative or unclear, with its volume.</p>
+<h2 id="phase-4-days-7690-decide">Phase 4: Days 76–90, Decide</h2>
+<p><strong>Purpose:</strong> choose the next cycle’s action.</p>
+<ul>
+<li>Apply the keep, change or stop rule to the primary channel.</li>
+<li>Write the decision and its reason in the log.</li>
+<li>Update the audience card, offer statement or voice card with what
+you learned.</li>
+</ul>
+<p><strong>Exit check:</strong> a written decision for the primary
+channel, and a plan for the next cycle’s single test.</p>
+<h2 id="the-90-day-summary-sheet">The 90-day summary sheet</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Phase</th>
+<th>Output</th>
+<th>Exit check</th>
+<th>Done (date)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 Foundation</td>
+<td>Audience card, offer, register, cadence, measures</td>
+<td>Fields complete</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2 Production</td>
+<td>Published pieces, log, weekly reviews</td>
+<td>80% of cadence; register complete</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>3 Test</td>
+<td>One test card, result</td>
+<td>Result recorded with volume</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>4 Decide</td>
+<td>Keep/change/stop; updated cards</td>
+<td>Written decision</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="prompt-monthly-cycle-summary">Prompt: Monthly cycle summary</h2>
+<h4 id="prompt-untested-in-this-environment-7">Prompt (untested in this
+environment)</h4>
+<pre><code>Using the log below (dates, pieces, channel, measures), produce a one-page cycle summary: pieces published against the planned cadence (show the count and the plan), the two measures for each month with arithmetic, the test result with its volume, and three items the owner must decide. Do not recommend a decision. Log: [paste]</code></pre>
+<h2 id="hypothetical-example-8">Hypothetical example</h2>
+<p><em>A hypothetical independent tutor (“Maya Chen”, a fictional name)
+ran this cycle. Phase 2 reached 84% of the planned cadence, and her exit
+check passed. Her one test compared two booking-page headlines; the
+result was unclear at the planned volume. Her decision was to keep the
+primary channel and run a test on the enquiry reply instead, with a
+clear minimum volume set in advance.</em></p>
+<h2 id="checklist-9">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each phase has its exit check
+written before the phase starts.</label></li>
+<li><label><input type="checkbox"></input>The 90-day summary sheet is updated
+at the end of each phase.</label></li>
+<li><label><input type="checkbox"></input>Every decision is written with its
+reason.</label></li>
+<li><label><input type="checkbox"></input>The next cycle’s single test is
+planned before this cycle ends.</label></li>
+</ul>
+<h2 id="closing-note">Closing note</h2>
+<p>A marketing system is a set of habits with records: a clear audience,
+an honest offer, a steady cadence, checked claims, measured results and
+written decisions. AI makes the habits faster to run; it does not
+replace them.</p>
+<h1 id="references">References</h1>
+<p>Accessed 28 November 2026. This playbook contains no market
+statistics. Competitor listings are recorded in
+research/COMPETITOR_SCAN.md as search-snippet observations only.
+Platform rules and search-engine guidance change; check the current
+official documentation before relying on any specific requirement.</p>
+<h1 id="glossary">Glossary</h1>
+<p><strong>Audience card.</strong> A one-page description of the primary
+audience: situation, goal, workaround, questions, objections and sources
+of information.</p>
+<p><strong>Claims register.</strong> A list of every factual claim used
+in marketing, with its source, date and approver.</p>
+<p><strong>Content pillar.</strong> A recurring theme that answers a
+defined audience question.</p>
+<p><strong>Cadence.</strong> The fixed schedule on which content is
+published, written as a number and a day.</p>
+<p><strong>Offer statement.</strong> A five-field description of what is
+sold, to whom, with what outcome, at what price basis, and with what
+next step.</p>
+<p><strong>Owned channel.</strong> A channel where you hold contact
+details you can use without a platform’s permission, such as an email
+list.</p>
+<p><strong>Spend cap.</strong> The maximum amount you will spend on a
+paid test before reviewing the result.</p>
+</body>
+</html>

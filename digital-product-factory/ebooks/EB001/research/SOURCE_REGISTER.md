@@ -31,3 +31,22 @@ Status key: VERIFIED-SECONDARY = figure matched in 2+ independent secondary writ
 3. Open the CII–ISB report or Business Standard article fully; confirm 65.8% and 21%.
 4. Open the FRBSF brief; confirm wording of the "nearly 40%" statement.
 5. Verify every AI tool's features and pricing from vendor pages on the access date (chapter 3 — Choosing AI Tools). Not yet done.
+
+## Checkpoint 2 — 2026-11-28 primary-source pass
+| Source | Method | Result | Use in EB001 |
+|---|---|---|---|
+| FRBSF CDRB 2026-01 "AI Adoption Among Small Businesses: Qualitative Insights from the Small Business Credit Survey" (15 Jul 2026), https://www.frbsf.org/research-and-insights/publications/community-development-research-briefs/2026/07/ai-adoption-in-small-businesses-2024-sbcs/ | PRIMARY-OPENED (HTML) | "Nearly 40%" of respondents to 2024 SBCS say using or planning to use AI. Described as qualitative, baseline. No sample size on page; no weighting statement; not a population estimate. | USE with exact wording: "nearly 40% of respondents". |
+| Bookipi "The 2026 AI Adoption Report", https://bookipi.com/ai-adoption/ | PRIMARY-OPENED (HTML) | 2,121 small business owners, 17 industries, online survey "collected in October 2025". Regions not stated. Function use: marketing 36.2%, customer service 36.1%, finance 16.4%, inventory 10.9%, HR 6.4%. Barrier question asked only of a subset (280): too expensive/unclear ROI 22.9%, integration 18.2%, data/privacy 12.1% (asked of web/tech/media and retail only). Spend: 48% plan to increase AI budget (chart 47.7%); 2% plan to cut; 11.8% plan 30–50% increase. Self-reported; 27% of sample building/construction/trade. | USE with exact wording. Archived figures 23.1/18.4/12.3 are WRONG and are replaced by 22.9/18.2/12.1. Secondary "68.9%" claim EXCLUDED. Note: survey dated Oct 2025 (not 2026 as secondary coverage said). |
+| OECD "Empowering SMEs in the age of AI" | ATTEMPTED — HTTP 403 | Not readable. | EXCLUDED from manuscript. Secondary-only figures (61%, 76%, 16.5%) NOT used. |
+| CII–ISB 65.8% / 21% (Business Standard) | ATTEMPTED — HTTP 403 | Not readable. | EXCLUDED from EB001 (India content reserved for EB010). |
+| JPMorgan Chase Institute, LinkedIn–Zoho | not opened | — | EXCLUDED. |
+
+## Pricing sources (search-snippet level; official page not opened — re-check before any publication)
+- ChatGPT Business (OpenAI Help Center article 8792828 and pricing page): Standard seat $25/user/month or $20 billed annually; Premium $125 / $100 annually; 2-seat minimum per workspace. Regional pricing varies.
+- Claude Team (claude.com pricing / Team plan page): Standard $25 monthly or $20 annually per seat; Premium $125 / $100 annually; Claude Code included.
+Both are to be treated as dated 28 Nov 2026 snapshots.
+
+## Corrections to the archived research
+- Archived "23.1% ROI / 18.4% integration / 12.3% privacy" → corrected to 22.9 / 18.2 / 12.1 (asked of a subset).
+- Archived "48% intend to increase; 68.9% target 30–50%" → corrected: 11.8% plan 30–50% increase (2,121 base).
+- Archived OECD and CII–ISB figures → unverified (primary inaccessible); excluded.

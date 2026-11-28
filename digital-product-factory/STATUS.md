@@ -7,3 +7,13 @@
 - India and global pricing independent; final prices pending. No fabricated data or unsupported factual recommendations.
 - No sales, ads, payment setup or new spend. Commercial permissions and budget approval required before launch.
 - Repository Investing/main/digital-product-factory; update status after each task.
+
+## 2026-11-28 — EB001 research checkpoint (session ccr-0b0b0dcc-uue4vt)
+- Done: primary-source verification attempt for archived statistics. Results in ebooks/EB001/research/SOURCE_REGISTER.md (15 rows, each with status).
+- Verified only at secondary-source level: OECD 61%/76%/16.5%; CII–ISB 65.8% (n=2,919) and 21% ERP/custom software; Bookipi category shares (n=2,121); FRBSF "nearly 40%".
+- Conflict open: Bookipi spend-increase split (48% vs 68.9% reading) — original report not retrieved.
+- Not verified / do not cite: JPMorgan Chase Institute, LinkedIn–Zoho, OECD LinkedIn post (52% vs 17.5%).
+- Created: ebooks/EB001/{research,manuscript,design,templates,qa,final}/ and manuscript/OUTLINE.md (15 chapters, provisional refinements).
+- NOT done for EB001: competitor scan (Kindle, Gumroad, Play Books, Etsy; INR and USD separately), AI tool feature/pricing verification, chapter manuscript, tested prompts, PDF/EPUB/DOCX/Markdown, covers, bonus PDFs, QA reports, ZIP. No output is marked passed.
+- EB002–EB010: research tracks not started in this checkpoint.
+- Next action: open the primary sources in SOURCE_REGISTER.md open tasks 1–4, then the EB001 competitor scan.

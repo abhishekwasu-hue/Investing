@@ -1,0 +1,48 @@
+# Chapter 2: Lead Routing
+
+Routing decides who sees a lead first. Poor routing causes the common failures: a lead waits a day for an answer, two people reply to the same person, or an enquiry about a service you do not offer sits in a queue. A routing rule is a short, written decision that anyone on the team can apply the same way.
+
+## Write the routing rules
+
+A routing rule has three parts: a condition, a destination and a time limit. For example:
+
+- **If** the enquiry asks for a quote for the product line A, **then** route to the lead owner for A, **within** one working hour.
+- **If** the enquiry is about an existing customer's order, **then** route to service, **within** four working hours.
+- **If** the enquiry matches no rule, **then** route to the lead owner for triage, **within** two working hours.
+
+Keep the rules to the number you can remember. Most small teams need between four and eight.
+
+## The triage queue
+
+Every enquiry enters one queue, even if it arrives through many channels. The queue has a single owner who checks it at fixed times, and anything older than the time limit is escalated. A queue with many owners has no owner.
+
+## Classification with AI
+
+AI can suggest a category for each enquiry from your list. The rule is that it suggests and the triage owner decides. Use a prompt like this one, and check the first twenty results before relying on the suggestion.
+
+**Prompt (untested in this environment):**
+
+```
+Classify the enquiry below into one of these categories only: [list your categories]. If it matches none, choose TRIAGE. Give the category, a confidence of High, Medium or Low, and the words in the enquiry that support your choice. Enquiry: [paste]
+```
+
+## Fair distribution
+
+When several people can take the same type of lead, use a simple rule: round-robin for equal-value leads, or a fixed owner for an account that already has a relationship. Record which rule applied. Changing the rule without writing it down causes disputes.
+
+## Hypothetical example
+
+*A hypothetical training company ("Skillhouse", a fictional name) had four enquiry channels and one person checking them, irregularly. The owner wrote six routing rules and a two-hour triage limit. The first month, the number of enquiries waiting longer than the limit fell in her own log from most days to a few per week. The rules were reviewed after the first month and one rule was split into two.*
+
+## Checklist
+
+- [ ] Routing rules exist, each with condition, destination and time limit.
+- [ ] One queue and one named triage owner.
+- [ ] AI classification is checked on the first twenty results.
+- [ ] The fair-distribution rule is written.
+
+## Common mistakes
+
+- **Routing by who is free, not by rule.**
+- **Too many rules to remember.**
+- **No escalation when the limit passes.**

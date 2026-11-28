@@ -1,6 +1,0 @@
-Automation Planning Sheet,,,,,,,
-One line per automation. Test cases and approvals before go-live.,,,,,,,
-,,,,,,,
-Automation,Trigger,Steps (plain words),Human approval point,Test cases passed (of 8),Go-live allowed? (YES only when 8 of 8),Owner,Last review
-Enquiry intake (example),New form submission,Check required fields; add row; notify owner,None (no customer message sent),8,YES,Owner,2026-11-28
-Reminder for unpaid invoice (example),Invoice 7 days overdue,Draft reminder from template; log,Owner approves each reminder,6,NO,Bookkeeper,2026-11-28

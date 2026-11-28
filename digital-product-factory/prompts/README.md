@@ -1,0 +1,2 @@
+# Prompt and project persistence policy
+User instruction 2026-11-28: save important prompts and project work in Investing/digital-product-factory as work progresses. At every meaningful milestone save reusable prompts, research, decisions and deliverables, update STATUS.md, commit and verify remote success. Preserve previous versions via Git. Report failures explicitly. This is a workflow rule, not an unattended background synchronization service.

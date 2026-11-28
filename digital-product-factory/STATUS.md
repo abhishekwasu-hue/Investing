@@ -39,3 +39,8 @@
 ## EB005 build checkpoint (28 Nov 2026)
 - EB005: 10 chapters, service tracker worksheet (array-formula defect found and fixed), build outputs and QA report. Not approved for sale.
 - Next: EB006 (finance; accuracy-critical).
+
+## EB006 build checkpoint (28 Nov 2026)
+- EB006: 10 chapters (bookkeeping support, no tax advice), worksheet (reconciliation, aging, cash; hand-checked), build outputs, QA report. Requires accountant review before publication. Not approved for sale.
+- Pending owner-facing request logged from reviewer handoff (prompts/AUTOMATED_REVIEW_AND_CLAUDE_HANDOFF.md): EB001 V2 upgrade and manuscript consistency fixes; to be scheduled after EB010.
+- Next: EB007.

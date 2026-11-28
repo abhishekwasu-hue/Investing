@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>90-Day AI Implementation Planner</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{
+--navy:#1B2A4A; --royal:#2F5DBA; --emerald:#1E8E5A; --purple:#6B3FA0;
+--orange:#E8772E; --gold:#D9A400; --red:#B3261E; --grey:#F2F4F7; --grey-ink:#4A5366; --ink:#1E2433;
+}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+html,body{background:#fff}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.2pt;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:21pt;margin:0 0 10pt;padding:10pt 0 8pt;border-bottom:4px solid var(--royal);page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:12.5pt;margin:16pt 0 5pt;padding-left:7pt;border-left:4px solid var(--royal);page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--royal);font-size:10.8pt;margin:11pt 0 3pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--purple);font-size:9.4pt;margin:9pt 0 3pt;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 6pt}
+a{color:var(--royal);text-decoration:none}
+strong{color:var(--navy)}
+pre{background:#F6F2FB;border:1px solid #D8C9EC;border-left:4px solid var(--purple);padding:7pt 9pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.2pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:4px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;background:var(--grey);padding:0 2px;border-radius:2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:6pt 0 9pt;font-size:8.6pt}
+th{background:var(--navy);color:#fff;text-align:left;padding:4pt 5pt;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600}
+td{border-bottom:1px solid #D9DEE7;padding:3.5pt 5pt;vertical-align:top}
+tr:nth-child(even) td{background:#FAFBFD}
+tr{page-break-inside:avoid}
+ul,ol{margin:0 0 7pt 16pt;padding:0}li{margin-bottom:2.5pt}
+figure{margin:8pt 0 10pt;page-break-inside:avoid;text-align:center}
+img{max-width:100%;height:auto}
+figcaption{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;color:var(--grey-ink);margin-top:3pt}
+.objectives{border-left:5px solid var(--gold);background:#FFF9E6;padding:7pt 10pt;margin:6pt 0 10pt;page-break-inside:avoid}
+.takeaway{border-left:5px solid var(--emerald);background:#EAF7F0;padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.example{border-left:5px solid var(--emerald);background:#F3FBF7;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.prompt{border-left:5px solid var(--purple);background:#F7F3FC;padding:6pt 10pt 4pt;margin:8pt 0;page-break-inside:avoid}
+.tip{border-left:5px solid var(--orange);background:#FFF4EC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.warning{border-left:5px solid var(--red);background:#FDEEEC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.checklist{border:1px solid #C9D2E0;background:var(--grey);padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.assignment{border:2px dashed var(--royal);padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.box-title{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:8.3pt;letter-spacing:.4px;text-transform:uppercase;margin:0 0 3pt}
+.objectives .box-title{color:#8A6500}.takeaway .box-title{color:var(--emerald)}.example .box-title{color:var(--emerald)}
+.prompt .box-title{color:var(--purple)}.tip .box-title{color:#B85214}.warning .box-title{color:var(--red)}
+.checklist .box-title{color:var(--navy)}.assignment .box-title{color:var(--royal)}
+.chapter-tag{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;font-weight:700;letter-spacing:.6px;color:#fff;padding:2pt 7pt;border-radius:3px;display:inline-block;margin-bottom:6pt}
+.part-royal .chapter-tag{background:var(--royal)} .part-emerald .chapter-tag{background:var(--emerald)}
+.part-orange .chapter-tag{background:#C8561A} .part-navy .chapter-tag{background:var(--navy)}
+nav#TOC ul{list-style:none;margin:0;padding:0}
+nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.4pt;border-bottom:1px dotted #D0D6E2;padding-bottom:2pt}
+nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">90-Day AI Implementation Planner</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#day-ai-implementation-planner" id="toc-day-ai-implementation-planner">90-Day AI Implementation
+Planner</a></li>
+</ul>
+</nav>
+<h1 id="day-ai-implementation-planner">90-Day AI Implementation
+Planner</h1>
+<p>Companion to <em>AI for Small Business Owners</em>, Version 2.0. One
+process at a time. Do not move to the next phase until its exit check is
+written and true.</p>
+<h2 id="your-process-and-owners">Your process and owners</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Your entry</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Process I will start with</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Owner (accountable)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>User (operates the tool)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Checker (reviews output before it leaves the business)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Tool chosen (name, plan, price in your currency, date read)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Data class of this process (public, internal, personal,
+sensitive)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="phase-1-days-114-assess-and-choose">Phase 1 — Days 1–14: Assess
+and choose</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Week</th>
+<th>Main task</th>
+<th>Done (date)</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Readiness scorecard completed; baseline timing started</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Baseline completed (two weeks); tool chosen with trial plan</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Exit check (write it):</strong> one task, one baseline, one
+tool, one named checker. Written by: __________ Date: ______</p>
+<h2 id="phase-2-days-1545-pilot">Phase 2 — Days 15–45: Pilot</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Week</th>
+<th>Main task</th>
+<th>Done (date)</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>3</td>
+<td>Pilot on five to ten synthetic examples; prompt tests recorded</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Pilot on real examples; every output reviewed by the checker</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Error count and time per cycle recorded</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Pilot review; corrections fed back into the prompt</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Exit check (write it):</strong> error rate and net time known
+against the baseline. Written by: __________ Date: ______</p>
+<h2 id="phase-3-days-4675-operate-and-measure">Phase 3 — Days 46–75:
+Operate and measure</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Week</th>
+<th>Main task</th>
+<th>Done (date)</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>7</td>
+<td>Operate for all relevant cases; checker continues</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Weekly measure review</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Weekly measure review; data and claims check</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Monthly ROI calculation (ROI calculator)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Exit check (write it):</strong> written continue, revise or
+stop decision for this process. Decision: ______ Date: ______</p>
+<h2 id="phase-4-days-7690-extend-or-stop">Phase 4 — Days 76–90: Extend
+or stop</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Week</th>
+<th>Main task</th>
+<th>Done (date)</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>11</td>
+<td>Decision applied; process updated</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>Next process chosen from the readiness list</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>13</td>
+<td>Governance page updated (tools, data classes, approvers)</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Exit check (write it):</strong> next process chosen with an
+owner; governance page signed. Written by: __________ Date: ______</p>
+<h2 id="quick-status">Quick status</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Phase</th>
+<th>Exit check written (YES/NO)</th>
+<th>Date</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

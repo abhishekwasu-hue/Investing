@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Business Workbook — V2.0</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{
+--navy:#1B2A4A; --royal:#2F5DBA; --emerald:#1E8E5A; --purple:#6B3FA0;
+--orange:#E8772E; --gold:#D9A400; --red:#B3261E; --grey:#F2F4F7; --grey-ink:#4A5366; --ink:#1E2433;
+}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+html,body{background:#fff}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.2pt;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:21pt;margin:0 0 10pt;padding:10pt 0 8pt;border-bottom:4px solid var(--royal);page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:12.5pt;margin:16pt 0 5pt;padding-left:7pt;border-left:4px solid var(--royal);page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--royal);font-size:10.8pt;margin:11pt 0 3pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--purple);font-size:9.4pt;margin:9pt 0 3pt;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 6pt}
+a{color:var(--royal);text-decoration:none}
+strong{color:var(--navy)}
+pre{background:#F6F2FB;border:1px solid #D8C9EC;border-left:4px solid var(--purple);padding:7pt 9pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.2pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:4px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;background:var(--grey);padding:0 2px;border-radius:2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:6pt 0 9pt;font-size:8.6pt}
+th{background:var(--navy);color:#fff;text-align:left;padding:4pt 5pt;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600}
+td{border-bottom:1px solid #D9DEE7;padding:3.5pt 5pt;vertical-align:top}
+tr:nth-child(even) td{background:#FAFBFD}
+tr{page-break-inside:avoid}
+ul,ol{margin:0 0 7pt 16pt;padding:0}li{margin-bottom:2.5pt}
+figure{margin:8pt 0 10pt;page-break-inside:avoid;text-align:center}
+img{max-width:100%;height:auto}
+figcaption{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;color:var(--grey-ink);margin-top:3pt}
+.objectives{border-left:5px solid var(--gold);background:#FFF9E6;padding:7pt 10pt;margin:6pt 0 10pt;page-break-inside:avoid}
+.takeaway{border-left:5px solid var(--emerald);background:#EAF7F0;padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.example{border-left:5px solid var(--emerald);background:#F3FBF7;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.prompt{border-left:5px solid var(--purple);background:#F7F3FC;padding:6pt 10pt 4pt;margin:8pt 0;page-break-inside:avoid}
+.tip{border-left:5px solid var(--orange);background:#FFF4EC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.warning{border-left:5px solid var(--red);background:#FDEEEC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.checklist{border:1px solid #C9D2E0;background:var(--grey);padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.assignment{border:2px dashed var(--royal);padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.box-title{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:8.3pt;letter-spacing:.4px;text-transform:uppercase;margin:0 0 3pt}
+.objectives .box-title{color:#8A6500}.takeaway .box-title{color:var(--emerald)}.example .box-title{color:var(--emerald)}
+.prompt .box-title{color:var(--purple)}.tip .box-title{color:#B85214}.warning .box-title{color:var(--red)}
+.checklist .box-title{color:var(--navy)}.assignment .box-title{color:var(--royal)}
+.chapter-tag{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;font-weight:700;letter-spacing:.6px;color:#fff;padding:2pt 7pt;border-radius:3px;display:inline-block;margin-bottom:6pt}
+.part-royal .chapter-tag{background:var(--royal)} .part-emerald .chapter-tag{background:var(--emerald)}
+.part-orange .chapter-tag{background:#C8561A} .part-navy .chapter-tag{background:var(--navy)}
+nav#TOC ul{list-style:none;margin:0;padding:0}
+nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.4pt;border-bottom:1px dotted #D0D6E2;padding-bottom:2pt}
+nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Business Workbook — V2.0</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#business-workbook-printable-worksheets" id="toc-business-workbook-printable-worksheets">Business Workbook —
+printable worksheets</a></li>
+</ul>
+</nav>
+<h1 id="business-workbook-printable-worksheets">Business Workbook —
+printable worksheets</h1>
+<p>Companion to <em>AI for Small Business Owners</em>, Version 2.0.
+Print at A4 or A5. The editable versions are in the Editable Business
+Toolkit (xlsx). Example values are synthetic.</p>
+<h2 id="worksheet-w1-ai-business-readiness-scorecard">Worksheet W1 — AI
+Business Readiness Scorecard</h2>
+<p>Score each task 1 (low) to 5 (high). A first AI task should score
+high on <strong>Time spent</strong> and <strong>Repeatability</strong>,
+and low on <strong>Error cost</strong> and <strong>Data
+sensitivity</strong>.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>Time spent (1–5)</th>
+<th>Repeatability (1–5)</th>
+<th>Error cost (1–5, 5 = costly)</th>
+<th>Data sensitivity (1–5, 5 = sensitive)</th>
+<th>Good first task? (YES if time ≥4, repeat ≥4, error ≤2, sensitivity
+≤2)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Example: reply to routine enquiries</td>
+<td>4</td>
+<td>5</td>
+<td>2</td>
+<td>1</td>
+<td>YES</td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="worksheet-w2-ai-tool-comparison-matrix">Worksheet W2 — AI Tool
+Comparison Matrix</h2>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Criterion</th>
+<th>Weight</th>
+<th>Tool A</th>
+<th>Tool B</th>
+<th>Tool C</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fit to task (trial result, 1–5)</td>
+<td>0.30</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Accuracy on five synthetic tasks (1–5)</td>
+<td>0.25</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Data terms read and acceptable (1–5)</td>
+<td>0.20</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Language support for my team (1–5)</td>
+<td>0.15</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Monthly cost fits budget (1–5)</td>
+<td>0.10</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td><strong>Weighted total</strong> (multiply each score by its weight,
+then add)</td>
+<td>1.00</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Record for each tool: plan name, price in your currency, date you
+read the price, tax treatment (confirm with your accountant), and the
+date you read its data terms.</p>
+<h2 id="worksheet-w3-business-facts-sheet">Worksheet W3 — Business Facts
+Sheet</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Fact</th>
+<th>Your value</th>
+<th>Source or owner</th>
+<th>Date checked</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Business name</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Opening hours</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Standard delivery time</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Returns or cancellation terms</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Price list version and date</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Service area</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Approved phrases to use</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="worksheet-w4-marketing-content-calendar">Worksheet W4 —
+Marketing Content Calendar</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Week</th>
+<th>Date</th>
+<th>Pillar</th>
+<th>Channel</th>
+<th>Claims checked (YES/NO)</th>
+<th>Published (YES/NO)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Rule: no post is published until every factual claim has a source in
+the claims register.</p>
+<h2 id="worksheet-w5-customer-service-response-templates">Worksheet W5 —
+Customer Service Response Templates</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lane</th>
+<th>Message type</th>
+<th>Approved text (fill in)</th>
+<th>Who sends or approves</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Routine</td>
+<td>Opening hours</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Routine</td>
+<td>Delivery status</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Judgement</td>
+<td>Refund request within policy</td>
+<td></td>
+<td>Owner</td>
+</tr>
+<tr class="even">
+<td>Escalate</td>
+<td>Complaint with legal or safety words</td>
+<td>(no template: person only)</td>
+<td>Owner, same day</td>
+</tr>
+</tbody>
+</table>
+<h2 id="worksheet-w6-sales-follow-up-tracker">Worksheet W6 — Sales
+Follow-up Tracker</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Lead</th>
+<th>Stage</th>
+<th>Last contact (date)</th>
+<th>Next step (date)</th>
+<th>Days since contact</th>
+<th>Next step overdue?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Days since contact = as-of date − last contact. Overdue = next step
+date earlier than the as-of date.</p>
+<h2 id="worksheet-w7-cash-flow-worksheet">Worksheet W7 — Cash Flow
+Worksheet</h2>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Month</th>
+<th>Opening cash</th>
+<th>Cash in</th>
+<th>Cash out</th>
+<th>Closing cash (opening + in − out)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="worksheet-w8-ai-roi-calculator">Worksheet W8 — AI ROI
+Calculator</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Line</th>
+<th>Item</th>
+<th>Your figure</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>Hours per week before AI (timed log, two weeks)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>Hours per week after AI</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>Checking time per week (hours)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>D</td>
+<td>Net hours saved per week (A − (B + C))</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>E</td>
+<td>Your hourly value (in your currency)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>F</td>
+<td>Weekly value of time saved (D × E)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>G</td>
+<td>Monthly value (F × 4.33)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>H</td>
+<td>Monthly tool cost (include tax if applicable)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>I</td>
+<td>Other monthly costs</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>J</td>
+<td><strong>Monthly net benefit</strong> (G − H − I), money</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>K</td>
+<td><strong>ROI ratio</strong> (J ÷ (H + I)), no units</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Decision rule (write it before the test):
+____________________________________</p>
+<h2 id="worksheet-w9-automation-planning-sheet">Worksheet W9 —
+Automation Planning Sheet</h2>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Automation</th>
+<th>Trigger</th>
+<th>Steps (plain words)</th>
+<th>Human approval point</th>
+<th>Tests passed (of 8)</th>
+<th>Go-live? (YES only at 8 of 8)</th>
+<th>Owner</th>
+<th>Last review</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="worksheet-w10-business-process-sop-template">Worksheet W10 —
+Business Process SOP Template</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Process name</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Purpose</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Owner</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Trigger (when does it start?)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Inputs needed</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Steps (numbered, one action each)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Checks before the next step</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Exceptions and who handles them</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Records kept and where</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Review date</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="worksheet-w11-ai-data-security-checklist">Worksheet W11 — AI
+Data Security Checklist</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Check</th>
+<th>Yes / No</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Data classes (public, internal, personal, sensitive) written and
+shared</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Personal and sensitive data redacted before any AI use</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>AI account uses the training setting I have checked and
+recorded</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Vendor data terms read on the vendor’s own site, date recorded</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Staff know which data may not be pasted into AI tools</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Passwords and one-time codes never shared or pasted</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Shared accounts reviewed; former staff access removed</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Customer request channel (access, correction, deletion) exists</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Backups of key records tested by a restore</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Breach response (who is told, in what order) is written</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Score: number of YES answers out of 10. Any NO on items 2, 3 or 6
+must be fixed before any AI use with customer data.</p>
+<h2 id="worksheet-w12-prompt-testing-tracker">Worksheet W12 — Prompt
+Testing Tracker</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Prompt ID</th>
+<th>Category</th>
+<th>Model name and version</th>
+<th>Test date</th>
+<th>Synthetic input used</th>
+<th>Output summary</th>
+<th>Result (PASS / FAIL / NOT RUN)</th>
+<th>Errors found</th>
+<th>Evaluator</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MR-01</td>
+<td>Market Research</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NOT RUN</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>MK-01</td>
+<td>Marketing</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NOT RUN</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>SL-01</td>
+<td>Sales</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NOT RUN</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>CS-01</td>
+<td>Customer Service</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NOT RUN</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>FM-01</td>
+<td>Financial Management</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NOT RUN</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>BO-01</td>
+<td>Business Operations</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NOT RUN</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>PR-01</td>
+<td>Productivity</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NOT RUN</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>AU-01</td>
+<td>Automation</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NOT RUN</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>BP-01</td>
+<td>Business Planning</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NOT RUN</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>DS-01</td>
+<td>Decision Support</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>NOT RUN</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

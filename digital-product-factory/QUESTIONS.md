@@ -18,3 +18,8 @@ Answers should be recorded in the table above; the defaults stay in force until 
 | Q10 | DPDP Act commencement dates and small-business exemption (EB010) could not be verified from primary text (PIB PDF text not extractable; secondary dates conflict). | Dates and exemption statements excluded from EB010; owner to check the Gazette and a lawyer before publication. | Open |
 | Q11 | Selling prices for all ten books. | Not set, per owner instruction; pending independent India and Global research. Kindle INR prices were not found. | Open |
 | Q12 | Human editorial review of all ten books, plus accountant review (EB006) and lawyer review (EB010). | Scheduled after manufacturing, per owner decision. | Open |
+
+| Q13 | AI model testing for EB001 V2.0 prompts: the Hugging Face router rejects requests with 401 "Invalid username or password". Testing requires a working model credential. | Prompts remain untested. Owner to decide whether to supply a credential (this may incur model-usage costs; not requested yet). | Open |
+| Q14 | Author name and publishing imprint for all books. | Not printed. Owner decision pending. | Open |
+| Q15 | Core text rewrite depth for V2: structural upgrades were applied; a full chapter-by-chapter rewrite was not done. | Accept V2.0 structural upgrade for review, or commission a deeper rewrite. | Open |
+| Q16 | Visual review on phones and tablets, and genuine screenshots of tools. | Not possible here. Owner to supply a device check or approve screenshot capture if software access is provided. | Open |

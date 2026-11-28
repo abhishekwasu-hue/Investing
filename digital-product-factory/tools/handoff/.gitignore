@@ -1,0 +1,5 @@
+tools/handoff/.runner.lock
+tools/handoff/state.json
+tools/handoff/last_run.md
+tools/handoff/runner.log
+tools/handoff/fetch.err

@@ -52,3 +52,14 @@
 - Not done: human editorial review; live tests of prompts and automations; epubcheck and reader tests; phone review of covers; visual inspection of every page (only sampled pages were viewed); selling prices (pending research).
 - Nothing published or sold.
 - Open owner questions: QUESTIONS.md (Q1–Q12).
+
+## EB001 V2.0 Premium Multicolour Edition (28 Nov 2026)
+- Built: ebooks/EB001/v2/final/ — Premium PDF (90 pp), Sample (15 pp), EPUB, DOCX (56 pp when rendered), Markdown, front and back covers, AI Prompt Library PDF (11 pp), Business Workbook PDF (8 pp), 90-Day Planner PDF (4 pp), Editable Business Toolkit XLSX (12 sheets), Research, Fact-Check and QA reports, Complete Product Package ZIP with SHA-256 manifest.
+- Tests passed: EPUBCheck 5.4.0 — 0 errors, 0 warnings (EPUB 3.4); DOCX opens; no "undefined" text; no orphaned headings; ZIP testzip OK; all 12 SVGs well-formed; toolkit formulas recalculated (LibreOffice) and checked by hand.
+- Defects fixed: chapter tag printed on copyright page; chapter 15 figure anchor; planner progress cell referring to itself; five unsupported generalisations reworded; baseline duration aligned; ROI ratio separated from net benefit; privacy prompt wording.
+- NOT tested: AI prompts (no working model endpoint: the Hugging Face router returned 401 "Invalid username or password" — see Q13); phone and tablet readability; cover on a phone; full-size review of every page (all 90 pages reviewed at contact-sheet resolution).
+- Not done: rewrite of the core text chapter by chapter (structure, boxes, objectives, takeaways, assignments and figures were added); genuine screenshots (no software access; none fabricated).
+- Vendor settings verified on official pages (see Research Report): ChatGPT, Claude (consumer), Gemini (partly), Microsoft 365 Copilot; Google Sheets IF and COUNTIF verbatim.
+- Not approved for sale or publication. No author name or imprint printed (owner decision).
+- Next: owner decisions in QUESTIONS.md (Q13–Q16). Gold-standard template extracted to tools/publishing_template/. Other nine books not yet moved to this standard, per instruction.
+- Handoff runner: tools/handoff/run_handoff_cycle.sh (tested: lock, fetch, state; idempotent on a run with no new reviews; new-review detection path not yet exercised with a real reviewer file).

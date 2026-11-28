@@ -1,10 +1,9 @@
 # Project status — 2026-11-28
-- Phase 0: complete; baseline d16f004aa4a12ff4e93056f9c63d1bf977e4ce5b.
-- Phase 1A: desk research complete; 20 ideas ranked; 12 evidence sources; report research/PHASE_1_MARKET_RESEARCH.md, commit 786d4482fdaff81ccf71b87e4d5d730ef085abd4.
-- Phase 1B: pending buyer validation (15 interviews proposed); no interviews or sales yet.
-- Provisional production order DP002, DP003, DP001. Costing and inventory integrated into DP002. Prices and scoring are hypotheses.
-- Phase 2 and later: not started. No advertising spend, store or payments.
-- Next action: validate 3 product briefs with 5 prospective buyers each, record results and decide go/revise/stop.
-- Blockers: commercial permission, buyer evidence and budget approval before launch.
-- Repository: Investing/main/digital-product-factory. Update status after each task.
-- Master plan unchanged; follow its scope and acceptance gates.
+- Phase 0 baseline complete; MASTER_PLAN.md retained as historical baseline.
+- User-approved scope change: focus on ebooks only; initiate all ten titles and use trial sales. This supersedes three-product limit and mandatory pre-production interviews for ebook portfolio. Other digital products deferred.
+- Prior ebook research archived: research/EBOOK_MARKET_RESEARCH.md (fc84ab5258ffc2fa449a1b185377cda44693e1b6); numerical claims require primary-source verification.
+- Ten-title portfolio initiated: ebooks/PORTFOLIO.md (5355096c9d8c7c6ceba39db76bbca1c4a3e19841); research queued, no manuscripts complete.
+- Next action: EB001 primary-source and competitor research, then outline; open remaining nine research tracks.
+- India and global pricing independent; final prices pending. No fabricated data or unsupported factual recommendations.
+- No sales, ads, payment setup or new spend. Commercial permissions and budget approval required before launch.
+- Repository Investing/main/digital-product-factory; update status after each task.

@@ -41,6 +41,8 @@ For each transaction row below, return: Date, Description (unchanged), Suggested
 Mark Low confidence whenever the description is unclear. Do not decide tax treatment.
 Rows:
 [paste rows with personal account details removed]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 **Check:** a bookkeeper or you must review every Low and Medium line. Remove account numbers and personal identifiers before pasting.
@@ -63,6 +65,7 @@ If a term is unclear, say what you need to check with the supplier.
 Customer name: [name]. Invoice number: [number]. Amount due: [amount, currency]. Due date: [date]. Days overdue: [number].
 Write a polite reminder under 90 words. Do not add late fees or interest unless the terms below state them: [paste payment terms or write NONE].
 Include the payment method from: [paste].
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## Monthly review routine
@@ -76,6 +79,22 @@ Include the payment method from: [paste].
 ## Hypothetical example
 
 *A hypothetical café owner categorised one month of bank transactions with AI. Of 212 lines, the tool gave High confidence to 170; the owner checked all 42 Medium and Low lines, correcting 9 category errors, including a payment to a delivery app marked as Supplies. The bookkeeper reviewed the corrected list before filing. This is a hypothetical example of the review step; the counts are illustrative.*
+
+## When to bring in your accountant
+
+Some situations should not be settled by the monthly routine. Use this table to decide when a person with professional responsibility must review.
+
+| Situation | Action | Why |
+|---|---|---|
+| A transaction you cannot categorise after checking the document | Mark Unknown and ask the accountant at month-end | Wrong categories change the tax position |
+| A payment to a new supplier above your agreed threshold | Owner approves and the bookkeeper checks the invoice | Protects against duplicate or fraudulent payments |
+| The cash balance falls below the buffer you set | Review the next 30 days with your accountant | Early warning gives more options |
+| A tax deadline or filing question | Accountant only | Rules and dates belong to a professional |
+| Any loan, insurance or investment decision | Discuss before deciding | Commitments last beyond a single month |
+
+## A worked check you can repeat each month
+
+Suppose the bank statement shows a closing balance of 12,400, the ledger shows 12,050, deposits in transit are 800 and outstanding payments are 1,150. The adjusted bank balance is 12,400 + 800 − 1,150 = 12,050. It equals the ledger, so the difference is 0 and the month can be closed. If the figures had given 12,070, the difference of 20 would need a document before closing. This is hypothetical arithmetic, shown to make the method concrete.
 
 ## Checklist
 

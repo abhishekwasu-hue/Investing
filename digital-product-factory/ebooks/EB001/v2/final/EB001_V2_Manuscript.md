@@ -2,7 +2,7 @@
 
 This is the Version 2.0 premium edition of *AI for Small Business Owners*. It is written for owners and managers of small businesses who want to use AI in everyday work: replies, drafts, sorting, summaries, bookkeeping support and simple automation.
 
-Version 2.0 adds learning objectives, takeaways and assignments to every chapter; visual learning diagrams; practical tutorials for common tools (Appendix A); hypothetical case studies (Appendix B); an organised prompt library (Appendix C); and a business toolkit (Appendix D).
+Version 2.0 adds learning objectives, takeaways and assignments to every chapter; visual learning diagrams; practical tutorials for common tools (Appendix A); and hypothetical case studies (Appendix B). The organised prompt library, the printable business workbook, the 90-day planner and the editable toolkit are companion files in the same package.
 
 ## How to read the colour system
 
@@ -164,6 +164,7 @@ Warning: common mistakes
 
 :::
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -180,6 +181,7 @@ Practical assignment
 :::
 
 Pick one repetitive task you did this week. Write it as a one-line brief, run it through a chat assistant on a synthetic example, and list every statement in the output that needs a source before you could use it.
+:::
 :::
 :::
 
@@ -274,6 +276,19 @@ Practical example (hypothetical)
 
 :::
 
+## What the score means
+
+Add the four factor scores for each task, using the scale from Step 2 (each factor 1–5, where a higher time spent and repeatability are better, and a higher error cost and data sensitivity are worse). Convert them into a decision:
+
+| Result | Reading | What to do next |
+|---|---|---|
+| Time ≥ 4, repeatability ≥ 4, error cost ≤ 2, sensitivity ≤ 2 | Strong first task | Start this task in the 90-day plan |
+| Time ≥ 4 and repeatability ≥ 4, but error cost or sensitivity is 3 or more | Valuable but risky | Start only after a written review step and a named checker exist |
+| Time or repeatability below 3 | Weak first task | Do not start with it; look for a task that repeats more often |
+| Data sensitivity 5 | Personal or confidential data | Deal with the data rules first (Chapter 13) |
+
+Two readiness gaps block any task: no written procedure, and no one named to check the output. Fix those before choosing a tool.
+
 ## Readiness checklist
 
 - [ ] I have listed at least 10 recurring tasks.
@@ -295,6 +310,7 @@ Warning: common mistakes
 
 :::
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -311,6 +327,7 @@ Practical assignment
 :::
 
 Score your five most frequent tasks on the four factors. Choose one for the 90-day plan and write its baseline measure, using two weeks of timing.
+:::
 :::
 :::
 
@@ -417,6 +434,7 @@ Warning: common mistakes
 
 :::
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -433,6 +451,7 @@ Practical assignment
 :::
 
 Complete the comparison worksheet for two tools in the business toolkit. Include the date you read each price and data term, and the trial score for five synthetic tasks.
+:::
 :::
 :::
 
@@ -491,6 +510,7 @@ If a fact seems missing, list it under "Questions" after the rewrite.
 
 Text:
 [paste text]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 :::
 
@@ -517,6 +537,8 @@ Output as a table with columns: Message number, Label, Draft reply, Flag.
 Messages:
 1. [message]
 2. [message]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 :::
 
@@ -556,6 +578,7 @@ Do not calculate totals. If a field is missing, write "?" in that cell.
 
 Notes:
 [paste notes]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 :::
 
@@ -600,6 +623,7 @@ Warning: common mistakes
 
 :::
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -616,6 +640,7 @@ Practical assignment
 :::
 
 Rewrite one prompt you use. Add the five parts and a 'do not guess' rule. Run both versions on three synthetic examples and record which output needed fewer corrections.
+:::
 :::
 :::
 
@@ -680,6 +705,8 @@ Do not add any information that is not in the reviews.
 
 Reviews:
 [paste reviews]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Return the answer as short labelled sections, in plain text.
 ```
 :::
 
@@ -688,11 +715,11 @@ Reviews:
 
 ## Step 4: Build a competitor comparison
 
-| Competitor | Price for my product/service (with date) | Delivery or response time | Key guarantee | Recurring complaint | Recurring praise | Source and date |
-|---|---|---|---|---|---|---|
-| Competitor A | | | | | | |
-| Competitor B | | | | | | |
-| My business | | | | | | |
+| Competitor | Price and date read | Delivery or response | Recurring complaint (count) | Source and date |
+|---|---|---|---|---|
+| Competitor A | | | | |
+| Competitor B | | | | |
+| My business | | | | |
 
 Fill every cell from a source you have opened. Leave blank any cell you cannot verify and mark it "unknown".
 
@@ -744,6 +771,7 @@ Warning: common mistakes
 
 :::
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -760,6 +788,7 @@ Practical assignment
 :::
 
 Build a source register with at least eight entries for your market. Use the gap sentence format from the chapter and name the test you will run.
+:::
 :::
 :::
 
@@ -897,6 +926,7 @@ Warning: common mistakes
 
 :::
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -913,6 +943,7 @@ Practical assignment
 :::
 
 Write one social post and one email from a synthetic fact sheet. List every claim and mark its source. Remove any claim without one and record what changed.
+:::
 :::
 :::
 
@@ -971,6 +1002,7 @@ Write a reply that:
 - asks up to two qualifying questions (budget range, deadline),
 - states that a person will confirm the quote within [time].
 Under 120 words. If the enquiry asks for something not in the facts, write "NEEDS HUMAN" and list what is missing.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 :::
 
@@ -993,6 +1025,7 @@ Write three follow-up messages:
 2. Day 7: mention one specific benefit from the quote. No pressure.
 3. Day 14: final message, offer to close the enquiry if they are no longer interested.
 Use only the facts above. Under 80 words each.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 :::
 
@@ -1066,6 +1099,7 @@ Warning: common mistakes
 
 :::
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -1082,6 +1116,7 @@ Practical assignment
 :::
 
 Map your sales stages with the time each one takes. Build a pipeline list of ten synthetic leads and run the weekly check, recalculating every total by hand.
+:::
 :::
 :::
 
@@ -1145,6 +1180,8 @@ Customer message: [paste].
 Write a reply under 100 words. Use a friendly, professional tone with no slang.
 If the answer is not in the knowledge base, reply with exactly: "ESCALATE: [reason]".
 Do not promise refunds, compensation or dates that are not in the knowledge base.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 :::
 
@@ -1165,6 +1202,7 @@ Summarise this complaint thread for the manager in five lines:
 5. Suggested next step for a human
 Quote the customer's exact words for any claim about what they said.
 Thread: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 :::
 
@@ -1195,6 +1233,14 @@ Practical example (hypothetical)
 
 :::
 
+## A five-step routine for a complaint reply
+
+1. **Read the full thread yourself.** Do not work from a summary alone; summaries drop the detail that matters.
+2. **Decide the lane.** Routine, judgement or escalation (see the table above). If in doubt, choose the higher lane.
+3. **Gather the facts.** Order details, dates and what was promised, each with its source in the record.
+4. **Draft, then strip out anything not in the facts.** An assistant may draft; you remove any apology that admits fault where policy does not allow it, and any offer not on the approved list.
+5. **Send, then log.** Record the outcome, the time taken, and whether the draft needed changes. The count of drafts sent unchanged feeds the quality review.
+
 ::: {.checklist}
 ::: {.box-title}
 Implementation checklist
@@ -1221,6 +1267,7 @@ Warning: common mistakes
 
 :::
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -1237,6 +1284,7 @@ Practical assignment
 :::
 
 Write five knowledge-base answers for a synthetic shop with dates and owners. Test each lane with three synthetic messages and record the lane each message landed in.
+:::
 :::
 :::
 
@@ -1306,6 +1354,8 @@ For each transaction row below, return: Date, Description (unchanged), Suggested
 Mark Low confidence whenever the description is unclear. Do not decide tax treatment.
 Rows:
 [paste rows with personal account details removed]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 :::
 
@@ -1338,6 +1388,7 @@ Copy-ready prompt — untested in this environment
 Customer name: [name]. Invoice number: [number]. Amount due: [amount, currency]. Due date: [date]. Days overdue: [number].
 Write a polite reminder under 90 words. Do not add late fees or interest unless the terms below state them: [paste payment terms or write NONE].
 Include the payment method from: [paste].
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 :::
 
@@ -1359,6 +1410,22 @@ Practical example (hypothetical)
 *A hypothetical café owner categorised one month of bank transactions with AI. Of 212 lines, the tool gave High confidence to 170; the owner checked all 42 Medium and Low lines, correcting 9 category errors, including a payment to a delivery app marked as Supplies. The bookkeeper reviewed the corrected list before filing. This is a hypothetical example of the review step; the counts are illustrative.*
 
 :::
+
+## When to bring in your accountant
+
+Some situations should not be settled by the monthly routine. Use this table to decide when a person with professional responsibility must review.
+
+| Situation | Action | Why |
+|---|---|---|
+| A transaction you cannot categorise after checking the document | Mark Unknown and ask the accountant at month-end | Wrong categories change the tax position |
+| A payment to a new supplier above your agreed threshold | Owner approves and the bookkeeper checks the invoice | Protects against duplicate or fraudulent payments |
+| The cash balance falls below the buffer you set | Review the next 30 days with your accountant | Early warning gives more options |
+| A tax deadline or filing question | Accountant only | Rules and dates belong to a professional |
+| Any loan, insurance or investment decision | Discuss before deciding | Commitments last beyond a single month |
+
+## A worked check you can repeat each month
+
+Suppose the bank statement shows a closing balance of 12,400, the ledger shows 12,050, deposits in transit are 800 and outstanding payments are 1,150. The adjusted bank balance is 12,400 + 800 − 1,150 = 12,050. It equals the ledger, so the difference is 0 and the month can be closed. If the figures had given 12,070, the difference of 20 would need a document before closing. This is hypothetical arithmetic, shown to make the method concrete.
 
 ::: {.checklist}
 ::: {.box-title}
@@ -1385,6 +1452,7 @@ Warning: common mistakes
 
 :::
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -1401,6 +1469,7 @@ Practical assignment
 :::
 
 Build a 3-month cash-flow table for a synthetic business with the worksheet, recalculate each closing balance by hand, and write three plain-language sentences about the largest movement.
+:::
 :::
 :::
 
@@ -1423,30 +1492,20 @@ Learning objectives
 :::
 
 
-Operations is everything that makes the product or service happen: ordering stock, scheduling jobs, tracking deliveries, managing suppliers and keeping records. AI helps most when the process is written down and the data is consistent. This chapter shows how to use AI for stock notes, supplier messages, standard operating procedures (SOPs) and exception reports.
+Operations is the work that delivers the product or service: receiving stock, placing orders, scheduling jobs, tracking deliveries and keeping records accurate. AI helps most in operations where the steps are written down and the inputs are consistent. It helps least where the owner has never written the process and relies on one person's memory.
 
-## Start with a written process
+This chapter does three things. It shows how to turn a task into a written procedure that an AI tool can draft against. It gives a decision table for exceptions, so that the tool does not decide what matters. And it sets a weekly operations routine with time limits and a measure for each step.
 
-AI can draft a procedure, but it cannot discover how your business really works. Watch one person do the task, write each step, and note the exceptions. Then turn that into an SOP with four parts: purpose, steps, owner, and what to do when something goes wrong.
+## Step 1: Write the process by observing it
 
-## Prompt: Draft an SOP from your notes
+AI can draft a procedure, but it cannot discover how your work actually runs. Do this first:
 
-::: {.prompt}
-::: {.box-title}
-Copy-ready prompt — untested in this environment
-:::
+1. Choose one recurring task (for example, receiving a delivery or sending a weekly supplier order).
+2. Watch the person who does it, on three separate occasions, and write each action as it happens.
+3. Note every point where the person checks something, asks someone, or changes course. Those are the decision points.
+4. Compare your three notes. Where they disagree, the procedure has a gap; write down what the person actually does in each case.
 
-```
-Here are my rough notes on how we [describe task]: [paste notes].
-Turn them into a one-page SOP with these headings: Purpose, Owner, Steps (numbered), Checks (what must be true before the next step), Exceptions (what to do when something is wrong).
-Do not add steps that are not in my notes. Put any missing information in a list called "To confirm".
-```
-:::
-
-
-Review the result with the person who does the task. The "To confirm" list is often the most useful part.
-
-## Prompt: Supplier order email
+Only then ask a tool to turn the notes into a one-page SOP. Its job is to format and to list gaps in a "To confirm" list. The person who does the task reviews the result line by line.
 
 ::: {.prompt}
 ::: {.box-title}
@@ -1454,17 +1513,37 @@ Copy-ready prompt — untested in this environment
 :::
 
 ```
-Supplier: [name]. Our account number: [number].
-Order items (use exactly these quantities): [list].
-Requested delivery date: [date]. Delivery address: [address].
-Write a short order email under 100 words. Do not change quantities or prices. Ask the supplier to confirm receipt and any shortfall by [time].
+Here are my notes from three observations of how we [task] (below). Turn them into a one-page SOP with these headings: Purpose, Owner, Steps (numbered, one action each), Checks (what must be true before the next step), Exceptions (what to do when something is wrong). Do not add a step that is not in my notes. Put any gap or contradiction between the notes under "To confirm". Notes: [paste]
 ```
 :::
 
 
-**Check:** compare quantities in the email with your order list before sending.
+The "To confirm" list is often the most useful part of the output. Each item there is a question for the person who does the work.
 
-## Prompt: Exception report from a stock sheet
+## Step 2: Decide which exceptions need a person
+
+Most operational errors are small and recoverable. A few are costly or affect a customer. Use this table to decide who handles each exception, and write it into the SOP.
+
+| Exception | Who decides | Time limit | Why |
+|---|---|---|---|
+| Quantity differs from the order by under 5% | Stock lead records and continues | Same shift | Low value, easy to correct at next order |
+| Quantity differs by 5% or more, or any item is missing | Owner | Same working day | Affects a customer commitment |
+| Price on the supplier invoice differs from the order | Owner | Before payment | Money leaves the business |
+| Damaged goods on arrival | Stock lead photographs, owner decides on return or credit | Same day | Needs evidence and a supplier claim |
+| A new supplier or a changed bank detail | Owner, with a call to a number already on file | Before any order | Common route for payment fraud |
+| Any change to an order already sent | Owner | Immediately | The supplier has committed stock |
+
+The thresholds (5% here) are examples. Set your own, write them down, and review them after a quarter. A threshold nobody uses is worse than none, so check that the people involved can apply it from the SOP alone.
+
+## Step 3: Check a supplier order before sending it
+
+An AI tool can draft an order email from a list. The check that follows is where errors are caught, so make it explicit:
+
+1. Compare each line of the draft with the stock list you were given, quantity by quantity.
+2. Check the unit price against the last confirmed price, and note its date.
+3. Recalculate the order total yourself: quantity times unit price, summed over the lines.
+4. Confirm the delivery date with the receiving person, not with the tool's assumption.
+5. Send only when steps 1–4 are complete. Record who checked and when.
 
 ::: {.prompt}
 ::: {.box-title}
@@ -1472,27 +1551,46 @@ Copy-ready prompt — untested in this environment
 :::
 
 ```
-Stock sheet (CSV): [paste columns: Item, Opening, In, Out, Closing].
-Recalculate Closing = Opening + In − Out for each row. Report rows where the recalculated value differs from the sheet's Closing value.
-Report items where Closing is below the reorder level: [paste reorder levels].
-Do not estimate missing values; list them as "MISSING".
+Supplier: [name]. Our account reference: [number]. Order lines (use exactly these quantities and unit prices, with the price date): [list]. Requested delivery date: [date]. Write an order email under 100 words. Do not change any quantity or price. List each line with its line total and the order total, with the arithmetic shown, after the email. Mark any line missing a unit price as MISSING.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 :::
 
 
-Recalculation matters because spreadsheets often contain manual errors. Check the report against the sheet yourself for the first few weeks.
+Verify the arithmetic in the output against your own calculation. A tool may state a total that does not match its own lines.
 
-## Build a weekly operations checklist
+## Step 4: Run the weekly operations routine
 
-- [ ] Stock count reconciled to the sheet
-- [ ] Open orders reviewed; late ones chased
-- [ ] Supplier confirmations received
-- [ ] Exceptions reviewed by the owner
-- [ ] SOP changes logged with a date
+Set a fixed routine rather than handling operations when they become urgent. A workable weekly pattern, for a business with one operations owner:
 
-## Measuring operations
+- **Monday, 30 minutes:** review open orders and deliveries due this week. Chase any supplier confirmation that is more than two working days late.
+- **Wednesday, 30 minutes:** count the items that were flagged as low. Record any quantity that differs from the system, using the exception table in Step 2.
+- **Friday, 45 minutes:** review exceptions opened this week, close the ones with a decision, and update the SOP for any step that caused confusion.
 
-Track: time per routine task before and after the change, number of order errors per month, number of stock discrepancies, and days from order to delivery. These numbers are your evidence; the AI tool's own estimate of improvement is not evidence.
+Keep the routine to the same times each week. If a routine task consistently overruns its time box, the procedure is too large; split it rather than extending the time.
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Stock sheet (CSV): [paste columns Item, Opening, In, Out, Closing]. Recalculate Closing = Opening + In − Out for each row. List every row where the recalculated value differs from the sheet's Closing, with both values. List any row with a blank value under MISSING. Do not estimate. Sheet: [paste]
+```
+:::
+
+
+## Step 5: Measure the operation
+
+Choose three measures and define each one before you start:
+
+| Measure | Definition | Source | Good direction |
+|---|---|---|---|
+| Orders corrected after sending | Orders with a correction within 7 days, divided by all orders sent in the period | Order log | Down |
+| Exception resolution time | Median hours from opening an exception to a recorded decision | Exception log | Down |
+| Routine time per week | Minutes actually spent on the three routine blocks | Timer, two weeks | Stable or down |
+
+Record the baseline for two weeks before you change the process. Without it, any later improvement is a guess.
 
 ::: {.example}
 ::: {.box-title}
@@ -1500,9 +1598,18 @@ Practical example (hypothetical)
 :::
 
 
-*A hypothetical florist drafted five SOPs with an AI tool from her notes. Staff found the "To confirm" list had nine items, including a missing cut-off time for same-day orders. After she supplied the answer and checked the SOP with each staff member, the number of same-day order errors in the following month fell from four to one in a hypothetical log. The numbers are illustrative, not a recorded result.*
+*A hypothetical stationery distributor ("Paper Route", a fictional name) sent 40 supplier orders in a month. Six needed a correction within seven days, so its correction rate was 6 ÷ 40 = 15%. The owner introduced the order check in Step 3 and the exception table in Step 2. Over the next month the same measure was 3 ÷ 42, which is 7.1%. The example is illustrative: the sample is small, and the owner recorded it as a trend to watch, not as proof.*
 
 :::
+
+## Decision framework: keep, change or stop an operations change
+
+| Result after 4–6 weeks against the baseline | Decision |
+|---|---|
+| The measure improved and the routine stayed within its time boxes | Keep the change |
+| The measure improved but a routine overran its time box | Change: split the task, keep the measure |
+| The measure did not move | Change one step, then measure again |
+| The measure worsened | Stop the change and return to the previous SOP |
 
 ::: {.checklist}
 ::: {.box-title}
@@ -1510,10 +1617,11 @@ Implementation checklist
 :::
 
 
-- [ ] Every routine task has a written SOP with an owner.
-- [ ] Stock and order calculations are checked by a person.
-- [ ] Exceptions have a named person and a response time.
-- [ ] SOP changes are dated.
+- [ ] The procedure was written from three observations, not from memory.
+- [ ] Every decision point has a named owner and a time limit.
+- [ ] Each supplier order is checked line by line and its total recalculated.
+- [ ] The weekly routine has fixed times, and an overrun is treated as a signal to change the process.
+- [ ] Three measures have written definitions and a two-week baseline.
 
 :::
 
@@ -1523,12 +1631,14 @@ Warning: common mistakes
 :::
 
 
-- **Writing SOPs from imagination** instead of observation.
-- **Letting AI change quantities or prices** in supplier messages.
-- **Keeping SOPs in one person's head or chat history**, where they cannot be found when that person is away.
+- **Writing the SOP from imagination.** The gaps show up at the first exception.
+- **Letting a tool decide exception thresholds.** Thresholds are a business decision.
+- **Trusting a stated total without recalculating it.**
+- **Changing the process without a baseline**, so no one can tell whether it helped.
 
 :::
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -1545,6 +1655,7 @@ Practical assignment
 :::
 
 Write an SOP for one task you run, from observation, with a 'To confirm' list. Test it with a colleague and record which step was missing.
+:::
 :::
 :::
 
@@ -1603,6 +1714,7 @@ Copy-ready prompt — untested in this environment
 ```
 Summarise the document below for a decision. Give five bullet points. After each bullet, add the section heading or page number where the point appears. If a point is not supported by the text, do not include it.
 Document: [paste].
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 :::
 
@@ -1648,6 +1760,27 @@ Practical example (hypothetical)
 
 :::
 
+## Decision framework: what to delegate to a tool
+
+Not every task suits a tool. Score each candidate task on four questions. A task that answers "yes" to the first two and "no" to the last two is a good candidate.
+
+| Question | Good answer for delegation |
+|---|---|
+| Does the task repeat at least weekly? | Yes |
+| Can I write the inputs and the output format in a few lines? | Yes |
+| Would a mistake be cheap to catch before it reaches anyone? | Yes |
+| Does the task need judgement about a person or a relationship? | No |
+
+Keep a task on your own list when a mistake would reach a customer uncorrected, when the inputs are confidential, or when the task is short enough that writing the prompt would take longer than doing it.
+
+## Measuring net time saved
+
+Time saved is not the time the tool spends. Use this calculation for each delegated task, with timings from your own log over two weeks:
+
+**Net saving per week = (time before − time after) × tasks per week − time spent checking × tasks per week**
+
+Example (hypothetical): a weekly update took 40 minutes before and 20 minutes after, and checking takes 5 minutes. Net saving = (40 − 20 − 5) = 15 minutes per update. For one update a week, that is 15 minutes a week. For five updates, it is 75 minutes a week. If the checking time is larger than the drafting saving, the delegation loses time, however fast the tool is.
+
 ::: {.checklist}
 ::: {.box-title}
 Implementation checklist
@@ -1673,6 +1806,7 @@ Warning: common mistakes
 
 :::
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -1689,6 +1823,7 @@ Practical assignment
 :::
 
 Time three weekly tasks for two weeks. Apply one AI prompt to one of them and record net saving after corrections.
+:::
 :::
 :::
 
@@ -1759,6 +1894,7 @@ Process: [describe current manual steps].
 Design a simple automation plan with four labelled sections: Trigger, Action, Check, Log.
 List every point where a human must approve. List any data fields that contain personal information.
 Do not recommend a specific product unless I ask. Flag any step that could send money or change a customer record.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 :::
 
@@ -1782,6 +1918,17 @@ Practical example (hypothetical)
 *A hypothetical dental-supplies seller planned to route website enquiries to the right person by product type. The first test sent three of ten test enquiries to the wrong person, because the product-type field was free text. The owner changed the field to a drop-down list, retested with ten enquiries, and all ten were routed correctly. The example illustrates testing; the numbers are hypothetical.*
 
 :::
+
+## When not to automate
+
+Some processes should remain manual, even if they could technically be automated. Do not automate a process when:
+
+- it happens fewer than four times a month, so the setup and testing cost exceeds the saving;
+- its rules change often and no one has time to update the automation;
+- a mistake would be sent to a customer or a supplier before anyone sees it;
+- the decision depends on information that is not recorded in a system the automation can read.
+
+For each case you decline, write one sentence on why. Revisit the decision after a quarter, when volumes and rules are clearer.
 
 ::: {.checklist}
 ::: {.box-title}
@@ -1809,6 +1956,7 @@ Warning: common mistakes
 
 :::
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -1825,6 +1973,7 @@ Practical assignment
 :::
 
 Design a four-part automation card for a synthetic enquiry form. List its test cases: normal, missing field, duplicate, human route. Do not build it yet.
+:::
 :::
 :::
 
@@ -1948,6 +2097,7 @@ Warning: common mistakes
 
 :::
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -1964,6 +2114,7 @@ Practical assignment
 :::
 
 Classify the data your business holds into the four classes. Write the staff rule for the two classes you handle most.
+:::
 :::
 :::
 
@@ -2058,6 +2209,7 @@ Here is my weekly time log for [task], before and after AI use (CSV below).
 3. State whether the sample (number of weeks) is enough to draw a conclusion, and why.
 Do not extrapolate beyond the data.
 [paste CSV]
+Return the answer as short labelled sections, in plain text.
 ```
 :::
 
@@ -2100,6 +2252,7 @@ Warning: common mistakes
 
 :::
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -2116,6 +2269,7 @@ Practical assignment
 :::
 
 Use the ROI calculator with your own timed log for two weeks before and two weeks after. Record the net monthly benefit and the decision.
+:::
 :::
 :::
 
@@ -2206,6 +2360,7 @@ AI is most useful to a small business when it is treated like a capable but inex
 
 *This book provides general educational guidance. It does not provide legal, tax, accounting, financial or investment advice. Consult a qualified professional for decisions in those areas.*
 
+::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
 Key takeaways
@@ -2222,6 +2377,7 @@ Practical assignment
 :::
 
 Complete the 90-day planner in the toolkit for one process. Write the exit check for each phase and name the person who decides continue, revise or stop.
+:::
 :::
 :::
 

@@ -35,6 +35,8 @@ Customer message: [paste].
 Write a reply under 100 words. Use a friendly, professional tone with no slang.
 If the answer is not in the knowledge base, reply with exactly: "ESCALATE: [reason]".
 Do not promise refunds, compensation or dates that are not in the knowledge base.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## Prompt: Summarise a long complaint for a human
@@ -50,6 +52,7 @@ Summarise this complaint thread for the manager in five lines:
 5. Suggested next step for a human
 Quote the customer's exact words for any claim about what they said.
 Thread: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 This prompt helps a manager read faster. The manager still writes the reply.
@@ -68,6 +71,14 @@ Track, weekly: median first response time, number of escalations, number of AI d
 ## Hypothetical example
 
 *A hypothetical online sports-shoe shop added a knowledge base and a routine-reply prompt. Staff reviewed every draft for the first two weeks, and found that about one in six drafts quoted an old returns period. After the knowledge base was corrected and dated, the error rate in the next two weeks dropped to zero in the sample of 50 reviewed drafts. This is a hypothetical account of the review process; it is not a measured result for any real shop.*
+
+## A five-step routine for a complaint reply
+
+1. **Read the full thread yourself.** Do not work from a summary alone; summaries drop the detail that matters.
+2. **Decide the lane.** Routine, judgement or escalation (see the table above). If in doubt, choose the higher lane.
+3. **Gather the facts.** Order details, dates and what was promised, each with its source in the record.
+4. **Draft, then strip out anything not in the facts.** An assistant may draft; you remove any apology that admits fault where policy does not allow it, and any offer not on the approved list.
+5. **Send, then log.** Record the outcome, the time taken, and whether the draft needed changes. The count of drafts sent unchanged feeds the quality review.
 
 ## Checklist
 

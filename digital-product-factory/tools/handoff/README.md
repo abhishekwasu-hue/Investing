@@ -1,18 +1,31 @@
-# Local handoff runner (safe, resumable)
+# Handoff runner — operating instructions
 
-Purpose: check the authorised branch for new reviewer reports in `reviews/`, record what was seen, and tell the operator what needs production work. It never publishes, never spends money, never force-pushes, and never edits books by itself. Production is done by a Claude Code session following `prompts/AUTOMATED_REVIEW_AND_CLAUDE_HANDOFF.md`.
+## What it does
+`run_handoff_cycle.sh` fetches the authorised branch (`ccr-0b0b0dcc-uue4vt`), finds reviewer files in `reviews/`, and records each new file as **pending** in `state.json`. It then writes `last_run.md`, which says what needs production work.
 
-## Safety rules built in
-- Single instance: an exclusive `flock` on `tools/handoff/.runner.lock`. A second run exits at once.
-- Read-only on content: it fetches and inspects; it does not merge into local work.
-- State file `tools/handoff/state.json` records the last reviewed commit and review file names, so each run processes only new items (no duplicate processing).
-- Refuses to run if the working tree has uncommitted changes to tracked files.
-- No credentials are stored in the repository.
+## Review lifecycle (enforced by the script)
+1. **pending** — recorded by `run`. Created once per file (duplicates are not added).
+2. **processed** — `process <review> <corrections-file>`. The file lists commit SHAs of the corrections. Each SHA must exist in the repository **and** be on the fetched remote branch. A local-only commit is refused.
+3. **completed** — `complete <review> <evidence-file>`. The evidence file must contain the line `VERIFIED: yes`, and the review must already be processed. Verification (rebuild, QA, tests) is the producer's job; the script checks only the recorded evidence.
 
-## Run
-`bash tools/handoff/run_handoff_cycle.sh`
+Commands:
+```
+bash tools/handoff/run_handoff_cycle.sh run
+bash tools/handoff/run_handoff_cycle.sh process reviews/<file>.md <corrections.txt>
+bash tools/handoff/run_handoff_cycle.sh complete reviews/<file>.md <evidence.txt>
+bash tools/handoff/run_handoff_cycle.sh status
+```
 
-Output: `tools/handoff/last_run.md` (status, new review files, next action). Logs are appended to `tools/handoff/runner.log`.
+## Safety
+- **Lock:** `flock` on `.runner.lock`; a second run exits without change.
+- **Failure recovery:** if the fetch fails, the state file is unchanged and the run exits 1.
+- **Checkpoints:** state is written atomically (temporary file, then rename), so an interrupted write cannot corrupt it.
+- **Corrupt state:** refused with exit 5. Restore from backup; the script never resets silently.
+- **No publication, no spending, no force-push, no edits to books.** It does not start Claude Code.
 
-## Schedule (optional)
-Run the script from the operator's machine with cron or a scheduler, every hour, only while Claude Code is available to act on the output. A file in GitHub does not start Claude by itself.
+## Tests
+`bash tools/handoff/test_handoff.sh` runs 14 scenarios against an isolated local remote with a **synthetic** reviewer file. Results are in `test_results.md`. The real remote is never used.
+
+## What is NOT automated
+- No Claude Code invocation has been tested. The runner prints the next action; a Claude Code session must read it and act. A file in GitHub does not start Claude by itself.
+- Scheduling (cron or similar) is the operator's choice. Run it only while a Claude Code session is available to act on the output.

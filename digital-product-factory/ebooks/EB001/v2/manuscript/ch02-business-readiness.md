@@ -63,6 +63,19 @@ Your goal should name the task, the current baseline, the target, the check and 
 
 *A hypothetical bakery, "Hearth & Crumb", with four staff, scored its recurring tasks. Weekly supplier order emails scored high on time (4), high on repeatability (5), low on error cost (2) and low on sensitivity (2). The bakery's chosen first task was drafting supplier order emails from a standard template, with the owner checking quantities before sending. Monthly staff rostering scored high on sensitivity, so it was deferred.*
 
+## What the score means
+
+Add the four factor scores for each task, using the scale from Step 2 (each factor 1–5, where a higher time spent and repeatability are better, and a higher error cost and data sensitivity are worse). Convert them into a decision:
+
+| Result | Reading | What to do next |
+|---|---|---|
+| Time ≥ 4, repeatability ≥ 4, error cost ≤ 2, sensitivity ≤ 2 | Strong first task | Start this task in the 90-day plan |
+| Time ≥ 4 and repeatability ≥ 4, but error cost or sensitivity is 3 or more | Valuable but risky | Start only after a written review step and a named checker exist |
+| Time or repeatability below 3 | Weak first task | Do not start with it; look for a task that repeats more often |
+| Data sensitivity 5 | Personal or confidential data | Deal with the data rules first (Chapter 13) |
+
+Two readiness gaps block any task: no written procedure, and no one named to check the output. Fix those before choosing a tool.
+
 ## Readiness checklist
 
 - [ ] I have listed at least 10 recurring tasks.

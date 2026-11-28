@@ -75,7 +75,8 @@ def enrich_chapter(num, text):
             text = new
     tail = box("takeaway", "Key takeaways", "\n".join(f"- {t}" for t in ex["takeaways"]))
     tail += "\n" + box("assignment", "Practical assignment", ex["assignment"])
-    return "\n".join(head) + "\n" + text.rstrip() + "\n\n" + tail + ":::\n"
+    # takeaways and assignment travel together, so the assignment never sits alone on a page
+    return "\n".join(head) + "\n" + text.rstrip() + "\n\n::: {.endmatter}\n" + tail + ":::\n:::\n"
 
 def chapter_files():
     return sorted(glob.glob(str(MS / "ch[0-9][0-9]-*.md")))
@@ -85,7 +86,7 @@ def front_md():
 
 This is the Version 2.0 premium edition of *{TITLE}*. It is written for owners and managers of small businesses who want to use AI in everyday work: replies, drafts, sorting, summaries, bookkeeping support and simple automation.
 
-Version 2.0 adds learning objectives, takeaways and assignments to every chapter; visual learning diagrams; practical tutorials for common tools (Appendix A); hypothetical case studies (Appendix B); an organised prompt library (Appendix C); and a business toolkit (Appendix D).
+Version 2.0 adds learning objectives, takeaways and assignments to every chapter; visual learning diagrams; practical tutorials for common tools (Appendix A); and hypothetical case studies (Appendix B). The organised prompt library, the printable business workbook, the 90-day planner and the editable toolkit are companion files in the same package.
 
 ## How to read the colour system
 
@@ -247,7 +248,7 @@ def sample_pdf():
     parts = [front_md()]
     for c in chapter_files()[:2]:
         n = int(re.search(r"ch(\d\d)-", c).group(1)); parts.append(enrich_chapter(n, Path(c).read_text()))
-    parts.append("---\n\n*This is a sample of Version 2.0. The full edition contains all 15 chapters, three appendices and the references.*")
+    parts.append("---\n\n*This is a sample of Version 2.0. The full edition contains all 15 chapters, two appendices and the references.*")
     s = TMP / "sample.md"; s.write_text("\n\n".join(parts))
     html = pandoc_html(s, TMP / "sample.html", depth=1, title=TITLE + " — Sample")
     node_render("pdf", html, out("sample"), f"{TITLE} · Sample preview")
@@ -289,7 +290,7 @@ def package():
         for f in extra: zf.write(f, arcname=f"source/{f.relative_to(V2)}")
     lines = []
     for f in sorted(OUT.iterdir()):
-        if f.is_file() and f.name not in ("RELEASE_MANIFEST.sha256",) and f.suffix != ".zip":
+        if f.is_file() and f.name not in ("RELEASE_MANIFEST.sha256",):
             lines.append(f"{hashlib.sha256(f.read_bytes()).hexdigest()}  {f.name}")
     (OUT / "RELEASE_MANIFEST.sha256").write_text("\n".join(lines) + "\n")
     print("package", z.name, z.stat().st_size)

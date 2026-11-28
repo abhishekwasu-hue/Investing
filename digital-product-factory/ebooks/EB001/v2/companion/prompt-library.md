@@ -12,6 +12,8 @@ Each entry gives: purpose, required inputs, copy-ready prompt, expected output s
 - **Prompt:**
 ```
 Below are 20 anonymised customer questions. Group them into themes. For each theme: a short name, the count of questions in that theme with the item numbers, and one verbatim phrase. Do not create a theme from a single question unless marked "single". Questions: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```
 - **Expected output:** table of theme, count, item numbers, phrase.
 - **Verification:** recount the two largest themes by hand; check each phrase appears in the source.
@@ -22,6 +24,7 @@ Below are 20 anonymised customer questions. Group them into themes. For each the
 - **Prompt:**
 ```
 Create a source register table: source name, URL, date read, claim supported, verification status (VERIFIED, SNIPPET ONLY, NOT READ). Use only the rows I give. Do not add sources. Rows: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 - **Expected output:** register table with status column.
 - **Verification:** every VERIFIED row has a page you opened.
@@ -79,6 +82,8 @@ Write a follow-up under 80 words. Refer only to the facts below. Offer one next 
 - **Prompt:**
 ```
 Knowledge base (use only this): [paste]. Customer message: [paste]. Write a reply under 100 words, friendly and professional. If the answer is not in the knowledge base, reply with exactly: "ESCALATE: [reason]". Do not promise refunds, compensation or dates that are not in the knowledge base.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 - **Expected output:** reply or ESCALATE line.
 - **Verification:** each fact traces to the knowledge base; no unsupported promise.
@@ -89,6 +94,7 @@ Knowledge base (use only this): [paste]. Customer message: [paste]. Write a repl
 - **Prompt:**
 ```
 Summarise this thread in five lines: what happened (dates and facts only), what the customer asked for, what we offered, risk level (low, medium, high) with one reason, and a suggested next step for a person. Quote the customer's words for any claim about what they said. Thread: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 - **Expected output:** five labelled lines.
 - **Verification:** quotes match the thread; dates match.
@@ -101,6 +107,8 @@ Summarise this thread in five lines: what happened (dates and facts only), what 
 - **Prompt:**
 ```
 Categories (use only these): Sales, Supplies, Rent, Utilities, Software, Travel, Bank charges, Owner transfer, Unknown. For each row return: Date, Description (unchanged), Suggested category, Confidence (High, Medium, Low), Reason in 10 words. Mark Low when the description is unclear. Do not decide tax treatment. Rows: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 - **Expected output:** table with confidence.
 - **Verification:** review every Low and Medium line; reconcile totals to the statement.
@@ -167,6 +175,7 @@ Facts (use only these): [paste]. Write a team update under 200 words with three 
 - **Prompt:**
 ```
 Process: [describe]. Design an automation plan with four labelled sections: Trigger, Action, Check, Log. List every point where a person must approve. List any field that contains personal information. Flag any step that could send money or change a customer record. Do not recommend a specific product.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 - **Expected output:** four sections, approval points, personal-data fields.
 - **Verification:** review against the design card in Chapter 12; run the test cases.
@@ -190,7 +199,7 @@ My three priorities: [list]. Available hours per week: [number]. Build a 90-day 
 - **Inputs:** the decision, the options, the facts with sources.
 - **Prompt:**
 ```
-Decision: [describe]. Options: [list]. Facts (each with its source): [paste]. For each option, list the facts that support it and the facts that oppose it, each with its source. Do not recommend an option. Mark any missing fact as NEEDED.
+Decision: [describe]. Options: [list]. Facts (each with its source): [paste]. For each option, list the facts that support it and the facts that oppose it, each with its source. Do not recommend an option. Mark any missing fact as MISSING.
 ```
 - **Expected output:** pro and con lists per option.
 - **Verification:** every fact has a source you can open.
@@ -201,6 +210,7 @@ Decision: [describe]. Options: [list]. Facts (each with its source): [paste]. Fo
 - **Prompt:**
 ```
 Decision rule (written before the test): [paste]. Measures: [paste with values and dates]. Apply the rule to the measures and state the outcome, with the arithmetic. If the rule cannot be applied with the data, write "CANNOT DECIDE: [missing item]".
+Return the answer as short labelled sections, in plain text.
 ```
 - **Expected output:** outcome with arithmetic, or CANNOT DECIDE.
 - **Verification:** the outcome follows from the rule as written.

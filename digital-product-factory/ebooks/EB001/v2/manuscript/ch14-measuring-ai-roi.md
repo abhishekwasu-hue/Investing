@@ -66,6 +66,7 @@ Here is my weekly time log for [task], before and after AI use (CSV below).
 3. State whether the sample (number of weeks) is enough to draw a conclusion, and why.
 Do not extrapolate beyond the data.
 [paste CSV]
+Return the answer as short labelled sections, in plain text.
 ```
 
 Recompute the averages yourself. Also ask whether the difference could be normal week-to-week variation.

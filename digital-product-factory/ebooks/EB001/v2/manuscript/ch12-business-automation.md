@@ -45,6 +45,7 @@ Process: [describe current manual steps].
 Design a simple automation plan with four labelled sections: Trigger, Action, Check, Log.
 List every point where a human must approve. List any data fields that contain personal information.
 Do not recommend a specific product unless I ask. Flag any step that could send money or change a customer record.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 The output is a plan for you to review. It is not a working automation.
@@ -60,6 +61,17 @@ Track: number of runs, number of failures, time saved per run (from your baselin
 ## Hypothetical example
 
 *A hypothetical dental-supplies seller planned to route website enquiries to the right person by product type. The first test sent three of ten test enquiries to the wrong person, because the product-type field was free text. The owner changed the field to a drop-down list, retested with ten enquiries, and all ten were routed correctly. The example illustrates testing; the numbers are hypothetical.*
+
+## When not to automate
+
+Some processes should remain manual, even if they could technically be automated. Do not automate a process when:
+
+- it happens fewer than four times a month, so the setup and testing cost exceeds the saving;
+- its rules change often and no one has time to update the automation;
+- a mistake would be sent to a customer or a supplier before anyone sees it;
+- the decision depends on information that is not recorded in a system the automation can read.
+
+For each case you decline, write one sentence on why. Revisit the decision after a quarter, when volumes and rules are clearer.
 
 ## Checklist
 

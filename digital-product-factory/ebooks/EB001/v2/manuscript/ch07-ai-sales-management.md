@@ -30,6 +30,7 @@ Write a reply that:
 - asks up to two qualifying questions (budget range, deadline),
 - states that a person will confirm the quote within [time].
 Under 120 words. If the enquiry asks for something not in the facts, write "NEEDS HUMAN" and list what is missing.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## Prompt: Qualifying questions
@@ -47,6 +48,7 @@ Write three follow-up messages:
 2. Day 7: mention one specific benefit from the quote. No pressure.
 3. Day 14: final message, offer to close the enquiry if they are no longer interested.
 Use only the facts above. Under 80 words each.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 Send each message yourself after review. Automated sequences are covered in Chapter 12 and carry more risk of sending to the wrong person.

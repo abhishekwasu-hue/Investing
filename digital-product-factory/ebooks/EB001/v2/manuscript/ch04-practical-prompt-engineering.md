@@ -30,6 +30,7 @@ If a fact seems missing, list it under "Questions" after the rewrite.
 
 Text:
 [paste text]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 **Input example (hypothetical):** "Our standard lead time is 5–7 working days, subject to stock availability; express options are available at checkout."
@@ -51,6 +52,8 @@ Output as a table with columns: Message number, Label, Draft reply, Flag.
 Messages:
 1. [message]
 2. [message]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 **Input example (hypothetical):** "Can I get my order delivered on Sunday?" with no Sunday delivery in the facts sheet. **Expected behaviour:** label DELIVERY, flag NEEDS HUMAN.
@@ -80,6 +83,7 @@ Do not calculate totals. If a field is missing, write "?" in that cell.
 
 Notes:
 [paste notes]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## Iterating: the second message matters

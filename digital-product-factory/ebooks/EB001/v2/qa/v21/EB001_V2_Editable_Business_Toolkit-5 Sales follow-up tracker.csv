@@ -1,0 +1,10 @@
+Sales Follow-up Tracker,,,,,
+As-of date in B3. Days since contact and overdue flags are calculated.,,,,,
+As-of date,2026-12-10,,,,
+,,,,,
+Lead (synthetic),Stage,Last contact,Next step date,Days since contact,Next step overdue?
+Lead A,Quote sent,2026-12-02,2026-12-09,8,YES
+Lead B,Discovery,2026-12-08,2026-12-12,2,NO
+Lead C,Decision,2026-11-20,2026-12-05,20,YES
+,,,,,
+Overdue count,,,,,2

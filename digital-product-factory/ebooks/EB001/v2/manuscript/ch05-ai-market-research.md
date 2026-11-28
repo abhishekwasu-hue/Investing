@@ -39,17 +39,19 @@ Do not add any information that is not in the reviews.
 
 Reviews:
 [paste reviews]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Return the answer as short labelled sections, in plain text.
 ```
 
 **Hypothetical input and output:** if 9 of 20 reviews mention delivery, the output should show a count of 9 and quote a phrase from one of those reviews. You then check the count yourself.
 
 ## Step 4: Build a competitor comparison
 
-| Competitor | Price for my product/service (with date) | Delivery or response time | Key guarantee | Recurring complaint | Recurring praise | Source and date |
-|---|---|---|---|---|---|---|
-| Competitor A | | | | | | |
-| Competitor B | | | | | | |
-| My business | | | | | | |
+| Competitor | Price and date read | Delivery or response | Recurring complaint (count) | Source and date |
+|---|---|---|---|---|
+| Competitor A | | | | |
+| Competitor B | | | | |
+| My business | | | | |
 
 Fill every cell from a source you have opened. Leave blank any cell you cannot verify and mark it "unknown".
 

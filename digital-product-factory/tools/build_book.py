@@ -40,7 +40,10 @@ Trademarks belong to their owners. Mention of a tool does not imply endorsement.
 
 def keep_prompt_labels(text):
     # Prompt labels become headings so they stay on the same page as their code block.
-    return re.sub(r"^\*\*(Prompt[^*]*)\*\*\s*$", lambda m: "#### " + m.group(1).rstrip(":"), text, flags=re.M)
+    text = re.sub(r"^\*\*(Prompt[^*]*)\*\*\s*$", lambda m: "#### " + m.group(1).rstrip(":"), text, flags=re.M)
+    # Workflow field lines (When/Steps/Check/Measure) become separate paragraphs.
+    text = re.sub(r"^(\*\*(?:When|Steps|Check|Measure):\*\*)", r"\n\1", text, flags=re.M)
+    return text
 
 def combined():
     refs = (MS / "references-glossary.md").read_text()

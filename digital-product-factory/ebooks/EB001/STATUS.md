@@ -15,3 +15,5 @@ Last updated: 2026-11-28 (session ccr-0b0b0dcc-uue4vt)
 
 Rebuild: `python3 design/build.py all` (from ebooks/EB001). Source of truth: manuscript/*.md.
 Next: human QA; close the 10 items in qa/QA_REPORT.md; then start EB002 using the same pipeline (design/build.py) with its own manuscript folder.
+
+- 28 Nov 2026 later pass: ChatGPT Business and Claude Team pricing and training-default statements verified on official pages; conflicts recorded; layout fix applied; all deliverables rebuilt.

@@ -25,10 +25,10 @@ Your answers narrow the field quickly. A tool for drafting public social posts h
 
 ## Pricing: what to record and verify
 
-Prices and plan names change. On the date this chapter was researched (28 November 2026), the following snapshots were found on official help and pricing pages, as summarised in search results; open the official page before you budget:
+Prices and plan names change. Read on 28 November 2026 from the official pages, the figures below are the most recent snapshot. Confirm them on the day you buy:
 
-- **ChatGPT Business** (OpenAI): Standard seat listed at US$25 per user per month, or US$20 per user per month billed annually; Premium seat at US$125 monthly or US$100 annually; a two-seat minimum per workspace. Pricing varies by country.
-- **Claude Team** (Anthropic): Standard seat listed at US$25 per seat per month, or US$20 billed annually; Premium seat at US$125 monthly or US$100 annually; Claude Code included.
+- **ChatGPT Business** (OpenAI Help Center and pricing page): Standard seat USD 25 per user per month, or USD 20 per user per month billed annually. Premium seat USD 125 monthly or USD 100 annually. The help centre says pricing "may vary depending on your country and currency type". The two official pages disagree on the minimum: the help centre says a workspace can start with one paid seat, while the pricing page says plans are available "starting at 2 users". Check this with the vendor before you plan a team.
+- **Claude Team** (Anthropic): Standard seat USD 25 per seat per month, or USD 20 billed annually. Premium seat USD 125 monthly or USD 100 annually. The pricing page says "For teams of 2 to 150". The Team pages show a bare "$" symbol and do not state a currency; treat the currency as unconfirmed until you see it at checkout.
 
 Record for each tool:
 
@@ -40,7 +40,7 @@ Record for each tool:
 
 ## Data-use checklist (verify on the vendor page)
 
-- [ ] Does the vendor use my inputs to train its models by default? Is there an opt-out, and is it on?
+- [ ] Does the vendor use my inputs to train its models by default? (On 28 November 2026 both ChatGPT Business and Claude Team pages stated no training on business data by default. Re-check on the day you buy, and check any opt-out setting.)
 - [ ] Where is data stored, and for how long?
 - [ ] Can I delete my data, and how?
 - [ ] Does the business plan provide an admin console, user removal and audit logs?

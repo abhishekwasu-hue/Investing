@@ -19,9 +19,15 @@ Date: 2026-11-28. Scope: this production run only. Status: **build complete; NOT
 | T13 | Prompt tests against live AI tools | NOT POSSIBLE here: no access to ChatGPT, Claude, Gemini or other AI services in this environment. | **NOT TESTED.** All prompts marked "untested in this environment" in the book and bonus pack. |
 | T14 | Workflow tests (automation, SOP, ROI log) | Not executed against any real tool | **NOT TESTED.** Examples are labelled hypothetical. |
 
+## Checkpoint 3 (28 Nov 2026, later pass)
+- Official pricing pages opened: OpenAI help centre and pricing page; Claude Team and pricing pages. Seat prices confirmed for both. Both state no training on business data by default. Conflicts recorded: ChatGPT minimum seats (1 on help centre vs 2 on pricing page); Claude domain capture (Team page vs pricing table); Claude Team currency not stated. Book text corrected: the "two-seat minimum" claim was removed.
+- Not verified: ChatGPT pricing-page promotion (time-limited, not used); Claude pricing table truncated after "Invoicing / net terms".
+- Layout fix: headings were stranded at the bottom of pages; page-break-after rule added. Orphan check on the rebuilt 54-page PDF: none found by text heuristic.
+- Visual checks added: pages 1–4, 11, 13 (table), 14 (prompt chapter opening), TOC.
+
 ## Fact-check summary
 - Statistics used: FRBSF "nearly 40%" (PASS, qualitative); Bookipi six function/barrier/spend figures (PASS, self-reported, subset noted); Bookipi "collected October 2025" (PASS).
-- Prices used: ChatGPT Business and Claude Team seat prices — from search snippets of official help/pricing pages, dated 28 Nov 2026. **Not opened in full. Must be re-checked on the day of publication.**
+- Prices used: ChatGPT Business and Claude Team seat prices — official pages read 28 Nov 2026 (see Checkpoint 3). Must still be re-checked on the day of publication.
 - Competitor listing prices (Pallen print $17.99 list; Payhip/Stan/Selar figures): from snippets only; not used in the book text except as the competitor scan (research/COMPETITOR_SCAN.md).
 - Excluded: OECD (61%, 76%, 16.5%), CII–ISB (65.8%, 21%), JPMorgan Chase Institute, LinkedIn–Zoho, OECD LinkedIn 52%/17.5%.
 

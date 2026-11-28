@@ -28,8 +28,8 @@ vertical-align: middle;
 body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.5pt;background:var(--paper);margin:0}
 h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:22pt;margin:0 0 14pt;border-bottom:3px solid var(--accent);padding-bottom:8pt;page-break-before:always}
 h1.first{page-break-before:avoid}
-h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt}
-h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
 p{margin:0 0 7pt}
 a{color:var(--accent);text-decoration:none}
 pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
@@ -454,20 +454,23 @@ controls</td>
 </table>
 <h2 id="pricing-what-to-record-and-verify">Pricing: what to record and
 verify</h2>
-<p>Prices and plan names change. On the date this chapter was researched
-(28 November 2026), the following snapshots were found on official help
-and pricing pages, as summarised in search results; open the official
-page before you budget:</p>
+<p>Prices and plan names change. Read on 28 November 2026 from the
+official pages, the figures below are the most recent snapshot. Confirm
+them on the day you buy:</p>
 <ul>
-<li><strong>ChatGPT Business</strong> (OpenAI): Standard seat listed at
-US<span class="math inline">25<em>p</em><em>e</em><em>r</em><em>u</em><em>s</em><em>e</em><em>r</em><em>p</em><em>e</em><em>r</em><em>m</em><em>o</em><em>n</em><em>t</em><em>h</em>, <em>o</em><em>r</em><em>U</em><em>S</em></span>20
-per user per month billed annually; Premium seat at US<span class="math inline">125<em>m</em><em>o</em><em>n</em><em>t</em><em>h</em><em>l</em><em>y</em><em>o</em><em>r</em><em>U</em><em>S</em></span>100
-annually; a two-seat minimum per workspace. Pricing varies by
-country.</li>
-<li><strong>Claude Team</strong> (Anthropic): Standard seat listed at
-US<span class="math inline">25<em>p</em><em>e</em><em>r</em><em>s</em><em>e</em><em>a</em><em>t</em><em>p</em><em>e</em><em>r</em><em>m</em><em>o</em><em>n</em><em>t</em><em>h</em>, <em>o</em><em>r</em><em>U</em><em>S</em></span>20
-billed annually; Premium seat at US<span class="math inline">125<em>m</em><em>o</em><em>n</em><em>t</em><em>h</em><em>l</em><em>y</em><em>o</em><em>r</em><em>U</em><em>S</em></span>100
-annually; Claude Code included.</li>
+<li><strong>ChatGPT Business</strong> (OpenAI Help Center and pricing
+page): Standard seat USD 25 per user per month, or USD 20 per user per
+month billed annually. Premium seat USD 125 monthly or USD 100 annually.
+The help centre says pricing “may vary depending on your country and
+currency type”. The two official pages disagree on the minimum: the help
+centre says a workspace can start with one paid seat, while the pricing
+page says plans are available “starting at 2 users”. Check this with the
+vendor before you plan a team.</li>
+<li><strong>Claude Team</strong> (Anthropic): Standard seat USD 25 per
+seat per month, or USD 20 billed annually. Premium seat USD 125 monthly
+or USD 100 annually. The pricing page says “For teams of 2 to 150”. The
+Team pages show a bare “$” symbol and do not state a currency; treat the
+currency as unconfirmed until you see it at checkout.</li>
 </ul>
 <p>Record for each tool:</p>
 <ul>
@@ -482,8 +485,10 @@ check</li>
 (verify on the vendor page)</h2>
 <ul class="task-list">
 <li><label><input type="checkbox"></input>Does the vendor use my inputs to
-train its models by default? Is there an opt-out, and is it
-on?</label></li>
+train its models by default? (On 28 November 2026 both ChatGPT Business
+and Claude Team pages stated no training on business data by default.
+Re-check on the day you buy, and check any opt-out
+setting.)</label></li>
 <li><label><input type="checkbox"></input>Where is data stored, and for how
 long?</label></li>
 <li><label><input type="checkbox"></input>Can I delete my data, and
@@ -2009,15 +2014,21 @@ use: marketing 36.2%, customer service 36.1%, finance 16.4%, inventory
 22.9% cost or unclear ROI; 18.2% integration; 12.1% data or privacy.
 Spending: 48% plan to increase AI budgets; 11.8% plan a 30–50% increase.
 Self-reported; not stated as representative.</li>
-<li>OpenAI Help Center. <em>ChatGPT Business overview</em> (article
-8792828) and ChatGPT pricing page. <a href="https://help.openai.com/en/articles/8792828-chatgpt-business-overview">https://help.openai.com/en/articles/8792828-chatgpt-business-overview</a>
-— <em>Snippet only.</em> Standard seat USD 25 per user per month or USD
-20 billed annually; Premium seat USD 125 or USD 100 annually; two-seat
-minimum; pricing varies by country.</li>
-<li>Anthropic. <em>Claude Team plan</em> pricing. <a href="https://claude.com/get-claude-team-plan">https://claude.com/get-claude-team-plan</a>
-— <em>Snippet only.</em> Standard seat USD 25 monthly or USD 20
-annually; Premium seat USD 125 or USD 100 annually; Claude Code
-included.</li>
+<li>OpenAI. <em>ChatGPT Business overview</em> (Help Center article
+8792828) and ChatGPT pricing page, read 28 November 2026. <a href="https://help.openai.com/en/articles/8792828-chatgpt-business-overview">https://help.openai.com/en/articles/8792828-chatgpt-business-overview</a>
+and <a href="https://openai.com/business/chatgpt-pricing/">https://openai.com/business/chatgpt-pricing/</a>
+— <em>Verified (official pages read).</em> Standard seat USD 25 monthly
+or USD 20 annually per user; Premium USD 125 or USD 100. Minimum seats
+conflict between the two pages (1 vs 2). States no training on business
+data by default.</li>
+<li>Anthropic. <em>Claude Team plan</em> and pricing pages, read 28
+November 2026. <a href="https://claude.com/get-claude-team-plan">https://claude.com/get-claude-team-plan</a>
+and <a href="https://claude.com/pricing">https://claude.com/pricing</a>
+— <em>Verified (official pages read).</em> Standard seat <span class="math inline">20<em>p</em><em>e</em><em>r</em><em>s</em><em>e</em><em>a</em><em>t</em><em>p</em><em>e</em><em>r</em><em>m</em><em>o</em><em>n</em><em>t</em><em>h</em><em>b</em><em>i</em><em>l</em><em>l</em><em>e</em><em>d</em><em>a</em><em>n</em><em>n</em><em>u</em><em>a</em><em>l</em><em>l</em><em>y</em>(</span>25
+monthly); Premium <span class="math inline">100(</span>125 monthly);
+“For teams of 2 to 150”. Currency not stated on the Team pages. States
+no model training on content by default. The two pages disagree on
+domain capture; not used in this book.</li>
 <li>Simon &amp; Schuster. <em>AI for Small Business</em> by Phil Pallen
 (AI Advantage series). <a href="https://www.simonandschuster.com/books/AI-for-Small-Business/Phil-Pallen/AI-Advantage/9781507222904">https://www.simonandschuster.com/books/AI-for-Small-Business/Phil-Pallen/AI-Advantage/9781507222904</a>
 — <em>Snippet only.</em> Competitor reference; price shown varies by

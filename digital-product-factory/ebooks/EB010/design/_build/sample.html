@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AI Implementation Guide for Indian MSMEs — Sample</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{--ink:#1d2433;--muted:#5b6475;--accent:#c2571a;--soft:#f3f6fa}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.5pt;background:#fff;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:22pt;margin:0 0 14pt;border-bottom:3px solid var(--accent);padding-bottom:8pt;page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 7pt}
+a{color:var(--accent);text-decoration:none}
+pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:9pt;background:var(--soft);padding:0 2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:8pt 0 10pt;font-size:9pt}
+th{background:var(--accent);color:#fff;text-align:left;padding:4pt 6pt;font-family:"Helvetica Neue",Arial,sans-serif}
+td{border-bottom:1px solid #d8dee8;padding:4pt 6pt;vertical-align:top}
+tr{page-break-inside:avoid}
+blockquote{border-left:3px solid #1b7f4b;margin:8pt 0;padding:4pt 10pt;background:#eef7f1}
+ul,ol{margin:0 0 8pt 18pt;padding:0}li{margin-bottom:3pt}
+nav#TOC ul{list-style:none;margin-left:0;padding-left:0}
+nav#TOC>ul>li{margin:4pt 0;font-family:"Helvetica Neue",Arial,sans-serif}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">AI Implementation Guide for Indian MSMEs — Sample</h1>
+</header>
+<h1 id="about-this-book">About this book</h1>
+<p>This guide is for owners and managers of micro, small and medium
+enterprises in India. It shows how to introduce AI tools in a way that
+fits Indian business practice: multilingual customers, WhatsApp and
+phone-led sales, UPI and bank payments, GST-compliant documents prepared
+with your professional, shift-based teams, and the data-protection
+duties the Digital Personal Data Protection Act, 2023 places on
+businesses.</p>
+<p>It is not a general AI guide (see EB001) and does not repeat the
+functional tasks in EB003 or EB005. It is about implementation in an
+Indian setting, and it treats every legal, tax and scheme question as
+one for a qualified professional.</p>
+<p><strong>Important.</strong> Statements about rule dates, thresholds
+and scheme eligibility are deliberately absent where they could not be
+verified from a primary source. Check the official Gazette, the GST
+portal and the relevant ministry pages on the day you act.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>Hypothetical examples are labelled as such. Named companies in
+examples are not real businesses. Figures are quoted from cited sources
+with their stated limitations (see References).</p>
+<p>Prompts in this book were drafted for this edition. Prompts are
+marked <strong>untested</strong> unless a test record is given in the QA
+report. Test each prompt on your own examples before relying on it.</p>
+<p>General educational guidance. This book is not legal, tax,
+accounting, insurance, financial or investment advice. Statutory dates,
+GST invoicing requirements, e-invoicing applicability, data-protection
+obligations and government scheme terms change; verify them on official
+sources and with a qualified professional before acting.</p>
+<p>Trademarks belong to their owners. Mention of a tool does not imply
+endorsement.</p>
+<h1 id="chapter-1-readiness-in-an-indian-msme">Chapter 1: Readiness in
+an Indian MSME</h1>
+<p>An Indian micro, small or medium business is often run by an owner
+who also handles customers, suppliers, money and staff. Teams may be
+small, shifts may vary, and much of the work happens by phone, WhatsApp
+and in person. AI can help with that work, but only if the
+implementation fits how the business actually runs. This chapter sets
+out a readiness check suited to that context, before any tool is
+bought.</p>
+<h2 id="what-readiness-means-here">What readiness means here</h2>
+<p>Readiness is not a survey of how many businesses use AI. It is your
+own answer to five questions:</p>
+<ol type="1">
+<li><strong>Work:</strong> which processes take the most time each week,
+and which of them repeat?</li>
+<li><strong>Language:</strong> in which languages do customers and staff
+communicate, and what is written down in English?</li>
+<li><strong>Channels:</strong> which channels bring customers and orders
+(shop visits, phone, WhatsApp, marketplaces, your own website)?</li>
+<li><strong>Records:</strong> which documents are kept, where, and who
+checks them before filing or payment?</li>
+<li><strong>People:</strong> who will own each process, and who can
+learn to check its output?</li>
+</ol>
+<p>Write the answers on one page. Any question you cannot answer is the
+first task.</p>
+<h2 id="the-readiness-score">The readiness score</h2>
+<p>Score each of the five questions from 1 (not in place) to 3 (in place
+and written down). A total of 12 or more suggests you can start with one
+process. A total below 8 suggests starting with records and written
+procedures first, which AI can help you draft, but which must be settled
+by you and your accountant.</p>
+<h2 id="start-with-one-process">Start with one process</h2>
+<p>Choose one process that is weekly or more often, has one owner, uses
+information you already hold, and where a mistake can be corrected
+without major loss. Common first choices are replies to routine
+enquiries in the customer’s language, the monthly reconciliation of
+payments, or a standard quote format. Chapter 10 sets out the 90-day
+rollout.</p>
+<h2 id="a-hypothetical-example">A hypothetical example</h2>
+<p><em>A hypothetical garment-finishing unit (“Thread &amp; Press”, a
+fictional name) in a mid-sized town scored 7 out of 15 at first: orders
+came by phone and WhatsApp, the owner wrote rates in a notebook, and no
+one held the rate list in one place. The first project was not
+AI-generated replies. It was a single written rate card and an order
+sheet, which the owner checked each evening for a month. After that, AI
+was used only to draft replies from the rate card, with the owner
+approving each reply.</em></p>
+<p>The score and the sequence are illustrative.</p>
+<h2 id="checklist">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The five readiness questions are
+answered on one page.</label></li>
+<li><label><input type="checkbox"></input>I have scored each
+question.</label></li>
+<li><label><input type="checkbox"></input>I have chosen one process and its
+owner.</label></li>
+<li><label><input type="checkbox"></input>I know which records must be settled
+with my accountant first.</label></li>
+</ul>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Choosing a tool before a process.</strong></li>
+<li><strong>Assuming a national trend applies to my business.</strong>
+Measure your own work.</li>
+<li><strong>Skipping the written rate card or price list.</strong></li>
+</ul>
+<h1 id="chapter-2-language-and-channels">Chapter 2: Language and
+Channels</h1>
+<p>Indian customers and staff move between languages: a customer may ask
+in Hindi and type in English, a supplier may send a quote in a regional
+language, and a staff member may read best in a language other than the
+one on the price list. AI tools can translate and draft in many
+languages, but translation accuracy varies, and a mistranslated price or
+delivery term causes disputes. This chapter sets a language plan and a
+channel plan that keep the owner in control.</p>
+<h2 id="a-language-plan">A language plan</h2>
+<p>For each customer-facing text (price list, delivery terms, returns,
+standard replies), decide:</p>
+<ul>
+<li>the <strong>source language</strong>, in which the approved text is
+written;</li>
+<li>the <strong>customer languages</strong>, the ones in which you will
+send the text;</li>
+<li>the <strong>reviewer</strong>, a person who reads each translated
+version and confirms that prices, dates and terms match the source;</li>
+<li>the <strong>review record</strong>, the date and the reviewer’s
+name.</li>
+</ul>
+<p>Translation without a reviewer is not a finished text. Where a
+regional language is needed and no reviewer is available in your team,
+use a qualified translator for the approved text, and let the AI tool
+draft only the routine replies in that language, with checks.</p>
+<p><strong>Prompt (untested in this environment):</strong></p>
+<pre><code>Translate the approved text below into [target language] for a customer. Keep every number, date, price, unit and name exactly as written. Do not add or remove any term. Mark any term you are unsure how to translate as UNSURE with the English word. Approved text: [paste]</code></pre>
+<h2 id="a-channel-plan">A channel plan</h2>
+<p>List every channel through which customers reach you, and for each
+write its purpose, its owner, its response standard and its record:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Channel</th>
+<th>Purpose</th>
+<th>Owner</th>
+<th>Response standard</th>
+<th>Where it is recorded</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Phone</td>
+<td>Enquiries, orders</td>
+<td>Named person</td>
+<td>Same working day</td>
+<td>Order sheet</td>
+</tr>
+<tr class="even">
+<td>WhatsApp Business</td>
+<td>Enquiries, order updates, catalogue</td>
+<td>Named person</td>
+<td>Same working day</td>
+<td>Order sheet with message reference</td>
+</tr>
+<tr class="odd">
+<td>Shop visit</td>
+<td>Walk-in sales</td>
+<td>Shop staff</td>
+<td>At the counter</td>
+<td>Till and order sheet</td>
+</tr>
+<tr class="even">
+<td>Marketplace or website</td>
+<td>Orders</td>
+<td>Named person</td>
+<td>Per platform rule</td>
+<td>Order sheet</td>
+</tr>
+</tbody>
+</table>
+<p>Use the channel’s own business features only after reading the
+platform’s current documentation, and check any message template with
+the platform’s rules before sending.</p>
+<h2 id="whatsapp-and-records">WhatsApp and records</h2>
+<p>WhatsApp is a working channel for many businesses, but conversations
+are not a record. Any order, price or promise made in a chat must be
+copied to the order sheet, with the date, the message reference and the
+name of the person who agreed. Do not use a personal phone as the only
+record of a business commitment.</p>
+<h2 id="data-in-chats">Data in chats</h2>
+<p>Customers share personal information in chats: addresses, phone
+numbers and sometimes identity details. Do not paste whole chat
+histories into a general AI tool. Remove personal details first, as in
+Chapter 7.</p>
+<h2 id="a-hypothetical-example-1">A hypothetical example</h2>
+<p><em>A hypothetical handloom seller (“Loom Lane”, a fictional name)
+sold to customers in three languages. The owner wrote the delivery and
+returns terms in English, then had a qualified translator produce
+approved versions in the two regional languages. The AI tool drafted
+routine replies in each language, and a staff member who reads the
+language checked every reply for prices and dates before sending. The
+first month’s replies were logged with the reviewer’s initials.</em></p>
+<h2 id="checklist-1">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The source language and customer
+languages are decided.</label></li>
+<li><label><input type="checkbox"></input>Each translated text has a named
+reviewer and a record.</label></li>
+<li><label><input type="checkbox"></input>Each channel has an owner, a
+response standard and a record.</label></li>
+<li><label><input type="checkbox"></input>Commitments made in chats are copied
+to the order record.</label></li>
+</ul>
+<h2 id="common-mistakes-1">Common mistakes</h2>
+<ul>
+<li><strong>Sending machine translations of prices and terms
+unchecked.</strong></li>
+<li><strong>Keeping orders only in a personal chat.</strong></li>
+<li><strong>Pasting full customer chats into an AI tool.</strong></li>
+</ul>
+<hr />
+<p><em>This is a sample of AI Implementation Guide for Indian MSMEs. The
+full book contains all chapters, references and a glossary.</em></p>
+</body>
+</html>

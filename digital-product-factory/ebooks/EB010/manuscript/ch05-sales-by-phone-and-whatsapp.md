@@ -1,0 +1,46 @@
+# Chapter 5: Sales by Phone and WhatsApp
+
+Phone calls and WhatsApp conversations are how many Indian MSMEs win and keep customers. They are fast and personal, and they are hard to measure. AI can help prepare replies, quotes and follow-ups, and summarise conversations, but the owner must keep the promises, the prices and the relationship. This chapter sets out a simple sales routine for phone and WhatsApp that fits a small team.
+
+## The enquiry routine
+
+1. Record the enquiry in the order sheet within the same hour: name, product, quantity, delivery place, deadline, and the channel.
+2. Qualify with the three questions your standard gives (need, quantity, timing).
+3. Send the quote from the approved rate card, not from memory.
+4. Confirm the order in writing, in the customer's language, with the reference.
+5. Log every follow-up with its date.
+
+## The approved rate card
+
+A rate card is the single list of prices, minimum orders, delivery terms and validity period. Every reply, quote and follow-up uses it. Changes are dated and approved by the owner. A staff member who quotes a price not on the card must record it as an exception for the owner to review.
+
+**Prompt (untested in this environment):**
+
+```
+Using only the rate card below, draft a WhatsApp reply in [language] for this enquiry: [paste enquiry]. The reply must include: product, quantity, the rate from the card, the minimum order, delivery terms, validity date and the reference line [REF]. If the enquiry asks for a product or rate not on the card, reply with "NOT ON CARD: [item]" instead. Keep it under 120 words. Rate card: [paste]
+```
+
+## Follow-ups without pressure
+
+A follow-up is a short message that refers to the quote and offers one clear next step. Record each follow-up. If a customer has not replied after the agreed number of follow-ups, close the enquiry with a reason. Do not send messages outside agreed hours or to people who have asked you to stop.
+
+## Records of WhatsApp conversations
+
+Summarise a long conversation into the order record at the end of each working day: what was agreed, what is pending, and any price or promise. The summary is written by a person; an AI tool may draft it, and the person checks it against the chat.
+
+## A hypothetical example
+
+*A hypothetical tiffin-service operator ("Dabba Route", a fictional name) took subscription enquiries by WhatsApp. Earlier, prices were quoted from memory and differed by staff member. After a single rate card and a rule that any other price is an exception, the owner's log showed fewer price disputes in the next month. The card was reviewed at the end of the month, and one price was changed with a dated note.*
+
+## Checklist
+
+- [ ] Each enquiry is logged within the hour.
+- [ ] Every quote uses the approved rate card.
+- [ ] Exceptions to the card are recorded for the owner.
+- [ ] Chat agreements are summarised into the order record daily.
+
+## Common mistakes
+
+- **Quoting from memory.**
+- **Promises made in chats and not recorded.**
+- **Follow-ups at any hour with no limit.**

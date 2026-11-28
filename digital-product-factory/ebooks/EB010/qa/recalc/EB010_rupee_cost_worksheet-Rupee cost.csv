@@ -1,0 +1,12 @@
+Input or calculation,Value,Source / note
+"Plan price per month (INR), before tax",1000,"EXAMPLE VALUE, not a price: enter from vendor page, with date"
+Tax rate shown or applicable (%),18,EXAMPLE VALUE: confirm the rate with your accountant
+Included units per month,500,EXAMPLE VALUE: from vendor plan page
+Expected units per month,650,Your own estimate from the trial
+"Charge per extra unit (INR), before tax",1.5,EXAMPLE VALUE: from vendor page
+Extra units,150,"Expected minus included, not below zero"
+Subscription with tax (INR),1180,Plan price plus tax
+Extra units cost with tax (INR),265.5,Extra units x charge x (1 + tax)
+Estimated monthly cost (INR),1445.5,Subscription plus extra units
+,,
+Note: example values are not prices. Replace every input with the figure you read on the vendor's page (with date) and confirm tax with your accountant.,,

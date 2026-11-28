@@ -1,0 +1,24 @@
+{
+  "id": "EB010",
+  "title": "AI Implementation Guide for Indian MSMEs",
+  "subtitle": "A Practical Plan for Owners: Language, WhatsApp and UPI Channels, GST-Ready Records, Data Protection and a 90-Day Rollout",
+  "accent": "#c2571a",
+  "kicker": "INDIA MSME IMPLEMENTATION GUIDE",
+  "about": [
+    "This guide is for owners and managers of micro, small and medium enterprises in India. It shows how to introduce AI tools in a way that fits Indian business practice: multilingual customers, WhatsApp and phone-led sales, UPI and bank payments, GST-compliant documents prepared with your professional, shift-based teams, and the data-protection duties the Digital Personal Data Protection Act, 2023 places on businesses.",
+    "It is not a general AI guide (see EB001) and does not repeat the functional tasks in EB003 or EB005. It is about implementation in an Indian setting, and it treats every legal, tax and scheme question as one for a qualified professional.",
+    "**Important.** Statements about rule dates, thresholds and scheme eligibility are deliberately absent where they could not be verified from a primary source. Check the official Gazette, the GST portal and the relevant ministry pages on the day you act."
+  ],
+  "cover_bullets": [
+    "Language and channel plan for customers and staff",
+    "GST-ready document routines, prepared with your professional",
+    "UPI and bank reconciliation with recalculated totals",
+    "DPDP-aligned data handling for a small business",
+    "Vendor checks in rupee terms and a 90-day rollout"
+  ],
+  "cover_box": "A plan for an Indian business owner: start with one process, in the language your team uses, with records your accountant can check.",
+  "cover_title_px": 80,
+  "cover_sub_top": 900,
+  "cover_foot": "Language · Channels · Records · Data · Rollout",
+  "disclaimer": "General educational guidance. This book is not legal, tax, accounting, insurance, financial or investment advice. Statutory dates, GST invoicing requirements, e-invoicing applicability, data-protection obligations and government scheme terms change; verify them on official sources and with a qualified professional before acting."
+}

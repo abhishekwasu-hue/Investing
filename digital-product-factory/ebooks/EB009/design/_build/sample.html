@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AI Business Automation Without Coding — Sample</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{--ink:#1d2433;--muted:#5b6475;--accent:#3c6e71;--soft:#f3f6fa}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.5pt;background:#fff;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:22pt;margin:0 0 14pt;border-bottom:3px solid var(--accent);padding-bottom:8pt;page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 7pt}
+a{color:var(--accent);text-decoration:none}
+pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:9pt;background:var(--soft);padding:0 2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:8pt 0 10pt;font-size:9pt}
+th{background:var(--accent);color:#fff;text-align:left;padding:4pt 6pt;font-family:"Helvetica Neue",Arial,sans-serif}
+td{border-bottom:1px solid #d8dee8;padding:4pt 6pt;vertical-align:top}
+tr{page-break-inside:avoid}
+blockquote{border-left:3px solid #1b7f4b;margin:8pt 0;padding:4pt 10pt;background:#eef7f1}
+ul,ol{margin:0 0 8pt 18pt;padding:0}li{margin-bottom:3pt}
+nav#TOC ul{list-style:none;margin-left:0;padding-left:0}
+nav#TOC>ul>li{margin:4pt 0;font-family:"Helvetica Neue",Arial,sans-serif}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">AI Business Automation Without Coding — Sample</h1>
+</header>
+<h1 id="about-this-book">About this book</h1>
+<p>This guide shows a non-programmer how to design, build, test and
+maintain business automations that use no-code workflow tools and AI
+steps. It is platform-neutral: the method stays the same when any
+particular product changes its screens, plans or prices.</p>
+<p>It assumes you can use a spreadsheet and a few business apps. It does
+not teach programming. It covers the data map, the trigger and action
+design, the AI step with its validation, the error and log design, the
+test matrix, the credentials rule, the running cost, and change
+control.</p>
+<p><strong>How to use it.</strong> Read Chapters 1–3 before building
+anything. Build your first automation using Chapter 4, test it with the
+matrix in Chapter 6, and then use Chapter 10 for the rollout.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>Hypothetical examples are labelled as such. Named companies in
+examples are not real businesses. Figures are quoted from cited sources
+with their stated limitations (see References).</p>
+<p>Prompts in this book were drafted for this edition. Prompts are
+marked <strong>untested</strong> unless a test record is given in the QA
+report. Test each prompt on your own examples before relying on it.</p>
+<p>General educational guidance. Platform features, plans and prices
+change; check each vendor’s current documentation and price page on the
+day you decide. Data-protection, security and sector rules apply to any
+automation that handles personal or financial data; take professional
+advice where needed.</p>
+<p>Trademarks belong to their owners. Mention of a tool does not imply
+endorsement.</p>
+<h1 id="chapter-1-what-no-code-automation-is">Chapter 1: What No-Code
+Automation Is</h1>
+<p>No-code automation lets you connect business apps so that something
+happens automatically: a form submission creates a row in a spreadsheet,
+an invoice reminder is drafted when a payment is late, a new customer
+enquiry is routed to the right person. You design these connections in a
+visual builder instead of writing programming code. AI steps, such as
+classifying a message or drafting a reply, can sit inside the same
+flow.</p>
+<p>No-code does not mean no design. Every automation still needs a clear
+purpose, reliable data, tests, error handling and an owner. Most failed
+no-code projects fail on these things, not on the visual builder.</p>
+<h2 id="the-three-parts-of-every-automation">The three parts of every
+automation</h2>
+<ol type="1">
+<li><strong>Trigger:</strong> the event that starts the automation (a
+new row, an incoming email, a scheduled time, a form submission).</li>
+<li><strong>Steps:</strong> the actions in order, which may include
+lookups, conditions, AI steps and messages.</li>
+<li><strong>Output:</strong> the record created, the message sent or the
+file produced, and where it is logged.</li>
+</ol>
+<p>Describe every automation in these three parts before you open any
+tool. If you cannot write the three parts in plain words, the design is
+not ready.</p>
+<h2 id="what-the-owner-must-still-do">What the owner must still do</h2>
+<ul>
+<li>Decide the rule the automation applies (for example, “send reminders
+only to customers with an unpaid invoice older than seven days”).</li>
+<li>Provide the data in a reliable form, or fix it first.</li>
+<li>Test the automation on realistic cases before switching it on.</li>
+<li>Watch the log, at least weekly, for failures.</li>
+<li>Switch off or change the automation when the process changes.</li>
+</ul>
+<h2 id="the-main-kinds-of-task-suited-to-no-code">The main kinds of task
+suited to no-code</h2>
+<ul>
+<li>Moving information between two apps (form to sheet, sheet to
+document).</li>
+<li>Sending a standard message when a stated condition is met.</li>
+<li>Collecting and organising information for a person to review.</li>
+<li>Calling an AI step for a bounded task, such as labelling an enquiry
+from a fixed list.</li>
+</ul>
+<p>Tasks that involve money movement, legal decisions or personal
+judgement need a human step, whether or not they are automated.</p>
+<h2 id="a-hypothetical-example">A hypothetical example</h2>
+<p><em>A hypothetical tutoring agency (“Study Route”, a fictional name)
+wanted to stop copying enquiries from its website form into a
+spreadsheet by hand. The owner wrote the three parts: trigger (new form
+submission), steps (check required fields, add a row, send the owner a
+notification), output (row in the enquiry sheet, log entry). The design
+took an hour, and the first test found that the form allowed an empty
+phone field, which the owner then made required.</em></p>
+<h2 id="checklist">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every automation is described as
+trigger, steps and output.</label></li>
+<li><label><input type="checkbox"></input>I know which decisions stay with a
+person.</label></li>
+<li><label><input type="checkbox"></input>The data source is reliable, or I
+know how it will be cleaned.</label></li>
+<li><label><input type="checkbox"></input>I have time in my week to watch the
+log.</label></li>
+</ul>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Starting with the tool rather than the
+process.</strong></li>
+<li><strong>Automating a process nobody understands.</strong></li>
+<li><strong>No owner for the log.</strong></li>
+</ul>
+<h1 id="chapter-2-the-data-map">Chapter 2: The Data Map</h1>
+<p>Every automation moves data from one place to another, and the most
+common cause of failure is data that does not match: a field called
+“phone” in one app and “mobile” in another, a date stored as text, an
+amount with a currency symbol that a calculation cannot read. A data map
+records each field, its source, its destination, and the rule that
+converts it. Building the map before the automation saves most of the
+debugging later.</p>
+<h2 id="build-the-map">Build the map</h2>
+<p>For each automation, make a table:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Source app</th>
+<th>Source field</th>
+<th>Format in source</th>
+<th>Destination app</th>
+<th>Destination field</th>
+<th>Format required</th>
+<th>Conversion rule</th>
+<th>Required?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Form</td>
+<td>Full name</td>
+<td>Text</td>
+<td>Sheet</td>
+<td>Customer name</td>
+<td>Text, trimmed</td>
+<td>Trim spaces</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Form</td>
+<td>Enquiry date</td>
+<td>Date and time</td>
+<td>Sheet</td>
+<td>Date received</td>
+<td>YYYY-MM-DD</td>
+<td>Convert to date only</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Form</td>
+<td>Budget</td>
+<td>Dropdown text</td>
+<td>Sheet</td>
+<td>Budget band</td>
+<td>One of four bands</td>
+<td>Map to band code</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p>Fill every row before building. A field with no conversion rule is a
+field that will fail.</p>
+<h2 id="common-conversion-rules">Common conversion rules</h2>
+<ul>
+<li><strong>Trim spaces</strong> from text fields.</li>
+<li><strong>Standardise dates</strong> to one format, with the time zone
+decided in advance.</li>
+<li><strong>Strip currency symbols</strong> from amounts and store them
+as numbers, with the currency in its own field.</li>
+<li><strong>Map free text to a fixed list</strong> using the list, not
+the tool’s guess; record anything that does not fit as “unmapped”.</li>
+<li><strong>Set a default</strong> only where the owner has decided it
+is correct, and record the default in the map.</li>
+</ul>
+<h2 id="check-the-map-with-a-sample">Check the map with a sample</h2>
+<p>Take ten real records from the source and apply the map by hand.
+Write the destination values. Compare with what the automation produces
+in a test (Chapter 6). A mismatch means the map or the conversion rule
+is wrong.</p>
+<p><strong>Prompt (untested in this environment):</strong></p>
+<pre><code>Here is a data map (table below) and ten sample source records. For each record, apply the conversion rule for every field and write the destination value. Mark any field that cannot be converted under the rules as &quot;UNMAPPED&quot; with the field name. Do not guess. Map: [paste] Records: [paste]</code></pre>
+<h2 id="hypothetical-example">Hypothetical example</h2>
+<p><em>A hypothetical property-cleaning business (“Fresh Keys”, a
+fictional name) built its map for a quote-request form. Applying the map
+by hand to ten records showed that the “postcode” field sometimes
+contained a city name. The map was updated so that the form asked for
+postcode in its own field, and the automation was not switched on until
+the sample passed.</em></p>
+<h2 id="checklist-1">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every field in the automation is in
+the data map.</label></li>
+<li><label><input type="checkbox"></input>Every field has a format and a
+conversion rule.</label></li>
+<li><label><input type="checkbox"></input>The map has been checked by hand on
+ten real records.</label></li>
+<li><label><input type="checkbox"></input>Unmapped values are recorded, not
+guessed.</label></li>
+</ul>
+<h2 id="common-mistakes-1">Common mistakes</h2>
+<ul>
+<li><strong>Assuming two fields with similar names hold the same
+data.</strong></li>
+<li><strong>Dates without a time zone decision.</strong></li>
+<li><strong>Free text sent directly to fields that need a fixed
+list.</strong></li>
+</ul>
+<hr />
+<p><em>This is a sample of AI Business Automation Without Coding. The
+full book contains all chapters, references and a glossary.</em></p>
+</body>
+</html>

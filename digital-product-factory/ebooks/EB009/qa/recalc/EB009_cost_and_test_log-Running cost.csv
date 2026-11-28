@@ -1,0 +1,13 @@
+Input or calculation,Value,Notes
+Runs per day,20,From your log
+Days per month,22,Working days
+Billable steps per run,4,As your platform defines a billable step (check its page)
+Monthly units,1760,Runs x days x billable steps
+Included units in plan,2000,"From your plan page (enter the figure you read, with date)"
+Units above included,0,
+Plan price per month,20,"From your plan page (enter the figure you read, with date)"
+Overage rate per unit,0.01,"From your plan page (enter the figure you read, with date)"
+Overage cost,0,Units above included x overage rate
+Estimated monthly cost,20,Plan price plus overage (replace the example figures before use)
+,,
+Note: example inputs only. Replace every input with your platform's current figures and record the date read.,,

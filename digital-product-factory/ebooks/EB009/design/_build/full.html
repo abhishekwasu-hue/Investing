@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AI Business Automation Without Coding</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{--ink:#1d2433;--muted:#5b6475;--accent:#3c6e71;--soft:#f3f6fa}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.5pt;background:#fff;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:22pt;margin:0 0 14pt;border-bottom:3px solid var(--accent);padding-bottom:8pt;page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 7pt}
+a{color:var(--accent);text-decoration:none}
+pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:9pt;background:var(--soft);padding:0 2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:8pt 0 10pt;font-size:9pt}
+th{background:var(--accent);color:#fff;text-align:left;padding:4pt 6pt;font-family:"Helvetica Neue",Arial,sans-serif}
+td{border-bottom:1px solid #d8dee8;padding:4pt 6pt;vertical-align:top}
+tr{page-break-inside:avoid}
+blockquote{border-left:3px solid #1b7f4b;margin:8pt 0;padding:4pt 10pt;background:#eef7f1}
+ul,ol{margin:0 0 8pt 18pt;padding:0}li{margin-bottom:3pt}
+nav#TOC ul{list-style:none;margin-left:0;padding-left:0}
+nav#TOC>ul>li{margin:4pt 0;font-family:"Helvetica Neue",Arial,sans-serif}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">AI Business Automation Without Coding</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#about-this-book" id="toc-about-this-book">About this
+book</a></li>
+<li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
+<li><a href="#chapter-1-what-no-code-automation-is" id="toc-chapter-1-what-no-code-automation-is">Chapter 1: What No-Code
+Automation Is</a></li>
+<li><a href="#chapter-2-the-data-map" id="toc-chapter-2-the-data-map">Chapter 2: The Data Map</a></li>
+<li><a href="#chapter-3-design-cards" id="toc-chapter-3-design-cards">Chapter 3: Design Cards</a></li>
+<li><a href="#chapter-4-building-your-first-automation" id="toc-chapter-4-building-your-first-automation">Chapter 4: Building
+Your First Automation</a></li>
+<li><a href="#chapter-5-ai-steps-with-validation" id="toc-chapter-5-ai-steps-with-validation">Chapter 5: AI Steps with
+Validation</a></li>
+<li><a href="#chapter-6-the-testing-matrix" id="toc-chapter-6-the-testing-matrix">Chapter 6: The Testing
+Matrix</a></li>
+<li><a href="#chapter-7-errors-logs-and-alerts" id="toc-chapter-7-errors-logs-and-alerts">Chapter 7: Errors, Logs and
+Alerts</a></li>
+<li><a href="#chapter-8-credentials-and-running-cost" id="toc-chapter-8-credentials-and-running-cost">Chapter 8: Credentials
+and Running Cost</a></li>
+<li><a href="#chapter-9-change-control-and-maintenance" id="toc-chapter-9-change-control-and-maintenance">Chapter 9: Change
+Control and Maintenance</a></li>
+<li><a href="#chapter-10-rollout-and-the-automation-portfolio" id="toc-chapter-10-rollout-and-the-automation-portfolio">Chapter 10:
+Rollout and the Automation Portfolio</a></li>
+<li><a href="#references" id="toc-references">References</a></li>
+<li><a href="#glossary" id="toc-glossary">Glossary</a></li>
+</ul>
+</nav>
+<h1 id="about-this-book">About this book</h1>
+<p>This guide shows a non-programmer how to design, build, test and
+maintain business automations that use no-code workflow tools and AI
+steps. It is platform-neutral: the method stays the same when any
+particular product changes its screens, plans or prices.</p>
+<p>It assumes you can use a spreadsheet and a few business apps. It does
+not teach programming. It covers the data map, the trigger and action
+design, the AI step with its validation, the error and log design, the
+test matrix, the credentials rule, the running cost, and change
+control.</p>
+<p><strong>How to use it.</strong> Read Chapters 1–3 before building
+anything. Build your first automation using Chapter 4, test it with the
+matrix in Chapter 6, and then use Chapter 10 for the rollout.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>Hypothetical examples are labelled as such. Named companies in
+examples are not real businesses. Figures are quoted from cited sources
+with their stated limitations (see References).</p>
+<p>Prompts in this book were drafted for this edition. Prompts are
+marked <strong>untested</strong> unless a test record is given in the QA
+report. Test each prompt on your own examples before relying on it.</p>
+<p>General educational guidance. Platform features, plans and prices
+change; check each vendor’s current documentation and price page on the
+day you decide. Data-protection, security and sector rules apply to any
+automation that handles personal or financial data; take professional
+advice where needed.</p>
+<p>Trademarks belong to their owners. Mention of a tool does not imply
+endorsement.</p>
+<h1 id="chapter-1-what-no-code-automation-is">Chapter 1: What No-Code
+Automation Is</h1>
+<p>No-code automation lets you connect business apps so that something
+happens automatically: a form submission creates a row in a spreadsheet,
+an invoice reminder is drafted when a payment is late, a new customer
+enquiry is routed to the right person. You design these connections in a
+visual builder instead of writing programming code. AI steps, such as
+classifying a message or drafting a reply, can sit inside the same
+flow.</p>
+<p>No-code does not mean no design. Every automation still needs a clear
+purpose, reliable data, tests, error handling and an owner. Most failed
+no-code projects fail on these things, not on the visual builder.</p>
+<h2 id="the-three-parts-of-every-automation">The three parts of every
+automation</h2>
+<ol type="1">
+<li><strong>Trigger:</strong> the event that starts the automation (a
+new row, an incoming email, a scheduled time, a form submission).</li>
+<li><strong>Steps:</strong> the actions in order, which may include
+lookups, conditions, AI steps and messages.</li>
+<li><strong>Output:</strong> the record created, the message sent or the
+file produced, and where it is logged.</li>
+</ol>
+<p>Describe every automation in these three parts before you open any
+tool. If you cannot write the three parts in plain words, the design is
+not ready.</p>
+<h2 id="what-the-owner-must-still-do">What the owner must still do</h2>
+<ul>
+<li>Decide the rule the automation applies (for example, “send reminders
+only to customers with an unpaid invoice older than seven days”).</li>
+<li>Provide the data in a reliable form, or fix it first.</li>
+<li>Test the automation on realistic cases before switching it on.</li>
+<li>Watch the log, at least weekly, for failures.</li>
+<li>Switch off or change the automation when the process changes.</li>
+</ul>
+<h2 id="the-main-kinds-of-task-suited-to-no-code">The main kinds of task
+suited to no-code</h2>
+<ul>
+<li>Moving information between two apps (form to sheet, sheet to
+document).</li>
+<li>Sending a standard message when a stated condition is met.</li>
+<li>Collecting and organising information for a person to review.</li>
+<li>Calling an AI step for a bounded task, such as labelling an enquiry
+from a fixed list.</li>
+</ul>
+<p>Tasks that involve money movement, legal decisions or personal
+judgement need a human step, whether or not they are automated.</p>
+<h2 id="a-hypothetical-example">A hypothetical example</h2>
+<p><em>A hypothetical tutoring agency (“Study Route”, a fictional name)
+wanted to stop copying enquiries from its website form into a
+spreadsheet by hand. The owner wrote the three parts: trigger (new form
+submission), steps (check required fields, add a row, send the owner a
+notification), output (row in the enquiry sheet, log entry). The design
+took an hour, and the first test found that the form allowed an empty
+phone field, which the owner then made required.</em></p>
+<h2 id="checklist">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every automation is described as
+trigger, steps and output.</label></li>
+<li><label><input type="checkbox"></input>I know which decisions stay with a
+person.</label></li>
+<li><label><input type="checkbox"></input>The data source is reliable, or I
+know how it will be cleaned.</label></li>
+<li><label><input type="checkbox"></input>I have time in my week to watch the
+log.</label></li>
+</ul>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Starting with the tool rather than the
+process.</strong></li>
+<li><strong>Automating a process nobody understands.</strong></li>
+<li><strong>No owner for the log.</strong></li>
+</ul>
+<h1 id="chapter-2-the-data-map">Chapter 2: The Data Map</h1>
+<p>Every automation moves data from one place to another, and the most
+common cause of failure is data that does not match: a field called
+“phone” in one app and “mobile” in another, a date stored as text, an
+amount with a currency symbol that a calculation cannot read. A data map
+records each field, its source, its destination, and the rule that
+converts it. Building the map before the automation saves most of the
+debugging later.</p>
+<h2 id="build-the-map">Build the map</h2>
+<p>For each automation, make a table:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Source app</th>
+<th>Source field</th>
+<th>Format in source</th>
+<th>Destination app</th>
+<th>Destination field</th>
+<th>Format required</th>
+<th>Conversion rule</th>
+<th>Required?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Form</td>
+<td>Full name</td>
+<td>Text</td>
+<td>Sheet</td>
+<td>Customer name</td>
+<td>Text, trimmed</td>
+<td>Trim spaces</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Form</td>
+<td>Enquiry date</td>
+<td>Date and time</td>
+<td>Sheet</td>
+<td>Date received</td>
+<td>YYYY-MM-DD</td>
+<td>Convert to date only</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Form</td>
+<td>Budget</td>
+<td>Dropdown text</td>
+<td>Sheet</td>
+<td>Budget band</td>
+<td>One of four bands</td>
+<td>Map to band code</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p>Fill every row before building. A field with no conversion rule is a
+field that will fail.</p>
+<h2 id="common-conversion-rules">Common conversion rules</h2>
+<ul>
+<li><strong>Trim spaces</strong> from text fields.</li>
+<li><strong>Standardise dates</strong> to one format, with the time zone
+decided in advance.</li>
+<li><strong>Strip currency symbols</strong> from amounts and store them
+as numbers, with the currency in its own field.</li>
+<li><strong>Map free text to a fixed list</strong> using the list, not
+the tool’s guess; record anything that does not fit as “unmapped”.</li>
+<li><strong>Set a default</strong> only where the owner has decided it
+is correct, and record the default in the map.</li>
+</ul>
+<h2 id="check-the-map-with-a-sample">Check the map with a sample</h2>
+<p>Take ten real records from the source and apply the map by hand.
+Write the destination values. Compare with what the automation produces
+in a test (Chapter 6). A mismatch means the map or the conversion rule
+is wrong.</p>
+<h4 id="prompt-untested-in-this-environment">Prompt (untested in this
+environment)</h4>
+<pre><code>Here is a data map (table below) and ten sample source records. For each record, apply the conversion rule for every field and write the destination value. Mark any field that cannot be converted under the rules as &quot;UNMAPPED&quot; with the field name. Do not guess. Map: [paste] Records: [paste]</code></pre>
+<h2 id="hypothetical-example">Hypothetical example</h2>
+<p><em>A hypothetical property-cleaning business (“Fresh Keys”, a
+fictional name) built its map for a quote-request form. Applying the map
+by hand to ten records showed that the “postcode” field sometimes
+contained a city name. The map was updated so that the form asked for
+postcode in its own field, and the automation was not switched on until
+the sample passed.</em></p>
+<h2 id="checklist-1">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every field in the automation is in
+the data map.</label></li>
+<li><label><input type="checkbox"></input>Every field has a format and a
+conversion rule.</label></li>
+<li><label><input type="checkbox"></input>The map has been checked by hand on
+ten real records.</label></li>
+<li><label><input type="checkbox"></input>Unmapped values are recorded, not
+guessed.</label></li>
+</ul>
+<h2 id="common-mistakes-1">Common mistakes</h2>
+<ul>
+<li><strong>Assuming two fields with similar names hold the same
+data.</strong></li>
+<li><strong>Dates without a time zone decision.</strong></li>
+<li><strong>Free text sent directly to fields that need a fixed
+list.</strong></li>
+</ul>
+<h1 id="chapter-3-design-cards">Chapter 3: Design Cards</h1>
+<p>A design card is a one-page specification for an automation. It is
+written before building and updated after testing. It is what allows
+you, or someone else, to understand, change or switch off the automation
+later. Without a design card, an automation becomes a black box that
+works until it does not.</p>
+<h2 id="the-design-card-fields">The design card fields</h2>
+<ol type="1">
+<li><strong>Name and purpose:</strong> what the automation does, in one
+sentence, and why it is worth doing.</li>
+<li><strong>Owner:</strong> the named person responsible for the
+automation and its log.</li>
+<li><strong>Trigger:</strong> the exact event that starts it, and its
+frequency.</li>
+<li><strong>Steps:</strong> the actions in order, each with its
+condition.</li>
+<li><strong>Data map:</strong> a link to the map from Chapter 2.</li>
+<li><strong>AI step (if any):</strong> the task, the allowed labels or
+output format, the validation rule, and the human approval point
+(Chapter 5).</li>
+<li><strong>Human approval points:</strong> each step where a person
+must act before the next step runs.</li>
+<li><strong>Errors and logs:</strong> what happens when a step fails,
+where the log is kept, and who is alerted (Chapter 7).</li>
+<li><strong>Test record:</strong> the date of each test and its result
+(Chapter 6).</li>
+<li><strong>Switch-off step:</strong> how to stop the automation in
+under five minutes.</li>
+<li><strong>Cost:</strong> the number of runs per month and the cost
+basis (Chapter 8).</li>
+<li><strong>Last review date.</strong></li>
+</ol>
+<h2 id="writing-steps-in-plain-words">Writing steps in plain words</h2>
+<p>Each step is written as: “When [condition], [action] using [data],
+and record [result] in [log].” Avoid vague steps such as “process the
+enquiry”. A step that a person could not perform from the card is not
+clear enough.</p>
+<h2 id="keeping-cards-current">Keeping cards current</h2>
+<p>Update the card when a step changes, when a test fails, or when a
+platform changes its features. A card with a last-review date older than
+three months is marked for review.</p>
+<h4 id="prompt-untested-in-this-environment-1">Prompt (untested in this
+environment)</h4>
+<pre><code>Write a design card in the twelve fields below for this automation: [describe trigger and steps in your own words]. Write each step in the form &quot;When [condition], [action] using [data], and record [result] in [log]&quot;. Mark any field you cannot complete as TO CONFIRM. Do not add steps not described. Fields: [paste the twelve field names]</code></pre>
+<h2 id="hypothetical-example-1">Hypothetical example</h2>
+<p><em>A hypothetical bookshop (“Page Turn”, a fictional name) wrote a
+design card for its special-order alert: when a special order arrives,
+notify the shop assistant and log it. The card’s step list showed a
+missing condition: the alert also fired for orders cancelled before
+arrival. The condition was added and tested before use.</em></p>
+<h2 id="checklist-2">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every automation has a design card
+before it is built.</label></li>
+<li><label><input type="checkbox"></input>Each step is written in plain words
+with its condition.</label></li>
+<li><label><input type="checkbox"></input>Human approval points and the
+switch-off step are on the card.</label></li>
+<li><label><input type="checkbox"></input>The card has a last-review
+date.</label></li>
+</ul>
+<h2 id="common-mistakes-2">Common mistakes</h2>
+<ul>
+<li><strong>Writing the card after building, from memory.</strong></li>
+<li><strong>Steps that describe outcomes rather than
+actions.</strong></li>
+<li><strong>No switch-off step.</strong></li>
+</ul>
+<h1 id="chapter-4-building-your-first-automation">Chapter 4: Building
+Your First Automation</h1>
+<p>Your first automation should be small, low-risk and useful. A good
+first project moves information from one place to another, sends one
+standard message, or collects data for a person to review. This chapter
+walks through the build method in general terms that apply to any
+no-code workflow builder, so that you can apply it to the tool you
+choose.</p>
+<h2 id="choose-the-first-project">Choose the first project</h2>
+<p>Pick a process that passes these tests:</p>
+<ul>
+<li>It happens at least weekly, so you will see results quickly.</li>
+<li>Its inputs come from one source with consistent data.</li>
+<li>Its output can be checked by a person in a few minutes.</li>
+<li>A mistake is annoying, not costly.</li>
+</ul>
+<p>Good first projects include: adding form submissions to a sheet with
+a notification, creating a weekly summary from a sheet, and sending a
+standard reminder for a fixed date from a list.</p>
+<h2 id="the-build-steps">The build steps</h2>
+<ol type="1">
+<li><strong>Write the design card</strong> (Chapter 3), including the
+data map (Chapter 2).</li>
+<li><strong>Create a test copy</strong> of every source and destination
+you will use: a test sheet, a test form, a test mailbox. Never build
+against live customer data.</li>
+<li><strong>Set the trigger</strong> using the test source. Confirm the
+trigger fires once for one new record.</li>
+<li><strong>Add each step in order.</strong> After each step, run the
+flow with one record and check the output before adding the next
+step.</li>
+<li><strong>Add conditions</strong> from the design card, one at a time,
+and test each.</li>
+<li><strong>Add the log step</strong> so that every run records its
+outcome, even a failure.</li>
+<li><strong>Add the approval point</strong> if the card requires
+one.</li>
+<li><strong>Run the full test matrix</strong> (Chapter 6) before
+connecting the live source.</li>
+</ol>
+<h2 id="keep-the-first-build-simple">Keep the first build simple</h2>
+<p>Resist the urge to add every idea at once. A first automation with
+four steps that works is worth more than a ten-step automation that
+fails in unknown ways.</p>
+<h2 id="going-live">Going live</h2>
+<p>Switch from test to live only when all the tests on the card have
+passed. Start with the live source switched on for one day and check
+every output by hand. Then leave it running and check the log on the
+schedule in Chapter 7.</p>
+<h2 id="prompt-check-the-build-against-the-design-card-untested-in-this-environment">Prompt:
+Check the build against the design card (untested in this
+environment)</h2>
+<h4 id="prompt-untested-in-this-environment-2">Prompt (untested in this
+environment)</h4>
+<pre><code>Here is my design card (below) and a description of the flow as I built it. Compare the two step by step. List each step on the card that is missing from the flow, each flow step that is not on the card, and each condition that differs. Do not suggest changes to the card. Card: [paste] Flow: [paste]</code></pre>
+<h2 id="hypothetical-example-2">Hypothetical example</h2>
+<p><em>A hypothetical dog-walking service (“Walk Circle”, a fictional
+name) built a first automation that added form bookings to a sheet and
+sent the owner a notification. The first test fired twice for one
+booking because the trigger was set to “new row or updated row”. The
+owner changed the trigger to new rows only, retested, and then switched
+the live form on for one day with a manual check of every row.</em></p>
+<h2 id="checklist-3">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The first project is small, weekly
+and low-risk.</label></li>
+<li><label><input type="checkbox"></input>I built against a test copy, not
+live data.</label></li>
+<li><label><input type="checkbox"></input>Each step was tested before the next
+was added.</label></li>
+<li><label><input type="checkbox"></input>The live switch-on was checked by
+hand.</label></li>
+</ul>
+<h2 id="common-mistakes-3">Common mistakes</h2>
+<ul>
+<li><strong>Building against live customer data.</strong></li>
+<li><strong>Adding many steps before testing any.</strong></li>
+<li><strong>Switching on live without a manual check of the first
+outputs.</strong></li>
+</ul>
+<h1 id="chapter-5-ai-steps-with-validation">Chapter 5: AI Steps with
+Validation</h1>
+<p>An AI step is a point in an automation where a language model reads
+some input and returns an output: a label, an extracted field, a summary
+or a draft message. Used well, it handles messy text that rules cannot.
+Used carelessly, it returns plausible output that the next step treats
+as fact. This chapter sets the rules for AI steps: bounded tasks, fixed
+output formats, validation after every AI step, and a human approval
+point where the output affects a person or money.</p>
+<h2 id="bounded-tasks">Bounded tasks</h2>
+<p>Give each AI step one narrow task with a fixed output. Good
+examples:</p>
+<ul>
+<li>Label an enquiry as one of five categories.</li>
+<li>Extract the date and amount from a receipt into named fields.</li>
+<li>Draft a reminder from a template and the fields provided.</li>
+</ul>
+<p>Poor examples: “decide what to do with this customer”, “write
+whatever the customer needs”, “summarise everything”. These have no
+limits to validate against.</p>
+<h2 id="fixed-output-formats">Fixed output formats</h2>
+<p>Ask for output in a fixed structure the next step can read: a single
+label from a list, a JSON object with named fields, or a table with set
+columns. Free-form output makes validation impossible.</p>
+<h4 id="prompt-untested-in-this-environment-3">Prompt (untested in this
+environment)</h4>
+<pre><code>Classify the enquiry below into exactly one label from this list: [label list]. Return only the label. If none fits, return OTHER. Enquiry: [paste]</code></pre>
+<h2 id="validation-after-every-ai-step">Validation after every AI
+step</h2>
+<p>Validation is a rule the automation applies to the output before it
+uses it:</p>
+<ul>
+<li><strong>Allowed values:</strong> the label must be in the list;
+otherwise route to a review queue.</li>
+<li><strong>Presence:</strong> required fields must be present and
+non-empty.</li>
+<li><strong>Format:</strong> dates, numbers and emails must match their
+format.</li>
+<li><strong>Consistency:</strong> an extracted total must equal the sum
+of its extracted lines, where both exist.</li>
+</ul>
+<p>When validation fails, the item goes to a review queue with the
+reason, not to the next step. This is the main protection against
+confident errors.</p>
+<h2 id="approval-points">Approval points</h2>
+<p>Put a human approval point before any AI output that:</p>
+<ul>
+<li>sends a message to a customer;</li>
+<li>changes a record that affects money or a commitment;</li>
+<li>makes a decision about a person.</li>
+</ul>
+<p>The approval step shows the output next to its source, so the
+approver can check it in seconds.</p>
+<h2 id="testing-ai-steps">Testing AI steps</h2>
+<p>Test an AI step with at least twenty real examples, including unclear
+ones, and record the output for each. Count the correct, incorrect and
+unclear results. Set the rule for when the step is trusted (for example,
+no incorrect results in the last fifty items, with unclear items routed
+to review). Repeat the test after any change to the prompt or the
+model.</p>
+<h2 id="hypothetical-example-3">Hypothetical example</h2>
+<p><em>A hypothetical car-repair garage (“Bay Two”, a fictional name)
+used an AI step to label incoming service requests as brakes, engine,
+electrical, bodywork, or other. In the first test of 30 requests, 26
+were labelled correctly, 2 were incorrect, and 2 were marked unclear.
+The garage routed unclear items and incorrect-risk items to the
+manager’s review, and kept the step for labels only.</em></p>
+<p>The counts belong to this hypothetical example.</p>
+<h2 id="checklist-4">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each AI step has one bounded task
+and a fixed output format.</label></li>
+<li><label><input type="checkbox"></input>Validation runs after every AI step,
+with a review queue.</label></li>
+<li><label><input type="checkbox"></input>Approval points are placed before
+any customer or money action.</label></li>
+<li><label><input type="checkbox"></input>The step is tested on at least
+twenty examples, with the results recorded.</label></li>
+</ul>
+<h2 id="common-mistakes-4">Common mistakes</h2>
+<ul>
+<li><strong>Letting unvalidated AI output move to the next
+step.</strong></li>
+<li><strong>Open-ended tasks with no limits.</strong></li>
+<li><strong>Testing only the easy examples.</strong></li>
+</ul>
+<h1 id="chapter-6-the-testing-matrix">Chapter 6: The Testing Matrix</h1>
+<p>A testing matrix is a list of cases, each with an input, an expected
+result and a recorded actual result. It is the difference between an
+automation you trust and one you hope works. This chapter sets out the
+standard cases for every automation, how to run them without writing
+code, and how to decide when an automation is ready to go live.</p>
+<h2 id="the-standard-cases">The standard cases</h2>
+<p>Every automation is tested with these eight cases, at minimum:</p>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Case</th>
+<th>Input</th>
+<th>Expected result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Normal case</td>
+<td>A complete, valid record</td>
+<td>Every step runs; output as designed</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Missing required field</td>
+<td>A record without a required field</td>
+<td>Record goes to the exception route; no output sent</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Wrong format</td>
+<td>A date or amount in an unexpected format</td>
+<td>Conversion applied, or exception route</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Duplicate</td>
+<td>The same record sent twice</td>
+<td>Only one output; duplicate logged</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Edge value</td>
+<td>Zero, the largest allowed value, empty text</td>
+<td>Behaves as designed</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Unexpected label or value</td>
+<td>A value not on any fixed list</td>
+<td>Review route; not guessed</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Human route</td>
+<td>A case the card says needs approval</td>
+<td>Approval requested; nothing sent</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Forced failure</td>
+<td>A connection turned off for one step</td>
+<td>Failure logged; alert sent; no partial output</td>
+</tr>
+</tbody>
+</table>
+<p>Add cases for each condition on the design card.</p>
+<h2 id="running-the-matrix">Running the matrix</h2>
+<ol type="1">
+<li>Prepare the test records in the test copy of the sources.</li>
+<li>Write the expected result for each case in the matrix before running
+it.</li>
+<li>Run each case once. Record the actual result, the time and the run
+identifier.</li>
+<li>Mark each case PASS or FAIL. Do not mark a case PASS if any part of
+the expected result is missing.</li>
+<li>Fix each failure, then re-run the whole matrix, not just the failed
+case.</li>
+</ol>
+<h2 id="the-go-live-rule">The go-live rule</h2>
+<p>An automation goes live only when every case has passed on the
+current version of the design card and the flow. Record the date and
+version. Any change to the flow restarts the matrix.</p>
+<h4 id="prompt-untested-in-this-environment-4">Prompt (untested in this
+environment)</h4>
+<pre><code>Here is my testing matrix (below) with expected and actual results. For each case, state PASS or FAIL. Mark a case FAIL if any part of the expected result is missing from the actual result. Do not interpret causes. Matrix: [paste]</code></pre>
+<h2 id="hypothetical-example-4">Hypothetical example</h2>
+<p><em>A hypothetical dental-practice booking assistant (“Chairside”, a
+fictional name) ran the matrix before go-live. Case 4 (duplicate)
+failed: the same booking request was added twice when the form was
+submitted twice. The owner added a check on the request identifier,
+re-ran all eight cases, and all passed. The live switch-on was made the
+following day.</em></p>
+<h2 id="checklist-5">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>All eight standard cases are in the
+matrix.</label></li>
+<li><label><input type="checkbox"></input>Expected results are written before
+each run.</label></li>
+<li><label><input type="checkbox"></input>Failures are fixed and the whole
+matrix is re-run.</label></li>
+<li><label><input type="checkbox"></input>The go-live date and version are
+recorded.</label></li>
+</ul>
+<h2 id="common-mistakes-5">Common mistakes</h2>
+<ul>
+<li><strong>Testing only the normal case.</strong></li>
+<li><strong>Re-running only the failed case after a fix.</strong></li>
+<li><strong>Going live with a failed case explained away.</strong></li>
+</ul>
+<h1 id="chapter-7-errors-logs-and-alerts">Chapter 7: Errors, Logs and
+Alerts</h1>
+<p>Automations fail. A connection drops, a field changes name, a
+customer enters an unexpected value, or an external service is
+unavailable. The difference between a manageable failure and a serious
+one is whether anyone knows it happened, what it affected, and how to
+recover. This chapter sets out the error routes, the log standard, the
+alert rule, and the weekly check that keeps failures visible.</p>
+<h2 id="three-error-routes">Three error routes</h2>
+<p>Every automation has three routes for problems:</p>
+<ol type="1">
+<li><strong>Exception route:</strong> records that fail validation go to
+a list for a person to fix. Nothing is sent or changed for them.</li>
+<li><strong>Retry route:</strong> temporary failures (a service
+unavailable) are retried a fixed number of times, with the wait between
+tries written down.</li>
+<li><strong>Alert route:</strong> any failure that is not resolved by
+the first two routes sends an alert to the named owner.</li>
+</ol>
+<h2 id="the-log-standard">The log standard</h2>
+<p>Every run writes one log line with: run identifier, date and time,
+automation name and version, trigger record identifier, outcome
+(success, exception, retried, failed), the step that failed (if any),
+and the message text for the failure. Logs are kept for the period your
+record rules require.</p>
+<p>Logs must not contain full customer data where a record identifier is
+enough. Use identifiers in logs and keep personal data in the source
+system.</p>
+<h2 id="the-alert-rule">The alert rule</h2>
+<p>An alert should be sent when:</p>
+<ul>
+<li>an automation fails and is not retried successfully;</li>
+<li>the exception queue has more items than a threshold you set;</li>
+<li>an automation has not run when it should have.</li>
+</ul>
+<p>Write the alert message in one line that names the automation, the
+time and the record identifier. An alert that cannot be acted on is
+noise.</p>
+<h2 id="the-weekly-check">The weekly check</h2>
+<p>Once a week, the owner reviews: the number of runs, the number of
+exceptions and failures, the oldest unresolved exception, and any
+automation that did not run on schedule. Record the check in the log,
+with the date and the initials of the person who did it.</p>
+<h4 id="prompt-untested-in-this-environment-5">Prompt (untested in this
+environment)</h4>
+<pre><code>From this run log for the last seven days (run ID, automation, outcome, step), produce a summary table: total runs per automation, count of success, exception, retried and failed outcomes, and the rate of each (show arithmetic). List any automation with no run in the period. Log: [paste]</code></pre>
+<h2 id="hypothetical-example-5">Hypothetical example</h2>
+<p><em>A hypothetical wedding-stationery shop (“Ink &amp; Vow”, a
+fictional name) had an automation that emailed order confirmations. The
+weekly log check showed three failed runs in one week, all with the same
+step error: the email service rejected messages with an empty subject.
+The owner added a default subject, re-ran the three failed records from
+the exception route, and set an alert for any future failure.</em></p>
+<h2 id="checklist-6">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every automation has exception,
+retry and alert routes.</label></li>
+<li><label><input type="checkbox"></input>Log lines follow the standard, and
+use record identifiers.</label></li>
+<li><label><input type="checkbox"></input>Alerts name the automation, time and
+record.</label></li>
+<li><label><input type="checkbox"></input>The weekly check is
+recorded.</label></li>
+</ul>
+<h2 id="common-mistakes-6">Common mistakes</h2>
+<ul>
+<li><strong>Failures that are not logged.</strong></li>
+<li><strong>Alerts with no named recipient.</strong></li>
+<li><strong>Retrying a failure that needs a person to fix.</strong></li>
+</ul>
+<h1 id="chapter-8-credentials-and-running-cost">Chapter 8: Credentials
+and Running Cost</h1>
+<p>Two things are easy to overlook when building no-code automations:
+the access the automation has to your accounts, and the cost it adds
+every month. This chapter sets out the rules for connecting accounts
+safely, and a method for calculating running cost from the number of
+runs and steps, using the price page of the platform you use.</p>
+<h2 id="credentials-rules">Credentials rules</h2>
+<ul>
+<li>Connect each app using the account type and permissions the
+automation needs, not your administrator login.</li>
+<li>Use a dedicated service account where the platform and your policy
+allow it, so that the automation’s access can be reviewed and removed
+separately.</li>
+<li>Store passwords and keys only in the platform’s secure connection
+store. Never paste them into a sheet, a design card, a prompt or a chat
+with an AI tool.</li>
+<li>Review the list of connected accounts each quarter, and remove any
+that are no longer used.</li>
+<li>When a person who set up an automation leaves, reassign ownership
+and rotate the connections they created.</li>
+</ul>
+<h2 id="running-cost-arithmetic">Running cost arithmetic</h2>
+<p>Many platforms charge by runs, tasks, operations or executions. The
+unit differs, so read your platform’s current definition on its price
+page and record the date. Then calculate:</p>
+<p><strong>Monthly units = runs per month × billable steps per
+run</strong></p>
+<p><strong>Monthly cost = monthly units ÷ units included in plan × plan
+price, or the overage rate on units above the included
+amount</strong></p>
+<p>Keep the calculation with the design card. Recalculate when the plan,
+the volume or the number of steps changes.</p>
+<p>The worksheet in this package (EB009_cost_and_test_log.xlsx) includes
+a cost calculator with the formulas. Enter your platform’s own figures;
+the book does not provide any.</p>
+<h4 id="prompt-untested-in-this-environment-6">Prompt (untested in this
+environment)</h4>
+<pre><code>For this automation: runs per day [number], days per month [number], billable steps per run [number, as the platform defines a billable step]. Included units in my plan [number], plan price [amount], overage rate per unit [amount]. Calculate monthly units, units above the included amount, and monthly cost. Show arithmetic. Do not assume any figure not given.</code></pre>
+<h2 id="cost-and-value">Cost and value</h2>
+<p>Compare the monthly cost with the time saved, using the measured time
+from before and after, net of the checking time. An automation that
+costs more in platform fees than it saves in time is a decision to
+review, not automatically to switch off, because it may reduce errors.
+Record the reason in the decision log.</p>
+<h2 id="hypothetical-example-6">Hypothetical example</h2>
+<p><em>A hypothetical accountancy-admin service (“Ledger Lane”, a
+fictional name) calculated the monthly units for its document-filing
+automation: 20 documents a day, 22 working days, 4 billable steps per
+document, giving 1,760 units a month. The owner read the plan’s included
+units and overage rate on the vendor’s page on the day of the
+calculation and recorded both with the date. The calculation showed the
+plan’s included units were enough for the current volume.</em></p>
+<p>The volume figures belong to the example only.</p>
+<h2 id="checklist-7">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each connection uses the minimum
+access needed.</label></li>
+<li><label><input type="checkbox"></input>No credentials appear in documents,
+sheets, prompts or chats.</label></li>
+<li><label><input type="checkbox"></input>Connected accounts are reviewed
+quarterly.</label></li>
+<li><label><input type="checkbox"></input>Running cost is calculated from the
+platform’s current definitions, with the date.</label></li>
+</ul>
+<h2 id="common-mistakes-7">Common mistakes</h2>
+<ul>
+<li><strong>Using an administrator login for every
+connection.</strong></li>
+<li><strong>Pasting keys into a sheet to share a design.</strong></li>
+<li><strong>Guessing a platform’s billing unit.</strong></li>
+</ul>
+<h1 id="chapter-9-change-control-and-maintenance">Chapter 9: Change
+Control and Maintenance</h1>
+<p>An automation that works today will need changing: a form gets a new
+field, a supplier changes its file format, a plan changes its limits, a
+staff member wants one more step. Each change is a risk, because it can
+break something that was working. Change control is a simple routine
+that makes changes safe: every change is written, tested, approved and
+logged, and the previous version can be restored.</p>
+<h2 id="the-change-routine">The change routine</h2>
+<ol type="1">
+<li><strong>Request:</strong> the change is written on the design card’s
+change log, with the reason and the owner’s approval.</li>
+<li><strong>Change copy:</strong> the change is made on a copy of the
+automation, not on the live version.</li>
+<li><strong>Test:</strong> the matrix from Chapter 6 is re-run in
+full.</li>
+<li><strong>Approve:</strong> the owner approves the change in writing,
+with the date and the test record.</li>
+<li><strong>Deploy:</strong> the change replaces the live version. The
+previous version is kept.</li>
+<li><strong>Watch:</strong> the log is checked daily for three working
+days after the change.</li>
+<li><strong>Close:</strong> the change log entry is marked complete,
+with the outcome.</li>
+</ol>
+<h2 id="versions">Versions</h2>
+<p>Give each version a number and keep the previous version, either as a
+copy or as the platform’s version history. Restoring a previous version
+should take minutes, and should be tested once.</p>
+<h2 id="maintenance-schedule">Maintenance schedule</h2>
+<ul>
+<li><strong>Weekly:</strong> log check (Chapter 7).</li>
+<li><strong>Monthly:</strong> review the exception queue, the running
+cost and the count of runs against plan.</li>
+<li><strong>Quarterly:</strong> review credentials (Chapter 8), the
+design cards and the test matrix, and retire any automation no longer
+needed.</li>
+<li><strong>When a source or destination changes:</strong> re-run the
+matrix before the next live run.</li>
+</ul>
+<h2 id="when-to-stop-or-hand-over">When to stop or hand over</h2>
+<p>Stop an automation when its process has ended, when its error rate
+stays above the level you set after two changes, or when its running
+cost exceeds its value by a margin you have agreed. If the process has
+become complex enough to need a developer, hand the design card to one,
+and keep the matrix and the log.</p>
+<h4 id="prompt-untested-in-this-environment-7">Prompt (untested in this
+environment)</h4>
+<pre><code>Here is a change request for this automation (below), its current design card and the matrix results. Summarise: what changes in the steps, which matrix cases must be re-run, and what the owner must approve. Do not approve or deploy anything. Request: [paste] Card: [paste] Matrix: [paste]</code></pre>
+<h2 id="hypothetical-example-7">Hypothetical example</h2>
+<p><em>A hypothetical pet-grooming booking business (“Groom Diary”, a
+fictional name) changed its confirmation automation to add a new
+appointment field. The owner made the change on a copy, re-ran all eight
+cases, and found that the duplicate case failed because the new field
+was not part of the duplicate check. The check was updated, the full
+matrix re-run and passed, and the change was approved and
+deployed.</em></p>
+<h2 id="checklist-8">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every change is written, copied,
+tested, approved and logged.</label></li>
+<li><label><input type="checkbox"></input>The previous version is kept and its
+restoration has been tested.</label></li>
+<li><label><input type="checkbox"></input>The maintenance schedule is in the
+calendar.</label></li>
+<li><label><input type="checkbox"></input>Stop and hand-over rules are
+written.</label></li>
+</ul>
+<h2 id="common-mistakes-8">Common mistakes</h2>
+<ul>
+<li><strong>Editing the live automation directly.</strong></li>
+<li><strong>Re-running only the changed step.</strong></li>
+<li><strong>No record of who approved a change.</strong></li>
+</ul>
+<h1 id="chapter-10-rollout-and-the-automation-portfolio">Chapter 10:
+Rollout and the Automation Portfolio</h1>
+<p>Automation is most useful as a portfolio: a set of automations, each
+with a design card, a test record and an owner, managed together. This
+final chapter sets out a 90-day rollout that adds automations one at a
+time, and a portfolio review that decides what to keep, change or
+retire.</p>
+<h2 id="the-90-day-rollout">The 90-day rollout</h2>
+<ul>
+<li><strong>Days 1–20:</strong> map three to five processes (Chapter 1).
+Choose the first project (Chapter 4). Write the data map and design card
+(Chapters 2–3).</li>
+<li><strong>Days 21–45:</strong> build the first automation on a test
+copy. Run the matrix (Chapter 6). Go live with a manual check of every
+output for the first week.</li>
+<li><strong>Days 46–75:</strong> add the AI step to one automation if
+the process needs it, following Chapter 5. Set up the error routes and
+alerts (Chapter 7). Start the weekly log check.</li>
+<li><strong>Days 76–90:</strong> complete the first portfolio review.
+Choose the second automation from the map, and repeat the method.</li>
+</ul>
+<p>Exit check at day 90: at least one automation is live with a passing
+matrix, its log is checked weekly, its running cost is calculated, and
+its design card has a review date.</p>
+<h2 id="the-portfolio-register">The portfolio register</h2>
+<p>Keep one register with a line per automation: name, purpose, owner,
+status (testing, live, paused, retired), design card location, last
+matrix date, last log check, monthly running cost, and the decision for
+the next review.</p>
+<h2 id="the-portfolio-review">The portfolio review</h2>
+<p>Review the register each quarter with four questions:</p>
+<ol type="1">
+<li>Is the automation still used by the process it serves?</li>
+<li>Is its error rate within the limit on its card?</li>
+<li>Is its running cost justified by the time saved, measured against
+the baseline?</li>
+<li>Are its credentials and owner still correct?</li>
+</ol>
+<p>Each automation receives one decision: keep, change, pause or retire.
+Record the decision and its reason.</p>
+<h4 id="prompt-untested-in-this-environment-8">Prompt (untested in this
+environment)</h4>
+<pre><code>From this portfolio register (below), produce a one-page review table: automation, status, error rate (from the log totals), monthly running cost, measured time saved per month, and a suggested decision category (keep, change, pause, retire) with the reason from the data given. The owner decides. Register: [paste]</code></pre>
+<h2 id="hypothetical-example-8">Hypothetical example</h2>
+<p><em>A hypothetical events-hire business (“Stage Crew”, a fictional
+name) completed the 90-day rollout with two live automations: enquiry
+intake and availability confirmation. The first portfolio review found
+that the availability confirmation had a higher exception rate than the
+intake, because one calendar field used free text. The owner changed the
+field to a fixed list, re-ran the matrix, and kept the
+automation.</em></p>
+<h2 id="closing-note">Closing note</h2>
+<p>No-code automation is a set of ordinary business disciplines applied
+to workflows: clear purpose, clean data, tests, controls, costs and
+review. The tools will change. The method in this book is designed to
+outlast any single product.</p>
+<h1 id="references">References</h1>
+<p>Accessed 28 November 2026. Competitor and platform information is
+recorded in research/COMPETITOR_SCAN.md. Platform features, plans,
+limits and prices change frequently and are not stated as facts in this
+book; check each vendor’s current documentation and price page before
+any decision. Data-protection, security and sector rules apply to
+automations that handle personal or financial data.</p>
+<h1 id="glossary">Glossary</h1>
+<p><strong>AI step.</strong> A point in an automation where a language
+model reads input and returns a bounded output.</p>
+<p><strong>Change control.</strong> The routine for making, testing,
+approving and logging changes to a live automation.</p>
+<p><strong>Data map.</strong> A table recording each field, its source,
+destination, format and conversion rule.</p>
+<p><strong>Design card.</strong> A one-page specification for an
+automation, updated after testing.</p>
+<p><strong>Exception route.</strong> The path for records that fail
+validation; they go to a person for correction.</p>
+<p><strong>Test matrix.</strong> A list of test cases with expected and
+actual results, recorded for each run.</p>
+<p><strong>Trigger.</strong> The event that starts an automation.</p>
+</body>
+</html>

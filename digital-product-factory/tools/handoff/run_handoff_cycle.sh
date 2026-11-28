@@ -81,6 +81,7 @@ import json, os, sys, tempfile
 path, remote, now, rlist, newfile = sys.argv[1:6]
 remote_reviews = [l.strip() for l in open(rlist) if l.strip()]
 d = json.load(open(path)) if os.path.exists(path) else {"reviews": {}}
+d.setdefault("reviews", {})  # migrate pre-lifecycle state files (they held no reviews)
 new = []
 for r in remote_reviews:
     if r not in d["reviews"]:
@@ -90,7 +91,7 @@ fd, tmp = tempfile.mkstemp(dir=os.path.dirname(path)); os.write(fd, json.dumps(d
 open(newfile, "w").write("\n".join(new) + ("\n" if new else ""))
 PY
 NEW="$(cat "$DIR/last_new.txt" 2>/dev/null)"; LOCAL="$(git rev-parse HEAD)"
-PENDING=$(python3 -c "import json;d=json.load(open('$STATE'));print(sum(1 for v in d['reviews'].values() if v['status']=='pending'))")
+PENDING=$(python3 -c "import json;d=json.load(open('$STATE'));print(sum(1 for v in d.get('reviews',{}).values() if v.get('status')=='pending'))")
 {
   echo "# Handoff run $NOW"
   echo "- Branch: $BRANCH   Local HEAD: ${LOCAL:0:10}   Remote HEAD: ${REMOTE:0:10}"

@@ -23,3 +23,7 @@
 - NOT approved for publication: human editorial QA, price decision (no verified INR Kindle price), live prompt testing and vendor re-verification pending.
 - OECD and CII–ISB figures excluded because the primary pages returned HTTP 403.
 - EB002–EB010: not started in this checkpoint.
+
+## EB002 build checkpoint (28 Nov 2026)
+- EB002 manuscript (12 chapters, ~7,000 words), worksheets, bonus prompts, PDF/EPUB/DOCX/Markdown, covers and ZIP built with tools/build_book.py. QA: ebooks/EB002/qa/QA_REPORT.md. Not approved for sale.
+- Next: EB003 using the same tool.

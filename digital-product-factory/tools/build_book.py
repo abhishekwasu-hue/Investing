@@ -38,9 +38,13 @@ Prompts in this book were drafted for this edition. Prompts are marked **unteste
 Trademarks belong to their owners. Mention of a tool does not imply endorsement.
 """
 
+def keep_prompt_labels(text):
+    # Prompt labels become headings so they stay on the same page as their code block.
+    return re.sub(r"^\*\*(Prompt[^*]*)\*\*\s*$", lambda m: "#### " + m.group(1).rstrip(":"), text, flags=re.M)
+
 def combined():
     refs = (MS / "references-glossary.md").read_text()
-    body = front_md() + "\n\n" + "\n\n".join(Path(c).read_text() for c in chapters()) + "\n\n" + refs
+    body = front_md() + "\n\n" + "\n\n".join(keep_prompt_labels(Path(c).read_text()) for c in chapters()) + "\n\n" + refs
     (TMP / "combined.md").write_text(body)
     shutil.copy(TMP / "combined.md", OUT / f"{ID}_manuscript.md")
     return TMP / "combined.md"
@@ -53,6 +57,7 @@ body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.
 h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:22pt;margin:0 0 14pt;border-bottom:3px solid var(--accent);padding-bottom:8pt;page-break-before:always}
 h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
 h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
 p{margin:0 0 7pt}
 a{color:var(--accent);text-decoration:none}
 pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
@@ -159,10 +164,12 @@ def extract_prompts():
     n = 0
     for c in chapters():
         lines = Path(c).read_text().split("\n")
-        i = 0
+        i = 0; heading = Path(c).stem
         while i < len(lines):
+            if lines[i].startswith("#"):
+                heading = lines[i].lstrip("#").strip()
             if lines[i].startswith("**Prompt"):
-                title = lines[i].strip("*").replace("**", "")
+                title = heading
                 j = i + 1
                 while j < len(lines) and not lines[j].startswith("```"): j += 1
                 k = j + 1
@@ -170,7 +177,7 @@ def extract_prompts():
                 while k < len(lines) and not lines[k].startswith("```"):
                     block.append(lines[k]); k += 1
                 n += 1
-                out += ["", f"## P{n:02d} {title.split(':',1)[-1].strip(' (untested in this environment)').strip()}", "```"] + block + ["```"]
+                out += ["", f"## P{n:02d} {title}", "```"] + block + ["```"]
                 i = k
             i += 1
     p = TMP / "bonus.md"; p.write_text("\n".join(out) + "\n"); print("prompts extracted:", n)

@@ -1,0 +1,10 @@
+Item,Value,Notes
+Working weeks per year,46,After holidays and illness allowance
+Sellable hours per week,22,After admin and planning (about 30-40% off)
+Billable capacity (hours per year),1012,Working weeks x sellable hours
+Target annual revenue (your currency),40000,Your own target
+Required average rate per billable hour,39.5256916996047,Compare with your floor rate
+Reserve share kept unplanned,0.3,Chapter 4
+Plannable hours per week,15.4,Sellable hours minus reserve
+,,
+Note: all figures are hypothetical. Replace with your own.,,

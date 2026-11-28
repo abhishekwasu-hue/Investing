@@ -18,3 +18,23 @@ Start EB001 first for shared editorial workflow; other nine research tracks open
 User-approved experimental approach; buyer interviews no longer a mandatory pre-production gate for this ebook portfolio. Test independently researched INR/USD prices, record actual impressions, visits, paid orders, refunds, fees, CAC and contribution. No fabricated data or guaranteed revenue. Set spend caps and obtain applicable commercial permissions before paid launch. No store or advertising work in current research stage. Decide retain/revise/stop from actual results; do not interpret zero sales without traffic context.
 ## Research rule
 No research = no factual recommendation. Mark unknowns explicitly. Prior claims must be rechecked before manuscript use. Each title has independent source register and competitor research before writing. Prices remain pending.
+
+
+## SERIES 02 — Little Genius Discovery Series (children's education), working titles
+Status for every row: planned. Gates G1–G6 in series02-childrens/spec/CHILDREN_PUBLISHING_STANDARD.md are not met. No illustrations, worksheets or manuscripts exist yet. Titles are unverified: see series02-childrens/research/TITLE_AVAILABILITY_2026-11-28.md (close existing titles found for most rows). No prices set.
+
+| ID | Working title | Status |
+|---|---|---|
+| EB011 | My First Amazing Science Adventure | Planned; title and illustration gates blocked |
+| EB012 | Math Magic: The Kingdom of Numbers | Planned; title collision (HIGH) |
+| EB013 | Alphabet Safari: A to Z Adventure | Planned; title collision (HIGH) |
+| EB014 | Little Explorer: Wonders of Our World | Planned; title collision (HIGH) |
+| EB015 | Mission Space: Beyond the Stars | Planned; title collision (HIGH) |
+| EB016 | The Incredible Journey Inside My Body | Planned; title collision (HIGH) |
+| EB017 | Wild Wonders: Adventures in the Animal Kingdom | Planned; title similarity (medium-high) |
+| EB018 | Brain Booster: The Ultimate Puzzle Adventure | Planned; title collision (HIGH) |
+| EB019 | Little Inventors: Create, Build & Discover | Planned; series name collision (HIGH) |
+| EB020 | My Superpower: Big Feelings, Brave Hearts | Planned; title collision (HIGH) |
+
+## Business series status (SERIES 01)
+EB001 V2.1 (build complete; see ebooks/EB001/v2). EB002–EB010: V1 builds exist; they have NOT yet been moved to the validated business template. Publication approval pending for all books.

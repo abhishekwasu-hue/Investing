@@ -63,3 +63,13 @@
 - Not approved for sale or publication. No author name or imprint printed (owner decision).
 - Next: owner decisions in QUESTIONS.md (Q13–Q16). Gold-standard template extracted to tools/publishing_template/. Other nine books not yet moved to this standard, per instruction.
 - Handoff runner: tools/handoff/run_handoff_cycle.sh (tested: lock, fetch, state; idempotent on a run with no new reviews; new-review detection path not yet exercised with a real reviewer file).
+
+## V2.1 and handoff checkpoint (28 Nov 2026)
+- EB001 V2.1: targeted prose and decision frameworks in chapters 2, 8, 9, 10, 11, 12; chapter 10 rewritten; five unsupported generalisations removed; baseline wording aligned; per-chapter review record in ebooks/EB001/v2/qa/chapter_review_v21.md.
+- Design: practical-assignment boxes now travel with takeaways (no isolated boxes found); chapter 5 table narrowed. Phone (375 px) and tablet (768 px) SIMULATED viewport tests in Chromium: no horizontal overflow. Not a physical device test.
+- Prompts: STATIC rule-based check (not live model tests): 42 prompts, 42 pass after adding privacy, verification and output-shape clauses to 21 prompts. Results: ebooks/EB001/v2/qa/static_prompt_check.md. No model endpoint is available; all prompts remain untested.
+- QA rerun: EPUBCheck 0 errors/0 warnings; DOCX renders (59 pages); PDFs free of "undefined" text and orphaned labels; toolkit formulas recalculated; ZIP testzip OK; manifest includes the ZIP and matches all hashes.
+- Handoff runner: lifecycle pending → processed (requires correction commits on the remote branch) → completed (requires VERIFIED evidence); lock, failure recovery, checkpoint persistence and corrupt-state refusal tested in isolation (14/14, tools/handoff/test_results.md). NOT tested: a real Claude Code invocation.
+- SERIES 02 (children's education): title check found close existing titles for 8 of 10 titles and a series-name collision; production standard written; no children's books produced (gates G1–G6 unmet).
+- Not done: business template applied to EB002–EB010; EB011 manufacturing; EB012–EB020; core prose rewrite of every chapter; live prompt tests.
+- Publication: pending owner approval. No author name or imprint printed.

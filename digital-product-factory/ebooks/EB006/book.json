@@ -1,0 +1,24 @@
+{
+  "id": "EB006",
+  "title": "AI for Accounting & Business Finance",
+  "subtitle": "Bookkeeping Assistance, Reconciliation and Month-End Control with Human Review",
+  "accent": "#3d5a2a",
+  "kicker": "ACCOUNTING SUPPORT GUIDE",
+  "about": [
+    "This guide shows how a small business can use AI tools to support its bookkeeping: capturing documents, drafting categories for review, checking arithmetic, preparing reconciliations, and setting up a month-end routine with controls and an audit trail.",
+    "**What this book does not do.** It gives no tax advice, no accounting standard interpretation, and no legal advice. Tax treatment, tax filings, statutory accounts, payroll and financial decisions must be handled or reviewed by a qualified professional in your jurisdiction. The AI tools in this book are assistants; they do not replace an accountant or the owner's judgement.",
+    "**How to use it.** Read Chapters 1–2 first, then set up the close routine in Chapter 7. Check every number the tools produce against its source before it reaches a ledger or a report."
+  ],
+  "cover_bullets": [
+    "Document capture and categorisation drafts, with review rules",
+    "Bank reconciliation with recalculated arithmetic",
+    "Accounts receivable and payable routines",
+    "A month-end close checklist and controls",
+    "A clear line between bookkeeping support and professional advice"
+  ],
+  "cover_box": "Bookkeeping support with human review at every step. AI drafts and checks arithmetic; the owner and the accountant decide what goes into the books.",
+  "cover_title_px": 90,
+  "cover_sub_top": 900,
+  "cover_foot": "Capture · Reconcile · Close · Review",
+  "disclaimer": "General educational guidance only. Not tax, accounting, legal or financial advice. Tax rules, accounting standards and reporting obligations differ by jurisdiction and change. Consult a qualified accountant or tax adviser before filing, before preparing statutory accounts, and before any tax decision."
+}

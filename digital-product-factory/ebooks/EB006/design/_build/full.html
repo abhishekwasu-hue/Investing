@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AI for Accounting &amp; Business Finance</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{--ink:#1d2433;--muted:#5b6475;--accent:#3d5a2a;--soft:#f3f6fa}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.5pt;background:#fff;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:22pt;margin:0 0 14pt;border-bottom:3px solid var(--accent);padding-bottom:8pt;page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 7pt}
+a{color:var(--accent);text-decoration:none}
+pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:9pt;background:var(--soft);padding:0 2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:8pt 0 10pt;font-size:9pt}
+th{background:var(--accent);color:#fff;text-align:left;padding:4pt 6pt;font-family:"Helvetica Neue",Arial,sans-serif}
+td{border-bottom:1px solid #d8dee8;padding:4pt 6pt;vertical-align:top}
+tr{page-break-inside:avoid}
+blockquote{border-left:3px solid #1b7f4b;margin:8pt 0;padding:4pt 10pt;background:#eef7f1}
+ul,ol{margin:0 0 8pt 18pt;padding:0}li{margin-bottom:3pt}
+nav#TOC ul{list-style:none;margin-left:0;padding-left:0}
+nav#TOC>ul>li{margin:4pt 0;font-family:"Helvetica Neue",Arial,sans-serif}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">AI for Accounting &amp; Business Finance</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#about-this-book" id="toc-about-this-book">About this
+book</a></li>
+<li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
+<li><a href="#chapter-1-bookkeeping-foundations" id="toc-chapter-1-bookkeeping-foundations">Chapter 1: Bookkeeping
+Foundations</a></li>
+<li><a href="#chapter-2-ai-tools-in-bookkeeping-and-their-limits" id="toc-chapter-2-ai-tools-in-bookkeeping-and-their-limits">Chapter 2:
+AI Tools in Bookkeeping, and Their Limits</a></li>
+<li><a href="#chapter-3-document-capture-and-review" id="toc-chapter-3-document-capture-and-review">Chapter 3: Document
+Capture and Review</a></li>
+<li><a href="#chapter-4-bank-reconciliation" id="toc-chapter-4-bank-reconciliation">Chapter 4: Bank
+Reconciliation</a></li>
+<li><a href="#chapter-5-receivables-and-collections" id="toc-chapter-5-receivables-and-collections">Chapter 5: Receivables
+and Collections</a></li>
+<li><a href="#chapter-6-payables-and-expenses" id="toc-chapter-6-payables-and-expenses">Chapter 6: Payables and
+Expenses</a></li>
+<li><a href="#chapter-7-the-month-end-close" id="toc-chapter-7-the-month-end-close">Chapter 7: The Month-End
+Close</a></li>
+<li><a href="#chapter-8-reporting-and-the-cash-view" id="toc-chapter-8-reporting-and-the-cash-view">Chapter 8: Reporting and
+the Cash View</a></li>
+<li><a href="#chapter-9-working-with-your-accountant" id="toc-chapter-9-working-with-your-accountant">Chapter 9: Working with
+Your Accountant</a></li>
+<li><a href="#chapter-10-controls-audit-trail-and-privacy" id="toc-chapter-10-controls-audit-trail-and-privacy">Chapter 10:
+Controls, Audit Trail and Privacy</a></li>
+<li><a href="#references" id="toc-references">References</a></li>
+<li><a href="#glossary" id="toc-glossary">Glossary</a></li>
+</ul>
+</nav>
+<h1 id="about-this-book">About this book</h1>
+<p>This guide shows how a small business can use AI tools to support its
+bookkeeping: capturing documents, drafting categories for review,
+checking arithmetic, preparing reconciliations, and setting up a
+month-end routine with controls and an audit trail.</p>
+<p><strong>What this book does not do.</strong> It gives no tax advice,
+no accounting standard interpretation, and no legal advice. Tax
+treatment, tax filings, statutory accounts, payroll and financial
+decisions must be handled or reviewed by a qualified professional in
+your jurisdiction. The AI tools in this book are assistants; they do not
+replace an accountant or the owner’s judgement.</p>
+<p><strong>How to use it.</strong> Read Chapters 1–2 first, then set up
+the close routine in Chapter 7. Check every number the tools produce
+against its source before it reaches a ledger or a report.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>Hypothetical examples are labelled as such. Named companies in
+examples are not real businesses. Figures are quoted from cited sources
+with their stated limitations (see References).</p>
+<p>Prompts in this book were drafted for this edition. Prompts are
+marked <strong>untested</strong> unless a test record is given in the QA
+report. Test each prompt on your own examples before relying on it.</p>
+<p>General educational guidance only. Not tax, accounting, legal or
+financial advice. Tax rules, accounting standards and reporting
+obligations differ by jurisdiction and change. Consult a qualified
+accountant or tax adviser before filing, before preparing statutory
+accounts, and before any tax decision.</p>
+<p>Trademarks belong to their owners. Mention of a tool does not imply
+endorsement.</p>
+<h1 id="chapter-1-bookkeeping-foundations">Chapter 1: Bookkeeping
+Foundations</h1>
+<p>Bookkeeping is the discipline of recording every money movement in
+your business accurately, consistently and in a way you can later prove.
+It is not the same as tax preparation, and it is not the same as
+financial analysis. Good bookkeeping makes both possible: it gives an
+accountant reliable records, and it gives you a true picture of cash and
+profit.</p>
+<p>AI tools can help with the repetitive parts of bookkeeping. They
+cannot decide what a transaction is for, whether a cost is allowable for
+tax, or whether a record is complete. This chapter lays the foundations:
+the records you need, the chart of accounts that organises them, and the
+control rules that stop errors compounding.</p>
+<h2 id="the-core-records">The core records</h2>
+<p>Keep these records for every business, in one place:</p>
+<ul>
+<li><strong>Sales records:</strong> invoices issued, receipts for cash
+sales, payment processor reports.</li>
+<li><strong>Purchase records:</strong> supplier invoices, receipts,
+subscription statements.</li>
+<li><strong>Bank and card statements:</strong> the source of truth for
+money in and out.</li>
+<li><strong>Payroll records:</strong> if you have staff, these are
+handled under your payroll obligations, with professional advice.</li>
+<li><strong>Asset and loan records:</strong> equipment purchased, loans
+taken, and repayments.</li>
+<li><strong>Documents supporting each entry:</strong> the invoice or
+receipt, linked to the transaction.</li>
+</ul>
+<p>The rule: every transaction in the books must be traceable to a
+document or a bank line.</p>
+<h2 id="the-chart-of-accounts">The chart of accounts</h2>
+<p>A chart of accounts is the list of categories used to group
+transactions. A simple version for a small service business might
+include: Sales, Cost of sales, Software, Rent, Utilities, Travel, Bank
+charges, Professional fees, Owner drawings, and Unknown. Your accountant
+may require a different structure; use theirs if they provide one.</p>
+<p>Write the chart in one table with a short definition of each
+category. The definitions prevent the same cost being placed in
+different categories by different people.</p>
+<h2 id="control-rules-for-a-small-business">Control rules for a small
+business</h2>
+<ol type="1">
+<li>One person records transactions; a different person (or you) reviews
+them.</li>
+<li>Every entry has a supporting document or bank line.</li>
+<li>Unknown items are placed in an “Unknown” category, reviewed weekly,
+and never left at month-end.</li>
+<li>Changes to a closed period are recorded as adjustments with a
+reason, not by editing the original.</li>
+<li>Access to banking and accounting files is limited to people who need
+it.</li>
+</ol>
+<h2 id="hypothetical-example">Hypothetical example</h2>
+<p><em>A hypothetical design studio (“Pixel &amp; Pine”, a fictional
+name) had its costs spread across four categories in different
+spreadsheets. After defining the chart and writing the control rules,
+the owner found that software subscriptions had been recorded under
+three different names. The chart resolved the naming, and the first
+clean month took less time to close than the previous one.</em></p>
+<h2 id="checklist">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Core records are kept in one place,
+linked to transactions.</label></li>
+<li><label><input type="checkbox"></input>A chart of accounts with definitions
+is written and agreed with the accountant.</label></li>
+<li><label><input type="checkbox"></input>Control rules are written, including
+the review step.</label></li>
+<li><label><input type="checkbox"></input>Unknown items have a weekly
+review.</label></li>
+</ul>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Recording transactions without documents.</strong></li>
+<li><strong>Using categories that overlap.</strong></li>
+<li><strong>Editing closed periods silently.</strong></li>
+</ul>
+<h1 id="chapter-2-ai-tools-in-bookkeeping-and-their-limits">Chapter 2:
+AI Tools in Bookkeeping, and Their Limits</h1>
+<p>Accounting software and AI assistants now include automated
+categorisation, document reading and reconciliation suggestions. These
+features can save real time. They also make confident errors, and in
+bookkeeping an error that is not caught can flow into reports, tax
+returns and decisions. This chapter explains what AI can responsibly do
+in bookkeeping, what it cannot do, and how to decide which tool features
+to use.</p>
+<h2 id="what-ai-can-responsibly-do">What AI can responsibly do</h2>
+<ul>
+<li>Read a receipt or invoice and draft its date, supplier, amounts and
+a suggested category, for a person to check.</li>
+<li>Suggest a category for a bank line from your chart of accounts, with
+a confidence rating.</li>
+<li>Recalculate totals, differences and balances that you have given it,
+showing the arithmetic.</li>
+<li>Draft a description or a query to a supplier for a missing
+invoice.</li>
+<li>Summarise a period’s transactions for the owner’s review.</li>
+</ul>
+<h2 id="what-ai-must-not-do-alone">What AI must not do alone</h2>
+<ul>
+<li>Decide the tax treatment of any item, or whether it is
+deductible.</li>
+<li>Post entries to the ledger without a person’s approval.</li>
+<li>Close a period or change a closed period.</li>
+<li>Decide whether a document is genuine.</li>
+<li>Create or alter a document that will be used as evidence (for
+example, an invoice).</li>
+</ul>
+<h2 id="evaluating-a-tool-feature">Evaluating a tool feature</h2>
+<p>Before using a feature, test it:</p>
+<ol type="1">
+<li>Take 50 past transactions where you know the correct category.</li>
+<li>Run the feature without showing it your answers.</li>
+<li>Count the correct, incorrect and unknown results.</li>
+<li>Decide which confidence levels you will accept without review.</li>
+</ol>
+<p>Repeat the test after any change in the tool or the chart of
+accounts. Check the vendor’s current documentation for what the feature
+does with your data, and whether data is used to train models; record
+the date you checked.</p>
+<h2 id="prompt-categorise-with-confidence-levels-untested-in-this-environment">Prompt:
+Categorise with confidence levels (untested in this environment)</h2>
+<h4 id="prompt-untested-in-this-environment">Prompt (untested in this
+environment)</h4>
+<pre><code>Chart of accounts (use only these categories): [paste list with definitions]. For each transaction row below, return: Date, Description (unchanged), Suggested category, Confidence (High, Medium or Low), Reason in ten words. Mark Low when the description is unclear. Do not decide tax treatment. Rows: [paste with personal account numbers removed]</code></pre>
+<h2 id="prompt-explain-a-difference-untested-in-this-environment">Prompt:
+Explain a difference (untested in this environment)</h2>
+<h4 id="prompt-untested-in-this-environment-1">Prompt (untested in this
+environment)</h4>
+<pre><code>Here are two totals from my records: bank statement total [amount] and ledger total [amount], for the period [dates]. Calculate the difference and show the arithmetic. List the types of item that commonly cause such a difference (for example, timing of payments, bank charges), without assuming which applies. Do not adjust any figure.</code></pre>
+<h2 id="hypothetical-example-1">Hypothetical example</h2>
+<p><em>A hypothetical plumbing business tested its accounting software’s
+categorisation on 50 transactions it had already categorised.
+Thirty-four matched, nine were wrong but flagged as Low confidence, and
+seven were wrong with High confidence. The owner decided to review every
+line below High confidence, and to correct the seven confident errors by
+adding a rule for the supplier involved. The test was repeated after the
+rule was added.</em></p>
+<h2 id="checklist-1">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I know which AI tasks are allowed
+and which are not.</label></li>
+<li><label><input type="checkbox"></input>I have tested a tool feature on
+known transactions before using it.</label></li>
+<li><label><input type="checkbox"></input>I have checked the vendor’s data-use
+terms on its own site, with the date.</label></li>
+<li><label><input type="checkbox"></input>A person approves every entry that
+reaches the ledger.</label></li>
+</ul>
+<h2 id="common-mistakes-1">Common mistakes</h2>
+<ul>
+<li><strong>Trusting a High confidence label without
+testing.</strong></li>
+<li><strong>Letting the tool post entries directly.</strong></li>
+<li><strong>Using AI to decide tax treatment.</strong></li>
+</ul>
+<h1 id="chapter-3-document-capture-and-review">Chapter 3: Document
+Capture and Review</h1>
+<p>Most bookkeeping errors start before anything reaches the ledger: a
+receipt is lost, an invoice is entered with the wrong date, or two
+copies of the same bill are recorded. A capture routine stops these
+errors at the source. This chapter sets out a simple intake process for
+documents, and a review step that uses AI for drafting and a person for
+approval.</p>
+<h2 id="the-intake-routine">The intake routine</h2>
+<ol type="1">
+<li><strong>Collect:</strong> all documents go to one inbox or folder
+within a set time after receipt (for example, weekly).</li>
+<li><strong>Name:</strong> each file follows one pattern, such as
+YYYY-MM-DD_Supplier_Amount.</li>
+<li><strong>Record:</strong> each document is entered as a line in the
+capture log with a status: Captured, Drafted, Reviewed, Posted, or
+Query.</li>
+<li><strong>Link:</strong> the document is linked to its bank line or
+ledger entry when posted.</li>
+</ol>
+<p>The capture log is the working record. It shows at any time which
+documents are waiting for review.</p>
+<h2 id="duplicates-and-missing-documents">Duplicates and missing
+documents</h2>
+<p>Check for duplicates before entering a document: same supplier, same
+amount, same date within a few days. A duplicate found after posting is
+an adjustment; prevent it in capture.</p>
+<p>For a bank line with no document, record a Query, and ask the
+supplier or the person who made the payment for the document. Do not
+guess the purpose of the payment.</p>
+<h2 id="drafting-and-reviewing-with-ai">Drafting and reviewing with
+AI</h2>
+<p>AI can read a document image or text and draft its fields. The
+reviewer checks each drafted field against the original document. The
+tool’s output is never posted without that check.</p>
+<h4 id="prompt-untested-in-this-environment-2">Prompt (untested in this
+environment)</h4>
+<pre><code>From the document text below, extract: Date, Supplier name, Invoice number, Net amount, Tax amount, Total, Currency. If a field is not visible, write &quot;NOT VISIBLE&quot;. Check that net plus tax equals total; write YES or NO. Do not decide the category. Document text: [paste]</code></pre>
+<h2 id="the-review-rule">The review rule</h2>
+<p>Every drafted entry is reviewed against its document for: date,
+supplier, amount, tax, currency, and category. The reviewer initials or
+ticks the capture log. Where the arithmetic check says NO, the entry
+goes to Query, not to posting.</p>
+<h2 id="hypothetical-example-2">Hypothetical example</h2>
+<p><em>A hypothetical cafe (“Two Spoons”, a fictional name) collected
+receipts in a shoebox. After introducing a weekly collection, a naming
+pattern and the capture log, the owner found three duplicate supplier
+bills in the first month. The duplicates were caught at capture, not
+after posting. The first month’s receipts took about an hour to capture,
+against several hours of catch-up work the previous quarter, in the
+owner’s own estimate.</em></p>
+<h2 id="checklist-2">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Documents are collected on a fixed
+schedule.</label></li>
+<li><label><input type="checkbox"></input>One naming pattern is
+used.</label></li>
+<li><label><input type="checkbox"></input>The capture log shows status for
+every document.</label></li>
+<li><label><input type="checkbox"></input>Every drafted entry is checked
+against its original document.</label></li>
+</ul>
+<h2 id="common-mistakes-2">Common mistakes</h2>
+<ul>
+<li><strong>Keeping receipts in a shoebox.</strong></li>
+<li><strong>Posting drafted entries without checking the
+document.</strong></li>
+<li><strong>Not recording Queries</strong>, which hides missing
+evidence.</li>
+</ul>
+<h1 id="chapter-4-bank-reconciliation">Chapter 4: Bank
+Reconciliation</h1>
+<p>A bank reconciliation proves that your books and your bank agree, or
+explains exactly why they do not. It is the single most useful control
+in a small business’s bookkeeping. This chapter shows the method step by
+step, the arithmetic you should always check yourself, and how AI can
+help match items without deciding what is correct.</p>
+<h2 id="the-reconciliation-method">The reconciliation method</h2>
+<p>Start from the bank statement closing balance and the ledger closing
+balance for the same date. Then:</p>
+<ol type="1">
+<li><strong>Start from the bank balance.</strong> Add deposits in
+transit (recorded in the ledger, not yet in the bank).</li>
+<li><strong>Subtract outstanding payments.</strong> Subtract cheques or
+payments recorded in the ledger but not yet cleared at the bank.</li>
+<li><strong>Compare the result with the ledger balance.</strong> They
+must agree.</li>
+<li><strong>If they do not agree,</strong> list each difference with its
+cause and the document that proves it. Differences that cannot be
+explained are investigated before the period closes.</li>
+</ol>
+<p>The reconciled balance is the adjusted bank balance. It must equal
+the adjusted ledger balance.</p>
+<h2 id="the-worksheet-arithmetic">The worksheet arithmetic</h2>
+<p>The reconciliation is a sum. For example, with hypothetical figures
+in no currency:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Bank statement closing balance</td>
+<td>12,400</td>
+</tr>
+<tr class="even">
+<td>Add: deposits in transit</td>
+<td>800</td>
+</tr>
+<tr class="odd">
+<td>Less: outstanding payments</td>
+<td>(1,150)</td>
+</tr>
+<tr class="even">
+<td>Adjusted bank balance</td>
+<td>12,050</td>
+</tr>
+<tr class="odd">
+<td>Ledger closing balance</td>
+<td>12,050</td>
+</tr>
+<tr class="even">
+<td>Difference</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<p>Check the subtraction yourself. A reconciliation whose difference is
+not zero is not complete, even if the tool reports that it is.</p>
+<p>The worksheet in this package (EB006_reconciliation_and_aging.xlsx)
+recalculates the adjusted balance and the difference with formulas. Test
+it on your own statement before relying on it.</p>
+<h2 id="matching-with-ai">Matching with AI</h2>
+<p>AI can suggest matches between bank lines and ledger lines by amount,
+date and description. Matching is a suggestion. A person confirms every
+match, and checks each unmatched line.</p>
+<h4 id="prompt-untested-in-this-environment-3">Prompt (untested in this
+environment)</h4>
+<pre><code>Match these bank lines to ledger lines. A match needs the same amount and a date within three days; the description may differ. For each bank line, give the matching ledger line ID, or write &quot;NO MATCH&quot; with the reason. Show the amounts for each proposed match. Do not adjust any balance. Bank lines: [paste]. Ledger lines: [paste]</code></pre>
+<h2 id="when-the-difference-is-not-zero">When the difference is not
+zero</h2>
+<p>Common causes include timing differences (a payment recorded on one
+day, cleared on another), bank charges not yet recorded, and
+transcription errors where digits are transposed. Find the cause from
+the document, not from the size of the difference. A difference that is
+an exact multiple of nine often indicates a transposition, but confirm
+it against the document before adjusting.</p>
+<h2 id="hypothetical-example-3">Hypothetical example</h2>
+<p><em>A hypothetical landscaping business (“Green Row”, a fictional
+name) reconciled its account and found a difference of 90. The owner
+checked the supplier invoice and found the amount was recorded as 1,890
+in the ledger and 1,980 on the bank line. The ledger entry was corrected
+with a dated adjustment and the document reference added.</em></p>
+<h2 id="checklist-3">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The reconciliation starts from the
+bank statement closing balance and the ledger balance for the same
+date.</label></li>
+<li><label><input type="checkbox"></input>Each reconciling item has a
+document.</label></li>
+<li><label><input type="checkbox"></input>The arithmetic is checked by a
+person.</label></li>
+<li><label><input type="checkbox"></input>Any difference is explained before
+the period closes.</label></li>
+</ul>
+<h2 id="common-mistakes-3">Common mistakes</h2>
+<ul>
+<li><strong>Forcing a reconciliation to zero with an unexplained
+adjustment.</strong></li>
+<li><strong>Accepting a tool’s match without checking the
+amounts.</strong></li>
+<li><strong>Reconciling against the wrong date.</strong></li>
+</ul>
+<h1 id="chapter-5-receivables-and-collections">Chapter 5: Receivables
+and Collections</h1>
+<p>Money owed to you is only useful when it is collected. Receivables
+work covers invoicing accurately, tracking what is due, chasing late
+payments consistently and recording the result. AI can draft invoices
+and reminders from your data. It must not change amounts, dates or
+terms, and it must not decide to write off a debt. This chapter sets out
+a receivables routine and an aging report you can check by hand.</p>
+<h2 id="invoicing-accuracy">Invoicing accuracy</h2>
+<p>An invoice is correct when its customer, items, quantities, prices,
+tax lines, total, due date and payment terms match the agreed quote and
+your records. Check these fields before sending. Use a template for
+invoice layout, and keep the numbering sequence unbroken.</p>
+<p>Invoices must follow the invoicing rules that apply in your
+jurisdiction. Those rules may require particular information, numbering
+or tax details. Confirm them with your accountant or tax adviser.</p>
+<h2 id="the-aging-report">The aging report</h2>
+<p>An aging report groups unpaid invoices by how long they have been
+overdue. A simple version has four buckets: current, 1–30 days overdue,
+31–60 days, and over 60 days. The report answers two questions: how much
+is owed, and how old is it.</p>
+<p>The worksheet in this package (EB006_reconciliation_and_aging.xlsx)
+calculates days overdue and the bucket totals with formulas. Check the
+total equals the sum of the open invoices.</p>
+<h2 id="collection-routine">Collection routine</h2>
+<ol type="1">
+<li>Send the invoice on the day it is issued.</li>
+<li>Send a friendly reminder on the due date plus one day.</li>
+<li>Send a firm reminder at 14 days overdue.</li>
+<li>At 30 days overdue, stop automated reminders and review the account
+personally.</li>
+<li>Record every contact in the account’s notes.</li>
+</ol>
+<p>Reminders should state only facts from the invoice: number, amount,
+due date and payment method. Late fees or interest may be charged only
+if your written terms state them, and the rules on them vary by
+jurisdiction.</p>
+<h4 id="prompt-untested-in-this-environment-4">Prompt (untested in this
+environment)</h4>
+<pre><code>Write a reminder for invoice [number], amount [amount and currency], due [date], [days] days overdue. Under 80 words. Use only these facts. Do not add late fees or interest unless these terms say so: [paste terms or NONE]. Use a polite, firm tone.</code></pre>
+<h2 id="bad-debts">Bad debts</h2>
+<p>A debt may be written off only when the decision is made by the
+owner, recorded with the reason, and treated as your accountant advises.
+The tool may list candidates by age, but the decision is not
+automated.</p>
+<h2 id="hypothetical-example-4">Hypothetical example</h2>
+<p><em>A hypothetical marketing agency (“Northstar Creative”, a
+fictional name) found that a quarter of its receivables were over 60
+days overdue. After introducing the collection routine, the agency’s own
+aging report showed fewer invoices in the oldest bucket after three
+months. The owner also found that two invoices had been sent with the
+wrong customer name; the corrections were made as credit notes and
+reissued, following the process her accountant gave her.</em></p>
+<h2 id="checklist-4">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each invoice is checked against the
+agreed quote before it is sent.</label></li>
+<li><label><input type="checkbox"></input>The aging report total equals the
+sum of open invoices.</label></li>
+<li><label><input type="checkbox"></input>The reminder routine is written and
+followed.</label></li>
+<li><label><input type="checkbox"></input>Write-off decisions are made by the
+owner and recorded.</label></li>
+</ul>
+<h2 id="common-mistakes-4">Common mistakes</h2>
+<ul>
+<li><strong>Editing a sent invoice instead of issuing a credit
+note.</strong></li>
+<li><strong>Automated reminders for disputed invoices.</strong></li>
+<li><strong>Late fees not stated in the terms.</strong></li>
+</ul>
+<h1 id="chapter-6-payables-and-expenses">Chapter 6: Payables and
+Expenses</h1>
+<p>Payables are the bills you owe, and expenses are the costs you
+record. Payables work ensures you pay the right amount to the right
+supplier once, on time, after the goods or service have been confirmed.
+Expense work ensures staff and owners record spending with the evidence
+needed. AI can support both through matching and drafting. It must not
+approve payments or decide whether a business expense is allowed.</p>
+<h2 id="the-three-way-check">The three-way check</h2>
+<p>Before paying a supplier invoice, check three documents against each
+other:</p>
+<ol type="1">
+<li><strong>The purchase order</strong> (or the quote you agreed).</li>
+<li><strong>The delivery or service confirmation</strong> (goods
+received note, timesheet, or your written confirmation).</li>
+<li><strong>The invoice.</strong></li>
+</ol>
+<p>The item, quantity, price and total must agree. If one differs, the
+invoice is queried before payment, not after.</p>
+<h4 id="prompt-untested-in-this-environment-5">Prompt (untested in this
+environment)</h4>
+<pre><code>Compare these three documents. Purchase order: [paste lines]. Confirmation: [paste]. Invoice: [paste]. For each line, state MATCHED or the difference, with values and arithmetic. Do not approve any payment. Do not decide whether any cost is allowable.</code></pre>
+<h2 id="payment-control">Payment control</h2>
+<ul>
+<li>Payments are made only against approved invoices.</li>
+<li>Bank details for a supplier are confirmed through a separate channel
+before the first payment and before any change.</li>
+<li>Payment runs are approved by a person other than the one who
+prepared them.</li>
+<li>Each payment is recorded against the invoice it settles.</li>
+</ul>
+<h2 id="expense-claims">Expense claims</h2>
+<p>An expense claim should state the date, the purpose, the amount, the
+payment method and attach the receipt. The purpose matters: “client
+lunch with the contract signatory” is more useful than “lunch”. Whether
+a particular expense is allowable for tax is a question for your tax
+adviser, not for this routine.</p>
+<h2 id="duplicate-payment-check">Duplicate payment check</h2>
+<p>Check each invoice number against the payments already made, not only
+the supplier name and amount. Many duplicate payments come from the same
+invoice being sent twice.</p>
+<h2 id="hypothetical-example-5">Hypothetical example</h2>
+<p><em>A hypothetical print shop (“Ink Lane”, a fictional name) found an
+invoice paid twice: the supplier had sent the same bill by email and by
+post, with different dates. The shop’s payment check now compares
+invoice numbers across the payment record. The refund was requested from
+the supplier with both payment references.</em></p>
+<h2 id="checklist-5">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each supplier invoice passes the
+three-way check.</label></li>
+<li><label><input type="checkbox"></input>Bank detail changes are confirmed
+through a separate channel.</label></li>
+<li><label><input type="checkbox"></input>Payment runs are approved by a
+second person.</label></li>
+<li><label><input type="checkbox"></input>Expense claims attach receipts and
+state a purpose.</label></li>
+</ul>
+<h2 id="common-mistakes-5">Common mistakes</h2>
+<ul>
+<li><strong>Paying on the invoice alone, without the
+confirmation.</strong></li>
+<li><strong>Checking the supplier name but not the invoice
+number.</strong></li>
+<li><strong>Deciding expense allowability in the claim
+approval.</strong></li>
+</ul>
+<h1 id="chapter-7-the-month-end-close">Chapter 7: The Month-End
+Close</h1>
+<p>The month-end close is the routine that turns a month’s transactions
+into a reliable set of books. Without a close routine, errors
+accumulate, and each month’s reports disagree with the last. This
+chapter sets out a close checklist that a small business can run in two
+to three working days, with clear owners, controls and a sign-off.</p>
+<h2 id="the-close-calendar">The close calendar</h2>
+<ul>
+<li><strong>Day 1 (first working day):</strong> collect all documents
+for the month; confirm the bank feeds are complete.</li>
+<li><strong>Day 2:</strong> complete bank reconciliations; process
+payables and receivables; clear the Unknown category.</li>
+<li><strong>Day 3:</strong> review the reports; prepare the management
+summary; the owner signs off.</li>
+</ul>
+<p>Set the calendar in advance and assign one owner per task.</p>
+<h2 id="the-close-checklist">The close checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>All bank and card accounts
+reconciled to the statement, with differences explained.</label></li>
+<li><label><input type="checkbox"></input>Receivables aging report reviewed;
+reminders issued per the routine.</label></li>
+<li><label><input type="checkbox"></input>Payables: all approved invoices
+recorded; no unrecorded bills known.</label></li>
+<li><label><input type="checkbox"></input>Unknown category cleared, or each
+remaining item has a documented query.</label></li>
+<li><label><input type="checkbox"></input>Accruals and prepayments considered
+with the accountant, where relevant.</label></li>
+<li><label><input type="checkbox"></input>Payroll and tax items handled by the
+appropriate professional (not in this routine).</label></li>
+<li><label><input type="checkbox"></input>Management summary prepared from
+reconciled figures only.</label></li>
+<li><label><input type="checkbox"></input>Owner signs and dates the
+close.</label></li>
+</ul>
+<h2 id="controls-that-matter-most">Controls that matter most</h2>
+<ol type="1">
+<li><strong>Separation of duties.</strong> The person who records
+payments is not the only person who approves them.</li>
+<li><strong>Reconciliation evidence.</strong> Each reconciliation is
+signed and dated, with its difference explained.</li>
+<li><strong>Locked periods.</strong> Once a month is closed and signed,
+changes are made as dated adjustments, with reasons.</li>
+<li><strong>Review of adjustments.</strong> Every adjustment made after
+close is reviewed by the owner.</li>
+</ol>
+<h2 id="the-management-summary">The management summary</h2>
+<p>A management summary states, for the month: revenue, costs by main
+category, cash at the start and end, receivables over 30 days, payables
+due, and the three items the owner must decide. Use only reconciled
+figures. Compare with the same month last year, or the budget, using the
+same definitions.</p>
+<h4 id="prompt-untested-in-this-environment-6">Prompt (untested in this
+environment)</h4>
+<pre><code>From these reconciled figures for [month], write a one-page management summary: revenue, costs by category, opening and closing cash, receivables over 30 days, payables due in the next 14 days, and three items for the owner to decide. Show arithmetic for each total. Do not recommend a decision. Figures: [paste]</code></pre>
+<p>Check every total yourself against the source reports.</p>
+<h2 id="hypothetical-example-6">Hypothetical example</h2>
+<p><em>A hypothetical dental laboratory (“Crown Works”, a fictional
+name) took nine working days to close each month. The close checklist
+and calendar cut this to three days in its own record over four months.
+The biggest time saving came from clearing the Unknown category weekly
+instead of at month-end.</em></p>
+<h2 id="checklist-6">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The close calendar is set and each
+task has an owner.</label></li>
+<li><label><input type="checkbox"></input>The checklist is completed and
+signed each month.</label></li>
+<li><label><input type="checkbox"></input>Controls are in place for separation
+of duties and locked periods.</label></li>
+<li><label><input type="checkbox"></input>The management summary uses
+reconciled figures only.</label></li>
+</ul>
+<h2 id="common-mistakes-6">Common mistakes</h2>
+<ul>
+<li><strong>Closing with unreconciled accounts.</strong></li>
+<li><strong>Leaving the Unknown category until month-end.</strong></li>
+<li><strong>Reports prepared before reconciliation.</strong></li>
+</ul>
+<h1 id="chapter-8-reporting-and-the-cash-view">Chapter 8: Reporting and
+the Cash View</h1>
+<p>Reports turn bookkeeping into decisions. A profit figure tells you
+whether the business earns more than it spends in a period; a cash view
+tells you whether it can pay its bills next month. Small businesses
+often watch one and miss the other. This chapter sets out a short
+reporting pack and the cash view, with AI used to draft commentary on
+figures you have already checked.</p>
+<h2 id="the-reporting-pack">The reporting pack</h2>
+<p>Keep the pack to four pages:</p>
+<ol type="1">
+<li><strong>Profit and loss for the month and year to date</strong>,
+compared with the same period last year or the budget.</li>
+<li><strong>Cash movement:</strong> cash in, cash out and closing cash
+by month.</li>
+<li><strong>Receivables and payables:</strong> totals and aging.</li>
+<li><strong>Key notes:</strong> the three items that changed most, with
+the reason, and any open queries.</li>
+</ol>
+<p>Define each figure once and keep the definition in the pack. Changing
+a definition without a note breaks the comparison.</p>
+<h2 id="the-cash-view">The cash view</h2>
+<p>Cash is not profit. An invoice raised this month may be paid next
+month; a large purchase may be paid before any sale is recorded. A cash
+view shows what actually moved through the bank. Use it for planning
+payments and for the owner’s personal decisions about drawings, with
+professional advice where needed.</p>
+<p>The worksheet in this package (EB006_reconciliation_and_aging.xlsx)
+includes a monthly cash-movement table with formulas. Check the closing
+balance formula by hand for the first month.</p>
+<h2 id="commentary-with-ai">Commentary with AI</h2>
+<p>AI can help draft commentary from the figures. The commentary must
+quote the figures it uses, and it must not state causes that are not in
+the records.</p>
+<h4 id="prompt-untested-in-this-environment-7">Prompt (untested in this
+environment)</h4>
+<pre><code>Using only the figures below (for two months, with arithmetic already checked), write three sentences of commentary: the largest change in profit, the largest change in cash, and the receivable balance over 30 days. Do not state causes. Figures: [paste]</code></pre>
+<h2 id="the-questions-a-report-should-answer">The questions a report
+should answer</h2>
+<ul>
+<li>Did the business make a profit this month, and is it larger or
+smaller than last year?</li>
+<li>Did cash go up or down, and by how much?</li>
+<li>How much is owed to us, and how old is it?</li>
+<li>How much do we owe, and when is it due?</li>
+<li>What must the owner decide before next month?</li>
+</ul>
+<h2 id="hypothetical-example-7">Hypothetical example</h2>
+<p><em>A hypothetical bakery (“Morning Crust”, a fictional name) had a
+profit in three consecutive months but ran short of cash twice. Its cash
+view showed that large supplier payments fell due before a major
+customer paid. The owner moved one supplier to fortnightly payment terms
+agreed in writing, and added the cash view to the monthly pack.</em></p>
+<h2 id="checklist-7">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The reporting pack has four pages
+with defined figures.</label></li>
+<li><label><input type="checkbox"></input>Profit and cash are both reported
+each month.</label></li>
+<li><label><input type="checkbox"></input>Commentary quotes its figures and
+does not state causes.</label></li>
+<li><label><input type="checkbox"></input>Figures in the pack come from the
+reconciled close.</label></li>
+</ul>
+<h2 id="common-mistakes-7">Common mistakes</h2>
+<ul>
+<li><strong>Reporting profit alone.</strong></li>
+<li><strong>Commentary that explains causes the records do not
+show.</strong></li>
+<li><strong>Changing definitions silently.</strong></li>
+</ul>
+<h1 id="chapter-9-working-with-your-accountant">Chapter 9: Working with
+Your Accountant</h1>
+<p>An accountant or tax adviser does what this book cannot: they
+interpret the rules that apply to your business, prepare filings, and
+advise on decisions with legal and financial consequences. The most
+effective owners use their accountant well, which means giving them
+clean records, asking clear questions, and not expecting AI tools to
+replace the advice. This chapter explains the handover, the questions to
+ask, and what to keep out of AI tools.</p>
+<h2 id="what-to-send-each-month">What to send each month</h2>
+<ul>
+<li>The reconciled bank statements for each account.</li>
+<li>The capture log, with each document’s status.</li>
+<li>The management pack (Chapter 8) and the notes on the three items
+that changed.</li>
+<li>Open queries, with the documents you have and the ones you have
+not.</li>
+</ul>
+<p>Send the same structure each month. Consistency saves the accountant
+time and reduces the questions they must ask.</p>
+<h2 id="questions-to-ask">Questions to ask</h2>
+<ul>
+<li>Which of our expense categories need a different treatment, and
+why?</li>
+<li>What records must we keep, and for how long, in our
+jurisdiction?</li>
+<li>What invoicing details must appear on our invoices?</li>
+<li>What should we set aside for obligations, and how do we calculate
+the amount?</li>
+<li>Which decisions should we discuss before we make them?</li>
+</ul>
+<p>Write the answers in your procedures document with the date. Advice
+given in a meeting is only useful if it is recorded.</p>
+<h2 id="what-not-to-send-to-ai-tools">What not to send to AI tools</h2>
+<p>Do not paste into a general AI tool:</p>
+<ul>
+<li>complete tax returns or filings;</li>
+<li>payroll data with identifying details;</li>
+<li>bank account numbers, card numbers or passwords;</li>
+<li>client personal data beyond what is needed for a specific, approved
+task;</li>
+<li>full contracts without a check of the tool’s data terms.</li>
+</ul>
+<p>Where a tool is used on confidential data, check its data-use terms
+on the vendor’s own site, record the date, and follow your
+data-protection rules.</p>
+<h2 id="disagreements-between-ai-output-and-your-accountant">Disagreements
+between AI output and your accountant</h2>
+<p>When an AI tool and your accountant disagree, the accountant’s advice
+prevails for tax and accounting matters. Record the disagreement, the
+question, and the answer. If the tool was wrong, update your test
+records and your rules for that feature.</p>
+<h2 id="hypothetical-example-8">Hypothetical example</h2>
+<p><em>A hypothetical consultancy (“Harbour Advisory”, a fictional name)
+started sending its accountant a standard monthly pack, with a list of
+three questions. The accountant’s review time fell in the following
+quarter, in the owner’s estimate, and the list of questions was saved as
+a procedures note so the answers would not need repeating.</em></p>
+<h2 id="checklist-8">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The monthly pack has the same
+structure each time.</label></li>
+<li><label><input type="checkbox"></input>Questions to the accountant are
+written and answers recorded.</label></li>
+<li><label><input type="checkbox"></input>A list of data that must not go into
+AI tools is in our procedures.</label></li>
+<li><label><input type="checkbox"></input>Disagreements between tools and
+advisers are recorded.</label></li>
+</ul>
+<h2 id="common-mistakes-8">Common mistakes</h2>
+<ul>
+<li><strong>Asking an AI tool to replace the accountant’s
+advice.</strong></li>
+<li><strong>Sending unreconciled or incomplete records.</strong></li>
+<li><strong>Advice given verbally and never written down.</strong></li>
+</ul>
+<h1 id="chapter-10-controls-audit-trail-and-privacy">Chapter 10:
+Controls, Audit Trail and Privacy</h1>
+<p>Controls are the checks that stop errors and fraud from going
+unnoticed. An audit trail is the record that lets someone else see who
+did what, when, and why. Privacy is the discipline of limiting who sees
+financial data and what leaves your business. Together they make your
+books credible. This chapter sets out a practical control set for a
+small business, an audit trail standard, and data-handling rules for AI
+use.</p>
+<h2 id="a-control-set-for-a-small-business">A control set for a small
+business</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Control</th>
+<th>What it prevents</th>
+<th>How to evidence it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Two-person review of payments</td>
+<td>Unauthorised or duplicate payment</td>
+<td>Approval recorded with name and date</td>
+</tr>
+<tr class="even">
+<td>Monthly reconciliation</td>
+<td>Unexplained differences</td>
+<td>Signed reconciliation with explanations</td>
+</tr>
+<tr class="odd">
+<td>Bank detail change check</td>
+<td>Payment fraud</td>
+<td>Confirmation record through a separate channel</td>
+</tr>
+<tr class="even">
+<td>Locked closed periods</td>
+<td>Silent changes</td>
+<td>Adjustment log with reasons</td>
+</tr>
+<tr class="odd">
+<td>Access review</td>
+<td>Former staff or unneeded access</td>
+<td>Quarterly list of users and roles, reviewed</td>
+</tr>
+<tr class="even">
+<td>Backup and restore test</td>
+<td>Data loss</td>
+<td>Dated test record</td>
+</tr>
+</tbody>
+</table>
+<p>Start with the first three. Add the rest as the business grows.</p>
+<h2 id="the-audit-trail-standard">The audit trail standard</h2>
+<p>For each entry that matters (payments, adjustments, reconciliations,
+changes to bank details), record:</p>
+<ul>
+<li>what changed;</li>
+<li>who made the change;</li>
+<li>when it was made;</li>
+<li>why (in one sentence, with a document reference);</li>
+<li>who reviewed it, where review applies.</li>
+</ul>
+<p>A tool’s activity log can be part of the trail, but it does not
+replace your own reasons and reviews. Keep the trail with the records it
+describes.</p>
+<h2 id="privacy-and-data-handling">Privacy and data handling</h2>
+<p>Financial data is sensitive. Decide:</p>
+<ul>
+<li>who may see bank and payroll details (name the roles);</li>
+<li>how documents are shared with the accountant and by what secure
+method;</li>
+<li>how long records are kept, as your accountant advises;</li>
+<li>what is removed from documents before they go into any AI tool.</li>
+</ul>
+<p>Redact account numbers, card numbers, personal identifiers and any
+health or payroll details that are not needed for the task. Keep an
+original copy of unredacted documents where your records rules require
+it, stored securely.</p>
+<h4 id="prompt-untested-in-this-environment-8">Prompt (untested in this
+environment)</h4>
+<pre><code>Scan the text below for: bank account numbers, card numbers, national identification numbers, email addresses, phone numbers, and salary figures. For each, show the line number and the type of data, and replace the value with [REDACTED]. Return the redacted text. Text: [paste]</code></pre>
+<p>Check the redaction yourself, because automated scanning can miss
+items.</p>
+<h2 id="review-of-the-controls">Review of the controls</h2>
+<p>Every quarter, check each control against its evidence. A control
+that has no evidence for a quarter has not operated; record that and fix
+it.</p>
+<h2 id="hypothetical-example-9">Hypothetical example</h2>
+<p><em>A hypothetical wholesale florist (“Stem &amp; Stock”, a fictional
+name) found that a supplier’s bank details had been changed by email.
+The control requiring confirmation through a separate channel stopped
+the payment; the owner phoned the supplier using the number from the
+original contract, and the change was found to be fraudulent. The
+example is hypothetical and illustrates the control, not a claim about
+any particular case.</em></p>
+<h2 id="checklist-9">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The control set is written, with
+evidence for each control.</label></li>
+<li><label><input type="checkbox"></input>Payments and bank detail changes are
+checked by a second person.</label></li>
+<li><label><input type="checkbox"></input>The audit trail records what, who,
+when and why.</label></li>
+<li><label><input type="checkbox"></input>Redaction happens before any
+document goes to an AI tool.</label></li>
+</ul>
+<h2 id="common-mistakes-9">Common mistakes</h2>
+<ul>
+<li><strong>Controls without evidence.</strong></li>
+<li><strong>Changing bank details on an email request
+alone.</strong></li>
+<li><strong>Sending unredacted financial documents to general
+tools.</strong></li>
+</ul>
+<h1 id="references">References</h1>
+<p>Accessed 28 November 2026. This book contains no market statistics
+and no tax, legal or accounting-standard citations. Competitor listings
+are recorded in research/COMPETITOR_SCAN.md as search-snippet
+observations only. Tax rules, invoicing rules, record-keeping periods
+and reporting obligations differ by jurisdiction; obtain them from a
+qualified professional or the official tax authority for your country
+before acting on them.</p>
+<h1 id="glossary">Glossary</h1>
+<p><strong>Accrual.</strong> An adjustment that records an expense or
+income in the period it relates to, rather than when cash moves. Decide
+with your accountant.</p>
+<p><strong>Aging report.</strong> A list of unpaid invoices grouped by
+how long they have been overdue.</p>
+<p><strong>Audit trail.</strong> A record of who changed what, when, and
+why, kept with the records it describes.</p>
+<p><strong>Bank reconciliation.</strong> A comparison of the bank
+statement balance and the ledger balance for the same date, with each
+difference explained.</p>
+<p><strong>Chart of accounts.</strong> The list of categories used to
+group transactions, with a definition for each.</p>
+<p><strong>Deposits in transit.</strong> Money recorded in the ledger
+but not yet credited by the bank on the statement date.</p>
+<p><strong>Outstanding payments.</strong> Payments recorded in the
+ledger but not yet cleared by the bank on the statement date.</p>
+<p><strong>Three-way match.</strong> A check that a supplier invoice
+agrees with the purchase order and the confirmation of goods or
+services.</p>
+<p><strong>Unknown category.</strong> A temporary holding category for
+transactions whose purpose is not yet documented; it must be cleared
+before month-end close.</p>
+</body>
+</html>

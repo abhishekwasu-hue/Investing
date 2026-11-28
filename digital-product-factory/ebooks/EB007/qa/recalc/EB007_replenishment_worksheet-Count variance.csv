@@ -1,0 +1,6 @@
+SKU,System qty,Counted qty,Variance (counted - system),Unit cost,Value of variance,Investigate? (above threshold)
+Threshold (value),,,,,50,
+HM-101,20,19,-1,12.5,-12.5,NO
+HM-205,8,8,0,4,0,NO
+HM-310,40,36,-4,6,-24,NO
+Total,,,,,-36.5,

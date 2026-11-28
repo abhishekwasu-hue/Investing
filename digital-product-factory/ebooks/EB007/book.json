@@ -1,0 +1,24 @@
+{
+  "id": "EB007",
+  "title": "AI Automation for Retail Businesses",
+  "subtitle": "Stock, Replenishment, Pricing Guardrails and Omnichannel Operations for Small Shops",
+  "accent": "#8a3b6b",
+  "kicker": "RETAIL OPERATIONS GUIDE",
+  "about": [
+    "This guide is for owners and managers of small shops, including physical stores, online shops and businesses selling through marketplaces. It shows which retail operations tasks can be automated with AI-assisted tools, which must keep a person's approval, and how to check each result by hand.",
+    "The focus is operations: product data, stock counts, replenishment, purchase orders, returns, pricing guardrails and omnichannel stock. Single-task recipes are in EB003, and general business operations are in EB001 Chapter 10. This book is about retail-specific routines and the controls that make automation safe.",
+    "**How to use it.** Map your current routines in Chapter 1, fix your product data (Chapter 2), then add one automation at a time using the rollout in Chapter 10."
+  ],
+  "cover_bullets": [
+    "A map of retail routines and what to automate first",
+    "Product data checks before any AI-assisted change",
+    "A replenishment worksheet you can recalculate by hand",
+    "Approval gates for orders, prices and clearance",
+    "Omnichannel stock and returns routines with a 90-day rollout"
+  ],
+  "cover_box": "Automation for a small shop, built around approvals. Tools draft and calculate; the owner approves orders, prices and exceptions.",
+  "cover_title_px": 88,
+  "cover_sub_top": 900,
+  "cover_foot": "Data · Stock · Orders · Prices · Channels",
+  "disclaimer": "General educational guidance. Consumer-protection, pricing, product-safety, labelling, data-protection and marketplace rules differ by country and platform and change over time. Check the rules that apply to your products and market before automating any price or customer communication."
+}

@@ -9,7 +9,7 @@ Most failed AI projects try too many things at once. Your roadmap should have on
 ## Days 1–14: Assess and choose
 
 - Complete the readiness assessment (Chapter 2).
-- Choose one task and record its baseline for at least one week.
+- Choose one task and record its baseline for at least two weeks.
 - Write the business facts sheet (Chapter 4) and the data classification rules (Chapter 13).
 - Choose a tool using the method in Chapter 3, and record its price and data-use terms with the date.
 

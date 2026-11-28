@@ -18,7 +18,10 @@ front = strip_yaml((MS / "00-front-matter.md").read_text())
 # Front matter first chunk ("About this book") goes before chapters; the rest is copyright.
 chapters = sorted(glob.glob(str(MS / "ch*.md")))
 refs = (MS / "16-references-glossary.md").read_text()
-body_md = front + "\n\n" + "\n\n".join(Path(c).read_text() for c in chapters) + "\n\n" + refs
+def _labels(t):
+    t = re.sub(r"^\*\*(Prompt[^*]*)\*\*\s*$", lambda m: "#### " + m.group(1).rstrip(":"), t, flags=re.M)
+    return re.sub(r"^(\*\*(?:When|Steps|Check|Measure):\*\*)", r"\n\1", t, flags=re.M)
+body_md = front + "\n\n" + "\n\n".join(_labels(Path(c).read_text()) for c in chapters) + "\n\n" + refs
 (TMP / "combined.md").write_text(body_md)
 shutil.copy(TMP / "combined.md", OUT / "EB001_manuscript.md")
 
@@ -32,6 +35,7 @@ h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:2
 h1.first{page-break-before:avoid}
 h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
 h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
 p{margin:0 0 7pt}
 a{color:var(--accent);text-decoration:none}
 pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}

@@ -53,10 +53,10 @@ Redact in a copy of the file, never in the original.
 ```
 Scan the text below for personal data: names, phone numbers, email addresses, postal addresses, account numbers, ID numbers, dates of birth.
 Return a list of each item with its line number and a suggested placeholder. Do not return the original values in full; show only the first two characters followed by asterisks.
-Text: [paste]
+Text (already redacted of sensitive data before pasting; this scan is a second check only): [paste]
 ```
 
-Scanning with AI is a helper, not a guarantee. Read the output and check the file yourself.
+Scanning with AI is a helper, not a guarantee, and it is not a reason to paste unredacted sensitive data into an unapproved tool. Redact the obvious identifiers by hand first, use only a tool whose data terms you have checked, and read the output yourself.
 
 ## Hypothetical example
 

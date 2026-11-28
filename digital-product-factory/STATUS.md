@@ -44,3 +44,11 @@
 - EB006: 10 chapters (bookkeeping support, no tax advice), worksheet (reconciliation, aging, cash; hand-checked), build outputs, QA report. Requires accountant review before publication. Not approved for sale.
 - Pending owner-facing request logged from reviewer handoff (prompts/AUTOMATED_REVIEW_AND_CLAUDE_HANDOFF.md): EB001 V2 upgrade and manuscript consistency fixes; to be scheduled after EB010.
 - Next: EB007.
+
+## Ten-book manufacturing checkpoint (28 Nov 2026)
+- EB001–EB010 built with PDF (premium, sample, bonus prompts), EPUB, DOCX, Markdown, covers, worksheets (XLSX, formulas recalculated in LibreOffice), ZIP and SHA-256 manifest. Status per book in ebooks/PORTFOLIO.md; per-book QA in ebooks/EBxxx/qa/QA_REPORT.md.
+- Automated checks run on all ten PDFs: no 'undefined' text; orphan headings fixed (EB001 now 0). EPUB structure checked on all ten (mimetype, nav, container).
+- Defects found and fixed during the run: workbook array formula (EB005), fractional order quantity (EB007), missing references file (EB006, QA rewritten after rebuild), stranded prompt labels (EB001, EB002).
+- Not done: human editorial review; live tests of prompts and automations; epubcheck and reader tests; phone review of covers; visual inspection of every page (only sampled pages were viewed); selling prices (pending research).
+- Nothing published or sold.
+- Open owner questions: QUESTIONS.md (Q1–Q12).

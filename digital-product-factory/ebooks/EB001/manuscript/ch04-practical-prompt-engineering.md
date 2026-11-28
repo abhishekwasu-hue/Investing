@@ -1,6 +1,6 @@
 # Chapter 4: Practical Prompt Engineering
 
-A prompt is the instruction you give an AI tool. Good prompts are not clever; they are complete. This chapter shows a simple structure you can reuse for almost any business task, and a set of tested-by-design patterns you can adapt. **Note on testing:** the prompts in this book were drafted for this production run and were not executed against live AI tools in this environment. Run each one on your own examples before relying on it, and record the result.
+A prompt is the instruction you give an AI tool. Good prompts are not clever; they are complete. This chapter shows a simple structure you can reuse for almost any business task, and a set of prompt patterns you can adapt (none of them has been tested in this edition). **Note on testing:** the prompts in this book were drafted for this production run and were not executed against live AI tools in this environment. Run each one on your own examples before relying on it, and record the result.
 
 ## The five-part prompt
 

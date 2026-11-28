@@ -43,7 +43,9 @@ Six to eight weeks is a common minimum for a process that happens weekly. Shorte
 | Error count per month | | | Same definition both periods |
 | Errors cost (your estimate, with basis) | | | Keep the basis written |
 
-**Monthly net benefit** = (weekly value of time saved × 4.33) − monthly tool cost − other monthly costs.
+**Monthly net benefit** (in currency) = (weekly value of time saved × 4.33) − monthly tool cost − other monthly costs.
+
+**ROI ratio** (a number without units) = net benefit over the same period ÷ total cost over that period. Report the two separately: the net benefit is money, the ROI ratio is a ratio.
 
 *Example arithmetic (hypothetical, in no currency):* if net hours saved are 5 per week, the hour value is 20, and the tool costs 40 per month, then weekly value = 100; monthly value ≈ 100 × 4.33 = 433; net = 433 − 40 = 393. The result is only as reliable as the timed log behind the 5 hours.
 

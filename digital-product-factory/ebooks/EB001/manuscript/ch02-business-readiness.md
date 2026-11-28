@@ -57,7 +57,7 @@ A goal such as "use AI more" cannot be measured. A usable goal looks like this:
 - "Reduce the time to answer routine enquiries from about 20 minutes to under 8 minutes, with no increase in complaints, within six weeks."
 - "Produce a weekly sales summary in 15 minutes instead of 90 minutes, checked against the till totals."
 
-Your goal should name the task, the current baseline, the target, the check and the deadline. Baselines come from Step 1; if you have none, measure for one week first.
+Your goal should name the task, the current baseline, the target, the check and the deadline. Baselines come from Step 1; if you have none, measure for two weeks first.
 
 ## Worked example (hypothetical)
 

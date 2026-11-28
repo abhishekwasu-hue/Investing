@@ -2,16 +2,16 @@
 All ten titles initiated at research stage, not manuscript complete. User chooses trial-and-error sales rather than limiting portfolio to three. No unsupported claims, no invented sales data. Titles and scope below are working hypotheses.
 | ID | Working title | Proposed scope | Status |
 |---|---|---|---|
-| EB001 | AI for Small Business Owners | Everyday SME workflows and safe adoption | Build complete; human QA pending (see ebooks/EB001/STATUS.md) |
-| EB002 | The One-Person AI Company | Solo business operating model | Research queued |
-| EB003 | 100 Practical AI Workflows for Business | Tested workflow recipes | Research queued |
-| EB004 | AI Marketing Playbook | Marketing content and measurement | Research queued |
-| EB005 | AI-Powered Sales & Customer Service | Sales follow-up and service workflows | Research queued |
-| EB006 | AI for Accounting & Business Finance | Bookkeeping assistance and human review; no tax advice | Research queued |
-| EB007 | AI Automation for Retail Businesses | Retail stock and operations workflows | Research queued |
-| EB008 | AI Productivity for Entrepreneurs | Personal productivity and task management | Research queued |
-| EB009 | AI Business Automation Without Coding | No-code integrations and testing | Research queued |
-| EB010 | AI Implementation Guide for Indian MSMEs | India-specific MSME adoption and local context | Research queued |
+| EB001 | AI for Small Business Owners | Everyday SME workflows and safe adoption | Build complete (55 pp PDF); human editorial QA pending; not approved for sale |
+| EB002 | The One-Person AI Company | Solo business operating model | Build complete (49 pp PDF); human QA pending; not approved for sale |
+| EB003 | 100 Practical AI Workflows for Business | Tested workflow recipes | Build complete (77 pp PDF; 100 workflows); human QA pending; not approved for sale |
+| EB004 | AI Marketing Playbook | Marketing content and measurement | Build complete (42 pp PDF); human QA pending; not approved for sale |
+| EB005 | AI-Powered Sales & Customer Service | Sales follow-up and service workflows | Build complete (39 pp PDF); human QA pending; not approved for sale |
+| EB006 | AI for Accounting & Business Finance | Bookkeeping assistance and human review; no tax advice | Build complete (40 pp PDF); accountant review required; not approved for sale |
+| EB007 | AI Automation for Retail Businesses | Retail stock and operations workflows | Build complete (37 pp PDF); human QA pending; not approved for sale |
+| EB008 | AI Productivity for Entrepreneurs | Personal productivity and task management | Build complete (37 pp PDF); human QA pending; not approved for sale |
+| EB009 | AI Business Automation Without Coding | No-code integrations and testing | Build complete (29 pp PDF); live automation test not done; not approved for sale |
+| EB010 | AI Implementation Guide for Indian MSMEs | India-specific MSME adoption and local context | Build complete (40 pp PDF); lawyer and accountant review required; not approved for sale |
 ## Execution
 Start EB001 first for shared editorial workflow; other nine research tracks opened. For each: verify primary sources; compare direct competitors separately in India/global; create brief and differentiated outline; write original manuscript; test every workflow; fact-check, edit, design and package PDF/EPUB; human QA before release. Avoid duplicate content across titles. Keep citations and dated tool versions. Finance book requires particular accuracy and professional review where appropriate.
 ## Trial sales

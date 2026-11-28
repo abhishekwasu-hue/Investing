@@ -13,3 +13,8 @@ Each question has a provisional default. Work continues on the default until ans
 | Q8 | Should the Bookipi figures (self-reported, 2,121 owners, collected Oct 2025) be cited as is? | Yes, with the caveats in the book. | Open |
 
 Answers should be recorded in the table above; the defaults stay in force until changed.
+
+| Q9 | Reviewer handoff (prompts/AUTOMATED_REVIEW_AND_CLAUDE_HANDOFF.md) asks for an EB001 V2 premium multicolour handbook with original diagrams, tutorials, assignments, a separate workbook and planner, and genuine screenshots. | Not started. Logged for owner decision: V2 is a large separate revision. Consistency fixes requested in the handoff were applied to V1 (baseline now two weeks in all chapters; ROI ratio separated from monthly net benefit; prompt wording clarified; privacy scan no longer implies pasting unredacted data). | Open |
+| Q10 | DPDP Act commencement dates and small-business exemption (EB010) could not be verified from primary text (PIB PDF text not extractable; secondary dates conflict). | Dates and exemption statements excluded from EB010; owner to check the Gazette and a lawyer before publication. | Open |
+| Q11 | Selling prices for all ten books. | Not set, per owner instruction; pending independent India and Global research. Kindle INR prices were not found. | Open |
+| Q12 | Human editorial review of all ten books, plus accountant review (EB006) and lawyer review (EB010). | Scheduled after manufacturing, per owner decision. | Open |

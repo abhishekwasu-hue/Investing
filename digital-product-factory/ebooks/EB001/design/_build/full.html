@@ -30,6 +30,7 @@ h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:2
 h1.first{page-break-before:avoid}
 h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
 h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
 p{margin:0 0 7pt}
 a{color:var(--accent);text-decoration:none}
 pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
@@ -361,7 +362,7 @@ checked against the till totals.”</li>
 </ul>
 <p>Your goal should name the task, the current baseline, the target, the
 check and the deadline. Baselines come from Step 1; if you have none,
-measure for one week first.</p>
+measure for two weeks first.</p>
 <h2 id="worked-example-hypothetical">Worked example (hypothetical)</h2>
 <p><em>A hypothetical bakery, “Hearth &amp; Crumb”, with four staff,
 scored its recurring tasks. Weekly supplier order emails scored high on
@@ -584,11 +585,12 @@ your prompts, documents and history.</li>
 Prompt Engineering</h1>
 <p>A prompt is the instruction you give an AI tool. Good prompts are not
 clever; they are complete. This chapter shows a simple structure you can
-reuse for almost any business task, and a set of tested-by-design
-patterns you can adapt. <strong>Note on testing:</strong> the prompts in
-this book were drafted for this production run and were not executed
-against live AI tools in this environment. Run each one on your own
-examples before relying on it, and record the result.</p>
+reuse for almost any business task, and a set of prompt patterns you can
+adapt (none of them has been tested in this edition). <strong>Note on
+testing:</strong> the prompts in this book were drafted for this
+production run and were not executed against live AI tools in this
+environment. Run each one on your own examples before relying on it, and
+record the result.</p>
 <h2 id="the-five-part-prompt">The five-part prompt</h2>
 <table>
 <thead>
@@ -640,7 +642,8 @@ each prompt. This single habit improves output quality more than any
 clever wording.</p>
 <h2 id="prompt-pattern-1-rewrite-for-a-specific-reader">Prompt pattern
 1: Rewrite for a specific reader</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment">Prompt (untested in this
+environment)</h4>
 <pre><code>You are an assistant helping a small business owner write clearly.
 Rewrite the text below for a customer who is not an expert. Keep every fact unchanged.
 Use short sentences. Maximum 150 words. Do not add new information.
@@ -656,7 +659,8 @@ a Questions line if any fact is missing (for example, “Is the express
 option charged extra?”).</p>
 <h2 id="prompt-pattern-2-sort-and-draft-replies">Prompt pattern 2: Sort
 and draft replies</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-1">Prompt (untested in this
+environment)</h4>
 <pre><code>Context: [paste business facts sheet section]
 For each customer message below:
 1. Label it as one of: PRICING, DELIVERY, RETURNS, COMPLAINT, OTHER.
@@ -673,7 +677,8 @@ delivered on Sunday?” with no Sunday delivery in the facts sheet.
 HUMAN.</p>
 <h2 id="prompt-pattern-3-summarise-with-citations-to-your-own-text">Prompt
 pattern 3: Summarise with citations to your own text</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-2">Prompt (untested in this
+environment)</h4>
 <pre><code>Summarise the document below in five bullet points for a business owner.
 After each bullet, quote the sentence from the document that supports it.
 If you cannot find support, write &quot;NOT IN DOCUMENT&quot; instead of guessing.
@@ -684,7 +689,8 @@ Document:
 seconds.</p>
 <h2 id="prompt-pattern-4-turn-a-list-into-a-structured-table">Prompt
 pattern 4: Turn a list into a structured table</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-3">Prompt (untested in this
+environment)</h4>
 <pre><code>Convert the notes below into a table with columns: Date, Customer, Item, Amount, Status.
 Do not calculate totals. If a field is missing, write &quot;?&quot; in that cell.
 
@@ -771,7 +777,8 @@ to ten past customers.</li>
 it, the claim, and whether you verified it.</p>
 <h2 id="step-3-use-ai-to-organise-not-to-invent">Step 3: Use AI to
 organise, not to invent</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-4">Prompt (untested in this
+environment)</h4>
 <pre><code>I have pasted the text of 20 customer reviews for a competitor below.
 Task: group the reviews by theme (for example: price, delivery speed, staff, product quality).
 For each theme, give a count of reviews that mention it, and quote one short phrase from a review.
@@ -919,7 +926,8 @@ it)</li>
 </ul>
 <h2 id="prompt-adapt-one-fact-sheet-into-channel-specific-posts">Prompt:
 Adapt one fact sheet into channel-specific posts</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-5">Prompt (untested in this
+environment)</h4>
 <pre><code>Brand facts (use only these facts): [paste]
 Brand voice: [three words]. Avoid: [three words].
 Forbidden claims: [list].
@@ -937,7 +945,8 @@ output:</strong> three drafts using only those facts; any “price” or
 “discount” would be flagged as MISSING.</p>
 <h2 id="prompt-monthly-content-calendar-from-your-own-events">Prompt:
 Monthly content calendar from your own events</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-6">Prompt (untested in this
+environment)</h4>
 <pre><code>Our events and launches this month: [paste list with dates].
 Create a four-week posting plan for one channel. Each week: 2 posts, with topic, format (photo, short video, text), and the source fact from the list above. Do not invent events.</code></pre>
 <h2 id="checking-marketing-output-a-five-point-review">Checking
@@ -1051,7 +1060,8 @@ the <strong>follow-up</strong> are the slowest steps, and the easiest to
 automate with human approval.</p>
 <h2 id="prompt-first-reply-to-an-enquiry">Prompt: First reply to an
 enquiry</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-7">Prompt (untested in this
+environment)</h4>
 <pre><code>Business facts: [paste price list, lead times and service areas].
 An enquiry has arrived: [paste enquiry].
 Write a reply that:
@@ -1065,7 +1075,8 @@ Under 120 words. If the enquiry asks for something not in the facts, write &quot
 AI to draft questions, not to decide. Ask for the question list, then
 choose the ones you will use.</p>
 <h2 id="prompt-follow-up-sequence">Prompt: Follow-up sequence</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-8">Prompt (untested in this
+environment)</h4>
 <pre><code>Customer: [first name only]. Quote sent on [date] for [item], value [amount in your currency].
 Write three follow-up messages:
 1. Day 3: short check-in, offer to answer questions.
@@ -1078,7 +1089,8 @@ person.</p>
 <h2 id="pipeline-review-with-ai">Pipeline review with AI</h2>
 <p>Once a week, export your open leads from your CRM or spreadsheet with
 four columns: name, stage, last contact date and value. Then:</p>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-9">Prompt (untested in this
+environment)</h4>
 <pre><code>Here is my pipeline export (CSV below). Today&#39;s date is [date].
 1. List leads with no contact in the last 7 days.
 2. Count leads and total value by stage. Show your arithmetic.
@@ -1176,7 +1188,8 @@ with:</p>
 </ul>
 <p>Update the document when a policy changes, and date every change.</p>
 <h2 id="prompt-draft-a-routine-reply">Prompt: Draft a routine reply</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-10">Prompt (untested in this
+environment)</h4>
 <pre><code>Knowledge base (use only this): [paste relevant section].
 Customer message: [paste].
 Write a reply under 100 words. Use a friendly, professional tone with no slang.
@@ -1184,7 +1197,8 @@ If the answer is not in the knowledge base, reply with exactly: &quot;ESCALATE: 
 Do not promise refunds, compensation or dates that are not in the knowledge base.</code></pre>
 <h2 id="prompt-summarise-a-long-complaint-for-a-human">Prompt: Summarise
 a long complaint for a human</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-11">Prompt (untested in this
+environment)</h4>
 <pre><code>Summarise this complaint thread for the manager in five lines:
 1. What happened (dates and facts only)
 2. What the customer asked for
@@ -1308,7 +1322,8 @@ If an AI tool gives a different number, the tool is wrong, not the
 arithmetic.</p>
 <h2 id="prompt-categorise-a-bank-export-for-review">Prompt: Categorise a
 bank export for review</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-12">Prompt (untested in this
+environment)</h4>
 <pre><code>Categories (use only these): Sales, Supplies, Rent, Utilities, Software, Travel, Bank charges, Owner transfer, Unknown.
 For each transaction row below, return: Date, Description (unchanged), Suggested category, Confidence (High/Medium/Low), Reason in 10 words.
 Mark Low confidence whenever the description is unclear. Do not decide tax treatment.
@@ -1319,13 +1334,15 @@ Medium line. Remove account numbers and personal identifiers before
 pasting.</p>
 <h2 id="prompt-plain-language-invoice-explanation">Prompt:
 Plain-language invoice explanation</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-13">Prompt (untested in this
+environment)</h4>
 <pre><code>Explain this supplier invoice line in plain language for a non-accountant. Do not state whether it is tax deductible.
 Line: [paste with personal details removed]
 If a term is unclear, say what you need to check with the supplier.</code></pre>
 <h2 id="prompt-overdue-payment-reminder">Prompt: Overdue payment
 reminder</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-14">Prompt (untested in this
+environment)</h4>
 <pre><code>Customer name: [name]. Invoice number: [number]. Amount due: [amount, currency]. Due date: [date]. Days overdue: [number].
 Write a polite reminder under 90 words. Do not add late fees or interest unless the terms below state them: [paste payment terms or write NONE].
 Include the payment method from: [paste].</code></pre>
@@ -1381,14 +1398,16 @@ the exceptions. Then turn that into an SOP with four parts: purpose,
 steps, owner, and what to do when something goes wrong.</p>
 <h2 id="prompt-draft-an-sop-from-your-notes">Prompt: Draft an SOP from
 your notes</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-15">Prompt (untested in this
+environment)</h4>
 <pre><code>Here are my rough notes on how we [describe task]: [paste notes].
 Turn them into a one-page SOP with these headings: Purpose, Owner, Steps (numbered), Checks (what must be true before the next step), Exceptions (what to do when something is wrong).
 Do not add steps that are not in my notes. Put any missing information in a list called &quot;To confirm&quot;.</code></pre>
 <p>Review the result with the person who does the task. The “To confirm”
 list is often the most useful part.</p>
 <h2 id="prompt-supplier-order-email">Prompt: Supplier order email</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-16">Prompt (untested in this
+environment)</h4>
 <pre><code>Supplier: [name]. Our account number: [number].
 Order items (use exactly these quantities): [list].
 Requested delivery date: [date]. Delivery address: [address].
@@ -1397,7 +1416,8 @@ Write a short order email under 100 words. Do not change quantities or prices. A
 order list before sending.</p>
 <h2 id="prompt-exception-report-from-a-stock-sheet">Prompt: Exception
 report from a stock sheet</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-17">Prompt (untested in this
+environment)</h4>
 <pre><code>Stock sheet (CSV): [paste columns: Item, Opening, In, Out, Closing].
 Recalculate Closing = Opening + In − Out for each row. Report rows where the recalculated value differs from the sheet&#39;s Closing value.
 Report items where Closing is below the reorder level: [paste reorder levels].
@@ -1465,7 +1485,8 @@ preparing supplier comparisons, and summarising long industry news.
 Ignore everything else for now.</p>
 <h2 id="prompt-meeting-notes-to-actions">Prompt: Meeting notes to
 actions</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-18">Prompt (untested in this
+environment)</h4>
 <pre><code>Meeting notes (raw): [paste].
 Produce:
 1. Decisions made (one line each, quoting the note).
@@ -1477,12 +1498,14 @@ the notes are unclear, the output should say so; that is a useful signal
 to improve how meetings are recorded.</p>
 <h2 id="prompt-summarise-a-long-document-with-page-references">Prompt:
 Summarise a long document with page references</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-19">Prompt (untested in this
+environment)</h4>
 <pre><code>Summarise the document below for a decision. Give five bullet points. After each bullet, add the section heading or page number where the point appears. If a point is not supported by the text, do not include it.
 Document: [paste].</code></pre>
 <h2 id="prompt-weekly-update-for-the-team">Prompt: Weekly update for the
 team</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-20">Prompt (untested in this
+environment)</h4>
 <pre><code>This week&#39;s facts (use only these): [paste bullet list of completed work, sales, issues].
 Write a team update under 200 words with three headings: Done, Next week, Need help with.
 Use a neutral, concise tone. Do not add thanks or praise unless it appears in the facts.</code></pre>
@@ -1589,7 +1612,8 @@ an error</label></li>
 result. Keep this record with the process document.</p>
 <h2 id="prompt-design-a-workflow-for-planning-not-execution">Prompt:
 Design a workflow (for planning, not execution)</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-21">Prompt (untested in this
+environment)</h4>
 <pre><code>Process: [describe current manual steps].
 Design a simple automation plan with four labelled sections: Trigger, Action, Check, Log.
 List every point where a human must approve. List any data fields that contain personal information.
@@ -1720,12 +1744,15 @@ same day and note the tool and the time.</li>
 </ol>
 <h2 id="prompt-find-personal-data-before-you-share-a-file">Prompt: Find
 personal data before you share a file</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-22">Prompt (untested in this
+environment)</h4>
 <pre><code>Scan the text below for personal data: names, phone numbers, email addresses, postal addresses, account numbers, ID numbers, dates of birth.
 Return a list of each item with its line number and a suggested placeholder. Do not return the original values in full; show only the first two characters followed by asterisks.
-Text: [paste]</code></pre>
-<p>Scanning with AI is a helper, not a guarantee. Read the output and
-check the file yourself.</p>
+Text (already redacted of sensitive data before pasting; this scan is a second check only): [paste]</code></pre>
+<p>Scanning with AI is a helper, not a guarantee, and it is not a reason
+to paste unredacted sensitive data into an unapproved tool. Redact the
+obvious identifiers by hand first, use only a tool whose data terms you
+have checked, and read the output yourself.</p>
 <h2 id="hypothetical-example-7">Hypothetical example</h2>
 <p><em>A hypothetical clinic-supplies company discovered that a staff
 member had pasted a list of 30 customer names and phone numbers into a
@@ -1851,8 +1878,11 @@ you will not know what caused the change.</p>
 </tr>
 </tbody>
 </table>
-<p><strong>Monthly net benefit</strong> = (weekly value of time saved ×
-4.33) − monthly tool cost − other monthly costs.</p>
+<p><strong>Monthly net benefit</strong> (in currency) = (weekly value of
+time saved × 4.33) − monthly tool cost − other monthly costs.</p>
+<p><strong>ROI ratio</strong> (a number without units) = net benefit
+over the same period ÷ total cost over that period. Report the two
+separately: the net benefit is money, the ROI ratio is a ratio.</p>
 <p><em>Example arithmetic (hypothetical, in no currency):</em> if net
 hours saved are 5 per week, the hour value is 20, and the tool costs 40
 per month, then weekly value = 100; monthly value ≈ 100 × 4.33 = 433;
@@ -1869,7 +1899,8 @@ period with a clean measurement.</li>
 </ul>
 <h2 id="prompt-analyse-your-log-use-with-your-own-data">Prompt: Analyse
 your log (use with your own data)</h2>
-<p><strong>Prompt (untested in this environment):</strong></p>
+<h4 id="prompt-untested-in-this-environment-23">Prompt (untested in this
+environment)</h4>
 <pre><code>Here is my weekly time log for [task], before and after AI use (CSV below).
 1. Calculate the average minutes per week for each period. Show the arithmetic.
 2. Calculate the net saving after checking time.
@@ -1920,7 +1951,7 @@ before the next begins.</p>
 <h2 id="days-114-assess-and-choose">Days 1–14: Assess and choose</h2>
 <ul>
 <li>Complete the readiness assessment (Chapter 2).</li>
-<li>Choose one task and record its baseline for at least one week.</li>
+<li>Choose one task and record its baseline for at least two weeks.</li>
 <li>Write the business facts sheet (Chapter 4) and the data
 classification rules (Chapter 13).</li>
 <li>Choose a tool using the method in Chapter 3, and record its price

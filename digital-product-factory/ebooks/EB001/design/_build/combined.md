@@ -145,7 +145,7 @@ A goal such as "use AI more" cannot be measured. A usable goal looks like this:
 - "Reduce the time to answer routine enquiries from about 20 minutes to under 8 minutes, with no increase in complaints, within six weeks."
 - "Produce a weekly sales summary in 15 minutes instead of 90 minutes, checked against the till totals."
 
-Your goal should name the task, the current baseline, the target, the check and the deadline. Baselines come from Step 1; if you have none, measure for one week first.
+Your goal should name the task, the current baseline, the target, the check and the deadline. Baselines come from Step 1; if you have none, measure for two weeks first.
 
 ## Worked example (hypothetical)
 
@@ -247,7 +247,7 @@ Record for each tool:
 
 # Chapter 4: Practical Prompt Engineering
 
-A prompt is the instruction you give an AI tool. Good prompts are not clever; they are complete. This chapter shows a simple structure you can reuse for almost any business task, and a set of tested-by-design patterns you can adapt. **Note on testing:** the prompts in this book were drafted for this production run and were not executed against live AI tools in this environment. Run each one on your own examples before relying on it, and record the result.
+A prompt is the instruction you give an AI tool. Good prompts are not clever; they are complete. This chapter shows a simple structure you can reuse for almost any business task, and a set of prompt patterns you can adapt (none of them has been tested in this edition). **Note on testing:** the prompts in this book were drafted for this production run and were not executed against live AI tools in this environment. Run each one on your own examples before relying on it, and record the result.
 
 ## The five-part prompt
 
@@ -267,8 +267,7 @@ Create one document with your permanent facts: business name, opening hours, ser
 
 ## Prompt pattern 1: Rewrite for a specific reader
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 You are an assistant helping a small business owner write clearly.
 Rewrite the text below for a customer who is not an expert. Keep every fact unchanged.
@@ -285,8 +284,7 @@ Text:
 
 ## Prompt pattern 2: Sort and draft replies
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Context: [paste business facts sheet section]
 For each customer message below:
@@ -304,8 +302,7 @@ Messages:
 
 ## Prompt pattern 3: Summarise with citations to your own text
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Summarise the document below in five bullet points for a business owner.
 After each bullet, quote the sentence from the document that supports it.
@@ -319,8 +316,7 @@ The quote requirement is important. It lets you verify each point in seconds.
 
 ## Prompt pattern 4: Turn a list into a structured table
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Convert the notes below into a table with columns: Date, Customer, Item, Amount, Status.
 Do not calculate totals. If a field is missing, write "?" in that cell.
@@ -388,8 +384,7 @@ Record each source in a table: source name, URL, date you accessed it, the claim
 
 ## Step 3: Use AI to organise, not to invent
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 I have pasted the text of 20 customer reviews for a competitor below.
 Task: group the reviews by theme (for example: price, delivery speed, staff, product quality).
@@ -474,8 +469,7 @@ Extend your business facts sheet (Chapter 4) with:
 
 ## Prompt: Adapt one fact sheet into channel-specific posts
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Brand facts (use only these facts): [paste]
 Brand voice: [three words]. Avoid: [three words].
@@ -494,8 +488,7 @@ If a requested detail is missing, write "MISSING: [detail]" instead.
 
 ## Prompt: Monthly content calendar from your own events
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Our events and launches this month: [paste list with dates].
 Create a four-week posting plan for one channel. Each week: 2 posts, with topic, format (photo, short video, text), and the source fact from the list above. Do not invent events.
@@ -552,8 +545,7 @@ Most small businesses find that the **first reply** and the **follow-up** are th
 
 ## Prompt: First reply to an enquiry
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Business facts: [paste price list, lead times and service areas].
 An enquiry has arrived: [paste enquiry].
@@ -571,8 +563,7 @@ Qualifying means finding out whether a lead fits what you sell. Use AI to draft 
 
 ## Prompt: Follow-up sequence
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Customer: [first name only]. Quote sent on [date] for [item], value [amount in your currency].
 Write three follow-up messages:
@@ -588,8 +579,7 @@ Send each message yourself after review. Automated sequences are covered in Chap
 
 Once a week, export your open leads from your CRM or spreadsheet with four columns: name, stage, last contact date and value. Then:
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Here is my pipeline export (CSV below). Today's date is [date].
 1. List leads with no contact in the last 7 days.
@@ -658,8 +648,7 @@ Update the document when a policy changes, and date every change.
 
 ## Prompt: Draft a routine reply
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Knowledge base (use only this): [paste relevant section].
 Customer message: [paste].
@@ -670,8 +659,7 @@ Do not promise refunds, compensation or dates that are not in the knowledge base
 
 ## Prompt: Summarise a long complaint for a human
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Summarise this complaint thread for the manager in five lines:
 1. What happened (dates and facts only)
@@ -750,8 +738,7 @@ The closing-cash formula is simple enough to check on a calculator. If an AI too
 
 ## Prompt: Categorise a bank export for review
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Categories (use only these): Sales, Supplies, Rent, Utilities, Software, Travel, Bank charges, Owner transfer, Unknown.
 For each transaction row below, return: Date, Description (unchanged), Suggested category, Confidence (High/Medium/Low), Reason in 10 words.
@@ -760,12 +747,12 @@ Rows:
 [paste rows with personal account details removed]
 ```
 
+
 **Check:** a bookkeeper or you must review every Low and Medium line. Remove account numbers and personal identifiers before pasting.
 
 ## Prompt: Plain-language invoice explanation
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Explain this supplier invoice line in plain language for a non-accountant. Do not state whether it is tax deductible.
 Line: [paste with personal details removed]
@@ -774,8 +761,7 @@ If a term is unclear, say what you need to check with the supplier.
 
 ## Prompt: Overdue payment reminder
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Customer name: [name]. Invoice number: [number]. Amount due: [amount, currency]. Due date: [date]. Days overdue: [number].
 Write a polite reminder under 90 words. Do not add late fees or interest unless the terms below state them: [paste payment terms or write NONE].
@@ -818,8 +804,7 @@ AI can draft a procedure, but it cannot discover how your business really works.
 
 ## Prompt: Draft an SOP from your notes
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Here are my rough notes on how we [describe task]: [paste notes].
 Turn them into a one-page SOP with these headings: Purpose, Owner, Steps (numbered), Checks (what must be true before the next step), Exceptions (what to do when something is wrong).
@@ -830,8 +815,7 @@ Review the result with the person who does the task. The "To confirm" list is of
 
 ## Prompt: Supplier order email
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Supplier: [name]. Our account number: [number].
 Order items (use exactly these quantities): [list].
@@ -839,12 +823,12 @@ Requested delivery date: [date]. Delivery address: [address].
 Write a short order email under 100 words. Do not change quantities or prices. Ask the supplier to confirm receipt and any shortfall by [time].
 ```
 
+
 **Check:** compare quantities in the email with your order list before sending.
 
 ## Prompt: Exception report from a stock sheet
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Stock sheet (CSV): [paste columns: Item, Opening, In, Out, Closing].
 Recalculate Closing = Opening + In − Out for each row. Report rows where the recalculated value differs from the sheet's Closing value.
@@ -894,8 +878,7 @@ Pick the three tasks that cost you the most time each week and that have a clear
 
 ## Prompt: Meeting notes to actions
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Meeting notes (raw): [paste].
 Produce:
@@ -905,12 +888,12 @@ Produce:
 Do not add any decision or owner that is not in the notes.
 ```
 
+
 **Check:** owners and dates must come from the notes. If the notes are unclear, the output should say so; that is a useful signal to improve how meetings are recorded.
 
 ## Prompt: Summarise a long document with page references
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Summarise the document below for a decision. Give five bullet points. After each bullet, add the section heading or page number where the point appears. If a point is not supported by the text, do not include it.
 Document: [paste].
@@ -918,8 +901,7 @@ Document: [paste].
 
 ## Prompt: Weekly update for the team
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 This week's facts (use only these): [paste bullet list of completed work, sales, issues].
 Write a team update under 200 words with three headings: Done, Next week, Need help with.
@@ -1000,8 +982,7 @@ Record each test with the date, input, expected result and actual result. Keep t
 
 ## Prompt: Design a workflow (for planning, not execution)
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Process: [describe current manual steps].
 Design a simple automation plan with four labelled sections: Trigger, Action, Check, Log.
@@ -1088,15 +1069,14 @@ Redact in a copy of the file, never in the original.
 
 ## Prompt: Find personal data before you share a file
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Scan the text below for personal data: names, phone numbers, email addresses, postal addresses, account numbers, ID numbers, dates of birth.
 Return a list of each item with its line number and a suggested placeholder. Do not return the original values in full; show only the first two characters followed by asterisks.
-Text: [paste]
+Text (already redacted of sensitive data before pasting; this scan is a second check only): [paste]
 ```
 
-Scanning with AI is a helper, not a guarantee. Read the output and check the file yourself.
+Scanning with AI is a helper, not a guarantee, and it is not a reason to paste unredacted sensitive data into an unapproved tool. Redact the obvious identifiers by hand first, use only a tool whose data terms you have checked, and read the output yourself.
 
 ## Hypothetical example
 
@@ -1161,7 +1141,9 @@ Six to eight weeks is a common minimum for a process that happens weekly. Shorte
 | Error count per month | | | Same definition both periods |
 | Errors cost (your estimate, with basis) | | | Keep the basis written |
 
-**Monthly net benefit** = (weekly value of time saved × 4.33) − monthly tool cost − other monthly costs.
+**Monthly net benefit** (in currency) = (weekly value of time saved × 4.33) − monthly tool cost − other monthly costs.
+
+**ROI ratio** (a number without units) = net benefit over the same period ÷ total cost over that period. Report the two separately: the net benefit is money, the ROI ratio is a ratio.
 
 *Example arithmetic (hypothetical, in no currency):* if net hours saved are 5 per week, the hour value is 20, and the tool costs 40 per month, then weekly value = 100; monthly value ≈ 100 × 4.33 = 433; net = 433 − 40 = 393. The result is only as reliable as the timed log behind the 5 hours.
 
@@ -1173,8 +1155,7 @@ Six to eight weeks is a common minimum for a process that happens weekly. Shorte
 
 ## Prompt: Analyse your log (use with your own data)
 
-**Prompt (untested in this environment):**
-
+#### Prompt (untested in this environment)
 ```
 Here is my weekly time log for [task], before and after AI use (CSV below).
 1. Calculate the average minutes per week for each period. Show the arithmetic.
@@ -1216,7 +1197,7 @@ Most failed AI projects try too many things at once. Your roadmap should have on
 ## Days 1–14: Assess and choose
 
 - Complete the readiness assessment (Chapter 2).
-- Choose one task and record its baseline for at least one week.
+- Choose one task and record its baseline for at least two weeks.
 - Write the business facts sheet (Chapter 4) and the data classification rules (Chapter 13).
 - Choose a tool using the method in Chapter 3, and record its price and data-use terms with the date.
 

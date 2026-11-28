@@ -35,3 +35,7 @@
 ## EB004 build checkpoint (28 Nov 2026)
 - EB004 (AI Marketing Playbook): 10 chapters, measurement worksheet (formulas verified), build outputs and QA report. Not approved for sale.
 - Next: EB005.
+
+## EB005 build checkpoint (28 Nov 2026)
+- EB005: 10 chapters, service tracker worksheet (array-formula defect found and fixed), build outputs and QA report. Not approved for sale.
+- Next: EB006 (finance; accuracy-critical).

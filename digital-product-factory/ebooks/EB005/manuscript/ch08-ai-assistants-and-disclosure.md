@@ -1,0 +1,51 @@
+# Chapter 8: AI Assistants and Disclosure
+
+An AI assistant that talks to customers is a service channel with its own rules. It must know its limits, it must hand over cleanly, and in many markets it must tell customers that they are dealing with an automated system. This chapter sets the boundaries for an assistant in sales or service, and the disclosure and data rules that apply. It is not legal advice: the rules on automated contact, consent and disclosure differ by country.
+
+## Define the assistant's job in one sentence
+
+For example: "The assistant answers approved questions about opening hours, delivery status and returns policy, and passes everything else to a team member within the tier time."
+
+If you cannot write the job in one sentence, the assistant is not ready. A narrow job is safer and easier to check.
+
+## Boundaries that always apply
+
+- The assistant does not make promises about price, delivery dates, refunds, compensation or outcomes unless the approved answer states them.
+- The assistant does not collect payment details or sensitive personal data in the conversation.
+- The assistant identifies itself as automated where your market requires it, and offers a route to a person in every conversation.
+- The assistant's transcripts are stored under the same data rules as the rest of the record, with a retention period you set.
+
+## Disclosure
+
+Decide how the assistant introduces itself, and make the wording clear. Check the rules for your market on automated contact and for any recording or transcript. Do not describe the assistant as a person.
+
+**Prompt (untested in this environment):**
+
+```
+Write a one-sentence introduction for our customer chat that: states the chat is automated, says what it can help with, and offers a team member. Under 30 words. Do not claim to be a person. Our scope: [paste]
+```
+
+## Hand-over quality
+
+When the assistant hands over, the person must not ask the customer to repeat anything. The handoff note from Chapter 5 applies, with the transcript attached.
+
+## Data minimisation
+
+Ask the assistant only for information needed to answer the question. If a customer volunteers sensitive information, the assistant should not repeat it, should tell the customer not to share it in the chat, and should escalate under your data procedure.
+
+## Hypothetical example
+
+*A hypothetical photography studio ("Frame & Light", a fictional name) set up an assistant for booking-policy questions. Its job statement limited it to the policy and to availability from the calendar. In the first month, a customer asked for a discount; the assistant replied that discounts are handled by a team member and escalated the case. The studio added that case to the escalation matrix's approver row.*
+
+## Checklist
+
+- [ ] The assistant's job is written in one sentence.
+- [ ] Boundaries and escalation are written.
+- [ ] Disclosure wording is checked against the rules for our market.
+- [ ] Data minimisation rules are written and taught.
+
+## Common mistakes
+
+- **An assistant with no defined job.**
+- **Hiding that the chat is automated.**
+- **Collecting data the assistant does not need.**

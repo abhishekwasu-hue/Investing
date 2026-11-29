@@ -6,7 +6,7 @@
 
 **1. Business objective.** Draft a reply to a client enquiry using only one policy paragraph, list every fact the reply uses, and escalate questions the policy does not answer.
 
-**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
+**2. Required tools.** The tool above only. This tutorial needs no spreadsheet.
 
 **3. Synthetic input preparation.** Synthetic policy paragraph (invented): 'A client may move an appointment up to 24 hours before its start time at no charge. Later changes are charged 50% of the session fee. Refunds are not given for no-shows.' Synthetic enquiry (invented): 'Can I move my session to tomorrow? I am asking 3 hours before it starts.' Second synthetic enquiry for the escalation test: 'Can I get a refund for a no-show?' Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
@@ -16,7 +16,7 @@
 2. Use only the synthetic text above for the first tests. Do not paste real client data until step 1 is recorded.
 3. Paste the policy paragraph and the first enquiry into the prompt below.
 4. Check every fact in the reply against the policy sentence it comes from (see the checklist format in the prompt).
-5. Missing-policy test: delete the rescheduling sentence from the policy, run the prompt again, and confirm the reply escalates instead of guessing.
+5. Missing-policy test: delete BOTH rescheduling sentences from the policy (the 24-hour sentence and the 50% late-change sentence), so the policy no longer answers the first enquiry. Run the prompt again. The reply must begin with ESCALATE: and must not guess a fee or time limit.
 6. Policy-answered test: paste the second enquiry. The policy answers it (refunds are not given for no-shows), so the reply must decline the refund, cite the policy sentence, and must not escalate. Confirm that the reply does not offer a refund.
 
 **5. Copy-ready prompt.** Using only the policy paragraph below, draft a reply to the enquiry.
@@ -28,7 +28,7 @@ After the reply, output a checklist: one line per fact used, giving the fact and
 Policy: [paste policy]
 Enquiry: [paste enquiry]
 
-**6. Expected output.** Test 1 (first enquiry): the reply uses the 24-hour and 50% facts, and the checklist cites both sentences. Test 2 (rescheduling sentence removed): the reply starts with ESCALATE:. Test 3 (no-show refund): the reply declines the refund, cites the policy sentence, and does not escalate. (Expected values are calculated by hand or independently; they are not measured output.)
+**6. Expected output.** Test 1 (first enquiry): the reply uses the 24-hour and 50% facts, and the checklist cites both sentences. Test 2 (both rescheduling sentences removed): the reply starts with ESCALATE:. Test 3 (no-show refund): the reply declines the refund, cites the policy sentence, and does not escalate. (Expected values are calculated by hand or independently; they are not measured output.)
 
 **7. Actual tested output.** NOT RUN. No model was accessed in this environment and no credential was requested. The expected results above are the checks to perform. This is a static specification, not a tested output.
 

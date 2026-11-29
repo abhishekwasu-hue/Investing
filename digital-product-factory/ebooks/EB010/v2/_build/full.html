@@ -38,7 +38,7 @@ p{margin:0 0 6pt}
 a{color:var(--royal);text-decoration:none}
 strong{color:var(--navy)}
 pre{background:#F6F2FB;border:1px solid #D8C9EC;border-left:4px solid var(--purple);padding:7pt 9pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.2pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:4px}
-code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;background:var(--grey);padding:0 2px;border-radius:2px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;background:var(--grey);padding:0 2px;border-radius:2px;white-space:normal;overflow-wrap:anywhere}
 pre code{background:none;padding:0}
 table{border-collapse:collapse;width:100%;margin:6pt 0 9pt;font-size:8.6pt}
 th{background:var(--navy);color:#fff;text-align:left;padding:4pt 5pt;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600}
@@ -67,6 +67,8 @@ figcaption{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;color:var
 nav#TOC ul{list-style:none;margin:0;padding:0}
 nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.4pt;border-bottom:1px dotted #D0D6E2;padding-bottom:2pt}
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
+
+p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -1456,9 +1458,10 @@ reply that uses only the approved card.</p>
 <p><strong>2. Required tools.</strong> The tool above, and the worksheet
 in the package’s worksheets folder.</p>
 <p><strong>3. Synthetic input preparation.</strong> EXAMPLE values only,
-not prices: plan price B2 = 1000 INR before tax; tax B3 = 18%; included
-units B4 = 500; expected units B5 = 650; extra-unit charge B6 = 1.50 INR
-before tax. Synthetic rate card for the reply step (invented, not a real
+not prices: plan price B2 = 1000 INR before tax; tax B3 = 18 (enter the
+number 18, not 18%; the formula divides by 100); included units B4 =
+500; expected units B5 = 650; extra-unit charge B6 = 1.50 INR before
+tax. Synthetic rate card for the reply step (invented, not a real
 business’s card). Use synthetic values first. Do not enter real
 personal, client or confidential data until you have checked your tool’s
 data settings.</p>
@@ -1481,10 +1484,12 @@ allowed to share it.</li>
 <p><strong>5. Copy-ready prompt.</strong> Using only the rate card
 below, draft a reply to the enquiry. Rules: quote only prices that
 appear on the card. If a price is not on the card, write ESCALATE: and
-name the item. Do not add tax unless the card states it. Rate card:
-[paste synthetic card] Enquiry: [paste synthetic enquiry] Output: the
-reply, then one line per price quoted, with the card line it comes
-from.</p>
+name the item. Do not add tax unless the card states it. Synthetic rate
+card (invented): Blouse stitching, INR 250 per piece, minimum order 20
+pieces; Embroidery, INR 400 per piece, minimum order 10 pieces.
+Synthetic enquiry (invented): ‘Can you quote 30 blouse stitchings and 12
+embroideries?’ Paste both into the prompt. Output: the reply, then one
+line per price quoted, with the card line it comes from.</p>
 <p><strong>6. Expected output.</strong> B7 = 150; B8 = 1,180; B9 =
 265.50; B10 = 1,445.50 (example values). If B2 is blank, B10 shows
 INCOMPLETE INPUT. If expected units are 400, B7 = 0 and B10 = 1,180.

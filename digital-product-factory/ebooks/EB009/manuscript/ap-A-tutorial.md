@@ -14,7 +14,7 @@
 
 1. Running cost: B5 `=B2*B3*B4`; B7 `=MAX(0,B5-B6)`; B10 `=B7*B9`; B11 `=B8+B10`.
 2. Log: G2 `=IF(B2=0,"",F2/B2)` (failure rate); H2 `=IF(B2=0,"",D2/B2)` (exception rate); same for row 3.
-3. Check H4: `=IF(SUM(C2:C3)+SUM(D2:D3)+SUM(E2:E3)+SUM(F2:F3)=SUM(B2:B3),"YES","NO")`.
+3. Row check: column I `=IF(SUM(C2:F2)=B2,"YES","NO")` (same for row 3). Each row must balance on its own. Aggregate check H4: `=IF(COUNTIF(I2:I3,"NO")=0,"YES","NO")`. The aggregate alone can hide offsetting errors across rows; the row check cannot.
 4. Test matrix (copy into a new sheet): columns Case, Input, Expected, Actual, PASS/FAIL, Evidence. Write Expected before running the case. Mark PASS only if the whole expected result matches.
 5. After any change, re-run every case in the matrix, not only the changed one (regression).
 

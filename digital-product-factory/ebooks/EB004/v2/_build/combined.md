@@ -1339,7 +1339,7 @@ Original diagrams for this edition. They show process logic only and contain no 
 **4. Step-by-step instructions.**
 
 1. Type the eight synthetic weeks of visits in B2:B9 and enquiries in C2:C9.
-2. Weekly rate: F2 holds `=IF(B2=0,"",C2/B2)`; copy it down to F9.
+2. Weekly rate: F2 holds `=IF(OR(B2="",C2="",B2<=0,C2<0),"",C2/B2)`; copy it down to F9. Both inputs must be entered. Zero enquiries is a valid zero rate; a blank or negative enquiry count gives a blank rate, not a zero.
 3. Average of all eight weeks: F11 `=IF(COUNT(F2:F9)<8,"INCOMPLETE",AVERAGE(F2:F9))`.
 4. Weeks 1-4 average: F12 `=IF(COUNT(F2:F5)<4,"INCOMPLETE",AVERAGE(F2:F5))`.
 5. Weeks 5-8 average: F13 `=IF(COUNT(F6:F9)<4,"INCOMPLETE",AVERAGE(F6:F9))`.

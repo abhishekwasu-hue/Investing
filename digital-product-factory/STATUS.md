@@ -97,3 +97,13 @@
 - Open items: EB005 page count fell 54 to 36 with no content loss found; cause not determined. EB006 finance-specialist gate pending. Owner decision: minimum one unit at reorder-point equality. Excel and Google Sheets not tested directly.
 - Not done: page-by-page visual review at readable size for all books; India and global pricing research; live prompt tests; children's series (suspended per owner priority).
 
+## 29 Nov 2026 checkpoint: final quality gates (EB002–EB010); not publication-ready
+- Reviewer follow-up 629d699 (BUSINESS_FIXTURE_FOLLOWUP): findings 1–6 fixed in source workbooks and tutorials; fixtures 89/89 pass (tools/business_workbook_tests.py, LibreOffice recalculation; fail-closed). EB004, EB005 and EB009 guards and row checks added.
+- EB005 page-count anomaly: CAUSE FOUND. Inline code and long formulas had no wrapping rule, so Chromium shrank the whole PDF (body text 6.8 pt). Fix in shared theme (publishing_template/theme.css). EB009 had the same defect (8.5 pt) from a long path token. All nine now 10.2 pt; EB005 back to 55 pages.
+- Geometry check: no text beyond margins on any page of the nine PDFs.
+- Visual review: contact-sheet sampling only. Layout defects recorded: sparse chapter-end pages (FAIL, per book in FINAL_ACCEPTANCE_MATRIX). Full page-by-page human review NOT done (BLOCKED).
+- Pricing: independent pass per book. Fetched rows only are evidence; Amazon.in and Flipkart largely unreadable (429/503). INR BLOCKED for most books. See ebooks/PRICING_RESEARCH_2026-11-29.md.
+- Specialist packages (not professional review): ebooks/EB006/qa/SPECIALIST_REVIEW_PACKAGE, ebooks/EB010/qa/SPECIALIST_REVIEW_PACKAGE. EB007 reorder-point options: ebooks/EB007/qa/REORDER_POINT_POLICY_OPTIONS. Owner decision still required.
+- Deliverables: workbook PDFs and prompt libraries generated; manifests regenerated. Fact-check reports MISSING for all business books. See ebooks/DELIVERABLE_MATRIX_2026-11-29.md.
+- Final acceptance: ebooks/FINAL_ACCEPTANCE_MATRIX_2026-11-29.md. No book is commercially ready. No publication, no spend, no children's books.
+

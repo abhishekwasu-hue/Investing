@@ -1305,10 +1305,10 @@ Original diagrams for this edition. They show process logic only and contain no 
 **4. Step-by-step instructions.**
 
 1. Type the eight synthetic cases in rows 2-9 (tier in B, hours to acknowledge in C, hours to answer in D, standard in E).
-2. Status in F: `=IF(D2="","",IF(D2<=E2,"YES","NO"))`, copied to F9. A blank hours cell stays blank.
-3. Median of all answered cases: D11 `=MEDIAN(D2:D9)`.
+2. Status in F: `=IF(OR(D2="",E2=""),"",IF(D2<=E2,"YES","NO"))`, copied to F9. A blank hours or blank standard stays blank.
+3. Median of all answered cases: D11 `=IF(COUNT(D2:D9)=0,"",MEDIAN(D2:D9))`.
 4. Share within standard: D12 `=IF(COUNTIF(F2:F9,"YES")+COUNTIF(F2:F9,"NO")=0,"",COUNTIF(F2:F9,"YES")/(COUNTIF(F2:F9,"YES")+COUNTIF(F2:F9,"NO")))`. The denominator counts only YES and NO records.
-5. Median for Priority tier: D13 is an array formula `=MEDIAN(IF(B2:B9="Priority",D2:D9))`. Enter it as an array formula in Excel. Check its value by hand before using it in Google Sheets, because the array behaviour was not tested there.
+5. Median for Priority tier: D13 is an array formula `=IF(SUMPRODUCT((B2:B9="Priority")*(D2:D9<>""))=0,"",MEDIAN(IF((B2:B9="Priority")*(D2:D9<>""),D2:D9)))`. Blank Priority hours are excluded, not counted as zero. Enter it as an array formula in Excel. Check its value by hand before using it in Google Sheets, because the array behaviour was not tested there.
 
 **5. Copy-ready prompt.** Not applicable. This tutorial uses no AI step.
 

@@ -1185,7 +1185,7 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 **2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
 
-**3. Synthetic input preparation.** EXAMPLE values only, not prices: plan price B2 = 1000 INR before tax; tax B3 = 18%; included units B4 = 500; expected units B5 = 650; extra-unit charge B6 = 1.50 INR before tax. Synthetic rate card for the reply step (invented, not a real business's card). Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
+**3. Synthetic input preparation.** EXAMPLE values only, not prices: plan price B2 = 1000 INR before tax; tax B3 = 18 (enter the number 18, not 18%; the formula divides by 100); included units B4 = 500; expected units B5 = 650; extra-unit charge B6 = 1.50 INR before tax. Synthetic rate card for the reply step (invented, not a real business's card). Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
 **4. Step-by-step instructions.**
 
@@ -1198,8 +1198,9 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 **5. Copy-ready prompt.** Using only the rate card below, draft a reply to the enquiry.
 Rules: quote only prices that appear on the card. If a price is not on the card, write ESCALATE: and name the item. Do not add tax unless the card states it.
-Rate card: [paste synthetic card]
-Enquiry: [paste synthetic enquiry]
+Synthetic rate card (invented): Blouse stitching, INR 250 per piece, minimum order 20 pieces; Embroidery, INR 400 per piece, minimum order 10 pieces.
+Synthetic enquiry (invented): 'Can you quote 30 blouse stitchings and 12 embroideries?'
+Paste both into the prompt.
 Output: the reply, then one line per price quoted, with the card line it comes from.
 
 **6. Expected output.** B7 = 150; B8 = 1,180; B9 = 265.50; B10 = 1,445.50 (example values). If B2 is blank, B10 shows INCOMPLETE INPUT. If expected units are 400, B7 = 0 and B10 = 1,180. (Expected values are calculated by hand or independently; they are not measured output.)

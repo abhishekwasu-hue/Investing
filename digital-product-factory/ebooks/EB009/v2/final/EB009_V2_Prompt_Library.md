@@ -1,0 +1,83 @@
+# EB009 V2 Prompt Library (extracted, untested)
+
+Every prompt below is copied from the book. None has been run against a live AI service in this environment. Mark each result as your own test record.
+
+## Prompt 1 (source: ch02-data-map.md)
+
+```
+Here is a data map (table below) and ten sample source records. For each record, apply the conversion rule for every field and write the destination value. Mark any field that cannot be converted under the rules as "UNMAPPED" with the field name. Do not guess. Map: [paste] Records: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 2 (source: ch03-design-cards.md)
+
+```
+Write a design card in the twelve fields below for this automation: [describe trigger and steps in your own words]. Write each step in the form "When [condition], [action] using [data], and record [result] in [log]". Mark any field you cannot complete as TO CONFIRM. Do not add steps not described. Fields: [paste the twelve field names]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 3 (source: ch04-building-a-first-automation.md)
+
+```
+Here is my design card (below) and a description of the flow as I built it. Compare the two step by step. List each step on the card that is missing from the flow, each flow step that is not on the card, and each condition that differs. Do not suggest changes to the card. Card: [paste] Flow: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 4 (source: ch05-ai-steps-with-validation.md)
+
+```
+Classify the enquiry below into exactly one label from this list: [label list]. Return only the label. If none fits, return OTHER. Enquiry: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 5 (source: ch06-testing-matrix.md)
+
+```
+Here is my testing matrix (below) with expected and actual results. For each case, state PASS or FAIL. Mark a case FAIL if any part of the expected result is missing from the actual result. Do not interpret causes. Matrix: [paste]
+Return the answer as short labelled sections, in plain text.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 6 (source: ch07-errors-logs-and-alerts.md)
+
+```
+From this run log for the last seven days (run ID, automation, outcome, step), produce a summary table: total runs per automation, count of success, exception, retried and failed outcomes, and the rate of each (show arithmetic). List any automation with no run in the period. Log: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 7 (source: ch08-credentials-and-running-cost.md)
+
+```
+For this automation: runs per day [number], days per month [number], billable steps per run [number, as the platform defines a billable step]. Included units in my plan [number], plan price [amount], overage rate per unit [amount]. Calculate monthly units, units above the included amount, and monthly cost. Show arithmetic. Do not assume any figure not given.
+Return the answer as short labelled sections, in plain text.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 8 (source: ch09-change-control-and-maintenance.md)
+
+```
+Here is a change request for this automation (below), its current design card and the matrix results. Summarise: what changes in the steps, which matrix cases must be re-run, and what the owner must approve. Do not approve or deploy anything. Request: [paste] Card: [paste] Matrix: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 9 (source: ch10-rollout-and-the-automation-portfolio.md)
+
+```
+From this portfolio register (below), produce a one-page review table: automation, status, error rate (from the log totals), monthly running cost, measured time saved per month, and a suggested decision category (keep, change, pause, retire) with the reason from the data given. The owner decides. Register: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+```
+
+Status: UNTESTED in this environment.

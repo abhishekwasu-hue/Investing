@@ -2,7 +2,7 @@
 
 Run: 29 Nov 2026. Actual local recalculation of copies of the packaged templates with synthetic inputs. Expected values are computed independently in Python. Not a test of any live service.
 
-Result: 72/72 checks passed.
+Result: 89/89 checks passed.
 
 | Book | Case | Check | Cell | Expected | Recalculated | Result |
 |---|---|---|---|---|---|---|
@@ -78,3 +78,20 @@ Result: 72/72 checks passed.
 | EB010 | plan price missing | blank input cannot show a cost | Rupee cost!B10 | 'INCOMPLETE INPUT' | 'INCOMPLETE INPUT' | PASS |
 | EB010 | units within included | no extra units | Rupee cost!B7 | 0 | 0 | PASS |
 | EB010 | units within included | cost equals subscription with tax | Rupee cost!B10 | 1180 | 1180 | PASS |
+| EB002 | reserve not billable | rate on plannable hours = 40000 / (46 x 15.4) | Capacity!B11 | 56.46527385657821 | 56.4652738565782 | PASS |
+| EB002 | reserve not billable | no floor entered | Capacity!B13 | 'Enter floor rate' | 'Enter floor rate' | PASS |
+| EB002 | floor 30 entered | 39.53 at or above floor 30 | Capacity!B13 | 'Meets floor' | 'Meets floor' | PASS |
+| EB002 | zero weeks, plannable rate | plannable-hours rate blank when capacity is 0 | Capacity!B11 | '' | None | PASS |
+| EB004 | blank enquiries week 2 | blank enquiries do not count as zero | Weekly measures!F3 | '' | None | PASS |
+| EB004 | blank enquiries week 2 | weeks 1-4 incomplete | Weekly measures!F12 | 'INCOMPLETE' | 'INCOMPLETE' | PASS |
+| EB004 | zero enquiries week 2 | zero enquiries is a valid zero rate | Weekly measures!F3 | 0 | 0 | PASS |
+| EB004 | negative enquiries week 2 | negative enquiries blocked | Weekly measures!F3 | '' | None | PASS |
+| EB005 | Priority hours missing (C04) | Priority median of 6, 22, 30 (blank excluded, not zero) | Response log!D13 | 22 | 22 | PASS |
+| EB005 | no Priority cases | no Priority records gives blank | Response log!D13 | '' | None | PASS |
+| EB005 | all hours blank, medians | overall median blank | Response log!D11 | '' | None | PASS |
+| EB005 | all hours blank, medians | Priority median blank | Response log!D13 | '' | None | PASS |
+| EB005 | standard missing (C01) | missing standard not counted | Response log!F2 | '' | None | PASS |
+| EB005 | standard missing (C01) | share uses 7 comparable records (6 YES) | Response log!D12 | 0.8571428571428571 | 0.857142857142857 | PASS |
+| EB009 | offsetting row errors | row 2 outcomes exceed runs | Test and run log summary!I2 | 'NO' | 'NO' | PASS |
+| EB009 | offsetting row errors | row 3 outcomes below runs | Test and run log summary!I3 | 'NO' | 'NO' | PASS |
+| EB009 | offsetting row errors | aggregate check refuses offsetting errors | Test and run log summary!H4 | 'NO' | 'NO' | PASS |

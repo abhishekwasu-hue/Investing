@@ -38,7 +38,7 @@ p{margin:0 0 6pt}
 a{color:var(--royal);text-decoration:none}
 strong{color:var(--navy)}
 pre{background:#F6F2FB;border:1px solid #D8C9EC;border-left:4px solid var(--purple);padding:7pt 9pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.2pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:4px}
-code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;background:var(--grey);padding:0 2px;border-radius:2px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;background:var(--grey);padding:0 2px;border-radius:2px;white-space:normal;overflow-wrap:anywhere}
 pre code{background:none;padding:0}
 table{border-collapse:collapse;width:100%;margin:6pt 0 9pt;font-size:8.6pt}
 th{background:var(--navy);color:#fff;text-align:left;padding:4pt 5pt;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600}
@@ -67,6 +67,8 @@ figcaption{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;color:var
 nav#TOC ul{list-style:none;margin:0;padding:0}
 nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.4pt;border-bottom:1px dotted #D0D6E2;padding-bottom:2pt}
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
+
+p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -2344,8 +2346,8 @@ paragraph.</p>
 <p><strong>1. Business objective.</strong> Draft a reply to a client
 enquiry using only one policy paragraph, list every fact the reply uses,
 and escalate questions the policy does not answer.</p>
-<p><strong>2. Required tools.</strong> The tool above, and the worksheet
-in the package’s worksheets folder.</p>
+<p><strong>2. Required tools.</strong> The tool above only. This
+tutorial needs no spreadsheet.</p>
 <p><strong>3. Synthetic input preparation.</strong> Synthetic policy
 paragraph (invented): ‘A client may move an appointment up to 24 hours
 before its start time at no charge. Later changes are charged 50% of the
@@ -2368,9 +2370,11 @@ real client data until step 1 is recorded.</li>
 below.</li>
 <li>Check every fact in the reply against the policy sentence it comes
 from (see the checklist format in the prompt).</li>
-<li>Missing-policy test: delete the rescheduling sentence from the
-policy, run the prompt again, and confirm the reply escalates instead of
-guessing.</li>
+<li>Missing-policy test: delete BOTH rescheduling sentences from the
+policy (the 24-hour sentence and the 50% late-change sentence), so the
+policy no longer answers the first enquiry. Run the prompt again. The
+reply must begin with ESCALATE: and must not guess a fee or time
+limit.</li>
 <li>Policy-answered test: paste the second enquiry. The policy answers
 it (refunds are not given for no-shows), so the reply must decline the
 refund, cite the policy sentence, and must not escalate. Confirm that
@@ -2386,10 +2390,11 @@ the exact policy sentence it comes from. Policy: [paste policy] Enquiry:
 [paste enquiry]</p>
 <p><strong>6. Expected output.</strong> Test 1 (first enquiry): the
 reply uses the 24-hour and 50% facts, and the checklist cites both
-sentences. Test 2 (rescheduling sentence removed): the reply starts with
-ESCALATE:. Test 3 (no-show refund): the reply declines the refund, cites
-the policy sentence, and does not escalate. (Expected values are
-calculated by hand or independently; they are not measured output.)</p>
+sentences. Test 2 (both rescheduling sentences removed): the reply
+starts with ESCALATE:. Test 3 (no-show refund): the reply declines the
+refund, cites the policy sentence, and does not escalate. (Expected
+values are calculated by hand or independently; they are not measured
+output.)</p>
 <p><strong>7. Actual tested output.</strong> NOT RUN. No model was
 accessed in this environment and no credential was requested. The
 expected results above are the checks to perform. This is a static

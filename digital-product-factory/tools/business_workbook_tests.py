@@ -7,9 +7,15 @@ import openpyxl, subprocess, tempfile, os, sys, math
 from datetime import datetime
 BASE = "ebooks"
 def recalc(src, outdir):
-    subprocess.run(["soffice", "--headless", "--calc", "--convert-to", "xlsx", "--outdir", outdir, src],
-                   capture_output=True, timeout=180)
-    return os.path.join(outdir, os.path.basename(src))
+    """Fail closed: a non-zero exit or a missing/stale output file raises."""
+    import time
+    started = time.time()
+    r = subprocess.run(["soffice", "--headless", "--calc", "--convert-to", "xlsx", "--outdir", outdir, src],
+                       capture_output=True, text=True, timeout=180)
+    out = os.path.join(outdir, os.path.basename(src))
+    if r.returncode != 0 or not os.path.exists(out) or os.path.getmtime(out) < started - 1:
+        raise RuntimeError(f"recalculation failed for {src}: rc={r.returncode} {r.stderr[:200]}")
+    return out
 def same(got, exp):
     if exp == "":
         return got in ("", None)
@@ -126,6 +132,39 @@ case("EB010","EB010_rupee_cost_worksheet.xlsx","plan price missing",{("Rupee cos
 case("EB010","EB010_rupee_cost_worksheet.xlsx","units within included",{("Rupee cost","B5"):400},[
  ("Rupee cost","B7",0,"no extra units"),
  ("Rupee cost","B10",1180,"cost equals subscription with tax")])
+# ---- reviewer follow-up (29 Nov 2026): EB002 rate on plannable hours and floor input
+case("EB002","EB002_worksheets.xlsx","reserve not billable",{},[
+ ("Capacity","B11",40000/(46*15.4),"rate on plannable hours = 40000 / (46 x 15.4)"),
+ ("Capacity","B13","Enter floor rate","no floor entered")])
+case("EB002","EB002_worksheets.xlsx","floor 30 entered",{("Capacity","B12"):30},[
+ ("Capacity","B13","Meets floor","39.53 at or above floor 30")])
+case("EB002","EB002_worksheets.xlsx","zero weeks, plannable rate",{("Capacity","B2"):0},[
+ ("Capacity","B11","","plannable-hours rate blank when capacity is 0")])
+# ---- EB004: both inputs required; zero valid; negative and blank blocked
+case("EB004","EB004_measurement.xlsx","blank enquiries week 2",{("Weekly measures","C3"):None},[
+ ("Weekly measures","F3","","blank enquiries do not count as zero"),
+ ("Weekly measures","F12","INCOMPLETE","weeks 1-4 incomplete")])
+case("EB004","EB004_measurement.xlsx","zero enquiries week 2",{("Weekly measures","C3"):0},[
+ ("Weekly measures","F3",0,"zero enquiries is a valid zero rate")])
+case("EB004","EB004_measurement.xlsx","negative enquiries week 2",{("Weekly measures","C3"):-1},[
+ ("Weekly measures","F3","","negative enquiries blocked")])
+# ---- EB005: Priority blanks must not coerce to zero; empty and missing-standard cases
+case("EB005","EB005_service_response_tracker.xlsx","Priority hours missing (C04)",{("Response log","D5"):None},[
+ ("Response log","D13",22,"Priority median of 6, 22, 30 (blank excluded, not zero)")])
+case("EB005","EB005_service_response_tracker.xlsx","no Priority cases",{("Response log",f"B{r}"):"Standard" for r in (3,5,7,9)},[
+ ("Response log","D13","","no Priority records gives blank")])
+case("EB005","EB005_service_response_tracker.xlsx","all hours blank, medians",{("Response log",f"D{r}"):None for r in range(2,10)},[
+ ("Response log","D11","","overall median blank"),
+ ("Response log","D13","","Priority median blank")])
+case("EB005","EB005_service_response_tracker.xlsx","standard missing (C01)",{("Response log","E2"):None},[
+ ("Response log","F2","","missing standard not counted"),
+ ("Response log","D12",6/7,"share uses 7 comparable records (6 YES)")])
+# ---- EB009: offsetting row errors must not hide behind the aggregate
+case("EB009","EB009_cost_and_test_log.xlsx","offsetting row errors",{("Test and run log summary","C2"):167,("Test and run log summary","C3"):100},[
+ ("Test and run log summary","I2","NO","row 2 outcomes exceed runs"),
+ ("Test and run log summary","I3","NO","row 3 outcomes below runs"),
+ ("Test and run log summary","H4","NO","aggregate check refuses offsetting errors")])
+
 def main(out):
     tmp = tempfile.mkdtemp(prefix="wbtest_")
     rows = []; n = 0; passed = 0

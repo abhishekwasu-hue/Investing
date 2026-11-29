@@ -38,7 +38,7 @@ p{margin:0 0 6pt}
 a{color:var(--royal);text-decoration:none}
 strong{color:var(--navy)}
 pre{background:#F6F2FB;border:1px solid #D8C9EC;border-left:4px solid var(--purple);padding:7pt 9pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.2pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:4px}
-code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;background:var(--grey);padding:0 2px;border-radius:2px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;background:var(--grey);padding:0 2px;border-radius:2px;white-space:normal;overflow-wrap:anywhere}
 pre code{background:none;padding:0}
 table{border-collapse:collapse;width:100%;margin:6pt 0 9pt;font-size:8.6pt}
 th{background:var(--navy);color:#fff;text-align:left;padding:4pt 5pt;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600}
@@ -67,6 +67,8 @@ figcaption{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;color:var
 nav#TOC ul{list-style:none;margin:0;padding:0}
 nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.4pt;border-bottom:1px dotted #D0D6E2;padding-bottom:2pt}
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
+
+p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -1553,8 +1555,11 @@ checked your tool’s data settings.</p>
 <ol type="1">
 <li>Type the eight synthetic weeks of visits in B2:B9 and enquiries in
 C2:C9.</li>
-<li>Weekly rate: F2 holds <code>=IF(B2=0,&quot;&quot;,C2/B2)</code>; copy it down
-to F9.</li>
+<li>Weekly rate: F2 holds
+<code>=IF(OR(B2=&quot;&quot;,C2=&quot;&quot;,B2&lt;=0,C2&lt;0),&quot;&quot;,C2/B2)</code>; copy it
+down to F9. Both inputs must be entered. Zero enquiries is a valid zero
+rate; a blank or negative enquiry count gives a blank rate, not a
+zero.</li>
 <li>Average of all eight weeks: F11
 <code>=IF(COUNT(F2:F9)&lt;8,&quot;INCOMPLETE&quot;,AVERAGE(F2:F9))</code>.</li>
 <li>Weeks 1-4 average: F12

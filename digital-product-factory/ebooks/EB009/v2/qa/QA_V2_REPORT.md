@@ -7,8 +7,8 @@ Status: build complete from the validated business template; NOT approved for sa
 ## Measured results
 | Check | Result |
 |---|---|
-| PDF pages | 42 |
-| Words (PDF text) | 7710 |
+| PDF pages | 54 |
+| Words (PDF text) | 7876 |
 | 'undefined' text in PDF | False |
 | Orphaned labels (rule-based, end of page) | 0 |
 | Stray ':::' artefacts in PDF text | 0 |

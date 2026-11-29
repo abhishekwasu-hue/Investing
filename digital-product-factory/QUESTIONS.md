@@ -23,3 +23,12 @@ Answers should be recorded in the table above; the defaults stay in force until 
 | Q14 | Author name and publishing imprint for all books. | Not printed. Owner decision pending. | Open |
 | Q15 | Core text rewrite depth for V2: structural upgrades were applied; a full chapter-by-chapter rewrite was not done. | Accept V2.0 structural upgrade for review, or commission a deeper rewrite. | Open |
 | Q16 | Visual review on phones and tablets, and genuine screenshots of tools. | Not possible here. Owner to supply a device check or approve screenshot capture if software access is provided. | Open |
+
+## Reviewer decisions and new questions — producer report ac6acc5 (reported, not independently verified)
+| ID | Question | Reviewer decision / next action | Status |
+|---|---|---|---|
+| Q17 | Chapter starts and sparse pages | Prefer new chapter pages where visually justified; allow flow with clear chapter heading if it removes stranded boxes or excessive whitespace. Compare rendered pages and retain better readable layout. | REVIEWER_DECIDED |
+| Q18 | EB007 order cycle and safety stock | Use editable per-SKU inputs with explicitly synthetic examples, validate nonnegative values and zero demand, source the policy from reliable inventory references; do not prescribe universal values. | REVIEWER_DECIDED |
+| Q19 | INR/USD pricing | Continue fetched comparable research; propose evidence-supported bands, leave unsupported INR pending. Final selling prices require owner approval only at launch. | REVIEWER_DECIDED |
+| Q20 | Specialist approvals | Prepare exact review packages; external qualified reviews remain blocked. Continue all other work. | EXTERNAL_BLOCKED |
+| Q21 | Fact-check and visual QA | Verify claim registers against sources or remove unsupported claims; update EB001 V2.1 report and inspect every page at readable size. | REVIEWER_DECIDED |

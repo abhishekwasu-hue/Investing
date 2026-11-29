@@ -10,6 +10,7 @@ Operations workflows keep physical or scheduled work moving: stock counts, order
 **Measure:** number of stock-outs per month.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 For each item, calculate reorder point = (average weekly use × lead time in weeks) + safety stock (given). Show arithmetic. Flag items where on-hand is at or below the reorder point. Items: [paste]. Mark missing values as MISSING.
 Return the answer as short labelled sections, in plain text.
 ```
@@ -22,6 +23,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** total purchase cost per quarter by supplier.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Compare these supplier quotes for an order of [quantity] units. For each: unit price, order total (unit price × quantity), delivery days, minimum order met (yes/no). Show arithmetic. Do not rank on quality. Quotes: [paste]
 Return the answer as short labelled sections, in plain text.
 ```
@@ -34,6 +36,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** total stock value discrepancy per count.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 For each item: system quantity, counted quantity, difference (counted minus system), unit cost, value of difference (difference × unit cost). Show arithmetic and total. Flag differences above [threshold]. Data: [paste]
 Return the answer as short labelled sections, in plain text.
 ```
@@ -46,6 +49,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** share of orders delivered on time.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Schedule these orders on a line with capacity [units per day]. Keep each day within capacity. Meet each due date where possible; list any order that cannot be met with the reason. Orders: [paste]
 ```
 
@@ -57,6 +61,7 @@ Schedule these orders on a line with capacity [units per day]. Keep each day wit
 **Measure:** exceptions per 100 deliveries, by month.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Convert these delivery exception notes into a log with columns: Date, Order, Exception type (damaged, missing, late, wrong item, other), Action taken, Open or closed. Do not infer causes. Notes: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -69,6 +74,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** number of process errors traced to unclear instructions.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Turn these observed steps into a numbered work instruction. After each step, add "PHOTO: [what the photo should show]". Do not add steps. Observed steps: [paste]
 Return the answer as short labelled sections, in plain text.
 ```
@@ -81,6 +87,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** share of batches passing first inspection.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Create a quality check sheet from these inspection points: [paste]. Columns: Point, Standard, Pass (tick), Fail (tick), Notes. Do not add points that are not in the list.
 ```
 
@@ -104,6 +111,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 **Measure:** share of returned items resold at full price.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Route each returned item to RESALE, REPAIR or DISPOSE using only the condition note. Give the reason in under 12 words. If the note is unclear, write UNCLEAR. Notes: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -116,6 +124,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** on-time rate and defect rate by supplier, quarter by quarter.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 For each supplier: on-time rate (on-time deliveries divided by total deliveries) and defect rate (defective units divided by total units), with arithmetic. Mark "small sample" when total deliveries are under 10. Data: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

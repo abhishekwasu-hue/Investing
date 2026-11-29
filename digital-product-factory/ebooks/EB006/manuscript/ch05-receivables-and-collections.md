@@ -27,6 +27,7 @@ Reminders should state only facts from the invoice: number, amount, due date and
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write a reminder for invoice [number], amount [amount and currency], due [date], [days] days overdue. Under 80 words. Use only these facts. Do not add late fees or interest unless these terms say so: [paste terms or NONE]. Use a polite, firm tone.
 ```
 

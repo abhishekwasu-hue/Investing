@@ -46,6 +46,7 @@ Write one page of standards:
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here is my claims register (below) and a draft post. 1) List every factual sentence in the draft. 2) For each, state whether it appears in the register (YES, NO). 3) For each NO, write "UNREGISTERED CLAIM" and quote it. Do not rewrite the draft. Register: [paste] Draft: [paste]
 ```
 

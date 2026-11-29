@@ -21,6 +21,7 @@ An objection library is a list of the objections you hear, each with a response 
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From these call notes, list each objection the lead raised, in their words, with the date. Group similar objections. For each group, suggest where a response could be sourced from (product document, policy, case record). Do not write the response itself. Notes: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -41,6 +42,7 @@ The approver signs off price and terms. The seller drafts the rest.
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Draft a proposal in this structure: Their situation, What we will do, Timeline, Price, Terms, Next step. Use only these inputs: discovery notes [paste], scope items [paste], approved price [paste], standard terms [paste]. Mark any missing input as TO CONFIRM. Do not add any scope item or price not listed.
 Return the answer as short labelled sections, in plain text.
 ```

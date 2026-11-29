@@ -10,6 +10,7 @@ Administrative work is repetitive, easy to delay and easy to get slightly wrong.
 **Measure:** minutes from opening the inbox to the first completed action.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Sort these email subject lines and first lines into five folders: Action today, Reply this week, Waiting on others, Reference, Ignore. Return a table with columns: Item number, Folder, Reason in under 10 words. If unsure, choose Action today and say why. Items: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -35,6 +36,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** minutes spent on weekly planning, before and after.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here are my calendar events for the week (plain text below). List: 1) day-by-day summary, 2) overlapping events, 3) total hours in meetings per day. Show arithmetic for totals. Events: [paste]
 ```
 
@@ -46,6 +48,7 @@ Here are my calendar events for the week (plain text below). List: 1) day-by-day
 **Measure:** number of open issues older than 30 days.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Create a 45-minute meeting agenda from these open issues (owner and age given). Time boxes must total 45 minutes. Include every issue, either on the agenda or in a "Deferred" list with a reason. Issues: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -58,6 +61,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** minutes per month spent on reimbursements.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From the receipt list below, create a table: Date, Supplier, Amount, Purpose, Missing info. Add a total row with the arithmetic shown. Do not judge whether any expense is allowed. Receipts: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -70,6 +74,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** minutes to locate clauses before a lawyer review.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 In the contract text below, find clauses about: payment terms, termination, liability limits, and governing law. For each: clause number, a verbatim quote of up to 40 words, and the words "FOR PROFESSIONAL REVIEW". Do not interpret or advise. Contract: [paste]
 ```
 
@@ -81,6 +86,7 @@ In the contract text below, find clauses about: payment terms, termination, liab
 **Measure:** days from brief to published advert.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write a job description from this brief only: [paste five bullets]. Sections: Purpose, Responsibilities, Essential skills, Desirable skills, Working arrangement. Do not add requirements not in the brief. Use inclusive language and plain English.
 ```
 
@@ -104,6 +110,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 **Measure:** number of late monthly tasks per quarter.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Create a monthly checklist for this task: [describe]. Each line: step, owner, due day of the month. Keep to the steps I described; list anything unclear under "To confirm".
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -116,6 +123,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** minutes spent reading forwarded items per week.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From the items below, produce a digest with three sections: Decisions needed, Deadlines (with dates as written), For information. Each line must reference the item number. Items: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

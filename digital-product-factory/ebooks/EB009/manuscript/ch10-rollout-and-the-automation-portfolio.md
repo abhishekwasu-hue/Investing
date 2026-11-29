@@ -29,6 +29,7 @@ Each automation receives one decision: keep, change, pause or retire. Record the
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From this portfolio register (below), produce a one-page review table: automation, status, error rate (from the log totals), monthly running cost, measured time saved per month, and a suggested decision category (keep, change, pause, retire) with the reason from the data given. The owner decides. Register: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

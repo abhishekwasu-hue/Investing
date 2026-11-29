@@ -27,6 +27,7 @@ Some items can be delegated to a tool: drafting a first version, summarising a d
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Brief: [describe the task in two sentences]. Facts you may use (only these): [paste]. Output: [format, length]. After the output, list any statement that needs checking before I use it, and the reason. Do not add facts not in the list.
 ```
 

@@ -29,6 +29,7 @@ If the output contains a fact, a statistic or a quotation, find its source yours
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Draft [describe output] using only the facts below. After the draft, list every factual statement, numbered, and mark each as FROM FACTS (with the fact number) or NOT IN FACTS. Do not add any source reference. Facts: [paste]
 ```
 

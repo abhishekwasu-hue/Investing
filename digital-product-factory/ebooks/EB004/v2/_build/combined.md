@@ -206,6 +206,7 @@ Copy-ready prompt — untested in this environment
 :::
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Below are 20 anonymised customer questions. Group them into themes. For each theme: a short name, the count of questions in that theme (count them, show the list of item numbers), and one verbatim phrase. Do not create a theme from a single question unless marked "single". Questions: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -345,6 +346,7 @@ Copy-ready prompt — untested in this environment
 :::
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here is my offer statement in five fields (below) and my audience card. 1) Check each field for a claim that is not supported by the fields given. List those claims. 2) Rewrite the outcome field so it describes change for the audience, using only facts in the offer statement. 3) List any field that is missing. Do not add any proof. Statement: [paste] Audience: [paste]
 ```
 :::
@@ -724,6 +726,7 @@ Copy-ready prompt — untested in this environment
 :::
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here is my claims register (below) and a draft post. 1) List every factual sentence in the draft. 2) For each, state whether it appears in the register (YES, NO). 3) For each NO, write "UNREGISTERED CLAIM" and quote it. Do not rewrite the draft. Register: [paste] Draft: [paste]
 ```
 :::
@@ -856,6 +859,7 @@ Copy-ready prompt — untested in this environment
 :::
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here are my measures for eight weeks (table below), with each measure's definition. For each measure: the value for each week, the average over the eight weeks (show the arithmetic), and the direction of change between the first four and last four weeks. Do not state causes. Table: [paste]
 ```
 :::
@@ -983,6 +987,7 @@ Copy-ready prompt — untested in this environment
 :::
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Design a test card for this idea: [describe]. Audience: [describe]. Total spend cap: [amount in your currency]. Baseline measure value: [number, from my records]. Output: hypothesis, single change, measure with definition, threshold, minimum volume (explain how you arrived at it), stop rule. Do not predict the result.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -1105,6 +1110,7 @@ Copy-ready prompt — untested in this environment
 :::
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Voice card (follow it): [paste]. Brief: [paste pillar, question, facts list]. Write the draft in under [word limit] words. Use only the facts listed. Avoid any word in the "words we avoid" list. After the draft, list any sentence you think may not match the voice card, and why.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -1255,6 +1261,7 @@ Copy-ready prompt — untested in this environment
 :::
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Using the log below (dates, pieces, channel, measures), produce a one-page cycle summary: pieces published against the planned cadence (show the count and the plan), the two measures for each month with arithmetic, the test result with its volume, and three items the owner must decide. Do not recommend a decision. Log: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.

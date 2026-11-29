@@ -662,7 +662,8 @@ the first surprise.</p>
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
 </div>
-<pre><code>My sellable hours this week: [number]. Reserve to keep: 30%.
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+My sellable hours this week: [number]. Reserve to keep: 30%.
 Open items (paste list with deadline, estimated hours, and value):
 [paste]
 1. Rank items by deadline and value. Show the ranking.
@@ -855,7 +856,8 @@ delivery template</h2>
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
 </div>
-<pre><code>Template structure (use these headings in this order): [paste headings].
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Template structure (use these headings in this order): [paste headings].
 Client intake answers (use only these): [paste].
 Write the draft for each heading in under the word limit shown. Where an intake answer is missing for a heading, write &quot;INPUT NEEDED: [what is missing]&quot; instead of inventing content.
 Do not add services, prices or dates that are not in the intake.</code></pre>
@@ -991,7 +993,8 @@ against a checklist</h2>
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
 </div>
-<pre><code>Checklist (answer each item YES, NO or UNKNOWN, with the line or section that supports your answer):
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Checklist (answer each item YES, NO or UNKNOWN, with the line or section that supports your answer):
 [paste checklist]
 Source documents: [paste]
 Draft: [paste]
@@ -1153,7 +1156,8 @@ movement</h2>
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
 </div>
-<pre><code>Here is my cash-flow table for two months (below). For each month, explain in plain language the three largest movements, using only the figures given. Do not recalculate tax. Do not recommend any financial product.
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here is my cash-flow table for two months (below). For each month, explain in plain language the three largest movements, using only the figures given. Do not recalculate tax. Do not recommend any financial product.
 [paste table]
 Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
 </div>
@@ -1690,7 +1694,8 @@ for a bottleneck</h2>
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
 </div>
-<pre><code>My bottleneck: [describe]. Work volume per month: [number]. Average hours per unit: [number]. My hourly floor: [amount].
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+My bottleneck: [describe]. Work volume per month: [number]. Average hours per unit: [number]. My hourly floor: [amount].
 Options: [list options with cost per month and expected hours saved per month].
 For each option, calculate: net hours saved, cost per hour saved, and whether it meets my floor after checking time. Show the arithmetic. Do not assume any saving that I have not given.</code></pre>
 </div>
@@ -1825,7 +1830,8 @@ year’s measures</h2>
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
 </div>
-<pre><code>Here are my quarterly measures for the year (table below). For each measure, state the trend in one sentence, using only the numbers given. Then list which measures fell below the thresholds I have set: [paste thresholds]. Do not recommend a decision; list the facts for my review.
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here are my quarterly measures for the year (table below). For each measure, state the trend in one sentence, using only the numbers given. Then list which measures fell below the thresholds I have set: [paste thresholds]. Do not recommend a decision; list the facts for my review.
 [paste table]
 Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
 </div>
@@ -1942,19 +1948,22 @@ is already removed from billable hours only in B8). B11
 <code>=IF(B2*B8=0,&quot;&quot;,B5/(B2*B8))</code> gives the rate if the reserve
 earns nothing. Use B11 if your reserve time is not billable.</li>
 <li>Enter your own floor rate in B12, leave it blank until you have one.
-B13 shows “Enter floor rate”, “Meets floor” (rate at or above floor) or
-“Below floor”.</li>
+B13 compares the sellable-hours rate (B6) with the floor: “Enter floor
+rate”, “Meets floor” (at or above) or “Below floor”. B14 repeats the
+check on the plannable-hours rate (B11). The two can disagree: with a
+floor of 45, B13 says Below floor and B14 says Meets floor. Decide which
+rate your floor applies to and use that row.</li>
 </ol>
 <p><strong>5. Copy-ready prompt.</strong> Not applicable. This tutorial
 uses no AI step.</p>
 <p><strong>6. Expected output.</strong> B4 = 1,012 hours; B6 = 39.53 per
-hour (40000 / 1012 = 39.5257); B8 = 15.4 hours per week; B11 = 56.48 per
-hour if the reserve is not billable (40000 / 708.4). (Expected values
-are calculated by hand or independently; they are not measured
-output.)</p>
+hour (sellable-hours basis) (40000 / 1012 = 39.5257); B8 = 15.4 hours
+per week; B11 = 56.47 per hour if the reserve is not billable (40000 /
+708.4 = 56.4653). (Expected values are calculated by hand or
+independently; they are not measured output.)</p>
 <p><strong>7. Actual tested output.</strong> Actual local test:
 LibreOffice headless recalculation of the packaged template, 29 Nov
-2026. Normal case: B4 = 1012, B6 = 39.5257, B8 = 15.4, B11 = 56.4767
+2026. Normal case: B4 = 1012, B6 = 39.5257, B8 = 15.4, B11 = 56.4653
 (pass). Floor 30 entered: B13 = Meets floor (pass). No floor entered:
 B13 = Enter floor rate (pass). Zero working weeks: B4 = 0, B6 and B11
 blank with no error (pass). Results:

@@ -59,6 +59,7 @@ This final chapter puts the system together into a 90-day cycle. Each phase has 
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Using the log below (dates, pieces, channel, measures), produce a one-page cycle summary: pieces published against the planned cadence (show the count and the plan), the two measures for each month with arithmetic, the test result with its volume, and three items the owner must decide. Do not recommend a decision. Log: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.

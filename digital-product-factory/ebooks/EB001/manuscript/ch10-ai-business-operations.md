@@ -11,6 +11,7 @@ AI can draft a procedure, but it cannot discover how your business really works.
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here are my rough notes on how we [describe task]: [paste notes].
 Turn them into a one-page SOP with these headings: Purpose, Owner, Steps (numbered), Checks (what must be true before the next step), Exceptions (what to do when something is wrong).
 Do not add steps that are not in my notes. Put any missing information in a list called "To confirm".
@@ -23,6 +24,7 @@ Review the result with the person who does the task. The "To confirm" list is of
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Supplier: [name]. Our account number: [number].
 Order items (use exactly these quantities): [list].
 Requested delivery date: [date]. Delivery address: [address].
@@ -36,6 +38,7 @@ Write a short order email under 100 words. Do not change quantities or prices. A
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Stock sheet (CSV): [paste columns: Item, Opening, In, Out, Closing].
 Recalculate Closing = Opening + In − Out for each row. Report rows where the recalculated value differs from the sheet's Closing value.
 Report items where Closing is below the reorder level: [paste reorder levels].

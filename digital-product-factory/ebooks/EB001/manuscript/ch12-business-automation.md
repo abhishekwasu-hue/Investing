@@ -41,6 +41,7 @@ Record each test with the date, input, expected result and actual result. Keep t
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Process: [describe current manual steps].
 Design a simple automation plan with four labelled sections: Trigger, Action, Check, Log.
 List every point where a human must approve. List any data fields that contain personal information.

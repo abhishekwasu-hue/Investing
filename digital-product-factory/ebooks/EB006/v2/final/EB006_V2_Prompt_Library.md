@@ -1,10 +1,11 @@
-# EB006 V2 Prompt Library (extracted, untested)
+# EB006 V2 Prompt Library (extracted from the book)
 
-Every prompt below is copied from the book. None has been run against a live AI service in this environment. Mark each result as your own test record.
+Every prompt was copied from the book. None has been run against a live AI service in this environment. Record your own test results. Before pasting any prompt, follow its input-safety line.
 
 ## Prompt 1 (source: ch02-ai-tools-and-limits.md)
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Chart of accounts (use only these categories): [paste list with definitions]. For each transaction row below, return: Date, Description (unchanged), Suggested category, Confidence (High, Medium or Low), Reason in ten words. Mark Low when the description is unclear. Do not decide tax treatment. Rows: [paste with personal account numbers removed]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -43,6 +44,7 @@ Status: UNTESTED in this environment.
 ## Prompt 5 (source: ch05-receivables-and-collections.md)
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write a reminder for invoice [number], amount [amount and currency], due [date], [days] days overdue. Under 80 words. Use only these facts. Do not add late fees or interest unless these terms say so: [paste terms or NONE]. Use a polite, firm tone.
 ```
 
@@ -51,6 +53,7 @@ Status: UNTESTED in this environment.
 ## Prompt 6 (source: ch06-payables-and-expenses.md)
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Compare these three documents. Purchase order: [paste lines]. Confirmation: [paste]. Invoice: [paste]. For each line, state MATCHED or the difference, with values and arithmetic. Do not approve any payment. Do not decide whether any cost is allowable.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -60,6 +63,7 @@ Status: UNTESTED in this environment.
 ## Prompt 7 (source: ch07-month-end-close.md)
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From these reconciled figures for [month], write a one-page management summary: revenue, costs by category, opening and closing cash, receivables over 30 days, payables due in the next 14 days, and three items for the owner to decide. Show arithmetic for each total. Do not recommend a decision. Figures: [paste]
 Return the answer as short labelled sections, in plain text.
 ```
@@ -69,6 +73,7 @@ Status: UNTESTED in this environment.
 ## Prompt 8 (source: ch08-reporting-and-cash-view.md)
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Using only the figures below (for two months, with arithmetic already checked), write three sentences of commentary: the largest change in profit, the largest change in cash, and the receivable balance over 30 days. Do not state causes. Figures: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.

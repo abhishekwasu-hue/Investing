@@ -20,6 +20,7 @@ Plan only about 70% of your sellable hours. Keep the rest as a reserve for urgen
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 My sellable hours this week: [number]. Reserve to keep: 30%.
 Open items (paste list with deadline, estimated hours, and value):
 [paste]

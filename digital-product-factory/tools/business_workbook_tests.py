@@ -88,11 +88,11 @@ case("EB007","EB007_replenishment_worksheet.xlsx","normal",{},[
  ("Replenishment","J2",12.5,"4-week average HM-101"),
  ("Replenishment","N2",31,"reorder point HM-101 = 25 + 6"),
  ("Replenishment","R2","YES","HM-101 at or below point"),
- ("Replenishment","S2",11,"order quantity = roundup(31 - 20)"),
- ("Replenishment","S3",10,"order quantity HM-205 = roundup(9.25)")])
+ ("Replenishment","S2",24,"order quantity = roundup(43.5 - 20), cycle 1 week"),
+ ("Replenishment","S3",14,"order quantity HM-205 = roundup(22.0 - 8)")])
 case("EB007","EB007_replenishment_worksheet.xlsx","position exactly at reorder point",{("Replenishment","O2"):31},[
  ("Replenishment","R2","YES","flag at equality"),
- ("Replenishment","S2",1,"minimum one unit when flag is YES")])
+ ("Replenishment","S2",13,"at reorder point: roundup(43.5 - 31)")])
 case("EB007","EB007_replenishment_worksheet.xlsx","count threshold 5",{("Count variance","F2"):5},[
  ("Count variance","G3","YES","-12.5 value above threshold 5"),
  ("Count variance","G4","NO","no variance"),
@@ -164,6 +164,32 @@ case("EB009","EB009_cost_and_test_log.xlsx","offsetting row errors",{("Test and 
  ("Test and run log summary","I2","NO","row 2 outcomes exceed runs"),
  ("Test and run log summary","I3","NO","row 3 outcomes below runs"),
  ("Test and run log summary","H4","NO","aggregate check refuses offsetting errors")])
+
+# ---- review 2026-11-29 (final-gate follow-up): EB002 floor on B11, EB007 order-up-to, EB009 validity
+case("EB002","EB002_worksheets.xlsx","floor 45 (reserve treatment matters)",{("Capacity","B12"):45},[
+ ("Capacity","B13","Below floor","sellable-hours rate 39.53 below 45"),
+ ("Capacity","B14","Meets floor","plannable-hours rate 56.47 at or above 45")])
+case("EB007","EB007_replenishment_worksheet.xlsx","after order received (position at target)",{("Replenishment","O2"):43.5},[
+ ("Replenishment","R2","NO","position above reorder point: no re-order"),
+ ("Replenishment","S2",0,"no quantity")])
+case("EB007","EB007_replenishment_worksheet.xlsx","zero demand at reorder point",{**{("Replenishment",f"{c}2"):0 for c in "BCDEFGHI"},("Replenishment","O2"):6},[
+ ("Replenishment","J2",0,"zero average demand"),
+ ("Replenishment","R2","NO","target equals position: no order"),
+ ("Replenishment","S2",0,"no quantity")])
+case("EB007","EB007_replenishment_worksheet.xlsx","HM-310 above reorder point",{},[
+ ("Replenishment","T4",52.5,"order-up-to 31.25 + 21.25"),
+ ("Replenishment","R4","NO","position 40 above point 31.25"),
+ ("Replenishment","S4",0,"no quantity")])
+case("EB009","EB009_cost_and_test_log.xlsx","blank row is INCOMPLETE, not YES",{("Test and run log summary",f"{c}2"):None for c in "BCDEF"},[
+ ("Test and run log summary","I2","INCOMPLETE","blank row"),
+ ("Test and run log summary","H4","NO","aggregate refuses incomplete row")])
+case("EB009","EB009_cost_and_test_log.xlsx","genuine zero-run row is YES",{("Test and run log summary",f"{c}2"):0 for c in "BCDEF"},[
+ ("Test and run log summary","I2","YES","all counts entered as zero"),
+ ("Test and run log summary","I3","YES","other row unchanged")])
+case("EB009","EB009_cost_and_test_log.xlsx","negative count",{("Test and run log summary","C2"):-1},[
+ ("Test and run log summary","I2","INVALID","negative count refused")])
+case("EB009","EB009_cost_and_test_log.xlsx","non-whole count",{("Test and run log summary","D2"):9.5},[
+ ("Test and run log summary","I2","INVALID","non-whole count refused")])
 
 def main(out):
     tmp = tempfile.mkdtemp(prefix="wbtest_")

@@ -206,6 +206,7 @@ Copy-ready prompt — untested in this environment
 :::
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Classify the enquiry below into one of these categories only: [list your categories]. If it matches none, choose TRIAGE. Give the category, a confidence of High, Medium or Low, and the words in the enquiry that support your choice. Enquiry: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

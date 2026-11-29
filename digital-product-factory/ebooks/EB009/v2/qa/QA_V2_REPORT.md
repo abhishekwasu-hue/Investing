@@ -1,6 +1,8 @@
 # EB009 V2 QA report (template edition, 29 Nov 2026)
 
-Review addressed: BUSINESS_V2_TUTORIAL_REVIEW (commit 38d68a8). Corrections: tutorial rewritten against the packaged worksheet cells with synthetic fixtures; workbook guards for zero, blank and boundary inputs; unverified vendor statements removed.
+Reviews addressed: BUSINESS_V2_TUTORIAL_REVIEW, BUSINESS_FIXTURE_FOLLOWUP, FINAL_GATE_EVIDENCE_REVIEW (see reviews/).
+Fact-check register (claim level, INCOMPLETE): ebooks/EB009/qa/FACT_CHECK_REGISTER_2026-11-29.md.
+ Corrections: tutorial rewritten against the packaged worksheet cells with synthetic fixtures; workbook guards for zero, blank and boundary inputs; unverified vendor statements removed.
 
 Status: build complete from the validated business template; NOT approved for sale or publication. Owner approval and human editorial review pending.
 
@@ -8,13 +10,13 @@ Status: build complete from the validated business template; NOT approved for sa
 | Check | Result |
 |---|---|
 | PDF pages | 54 |
-| Words (PDF text) | 7876 |
+| Words (PDF text) | 8017 |
 | 'undefined' text in PDF | False |
 | Orphaned labels (rule-based, end of page) | 0 |
 | Stray ':::' artefacts in PDF text | 0 |
 | EPUBCheck 5.4.0 | 0 errors/0 warnings (fatal 0) |
-| ZIP integrity (testzip) | OK (11 entries) |
-| Release manifest hashes | OK (8 checked) |
+| ZIP integrity (testzip) | OK (13 entries) |
+| Release manifest hashes | OK (10 checked) |
 | Static prompt check (rule-based, NOT live model tests) | Total prompts checked (static): 9; pass (static): 9; review: 0 |
 
 ## Not done for this book

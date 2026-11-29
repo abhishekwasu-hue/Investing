@@ -10,6 +10,7 @@ Team workflows support onboarding, training, handovers and communication. They c
 **Measure:** days from start date to full access and completed training.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Create an onboarding checklist for a new team member. Use only these steps: [paste]. Columns: Day, Step, Owner, Done (tick). Mark any legal or payroll step as "PROFESSIONAL REVIEW".
 ```
 
@@ -21,6 +22,7 @@ Create an onboarding checklist for a new team member. Use only these steps: [pas
 **Measure:** interview scores consistency between interviewers (agreement on the same candidate).
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write six interview questions for this job description. Each question must link to one listed responsibility. Do not ask about personal characteristics, family, health, age or religion. Job description: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
@@ -34,6 +36,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** number of issues reported late after handover.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From this shift log, write a handover note with three sections: Done, Open (with owner and time), Attention first. Do not omit any open item. Log: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -46,6 +49,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** average quiz score and the most-missed question each month.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write ten multiple-choice questions from this SOP. For each: question, four options, correct answer, and the SOP sentence (quoted) that supports it. SOP: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
@@ -59,6 +63,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** share of goals completed by the due date.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Draft three development goals for the next quarter from these priorities: [paste]. Each goal: statement, measure, due date. Do not write any performance rating or judgement about the person.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
@@ -85,6 +90,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** repeated questions on the same policy per quarter.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Answer this question using only the handbook section below. Quote the sentence you rely on. If the section does not answer it, write "NOT COVERED". Question: [paste]. Section: [paste]
 Return the answer as short labelled sections, in plain text.
 ```
@@ -97,6 +103,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** number of follow-up questions on the change within a week.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write an internal announcement under 150 words. Sections: What changes, Why, Effective date, What you need to do. Use only these facts: [paste].
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -121,6 +128,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 **Measure:** number of tasks with only one trained person (target: none for critical tasks).
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Build a skills matrix from this input: tasks in rows, people in columns, levels given as TRAINED, ALONE, TEACH, or blank. Count how many tasks have only one person at ALONE or TEACH. Input: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

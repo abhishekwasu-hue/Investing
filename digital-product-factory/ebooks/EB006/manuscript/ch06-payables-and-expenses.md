@@ -15,6 +15,7 @@ The item, quantity, price and total must agree. If one differs, the invoice is q
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Compare these three documents. Purchase order: [paste lines]. Confirmation: [paste]. Invoice: [paste]. For each line, state MATCHED or the difference, with values and arithmetic. Do not approve any payment. Do not decide whether any cost is allowable.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

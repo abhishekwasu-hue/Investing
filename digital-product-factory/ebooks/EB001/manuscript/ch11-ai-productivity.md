@@ -11,6 +11,7 @@ Pick the three tasks that cost you the most time each week and that have a clear
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Meeting notes (raw): [paste].
 Produce:
 1. Decisions made (one line each, quoting the note).
@@ -26,6 +27,7 @@ Do not add any decision or owner that is not in the notes.
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Summarise the document below for a decision. Give five bullet points. After each bullet, add the section heading or page number where the point appears. If a point is not supported by the text, do not include it.
 Document: [paste].
 ```
@@ -35,6 +37,7 @@ Document: [paste].
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 This week's facts (use only these): [paste bullet list of completed work, sales, issues].
 Write a team update under 200 words with three headings: Done, Next week, Need help with.
 Use a neutral, concise tone. Do not add thanks or praise unless it appears in the facts.

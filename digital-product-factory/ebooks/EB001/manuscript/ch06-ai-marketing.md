@@ -31,6 +31,7 @@ Extend your business facts sheet (Chapter 4) with:
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Brand facts (use only these facts): [paste]
 Brand voice: [three words]. Avoid: [three words].
 Forbidden claims: [list].
@@ -51,6 +52,7 @@ If a requested detail is missing, write "MISSING: [detail]" instead.
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Our events and launches this month: [paste list with dates].
 Create a four-week posting plan for one channel. Each week: 2 posts, with topic, format (photo, short video, text), and the source fact from the list above. Do not invent events.
 ```

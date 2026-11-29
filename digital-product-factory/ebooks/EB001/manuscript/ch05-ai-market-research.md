@@ -31,6 +31,7 @@ Record each source in a table: source name, URL, date you accessed it, the claim
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 I have pasted the text of 20 customer reviews for a competitor below.
 Task: group the reviews by theme (for example: price, delivery speed, staff, product quality).
 For each theme, give a count of reviews that mention it, and quote one short phrase from a review.

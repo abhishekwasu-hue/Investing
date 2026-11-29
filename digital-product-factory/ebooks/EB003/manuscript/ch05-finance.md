@@ -10,6 +10,7 @@ These workflows support money work: matching documents, drafting reminders, expl
 **Measure:** number of invoices paid with an unresolved difference per quarter (target: zero).
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Compare these invoice lines with the purchase order lines. For each item: MATCHED, QUANTITY DIFFERS or PRICE DIFFERS, with both values and the difference (show arithmetic). Invoice: [paste] Purchase order: [paste]
 ```
 
@@ -21,6 +22,7 @@ Compare these invoice lines with the purchase order lines. For each item: MATCHE
 **Measure:** days from due date to payment, before and after the schedule.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write three payment reminders for invoice [number], amount [amount and currency], due [date]. Stage 1 friendly (after 1 day), Stage 2 firm (after 7 days), Stage 3 final notice (after 14 days). Under 80 words each. Do not add late fees or interest unless these terms say so: [paste or NONE].
 ```
 
@@ -32,6 +34,7 @@ Write three payment reminders for invoice [number], amount [amount and currency]
 **Measure:** number of category corrections made by the bookkeeper per month.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Chart of accounts: [paste list]. For each supplier below, suggest one account from the list with High, Medium or Low confidence and a 10-word reason. Do not decide tax treatment. Suppliers: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -44,6 +47,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** number of lines over budget by more than your set threshold, month by month.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Budget and actual by line (table below). List the three largest variances (actual minus budget) with the arithmetic. For each, write "CAUSE: OWNER TO CONFIRM". Do not speculate about causes. Table: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -69,6 +73,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** share of quotes below the floor margin.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Quoted price: [amount]. Direct costs: [list with amounts]. Calculate total direct cost, gross margin amount, and gross margin percentage (show arithmetic). State BELOW FLOOR if the margin is under [your floor]%. Do not suggest a price.
 ```
 
@@ -119,6 +124,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** total annual recurring cost before and after the audit.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From these recurring charges, list each with monthly amount, annual amount (monthly times 12), and a blank column "Still used?". Add a total of annual amounts with arithmetic. Charges: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

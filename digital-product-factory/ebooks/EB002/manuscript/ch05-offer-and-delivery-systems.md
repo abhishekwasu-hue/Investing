@@ -42,6 +42,7 @@ Templates let an AI tool draft inside a known structure, which makes checking fa
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Template structure (use these headings in this order): [paste headings].
 Client intake answers (use only these): [paste].
 Write the draft for each heading in under the word limit shown. Where an intake answer is missing for a heading, write "INPUT NEEDED: [what is missing]" instead of inventing content.

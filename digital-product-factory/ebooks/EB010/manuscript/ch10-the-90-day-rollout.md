@@ -53,6 +53,7 @@ Track for the pilot: time per cycle before and after, corrections per 100 output
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From the baseline and pilot figures below (time per cycle, corrections per 100 outputs, disputes, monthly cost in rupees), produce a table with each measure, baseline, pilot, change (arithmetic shown) and direction. Do not state causes or recommend a decision. Figures: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

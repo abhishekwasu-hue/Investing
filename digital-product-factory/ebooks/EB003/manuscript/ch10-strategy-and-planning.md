@@ -10,6 +10,7 @@ Strategy workflows structure thinking: comparing options, testing ideas, plannin
 **Measure:** number of competitor claims that were later found wrong.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Using only the copied lines below (with URLs and dates), build a comparison table: competitor, feature, what the page states. Mark anything not stated as NOT STATED. Do not add any information from memory. Copied lines: [paste]
 ```
 
@@ -21,6 +22,7 @@ Using only the copied lines below (with URLs and dates), build a comparison tabl
 **Measure:** number of planning actions that come from SWOT points, reviewed a quarter later.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From these notes, build a SWOT. Each point must include the line number of the note it comes from. Do not add points without a note. Notes: [paste]
 ```
 
@@ -32,6 +34,7 @@ From these notes, build a SWOT. Each point must include the line number of the n
 **Measure:** conversion rate at each price over the test period.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Design a pricing test: current price [amount], test price [amount], sample rule [describe]. Output: hypothesis, measures, duration, stop rule written before start, and what is not measured. Do not predict the result.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -44,6 +47,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** share of key results met at quarter end.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Draft three objectives from these priorities: [paste]. For each, two key results with a number, a unit and a due date. Use last quarter's results only as given: [paste]. Do not invent targets; mark any target not supported as TO CONFIRM.
 Return the answer as short labelled sections, in plain text.
 ```
@@ -56,6 +60,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** number of risks with a mitigation and an owner.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From these risks, create a register: risk, cause (from the description), likelihood, impact, owner (TO CONFIRM), mitigation (TO CONFIRM). Mark any rating you suggest as SUGGESTED. Risks: [paste]
 Return the answer as short labelled sections, in plain text.
 ```
@@ -68,6 +73,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** number of decisions changed or confirmed after interviews.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write an interview guide of eight open questions to inform this decision: [describe]. Avoid leading questions. Do not ask for personal, health or financial data. Add a note on what each question tests.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
@@ -81,6 +87,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** share of decisions with a memo filed within a week.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write a decision memo with headings: Decision needed, Options, Facts (each with its source), Risks, Recommendation (marked OWNER TO DECIDE), Date. Use only these facts: [paste].
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -93,6 +100,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** share of planned items completed in the quarter.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Order this backlog into quarters with an effort limit of [number] per quarter. Show the effort total per quarter. Do not schedule items without an estimate; list them as NO ESTIMATE. Backlog: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

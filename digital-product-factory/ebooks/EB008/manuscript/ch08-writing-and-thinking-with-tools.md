@@ -27,6 +27,7 @@ Writing is thinking made visible. Many entrepreneurs use AI tools to write faste
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here is my draft (below). Do not rewrite it. List up to ten sentences that are unclear, with the sentence number and a one-line reason for each. Separately, list every factual claim, numbered, with a note if it has no source in the text. Draft: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

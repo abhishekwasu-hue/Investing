@@ -42,6 +42,7 @@ Hold the review in a fixed block of three to four hours, away from delivery work
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here are my quarterly measures for the year (table below). For each measure, state the trend in one sentence, using only the numbers given. Then list which measures fell below the thresholds I have set: [paste thresholds]. Do not recommend a decision; list the facts for my review.
 [paste table]
 Mark any statement you cannot match to the input above as NOT IN INPUT.

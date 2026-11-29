@@ -37,6 +37,7 @@ Before you buy a second tool, check whether the first one already offers the fea
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 My bottleneck: [describe]. Work volume per month: [number]. Average hours per unit: [number]. My hourly floor: [amount].
 Options: [list options with cost per month and expected hours saved per month].
 For each option, calculate: net hours saved, cost per hour saved, and whether it meets my floor after checking time. Show the arithmetic. Do not assume any saving that I have not given.

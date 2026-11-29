@@ -10,6 +10,7 @@ Marketing workflows create many drafts from few facts. The risk is volume withou
 **Measure:** hours from brief to a published draft.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Create an article outline using these keywords and key points only: Keywords: [paste]. Key points: [paste]. Give 5–7 headings with two sub-points each. Do not add facts. Mark any heading that has no supplied point as "NEEDS POINT".
 ```
 
@@ -21,6 +22,7 @@ Create an article outline using these keywords and key points only: Keywords: [p
 **Measure:** number of product pages with a complete description.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write a product description of 60–90 words from this specification sheet only. Use plain language. Every number must appear exactly as in the sheet. No superlatives. Sheet: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -33,6 +35,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** posts published per week and the time per post.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From this update, write three posts: a 280-character post, a 120-word post, and a single-sentence caption. Use only facts in the update. Update: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
@@ -46,6 +49,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** newsletter open rate and click rate, from your email tool, against the previous three issues.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Draft a newsletter with these sections in order: Opening (2 sentences), Updates (one paragraph per item), Next date. Use only the items below with their dates. Items: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -58,6 +62,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** click-through rate per variant, once the platform has enough impressions.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write 5 headlines (max 30 characters each) and 5 descriptions (max 90 characters each) for this offer. Use only these facts: [paste]. Count the characters for each line and show the count.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -70,6 +75,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** share of keywords kept after review.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 I sell: [one-sentence description]. For each keyword below, mark RELEVANT, UNCLEAR or IRRELEVANT, with a one-line reason. Do not add search volumes or costs. Keywords: [paste]
 ```
 
@@ -81,6 +87,7 @@ I sell: [one-sentence description]. For each keyword below, mark RELEVANT, UNCLE
 **Measure:** share of images with alt text, checked in your content list.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write alt text of up to 125 characters for each image description below. Describe only what the description states. Do not add interpretation. Descriptions: [paste]
 Return the answer as short labelled sections, in plain text.
 ```
@@ -93,6 +100,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** bounce rate on the page before and after, over the same period.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Rewrite this section to half its length. List the facts in the original first, then write the rewrite using every listed fact and no new facts. Section: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -105,6 +113,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** response time to reviews and the number of repeat complaints.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write a reply to this review in under 80 words. Thank the reviewer. If a concern is raised, refer to this policy only: [paste policy or NONE]. Do not admit fault or offer compensation unless the policy says so. Review: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -117,6 +126,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** cost per enquiry, calculated from your figures.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From these campaign figures, produce: cost per click, click-through rate, cost per enquiry (show arithmetic). If a figure is missing, write "MISSING". Do not compare with any benchmark. Figures: [paste]
 Return the answer as short labelled sections, in plain text.
 ```

@@ -60,6 +60,7 @@ Six to eight weeks is a common minimum for a process that happens weekly. Shorte
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here is my weekly time log for [task], before and after AI use (CSV below).
 1. Calculate the average minutes per week for each period. Show the arithmetic.
 2. Calculate the net saving after checking time.

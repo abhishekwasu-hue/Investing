@@ -32,6 +32,7 @@ Use a prompt to apply the criteria, then check the evidence yourself.
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Score this lead on four criteria: Need, Fit, Timing, Access (each 0, 1 or 2). For each score, quote the words from the enquiry that support it. If there is no evidence, score 0 and write "no evidence". Then give the total out of 8. Criteria definitions: [paste]. Enquiry: [paste]
 ```
 

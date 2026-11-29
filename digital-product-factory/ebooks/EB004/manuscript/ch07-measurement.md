@@ -44,6 +44,7 @@ Hold a weekly ten-minute review of the measures and a monthly review of the deci
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here are my measures for eight weeks (table below), with each measure's definition. For each measure: the value for each week, the average over the eight weeks (show the arithmetic), and the direction of change between the first four and last four weeks. Do not state causes. Table: [paste]
 ```
 

@@ -30,6 +30,7 @@ AI can turn a messy capture list into a clean list, grouped by context or type. 
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here is my capture list (one item per line, unsorted). Group the items into: Calls or messages, Writing, Admin, Research, Ideas, Unclear. Keep each item's original wording. Do not delete or merge any item; if two items look duplicated, list them together under "Possible duplicate" with both wording. List: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

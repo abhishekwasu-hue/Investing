@@ -1,6 +1,6 @@
-# EB010 V2 Prompt Library (extracted, untested)
+# EB010 V2 Prompt Library (extracted from the book)
 
-Every prompt below is copied from the book. None has been run against a live AI service in this environment. Mark each result as your own test record.
+Every prompt was copied from the book. None has been run against a live AI service in this environment. Record your own test results. Before pasting any prompt, follow its input-safety line.
 
 ## Prompt 1 (source: ch02-language-and-channels.md)
 
@@ -34,6 +34,7 @@ Status: UNTESTED in this environment.
 ## Prompt 4 (source: ch05-sales-by-phone-and-whatsapp.md)
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Using only the rate card below, draft a WhatsApp reply in [language] for this enquiry: [paste enquiry]. The reply must include: product, quantity, the rate from the card, the minimum order, delivery terms, validity date and the reference line [REF]. If the enquiry asks for a product or rate not on the card, reply with "NOT ON CARD: [item]" instead. Keep it under 120 words. Rate card: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -71,6 +72,7 @@ Status: UNTESTED in this environment.
 ## Prompt 8 (source: ch09-schemes-finance-and-advice.md)
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here is a scheme or credit offer as written (below). List: eligibility conditions, documents required, all costs and fees, deadlines, and any statement that needs a lawyer's or accountant's check. Mark any term not stated as NOT STATED. Do not recommend whether to apply. Offer: [paste]
 ```
 
@@ -79,6 +81,7 @@ Status: UNTESTED in this environment.
 ## Prompt 9 (source: ch10-the-90-day-rollout.md)
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From the baseline and pilot figures below (time per cycle, corrections per 100 outputs, disputes, monthly cost in rupees), produce a table with each measure, baseline, pilot, change (arithmetic shown) and direction. Do not state causes or recommend a decision. Figures: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

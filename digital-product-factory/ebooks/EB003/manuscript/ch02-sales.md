@@ -10,6 +10,7 @@ Sales work combines routine tasks (summaries, follow-ups, quotes) with judgement
 **Measure:** share of scored leads that become quotes, compared with the previous month.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Score this enquiry on four criteria from the rubric below (0, 1 or 2 each). For each score, quote the words from the enquiry that justify it. If there is no evidence, score 0 and write "no evidence". Rubric: [paste]. Enquiry: [paste]
 ```
 
@@ -21,6 +22,7 @@ Score this enquiry on four criteria from the rubric below (0, 1 or 2 each). For 
 **Measure:** minutes from enquiry to sent proposal.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write a proposal from the scope template and client inputs below. Use only these. Keep the headings: Background, Scope, Exclusions, Timeline, Price (as given), Next step. If a field is missing, write "TO CONFIRM". Template: [paste] Inputs: [paste]
 ```
 
@@ -32,6 +34,7 @@ Write a proposal from the scope template and client inputs below. Use only these
 **Measure:** number of calls where the top objection was answered in the proposal.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From the call notes below, group objections by theme. For each theme: the number of calls that raised it, and one short verbatim phrase. Do not create themes from single mentions unless marked "single mention". Notes: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
@@ -70,6 +73,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 **Measure:** share of losses coded to your most common reason, month by month.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Code each deal's outcome reason using only this list: price, timing, fit, competitor, no response, other, unknown. For each, quote the note text that supports the code. Deals: [paste]
 ```
 
@@ -81,6 +85,7 @@ Code each deal's outcome reason using only this list: price, timing, fit, compet
 **Measure:** reply rate from the re-engagement list.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write a re-engagement message under 70 words for this lead. Refer only to the original enquiry text below. Do not offer a discount or any term not listed. Enquiry: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -93,6 +98,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** number of follow-up questions that ask for information already in the pitch.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Using only the approved facts below, write three pitches: 15 seconds, 60 seconds, 3 minutes. No claims beyond these facts. Facts: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
@@ -119,6 +125,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** number of case studies published with client approval on file.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Create a case-study outline from this project record: Challenge, Approach, Work done, Results, Client quote. For Results and Client quote, write "PLACEHOLDER: [what is needed]" unless the record contains the figure or quote. Record: [paste]
 Return the answer as short labelled sections, in plain text.
 ```

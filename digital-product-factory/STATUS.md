@@ -1,4 +1,22 @@
 # Project status — 2026-11-28
+
+# CURRENT STATUS — 29 Nov 2026, checkpoint 3 (supersedes all older entries below)
+
+Older entries in this file are a dated history. Where they conflict with this section, this section and the files it names are correct.
+
+- Manufacturing (EB002–EB010): PDF, EPUB, DOCX, Markdown, covers, sample, prompt library, workbook PDF, ZIP and manifest exist for all nine; EPUBCheck 0 errors / 0 warnings; ZIP and manifest hashes pass (tools/write_release_manifest.py; ebooks/business_v2_validation_2026-11-29.md). EB001 V2.1 is in ebooks/EB001/v2/final.
+- Page counts: EB001 116 (V2.1 PDF); EB002 63; EB003 106; EB004 56; EB005 55; EB006 55; EB007 55; EB008 52; EB009 54; EB010 55. Body text 10.2 pt on all nine.
+- Layout: sparse chapter-end pages remain (see ebooks/FINAL_ACCEPTANCE_MATRIX_2026-11-29.md). Full page-by-page human review NOT completed.
+- Calculations: 105/105 fixture checks pass (tools/business_workbook_tests.py; ebooks/business_workbook_fixture_results_2026-11-29.md). Workbook rules: EB002 floor on two rates; EB004 both-input guard; EB005 Priority median excludes blanks; EB007 order-up-to policy (no minimum order quantity); EB009 per-row validity (blank INCOMPLETE, negative or non-whole INVALID).
+- Fact-check: claim-level registers generated (ebooks/EBxxx/qa/FACT_CHECK_REGISTER_2026-11-29.md). INCOMPLETE: claims not yet verified against sources.
+- Pricing: ebooks/PRICING_RESEARCH_2026-11-29.md (rounds 1 and 2; fetched vs snippet separated). USD working bands only; INR PENDING for all ten.
+- Handoff tests: tools/handoff/test_results.md (21 PASS rows, 0 FAIL rows at this checkpoint). Live model tests: NOT run (no credential).
+- External approvals (separate): EB006 finance specialist (BLOCKED); EB010 legal and tax specialist (BLOCKED). Owner decisions: EB007 order cycle and safety stock; prices; layout approach for chapter starts.
+- Publication: NOT READY for any book. No publication, no spend, no children's books.
+- Matrices: ebooks/DELIVERABLE_MATRIX_2026-11-29.md (tools/deliverable_matrix.py); ebooks/FINAL_ACCEPTANCE_MATRIX_2026-11-29.md (tools/acceptance_matrix.py).
+
+---
+
 - Phase 0 baseline complete; MASTER_PLAN.md retained as historical baseline.
 - User-approved scope change: focus on ebooks only; initiate all ten titles and use trial sales. This supersedes three-product limit and mandatory pre-production interviews for ebook portfolio. Other digital products deferred.
 - Prior ebook research archived: research/EBOOK_MARKET_RESEARCH.md (fc84ab5258ffc2fa449a1b185377cda44693e1b6); numerical claims require primary-source verification.

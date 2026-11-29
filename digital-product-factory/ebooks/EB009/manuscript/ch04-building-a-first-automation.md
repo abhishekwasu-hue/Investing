@@ -37,6 +37,7 @@ Switch from test to live only when all the tests on the card have passed. Start 
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here is my design card (below) and a description of the flow as I built it. Compare the two step by step. List each step on the card that is missing from the flow, each flow step that is not on the card, and each condition that differs. Do not suggest changes to the card. Card: [paste] Flow: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

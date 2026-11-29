@@ -22,6 +22,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 **Measure:** share of messages routed correctly, from a monthly sample you check.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Classify this message into one category from: [list]. If unsure, choose TRIAGE. Give the one-line reason. Do not write a reply. Message: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -46,6 +47,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 **Measure:** documents with a field error found after sending.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 List the placeholders in this template and the record field each should use. Flag any placeholder with no matching field as MISSING. Do not fill any value. Template: [paste] Fields: [list]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -58,6 +60,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** number of critical alerts that a person acted on within your response time.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Classify each alert as CRITICAL, REVIEW or IGNORE using only these rules: [paste]. For each, give the rule number used. If no rule applies, choose REVIEW. Alerts: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
@@ -84,6 +87,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** time from failure to person aware of it.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write an error alert design for this automation: [describe]. Include: failure conditions, alert recipient role, alert message template under 40 words, first action for the recipient. Do not invent failure conditions not described.
 ```
 
@@ -95,6 +99,7 @@ Write an error alert design for this automation: [describe]. Include: failure co
 **Measure:** days since last successful restore test.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 For these systems and data: [list], create a backup checklist: system, data to back up, frequency, where stored (TO CONFIRM), restore test date. Do not include any credential. List anything unclear under TO CONFIRM.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -107,6 +112,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** number of defects found in tests versus in use.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 For this workflow: [describe trigger and actions], write test cases in a table: case, input, expected result. Include a normal case, a missing field, a duplicate, and a case that must go to a human. Do not run anything.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -119,5 +125,6 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** number of questions from new staff about the workflow.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Create a one-page workflow card from this description: [paste]. Headings: Purpose, Owner, Trigger, Steps, Approval points, Data used, Log location, How to switch off. Mark any unknown item as TO CONFIRM.
 ```

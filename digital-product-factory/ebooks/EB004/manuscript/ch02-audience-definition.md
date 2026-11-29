@@ -31,6 +31,7 @@ Read at least twenty items yourself. AI summarisation can help you group them, b
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Below are 20 anonymised customer questions. Group them into themes. For each theme: a short name, the count of questions in that theme (count them, show the list of item numbers), and one verbatim phrase. Do not create a theme from a single question unless marked "single". Questions: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

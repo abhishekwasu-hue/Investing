@@ -23,6 +23,7 @@ Create one document with your permanent facts: business name, opening hours, ser
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 You are an assistant helping a small business owner write clearly.
 Rewrite the text below for a customer who is not an expert. Keep every fact unchanged.
 Use short sentences. Maximum 150 words. Do not add new information.
@@ -41,6 +42,7 @@ Text:
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Context: [paste business facts sheet section]
 For each customer message below:
 1. Label it as one of: PRICING, DELIVERY, RETURNS, COMPLAINT, OTHER.
@@ -60,6 +62,7 @@ Messages:
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Summarise the document below in five bullet points for a business owner.
 After each bullet, quote the sentence from the document that supports it.
 If you cannot find support, write "NOT IN DOCUMENT" instead of guessing.
@@ -75,6 +78,7 @@ The quote requirement is important. It lets you verify each point in seconds.
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Convert the notes below into a table with columns: Date, Customer, Item, Amount, Status.
 Do not calculate totals. If a field is missing, write "?" in that cell.
 

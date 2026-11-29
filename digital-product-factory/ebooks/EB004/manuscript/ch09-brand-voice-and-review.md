@@ -31,6 +31,7 @@ Once a month, read the last five published pieces side by side with the voice ca
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Voice card (follow it): [paste]. Brief: [paste pillar, question, facts list]. Write the draft in under [word limit] words. Use only the facts listed. Avoid any word in the "words we avoid" list. After the draft, list any sentence you think may not match the voice card, and why.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

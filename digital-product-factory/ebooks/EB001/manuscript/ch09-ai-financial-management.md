@@ -36,6 +36,7 @@ The closing-cash formula is simple enough to check on a calculator. If an AI too
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Categories (use only these): Sales, Supplies, Rent, Utilities, Software, Travel, Bank charges, Owner transfer, Unknown.
 For each transaction row below, return: Date, Description (unchanged), Suggested category, Confidence (High/Medium/Low), Reason in 10 words.
 Mark Low confidence whenever the description is unclear. Do not decide tax treatment.
@@ -50,6 +51,7 @@ Rows:
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Explain this supplier invoice line in plain language for a non-accountant. Do not state whether it is tax deductible.
 Line: [paste with personal details removed]
 If a term is unclear, say what you need to check with the supplier.
@@ -60,6 +62,7 @@ If a term is unclear, say what you need to check with the supplier.
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Customer name: [name]. Invoice number: [number]. Amount due: [amount, currency]. Due date: [date]. Days overdue: [number].
 Write a polite reminder under 90 words. Do not add late fees or interest unless the terms below state them: [paste payment terms or write NONE].
 Include the payment method from: [paste].

@@ -41,6 +41,7 @@ A stop is not a failure. It is the quality gate working.
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Checklist (answer each item YES, NO or UNKNOWN, with the line or section that supports your answer):
 [paste checklist]
 Source documents: [paste]

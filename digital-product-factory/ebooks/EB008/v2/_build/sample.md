@@ -208,6 +208,7 @@ Copy-ready prompt — untested in this environment
 :::
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From this time log (date, start, end, category), calculate the total minutes per category, the total logged minutes, and each category's share of the total (show arithmetic). List any day where logged time is under six hours, and any category with no entries. Do not judge whether the shares are acceptable. Log: [paste]
 ```
 :::

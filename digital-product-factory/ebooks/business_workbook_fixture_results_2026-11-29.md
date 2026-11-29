@@ -2,7 +2,7 @@
 
 Run: 29 Nov 2026. Actual local recalculation of copies of the packaged templates with synthetic inputs. Expected values are computed independently in Python. Not a test of any live service.
 
-Result: 89/89 checks passed.
+Result: 105/105 checks passed.
 
 | Book | Case | Check | Cell | Expected | Recalculated | Result |
 |---|---|---|---|---|---|---|
@@ -47,10 +47,10 @@ Result: 89/89 checks passed.
 | EB007 | normal | 4-week average HM-101 | Replenishment!J2 | 12.5 | 12.5 | PASS |
 | EB007 | normal | reorder point HM-101 = 25 + 6 | Replenishment!N2 | 31 | 31 | PASS |
 | EB007 | normal | HM-101 at or below point | Replenishment!R2 | 'YES' | 'YES' | PASS |
-| EB007 | normal | order quantity = roundup(31 - 20) | Replenishment!S2 | 11 | 11 | PASS |
-| EB007 | normal | order quantity HM-205 = roundup(9.25) | Replenishment!S3 | 10 | 10 | PASS |
+| EB007 | normal | order quantity = roundup(43.5 - 20), cycle 1 week | Replenishment!S2 | 24 | 24 | PASS |
+| EB007 | normal | order quantity HM-205 = roundup(22.0 - 8) | Replenishment!S3 | 14 | 14 | PASS |
 | EB007 | position exactly at reorder point | flag at equality | Replenishment!R2 | 'YES' | 'YES' | PASS |
-| EB007 | position exactly at reorder point | minimum one unit when flag is YES | Replenishment!S2 | 1 | 1 | PASS |
+| EB007 | position exactly at reorder point | at reorder point: roundup(43.5 - 31) | Replenishment!S2 | 13 | 13 | PASS |
 | EB007 | count threshold 5 | -12.5 value above threshold 5 | Count variance!G3 | 'YES' | 'YES' | PASS |
 | EB007 | count threshold 5 | no variance | Count variance!G4 | 'NO' | 'NO' | PASS |
 | EB007 | count threshold 5 | -24 above threshold 5 | Count variance!G5 | 'YES' | 'YES' | PASS |
@@ -95,3 +95,19 @@ Result: 89/89 checks passed.
 | EB009 | offsetting row errors | row 2 outcomes exceed runs | Test and run log summary!I2 | 'NO' | 'NO' | PASS |
 | EB009 | offsetting row errors | row 3 outcomes below runs | Test and run log summary!I3 | 'NO' | 'NO' | PASS |
 | EB009 | offsetting row errors | aggregate check refuses offsetting errors | Test and run log summary!H4 | 'NO' | 'NO' | PASS |
+| EB002 | floor 45 (reserve treatment matters) | sellable-hours rate 39.53 below 45 | Capacity!B13 | 'Below floor' | 'Below floor' | PASS |
+| EB002 | floor 45 (reserve treatment matters) | plannable-hours rate 56.47 at or above 45 | Capacity!B14 | 'Meets floor' | 'Meets floor' | PASS |
+| EB007 | after order received (position at target) | position above reorder point: no re-order | Replenishment!R2 | 'NO' | 'NO' | PASS |
+| EB007 | after order received (position at target) | no quantity | Replenishment!S2 | 0 | 0 | PASS |
+| EB007 | zero demand at reorder point | zero average demand | Replenishment!J2 | 0 | 0 | PASS |
+| EB007 | zero demand at reorder point | target equals position: no order | Replenishment!R2 | 'NO' | 'NO' | PASS |
+| EB007 | zero demand at reorder point | no quantity | Replenishment!S2 | 0 | 0 | PASS |
+| EB007 | HM-310 above reorder point | order-up-to 31.25 + 21.25 | Replenishment!T4 | 52.5 | 52.5 | PASS |
+| EB007 | HM-310 above reorder point | position 40 above point 31.25 | Replenishment!R4 | 'NO' | 'NO' | PASS |
+| EB007 | HM-310 above reorder point | no quantity | Replenishment!S4 | 0 | 0 | PASS |
+| EB009 | blank row is INCOMPLETE, not YES | blank row | Test and run log summary!I2 | 'INCOMPLETE' | 'INCOMPLETE' | PASS |
+| EB009 | blank row is INCOMPLETE, not YES | aggregate refuses incomplete row | Test and run log summary!H4 | 'NO' | 'NO' | PASS |
+| EB009 | genuine zero-run row is YES | all counts entered as zero | Test and run log summary!I2 | 'YES' | 'YES' | PASS |
+| EB009 | genuine zero-run row is YES | other row unchanged | Test and run log summary!I3 | 'YES' | 'YES' | PASS |
+| EB009 | negative count | negative count refused | Test and run log summary!I2 | 'INVALID' | 'INVALID' | PASS |
+| EB009 | non-whole count | non-whole count refused | Test and run log summary!I2 | 'INVALID' | 'INVALID' | PASS |

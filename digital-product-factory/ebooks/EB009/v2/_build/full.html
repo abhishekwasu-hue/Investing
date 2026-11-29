@@ -499,7 +499,8 @@ three months is marked for review.</p>
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
 </div>
-<pre><code>Write a design card in the twelve fields below for this automation: [describe trigger and steps in your own words]. Write each step in the form &quot;When [condition], [action] using [data], and record [result] in [log]&quot;. Mark any field you cannot complete as TO CONFIRM. Do not add steps not described. Fields: [paste the twelve field names]</code></pre>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write a design card in the twelve fields below for this automation: [describe trigger and steps in your own words]. Write each step in the form &quot;When [condition], [action] using [data], and record [result] in [log]&quot;. Mark any field you cannot complete as TO CONFIRM. Do not add steps not described. Fields: [paste the twelve field names]</code></pre>
 </div>
 <div class="example">
 <div class="box-title">
@@ -626,7 +627,8 @@ environment)</h2>
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
 </div>
-<pre><code>Here is my design card (below) and a description of the flow as I built it. Compare the two step by step. List each step on the card that is missing from the flow, each flow step that is not on the card, and each condition that differs. Do not suggest changes to the card. Card: [paste] Flow: [paste]
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here is my design card (below) and a description of the flow as I built it. Compare the two step by step. List each step on the card that is missing from the flow, each flow step that is not on the card, and each condition that differs. Do not suggest changes to the card. Card: [paste] Flow: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
 </div>
 <div class="example">
@@ -727,7 +729,8 @@ columns. Free-form output makes validation impossible.</p>
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
 </div>
-<pre><code>Classify the enquiry below into exactly one label from this list: [label list]. Return only the label. If none fits, return OTHER. Enquiry: [paste]
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Classify the enquiry below into exactly one label from this list: [label list]. Return only the label. If none fits, return OTHER. Enquiry: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
 </div>
 <h2 id="validation-after-every-ai-step">Validation after every AI
@@ -931,7 +934,8 @@ version. Any change to the flow restarts the matrix.</p>
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
 </div>
-<pre><code>Here is my testing matrix (below) with expected and actual results. For each case, state PASS or FAIL. Mark a case FAIL if any part of the expected result is missing from the actual result. Do not interpret causes. Matrix: [paste]
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here is my testing matrix (below) with expected and actual results. For each case, state PASS or FAIL. Mark a case FAIL if any part of the expected result is missing from the actual result. Do not interpret causes. Matrix: [paste]
 Return the answer as short labelled sections, in plain text.</code></pre>
 </div>
 <div class="example">
@@ -1050,7 +1054,8 @@ with the date and the initials of the person who did it.</p>
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
 </div>
-<pre><code>From this run log for the last seven days (run ID, automation, outcome, step), produce a summary table: total runs per automation, count of success, exception, retried and failed outcomes, and the rate of each (show arithmetic). List any automation with no run in the period. Log: [paste]</code></pre>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From this run log for the last seven days (run ID, automation, outcome, step), produce a summary table: total runs per automation, count of success, exception, retried and failed outcomes, and the rate of each (show arithmetic). List any automation with no run in the period. Log: [paste]</code></pre>
 </div>
 <div class="example">
 <div class="box-title">
@@ -1293,7 +1298,8 @@ and keep the matrix and the log.</p>
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
 </div>
-<pre><code>Here is a change request for this automation (below), its current design card and the matrix results. Summarise: what changes in the steps, which matrix cases must be re-run, and what the owner must approve. Do not approve or deploy anything. Request: [paste] Card: [paste] Matrix: [paste]
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here is a change request for this automation (below), its current design card and the matrix results. Summarise: what changes in the steps, which matrix cases must be re-run, and what the owner must approve. Do not approve or deploy anything. Request: [paste] Card: [paste] Matrix: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.</code></pre>
 </div>
@@ -1411,7 +1417,8 @@ Record the decision and its reason.</p>
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
 </div>
-<pre><code>From this portfolio register (below), produce a one-page review table: automation, status, error rate (from the log totals), monthly running cost, measured time saved per month, and a suggested decision category (keep, change, pause, retire) with the reason from the data given. The owner decides. Register: [paste]
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From this portfolio register (below), produce a one-page review table: automation, status, error rate (from the log totals), monthly running cost, measured time saved per month, and a suggested decision category (keep, change, pause, retire) with the reason from the data given. The owner decides. Register: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
 </div>
 <div class="example">
@@ -1495,9 +1502,11 @@ data settings.</p>
 <code>=B8+B10</code>.</li>
 <li>Log: G2 <code>=IF(B2=0,&quot;&quot;,F2/B2)</code> (failure rate); H2
 <code>=IF(B2=0,&quot;&quot;,D2/B2)</code> (exception rate); same for row 3.</li>
-<li>Row check: column I <code>=IF(SUM(C2:F2)=B2,&quot;YES&quot;,&quot;NO&quot;)</code> (same
-for row 3). Each row must balance on its own. Aggregate check H4:
-<code>=IF(COUNTIF(I2:I3,&quot;NO&quot;)=0,&quot;YES&quot;,&quot;NO&quot;)</code>. The aggregate alone
+<li>Row check: column I
+<code>=IF(COUNT(B2:F2)&lt;5,&quot;INCOMPLETE&quot;,IF(OR(MIN(B2:F2)&lt;0,B2&lt;&gt;INT(B2),C2&lt;&gt;INT(C2),D2&lt;&gt;INT(D2),E2&lt;&gt;INT(E2),F2&lt;&gt;INT(F2)),&quot;INVALID&quot;,IF(SUM(C2:F2)=B2,&quot;YES&quot;,&quot;NO&quot;)))</code>
+(same for row 3). Enter every count, including genuine zeros: a blank
+cell gives INCOMPLETE, never YES. Aggregate check H4:
+<code>=IF(COUNTIF(I2:I3,&quot;YES&quot;)=2,&quot;YES&quot;,&quot;NO&quot;)</code>. The aggregate alone
 can hide offsetting errors across rows; the row check cannot.</li>
 <li>Test matrix (copy into a new sheet): columns Case, Input, Expected,
 Actual, PASS/FAIL, Evidence. Write Expected before running the case.

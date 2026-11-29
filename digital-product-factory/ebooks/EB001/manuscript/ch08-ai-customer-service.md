@@ -30,6 +30,7 @@ Update the document when a policy changes, and date every change.
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Knowledge base (use only this): [paste relevant section].
 Customer message: [paste].
 Write a reply under 100 words. Use a friendly, professional tone with no slang.
@@ -42,6 +43,7 @@ Do not promise refunds, compensation or dates that are not in the knowledge base
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Summarise this complaint thread for the manager in five lines:
 1. What happened (dates and facts only)
 2. What the customer asked for

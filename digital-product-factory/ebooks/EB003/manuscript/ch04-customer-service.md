@@ -10,6 +10,7 @@ Customer service workflows deal directly with people who are often waiting or un
 **Measure:** tickets per month on the top three themes after the FAQ is published.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From these anonymised ticket summaries, group the questions by theme and give the count for each. Count only what is listed. Do not write answers. Tickets: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
@@ -23,6 +24,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** share of status enquiries answered without a human handoff.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write a reply under 80 words using only these order fields: [paste]. If expected date is blank, say it is not yet confirmed. Do not estimate any date.
 ```
 
@@ -34,6 +36,7 @@ Write a reply under 80 words using only these order fields: [paste]. If expected
 **Measure:** share of requests resolved on first contact.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Policy: [paste]. Request: [paste]. Classify as ELIGIBLE, NOT ELIGIBLE or NEEDS REVIEW. Cite the policy line you used. If the policy does not cover the case, choose NEEDS REVIEW.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -71,6 +74,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 **Measure:** share of negative comments coded to the top theme, month by month.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Code each comment with one code from this list only: delivery, product, price, staff, website, other, uncoded. Give the comment number and the phrase that supports the code. Comments: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -83,6 +87,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** refund-related contacts per month.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Explain this refund policy in plain English in under 150 words. List each condition as a bullet. Add no conditions that are not written in the policy. Policy: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -121,5 +126,6 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** support contacts on the top three usage questions after the guide is published.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Create a one-page setup guide with numbered steps from these manual sections only. Keep every safety warning exactly as written. Mark any step that is missing from the manual as "NOT IN MANUAL". Sections: [paste]
 ```

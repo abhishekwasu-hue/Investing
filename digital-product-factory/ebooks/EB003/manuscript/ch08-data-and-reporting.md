@@ -10,6 +10,7 @@ Data work is where small errors compound: a wrong formula, a duplicated row or a
 **Measure:** formula errors found in monthly reports.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Explain this spreadsheet formula in plain English, step by step. Then show it working on this example row: [paste values]. Show the result and the arithmetic. Formula: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
@@ -23,6 +24,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** number of reports that needed correction after release.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Describe a pivot table with rows [field], columns [field], values [sum of field]. Add a check formula that compares the grand total with the raw column total and shows the difference. Headers and sample rows: [paste]
 ```
 
@@ -34,6 +36,7 @@ Describe a pivot table with rows [field], columns [field], values [sum of field]
 **Measure:** minutes spent preparing the meeting summary.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From these metrics (current and previous), write three sentences: the largest percentage change (show arithmetic), the metric that most needs attention, and one question for the team. Do not state causes. Metrics: [paste]
 Return the answer as short labelled sections, in plain text.
 ```
@@ -46,6 +49,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** rows changed per cleaning run and rows later found wrong.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From this sample and the target formats below, write numbered cleaning rules (for example: trim spaces, convert dates to YYYY-MM-DD, treat duplicate rows by rule). Do not apply the rules. Sample: [paste]. Targets: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
@@ -59,6 +63,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** time from survey close to published summary.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From these response counts (per option, with total responses), calculate each percentage to one decimal place and show the arithmetic. State the base in each sentence. Counts: [paste]
 Return the answer as short labelled sections, in plain text.
 ```
@@ -97,6 +102,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** anomalies found before release versus found by readers after release.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Calculate the average of these values. List each value that differs from the average by more than [threshold] percent, with the date and the arithmetic. Do not remove or correct any value. Values: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -109,6 +115,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** time to produce the monthly report.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Create a one-page monthly report from these approved figures. Sections: Headline figures, Change against last month (with arithmetic), Three points for discussion. Use only these figures. Figures: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -121,6 +128,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 **Measure:** formula issues found in review per sheet.
 **Prompt (untested in this environment):**
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Review these spreadsheet formulas. List any that: reference a blank cell, contain a typed-in number, or use a range that differs from neighbouring formulas. For each, give the cell and the reason. Formulas: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

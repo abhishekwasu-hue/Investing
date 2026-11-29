@@ -31,6 +31,7 @@ AI tools are themselves an interruption if you open them every few minutes. Use 
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here are my questions for this batch (numbered). For each, give a short answer, state how sure you are (High, Medium, Low) and why, and say what source would confirm it. Do not invent sources. Questions: [paste]
 Return the answer as short labelled sections, in plain text.
 ```

@@ -17,13 +17,13 @@
 3. B6 (required rate per billable hour): `=IF(B4=0,"",B5/B4)`. The cell stays blank when billable hours are zero.
 4. B8 (plannable hours per week): `=B3*(1-B7)`.
 5. Two rates are shown on purpose. B6 uses sellable hours (the reserve is already removed from billable hours only in B8). B11 `=IF(B2*B8=0,"",B5/(B2*B8))` gives the rate if the reserve earns nothing. Use B11 if your reserve time is not billable.
-6. Enter your own floor rate in B12, leave it blank until you have one. B13 shows "Enter floor rate", "Meets floor" (rate at or above floor) or "Below floor".
+6. Enter your own floor rate in B12, leave it blank until you have one. B13 compares the sellable-hours rate (B6) with the floor: "Enter floor rate", "Meets floor" (at or above) or "Below floor". B14 repeats the check on the plannable-hours rate (B11). The two can disagree: with a floor of 45, B13 says Below floor and B14 says Meets floor. Decide which rate your floor applies to and use that row.
 
 **5. Copy-ready prompt.** Not applicable. This tutorial uses no AI step.
 
-**6. Expected output.** B4 = 1,012 hours; B6 = 39.53 per hour (40000 / 1012 = 39.5257); B8 = 15.4 hours per week; B11 = 56.48 per hour if the reserve is not billable (40000 / 708.4). (Expected values are calculated by hand or independently; they are not measured output.)
+**6. Expected output.** B4 = 1,012 hours; B6 = 39.53 per hour (sellable-hours basis) (40000 / 1012 = 39.5257); B8 = 15.4 hours per week; B11 = 56.47 per hour if the reserve is not billable (40000 / 708.4 = 56.4653). (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test: LibreOffice headless recalculation of the packaged template, 29 Nov 2026. Normal case: B4 = 1012, B6 = 39.5257, B8 = 15.4, B11 = 56.4767 (pass). Floor 30 entered: B13 = Meets floor (pass). No floor entered: B13 = Enter floor rate (pass). Zero working weeks: B4 = 0, B6 and B11 blank with no error (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
+**7. Actual tested output.** Actual local test: LibreOffice headless recalculation of the packaged template, 29 Nov 2026. Normal case: B4 = 1012, B6 = 39.5257, B8 = 15.4, B11 = 56.4653 (pass). Floor 30 entered: B13 = Meets floor (pass). No floor entered: B13 = Enter floor rate (pass). Zero working weeks: B4 = 0, B6 and B11 blank with no error (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
 
 **8. Common errors and edge cases.** Working weeks of zero: B6 is blank by design, so no #DIV/0! error appears. Entering hours as text (for example '22 hrs') makes B4 fail: enter numbers only. A floor comparison written with > instead of >= reports an equal rate as below floor (the workbook uses >=).
 

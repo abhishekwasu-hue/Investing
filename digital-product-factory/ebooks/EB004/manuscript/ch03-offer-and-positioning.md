@@ -38,6 +38,7 @@ Do not use proof you cannot trace. If you have none yet, say what you do and do 
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here is my offer statement in five fields (below) and my audience card. 1) Check each field for a claim that is not supported by the fields given. List those claims. 2) Rewrite the outcome field so it describes change for the audience, using only facts in the offer statement. 3) List any field that is missing. Do not add any proof. Statement: [paste] Audience: [paste]
 ```
 

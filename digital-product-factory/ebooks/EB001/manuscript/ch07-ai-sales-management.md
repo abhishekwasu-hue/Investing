@@ -22,6 +22,7 @@ Most small businesses find that the **first reply** and the **follow-up** are th
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Business facts: [paste price list, lead times and service areas].
 An enquiry has arrived: [paste enquiry].
 Write a reply that:
@@ -58,6 +59,7 @@ Once a week, export your open leads from your CRM or spreadsheet with four colum
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here is my pipeline export (CSV below). Today's date is [date].
 1. List leads with no contact in the last 7 days.
 2. Count leads and total value by stage. Show your arithmetic.

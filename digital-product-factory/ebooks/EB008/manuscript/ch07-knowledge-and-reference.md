@@ -19,6 +19,7 @@ Give the tool only your own notes, and ask for answers that quote them. Do not a
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Answer the question below using only the notes provided. Quote the sentence from the notes that supports each point, with the note title and date. If the notes do not answer the question, write "NOT IN NOTES". Question: [paste]. Notes: [paste with titles and dates]
 Return the answer as short labelled sections, in plain text.
 ```

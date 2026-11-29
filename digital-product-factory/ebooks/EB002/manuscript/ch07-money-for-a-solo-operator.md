@@ -38,6 +38,7 @@ Use this simple monthly view:
 **Prompt (untested in this environment):**
 
 ```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here is my cash-flow table for two months (below). For each month, explain in plain language the three largest movements, using only the figures given. Do not recalculate tax. Do not recommend any financial product.
 [paste table]
 Mark any statement you cannot match to the input above as NOT IN INPUT.

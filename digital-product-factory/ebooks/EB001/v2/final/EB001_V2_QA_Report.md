@@ -43,3 +43,9 @@ Status: **build complete; NOT approved for publication or sale.** Human editoria
 6. **Commercial-use rights:** all figures and diagrams were made in this production run, from data read from named sources. No third-party images or fonts are included.
 7. **Author name and publishing imprint:** not printed; recorded as owner decisions.
 8. **Publication approval:** pending the owner.
+
+## Update, 29 Nov 2026 (checkpoint 4)
+- Layout: chapters now flow under their headings (no forced page break), removing the stranded boxes and near-empty chapter-end pages found in the business books. EB001 V2.1 was not re-laid out in this checkpoint; its page-level review remains open (see QUESTIONS Q21).
+- Prompts: input-safety line added to every placeholder prompt (privacy finding applied to EB001 as well).
+- Fact-check: claim register generated (INCOMPLETE). The V2.0 fact-check file is superseded for this purpose.
+- Acceptance: see ebooks/FINAL_ACCEPTANCE_MATRIX_2026-11-29.md. EB001 is NOT READY.

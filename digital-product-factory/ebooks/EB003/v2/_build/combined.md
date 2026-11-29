@@ -2978,7 +2978,9 @@ Original diagrams for this edition. They show process logic only and contain no 
 5. Missing-policy test: delete BOTH rescheduling sentences from the policy (the 24-hour sentence and the 50% late-change sentence), so the policy no longer answers the first enquiry. Run the prompt again. The reply must begin with ESCALATE: and must not guess a fee or time limit.
 6. Policy-answered test: paste the second enquiry. The policy answers it (refunds are not given for no-shows), so the reply must decline the refund, cite the policy sentence, and must not escalate. Confirm that the reply does not offer a refund.
 
-**5. Copy-ready prompt.** Using only the policy paragraph below, draft a reply to the enquiry.
+**5. Copy-ready prompt.** 
+```
+Using only the policy paragraph below, draft a reply to the enquiry.
 Rules:
 - Use only facts that appear in the policy.
 - If the policy does not answer the question, begin the reply with ESCALATE: and state the question.
@@ -2986,6 +2988,7 @@ Rules:
 After the reply, output a checklist: one line per fact used, giving the fact and the exact policy sentence it comes from.
 Policy: [paste policy]
 Enquiry: [paste enquiry]
+```
 
 **6. Expected output.** Test 1 (first enquiry): the reply uses the 24-hour and 50% facts, and the checklist cites both sentences. Test 2 (both rescheduling sentences removed): the reply starts with ESCALATE:. Test 3 (no-show refund): the reply declines the refund, cites the policy sentence, and does not escalate. (Expected values are calculated by hand or independently; they are not measured output.)
 

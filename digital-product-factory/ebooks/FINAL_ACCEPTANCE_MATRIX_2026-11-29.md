@@ -10,7 +10,7 @@ Three separate questions. Passing one does not imply the next.
 | ZIP testzip and release-manifest SHA-256 | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
 | Workbook fixture tests (formulas, boundaries) | PASS (EB001 toolkit recalc, V2.1 QA) | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
 | Body text 10.2 pt (no shrink-to-fit) | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
-| Sparse chapter-end pages (<45 words) | FAIL (pages 115) | FAIL (pages 54) | FAIL (pages 15, 24, 77, 86, 96) | FAIL (pages 9, 30, 53) | FAIL (pages 13, 50, 52) | FAIL (pages 14, 52) | FAIL (pages 33, 52) | FAIL (pages 20, 32, 36, 43, 49) | FAIL (pages 16, 51) | FAIL (pages 40, 52) |
+| Sparse chapter-end pages (<45 words) | FAIL (pages 115) | FAIL (pages 55) | PASS | PASS | PASS | FAIL (pages 48) | PASS | PASS | PASS | PASS |
 | Page-by-page human visual review at readable size | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) |
 | Claim-level fact-check (every claim verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) |
 | Calculations and formulas (tutorial and workbook) | PASS (V2.1 QA recalc) | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
@@ -22,7 +22,7 @@ Three separate questions. Passing one does not imply the next.
 | USD pricing evidence (working band) | FAIL (too few fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) | FAIL (too few fetched rows) | FAIL (too few fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) |
 | Research register (sources with access dates) | PASS | PASS | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | PASS |
 
-Page counts (PDF): EB001 116, EB002 63, EB003 106, EB004 56, EB005 55, EB006 55, EB007 55, EB008 52, EB009 54, EB010 55
+Page counts (PDF): EB001 116, EB002 56, EB003 99, EB004 50, EB005 48, EB006 49, EB007 48, EB008 44, EB009 47, EB010 48
 
 ## B. External specialist approval (separate gates)
 

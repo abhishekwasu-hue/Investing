@@ -191,6 +191,20 @@ case("EB009","EB009_cost_and_test_log.xlsx","negative count",{("Test and run log
 case("EB009","EB009_cost_and_test_log.xlsx","non-whole count",{("Test and run log summary","D2"):9.5},[
  ("Test and run log summary","I2","INVALID","non-whole count refused")])
 
+# ---- review Q18 (2026-11-29): EB007 input validation
+case("EB007","EB007_replenishment_worksheet.xlsx","negative sales",{("Replenishment","C2"):-1},[
+ ("Replenishment","V2","INVALID","negative sales refused"),
+ ("Replenishment","R2","CHECK INPUTS","no flag on invalid input"),
+ ("Replenishment","S2",0,"no quantity on invalid input")])
+case("EB007","EB007_replenishment_worksheet.xlsx","order cycle zero",{("Replenishment","U3"):0},[
+ ("Replenishment","V3","INVALID","zero order cycle refused")])
+case("EB007","EB007_replenishment_worksheet.xlsx","missing lead time",{("Replenishment","K2"):None},[
+ ("Replenishment","V2","INCOMPLETE","missing lead time"),
+ ("Replenishment","R2","CHECK INPUTS","no flag on incomplete input")])
+case("EB007","EB007_replenishment_worksheet.xlsx","valid rows show OK",{},[
+ ("Replenishment","V2","OK","complete valid row"),
+ ("Replenishment","V4","OK","HM-310 complete")])
+
 def main(out):
     tmp = tempfile.mkdtemp(prefix="wbtest_")
     rows = []; n = 0; passed = 0

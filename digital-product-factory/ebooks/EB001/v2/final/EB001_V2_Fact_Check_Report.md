@@ -1,5 +1,7 @@
 # EB001 V2.0 — Fact-Check Report (28 November 2026)
 
+> **Status update, 29 Nov 2026:** this V2.0 report is superseded for fact-checking purposes. The claim-level register for V2.1 is ebooks/EB001/v2/qa/FACT_CHECK_REGISTER_2026-11-29.md (49 claim-bearing sentences: 2 hypothetical, 5 calculation-tested, 31 vendor or legal partly checked, 11 unverified). The register is INCOMPLETE; no claim has been verified against a source in that pass.
+
 Method: each factual claim in the V2.0 text was traced to an entry in the research report or to a page read in this session. Claims that could not be traced were removed or reworded. "Hypothetical" examples are labelled and are not factual claims.
 
 | # | Claim (where) | Source checked | Result | Action |

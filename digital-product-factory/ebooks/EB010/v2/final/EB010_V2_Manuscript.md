@@ -1199,12 +1199,15 @@ Original diagrams for this edition. They show process logic only and contain no 
 5. Estimated monthly cost B10: `=IF(COUNT(B2,B3,B4,B5,B6)<5,"INCOMPLETE INPUT",B8+B9)`.
 6. Reply step: paste only the synthetic rate card and a synthetic enquiry. Ask the assistant to quote only prices on the card and to write ESCALATE: for any price not on it. Check every price in the reply against the card. Before you paste a real rate card, confirm you are allowed to share it.
 
-**5. Copy-ready prompt.** Using only the rate card below, draft a reply to the enquiry.
+**5. Copy-ready prompt.** 
+```
+Using only the rate card below, draft a reply to the enquiry.
 Rules: quote only prices that appear on the card. If a price is not on the card, write ESCALATE: and name the item. Do not add tax unless the card states it.
 Synthetic rate card (invented): Blouse stitching, INR 250 per piece, minimum order 20 pieces; Embroidery, INR 400 per piece, minimum order 10 pieces.
 Synthetic enquiry (invented): 'Can you quote 30 blouse stitchings and 12 embroideries?'
 Paste both into the prompt.
 Output: the reply, then one line per price quoted, with the card line it comes from.
+```
 
 **6. Expected output.** B7 = 150; B8 = 1,180; B9 = 265.50; B10 = 1,445.50 (example values). If B2 is blank, B10 shows INCOMPLETE INPUT. If expected units are 400, B7 = 0 and B10 = 1,180. (Expected values are calculated by hand or independently; they are not measured output.)
 

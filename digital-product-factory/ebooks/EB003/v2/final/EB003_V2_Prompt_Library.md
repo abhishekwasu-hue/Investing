@@ -2,7 +2,22 @@
 
 Every prompt was copied from the book. None has been run against a live AI service in this environment. Record your own test results. Before pasting any prompt, follow its input-safety line.
 
-## Prompt 1 (source: ch01-admin-and-office.md)
+## Prompt 1 (source: ap-A-tutorial.md)
+
+```
+Using only the policy paragraph below, draft a reply to the enquiry.
+Rules:
+- Use only facts that appear in the policy.
+- If the policy does not answer the question, begin the reply with ESCALATE: and state the question.
+- Do not state any fee, time limit or refund that is not in the policy.
+After the reply, output a checklist: one line per fact used, giving the fact and the exact policy sentence it comes from.
+Policy: [paste policy]
+Enquiry: [paste enquiry]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 2 (source: ch01-admin-and-office.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -12,7 +27,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 2 (source: ch01-admin-and-office.md)
+## Prompt 3 (source: ch01-admin-and-office.md)
 
 ```
 Use only the policy text below. Write a reply to the customer question in under 100 words. If the policy does not answer the question, reply with "NOT COVERED: [question]" instead. Policy: [paste] Question: [paste]
@@ -22,7 +37,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 3 (source: ch01-admin-and-office.md)
+## Prompt 4 (source: ch01-admin-and-office.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -31,7 +46,7 @@ Here are my calendar events for the week (plain text below). List: 1) day-by-day
 
 Status: UNTESTED in this environment.
 
-## Prompt 4 (source: ch01-admin-and-office.md)
+## Prompt 5 (source: ch01-admin-and-office.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -41,7 +56,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 5 (source: ch01-admin-and-office.md)
+## Prompt 6 (source: ch01-admin-and-office.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -51,7 +66,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 6 (source: ch01-admin-and-office.md)
+## Prompt 7 (source: ch01-admin-and-office.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -60,7 +75,7 @@ In the contract text below, find clauses about: payment terms, termination, liab
 
 Status: UNTESTED in this environment.
 
-## Prompt 7 (source: ch01-admin-and-office.md)
+## Prompt 8 (source: ch01-admin-and-office.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -69,7 +84,7 @@ Write a job description from this brief only: [paste five bullets]. Sections: Pu
 
 Status: UNTESTED in this environment.
 
-## Prompt 8 (source: ch01-admin-and-office.md)
+## Prompt 9 (source: ch01-admin-and-office.md)
 
 ```
 Our convention: YYYY-MM-DD_Client_Document-type_vN. Check each file name below. Return only the names that break the convention, with a suggested corrected name, and a note on any duplicate. Do not change anything. Names: [paste]
@@ -78,7 +93,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 Status: UNTESTED in this environment.
 
-## Prompt 9 (source: ch01-admin-and-office.md)
+## Prompt 10 (source: ch01-admin-and-office.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -88,7 +103,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 10 (source: ch01-admin-and-office.md)
+## Prompt 11 (source: ch01-admin-and-office.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -98,7 +113,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 11 (source: ch02-sales.md)
+## Prompt 12 (source: ch02-sales.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -107,7 +122,7 @@ Score this enquiry on four criteria from the rubric below (0, 1 or 2 each). For 
 
 Status: UNTESTED in this environment.
 
-## Prompt 12 (source: ch02-sales.md)
+## Prompt 13 (source: ch02-sales.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -116,7 +131,7 @@ Write a proposal from the scope template and client inputs below. Use only these
 
 Status: UNTESTED in this environment.
 
-## Prompt 13 (source: ch02-sales.md)
+## Prompt 14 (source: ch02-sales.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -127,7 +142,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 14 (source: ch02-sales.md)
+## Prompt 15 (source: ch02-sales.md)
 
 ```
 Summarise this call in five lines: context, customer need, agreed points, open questions, next steps with owners and dates. Only include what is in my notes. Notes: [paste]
@@ -137,7 +152,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 15 (source: ch02-sales.md)
+## Prompt 16 (source: ch02-sales.md)
 
 ```
 Compare these three quote options. Table: option name, included items, excluded items, total price (show the sum of items). Do not recommend an option. Options: [paste]
@@ -146,7 +161,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 Status: UNTESTED in this environment.
 
-## Prompt 16 (source: ch02-sales.md)
+## Prompt 17 (source: ch02-sales.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -155,7 +170,7 @@ Code each deal's outcome reason using only this list: price, timing, fit, compet
 
 Status: UNTESTED in this environment.
 
-## Prompt 17 (source: ch02-sales.md)
+## Prompt 18 (source: ch02-sales.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -165,7 +180,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 18 (source: ch02-sales.md)
+## Prompt 19 (source: ch02-sales.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -176,7 +191,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 19 (source: ch02-sales.md)
+## Prompt 20 (source: ch02-sales.md)
 
 ```
 Review this contact list (CSV). List possible duplicates as pairs of row numbers with the reason. Propose standard formats for names, phone numbers and emails. Change nothing. List: [paste]
@@ -186,7 +201,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 20 (source: ch02-sales.md)
+## Prompt 21 (source: ch02-sales.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -196,7 +211,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 21 (source: ch03-marketing.md)
+## Prompt 22 (source: ch03-marketing.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -205,7 +220,7 @@ Create an article outline using these keywords and key points only: Keywords: [p
 
 Status: UNTESTED in this environment.
 
-## Prompt 22 (source: ch03-marketing.md)
+## Prompt 23 (source: ch03-marketing.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -215,7 +230,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 23 (source: ch03-marketing.md)
+## Prompt 24 (source: ch03-marketing.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -226,7 +241,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 24 (source: ch03-marketing.md)
+## Prompt 25 (source: ch03-marketing.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -236,7 +251,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 25 (source: ch03-marketing.md)
+## Prompt 26 (source: ch03-marketing.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -246,7 +261,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 26 (source: ch03-marketing.md)
+## Prompt 27 (source: ch03-marketing.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -255,7 +270,7 @@ I sell: [one-sentence description]. For each keyword below, mark RELEVANT, UNCLE
 
 Status: UNTESTED in this environment.
 
-## Prompt 27 (source: ch03-marketing.md)
+## Prompt 28 (source: ch03-marketing.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -265,7 +280,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 28 (source: ch03-marketing.md)
+## Prompt 29 (source: ch03-marketing.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -275,7 +290,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 29 (source: ch03-marketing.md)
+## Prompt 30 (source: ch03-marketing.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -285,7 +300,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 30 (source: ch03-marketing.md)
+## Prompt 31 (source: ch03-marketing.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -295,7 +310,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 31 (source: ch04-customer-service.md)
+## Prompt 32 (source: ch04-customer-service.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -306,7 +321,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 32 (source: ch04-customer-service.md)
+## Prompt 33 (source: ch04-customer-service.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -315,7 +330,7 @@ Write a reply under 80 words using only these order fields: [paste]. If expected
 
 Status: UNTESTED in this environment.
 
-## Prompt 33 (source: ch04-customer-service.md)
+## Prompt 34 (source: ch04-customer-service.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -325,7 +340,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 34 (source: ch04-customer-service.md)
+## Prompt 35 (source: ch04-customer-service.md)
 
 ```
 Write a complaint acknowledgement under 70 words. Confirm receipt, name our response standard of [time], and say a team member will contact them. Do not promise any outcome. Complaint: [paste]
@@ -335,7 +350,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 35 (source: ch04-customer-service.md)
+## Prompt 36 (source: ch04-customer-service.md)
 
 ```
 Create a handoff note from this transcript with four lines: Issue, Tried so far, Customer wants, Promises made (quote the exact words). Add nothing not in the transcript. Transcript: [paste]
@@ -344,7 +359,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 Status: UNTESTED in this environment.
 
-## Prompt 36 (source: ch04-customer-service.md)
+## Prompt 37 (source: ch04-customer-service.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -354,7 +369,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 37 (source: ch04-customer-service.md)
+## Prompt 38 (source: ch04-customer-service.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -364,7 +379,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 38 (source: ch04-customer-service.md)
+## Prompt 39 (source: ch04-customer-service.md)
 
 ```
 Write a rescheduling message under 60 words. Original time: [paste exactly]. Proposed time: [paste exactly, with time zone]. Ask the customer to reply to confirm. Do not confirm the change yourself.
@@ -374,7 +389,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 39 (source: ch04-customer-service.md)
+## Prompt 40 (source: ch04-customer-service.md)
 
 ```
 Summarise this case in five lines: what happened (dates and facts only), what the customer asked for, what we offered, a suggested risk level (low, medium, high) with one reason, and the next step. Thread: [paste]
@@ -384,7 +399,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 40 (source: ch04-customer-service.md)
+## Prompt 41 (source: ch04-customer-service.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -393,7 +408,7 @@ Create a one-page setup guide with numbered steps from these manual sections onl
 
 Status: UNTESTED in this environment.
 
-## Prompt 41 (source: ch05-finance.md)
+## Prompt 42 (source: ch05-finance.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -402,7 +417,7 @@ Compare these invoice lines with the purchase order lines. For each item: MATCHE
 
 Status: UNTESTED in this environment.
 
-## Prompt 42 (source: ch05-finance.md)
+## Prompt 43 (source: ch05-finance.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -411,7 +426,7 @@ Write three payment reminders for invoice [number], amount [amount and currency]
 
 Status: UNTESTED in this environment.
 
-## Prompt 43 (source: ch05-finance.md)
+## Prompt 44 (source: ch05-finance.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -421,7 +436,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 44 (source: ch05-finance.md)
+## Prompt 45 (source: ch05-finance.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -431,7 +446,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 45 (source: ch05-finance.md)
+## Prompt 46 (source: ch05-finance.md)
 
 ```
 Here is my monthly cash table (below). Create two scenarios: (A) one customer pays 30 days late, (B) a cost rises by 10%. For each scenario, give closing cash for each month with arithmetic. Table: [paste]
@@ -441,7 +456,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 46 (source: ch05-finance.md)
+## Prompt 47 (source: ch05-finance.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -450,7 +465,7 @@ Quoted price: [amount]. Direct costs: [list with amounts]. Calculate total direc
 
 Status: UNTESTED in this environment.
 
-## Prompt 47 (source: ch05-finance.md)
+## Prompt 48 (source: ch05-finance.md)
 
 ```
 From this payment list, produce a verification checklist: each invoice matched to an approved record, each amount confirmed, each bank detail confirmed by a separate channel, and a total with arithmetic. Do not approve any payment. List: [paste]
@@ -460,7 +475,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 48 (source: ch05-finance.md)
+## Prompt 49 (source: ch05-finance.md)
 
 ```
 Extract from each receipt: date, supplier name, net amount, tax amount, total. If a field is missing, write "?". Add a column "Check" showing YES if net + tax = total, otherwise NO. Receipts: [paste]
@@ -470,7 +485,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 49 (source: ch05-finance.md)
+## Prompt 50 (source: ch05-finance.md)
 
 ```
 From this budget sheet data, state the total budget, total actual and total variance, with arithmetic shown. Name any line where actual exceeds budget by more than 10%. Data: [paste]
@@ -480,7 +495,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 50 (source: ch05-finance.md)
+## Prompt 51 (source: ch05-finance.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -490,7 +505,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 51 (source: ch06-operations-and-inventory.md)
+## Prompt 52 (source: ch06-operations-and-inventory.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -500,7 +515,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 52 (source: ch06-operations-and-inventory.md)
+## Prompt 53 (source: ch06-operations-and-inventory.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -510,7 +525,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 53 (source: ch06-operations-and-inventory.md)
+## Prompt 54 (source: ch06-operations-and-inventory.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -520,7 +535,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 54 (source: ch06-operations-and-inventory.md)
+## Prompt 55 (source: ch06-operations-and-inventory.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -529,7 +544,7 @@ Schedule these orders on a line with capacity [units per day]. Keep each day wit
 
 Status: UNTESTED in this environment.
 
-## Prompt 55 (source: ch06-operations-and-inventory.md)
+## Prompt 56 (source: ch06-operations-and-inventory.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -539,7 +554,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 56 (source: ch06-operations-and-inventory.md)
+## Prompt 57 (source: ch06-operations-and-inventory.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -549,7 +564,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 57 (source: ch06-operations-and-inventory.md)
+## Prompt 58 (source: ch06-operations-and-inventory.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -558,7 +573,7 @@ Create a quality check sheet from these inspection points: [paste]. Columns: Poi
 
 Status: UNTESTED in this environment.
 
-## Prompt 58 (source: ch06-operations-and-inventory.md)
+## Prompt 59 (source: ch06-operations-and-inventory.md)
 
 ```
 Check these shipping addresses for missing fields (street, city, postal code, country) and format issues. List each problem by row number. Do not correct or complete any address. Addresses: [paste]
@@ -567,7 +582,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 Status: UNTESTED in this environment.
 
-## Prompt 59 (source: ch06-operations-and-inventory.md)
+## Prompt 60 (source: ch06-operations-and-inventory.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -577,7 +592,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 60 (source: ch06-operations-and-inventory.md)
+## Prompt 61 (source: ch06-operations-and-inventory.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -587,7 +602,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 61 (source: ch07-team-and-hr.md)
+## Prompt 62 (source: ch07-team-and-hr.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -596,7 +611,7 @@ Create an onboarding checklist for a new team member. Use only these steps: [pas
 
 Status: UNTESTED in this environment.
 
-## Prompt 62 (source: ch07-team-and-hr.md)
+## Prompt 63 (source: ch07-team-and-hr.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -607,7 +622,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 63 (source: ch07-team-and-hr.md)
+## Prompt 64 (source: ch07-team-and-hr.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -617,7 +632,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 64 (source: ch07-team-and-hr.md)
+## Prompt 65 (source: ch07-team-and-hr.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -628,7 +643,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 65 (source: ch07-team-and-hr.md)
+## Prompt 66 (source: ch07-team-and-hr.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -639,7 +654,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 66 (source: ch07-team-and-hr.md)
+## Prompt 67 (source: ch07-team-and-hr.md)
 
 ```
 Create a table of these leave requests: name, start, end, working days (count Monday to Friday only). List any date where more than [number] people are absent. Do not approve any request. Requests: [paste]
@@ -649,7 +664,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 67 (source: ch07-team-and-hr.md)
+## Prompt 68 (source: ch07-team-and-hr.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -659,7 +674,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 68 (source: ch07-team-and-hr.md)
+## Prompt 69 (source: ch07-team-and-hr.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -669,7 +684,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 69 (source: ch07-team-and-hr.md)
+## Prompt 70 (source: ch07-team-and-hr.md)
 
 ```
 Write a recognition message under 60 words for this result. Name the action and the result exactly as recorded. Do not add any praise not supported by the record. Record: [paste]
@@ -678,7 +693,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 Status: UNTESTED in this environment.
 
-## Prompt 70 (source: ch07-team-and-hr.md)
+## Prompt 71 (source: ch07-team-and-hr.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -688,7 +703,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 71 (source: ch08-data-and-reporting.md)
+## Prompt 72 (source: ch08-data-and-reporting.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -699,7 +714,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 72 (source: ch08-data-and-reporting.md)
+## Prompt 73 (source: ch08-data-and-reporting.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -708,7 +723,7 @@ Describe a pivot table with rows [field], columns [field], values [sum of field]
 
 Status: UNTESTED in this environment.
 
-## Prompt 73 (source: ch08-data-and-reporting.md)
+## Prompt 74 (source: ch08-data-and-reporting.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -718,7 +733,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 74 (source: ch08-data-and-reporting.md)
+## Prompt 75 (source: ch08-data-and-reporting.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -729,7 +744,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 75 (source: ch08-data-and-reporting.md)
+## Prompt 76 (source: ch08-data-and-reporting.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -739,7 +754,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 76 (source: ch08-data-and-reporting.md)
+## Prompt 77 (source: ch08-data-and-reporting.md)
 
 ```
 For each KPI below, write a definition sheet entry: name, formula in words, data source, owner (write OWNER TO CONFIRM), update frequency (write TO CONFIRM). KPIs: [paste]
@@ -749,7 +764,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 77 (source: ch08-data-and-reporting.md)
+## Prompt 78 (source: ch08-data-and-reporting.md)
 
 ```
 Draft a data dictionary from these column names and sample values. For each column: name, likely meaning labelled INFERRED, data type, one example value. Do not present any meaning as confirmed. Columns and sample: [paste]
@@ -759,7 +774,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 78 (source: ch08-data-and-reporting.md)
+## Prompt 79 (source: ch08-data-and-reporting.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -769,7 +784,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 79 (source: ch08-data-and-reporting.md)
+## Prompt 80 (source: ch08-data-and-reporting.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -779,7 +794,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 80 (source: ch08-data-and-reporting.md)
+## Prompt 81 (source: ch08-data-and-reporting.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -789,7 +804,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 81 (source: ch09-automation-and-integration.md)
+## Prompt 82 (source: ch09-automation-and-integration.md)
 
 ```
 Design an automation card for a form-to-spreadsheet intake. Fields: [list]. Required fields: [list]. Allowed values: [list]. Output sections: Trigger, Check, Action, Exception route, Log. Flag any step that writes customer data.
@@ -798,7 +813,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 Status: UNTESTED in this environment.
 
-## Prompt 82 (source: ch09-automation-and-integration.md)
+## Prompt 83 (source: ch09-automation-and-integration.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -808,7 +823,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 83 (source: ch09-automation-and-integration.md)
+## Prompt 84 (source: ch09-automation-and-integration.md)
 
 ```
 Write a reminder message under 40 words for this deadline. Use only these facts: item [name], owner [name], due date [date exactly as recorded]. Do not add urgency wording beyond the facts.
@@ -817,7 +832,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 Status: UNTESTED in this environment.
 
-## Prompt 84 (source: ch09-automation-and-integration.md)
+## Prompt 85 (source: ch09-automation-and-integration.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -827,7 +842,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 85 (source: ch09-automation-and-integration.md)
+## Prompt 86 (source: ch09-automation-and-integration.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -838,7 +853,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 86 (source: ch09-automation-and-integration.md)
+## Prompt 87 (source: ch09-automation-and-integration.md)
 
 ```
 Design an approval chain for this action: [describe]. For each step: approver role, time limit, escalation if time passes. Rule: the requester cannot approve their own request. Do not name individuals.
@@ -848,7 +863,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 87 (source: ch09-automation-and-integration.md)
+## Prompt 88 (source: ch09-automation-and-integration.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -857,7 +872,7 @@ Write an error alert design for this automation: [describe]. Include: failure co
 
 Status: UNTESTED in this environment.
 
-## Prompt 88 (source: ch09-automation-and-integration.md)
+## Prompt 89 (source: ch09-automation-and-integration.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -867,7 +882,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 89 (source: ch09-automation-and-integration.md)
+## Prompt 90 (source: ch09-automation-and-integration.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -877,7 +892,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 90 (source: ch09-automation-and-integration.md)
+## Prompt 91 (source: ch09-automation-and-integration.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -886,7 +901,7 @@ Create a one-page workflow card from this description: [paste]. Headings: Purpos
 
 Status: UNTESTED in this environment.
 
-## Prompt 91 (source: ch10-strategy-and-planning.md)
+## Prompt 92 (source: ch10-strategy-and-planning.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -895,7 +910,7 @@ Using only the copied lines below (with URLs and dates), build a comparison tabl
 
 Status: UNTESTED in this environment.
 
-## Prompt 92 (source: ch10-strategy-and-planning.md)
+## Prompt 93 (source: ch10-strategy-and-planning.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -904,7 +919,7 @@ From these notes, build a SWOT. Each point must include the line number of the n
 
 Status: UNTESTED in this environment.
 
-## Prompt 93 (source: ch10-strategy-and-planning.md)
+## Prompt 94 (source: ch10-strategy-and-planning.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -914,7 +929,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 94 (source: ch10-strategy-and-planning.md)
+## Prompt 95 (source: ch10-strategy-and-planning.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -924,7 +939,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 95 (source: ch10-strategy-and-planning.md)
+## Prompt 96 (source: ch10-strategy-and-planning.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -934,7 +949,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 96 (source: ch10-strategy-and-planning.md)
+## Prompt 97 (source: ch10-strategy-and-planning.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -945,7 +960,7 @@ Return the answer as short labelled sections, in plain text.
 
 Status: UNTESTED in this environment.
 
-## Prompt 97 (source: ch10-strategy-and-planning.md)
+## Prompt 98 (source: ch10-strategy-and-planning.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -955,7 +970,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 98 (source: ch10-strategy-and-planning.md)
+## Prompt 99 (source: ch10-strategy-and-planning.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -965,7 +980,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 99 (source: ch10-strategy-and-planning.md)
+## Prompt 100 (source: ch10-strategy-and-planning.md)
 
 ```
 Create a market-entry checklist for a small business selling to [market]. List the questions to answer in these areas: legal, tax, payments, language, delivery, support. Give answers only as TO RESEARCH. Do not state any legal or tax position.
@@ -974,7 +989,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 100 (source: ch10-strategy-and-planning.md)
+## Prompt 101 (source: ch10-strategy-and-planning.md)
 
 ```
 From these key measures and decisions for the year, write twelve review questions. Each question must refer to one input item by name. Do not write answers. Inputs: [paste]

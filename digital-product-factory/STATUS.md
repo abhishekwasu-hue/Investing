@@ -5,8 +5,9 @@
 Older entries in this file are a dated history. Where they conflict with this section, this section and the files it names are correct.
 
 - Manufacturing (EB002–EB010): PDF, EPUB, DOCX, Markdown, covers, sample, prompt library, workbook PDF, ZIP and manifest exist for all nine; EPUBCheck 0 errors / 0 warnings; ZIP and manifest hashes pass (tools/write_release_manifest.py; ebooks/business_v2_validation_2026-11-29.md). EB001 V2.1 is in ebooks/EB001/v2/final.
-- Page counts: EB001 116 (V2.1 PDF); EB002 63; EB003 106; EB004 56; EB005 55; EB006 55; EB007 55; EB008 52; EB009 54; EB010 55. Body text 10.2 pt on all nine.
-- Layout: sparse chapter-end pages remain (see ebooks/FINAL_ACCEPTANCE_MATRIX_2026-11-29.md). Full page-by-page human review NOT completed.
+- Page counts (flow layout, 29 Nov checkpoint 4): EB001 116 (V2.1 PDF, not yet re-laid out); EB002 56; EB003 99; EB004 50; EB005 48; EB006 49; EB007 48; EB008 44; EB009 47; EB010 48. Body text 10.2 pt on all nine.
+- Layout: chapters flow under their headings (reviewer decision Q17). Sparse short pages removed from the business books except end-matter tails (Q24). Full page-by-page human review NOT completed (Q28).
+- Question register: QUESTIONS.md (Q1–Q29, statuses per protocol). Reviewer decisions are not owner approvals.
 - Calculations: 105/105 fixture checks pass (tools/business_workbook_tests.py; ebooks/business_workbook_fixture_results_2026-11-29.md). Workbook rules: EB002 floor on two rates; EB004 both-input guard; EB005 Priority median excludes blanks; EB007 order-up-to policy (no minimum order quantity); EB009 per-row validity (blank INCOMPLETE, negative or non-whole INVALID).
 - Fact-check: claim-level registers generated (ebooks/EBxxx/qa/FACT_CHECK_REGISTER_2026-11-29.md). INCOMPLETE: claims not yet verified against sources.
 - Pricing: ebooks/PRICING_RESEARCH_2026-11-29.md (rounds 1 and 2; fetched vs snippet separated). USD working bands only; INR PENDING for all ten.

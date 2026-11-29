@@ -2,7 +2,7 @@
 
 Run: 29 Nov 2026. Actual local recalculation of copies of the packaged templates with synthetic inputs. Expected values are computed independently in Python. Not a test of any live service.
 
-Result: 105/105 checks passed.
+Result: 113/113 checks passed.
 
 | Book | Case | Check | Cell | Expected | Recalculated | Result |
 |---|---|---|---|---|---|---|
@@ -111,3 +111,11 @@ Result: 105/105 checks passed.
 | EB009 | genuine zero-run row is YES | other row unchanged | Test and run log summary!I3 | 'YES' | 'YES' | PASS |
 | EB009 | negative count | negative count refused | Test and run log summary!I2 | 'INVALID' | 'INVALID' | PASS |
 | EB009 | non-whole count | non-whole count refused | Test and run log summary!I2 | 'INVALID' | 'INVALID' | PASS |
+| EB007 | negative sales | negative sales refused | Replenishment!V2 | 'INVALID' | 'INVALID' | PASS |
+| EB007 | negative sales | no flag on invalid input | Replenishment!R2 | 'CHECK INPUTS' | 'CHECK INPUTS' | PASS |
+| EB007 | negative sales | no quantity on invalid input | Replenishment!S2 | 0 | 0 | PASS |
+| EB007 | order cycle zero | zero order cycle refused | Replenishment!V3 | 'INVALID' | 'INVALID' | PASS |
+| EB007 | missing lead time | missing lead time | Replenishment!V2 | 'INCOMPLETE' | 'INCOMPLETE' | PASS |
+| EB007 | missing lead time | no flag on incomplete input | Replenishment!R2 | 'CHECK INPUTS' | 'CHECK INPUTS' | PASS |
+| EB007 | valid rows show OK | complete valid row | Replenishment!V2 | 'OK' | 'OK' | PASS |
+| EB007 | valid rows show OK | HM-310 complete | Replenishment!V4 | 'OK' | 'OK' | PASS |

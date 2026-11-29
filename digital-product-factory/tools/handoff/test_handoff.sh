@@ -57,6 +57,9 @@ bash "$RUNNER" complete $REV ev_ok.txt >/dev/null 2>&1 && python3 -c "import jso
 cd "$T/reviewer" && git pull -q --no-edit origin $BR && printf '# SYNTHETIC reviewer file (revised)\nFinding: revised synthetic.\n' > digital-product-factory/reviews/SYNTH-TEST-001.md && git add . && git -c user.email=r@t -c user.name=reviewer commit -q -m "revise synthetic review" && git push -q origin $BR 2>/dev/null
 cd "$REPO_SUB" && git fetch -q origin $BR 2>/dev/null; bash "$RUNNER" run >/dev/null 2>&1
 python3 -c "import json;r=json.load(open('$HANDOFF_DIR/state.json'))['reviews']['$REV'];assert r['status']=='pending' and r.get('revised') and len(r.get('history',[]))==1" && ok "T7 revised review detected by blob and returned to pending" "revised flag set; previous blob kept in history" || ko "T7 revision" "not detected"
+# T7b evidence and sub-folder files are never treated as reviews
+mkdir -p "$REPO_SUB/reviews/evidence" && printf 'VERIFIED: yes\n' > "$REPO_SUB/reviews/evidence/some.evidence.txt" && (cd "$REPO_SUB" && git add reviews/evidence && git -c user.email=p@t -c user.name=producer commit -q -m "evidence only" && git push -q origin $BR 2>/dev/null)
+bash "$RUNNER" run >/dev/null 2>&1; python3 -c "import json,sys;d=json.load(open('$HANDOFF_DIR/state.json'));bad=[k for k in d['reviews'] if '/evidence/' in k or not k.endswith('.md')];sys.exit(1 if bad else 0)" && ok "T7b evidence files are not reviews" "no evidence or .txt entries in state" || ko "T7b" "evidence treated as a review"
 # T8 untracked change in working tree refuses the run
 touch "$REPO_SUB/stray-untracked.txt"; bash "$RUNNER" run >/dev/null 2>&1; [ $? -eq 1 ] && ok "T8 dirty tree refuses the run" "exit 1" || ko "T8" "ran with a stray file"; rm -f "$REPO_SUB/stray-untracked.txt"
 # T9 state-write failure is reported, not swallowed

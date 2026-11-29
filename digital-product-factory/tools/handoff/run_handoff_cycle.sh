@@ -93,7 +93,9 @@ for line in open(rlist):
     if not line: continue
     blob, full = line.split(" ", 1)
     rel = full[len(prefix):] if full.startswith(prefix) else full
-    if os.path.basename(rel) == "README.md": continue
+    # review files are top-level Markdown files in reviews/ only (not README.md, not evidence/ or other subfolders)
+    if os.path.basename(rel) == "README.md" or not rel.endswith(".md") or "/" in rel[len("reviews/"):]:
+        continue
     commit = subprocess.run(["git", "log", "--format=%H", "-1", "--diff-filter=A", remote, "--", ":(top)" + full], capture_output=True, text=True).stdout.strip()
     rec = d["reviews"].get(rel)
     if rec is None:

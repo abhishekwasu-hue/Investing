@@ -1,6 +1,6 @@
 # Handoff runner test results (isolated, synthetic reviewer file, subdirectory layout)
 
-Run: 2026-11-29T02:14:13Z. Remote: local bare repository inside .handoff-test (not the real remote).
+Run: 2026-11-29T02:26:32Z. Remote: local bare repository inside .handoff-test (not the real remote).
 
 | Test | Result | Detail |
 |---|---|---|
@@ -21,10 +21,11 @@ Run: 2026-11-29T02:14:13Z. Remote: local bare repository inside .handoff-test (n
 | T6h complete refused: evidence not committed to git | PASS | exit 3 |
 | T6i complete accepted with exact committed evidence | PASS | status completed |
 | T7 revised review detected by blob and returned to pending | PASS | revised flag set; previous blob kept in history |
+| T7b evidence files are not reviews | PASS | no evidence or .txt entries in state |
 | T8 dirty tree refuses the run | PASS | exit 1 |
 | T9 state-write failure reported | PASS | exit 6; state unchanged |
 | T10 corrupt state refused | PASS | exit 5; no silent reset |
 
-Totals: 20 passed, 0 failed.
+Totals: 21 passed, 0 failed.
 
 Not tested: a real Claude Code invocation. The runner records state and prints the next action; it does not start Claude. Test-only hook: HANDOFF_FAIL_WRITE=1 forces a state-write failure.

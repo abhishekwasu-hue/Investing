@@ -98,6 +98,9 @@ for line in open(rlist):
     rec = d["reviews"].get(rel)
     if rec is None:
         d["reviews"][rel] = {"status": "pending", "blob": blob, "commit": commit, "first_seen": now}; new.append(rel)
+    elif "blob" not in rec:
+        # migration for entries written before blob tracking: record blob and introducing commit, keep status
+        rec.update(blob=blob, commit=commit or rec.get("commit", ""), migrated_at=now)
     elif rec.get("blob") != blob:
         # a revised review file is a new review: back to pending, with history kept
         rec.setdefault("history", []).append({"blob": rec.get("blob"), "status": rec.get("status")})

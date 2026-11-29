@@ -1227,6 +1227,75 @@ Create a portfolio register with one row per automation and record the quarter's
 :::
 
 
+# Appendix: Visual Guides
+
+Original diagrams for this edition. They show process logic only and contain no data.
+
+![Anatomy of an automation](/home/user/Investing/digital-product-factory/ebooks/EB009/v2/diagrams/eb009-automation-anatomy.svg)
+
+![The standard test cases](/home/user/Investing/digital-product-factory/ebooks/EB009/v2/diagrams/eb009-test-matrix.svg)
+
+![Change control](/home/user/Investing/digital-product-factory/ebooks/EB009/v2/diagrams/eb009-change-control.svg)
+
+
+# Appendix A: Practical Tutorial
+
+**Tool:** Any spreadsheet; platform-neutral method
+
+**Functions and settings used:** Not applicable
+
+**1. Business objective.** Record the eight standard test cases with expected and actual results before go-live.
+
+**2. Required tools.** Any spreadsheet; platform-neutral method, and the worksheet in the package (worksheets folder).
+
+**3. Input preparation.** Use synthetic values first. Keep real personal or confidential data out of any tool until its data settings are checked.
+
+**4. Step-by-step instructions.**
+1. Create columns: case, input, expected result, actual result, PASS or FAIL, tester, date.
+2. Write each expected result before you run the case.
+3. Run each case once and record the actual result.
+4. Mark PASS only when the whole expected result matches.
+5. After any fix, re-run the whole matrix.
+
+**5. Copy-ready prompt.** Not applicable beyond the steps above unless the chapter prompts are used. Chapter prompts in this book are untested in this environment.
+
+**6. Actual tested output.** Not run in this environment. Test on your own synthetic data and record the result.
+
+**7. Output verification.** Recalculate at least one value by hand and compare it with the tool's result.
+
+**8. Common errors.** Ranges that do not cover new rows; blank cells treated as zero; formulas copied with relative references that shift.
+
+**9. Business implementation guidance.** Keep one master copy of the worksheet. Lock the formulas. Review the settings and results on a fixed schedule.
+
+**10. Expected limitations.** Function support and settings change; check the vendor's current documentation on the day you use them.
+
+
+# Appendix B: Case Studies (Hypothetical)
+
+All case studies are hypothetical. Names, businesses and figures are invented to illustrate the method and do not describe real results.
+
+## B1. A clinic builds an enquiry form intake
+
+**Original problem and existing process.** A hypothetical dental clinic built a form-to-sheet intake with required fields. A duplicate case and a missing-field case were found in testing and fixed. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** All eight test cases passed before go-live; one live failure in the first month was logged.
+
+**Risks and limitations.** The clinic handles personal data and checked its vendor's terms before use.
+
+**Human verification.** A named person checks each output against its source before use.
+
+## B2. A shop changes an automation safely
+
+**Original problem and existing process.** A hypothetical shop changed its confirmation message by copying the live version, re-running the full matrix, and approving the change. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** The change passed all cases; the previous version was kept for restore.
+
+**Risks and limitations.** A partial re-test would have missed the duplicate case.
+
+**Human verification.** A named person checks each output against its source before use.
+
+
+
 # References
 
 Accessed 28 November 2026. Competitor and platform information is recorded in research/COMPETITOR_SCAN.md. Platform features, plans, limits and prices change frequently and are not stated as facts in this book; check each vendor's current documentation and price page before any decision. Data-protection, security and sector rules apply to automations that handle personal or financial data.

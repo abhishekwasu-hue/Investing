@@ -1289,6 +1289,75 @@ Write the control set for your business, with evidence for each control, and red
 :::
 
 
+# Appendix: Visual Guides
+
+Original diagrams for this edition. They show process logic only and contain no data.
+
+![The month-end close](diagrams/eb006-month-end-close.svg)
+
+![Three-way match before payment](diagrams/eb006-three-way-match.svg)
+
+![Document capture routine](diagrams/eb006-capture-routine.svg)
+
+
+# Appendix A: Practical Tutorial
+
+**Tool:** Google Sheets (IF and COUNTIF verified on Google's function list)
+
+**Functions and settings used:** `IF`, `COUNTIF`
+
+**1. Business objective.** Reconcile a statement to the ledger and flag any difference.
+
+**2. Required tools.** Google Sheets (IF and COUNTIF verified on Google's function list), and the worksheet in the package (worksheets folder).
+
+**3. Input preparation.** Use synthetic values first. Keep real personal or confidential data out of any tool until its data settings are checked.
+
+**4. Step-by-step instructions.**
+1. Enter the bank closing balance, deposits in transit and outstanding payments.
+2. Adjusted bank balance: `=B2+B3-B4`.
+3. Difference: `=B5-B6` (ledger in B6).
+4. Flag: `=IF(B7=0,"Reconciled","Explain differences")`.
+5. Investigate any difference before closing the period.
+
+**5. Copy-ready prompt.** Not applicable beyond the steps above unless the chapter prompts are used. Chapter prompts in this book are untested in this environment.
+
+**6. Actual tested output.** Not run in this environment. Test on your own synthetic data and record the result.
+
+**7. Output verification.** Recalculate at least one value by hand and compare it with the tool's result.
+
+**8. Common errors.** Ranges that do not cover new rows; blank cells treated as zero; formulas copied with relative references that shift.
+
+**9. Business implementation guidance.** Keep one master copy of the worksheet. Lock the formulas. Review the settings and results on a fixed schedule.
+
+**10. Expected limitations.** Function support and settings change; check the vendor's current documentation on the day you use them.
+
+
+# Appendix B: Case Studies (Hypothetical)
+
+All case studies are hypothetical. Names, businesses and figures are invented to illustrate the method and do not describe real results.
+
+## B1. A small café closes its month in three days
+
+**Original problem and existing process.** A hypothetical café reconciled each bank account in the first two days and cleared its unknown category weekly. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** Close took three days instead of nine in the owner's log over four months.
+
+**Risks and limitations.** Tax questions still went to the accountant; the close does not replace advice.
+
+**Human verification.** A named person checks each output against its source before use.
+
+## B2. A landscaping business queries each supplier mismatch
+
+**Original problem and existing process.** A hypothetical business matched invoices to orders and queried every mismatch before payment. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** Duplicate payments were stopped at the match step in the owner's record.
+
+**Risks and limitations.** A supplier who does not respond stops the match; a query log is needed.
+
+**Human verification.** A named person checks each output against its source before use.
+
+
+
 # References
 
 Accessed 28 November 2026. This book contains no market statistics and no tax, legal or accounting-standard citations. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Tax rules, invoicing rules, record-keeping periods and reporting obligations differ by jurisdiction; obtain them from a qualified professional or the official tax authority for your country before acting on them.

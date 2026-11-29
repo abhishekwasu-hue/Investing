@@ -128,11 +128,14 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 def assemble():
     parts = [front_md()] + [enrich(int(re.search(r"ch(\d\d)-", c).group(1)), Path(c).read_text()) for c in chapter_files()]
+    for ap in sorted(glob.glob(str(MS / "ap-*.md"))):
+        parts.append(Path(ap).read_text())
     parts.append((MS / "references-glossary.md").read_text())
     body = "\n\n".join(parts)
-    (TMP / "combined.md").write_text(body)
-    shutil.copy(THEME, TMP / "theme.css")
     rel = re.sub(r"\((?:/[^)\s]*/)?diagrams/([^)\s]+\.svg)\)", lambda m: "(diagrams/" + m.group(1) + ")", body)
+    absolute = re.sub(r"\(diagrams/([^)\s]+\.svg)\)", lambda m: "(" + str((DIAG / m.group(1)).resolve()) + ")", rel)
+    (TMP / "combined.md").write_text(absolute)
+    shutil.copy(THEME, TMP / "theme.css")
     out("md").write_text(rel)
     return TMP / "combined.md"
 
@@ -206,6 +209,7 @@ def package():
     with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
         for f in files: zf.write(f, arcname=f.name)
         for f in sorted(DIAG.glob("*.svg")): zf.write(f, arcname=f"diagrams/{f.name}")
+        for f in sorted((BOOK / "templates").glob("*.xlsx")): zf.write(f, arcname=f"worksheets/{f.name}")
     lines = [f"{hashlib.sha256(f.read_bytes()).hexdigest()}  {f.name}" for f in sorted(OUT.iterdir()) if f.is_file() and f.name != "RELEASE_MANIFEST.sha256"]
     (OUT / "RELEASE_MANIFEST.sha256").write_text("\n".join(lines) + "\n")
 

@@ -1243,6 +1243,75 @@ Write the register entry for one synthetic automation, including its tests and s
 :::
 
 
+# Appendix: Visual Guides
+
+Original diagrams for this edition. They show process logic only and contain no data.
+
+![Replenishment logic](/home/user/Investing/digital-product-factory/ebooks/EB007/v2/diagrams/eb007-replenishment.svg)
+
+![Purchase order approval gates](/home/user/Investing/digital-product-factory/ebooks/EB007/v2/diagrams/eb007-approval-gates.svg)
+
+![One stock source, many channels](/home/user/Investing/digital-product-factory/ebooks/EB007/v2/diagrams/eb007-omnichannel.svg)
+
+
+# Appendix A: Practical Tutorial
+
+**Tool:** Google Sheets (AVERAGE and IF verified; ROUNDUP not verified on Google's page in this edition)
+
+**Functions and settings used:** `AVERAGE`, `IF`; `ROUNDUP` to check
+
+**1. Business objective.** Calculate a four-week average, a reorder point and whether to order.
+
+**2. Required tools.** Google Sheets (AVERAGE and IF verified; ROUNDUP not verified on Google's page in this edition), and the worksheet in the package (worksheets folder).
+
+**3. Input preparation.** Use synthetic values first. Keep real personal or confidential data out of any tool until its data settings are checked.
+
+**4. Step-by-step instructions.**
+1. Enter the last eight weeks of sales for one item in B2:I2.
+2. Four-week average: `=AVERAGE(F2:I2)`.
+3. Reorder point: lead time (weeks) times the average, plus safety stock.
+4. Order flag: `=IF(onhand+onorder<=reorder_point,"ORDER","OK")`.
+5. Confirm rounding of the order quantity on Google's own function page before relying on it.
+
+**5. Copy-ready prompt.** Not applicable beyond the steps above unless the chapter prompts are used. Chapter prompts in this book are untested in this environment.
+
+**6. Actual tested output.** Not run in this environment. Test on your own synthetic data and record the result.
+
+**7. Output verification.** Recalculate at least one value by hand and compare it with the tool's result.
+
+**8. Common errors.** Ranges that do not cover new rows; blank cells treated as zero; formulas copied with relative references that shift.
+
+**9. Business implementation guidance.** Keep one master copy of the worksheet. Lock the formulas. Review the settings and results on a fixed schedule.
+
+**10. Expected limitations.** Function support and settings change; check the vendor's current documentation on the day you use them.
+
+
+# Appendix B: Case Studies (Hypothetical)
+
+All case studies are hypothetical. Names, businesses and figures are invented to illustrate the method and do not describe real results.
+
+## B1. A homeware shop sets reorder points
+
+**Original problem and existing process.** A hypothetical homeware shop used the replenishment method for its top ten items, excluding promotion weeks. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** Stock-outs for the ten items fell in the shop's own count over two months.
+
+**Risks and limitations.** Lead times must be documented; a supplier delay breaks the calculation.
+
+**Human verification.** A named person checks each output against its source before use.
+
+## B2. A shop uses one stock source for two channels
+
+**Original problem and existing process.** A hypothetical shop recorded every sale in one sheet and set a buffer for its online channel. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** Oversell incidents fell from several a month to none in its record for two months.
+
+**Risks and limitations.** The buffer lowers sellable stock; the shop reviewed it monthly.
+
+**Human verification.** A named person checks each output against its source before use.
+
+
+
 # References
 
 Accessed 28 November 2026. This book contains no market statistics. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Pricing, product-safety, labelling, consumer-protection, marketing-consent and data-protection rules differ by country and platform. Check them for your market before automating any price or customer communication.

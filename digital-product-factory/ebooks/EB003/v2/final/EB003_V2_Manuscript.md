@@ -2869,6 +2869,74 @@ Write a one-page decision memo using three synthetic facts, each with a source, 
 :::
 
 
+# Appendix: Visual Guides
+
+Original diagrams for this edition. They show process logic only and contain no data.
+
+![How to run any workflow in this book](diagrams/eb003-run-a-workflow.svg)
+
+![The human check](diagrams/eb003-human-check.svg)
+
+![The workflow card](diagrams/eb003-workflow-card.svg)
+
+
+# Appendix A: Practical Tutorial
+
+**Tool:** ChatGPT (data setting verified on OpenAI's Help Center)
+
+**Functions and settings used:** Not applicable (chat assistant)
+
+**1. Business objective.** Draft an admin reply from a supplied policy paragraph, with the data setting checked first.
+
+**2. Required tools.** ChatGPT (data setting verified on OpenAI's Help Center), and the worksheet in the package (worksheets folder).
+
+**3. Input preparation.** Use synthetic values first. Keep real personal or confidential data out of any tool until its data settings are checked.
+
+**4. Step-by-step instructions.**
+1. Open Settings, then Data controls. The setting named "Improve the model for everyone" controls training use. The Help Center states that by default business workspaces are not used for training. Record the date and your plan.
+2. Use only synthetic text for the first three tests.
+3. Paste the policy paragraph and one synthetic enquiry into the prompt in workflow 2.
+4. Check each fact in the reply against the paragraph; mark any unmatched fact.
+
+**5. Copy-ready prompt.** Not applicable beyond the steps above unless the chapter prompts are used. Chapter prompts in this book are untested in this environment.
+
+**6. Actual tested output.** Not run in this environment. Test on your own synthetic data and record the result.
+
+**7. Output verification.** Recalculate at least one value by hand and compare it with the tool's result.
+
+**8. Common errors.** Ranges that do not cover new rows; blank cells treated as zero; formulas copied with relative references that shift.
+
+**9. Business implementation guidance.** Keep one master copy of the worksheet. Lock the formulas. Review the settings and results on a fixed schedule.
+
+**10. Expected limitations.** Function support and settings change; check the vendor's current documentation on the day you use them.
+
+
+# Appendix B: Case Studies (Hypothetical)
+
+All case studies are hypothetical. Names, businesses and figures are invented to illustrate the method and do not describe real results.
+
+## B1. A clinic reuses one reply workflow across three desks
+
+**Original problem and existing process.** A hypothetical clinic used the admin reply workflow with the policy paragraph for each desk. Each desk recorded the time and the number of replies corrected. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** Replies corrected per week fell in the owner's own log; the policy paragraph was reviewed monthly.
+
+**Risks and limitations.** Policy changes must reach the paragraph before the workflow is used again.
+
+**Human verification.** A named person checks each output against its source before use.
+
+## B2. A logistics office runs the three-way match on supplier invoices
+
+**Original problem and existing process.** A hypothetical office matched purchase orders, confirmations and invoices for ten suppliers. Differences were queried before payment. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** Payments with an unresolved difference fell to zero in the office record for one quarter.
+
+**Risks and limitations.** The match depends on confirmations being recorded; missing ones stop the process.
+
+**Human verification.** A named person checks each output against its source before use.
+
+
+
 # References
 
 Accessed 28 November 2026. This book contains no market statistics. Prices of competing books are in research/COMPETITOR_SCAN.md as search-snippet observations only. Tool features mentioned in workflows are generic; check the vendor's current documentation before relying on a feature.

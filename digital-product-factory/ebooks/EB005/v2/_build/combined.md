@@ -1279,6 +1279,74 @@ Write a 60-day plan for your sales or service process with an exit check for eac
 :::
 
 
+# Appendix: Visual Guides
+
+Original diagrams for this edition. They show process logic only and contain no data.
+
+![From enquiry to close](/home/user/Investing/digital-product-factory/ebooks/EB005/v2/diagrams/eb005-enquiry-to-close.svg)
+
+![Customer service: three lanes](/home/user/Investing/digital-product-factory/ebooks/EB005/v2/diagrams/eb005-service-lanes.svg)
+
+![The handoff note](/home/user/Investing/digital-product-factory/ebooks/EB005/v2/diagrams/eb005-handoff.svg)
+
+
+# Appendix A: Practical Tutorial
+
+**Tool:** Google Sheets (MEDIAN appears on Google's function list sidebar)
+
+**Functions and settings used:** `MEDIAN`, `COUNTIF`
+
+**1. Business objective.** Calculate the median time to answer and the share of cases within standard.
+
+**2. Required tools.** Google Sheets (MEDIAN appears on Google's function list sidebar), and the worksheet in the package (worksheets folder).
+
+**3. Input preparation.** Use synthetic values first. Keep real personal or confidential data out of any tool until its data settings are checked.
+
+**4. Step-by-step instructions.**
+1. Enter hours to answer in column D from row 2.
+2. In a summary cell type `=MEDIAN(D2:D9)`.
+3. Use `=COUNTIF(F2:F9,"YES")/COUNTA(F2:F9)` for the share within standard (COUNTIF syntax verified; check COUNTA in the function list before use).
+4. Report the median, not the average, for response times.
+
+**5. Copy-ready prompt.** Not applicable beyond the steps above unless the chapter prompts are used. Chapter prompts in this book are untested in this environment.
+
+**6. Actual tested output.** Not run in this environment. Test on your own synthetic data and record the result.
+
+**7. Output verification.** Recalculate at least one value by hand and compare it with the tool's result.
+
+**8. Common errors.** Ranges that do not cover new rows; blank cells treated as zero; formulas copied with relative references that shift.
+
+**9. Business implementation guidance.** Keep one master copy of the worksheet. Lock the formulas. Review the settings and results on a fixed schedule.
+
+**10. Expected limitations.** Function support and settings change; check the vendor's current documentation on the day you use them.
+
+
+# Appendix B: Case Studies (Hypothetical)
+
+All case studies are hypothetical. Names, businesses and figures are invented to illustrate the method and do not describe real results.
+
+## B1. A two-person firm sets a response standard
+
+**Original problem and existing process.** A hypothetical firm measured response times for two weeks, then set a standard it met 80% of the time. The median was tracked weekly. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** Median time to answer fell in the firm's own record; the standard was not changed.
+
+**Risks and limitations.** Median and average can differ widely; the firm reports the median.
+
+**Human verification.** A named person checks each output against its source before use.
+
+## B2. A clinic routes enquiries through three lanes
+
+**Original problem and existing process.** A hypothetical clinic wrote three lanes for enquiries. Routine replies drafted from approved answers; decisions and escalations handled by staff. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** Escalations were recorded with reasons; staff decided all refund questions.
+
+**Risks and limitations.** Approved answers must be kept current or the routine lane gives out-of-date answers.
+
+**Human verification.** A named person checks each output against its source before use.
+
+
+
 # References
 
 Accessed 28 November 2026. This book contains no market statistics. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Automated-contact, data-protection and consumer-protection rules differ by country; check them for your market before deploying any assistant.

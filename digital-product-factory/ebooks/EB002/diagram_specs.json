@@ -1,0 +1,84 @@
+[
+ {
+  "id": "eb002-capacity-check",
+  "title": "Capacity check before any plan",
+  "subtitle": "Four numbers decide the model (Chapter 2)",
+  "steps": [
+   {
+    "title": "Working weeks",
+    "text": "Weeks you can really work, after holidays and illness allowance.",
+    "color": "royal"
+   },
+   {
+    "title": "Sellable hours",
+    "text": "Working hours left after admin and planning.",
+    "color": "royal"
+   },
+   {
+    "title": "Billable capacity",
+    "text": "Working weeks multiplied by sellable hours.",
+    "color": "emerald"
+   },
+   {
+    "title": "Required rate",
+    "text": "Target revenue divided by billable capacity.",
+    "color": "orange"
+   }
+  ],
+  "note": "Conceptual diagram. Use your own numbers."
+ },
+ {
+  "id": "eb002-weekly-routine",
+  "title": "The weekly operating routine",
+  "subtitle": "Four blocks; reserve kept unplanned (Chapter 4)",
+  "steps": [
+   {
+    "title": "Plan",
+    "text": "30–45 minutes at the start of the week. Set three priorities.",
+    "color": "navy"
+   },
+   {
+    "title": "Deliver",
+    "text": "Protected blocks for client or product work. No admin inside them.",
+    "color": "emerald"
+   },
+   {
+    "title": "Administer",
+    "text": "Two or three fixed admin sessions a week.",
+    "color": "royal"
+   },
+   {
+    "title": "Review",
+    "text": "30 minutes at week end. Compare plan with actual hours.",
+    "color": "purple"
+   }
+  ]
+ },
+ {
+  "id": "eb002-quality-gate",
+  "title": "Quality gate for solo work",
+  "subtitle": "Nothing reaches a client without a recorded check (Chapter 6)",
+  "steps": [
+   {
+    "title": "Draft",
+    "text": "A tool or you writes the first version from a template.",
+    "color": "royal"
+   },
+   {
+    "title": "Check",
+    "text": "Compare against the written checklist and the sources.",
+    "color": "orange"
+   },
+   {
+    "title": "Approve",
+    "text": "The owner signs off and records the approval.",
+    "color": "emerald"
+   },
+   {
+    "title": "Log",
+    "text": "Record errors with root cause. Stop a process after repeats.",
+    "color": "purple"
+   }
+  ]
+ }
+]

@@ -1,0 +1,88 @@
+[
+ {
+  "id": "eb009-automation-anatomy",
+  "title": "Anatomy of an automation",
+  "subtitle": "Four parts, with approval where money or customers are involved (Chapter 1)",
+  "steps": [
+   {
+    "title": "Trigger",
+    "text": "The event that starts the flow.",
+    "color": "royal"
+   },
+   {
+    "title": "Check",
+    "text": "Required fields and allowed values.",
+    "color": "orange"
+   },
+   {
+    "title": "Action",
+    "text": "What happens next; AI steps validated.",
+    "color": "purple"
+   },
+   {
+    "title": "Log",
+    "text": "Every run recorded with an identifier.",
+    "color": "emerald"
+   }
+  ]
+ },
+ {
+  "id": "eb009-test-matrix",
+  "title": "The standard test cases",
+  "subtitle": "Run before any live switch-on (Chapter 6)",
+  "steps": [
+   {
+    "title": "Normal",
+    "text": "A complete, valid record.",
+    "color": "emerald"
+   },
+   {
+    "title": "Missing field",
+    "text": "Goes to the exception route.",
+    "color": "orange"
+   },
+   {
+    "title": "Duplicate",
+    "text": "Only one output; duplicate logged.",
+    "color": "purple"
+   },
+   {
+    "title": "Human route",
+    "text": "Approval requested; nothing sent.",
+    "color": "royal"
+   },
+   {
+    "title": "Forced failure",
+    "text": "Failure logged; alert sent.",
+    "color": "red"
+   }
+  ]
+ },
+ {
+  "id": "eb009-change-control",
+  "title": "Change control",
+  "subtitle": "The live version is never edited directly (Chapter 9)",
+  "steps": [
+   {
+    "title": "Request",
+    "text": "Written change with reason and owner.",
+    "color": "royal"
+   },
+   {
+    "title": "Copy",
+    "text": "Change made on a copy.",
+    "color": "purple"
+   },
+   {
+    "title": "Test",
+    "text": "Full matrix re-run.",
+    "color": "orange"
+   },
+   {
+    "title": "Approve and deploy",
+    "text": "Written approval; old version kept.",
+    "color": "emerald"
+   }
+  ]
+ }
+]

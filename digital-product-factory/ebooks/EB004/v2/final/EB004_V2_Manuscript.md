@@ -1313,6 +1313,74 @@ Complete the 90-day summary sheet for your business, including the exit check an
 :::
 
 
+# Appendix: Visual Guides
+
+Original diagrams for this edition. They show process logic only and contain no data.
+
+![The marketing system](diagrams/eb004-marketing-system.svg)
+
+![Claims check before publication](diagrams/eb004-claims-check.svg)
+
+![The 90-day marketing cycle](diagrams/eb004-90-day-cycle.svg)
+
+
+# Appendix A: Practical Tutorial
+
+**Tool:** Google Sheets (AVERAGE and MAX appear on Google's function list)
+
+**Functions and settings used:** `AVERAGE`, `MAX`
+
+**1. Business objective.** Compute weekly averages and compare the first four weeks with the last four.
+
+**2. Required tools.** Google Sheets (AVERAGE and MAX appear on Google's function list), and the worksheet in the package (worksheets folder).
+
+**3. Input preparation.** Use synthetic values first. Keep real personal or confidential data out of any tool until its data settings are checked.
+
+**4. Step-by-step instructions.**
+1. Put weeks 1–8 of visits in B2:B9.
+2. In B11 type `=AVERAGE(B2:B5)` for weeks 1–4 and in B12 `=AVERAGE(B6:B9)` for weeks 5–8.
+3. In B13 type `=B12-B11` for the change.
+4. Recalculate one average by hand before you report it.
+
+**5. Copy-ready prompt.** Not applicable beyond the steps above unless the chapter prompts are used. Chapter prompts in this book are untested in this environment.
+
+**6. Actual tested output.** Not run in this environment. Test on your own synthetic data and record the result.
+
+**7. Output verification.** Recalculate at least one value by hand and compare it with the tool's result.
+
+**8. Common errors.** Ranges that do not cover new rows; blank cells treated as zero; formulas copied with relative references that shift.
+
+**9. Business implementation guidance.** Keep one master copy of the worksheet. Lock the formulas. Review the settings and results on a fixed schedule.
+
+**10. Expected limitations.** Function support and settings change; check the vendor's current documentation on the day you use them.
+
+
+# Appendix B: Case Studies (Hypothetical)
+
+All case studies are hypothetical. Names, businesses and figures are invented to illustrate the method and do not describe real results.
+
+## B1. A tutor chooses one channel and one measure
+
+**Original problem and existing process.** A hypothetical tutoring business chose its email list as the primary channel and measured enquiries per week. A test changed only the enquiry reply. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** The owner kept the channel and recorded the test as unclear at its volume.
+
+**Risks and limitations.** Small volumes cannot show small differences; the test card had a minimum volume.
+
+**Human verification.** A named person checks each output against its source before use.
+
+## B2. A shop applies the claims register to a launch post
+
+**Original problem and existing process.** A hypothetical garden shop found that a launch post contained a delivery claim without a source. The claim was removed and the register updated. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** No unregistered claims in the next four posts in the owner's review.
+
+**Risks and limitations.** Review by one person is a limit; a second reader is recommended for regulated claims.
+
+**Human verification.** A named person checks each output against its source before use.
+
+
+
 # References
 
 Accessed 28 November 2026. This playbook contains no market statistics. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Platform rules and search-engine guidance change; check the current official documentation before relying on any specific requirement.

@@ -1164,6 +1164,74 @@ Write the 90-day plan for your pilot with an exit check for each phase, and the 
 :::
 
 
+# Appendix: Visual Guides
+
+Original diagrams for this edition. They show process logic only and contain no data.
+
+![Readiness path for an MSME](/home/user/Investing/digital-product-factory/ebooks/EB010/v2/diagrams/eb010-readiness-path.svg)
+
+![Payment matching and reconciliation](/home/user/Investing/digital-product-factory/ebooks/EB010/v2/diagrams/eb010-payment-reconciliation.svg)
+
+![Four-phase rollout](/home/user/Investing/digital-product-factory/ebooks/EB010/v2/diagrams/eb010-rollout.svg)
+
+
+# Appendix A: Practical Tutorial
+
+**Tool:** Claude (Model Improvement setting verified on Anthropic's privacy page); Google Sheets for the rate card
+
+**Functions and settings used:** `IF` (Google Sheets, verified)
+
+**1. Business objective.** Draft a WhatsApp quote reply from a rate card, with the training setting checked first.
+
+**2. Required tools.** Claude (Model Improvement setting verified on Anthropic's privacy page); Google Sheets for the rate card, and the worksheet in the package (worksheets folder).
+
+**3. Input preparation.** Use synthetic values first. Keep real personal or confidential data out of any tool until its data settings are checked.
+
+**4. Step-by-step instructions.**
+1. In Claude's privacy settings, locate "Model Improvement" (consumer accounts) and record the setting you chose and the date. The Team and Enterprise terms were not covered in the page read: check them before any business use.
+2. Keep the rate card in a sheet. Use `=IF(quantity>=minimum,"Eligible","Below minimum")` to check eligibility.
+3. Paste only the rate card and a synthetic enquiry into the prompt.
+4. Check every price in the reply against the card.
+
+**5. Copy-ready prompt.** Not applicable beyond the steps above unless the chapter prompts are used. Chapter prompts in this book are untested in this environment.
+
+**6. Actual tested output.** Not run in this environment. Test on your own synthetic data and record the result.
+
+**7. Output verification.** Recalculate at least one value by hand and compare it with the tool's result.
+
+**8. Common errors.** Ranges that do not cover new rows; blank cells treated as zero; formulas copied with relative references that shift.
+
+**9. Business implementation guidance.** Keep one master copy of the worksheet. Lock the formulas. Review the settings and results on a fixed schedule.
+
+**10. Expected limitations.** Function support and settings change; check the vendor's current documentation on the day you use them.
+
+
+# Appendix B: Case Studies (Hypothetical)
+
+All case studies are hypothetical. Names, businesses and figures are invented to illustrate the method and do not describe real results.
+
+## B1. A garment unit records orders before buying software
+
+**Original problem and existing process.** A hypothetical garment unit used a written rate card and order sheet for three months before choosing any tool. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** Price disputes fell in the unit's own record; the tool decision was made on a trial.
+
+**Risks and limitations.** The unit's staff needed training in two languages.
+
+**Human verification.** A named person checks each output against its source before use.
+
+## B2. A shop reconciles UPI and cash receipts
+
+**Original problem and existing process.** A hypothetical sweet shop matched UPI payments to invoices and banked cash daily. Name mismatches were queried. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** The monthly difference was explained to the rupee in the shop's own records.
+
+**Risks and limitations.** Cash banked late created a timing difference; the bank deposit slip resolved it.
+
+**Human verification.** A named person checks each output against its source before use.
+
+
+
 # References
 
 Accessed 28 November 2026 unless stated. Statistics on Indian MSME AI adoption from the CII–ISB study and the OECD were NOT used: the primary pages could not be read in this production run (HTTP 403). Dates of DPDP Rules commencement were NOT verified at primary level and are not stated in this book. Check the official Gazette, the GST portal and the relevant ministry or public-sector bank pages on the day you act.

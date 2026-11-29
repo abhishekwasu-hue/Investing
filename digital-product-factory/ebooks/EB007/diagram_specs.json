@@ -1,0 +1,83 @@
+[
+ {
+  "id": "eb007-replenishment",
+  "title": "Replenishment logic",
+  "subtitle": "From sales history to an order decision (Chapter 3)",
+  "steps": [
+   {
+    "title": "Sales history",
+    "text": "Last eight weeks per item; flag promotion weeks.",
+    "color": "royal"
+   },
+   {
+    "title": "Four-week average",
+    "text": "Average of the last four weeks.",
+    "color": "purple"
+   },
+   {
+    "title": "Reorder point",
+    "text": "Lead-time demand plus safety stock (owner's choice).",
+    "color": "orange"
+   },
+   {
+    "title": "Position check",
+    "text": "On hand plus on order at or below the point: order.",
+    "color": "emerald"
+   }
+  ]
+ },
+ {
+  "id": "eb007-approval-gates",
+  "title": "Purchase order approval gates",
+  "subtitle": "Drafts never send without approval (Chapter 4)",
+  "steps": [
+   {
+    "title": "Draft order",
+    "text": "Grouped by supplier, with cost dates.",
+    "color": "royal"
+   },
+   {
+    "title": "Check",
+    "text": "Minimum order, pack size, totals recalculated.",
+    "color": "orange"
+   },
+   {
+    "title": "Approve",
+    "text": "Stock lead up to the threshold; owner above it.",
+    "color": "purple"
+   },
+   {
+    "title": "Send and log",
+    "text": "Only with an approval record.",
+    "color": "emerald"
+   }
+  ]
+ },
+ {
+  "id": "eb007-omnichannel",
+  "title": "One stock source, many channels",
+  "subtitle": "Channels never hold their own count (Chapter 7)",
+  "steps": [
+   {
+    "title": "Single source",
+    "text": "Every sale, return and receipt recorded first.",
+    "color": "navy"
+   },
+   {
+    "title": "Channel buffers",
+    "text": "Written rules per channel and product type.",
+    "color": "orange"
+   },
+   {
+    "title": "Mismatch check",
+    "text": "Weekly comparison with recorded causes.",
+    "color": "purple"
+   },
+   {
+    "title": "Oversell decision",
+    "text": "Owner decides; orders are not cancelled automatically.",
+    "color": "red"
+   }
+  ]
+ }
+]

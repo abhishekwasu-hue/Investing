@@ -1,0 +1,89 @@
+[
+ {
+  "id": "eb004-marketing-system",
+  "title": "The marketing system",
+  "subtitle": "Five parts with one governing rule (Chapter 1)",
+  "steps": [
+   {
+    "title": "Audience",
+    "text": "Who you reach, what they want, where they look.",
+    "color": "royal"
+   },
+   {
+    "title": "Offer",
+    "text": "What you sell, the outcome, the price basis, the next step.",
+    "color": "emerald"
+   },
+   {
+    "title": "Content",
+    "text": "Recurring formats that answer audience questions.",
+    "color": "purple"
+   },
+   {
+    "title": "Distribution",
+    "text": "Chosen channels with a fixed cadence.",
+    "color": "orange"
+   },
+   {
+    "title": "Measurement",
+    "text": "A few measures agreed before the cycle starts.",
+    "color": "navy"
+   }
+  ],
+  "note": "Governing rule: no claim without a source."
+ },
+ {
+  "id": "eb004-claims-check",
+  "title": "Claims check before publication",
+  "subtitle": "Every factual sentence is traced (Chapter 6)",
+  "steps": [
+   {
+    "title": "Draft",
+    "text": "A tool or you writes the post or email.",
+    "color": "royal"
+   },
+   {
+    "title": "List claims",
+    "text": "Mark every factual sentence in the draft.",
+    "color": "orange"
+   },
+   {
+    "title": "Match register",
+    "text": "Each claim needs a source and a date.",
+    "color": "purple"
+   },
+   {
+    "title": "Approve or remove",
+    "text": "The named approver signs; unmatched claims go.",
+    "color": "emerald"
+   }
+  ]
+ },
+ {
+  "id": "eb004-90-day-cycle",
+  "title": "The 90-day marketing cycle",
+  "subtitle": "Each phase ends with an exit check (Chapter 10)",
+  "steps": [
+   {
+    "title": "Foundation",
+    "text": "Days 1–14: audience, offer, claims register, measures.",
+    "color": "navy"
+   },
+   {
+    "title": "Production",
+    "text": "Days 15–45: publish on cadence; log every piece.",
+    "color": "royal"
+   },
+   {
+    "title": "Test",
+    "text": "Days 46–75: one test card, one change, a minimum volume.",
+    "color": "purple"
+   },
+   {
+    "title": "Decide",
+    "text": "Days 76–90: keep, change or stop, in writing.",
+    "color": "emerald"
+   }
+  ]
+ }
+]

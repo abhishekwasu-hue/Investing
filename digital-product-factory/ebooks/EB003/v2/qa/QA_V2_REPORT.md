@@ -4,14 +4,14 @@ Status: build complete from the validated business template; NOT approved for sa
 ## Measured results
 | Check | Result |
 |---|---|
-| PDF pages | 90 |
-| Words (PDF text) | 14997 |
+| PDF pages | 96 |
+| Words (PDF text) | 15759 |
 | 'undefined' text in PDF | False |
 | Orphaned labels (rule-based, end of page) | 0 |
 | Stray ':::' artefacts in PDF text | 0 |
-| EPUBCheck 5.4.0 | 0 errors/0 warnings |
-| ZIP integrity (testzip) | OK |
-| Release manifest hashes | OK |
+| EPUBCheck 5.4.0 | 0 errors/0 warnings (fatal 0) |
+| ZIP integrity (testzip) | OK (11 entries) |
+| Release manifest hashes | OK (8 checked) |
 | Static prompt check (rule-based, NOT live model tests) | Total prompts checked (static): 100; pass (static): 100; review: 0 |
 
 ## Not done for this book

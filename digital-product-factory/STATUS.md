@@ -79,3 +79,12 @@
 - Handoff runner: revision-aware; 20 isolated tests pass (tools/handoff/test_results.md). Not tested: a real Claude Code invocation.
 - Business V2 template applied to EB002–EB010 (tools/build_business_book.py; per-book chapter_extras.json). Validation: ebooks/business_v2_validation_2026-11-29.md. Each book has a QA_V2_REPORT.md. All nine: EPUBCheck 0 errors/0 warnings; ZIP OK; manifests OK; no orphaned labels; no 'undefined' text.
 - Not done: per-book content review; page-by-page visual review at readable size for EB002–EB010; live prompt tests; EB011–EB020 manufacturing (children's gates G1–G6 unmet); prices; publication approval (pending owner). No author name or imprint printed.
+
+## 29 Nov 2026 milestone: business books with appendices rebuilt
+- Added per book: ap-00-visual-guides.md (three original diagrams), ap-A-tutorial.md (ten headings; only checked functions and settings), ap-B-case-studies.md (two cases, each labelled hypothetical).
+- Diagrams: all 27 SVGs present; EB003 workflow diagram rendered and text sits inside the boxes. Known cosmetic point: the step 3 to step 4 connector runs diagonally across the row.
+- Tooling: librsvg2-bin installed in the build environment (rsvg-convert). Without it the DOCX/EPUB build dropped SVG images with warnings; with it, zero warnings.
+- Validation (ebooks/business_v2_validation_2026-11-29.md): EPUBCheck 0 errors/0 warnings for all nine; no 'undefined' text; 0 orphaned headings; 0 stray ':::'; ZIP testzip OK; release manifest hashes match. Per-book QA_V2_REPORT.md rewritten.
+- Page counts after appendices: EB002 62, EB003 96, EB004 56, EB005 54, EB006 56, EB007 54, EB008 53, EB009 41, EB010 53.
+- Not done: subject-specialist content review; visual page review at readable size; live prompt tests (no credential, none requested); tutorials not executed in this environment; case studies are hypothetical; EB011–EB020 not started. No publication or sale. No author name or imprint.
+

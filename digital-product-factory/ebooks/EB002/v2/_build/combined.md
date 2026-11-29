@@ -1535,6 +1535,75 @@ Run the review for last year using the measures in the chapter. Write one outcom
 :::
 
 
+# Appendix: Visual Guides
+
+Original diagrams for this edition. They show process logic only and contain no data.
+
+![Capacity check before any plan](/home/user/Investing/digital-product-factory/ebooks/EB002/v2/diagrams/eb002-capacity-check.svg)
+
+![The weekly operating routine](/home/user/Investing/digital-product-factory/ebooks/EB002/v2/diagrams/eb002-weekly-routine.svg)
+
+![Quality gate for solo work](/home/user/Investing/digital-product-factory/ebooks/EB002/v2/diagrams/eb002-quality-gate.svg)
+
+
+# Appendix A: Practical Tutorial
+
+**Tool:** Google Sheets
+
+**Functions and settings used:** `IF(logical_expression, value_if_true, value_if_false)` (verified on Google's function list)
+
+**1. Business objective.** Calculate billable capacity and the required rate per hour for your own numbers.
+
+**2. Required tools.** Google Sheets, and the worksheet in the package (worksheets folder).
+
+**3. Input preparation.** Use synthetic values first. Keep real personal or confidential data out of any tool until its data settings are checked.
+
+**4. Step-by-step instructions.**
+1. Enter working weeks in B2 and sellable hours per week in B3.
+2. In B4 type `=B2*B3` (billable capacity).
+3. Enter target annual revenue in B5.
+4. In B6 type `=B5/B4` (required rate per billable hour).
+5. In B7 type `=IF(B6>C7,"Above floor","Below floor")` with your floor rate in C7.
+
+**5. Copy-ready prompt.** Not applicable beyond the steps above unless the chapter prompts are used. Chapter prompts in this book are untested in this environment.
+
+**6. Actual tested output.** Not run in this environment. Test on your own synthetic data and record the result.
+
+**7. Output verification.** Recalculate at least one value by hand and compare it with the tool's result.
+
+**8. Common errors.** Ranges that do not cover new rows; blank cells treated as zero; formulas copied with relative references that shift.
+
+**9. Business implementation guidance.** Keep one master copy of the worksheet. Lock the formulas. Review the settings and results on a fixed schedule.
+
+**10. Expected limitations.** Function support and settings change; check the vendor's current documentation on the day you use them.
+
+
+# Appendix B: Case Studies (Hypothetical)
+
+All case studies are hypothetical. Names, businesses and figures are invented to illustrate the method and do not describe real results.
+
+## B1. A consultant moves from hours to a productised package
+
+**Original problem and existing process.** A bookkeeper billed by the hour and kept 30% of time in reserve. The owner wrote a three-part package with a fixed revision count and exclusions, and checked the margin of each package against the required hourly rate. The example is hypothetical; figures are illustrative.
+
+**Result (hypothetical, in the example's own record).** Scope discipline and a rate check; the package was kept only where the margin held.
+
+**Risks and limitations.** Clients who need more revisions would be declined or repriced; a counted measure of margin per package would show whether it held.
+
+**Human verification.** A named person checks each output against its source before use.
+
+## B2. A designer uses an approval gate for every client file
+
+**Original problem and existing process.** A design studio sent drafts that had not been checked against the brief. The owner added a checklist step and a named checker, and logged every correction for two months. The example is hypothetical.
+
+**Result (hypothetical, in the example's own record).** Fewer corrections after sending; the log showed which check caught each error.
+
+**Risks and limitations.** The checker's time is a cost that must be counted against the saving.
+
+**Human verification.** A named person checks each output against its source before use.
+
+
+
 # References
 
 Accessed 28 November 2026 unless stated. This edition's statistical content has been limited to what could be read at primary level. No adoption statistics are used for solo businesses because no primary source for them could be verified in this production run.

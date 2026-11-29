@@ -11,6 +11,7 @@ Operations workflows keep physical or scheduled work moving: stock counts, order
 **Prompt (untested in this environment):**
 ```
 For each item, calculate reorder point = (average weekly use × lead time in weeks) + safety stock (given). Show arithmetic. Flag items where on-hand is at or below the reorder point. Items: [paste]. Mark missing values as MISSING.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 52. Supplier comparison table
@@ -22,6 +23,7 @@ For each item, calculate reorder point = (average weekly use × lead time in wee
 **Prompt (untested in this environment):**
 ```
 Compare these supplier quotes for an order of [quantity] units. For each: unit price, order total (unit price × quantity), delivery days, minimum order met (yes/no). Show arithmetic. Do not rank on quality. Quotes: [paste]
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 53. Stocktake discrepancy report
@@ -33,6 +35,7 @@ Compare these supplier quotes for an order of [quantity] units. For each: unit p
 **Prompt (untested in this environment):**
 ```
 For each item: system quantity, counted quantity, difference (counted minus system), unit cost, value of difference (difference × unit cost). Show arithmetic and total. Flag differences above [threshold]. Data: [paste]
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 54. Production schedule from orders
@@ -55,6 +58,7 @@ Schedule these orders on a line with capacity [units per day]. Keep each day wit
 **Prompt (untested in this environment):**
 ```
 Convert these delivery exception notes into a log with columns: Date, Order, Exception type (damaged, missing, late, wrong item, other), Action taken, Open or closed. Do not infer causes. Notes: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 56. Work instruction with photo list
@@ -66,6 +70,7 @@ Convert these delivery exception notes into a log with columns: Date, Order, Exc
 **Prompt (untested in this environment):**
 ```
 Turn these observed steps into a numbered work instruction. After each step, add "PHOTO: [what the photo should show]". Do not add steps. Observed steps: [paste]
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 57. Quality check sheet
@@ -88,6 +93,7 @@ Create a quality check sheet from these inspection points: [paste]. Columns: Poi
 **Prompt (untested in this environment):**
 ```
 Check these shipping addresses for missing fields (street, city, postal code, country) and format issues. List each problem by row number. Do not correct or complete any address. Addresses: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## 59. Returned items routing
@@ -99,6 +105,7 @@ Check these shipping addresses for missing fields (street, city, postal code, co
 **Prompt (untested in this environment):**
 ```
 Route each returned item to RESALE, REPAIR or DISPOSE using only the condition note. Give the reason in under 12 words. If the note is unclear, write UNCLEAR. Notes: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 60. Supplier scorecard
@@ -110,4 +117,5 @@ Route each returned item to RESALE, REPAIR or DISPOSE using only the condition n
 **Prompt (untested in this environment):**
 ```
 For each supplier: on-time rate (on-time deliveries divided by total deliveries) and defect rate (defective units divided by total units), with arithmetic. Mark "small sample" when total deliveries are under 10. Data: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

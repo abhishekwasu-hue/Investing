@@ -28,6 +28,7 @@ Writing is thinking made visible. Many entrepreneurs use AI tools to write faste
 
 ```
 Here is my draft (below). Do not rewrite it. List up to ten sentences that are unclear, with the sentence number and a one-line reason for each. Separately, list every factual claim, numbered, with a note if it has no source in the text. Draft: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## Keeping your voice

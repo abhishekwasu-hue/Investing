@@ -25,6 +25,9 @@ A moving average reacts slowly to change and cannot see promotions, weather, sea
 
 ```
 For item [name], here are the last eight weeks of sales (listed): [paste]. Lead time (weeks): [number]. Safety stock (units): [number]. Stock on hand: [number]. On order: [number]. Calculate the four-week moving average, lead time demand, reorder point and the position against it. Show each step's arithmetic. Do not change the safety stock. Flag any week marked as a promotion: [paste notes].
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```
 
 Check the arithmetic yourself, using the worksheet.

@@ -33,6 +33,7 @@ From these notes, build a SWOT. Each point must include the line number of the n
 **Prompt (untested in this environment):**
 ```
 Design a pricing test: current price [amount], test price [amount], sample rule [describe]. Output: hypothesis, measures, duration, stop rule written before start, and what is not measured. Do not predict the result.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 94. Quarterly objectives draft
@@ -44,6 +45,7 @@ Design a pricing test: current price [amount], test price [amount], sample rule 
 **Prompt (untested in this environment):**
 ```
 Draft three objectives from these priorities: [paste]. For each, two key results with a number, a unit and a due date. Use last quarter's results only as given: [paste]. Do not invent targets; mark any target not supported as TO CONFIRM.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 95. Risk register
@@ -55,6 +57,7 @@ Draft three objectives from these priorities: [paste]. For each, two key results
 **Prompt (untested in this environment):**
 ```
 From these risks, create a register: risk, cause (from the description), likelihood, impact, owner (TO CONFIRM), mitigation (TO CONFIRM). Mark any rating you suggest as SUGGESTED. Risks: [paste]
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 96. Customer interview guide
@@ -66,6 +69,8 @@ From these risks, create a register: risk, cause (from the description), likelih
 **Prompt (untested in this environment):**
 ```
 Write an interview guide of eight open questions to inform this decision: [describe]. Avoid leading questions. Do not ask for personal, health or financial data. Add a note on what each question tests.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 97. Decision memo
@@ -77,6 +82,7 @@ Write an interview guide of eight open questions to inform this decision: [descr
 **Prompt (untested in this environment):**
 ```
 Write a decision memo with headings: Decision needed, Options, Facts (each with its source), Risks, Recommendation (marked OWNER TO DECIDE), Date. Use only these facts: [paste].
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 98. Roadmap from a backlog
@@ -88,6 +94,7 @@ Write a decision memo with headings: Decision needed, Options, Facts (each with 
 **Prompt (untested in this environment):**
 ```
 Order this backlog into quarters with an effort limit of [number] per quarter. Show the effort total per quarter. Do not schedule items without an estimate; list them as NO ESTIMATE. Backlog: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 99. Market-entry checklist
@@ -99,6 +106,7 @@ Order this backlog into quarters with an effort limit of [number] per quarter. S
 **Prompt (untested in this environment):**
 ```
 Create a market-entry checklist for a small business selling to [market]. List the questions to answer in these areas: legal, tax, payments, language, delivery, support. Give answers only as TO RESEARCH. Do not state any legal or tax position.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 100. Annual review questions
@@ -110,4 +118,7 @@ Create a market-entry checklist for a small business selling to [market]. List t
 **Prompt (untested in this environment):**
 ```
 From these key measures and decisions for the year, write twelve review questions. Each question must refer to one input item by name. Do not write answers. Inputs: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```

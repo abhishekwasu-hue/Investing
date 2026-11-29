@@ -23,6 +23,7 @@ The monthly cost of a tool is the subscription plus all usage charges, plus the 
 
 ```
 Here are the vendor's plan details I have read on [date]: plan price in rupees, tax shown (yes/no) and rate, included usage, charge per extra unit. My expected monthly usage: [number of units]. Calculate the monthly cost before and after tax, and the cost with extra units. Show arithmetic. Do not assume any figure I have not entered.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## Trial

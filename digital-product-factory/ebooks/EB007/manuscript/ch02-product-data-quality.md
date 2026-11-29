@@ -33,6 +33,7 @@ AI can help find these by comparing rows against the rules. The output is a list
 
 ```
 Here are product records (CSV below) and the product data standard. For each record, list each breach of the standard by row number and field, with the rule breached. Do not correct any value. List possible duplicates as pairs of row numbers with the reason. Standard: [paste]. Records: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## Changing data safely

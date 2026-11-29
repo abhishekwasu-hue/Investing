@@ -22,6 +22,7 @@ Create an article outline using these keywords and key points only: Keywords: [p
 **Prompt (untested in this environment):**
 ```
 Write a product description of 60–90 words from this specification sheet only. Use plain language. Every number must appear exactly as in the sheet. No superlatives. Sheet: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 23. Social posts from one update
@@ -33,6 +34,8 @@ Write a product description of 60–90 words from this specification sheet only.
 **Prompt (untested in this environment):**
 ```
 From this update, write three posts: a 280-character post, a 120-word post, and a single-sentence caption. Use only facts in the update. Update: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 24. Newsletter draft from an update list
@@ -44,6 +47,7 @@ From this update, write three posts: a 280-character post, a 120-word post, and 
 **Prompt (untested in this environment):**
 ```
 Draft a newsletter with these sections in order: Opening (2 sentences), Updates (one paragraph per item), Next date. Use only the items below with their dates. Items: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 25. Ad copy variants within limits
@@ -55,6 +59,7 @@ Draft a newsletter with these sections in order: Opening (2 sentences), Updates 
 **Prompt (untested in this environment):**
 ```
 Write 5 headlines (max 30 characters each) and 5 descriptions (max 90 characters each) for this offer. Use only these facts: [paste]. Count the characters for each line and show the count.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 26. Keyword relevance check
@@ -77,6 +82,7 @@ I sell: [one-sentence description]. For each keyword below, mark RELEVANT, UNCLE
 **Prompt (untested in this environment):**
 ```
 Write alt text of up to 125 characters for each image description below. Describe only what the description states. Do not add interpretation. Descriptions: [paste]
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 28. Landing page section rewrite
@@ -88,6 +94,7 @@ Write alt text of up to 125 characters for each image description below. Describ
 **Prompt (untested in this environment):**
 ```
 Rewrite this section to half its length. List the facts in the original first, then write the rewrite using every listed fact and no new facts. Section: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 29. Review response drafts
@@ -99,6 +106,7 @@ Rewrite this section to half its length. List the facts in the original first, t
 **Prompt (untested in this environment):**
 ```
 Write a reply to this review in under 80 words. Thank the reviewer. If a concern is raised, refer to this policy only: [paste policy or NONE]. Do not admit fault or offer compensation unless the policy says so. Review: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 30. Campaign results summary
@@ -110,4 +118,5 @@ Write a reply to this review in under 80 words. Thank the reviewer. If a concern
 **Prompt (untested in this environment):**
 ```
 From these campaign figures, produce: cost per click, click-through rate, cost per enquiry (show arithmetic). If a figure is missing, write "MISSING". Do not compare with any benchmark. Figures: [paste]
+Return the answer as short labelled sections, in plain text.
 ```

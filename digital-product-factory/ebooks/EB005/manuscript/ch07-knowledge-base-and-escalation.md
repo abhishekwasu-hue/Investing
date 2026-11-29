@@ -24,6 +24,9 @@ Add a question only after it has been asked at least three times in the record. 
 
 ```
 Answer using only the approved answer below. If the approved answers do not cover the question, reply with exactly: "ESCALATE: [short reason]". Do not combine answers or infer a policy. Approved answers: [paste]. Customer message: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## The escalation matrix

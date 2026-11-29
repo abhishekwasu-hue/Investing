@@ -33,6 +33,8 @@ Do not paste customer lists, identity numbers, bank details or payroll data into
 
 ```
 Scan the text below for personal data: names, phone numbers, email addresses, postal addresses, identity numbers, bank details, dates of birth. Return each item with its line number and a placeholder such as [NAME_1]. Do not return any full value. Text: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## Hypothetical example

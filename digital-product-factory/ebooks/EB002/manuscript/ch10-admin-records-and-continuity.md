@@ -39,6 +39,7 @@ Rough notes on how I do [task]: [paste].
 Write a manual section with headings: Purpose, Steps (numbered), Checks, Common problems, Who to contact.
 Do not add steps not in my notes. Put anything unclear in a list titled "To confirm".
 Do not include any password, account number or personal identifier; replace each with [REMOVED].
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## Hypothetical example

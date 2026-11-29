@@ -36,6 +36,7 @@ A management summary states, for the month: revenue, costs by main category, cas
 
 ```
 From these reconciled figures for [month], write a one-page management summary: revenue, costs by category, opening and closing cash, receivables over 30 days, payables due in the next 14 days, and three items for the owner to decide. Show arithmetic for each total. Do not recommend a decision. Figures: [paste]
+Return the answer as short labelled sections, in plain text.
 ```
 
 Check every total yourself against the source reports.

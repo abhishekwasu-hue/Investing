@@ -40,6 +40,7 @@ Use this simple monthly view:
 ```
 Here is my cash-flow table for two months (below). For each month, explain in plain language the three largest movements, using only the figures given. Do not recalculate tax. Do not recommend any financial product.
 [paste table]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 Check the explanation against the table yourself.

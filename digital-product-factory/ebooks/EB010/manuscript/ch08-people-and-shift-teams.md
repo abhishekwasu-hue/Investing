@@ -25,6 +25,7 @@ When an AI-assisted process spans shifts, the handover note must say what was do
 
 ```
 Write a one-page training card for this task, in [language] with short sentences: task name, steps (numbered), the check before sending, what to do if the tool output looks wrong, and who to call. Use only these steps: [paste]. Do not add steps not listed.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## Protecting trust

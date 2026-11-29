@@ -35,6 +35,7 @@ An automation goes live only when every case has passed on the current version o
 
 ```
 Here is my testing matrix (below) with expected and actual results. For each case, state PASS or FAIL. Mark a case FAIL if any part of the expected result is missing from the actual result. Do not interpret causes. Matrix: [paste]
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## Hypothetical example

@@ -22,7 +22,7 @@ def fix(body):
         if k in new: new = new.replace(k, v)
     if add: new = new.rstrip('\n') + ' ' + ' '.join(add) + '\n'
     return new, add
-files = sorted(glob.glob(str(root / 'manuscript' / 'ch*.md')) + glob.glob(str(root / 'manuscript' / 'ap-*.md')) + [str(root / 'companion' / 'prompt-library.md')])
+files = sorted(glob.glob(str(root / 'manuscript' / 'ch*.md')) + glob.glob(str(root / 'manuscript' / 'ap-*.md')) + [str(f) for f in [root / 'companion' / 'prompt-library.md'] if f.exists()])
 for f in files:
     text = Path(f).read_text(); changed = False
     def repl_block(m):

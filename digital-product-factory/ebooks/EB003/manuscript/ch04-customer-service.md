@@ -11,6 +11,8 @@ Customer service workflows deal directly with people who are often waiting or un
 **Prompt (untested in this environment):**
 ```
 From these anonymised ticket summaries, group the questions by theme and give the count for each. Count only what is listed. Do not write answers. Tickets: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 32. Order status reply from tracking facts
@@ -33,6 +35,7 @@ Write a reply under 80 words using only these order fields: [paste]. If expected
 **Prompt (untested in this environment):**
 ```
 Policy: [paste]. Request: [paste]. Classify as ELIGIBLE, NOT ELIGIBLE or NEEDS REVIEW. Cite the policy line you used. If the policy does not cover the case, choose NEEDS REVIEW.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 34. Complaint acknowledgement
@@ -44,6 +47,8 @@ Policy: [paste]. Request: [paste]. Classify as ELIGIBLE, NOT ELIGIBLE or NEEDS R
 **Prompt (untested in this environment):**
 ```
 Write a complaint acknowledgement under 70 words. Confirm receipt, name our response standard of [time], and say a team member will contact them. Do not promise any outcome. Complaint: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 35. Chat handoff summary
@@ -55,6 +60,7 @@ Write a complaint acknowledgement under 70 words. Confirm receipt, name our resp
 **Prompt (untested in this environment):**
 ```
 Create a handoff note from this transcript with four lines: Issue, Tried so far, Customer wants, Promises made (quote the exact words). Add nothing not in the transcript. Transcript: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## 36. Survey comment coding
@@ -66,6 +72,7 @@ Create a handoff note from this transcript with four lines: Issue, Tried so far,
 **Prompt (untested in this environment):**
 ```
 Code each comment with one code from this list only: delivery, product, price, staff, website, other, uncoded. Give the comment number and the phrase that supports the code. Comments: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 37. Refund policy explainer
@@ -77,6 +84,7 @@ Code each comment with one code from this list only: delivery, product, price, s
 **Prompt (untested in this environment):**
 ```
 Explain this refund policy in plain English in under 150 words. List each condition as a bullet. Add no conditions that are not written in the policy. Policy: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 38. Appointment rescheduling message
@@ -88,6 +96,8 @@ Explain this refund policy in plain English in under 150 words. List each condit
 **Prompt (untested in this environment):**
 ```
 Write a rescheduling message under 60 words. Original time: [paste exactly]. Proposed time: [paste exactly, with time zone]. Ask the customer to reply to confirm. Do not confirm the change yourself.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 39. Escalation summary for a manager
@@ -99,6 +109,8 @@ Write a rescheduling message under 60 words. Original time: [paste exactly]. Pro
 **Prompt (untested in this environment):**
 ```
 Summarise this case in five lines: what happened (dates and facts only), what the customer asked for, what we offered, a suggested risk level (low, medium, high) with one reason, and the next step. Thread: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 40. Post-purchase guide

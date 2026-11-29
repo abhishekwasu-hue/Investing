@@ -1,0 +1,144 @@
+{
+ "part": {
+  "1": "I",
+  "2": "I",
+  "3": "I",
+  "4": "II",
+  "5": "II",
+  "6": "II",
+  "7": "III",
+  "8": "III",
+  "9": "III",
+  "10": "IV"
+ },
+ "1": {
+  "objectives": [
+   "Map every retail routine with frequency, owner and risk.",
+   "Score routines for automation.",
+   "Keep approval gates on high-risk routines."
+  ],
+  "takeaways": [
+   "Measure routine time over two cycles, not from memory.",
+   "Automate repetitive, well-structured, low-error-cost routines first.",
+   "Prices and refunds keep an approval gate."
+  ],
+  "assignment": "Map eight routines in your shop with time and risk, and score each on the four criteria."
+ },
+ "2": {
+  "objectives": [
+   "Write a product data standard.",
+   "Find inconsistencies without changing them.",
+   "Log every change with old and new values."
+  ],
+  "takeaways": [
+   "Work on a copy and sample ten records before import.",
+   "Reused SKUs cause errors across channels.",
+   "Prices need a date."
+  ],
+  "assignment": "Check twenty synthetic product records against the standard and list each breach by row and field."
+ },
+ "3": {
+  "objectives": [
+   "Calculate a four-week moving average and reorder point.",
+   "Handle promotion weeks consistently.",
+   "Recalculate one item by hand."
+  ],
+  "takeaways": [
+   "Round order quantities up to whole units.",
+   "Safety stock is the owner's decision.",
+   "Exclude or flag promotion weeks."
+  ],
+  "assignment": "Calculate the reorder point for three synthetic items and recalculate one by hand, showing each step."
+ },
+ "4": {
+  "objectives": [
+   "Draft purchase orders from reorder flags.",
+   "Check unit cost dates and minimum orders.",
+   "Set an approval rule with thresholds."
+  ],
+  "takeaways": [
+   "Drafts show cost date, quantity and totals.",
+   "The approver checks the draft against the budget.",
+   "Receipts are checked against orders and invoices."
+  ],
+  "assignment": "Draft one synthetic order with cost dates and totals, then write the approval rule with its threshold."
+ },
+ "5": {
+  "objectives": [
+   "Run cycle counts on rotating groups.",
+   "Calculate variance and its value.",
+   "Set an investigation threshold."
+  ],
+  "takeaways": [
+   "High-value and high-variance items are counted more often.",
+   "Adjust the system only with a recorded cause.",
+   "Set shrinkage targets only after several months of counts."
+  ],
+  "assignment": "Calculate variances for a synthetic count of ten items and list every item above your threshold."
+ },
+ "6": {
+  "objectives": [
+   "Set guardrails for price changes.",
+   "Run a weekly price-consistency check.",
+   "Set clearance limits before the sale."
+  ],
+  "takeaways": [
+   "No automated price pushes without an approved change record.",
+   "Check every channel after a change.",
+   "Clearance has stock, minimum price, dates and a stop rule."
+  ],
+  "assignment": "Compare the price list, till and online prices for ten synthetic SKUs and calculate the margin for a proposed clearance price."
+ },
+ "7": {
+  "objectives": [
+   "Name one stock source of truth.",
+   "Set channel buffers in writing.",
+   "Handle oversells through a decision."
+  ],
+  "takeaways": [
+   "Channels do not hold their own counts.",
+   "Review buffers against oversell incidents.",
+   "An owner decides oversells; orders are not cancelled automatically."
+  ],
+  "assignment": "Compare synthetic counts across three channels and write the buffer rule for one fast-moving item."
+ },
+ "8": {
+  "objectives": [
+   "Run the returns routine with grading.",
+   "Apply written eligibility conditions.",
+   "Keep unsaleable stock out of the sellable count."
+  ],
+  "takeaways": [
+   "Grade before restocking.",
+   "Classify requests against the policy and send unclear cases to a person.",
+   "Draft replies from the outcome record."
+  ],
+  "assignment": "Classify ten synthetic return requests against a written policy and grade one returned item."
+ },
+ "9": {
+  "objectives": [
+   "Map message types as service, relationship or promotional.",
+   "Keep a consent record for promotional messages.",
+   "Limit template fields to what the message needs."
+  ],
+  "takeaways": [
+   "Promotional messages need consent and a working opt-out.",
+   "Service messages can be automated from the order record.",
+   "Log every automated message."
+  ],
+  "assignment": "Map ten messages to their type and check each promotional recipient against a synthetic consent record."
+ },
+ "10": {
+  "objectives": [
+   "Keep an automation register with owners and test records.",
+   "Test before use and switch off safely.",
+   "Run the 90-day rollout."
+  ],
+  "takeaways": [
+   "Test with normal, missing, duplicate, human-route and forced-failure cases.",
+   "Test the switch-off step once.",
+   "Add one automation at a time."
+  ],
+  "assignment": "Write the register entry for one synthetic automation, including its tests and switch-off step."
+ }
+}

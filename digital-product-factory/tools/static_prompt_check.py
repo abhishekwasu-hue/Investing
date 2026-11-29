@@ -3,7 +3,7 @@ Checks wording only: input placeholders, output format, verification request, pr
 import re, glob, sys
 from pathlib import Path
 root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path('ebooks/EB001/v2')
-files = sorted(glob.glob(str(root / 'manuscript' / 'ch*.md')) + glob.glob(str(root / 'manuscript' / 'ap-*.md')) + [str(root / 'companion' / 'prompt-library.md')])
+files = sorted(glob.glob(str(root / 'manuscript' / 'ch*.md')) + glob.glob(str(root / 'manuscript' / 'ap-*.md')) + [str(f) for f in [root / 'companion' / 'prompt-library.md'] if f.exists()])
 VAGUE = re.compile(r'\b(improve|better|good|nice|some|a few|etc\.?|stuff|things|whatever|as needed)\b', re.I)
 PRIVACY = re.compile(r'\b(customer|employee|phone|bank|salary|account number|passport|identity|address|name)\b', re.I)
 REDACT = re.compile(r'(redact|remove personal|anonymi[sz]ed|synthetic|fictional|without personal|do not paste)', re.I)

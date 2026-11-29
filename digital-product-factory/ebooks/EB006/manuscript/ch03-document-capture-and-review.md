@@ -25,6 +25,8 @@ AI can read a document image or text and draft its fields. The reviewer checks e
 
 ```
 From the document text below, extract: Date, Supplier name, Invoice number, Net amount, Tax amount, Total, Currency. If a field is not visible, write "NOT VISIBLE". Check that net plus tax equals total; write YES or NO. Do not decide the category. Document text: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## The review rule

@@ -21,6 +21,7 @@ Compare the price list with the till export and the online listing each week. Di
 
 ```
 Compare these three price lists by SKU: price list (approved), till export, online listing. For each SKU where any two differ, list the three prices and the difference between the approved price and each other. Do not decide which price is correct. Lists: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## Clearance with limits
@@ -38,6 +39,7 @@ Calculate the margin at each proposed price from the cost on the record. Check t
 
 ```
 For SKU [code], unit cost [amount], proposed clearance prices [list]. For each price, calculate the gross margin per unit (price minus cost) and the margin percentage (margin divided by price), with arithmetic. Mark any price below cost. Do not recommend a price.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## Hypothetical example

@@ -38,6 +38,7 @@ An unclear result is a result. It means the change did not matter enough to dete
 
 ```
 Design a test card for this idea: [describe]. Audience: [describe]. Total spend cap: [amount in your currency]. Baseline measure value: [number, from my records]. Output: hypothesis, single change, measure with definition, threshold, minimum volume (explain how you arrived at it), stop rule. Do not predict the result.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 Check the minimum volume yourself; the tool does not know your conversion rate.

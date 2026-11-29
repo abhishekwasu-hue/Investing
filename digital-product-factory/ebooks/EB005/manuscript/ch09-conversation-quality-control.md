@@ -28,6 +28,7 @@ An AI checker can flag likely problems. Test it first against conversations you 
 
 ```
 Score this conversation on five items: Accurate, Complete, Promise-safe, Tone, Next step. Use YES, PARTLY or NO. For each item, quote the message text that supports the score. Use the approved answers and the brand voice card below. Approved answers: [paste]. Voice card: [paste]. Conversation: [paste]
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## Acting on results
@@ -42,6 +43,8 @@ Role-play practice can help new team members handle difficult conversations. Use
 
 ```
 Play a customer in this scenario: [describe, e.g. a late delivery with no tracking update]. Stay in character and write one message at a time. Do not reveal the approved answer. After each of my replies, do not comment unless I type "FEEDBACK". Scenario limits: do not invent order numbers or dates.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## Hypothetical example

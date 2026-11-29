@@ -30,7 +30,7 @@ Do not decide on the basis of one week. Repeat the audit once a quarter, and com
 **Prompt (untested in this environment):**
 
 ```
-From this time log (date, start, end, category), calculate the total minutes per category, the total logged minutes, and each category's share of the total (show arithmetic). List any day where logged time is under six hours, and any category with no entries. Do not judge whether the shares are good or bad. Log: [paste]
+From this time log (date, start, end, category), calculate the total minutes per category, the total logged minutes, and each category's share of the total (show arithmetic). List any day where logged time is under six hours, and any category with no entries. Do not judge whether the shares are acceptable. Log: [paste]
 ```
 
 ## Hypothetical example

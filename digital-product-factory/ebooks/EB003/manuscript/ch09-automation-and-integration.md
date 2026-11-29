@@ -11,6 +11,7 @@ Automation workflows connect a trigger, a step and a result, often across apps. 
 **Prompt (untested in this environment):**
 ```
 Design an automation card for a form-to-spreadsheet intake. Fields: [list]. Required fields: [list]. Allowed values: [list]. Output sections: Trigger, Check, Action, Exception route, Log. Flag any step that writes customer data.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## 82. Message routing by category with approval
@@ -22,6 +23,7 @@ Design an automation card for a form-to-spreadsheet intake. Fields: [list]. Requ
 **Prompt (untested in this environment):**
 ```
 Classify this message into one category from: [list]. If unsure, choose TRIAGE. Give the one-line reason. Do not write a reply. Message: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 83. Scheduled reminders
@@ -33,6 +35,7 @@ Classify this message into one category from: [list]. If unsure, choose TRIAGE. 
 **Prompt (untested in this environment):**
 ```
 Write a reminder message under 40 words for this deadline. Use only these facts: item [name], owner [name], due date [date exactly as recorded]. Do not add urgency wording beyond the facts.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## 84. Document generation from a template
@@ -44,6 +47,7 @@ Write a reminder message under 40 words for this deadline. Use only these facts:
 **Prompt (untested in this environment):**
 ```
 List the placeholders in this template and the record field each should use. Flag any placeholder with no matching field as MISSING. Do not fill any value. Template: [paste] Fields: [list]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 85. Webhook notification triage
@@ -55,6 +59,8 @@ List the placeholders in this template and the record field each should use. Fla
 **Prompt (untested in this environment):**
 ```
 Classify each alert as CRITICAL, REVIEW or IGNORE using only these rules: [paste]. For each, give the rule number used. If no rule applies, choose REVIEW. Alerts: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 86. Approval chain design
@@ -66,6 +72,8 @@ Classify each alert as CRITICAL, REVIEW or IGNORE using only these rules: [paste
 **Prompt (untested in this environment):**
 ```
 Design an approval chain for this action: [describe]. For each step: approver role, time limit, escalation if time passes. Rule: the requester cannot approve their own request. Do not name individuals.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 87. Error alert design
@@ -88,6 +96,7 @@ Write an error alert design for this automation: [describe]. Include: failure co
 **Prompt (untested in this environment):**
 ```
 For these systems and data: [list], create a backup checklist: system, data to back up, frequency, where stored (TO CONFIRM), restore test date. Do not include any credential. List anything unclear under TO CONFIRM.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 89. Test cases for a workflow
@@ -99,6 +108,7 @@ For these systems and data: [list], create a backup checklist: system, data to b
 **Prompt (untested in this environment):**
 ```
 For this workflow: [describe trigger and actions], write test cases in a table: case, input, expected result. Include a normal case, a missing field, a duplicate, and a case that must go to a human. Do not run anything.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 90. Workflow documentation card

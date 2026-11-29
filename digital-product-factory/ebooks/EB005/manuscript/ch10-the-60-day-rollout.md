@@ -51,6 +51,7 @@ This chapter turns the operating system into a sequence of steps for a small tea
 
 ```
 From the baseline and the day-60 figures below, produce a table with each measure, the baseline value, the day-60 value, the change (arithmetic shown), and whether it moved in the intended direction. Do not state causes. Figures: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## Hypothetical example

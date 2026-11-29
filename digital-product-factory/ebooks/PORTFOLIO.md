@@ -3,15 +3,15 @@ All ten titles initiated at research stage, not manuscript complete. User choose
 | ID | Working title | Proposed scope | Status |
 |---|---|---|---|
 | EB001 | AI for Small Business Owners | Everyday SME workflows and safe adoption | V2.0 Premium Multicolour build complete; human QA, prompt tests and device review pending; not approved for sale |
-| EB002 | The One-Person AI Company | Solo business operating model | Build complete (49 pp PDF); human QA pending; not approved for sale |
-| EB003 | 100 Practical AI Workflows for Business | Tested workflow recipes | Build complete (77 pp PDF; 100 workflows); human QA pending; not approved for sale |
-| EB004 | AI Marketing Playbook | Marketing content and measurement | Build complete (42 pp PDF); human QA pending; not approved for sale |
-| EB005 | AI-Powered Sales & Customer Service | Sales follow-up and service workflows | Build complete (39 pp PDF); human QA pending; not approved for sale |
-| EB006 | AI for Accounting & Business Finance | Bookkeeping assistance and human review; no tax advice | Build complete (40 pp PDF); accountant review required; not approved for sale |
-| EB007 | AI Automation for Retail Businesses | Retail stock and operations workflows | Build complete (37 pp PDF); human QA pending; not approved for sale |
-| EB008 | AI Productivity for Entrepreneurs | Personal productivity and task management | Build complete (37 pp PDF); human QA pending; not approved for sale |
-| EB009 | AI Business Automation Without Coding | No-code integrations and testing | Build complete (29 pp PDF); live automation test not done; not approved for sale |
-| EB010 | AI Implementation Guide for Indian MSMEs | India-specific MSME adoption and local context | Build complete (40 pp PDF); lawyer and accountant review required; not approved for sale |
+| EB002 | The One-Person AI Company | Solo business operating model | V2 template build complete (56 pp); human QA and publication approval pending |
+| EB003 | 100 Practical AI Workflows for Business | Tested workflow recipes | V2 template build complete (90 pp; 100 workflows); human QA and publication approval pending |
+| EB004 | AI Marketing Playbook | Marketing content and measurement | V2 template build complete (50 pp); human QA and publication approval pending |
+| EB005 | AI-Powered Sales & Customer Service | Sales follow-up and service workflows | V2 template build complete (48 pp); human QA and publication approval pending |
+| EB006 | AI for Accounting & Business Finance | Bookkeeping assistance and human review; no tax advice | V2 template build complete (50 pp); accountant review required; publication approval pending |
+| EB007 | AI Automation for Retail Businesses | Retail stock and operations workflows | V2 template build complete (48 pp); human QA and publication approval pending |
+| EB008 | AI Productivity for Entrepreneurs | Personal productivity and task management | V2 template build complete (47 pp); human QA and publication approval pending |
+| EB009 | AI Business Automation Without Coding | No-code integrations and testing | V2 template build complete (37 pp); live automation test not done; publication approval pending |
+| EB010 | AI Implementation Guide for Indian MSMEs | India-specific MSME adoption and local context | V2 template build complete (47 pp); lawyer and accountant review required; publication approval pending |
 ## Execution
 Start EB001 first for shared editorial workflow; other nine research tracks opened. For each: verify primary sources; compare direct competitors separately in India/global; create brief and differentiated outline; write original manuscript; test every workflow; fact-check, edit, design and package PDF/EPUB; human QA before release. Avoid duplicate content across titles. Keep citations and dated tool versions. Finance book requires particular accuracy and professional review where appropriate.
 ## Trial sales
@@ -37,4 +37,4 @@ Status for every row: planned. Gates G1–G6 in series02-childrens/spec/CHILDREN
 | EB020 | My Superpower: Big Feelings, Brave Hearts | Planned; title collision (HIGH) |
 
 ## Business series status (SERIES 01)
-EB001 V2.1 (build complete; see ebooks/EB001/v2). EB002–EB010: V1 builds exist; they have NOT yet been moved to the validated business template. Publication approval pending for all books.
+EB001 V2.1 (build complete; see ebooks/EB001/v2). EB002–EB010: V2 template builds complete (ebooks/EBxxx/v2/final), using tools/build_business_book.py and per-book chapter_extras.json. Their V1 files are kept in git history and in ebooks/EBxxx/final. Publication approval pending for all books.

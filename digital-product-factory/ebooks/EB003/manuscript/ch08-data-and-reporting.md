@@ -11,6 +11,8 @@ Data work is where small errors compound: a wrong formula, a duplicated row or a
 **Prompt (untested in this environment):**
 ```
 Explain this spreadsheet formula in plain English, step by step. Then show it working on this example row: [paste values]. Show the result and the arithmetic. Formula: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 72. Pivot summary request with checks
@@ -33,6 +35,7 @@ Describe a pivot table with rows [field], columns [field], values [sum of field]
 **Prompt (untested in this environment):**
 ```
 From these metrics (current and previous), write three sentences: the largest percentage change (show arithmetic), the metric that most needs attention, and one question for the team. Do not state causes. Metrics: [paste]
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 74. Data cleaning rules
@@ -44,6 +47,8 @@ From these metrics (current and previous), write three sentences: the largest pe
 **Prompt (untested in this environment):**
 ```
 From this sample and the target formats below, write numbered cleaning rules (for example: trim spaces, convert dates to YYYY-MM-DD, treat duplicate rows by rule). Do not apply the rules. Sample: [paste]. Targets: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 75. Survey result summary
@@ -55,6 +60,7 @@ From this sample and the target formats below, write numbered cleaning rules (fo
 **Prompt (untested in this environment):**
 ```
 From these response counts (per option, with total responses), calculate each percentage to one decimal place and show the arithmetic. State the base in each sentence. Counts: [paste]
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 76. KPI definition sheet
@@ -66,6 +72,8 @@ From these response counts (per option, with total responses), calculate each pe
 **Prompt (untested in this environment):**
 ```
 For each KPI below, write a definition sheet entry: name, formula in words, data source, owner (write OWNER TO CONFIRM), update frequency (write TO CONFIRM). KPIs: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 77. Data dictionary draft
@@ -77,6 +85,8 @@ For each KPI below, write a definition sheet entry: name, formula in words, data
 **Prompt (untested in this environment):**
 ```
 Draft a data dictionary from these column names and sample values. For each column: name, likely meaning labelled INFERRED, data type, one example value. Do not present any meaning as confirmed. Columns and sample: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 78. Anomaly listing for review
@@ -88,6 +98,7 @@ Draft a data dictionary from these column names and sample values. For each colu
 **Prompt (untested in this environment):**
 ```
 Calculate the average of these values. List each value that differs from the average by more than [threshold] percent, with the date and the arithmetic. Do not remove or correct any value. Values: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 79. One-page management report
@@ -99,6 +110,7 @@ Calculate the average of these values. List each value that differs from the ave
 **Prompt (untested in this environment):**
 ```
 Create a one-page monthly report from these approved figures. Sections: Headline figures, Change against last month (with arithmetic), Three points for discussion. Use only these figures. Figures: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 80. Formula review
@@ -110,4 +122,5 @@ Create a one-page monthly report from these approved figures. Sections: Headline
 **Prompt (untested in this environment):**
 ```
 Review these spreadsheet formulas. List any that: reference a blank cell, contain a typed-in number, or use a range that differs from neighbouring formulas. For each, give the cell and the reason. Formulas: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

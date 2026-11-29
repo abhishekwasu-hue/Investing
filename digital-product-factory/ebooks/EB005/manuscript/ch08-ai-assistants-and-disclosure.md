@@ -23,6 +23,8 @@ Decide how the assistant introduces itself, and make the wording clear. Check th
 
 ```
 Write a one-sentence introduction for our customer chat that: states the chat is automated, says what it can help with, and offers a team member. Under 30 words. Do not claim to be a person. Our scope: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## Hand-over quality

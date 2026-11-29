@@ -30,6 +30,7 @@ Take ten real records from the source and apply the map by hand. Write the desti
 
 ```
 Here is a data map (table below) and ten sample source records. For each record, apply the conversion rule for every field and write the destination value. Mark any field that cannot be converted under the rules as "UNMAPPED" with the field name. Do not guess. Map: [paste] Records: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## Hypothetical example

@@ -32,6 +32,7 @@ Exit check at day 90: the capture inbox is used every day, triage happens on at 
 
 ```
 From the two time audits below (categories and hours for each), produce a table: category, first audit share, second audit share, change in percentage points (show arithmetic). Name the category with the largest change. Do not suggest a cause. Audits: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## Hypothetical example

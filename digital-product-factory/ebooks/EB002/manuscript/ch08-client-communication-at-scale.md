@@ -26,6 +26,8 @@ Routine replies can use templates. Each template should include a field that you
 Client name: [name]. Their message: [paste].
 Status note facts (use only these): [paste done / in progress / waiting / next date].
 Write a reply under 120 words. Include the status note as a short list. If the client asks for anything not in the status facts, write "OWNER TO ANSWER: [question]" instead.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## Escalation rules

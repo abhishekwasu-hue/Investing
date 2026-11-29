@@ -17,6 +17,8 @@ Translation without a reviewer is not a finished text. Where a regional language
 
 ```
 Translate the approved text below into [target language] for a customer. Keep every number, date, price, unit and name exactly as written. Do not add or remove any term. Mark any term you are unsure how to translate as UNSURE with the English word. Approved text: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## A channel plan

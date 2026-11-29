@@ -73,3 +73,9 @@
 - SERIES 02 (children's education): title check found close existing titles for 8 of 10 titles and a series-name collision; production standard written; no children's books produced (gates G1–G6 unmet).
 - Not done: business template applied to EB002–EB010; EB011 manufacturing; EB012–EB020; core prose rewrite of every chapter; live prompt tests.
 - Publication: pending owner approval. No author name or imprint printed.
+
+## 29 Nov 2026 checkpoint: independent review completed; business V2 template applied
+- Independent review of EB001 V2.1 (reviews/2026-11-29_EB001_V21_INDEPENDENT_REVIEW.md): processed and completed via tools/handoff. Evidence: reviews/evidence/2026-11-29_EB001_V21_INDEPENDENT_REVIEW.evidence.txt. Corrections commit ca725ea.
+- Handoff runner: revision-aware; 20 isolated tests pass (tools/handoff/test_results.md). Not tested: a real Claude Code invocation.
+- Business V2 template applied to EB002–EB010 (tools/build_business_book.py; per-book chapter_extras.json). Validation: ebooks/business_v2_validation_2026-11-29.md. Each book has a QA_V2_REPORT.md. All nine: EPUBCheck 0 errors/0 warnings; ZIP OK; manifests OK; no orphaned labels; no 'undefined' text.
+- Not done: per-book content review; page-by-page visual review at readable size for EB002–EB010; live prompt tests; EB011–EB020 manufacturing (children's gates G1–G6 unmet); prices; publication approval (pending owner). No author name or imprint printed.

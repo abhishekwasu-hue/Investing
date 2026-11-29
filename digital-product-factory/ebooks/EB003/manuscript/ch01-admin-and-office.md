@@ -11,6 +11,7 @@ Administrative work is repetitive, easy to delay and easy to get slightly wrong.
 **Prompt (untested in this environment):**
 ```
 Sort these email subject lines and first lines into five folders: Action today, Reply this week, Waiting on others, Reference, Ignore. Return a table with columns: Item number, Folder, Reason in under 10 words. If unsure, choose Action today and say why. Items: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 2. Policy-based reply from a source note
@@ -22,6 +23,8 @@ Sort these email subject lines and first lines into five folders: Action today, 
 **Prompt (untested in this environment):**
 ```
 Use only the policy text below. Write a reply to the customer question in under 100 words. If the policy does not answer the question, reply with "NOT COVERED: [question]" instead. Policy: [paste] Question: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 3. Week calendar summary
@@ -44,6 +47,7 @@ Here are my calendar events for the week (plain text below). List: 1) day-by-day
 **Prompt (untested in this environment):**
 ```
 Create a 45-minute meeting agenda from these open issues (owner and age given). Time boxes must total 45 minutes. Include every issue, either on the agenda or in a "Deferred" list with a reason. Issues: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 5. Receipt list to reimbursement table
@@ -55,6 +59,7 @@ Create a 45-minute meeting agenda from these open issues (owner and age given). 
 **Prompt (untested in this environment):**
 ```
 From the receipt list below, create a table: Date, Supplier, Amount, Purpose, Missing info. Add a total row with the arithmetic shown. Do not judge whether any expense is allowed. Receipts: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 6. Contract clause finder with a legal flag
@@ -88,6 +93,7 @@ Write a job description from this brief only: [paste five bullets]. Sections: Pu
 **Prompt (untested in this environment):**
 ```
 Our convention: YYYY-MM-DD_Client_Document-type_vN. Check each file name below. Return only the names that break the convention, with a suggested corrected name, and a note on any duplicate. Do not change anything. Names: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## 9. Recurring checklist generator
@@ -99,6 +105,7 @@ Our convention: YYYY-MM-DD_Client_Document-type_vN. Check each file name below. 
 **Prompt (untested in this environment):**
 ```
 Create a monthly checklist for this task: [describe]. Each line: step, owner, due day of the month. Keep to the steps I described; list anything unclear under "To confirm".
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 10. Weekly admin digest
@@ -110,4 +117,5 @@ Create a monthly checklist for this task: [describe]. Each line: step, owner, du
 **Prompt (untested in this environment):**
 ```
 From the items below, produce a digest with three sections: Decisions needed, Deadlines (with dates as written), For information. Each line must reference the item number. Items: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

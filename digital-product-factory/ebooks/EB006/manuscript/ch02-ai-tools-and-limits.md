@@ -35,6 +35,7 @@ Repeat the test after any change in the tool or the chart of accounts. Check the
 
 ```
 Chart of accounts (use only these categories): [paste list with definitions]. For each transaction row below, return: Date, Description (unchanged), Suggested category, Confidence (High, Medium or Low), Reason in ten words. Mark Low when the description is unclear. Do not decide tax treatment. Rows: [paste with personal account numbers removed]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## Prompt: Explain a difference (untested in this environment)
@@ -43,6 +44,7 @@ Chart of accounts (use only these categories): [paste list with definitions]. Fo
 
 ```
 Here are two totals from my records: bank statement total [amount] and ledger total [amount], for the period [dates]. Calculate the difference and show the arithmetic. List the types of item that commonly cause such a difference (for example, timing of payments, bank charges), without assuming which applies. Do not adjust any figure.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## Hypothetical example

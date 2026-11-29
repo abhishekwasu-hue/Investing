@@ -42,6 +42,7 @@ Redact account numbers, card numbers, personal identifiers and any health or pay
 
 ```
 Scan the text below for: bank account numbers, card numbers, national identification numbers, email addresses, phone numbers, and salary figures. For each, show the line number and the type of data, and replace the value with [REDACTED]. Return the redacted text. Text: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 Check the redaction yourself, because automated scanning can miss items.

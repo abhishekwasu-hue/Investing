@@ -32,6 +32,7 @@ Read at least twenty items yourself. AI summarisation can help you group them, b
 
 ```
 Below are 20 anonymised customer questions. Group them into themes. For each theme: a short name, the count of questions in that theme (count them, show the list of item numbers), and one verbatim phrase. Do not create a theme from a single question unless marked "single". Questions: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 Check the counts yourself for the two largest themes before using them.

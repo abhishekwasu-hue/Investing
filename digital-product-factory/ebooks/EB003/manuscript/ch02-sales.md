@@ -33,6 +33,8 @@ Write a proposal from the scope template and client inputs below. Use only these
 **Prompt (untested in this environment):**
 ```
 From the call notes below, group objections by theme. For each theme: the number of calls that raised it, and one short verbatim phrase. Do not create themes from single mentions unless marked "single mention". Notes: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 14. Call summary and next steps
@@ -44,6 +46,8 @@ From the call notes below, group objections by theme. For each theme: the number
 **Prompt (untested in this environment):**
 ```
 Summarise this call in five lines: context, customer need, agreed points, open questions, next steps with owners and dates. Only include what is in my notes. Notes: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 15. Quote variant comparison
@@ -55,6 +59,7 @@ Summarise this call in five lines: context, customer need, agreed points, open q
 **Prompt (untested in this environment):**
 ```
 Compare these three quote options. Table: option name, included items, excluded items, total price (show the sum of items). Do not recommend an option. Options: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## 16. Win and loss reason coding
@@ -77,6 +82,7 @@ Code each deal's outcome reason using only this list: price, timing, fit, compet
 **Prompt (untested in this environment):**
 ```
 Write a re-engagement message under 70 words for this lead. Refer only to the original enquiry text below. Do not offer a discount or any term not listed. Enquiry: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 18. Pitch in three lengths
@@ -88,6 +94,8 @@ Write a re-engagement message under 70 words for this lead. Refer only to the or
 **Prompt (untested in this environment):**
 ```
 Using only the approved facts below, write three pitches: 15 seconds, 60 seconds, 3 minutes. No claims beyond these facts. Facts: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 19. Lead list tidy-up
@@ -99,6 +107,8 @@ Using only the approved facts below, write three pitches: 15 seconds, 60 seconds
 **Prompt (untested in this environment):**
 ```
 Review this contact list (CSV). List possible duplicates as pairs of row numbers with the reason. Propose standard formats for names, phone numbers and emails. Change nothing. List: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 20. Case-study outline from a project record
@@ -110,4 +120,5 @@ Review this contact list (CSV). List possible duplicates as pairs of row numbers
 **Prompt (untested in this environment):**
 ```
 Create a case-study outline from this project record: Challenge, Approach, Work done, Results, Client quote. For Results and Client quote, write "PLACEHOLDER: [what is needed]" unless the record contains the figure or quote. Record: [paste]
+Return the answer as short labelled sections, in plain text.
 ```

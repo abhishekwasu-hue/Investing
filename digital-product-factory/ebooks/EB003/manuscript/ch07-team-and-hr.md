@@ -22,6 +22,8 @@ Create an onboarding checklist for a new team member. Use only these steps: [pas
 **Prompt (untested in this environment):**
 ```
 Write six interview questions for this job description. Each question must link to one listed responsibility. Do not ask about personal characteristics, family, health, age or religion. Job description: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 63. Shift handover note
@@ -33,6 +35,7 @@ Write six interview questions for this job description. Each question must link 
 **Prompt (untested in this environment):**
 ```
 From this shift log, write a handover note with three sections: Done, Open (with owner and time), Attention first. Do not omit any open item. Log: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 64. Training quiz from an SOP
@@ -44,6 +47,8 @@ From this shift log, write a handover note with three sections: Done, Open (with
 **Prompt (untested in this environment):**
 ```
 Write ten multiple-choice questions from this SOP. For each: question, four options, correct answer, and the SOP sentence (quoted) that supports it. SOP: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 65. Goal drafting for a development plan
@@ -55,6 +60,8 @@ Write ten multiple-choice questions from this SOP. For each: question, four opti
 **Prompt (untested in this environment):**
 ```
 Draft three development goals for the next quarter from these priorities: [paste]. Each goal: statement, measure, due date. Do not write any performance rating or judgement about the person.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 66. Leave request tracker
@@ -66,6 +73,8 @@ Draft three development goals for the next quarter from these priorities: [paste
 **Prompt (untested in this environment):**
 ```
 Create a table of these leave requests: name, start, end, working days (count Monday to Friday only). List any date where more than [number] people are absent. Do not approve any request. Requests: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 67. Policy question answering with citation
@@ -77,6 +86,7 @@ Create a table of these leave requests: name, start, end, working days (count Mo
 **Prompt (untested in this environment):**
 ```
 Answer this question using only the handbook section below. Quote the sentence you rely on. If the section does not answer it, write "NOT COVERED". Question: [paste]. Section: [paste]
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 68. Internal announcement
@@ -88,6 +98,7 @@ Answer this question using only the handbook section below. Quote the sentence y
 **Prompt (untested in this environment):**
 ```
 Write an internal announcement under 150 words. Sections: What changes, Why, Effective date, What you need to do. Use only these facts: [paste].
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 69. Recognition message
@@ -99,6 +110,7 @@ Write an internal announcement under 150 words. Sections: What changes, Why, Eff
 **Prompt (untested in this environment):**
 ```
 Write a recognition message under 60 words for this result. Name the action and the result exactly as recorded. Do not add any praise not supported by the record. Record: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## 70. Skills matrix
@@ -110,4 +122,5 @@ Write a recognition message under 60 words for this result. Name the action and 
 **Prompt (untested in this environment):**
 ```
 Build a skills matrix from this input: tasks in rows, people in columns, levels given as TRAINED, ALONE, TEACH, or blank. Count how many tasks have only one person at ALONE or TEACH. Input: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

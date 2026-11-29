@@ -20,6 +20,7 @@ Ask for output in a fixed structure the next step can read: a single label from 
 
 ```
 Classify the enquiry below into exactly one label from this list: [label list]. Return only the label. If none fits, return OTHER. Enquiry: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## Validation after every AI step

@@ -1,0 +1,144 @@
+{
+ "part": {
+  "1": "I",
+  "2": "I",
+  "3": "I",
+  "4": "II",
+  "5": "II",
+  "6": "II",
+  "7": "III",
+  "8": "III",
+  "9": "III",
+  "10": "IV"
+ },
+ "1": {
+  "objectives": [
+   "Answer the five readiness questions.",
+   "Score readiness and choose one process.",
+   "Identify records to settle with an accountant first."
+  ],
+  "takeaways": [
+   "Start with one real process, not a tool.",
+   "Use your own data, not a national average.",
+   "Written rate cards and records come before automation."
+  ],
+  "assignment": "Answer the five readiness questions on one page and choose the first process with its owner."
+ },
+ "2": {
+  "objectives": [
+   "Set a language plan with a named reviewer for each text.",
+   "Build a channel plan with owners and records.",
+   "Keep chat commitments in the order record."
+  ],
+  "takeaways": [
+   "Translation without review is not a finished text.",
+   "Each channel has an owner, a standard and a record.",
+   "A personal chat is not a record of a business promise."
+  ],
+  "assignment": "Write the language plan for two customer languages and the channel plan for your business, with reviewers and records named."
+ },
+ "3": {
+  "objectives": [
+   "Run a document routine with status for each document.",
+   "Check drafted fields against originals by hand.",
+   "Confirm tax rates and invoice requirements with your accountant."
+  ],
+  "takeaways": [
+   "Net plus tax must equal the total for every document.",
+   "Never take a tax rate from an AI tool or a blog.",
+   "Keep one invoice sequence per registration."
+  ],
+  "assignment": "Check five synthetic documents against their drafted fields and confirm with your accountant the fields your invoices must show."
+ },
+ "4": {
+  "objectives": [
+   "Record each payment with method, reference and invoice.",
+   "Query payer names that differ from customers.",
+   "Reconcile each bank account monthly."
+  ],
+  "takeaways": [
+   "Match on amount, date window and reference together.",
+   "Refunds are recorded against the original invoice.",
+   "Gateway statements are documents too."
+  ],
+  "assignment": "Reconcile one synthetic month of UPI and bank receipts, query every name mismatch, and record each refund against its invoice."
+ },
+ "5": {
+  "objectives": [
+   "Log each enquiry within the hour.",
+   "Quote only from the approved rate card.",
+   "Summarise chats into the order record each day."
+  ],
+  "takeaways": [
+   "One rate card, one set of prices.",
+   "Any price outside the card is an exception for the owner.",
+   "Stop follow-ups after the agreed limit."
+  ],
+  "assignment": "Write a rate card for three products and draft a WhatsApp reply from it for a synthetic enquiry."
+ },
+ "6": {
+  "objectives": [
+   "Compare tools in rupees, with tax and usage charges.",
+   "Read data terms on the vendor site and date them.",
+   "Run a five-task trial."
+  ],
+  "takeaways": [
+   "Headline prices hide usage charges.",
+   "Calculate the monthly cost with tax and extra units.",
+   "The trial decides, not the brochure."
+  ],
+  "assignment": "Calculate the monthly rupee cost of two tools for your expected usage, with every input labelled and dated."
+ },
+ "7": {
+  "objectives": [
+   "List personal data by place and purpose.",
+   "Set a request channel and a breach routine.",
+   "Limit access and remove leavers."
+  ],
+  "takeaways": [
+   "Delete copies that serve no purpose.",
+   "Have a lawyer check notices and wording before publication.",
+   "Redact before any AI use."
+  ],
+  "assignment": "List the personal data your business holds, delete one unneeded copy, and write the request channel with a lawyer's review noted."
+ },
+ "8": {
+  "objectives": [
+   "Run a training routine task by task in the trainee's language.",
+   "Name owner, user and checker for each process.",
+   "Write shift handover notes that say what is pending."
+  ],
+  "takeaways": [
+   "Ask the people who do the work what slows them down.",
+   "Train in the language the trainee reads best.",
+   "Tell staff about any change in their roles beforehand."
+  ],
+  "assignment": "Write a one-page training card in two languages for one task, and name the owner, user and checker."
+ },
+ "9": {
+  "objectives": [
+   "Check a scheme on an official source with its date.",
+   "List eligibility, costs and deadlines in writing.",
+   "Refuse upfront fees and login sharing."
+  ],
+  "takeaways": [
+   "Official portals first, intermediaries second.",
+   "Never share bank logins or one-time codes.",
+   "Discuss borrowing with your banker or accountant."
+  ],
+  "assignment": "Check one scheme or credit offer on its official source and write its eligibility, costs and deadline."
+ },
+ "10": {
+  "objectives": [
+   "Run the four-phase rollout for a pilot process.",
+   "Measure the pilot against a baseline.",
+   "Choose the next process."
+  ],
+  "takeaways": [
+   "Start with one process and check it before extending.",
+   "Measure time, corrections and disputes against a baseline.",
+   "Decide keep, change or stop in writing."
+  ],
+  "assignment": "Write the 90-day plan for your pilot with an exit check for each phase, and the measures you will track."
+ }
+}

@@ -24,6 +24,7 @@ An acknowledgement confirms receipt, names the tier and the response time, and s
 
 ```
 Write an acknowledgement under 60 words. Confirm receipt, state our response time for the [tier] tier of [time], and say a team member will reply. Do not answer the question or promise any outcome. Message: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## Measuring service

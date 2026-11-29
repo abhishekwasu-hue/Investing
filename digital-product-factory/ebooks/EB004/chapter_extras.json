@@ -1,0 +1,144 @@
+{
+ "part": {
+  "1": "I",
+  "2": "I",
+  "3": "I",
+  "4": "II",
+  "5": "II",
+  "6": "II",
+  "7": "III",
+  "8": "III",
+  "9": "III",
+  "10": "IV"
+ },
+ "1": {
+  "objectives": [
+   "Describe the five parts of a marketing system.",
+   "Choose one primary channel for a 90-day cycle.",
+   "Trace every claim to a source."
+  ],
+  "takeaways": [
+   "Marketing is a system: audience, offer, content, distribution and measurement.",
+   "One primary channel at a time keeps results readable.",
+   "No claim without a source."
+  ],
+  "assignment": "Write the five parts for your business in one line each and name the person who approves claims."
+ },
+ "2": {
+  "objectives": [
+   "Write an audience card from real material.",
+   "Read at least twenty original questions yourself.",
+   "Choose one primary audience with a written reason."
+  ],
+  "takeaways": [
+   "Build the audience card from customer questions and objections, not from a template.",
+   "Read the originals before trusting any AI grouping.",
+   "One audience per cycle."
+  ],
+  "assignment": "Collect twenty real questions, group them by hand, and complete the audience card for your primary audience."
+ },
+ "3": {
+  "objectives": [
+   "Write an offer statement in five fields.",
+   "Describe alternatives with their cost and gap.",
+   "Rank proof by how it can be traced."
+  ],
+  "takeaways": [
+   "State price basis, not a price that will change.",
+   "Every alternative gets a 'not claimed' line.",
+   "Use only proof you can trace and date."
+  ],
+  "assignment": "Write your offer statement and an alternatives table with three rows. Test the statement against the claim check."
+ },
+ "4": {
+  "objectives": [
+   "Plan content pillars from audience questions.",
+   "Run the six-step production cycle.",
+   "Mark every factual sentence for checking."
+  ],
+  "takeaways": [
+   "Each pillar answers a question from the audience card.",
+   "Briefs list the facts a piece may use.",
+   "Publish only after the claims check."
+  ],
+  "assignment": "Write one brief from a synthetic fact list and produce a draft with [FACT n] markers. Check each marker against the list."
+ },
+ "5": {
+  "objectives": [
+   "Score channels against four rules.",
+   "Set a cadence written as a number and a day.",
+   "Check consent before building an email list."
+  ],
+  "takeaways": [
+   "Channel choice follows audience presence, sustainability, measurability and ownership.",
+   "A missed cadence is information for the log.",
+   "Collect addresses only with consent and a stated purpose."
+  ],
+  "assignment": "Score three channels, choose one primary and one secondary, and write the cadence as a number and a day."
+ },
+ "6": {
+  "objectives": [
+   "Keep a claims register with source, date and approver.",
+   "Use an approval step for every claim.",
+   "Set brand standards and image licence records."
+  ],
+  "takeaways": [
+   "AI output is never an approval source.",
+   "Testimonials need written permission on file.",
+   "Withdrawn claims are checked everywhere they were used."
+  ],
+  "assignment": "Audit one published post against your claims register. Remove or source every unregistered claim and record the change."
+ },
+ "7": {
+  "objectives": [
+   "Choose two or three measures from response and outcome layers.",
+   "Write a definition and source for every measure.",
+   "Set a keep, change or stop rule before the cycle."
+  ],
+  "takeaways": [
+   "Activity does not prove results.",
+   "Do not change definitions mid-cycle.",
+   "Change the process before the channel."
+  ],
+  "assignment": "Define three measures with formulas and sources, and write the keep, change or stop rule before you start."
+ },
+ "8": {
+  "objectives": [
+   "Write a test card with one change and a minimum volume.",
+   "Set a spend cap in advance and keep to it.",
+   "Record unclear results as unclear."
+  ],
+  "takeaways": [
+   "One change per test.",
+   "An unclear result is a result.",
+   "Do not raise a cap mid-test to reach a number."
+  ],
+  "assignment": "Write a test card for one idea with a cap, a single change, a measure and a minimum volume. Do not run it until the card is complete."
+ },
+ "9": {
+  "objectives": [
+   "Write a one-page voice card.",
+   "Run the four-question editing pass on every draft.",
+   "Review drift monthly."
+  ],
+  "takeaways": [
+   "A voice card attached to every brief improves consistency most.",
+   "Generic phrasing is the sign of unedited drafts.",
+   "Update the words-to-avoid list after each review."
+  ],
+  "assignment": "Write a voice card and edit one AI draft with the four questions, recording every change."
+ },
+ "10": {
+  "objectives": [
+   "Run the four phases of the 90-day cycle.",
+   "Write an exit check for each phase.",
+   "Plan the next cycle's single test."
+  ],
+  "takeaways": [
+   "Each phase ends with a written exit check.",
+   "Decisions are written with reasons.",
+   "Plan the next test before the cycle ends."
+  ],
+  "assignment": "Complete the 90-day summary sheet for your business, including the exit check and the next test."
+ }
+}

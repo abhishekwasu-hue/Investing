@@ -25,6 +25,7 @@ Set a threshold, in value, above which every variance is investigated. Investiga
 
 ```
 From this count sheet (item, system quantity, counted quantity, unit cost), calculate each variance (counted minus system), the value of each variance (variance times unit cost), and the total. List items with a value above [threshold]. Do not assign a cause. Count sheet: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## Keeping shrinkage in proportion

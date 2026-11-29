@@ -30,6 +30,7 @@ The log is what makes measurement possible in Chapter 8.
 
 ```
 Format: [name of format, e.g. checklist of six items]. Pillar: [name]. Question answered: [question]. Facts you may use (only these): [paste]. Write the draft in the format. Mark every sentence that states a fact with [FACT n] and number the facts. If a fact you need is missing, write [NEEDED: description] instead of inventing it.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 The [FACT n] marks give the checker a direct route to each source.

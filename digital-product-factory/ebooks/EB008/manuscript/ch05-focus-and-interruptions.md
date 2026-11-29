@@ -32,6 +32,7 @@ AI tools are themselves an interruption if you open them every few minutes. Use 
 
 ```
 Here are my questions for this batch (numbered). For each, give a short answer, state how sure you are (High, Medium, Low) and why, and say what source would confirm it. Do not invent sources. Questions: [paste]
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## Hypothetical example

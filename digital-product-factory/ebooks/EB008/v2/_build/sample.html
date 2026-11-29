@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AI Productivity for Entrepreneurs — Sample</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{
+--navy:#1B2A4A; --royal:#2F5DBA; --emerald:#1E8E5A; --purple:#6B3FA0;
+--orange:#E8772E; --gold:#D9A400; --red:#B3261E; --grey:#F2F4F7; --grey-ink:#4A5366; --ink:#1E2433;
+}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+html,body{background:#fff}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.2pt;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:21pt;margin:0 0 10pt;padding:10pt 0 8pt;border-bottom:4px solid var(--royal);page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:12.5pt;margin:16pt 0 5pt;padding-left:7pt;border-left:4px solid var(--royal);page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--royal);font-size:10.8pt;margin:11pt 0 3pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--purple);font-size:9.4pt;margin:9pt 0 3pt;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 6pt}
+a{color:var(--royal);text-decoration:none}
+strong{color:var(--navy)}
+pre{background:#F6F2FB;border:1px solid #D8C9EC;border-left:4px solid var(--purple);padding:7pt 9pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.2pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:4px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;background:var(--grey);padding:0 2px;border-radius:2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:6pt 0 9pt;font-size:8.6pt}
+th{background:var(--navy);color:#fff;text-align:left;padding:4pt 5pt;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600}
+td{border-bottom:1px solid #D9DEE7;padding:3.5pt 5pt;vertical-align:top}
+tr:nth-child(even) td{background:#FAFBFD}
+tr{page-break-inside:avoid}
+ul,ol{margin:0 0 7pt 16pt;padding:0}li{margin-bottom:2.5pt}
+figure{margin:8pt 0 10pt;page-break-inside:avoid;text-align:center}
+img{max-width:100%;height:auto}
+figcaption{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;color:var(--grey-ink);margin-top:3pt}
+.objectives{border-left:5px solid var(--gold);background:#FFF9E6;padding:7pt 10pt;margin:6pt 0 10pt;page-break-inside:avoid}
+.takeaway{border-left:5px solid var(--emerald);background:#EAF7F0;padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.example{border-left:5px solid var(--emerald);background:#F3FBF7;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.prompt{border-left:5px solid var(--purple);background:#F7F3FC;padding:6pt 10pt 4pt;margin:8pt 0;page-break-inside:avoid}
+.tip{border-left:5px solid var(--orange);background:#FFF4EC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.warning{border-left:5px solid var(--red);background:#FDEEEC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.checklist{border:1px solid #C9D2E0;background:var(--grey);padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.assignment{border:2px dashed var(--royal);padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.box-title{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:8.3pt;letter-spacing:.4px;text-transform:uppercase;margin:0 0 3pt}
+.objectives .box-title{color:#8A6500}.takeaway .box-title{color:var(--emerald)}.example .box-title{color:var(--emerald)}
+.prompt .box-title{color:var(--purple)}.tip .box-title{color:#B85214}.warning .box-title{color:var(--red)}
+.checklist .box-title{color:var(--navy)}.assignment .box-title{color:var(--royal)}
+.chapter-tag{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;font-weight:700;letter-spacing:.6px;color:#fff;padding:2pt 7pt;border-radius:3px;display:inline-block;margin-bottom:6pt}
+.part-royal .chapter-tag{background:var(--royal)} .part-emerald .chapter-tag{background:var(--emerald)}
+.part-orange .chapter-tag{background:#C8561A} .part-navy .chapter-tag{background:var(--navy)}
+nav#TOC ul{list-style:none;margin:0;padding:0}
+nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.4pt;border-bottom:1px dotted #D0D6E2;padding-bottom:2pt}
+nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">AI Productivity for Entrepreneurs — Sample</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#about-this-edition" id="toc-about-this-edition">About this
+edition</a></li>
+<li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
+<li><a href="#chapter-1-why-productivity-systems-fail" id="toc-chapter-1-why-productivity-systems-fail">Chapter 1: Why
+Productivity Systems Fail</a></li>
+<li><a href="#chapter-2-the-time-audit" id="toc-chapter-2-the-time-audit">Chapter 2: The Time Audit</a></li>
+</ul>
+</nav>
+<h1 id="about-this-edition">About this edition</h1>
+<p>This book is about the individual entrepreneur’s own working day:
+capturing what needs doing, deciding what matters, protecting focus,
+measuring where time actually goes, and using AI tools without losing
+control of quality or attention.</p>
+<p>It is not the business operating model (EB002) or the functions of a
+business (EB001). It is the personal layer that makes those possible,
+and it avoids the common trap of adding tools to a day that has no
+structure.</p>
+<p><strong>How to use it.</strong> Start with the time audit in Chapter
+2, then build the capture and triage system in Chapters 3–4. Use the
+focus and review chapters to keep it running.</p>
+<h2 id="how-to-read-the-colour-system">How to read the colour
+system</h2>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<p>Gold: what you will be able to do by the end of the chapter.</p>
+</div>
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<p>Green: the points to keep, and practical examples.</p>
+</div>
+<div class="prompt">
+<div class="box-title">
+<p>Prompt</p>
+</div>
+<p>Purple: copy-ready AI prompts. Each is marked untested unless a test
+record is given.</p>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning</p>
+</div>
+<p>Red: risks, warnings and common mistakes.</p>
+</div>
+<h2 id="testing-status-of-this-edition">Testing status of this
+edition</h2>
+<p>Prompts in this edition have <strong>not</strong> been run against
+live AI services. Each is marked untested. Record your own results on
+the test-tracking sheet supplied with the book.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>General educational guidance on personal productivity. This book is
+not medical, psychological or occupational health advice. If work
+pressure affects your health or wellbeing, speak to a qualified health
+professional.</p>
+<p><em>Author and publishing imprint: pending owner decision. No author
+name or imprint is printed in this edition.</em></p>
+<section id="chapter-1-why-productivity-systems-fail" class="part-royal">
+<h1>Chapter 1: Why Productivity Systems Fail</h1>
+<div class="chapter-tag">
+<p>PART I · CHAPTER 1</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Name the four failure patterns in personal systems.</li>
+<li>Apply the four triage outcomes.</li>
+<li>Use one capture inbox.</li>
+</ul>
+</div>
+<p>Most entrepreneurs who struggle with productivity do not lack tools.
+They have a calendar, a task app, a notes app, a chat assistant and
+several inboxes, and still feel that every day is reactive. Adding
+another tool usually adds another place to look. This chapter explains
+the common failure patterns, and sets the principle the rest of the book
+follows: a system works when it has one place to capture, one rule to
+decide, protected time to act, and a regular review.</p>
+<h2 id="four-common-failure-patterns">Four common failure patterns</h2>
+<ol type="1">
+<li><strong>Many capture points.</strong> Ideas and tasks land in email,
+chat, notes, paper and in the head. Nothing is complete because nothing
+is in one place.</li>
+<li><strong>No decision rule.</strong> Every item is treated as urgent,
+so the day follows the loudest message.</li>
+<li><strong>Planning without measurement.</strong> The calendar shows
+what was planned, not what happened. The gap is never seen.</li>
+<li><strong>Tools before rules.</strong> A new assistant is added before
+the owner has decided what it may do, so its output joins the pile.</li>
+</ol>
+<h2 id="the-principle-one-system-four-steps">The principle: one system,
+four steps</h2>
+<ul>
+<li><strong>Capture:</strong> everything goes into one inbox, once.</li>
+<li><strong>Triage:</strong> every item gets one of four outcomes
+(below).</li>
+<li><strong>Focus:</strong> the day is planned around protected blocks,
+not the inbox.</li>
+<li><strong>Review:</strong> the system is checked against measured
+time, and adjusted.</li>
+</ul>
+<h2 id="the-four-outcomes-of-triage">The four outcomes of triage</h2>
+<p>Every item ends in one of four states:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Outcome</th>
+<th>Meaning</th>
+<th>What happens next</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Do now</td>
+<td>Under two minutes, or due today</td>
+<td>Done at once or scheduled today</td>
+</tr>
+<tr class="even">
+<td>Schedule</td>
+<td>Needs a block of time</td>
+<td>Placed in a focus block with a date</td>
+</tr>
+<tr class="odd">
+<td>Delegate</td>
+<td>Someone or some tool can do it</td>
+<td>Given a clear brief and a check date</td>
+</tr>
+<tr class="even">
+<td>Drop or file</td>
+<td>Not needed, or reference only</td>
+<td>Deleted or filed with a label</td>
+</tr>
+</tbody>
+</table>
+<p>No item stays without one of these outcomes. “Maybe later” is not an
+outcome.</p>
+<h2 id="a-hypothetical-example">A hypothetical example</h2>
+<p><em>A hypothetical independent translator (“Elif Demir”, a fictional
+name) had her tasks in five places. In a week she counted 67 open items,
+many duplicated across places. She moved everything to one inbox and
+applied the four outcomes. Within the week, 22 items were dropped and 19
+were scheduled; the remaining items were done or delegated.</em></p>
+<p>The numbers belong to the example only.</p>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I can name every place where tasks
+currently arrive.</label></li>
+<li><label><input type="checkbox"></input>I have chosen one capture
+inbox.</label></li>
+<li><label><input type="checkbox"></input>I know the four triage
+outcomes.</label></li>
+<li><label><input type="checkbox"></input>I have a weekly review in my
+calendar.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Starting with a new app.</strong></li>
+<li><strong>Using “maybe” as a status.</strong></li>
+<li><strong>Reviewing only the plan, not what happened.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Adding tools to a day without structure adds places to look.</li>
+<li>Every item ends as do now, schedule, delegate, or drop or file.</li>
+<li>‘Maybe later’ is not an outcome.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>List every place tasks currently arrive and move them to one inbox
+for a week, applying the four outcomes.</p>
+</div>
+</div>
+</section>
+<section id="chapter-2-the-time-audit" class="part-royal">
+<h1>Chapter 2: The Time Audit</h1>
+<div class="chapter-tag">
+<p>PART I · CHAPTER 2</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Run a one-week time audit with fixed categories.</li>
+<li>Calculate shares of logged time.</li>
+<li>Check logged hours against the hours you worked.</li>
+</ul>
+</div>
+<p>You cannot manage time you have not measured. A time audit records
+where your working hours actually go over a set period, usually one
+week. It usually surprises people: the time spent on email and messages
+is often larger than expected, and creative or strategic work is
+smaller. The audit gives you the baseline for every change in this
+book.</p>
+<h2 id="how-to-run-a-one-week-audit">How to run a one-week audit</h2>
+<ol type="1">
+<li>Choose a normal week, not a holiday or a crisis week.</li>
+<li>Keep a simple log: start time, end time, and category, for every
+block of work, including interruptions.</li>
+<li>Use five to seven categories, such as: client work, business admin,
+sales and marketing, learning, messages and email, and personal. Write
+the list before the week starts and do not change it during the
+week.</li>
+<li>At the end of each day, add up the time per category and note
+anything unusual.</li>
+</ol>
+<p>A log kept on paper or in a notes app is enough. Accuracy matters
+more than detail. Round to five minutes.</p>
+<h2 id="calculating-the-shares">Calculating the shares</h2>
+<p>The worksheet in this package (EB008_time_audit.xlsx) calculates the
+total hours per category and the share of the week each one takes. The
+formula is simple:</p>
+<p><strong>Share = category hours ÷ total logged hours</strong></p>
+<p>Check the total against your own sense of the week. If the total
+logged hours are far below the hours you worked, the log is incomplete;
+fix it before drawing any conclusion.</p>
+<h2 id="what-to-look-for">What to look for</h2>
+<ul>
+<li><strong>Messages and email:</strong> compare the share with the
+share you consider necessary for your work.</li>
+<li><strong>Creative or revenue-producing work:</strong> check whether
+it has protected time at the start of the day or only what remains.</li>
+<li><strong>Unlogged gaps:</strong> where time is missing, look for
+switching costs or interruptions you did not record.</li>
+</ul>
+<p>Do not decide on the basis of one week. Repeat the audit once a
+quarter, and compare the shares.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>From this time log (date, start, end, category), calculate the total minutes per category, the total logged minutes, and each category&#39;s share of the total (show arithmetic). List any day where logged time is under six hours, and any category with no entries. Do not judge whether the shares are acceptable. Log: [paste]</code></pre>
+</div>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical web developer (“Tomas Lindqvist”, a fictional
+name) logged a week and found that email and messages took 18 percent of
+his logged time, with interruptions adding another 9 percent. Client
+development was 41 percent. He kept the audit as a baseline and set a
+single change for the next week: a fixed two-slot message check,
+described in Chapter 5.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The audit covers a normal
+week.</label></li>
+<li><label><input type="checkbox"></input>Categories are set before the week
+starts.</label></li>
+<li><label><input type="checkbox"></input>Logged hours are checked against the
+working hours I actually did.</label></li>
+<li><label><input type="checkbox"></input>Shares are calculated with the
+worksheet and recorded.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Logging only the big blocks.</strong></li>
+<li><strong>Changing categories mid-week.</strong></li>
+<li><strong>Drawing conclusions from one week alone.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Measure before you change anything.</li>
+<li>Categories are fixed before the week starts.</li>
+<li>Repeat the audit quarterly and compare shares.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Run a one-week audit with five categories and calculate each
+category’s share with the worksheet.</p>
+</div>
+</div>
+</section>
+<p><em>This is a sample. The full edition contains all chapters,
+references and the glossary.</em></p>
+</body>
+</html>

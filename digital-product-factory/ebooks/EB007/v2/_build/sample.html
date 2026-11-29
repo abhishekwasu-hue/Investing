@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AI Automation for Retail Businesses — Sample</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{
+--navy:#1B2A4A; --royal:#2F5DBA; --emerald:#1E8E5A; --purple:#6B3FA0;
+--orange:#E8772E; --gold:#D9A400; --red:#B3261E; --grey:#F2F4F7; --grey-ink:#4A5366; --ink:#1E2433;
+}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+html,body{background:#fff}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.2pt;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:21pt;margin:0 0 10pt;padding:10pt 0 8pt;border-bottom:4px solid var(--royal);page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:12.5pt;margin:16pt 0 5pt;padding-left:7pt;border-left:4px solid var(--royal);page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--royal);font-size:10.8pt;margin:11pt 0 3pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--purple);font-size:9.4pt;margin:9pt 0 3pt;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 6pt}
+a{color:var(--royal);text-decoration:none}
+strong{color:var(--navy)}
+pre{background:#F6F2FB;border:1px solid #D8C9EC;border-left:4px solid var(--purple);padding:7pt 9pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.2pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:4px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;background:var(--grey);padding:0 2px;border-radius:2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:6pt 0 9pt;font-size:8.6pt}
+th{background:var(--navy);color:#fff;text-align:left;padding:4pt 5pt;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600}
+td{border-bottom:1px solid #D9DEE7;padding:3.5pt 5pt;vertical-align:top}
+tr:nth-child(even) td{background:#FAFBFD}
+tr{page-break-inside:avoid}
+ul,ol{margin:0 0 7pt 16pt;padding:0}li{margin-bottom:2.5pt}
+figure{margin:8pt 0 10pt;page-break-inside:avoid;text-align:center}
+img{max-width:100%;height:auto}
+figcaption{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;color:var(--grey-ink);margin-top:3pt}
+.objectives{border-left:5px solid var(--gold);background:#FFF9E6;padding:7pt 10pt;margin:6pt 0 10pt;page-break-inside:avoid}
+.takeaway{border-left:5px solid var(--emerald);background:#EAF7F0;padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.example{border-left:5px solid var(--emerald);background:#F3FBF7;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.prompt{border-left:5px solid var(--purple);background:#F7F3FC;padding:6pt 10pt 4pt;margin:8pt 0;page-break-inside:avoid}
+.tip{border-left:5px solid var(--orange);background:#FFF4EC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.warning{border-left:5px solid var(--red);background:#FDEEEC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.checklist{border:1px solid #C9D2E0;background:var(--grey);padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.assignment{border:2px dashed var(--royal);padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.box-title{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:8.3pt;letter-spacing:.4px;text-transform:uppercase;margin:0 0 3pt}
+.objectives .box-title{color:#8A6500}.takeaway .box-title{color:var(--emerald)}.example .box-title{color:var(--emerald)}
+.prompt .box-title{color:var(--purple)}.tip .box-title{color:#B85214}.warning .box-title{color:var(--red)}
+.checklist .box-title{color:var(--navy)}.assignment .box-title{color:var(--royal)}
+.chapter-tag{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;font-weight:700;letter-spacing:.6px;color:#fff;padding:2pt 7pt;border-radius:3px;display:inline-block;margin-bottom:6pt}
+.part-royal .chapter-tag{background:var(--royal)} .part-emerald .chapter-tag{background:var(--emerald)}
+.part-orange .chapter-tag{background:#C8561A} .part-navy .chapter-tag{background:var(--navy)}
+nav#TOC ul{list-style:none;margin:0;padding:0}
+nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.4pt;border-bottom:1px dotted #D0D6E2;padding-bottom:2pt}
+nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">AI Automation for Retail Businesses — Sample</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#about-this-edition" id="toc-about-this-edition">About this
+edition</a></li>
+<li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
+<li><a href="#chapter-1-mapping-your-retail-routines" id="toc-chapter-1-mapping-your-retail-routines">Chapter 1: Mapping Your
+Retail Routines</a></li>
+<li><a href="#chapter-2-product-data-quality" id="toc-chapter-2-product-data-quality">Chapter 2: Product Data
+Quality</a></li>
+</ul>
+</nav>
+<h1 id="about-this-edition">About this edition</h1>
+<p>This guide is for owners and managers of small shops, including
+physical stores, online shops and businesses selling through
+marketplaces. It shows which retail operations tasks can be automated
+with AI-assisted tools, which must keep a person’s approval, and how to
+check each result by hand.</p>
+<p>The focus is operations: product data, stock counts, replenishment,
+purchase orders, returns, pricing guardrails and omnichannel stock.
+Single-task recipes are in EB003, and general business operations are in
+EB001 Chapter 10. This book is about retail-specific routines and the
+controls that make automation safe.</p>
+<p><strong>How to use it.</strong> Map your current routines in Chapter
+1, fix your product data (Chapter 2), then add one automation at a time
+using the rollout in Chapter 10.</p>
+<h2 id="how-to-read-the-colour-system">How to read the colour
+system</h2>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<p>Gold: what you will be able to do by the end of the chapter.</p>
+</div>
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<p>Green: the points to keep, and practical examples.</p>
+</div>
+<div class="prompt">
+<div class="box-title">
+<p>Prompt</p>
+</div>
+<p>Purple: copy-ready AI prompts. Each is marked untested unless a test
+record is given.</p>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning</p>
+</div>
+<p>Red: risks, warnings and common mistakes.</p>
+</div>
+<h2 id="testing-status-of-this-edition">Testing status of this
+edition</h2>
+<p>Prompts in this edition have <strong>not</strong> been run against
+live AI services. Each is marked untested. Record your own results on
+the test-tracking sheet supplied with the book.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>General educational guidance. Consumer-protection, pricing,
+product-safety, labelling, data-protection and marketplace rules differ
+by country and platform and change over time. Check the rules that apply
+to your products and market before automating any price or customer
+communication.</p>
+<p><em>Author and publishing imprint: pending owner decision. No author
+name or imprint is printed in this edition.</em></p>
+<section id="chapter-1-mapping-your-retail-routines" class="part-royal">
+<h1>Chapter 1: Mapping Your Retail Routines</h1>
+<div class="chapter-tag">
+<p>PART I · CHAPTER 1</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Map every retail routine with frequency, owner and risk.</li>
+<li>Score routines for automation.</li>
+<li>Keep approval gates on high-risk routines.</li>
+</ul>
+</div>
+<p>Retail is a set of repeating routines: receiving stock, pricing,
+selling, counting, ordering, handling returns and answering customers.
+Most small shops run these routines from memory, which works until staff
+change or volume grows. Automation should start with a map of these
+routines, because the map shows which steps are repetitive enough to
+automate and which carry risk that needs a person.</p>
+<h2 id="the-routine-map">The routine map</h2>
+<p>For each routine, record one line in a table:</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Routine</th>
+<th>Frequency</th>
+<th>Owner</th>
+<th>Systems used</th>
+<th>Time per cycle</th>
+<th>Main error</th>
+<th>Risk if wrong</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Receive delivery</td>
+<td>Weekly</td>
+<td>Stock lead</td>
+<td>Paper note, spreadsheet</td>
+<td>45 min</td>
+<td>Quantity mismatch</td>
+<td>Low</td>
+</tr>
+<tr class="even">
+<td>Update prices</td>
+<td>Monthly</td>
+<td>Owner</td>
+<td>Price list, till</td>
+<td>60 min</td>
+<td>Old price on shelf</td>
+<td>High</td>
+</tr>
+<tr class="odd">
+<td>Reorder</td>
+<td>Weekly</td>
+<td>Owner</td>
+<td>Stock sheet, supplier email</td>
+<td>30 min</td>
+<td>Stock-out</td>
+<td>High</td>
+</tr>
+<tr class="even">
+<td>Count stock</td>
+<td>Monthly</td>
+<td>Stock lead</td>
+<td>Count sheet</td>
+<td>4 h</td>
+<td>Counting error</td>
+<td>Medium</td>
+</tr>
+<tr class="odd">
+<td>Handle returns</td>
+<td>Daily</td>
+<td>Any staff</td>
+<td>Till, return note</td>
+<td>5 min each</td>
+<td>Refund error</td>
+<td>High</td>
+</tr>
+</tbody>
+</table>
+<p>Fill the table with your own figures. The time column should come
+from a timer over at least two cycles, not from memory.</p>
+<h2 id="what-to-automate-first">What to automate first</h2>
+<p>Score each routine on four criteria from 1 to 3:</p>
+<ol type="1">
+<li><strong>Repetition:</strong> how often the same steps happen.</li>
+<li><strong>Structure:</strong> whether inputs and outputs are
+predictable.</li>
+<li><strong>Error cost:</strong> what a mistake costs in money or
+customer trust (low scores are better to automate).</li>
+<li><strong>Data readiness:</strong> whether the data needed exists in
+one place.</li>
+</ol>
+<p>Automate first where repetition and structure are high and error cost
+is low. Routines with high error cost (pricing, refunds) keep an
+approval gate even when AI assists.</p>
+<h2 id="three-kinds-of-task">Three kinds of task</h2>
+<ul>
+<li><strong>Draft and check tasks:</strong> the tool drafts; a person
+checks and sends (order emails, replies, descriptions).</li>
+<li><strong>Calculate and flag tasks:</strong> the tool calculates from
+data you supply and flags exceptions (reorder points, count
+variances).</li>
+<li><strong>Decide tasks:</strong> a person decides; the tool may only
+summarise options (prices, clearance, supplier choice).</li>
+</ul>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical independent homeware shop (“Hearth &amp; Home”, a
+fictional name) mapped eight routines. Replenishment and count variance
+were scored as high-repetition and well-structured, so they were
+automated first. Price changes were scored high on error cost, so they
+stayed manual with an approval step. The owner’s timer showed that
+counting took four hours a month before the change; the measure is kept
+in Chapter 10.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every routine in the shop is listed
+with owner and frequency.</label></li>
+<li><label><input type="checkbox"></input>Times are measured over at least two
+cycles.</label></li>
+<li><label><input type="checkbox"></input>Each routine has a score on the four
+criteria.</label></li>
+<li><label><input type="checkbox"></input>High error-cost routines have an
+approval gate written in.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Automating the most visible routine rather than the most
+repetitive.</strong></li>
+<li><strong>Scoring from memory without timing the
+routine.</strong></li>
+<li><strong>No approval gate for prices or refunds.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Measure routine time over two cycles, not from memory.</li>
+<li>Automate repetitive, well-structured, low-error-cost routines
+first.</li>
+<li>Prices and refunds keep an approval gate.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Map eight routines in your shop with time and risk, and score each on
+the four criteria.</p>
+</div>
+</div>
+</section>
+<section id="chapter-2-product-data-quality" class="part-royal">
+<h1>Chapter 2: Product Data Quality</h1>
+<div class="chapter-tag">
+<p>PART I · CHAPTER 2</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Write a product data standard.</li>
+<li>Find inconsistencies without changing them.</li>
+<li>Log every change with old and new values.</li>
+</ul>
+</div>
+<p>Every retail automation depends on product data: SKUs, names, sizes,
+colours, prices, costs, suppliers and stock locations. If the data is
+inconsistent, automated replenishment, listings and reports are
+inconsistent too. Data quality work is the first and least glamorous
+step, and AI tools are useful here, because they can find
+inconsistencies quickly, as long as a person approves every change.</p>
+<h2 id="the-product-data-standard">The product data standard</h2>
+<p>Write one standard for each product record. A simple version has
+these fields, each with a rule:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>SKU</td>
+<td>Unique; never reused after a product is discontinued</td>
+</tr>
+<tr class="even">
+<td>Name</td>
+<td>Follows the naming pattern: type, attribute, size (for example, “Oak
+Shelf 80 cm”)</td>
+</tr>
+<tr class="odd">
+<td>Attributes</td>
+<td>Colour, size and material from fixed lists</td>
+</tr>
+<tr class="even">
+<td>Cost price</td>
+<td>The supplier price excluding tax, dated</td>
+</tr>
+<tr class="odd">
+<td>Selling price</td>
+<td>The current price, dated, matching the price list</td>
+</tr>
+<tr class="even">
+<td>Supplier</td>
+<td>One named primary supplier, with supplier code</td>
+</tr>
+<tr class="odd">
+<td>Stock location</td>
+<td>Shop floor, back room, online warehouse</td>
+</tr>
+<tr class="even">
+<td>Status</td>
+<td>Active, seasonal, discontinued</td>
+</tr>
+</tbody>
+</table>
+<h2 id="finding-inconsistencies">Finding inconsistencies</h2>
+<p>Export the product list and check for:</p>
+<ul>
+<li>duplicate SKUs or near-duplicate names;</li>
+<li>missing attributes;</li>
+<li>prices that differ between the price list and the shelf label;</li>
+<li>costs that changed without a dated record;</li>
+<li>discontinued items still shown as active.</li>
+</ul>
+<p>AI can help find these by comparing rows against the rules. The
+output is a list for review, not a set of changes.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Here are product records (CSV below) and the product data standard. For each record, list each breach of the standard by row number and field, with the rule breached. Do not correct any value. List possible duplicates as pairs of row numbers with the reason. Standard: [paste]. Records: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="changing-data-safely">Changing data safely</h2>
+<p>Make changes in a copy of the product list. Record each change with
+the old value, the new value, the date, the person who approved it, and
+the reason. Import the changed file only after a sample of ten records
+has been checked against the source documents (supplier invoice, price
+list).</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical stationery shop (“Paper Lantern”, a fictional
+name) found 41 products with prices that differed between the till and
+the price list. The owner checked the price list against the most recent
+supplier invoices, corrected 36 entries, and recorded the four others as
+queries for the supplier. After the import, a sample of ten products
+matched the invoices.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The product data standard is written
+and used.</label></li>
+<li><label><input type="checkbox"></input>Inconsistencies are listed for
+review, not changed automatically.</label></li>
+<li><label><input type="checkbox"></input>Changes are logged with old value,
+new value, date and approver.</label></li>
+<li><label><input type="checkbox"></input>A sample of records is checked
+against source documents before import.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Automated bulk edits without a copy and a sample
+check.</strong></li>
+<li><strong>Reusing SKUs.</strong></li>
+<li><strong>Prices with no date.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Work on a copy and sample ten records before import.</li>
+<li>Reused SKUs cause errors across channels.</li>
+<li>Prices need a date.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Check twenty synthetic product records against the standard and list
+each breach by row and field.</p>
+</div>
+</div>
+</section>
+<p><em>This is a sample. The full edition contains all chapters,
+references and the glossary.</em></p>
+</body>
+</html>

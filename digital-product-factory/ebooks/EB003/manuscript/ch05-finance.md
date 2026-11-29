@@ -33,6 +33,7 @@ Write three payment reminders for invoice [number], amount [amount and currency]
 **Prompt (untested in this environment):**
 ```
 Chart of accounts: [paste list]. For each supplier below, suggest one account from the list with High, Medium or Low confidence and a 10-word reason. Do not decide tax treatment. Suppliers: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 44. Monthly variance explanation
@@ -44,6 +45,7 @@ Chart of accounts: [paste list]. For each supplier below, suggest one account fr
 **Prompt (untested in this environment):**
 ```
 Budget and actual by line (table below). List the three largest variances (actual minus budget) with the arithmetic. For each, write "CAUSE: OWNER TO CONFIRM". Do not speculate about causes. Table: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 45. Cash-flow scenario table
@@ -55,6 +57,8 @@ Budget and actual by line (table below). List the three largest variances (actua
 **Prompt (untested in this environment):**
 ```
 Here is my monthly cash table (below). Create two scenarios: (A) one customer pays 30 days late, (B) a cost rises by 10%. For each scenario, give closing cash for each month with arithmetic. Table: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 46. Quote margin check
@@ -77,6 +81,8 @@ Quoted price: [amount]. Direct costs: [list with amounts]. Calculate total direc
 **Prompt (untested in this environment):**
 ```
 From this payment list, produce a verification checklist: each invoice matched to an approved record, each amount confirmed, each bank detail confirmed by a separate channel, and a total with arithmetic. Do not approve any payment. List: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 48. Receipt data to table
@@ -88,6 +94,8 @@ From this payment list, produce a verification checklist: each invoice matched t
 **Prompt (untested in this environment):**
 ```
 Extract from each receipt: date, supplier name, net amount, tax amount, total. If a field is missing, write "?". Add a column "Check" showing YES if net + tax = total, otherwise NO. Receipts: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## 49. Budget template variance
@@ -99,6 +107,8 @@ Extract from each receipt: date, supplier name, net amount, tax amount, total. I
 **Prompt (untested in this environment):**
 ```
 From this budget sheet data, state the total budget, total actual and total variance, with arithmetic shown. Name any line where actual exceeds budget by more than 10%. Data: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## 50. Subscription audit list
@@ -110,4 +120,5 @@ From this budget sheet data, state the total budget, total actual and total vari
 **Prompt (untested in this environment):**
 ```
 From these recurring charges, list each with monthly amount, annual amount (monthly times 12), and a blank column "Still used?". Add a total of annual amounts with arithmetic. Charges: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

@@ -26,6 +26,7 @@ The worksheet in this package (EB009_cost_and_test_log.xlsx) includes a cost cal
 
 ```
 For this automation: runs per day [number], days per month [number], billable steps per run [number, as the platform defines a billable step]. Included units in my plan [number], plan price [amount], overage rate per unit [amount]. Calculate monthly units, units above the included amount, and monthly cost. Show arithmetic. Do not assume any figure not given.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## Cost and value

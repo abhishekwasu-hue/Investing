@@ -24,6 +24,7 @@ AI can suggest a category for each enquiry from your list. The rule is that it s
 
 ```
 Classify the enquiry below into one of these categories only: [list your categories]. If it matches none, choose TRIAGE. Give the category, a confidence of High, Medium or Low, and the words in the enquiry that support your choice. Enquiry: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 ## Fair distribution

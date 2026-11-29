@@ -35,6 +35,7 @@ Hold a fifteen-minute review each week. Check three things: items past their nex
 
 ```
 From the record notes below, write a handoff note with five lines: Customer wants, Promised so far (quote each promise), Outstanding items, Key dates, Preferred contact. Add nothing that is not in the notes. If a line has no information, write "NONE RECORDED". Notes: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## Hypothetical example

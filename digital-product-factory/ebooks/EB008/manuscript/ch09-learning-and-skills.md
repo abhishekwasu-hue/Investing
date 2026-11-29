@@ -18,6 +18,8 @@ A tool can explain a concept, give a practice problem and mark your answer again
 
 ```
 I am learning [topic] to achieve this goal: [goal]. Give me one practice exercise at a time. After I answer, tell me whether my answer is correct and why, referring to the method I state. Do not give the answer before I try. If you are unsure about a fact, say so and name the official source to check.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Return the answer as short labelled sections, in plain text.
 ```
 
 ## Measuring learning

@@ -23,6 +23,7 @@ The arithmetic check is simple: net amount plus tax amount must equal the total.
 
 ```
 From the document text below, extract these fields exactly as printed: seller name, seller identifier, buyer name, buyer identifier, invoice number, invoice date, description lines, quantity, unit price, taxable value, tax lines (name, rate, amount), total. If a field is not printed, write "NOT PRINTED". Check that taxable value plus tax equals total and write YES or NO. Do not decide any tax rate or treatment. Document: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## Invoice sequence

@@ -35,3 +35,18 @@ A REVIEWER_DECIDED or IMPLEMENTED status is never owner approval.
 | Q27 | All | Which claims to verify against sources first in the fact-check pass (about 180 claim-bearing sentences)? | Verify vendor, legal and numeric claims first; remove what cannot be sourced. | OPEN (reviewer decision) | Fact-check gate | FACT_CHECK_REGISTER files |
 | Q28 | All | Is contact-sheet sampling enough for the visual gate, or is a full page-by-page render required before readiness? | Full page-by-page render not done; sampling only. | OPEN (reviewer decision) | Visual gate | — |
 | Q29 | EB001–EB010 | Producer proposal: keep the wrap fix and flow layout as the standard for business books. | Applied to all business books pending reviewer decision. | OPEN (producer proposal, awaiting reviewer decision) | Layout | theme.css |
+
+## Reviewer decisions — checkpoint 4 (4f474740)
+| ID | Decision (not owner approval) | Status |
+|---|---|---|
+| Q7/Q8 | Verify original survey and scope; remove unsupported statistics if unavailable. | REVIEWER_DECIDED |
+| Q15 | Prioritize substantive chapter improvements where gaps are evidenced; no blanket rewrite or padding. | REVIEWER_DECIDED |
+| Q22 | Show both weekly mean and weighted aggregate, labelled and fixture-tested. | REVIEWER_DECIDED |
+| Q23 | Verify official Google Sheets function references; distinguish documentation from execution. | REVIEWER_DECIDED |
+| Q24 | Accept natural end matter only after readable-page inspection; no padding. | REVIEWER_DECIDED |
+| Q25 | No EOQ expansion; source and validate existing policy. | REVIEWER_DECIDED |
+| Q27 | Prioritize legal, financial, numerical and vendor claims; all remaining claims still require disposition. | REVIEWER_DECIDED |
+| Q28 | Full readable page review required; contact sheets insufficient. | REVIEWER_DECIDED |
+| Q29 | Keep wrap fix and business flow layout subject to actual page QA. | REVIEWER_DECIDED |
+
+Evidence and implementation instructions: reviews/2026-11-29_CHECKPOINT4_EVIDENCE_HANDOFF_4f474740.md.

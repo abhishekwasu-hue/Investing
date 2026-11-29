@@ -5,7 +5,7 @@ Method: each chapter measured for words, numbered steps, a decision rule, a meas
 | Chapter | Words | Numbered steps | Decision-rule terms | Measure terms | Prompts | Action in V2.1 |
 |---|---|---|---|---|---|---|
 | ch01-understanding-ai.md | 940 | 4 | 1 | 4 | 0 | Reviewed. Kept (introduction). Added evidence labels to the Bookipi and FRBSF statements in the previous pass; no further change needed for V2.1. |
-| ch02-business-readiness.md | 988 | 5 | 1 | 6 | 0 | Revised: added the score-band decision table and the two readiness gaps that block any task. |
+| ch02-business-readiness.md | 988 | 5 | 1 | 6 | 0 | Revised (V2.1 review fix): replaced the score table with four rules applied in order that cover every score combination; timing wording separates the one-week estimate from the two-week baseline. |
 | ch03-choosing-ai-tools.md | 891 | 9 | 0 | 0 | 0 | Reviewed. Kept (criteria and trial method already concrete). Price text stays dated; verify on publication day. |
 | ch04-practical-prompt-engineer | 897 | 5 | 1 | 0 | 4 | Reviewed. Fixed an unsupported generalisation ("most poor output"); prompt clauses added (privacy, verification, output). |
 | ch05-ai-market-research.md | 808 | 5 | 2 | 2 | 1 | Revised table to five columns so it fits the page; reviewed gap method. Prompts clauses added. |

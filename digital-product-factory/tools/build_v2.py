@@ -157,7 +157,9 @@ def assemble_markdown():
     parts.append((MS / "16-references-glossary.md").read_text())
     body = "\n\n".join(parts)
     (TMP / "combined.md").write_text(body)
-    shutil.copy(TMP / "combined.md", out("md"))
+    # exported Markdown uses package-relative diagram paths (diagrams/<name>.svg), so it works after extraction
+    rel = re.sub(r"\((?:/[^)\s]*/)?diagrams/([^)\s]+\.svg)\)", lambda m: "(diagrams/" + m.group(1) + ")", body)
+    out("md").write_text(rel)
     return TMP / "combined.md"
 
 # ---------- Rendering ----------
@@ -288,6 +290,7 @@ def package():
     with zipfile.ZipFile(z, "w", zipfile.ZIP_DEFLATED) as zf:
         for f in files: zf.write(f, arcname=f.name)
         for f in extra: zf.write(f, arcname=f"source/{f.relative_to(V2)}")
+        for f in sorted(DIAG.glob("*.svg")): zf.write(f, arcname=f"diagrams/{f.name}")
     lines = []
     for f in sorted(OUT.iterdir()):
         if f.is_file() and f.name not in ("RELEASE_MANIFEST.sha256",):

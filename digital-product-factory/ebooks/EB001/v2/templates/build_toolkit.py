@@ -14,13 +14,13 @@ wb = openpyxl.Workbook()
 # 1 Readiness scorecard
 ws = wb.active; ws.title = "1 Readiness scorecard"
 title(ws, "AI Business Readiness Scorecard", "Score each task 1–5 (higher = better fit for a first AI task). Synthetic example rows.", "navy")
-ws.append([]); ws.append(["Task", "Time spent (1–5)", "Repeatability (1–5)", "Error cost (1–5, 5 = costly)", "Data sensitivity (1–5, 5 = sensitive)", "Total (time+repeat−error−sensitivity)", "Good first task?"])
+ws.append([]); ws.append(["Task", "Time spent (1–5, higher better)", "Repeatability (1–5, higher better)", "Error cost (1–5, higher worse)", "Data sensitivity (1–5, higher worse)", "Result (rules applied in order)", "Rule matched"])
 style_header(ws, 4, "royal")
 rows = [("Reply to routine enquiries",4,5,2,1),("Monthly bank reconciliation",3,4,4,4),("Weekly stock count summary",4,4,2,1),("Price changes",2,2,5,2)]
 for i, r in enumerate(rows, start=5):
-    ws.append(list(r) + [f"=B{i}+C{i}-D{i}-E{i}", f"=IF(AND(B{i}>=4,C{i}>=4,D{i}<=2,E{i}<=2),\"YES\",\"REVIEW FIRST\")"])
+    ws.append(list(r) + [f'=IF(OR(E{i}>=4,D{i}>=4),"Not a first task: review risk first",IF(AND(B{i}>=4,C{i}>=4,D{i}<=2,E{i}<=2),"Strong first task",IF(AND(B{i}>=3,C{i}>=3,D{i}<=3,E{i}<=3),"Possible, with review and checker","Weak first task")))', f'=IF(OR(E{i}>=4,D{i}>=4),1,IF(AND(B{i}>=4,C{i}>=4,D{i}<=2,E{i}<=2),2,IF(AND(B{i}>=3,C{i}>=3,D{i}<=3,E{i}<=3),3,4)))'])
 dv = DataValidation(type="whole", operator="between", formula1="1", formula2="5", allow_blank=True); ws.add_data_validation(dv); dv.add("B5:E20")
-ws.append([]); ws.append(["Rule: YES only when time ≥4, repeatability ≥4, error cost ≤2 and data sensitivity ≤2. Other tasks need stricter review."])
+ws.append([]); ws.append(["Rules are applied in order: 1 = error cost or sensitivity of 4+; 2 = strong (time≥4, repeat≥4, error≤2, sensitivity≤2); 3 = possible with review (all ≥3 / ≤3); 4 = weak. Scores are not added together."])
 for c, w in zip("ABCDEFG", [34, 16, 18, 22, 26, 26, 18]): ws.column_dimensions[c].width = w
 # 2 Tool comparison
 ws = wb.create_sheet("2 Tool comparison")

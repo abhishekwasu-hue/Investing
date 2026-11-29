@@ -36,7 +36,7 @@ Every AI task in this book follows three steps:
 | **Check** | You or a colleague | Confirms the refund amount and the policy wording |
 | **Decide** | You | Sends the reply, or changes it first |
 
-Write the "check" step into your process. Small businesses that skip it usually discover the problem through a customer complaint.
+Write the "check" step into your process. Without it, an error may first be noticed by a customer, which is the most costly place to find it.
 
 ## A hypothetical example (not a real business)
 
@@ -49,7 +49,7 @@ This example is hypothetical. Priya's figures are illustrative; measure your own
 - The Federal Reserve Bank of San Francisco's 2026 brief on its 2024 Small Business Credit Survey reports that **nearly 40% of respondents** said they were using or planning to use AI. The brief describes this as a qualitative baseline from survey respondents, not a weighted estimate for all small businesses.
 - A 2026 survey by Bookipi of 2,121 small business owners in 17 industries, collected in October 2025, found the highest use in marketing (36.2%) and customer service (36.1%), and lower use in finance (16.4%), inventory (10.9%) and HR (6.4%). It is a self-reported survey, and the sample is not stated to be representative of all small businesses.
 
-These numbers show that adoption is common but concentrated in a few areas. They do not show that AI will improve your profit. Chapter 14 explains how to measure that for yourself.
+Among the owners surveyed, use was concentrated in a few functions. These are self-reported survey results from respondents; they say nothing certain about your sector, and they do not show that AI will improve your profit. Chapter 14 explains how to measure that for yourself.
 
 ## Checklist: before you start using AI
 

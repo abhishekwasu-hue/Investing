@@ -9,7 +9,7 @@ Write down every task that happens more than once a month. Include small ones. A
 For each task, record:
 
 - **Frequency** (daily, weekly, monthly)
-- **Time taken** per occurrence (estimate, then check with a timer for one week)
+- **Time taken** per occurrence (give a first estimate now; the measured baseline in Step 5 takes two weeks)
 - **Who does it**
 - **What goes wrong** when it is done badly
 - **Whether it involves customer, staff or financial data**
@@ -25,7 +25,7 @@ Score each task from 1 to 5 on these four factors.
 | Error cost | Mistakes are harmless | Mistakes cost money, reputation or legal exposure |
 | Data sensitivity | Public information only | Personal, financial or confidential data |
 
-A useful first AI task scores **high on time and repeatability, and low on error cost and data sensitivity**. Tasks scoring high on sensitivity and error cost are not forbidden, but they need a stricter review process and should not be your first use of AI.
+A useful first AI task scores **high on time and repeatability, and low on error cost and data sensitivity**. The rules in 'What the score means' define this exactly. Tasks scoring high on sensitivity and error cost are not forbidden, but they need a stricter review process and should not be your first use of AI.
 
 ## Step 3: Check your data and records
 
@@ -65,16 +65,18 @@ Your goal should name the task, the current baseline, the target, the check and 
 
 ## What the score means
 
-Add the four factor scores for each task, using the scale from Step 2 (each factor 1–5, where a higher time spent and repeatability are better, and a higher error cost and data sensitivity are worse). Convert them into a decision:
+Score each task on the four factors (1–5). Note the direction: for **time spent** and **repeatability**, a higher score is better. For **error cost** and **data sensitivity**, a higher score is worse. Do not add the four numbers together; they do not measure the same thing. Apply the rules below **in order**. The first rule that matches decides, and every combination of scores falls under one rule.
 
-| Result | Reading | What to do next |
+| Order | Rule (scores as defined above) | Decision |
 |---|---|---|
-| Time ≥ 4, repeatability ≥ 4, error cost ≤ 2, sensitivity ≤ 2 | Strong first task | Start this task in the 90-day plan |
-| Time ≥ 4 and repeatability ≥ 4, but error cost or sensitivity is 3 or more | Valuable but risky | Start only after a written review step and a named checker exist |
-| Time or repeatability below 3 | Weak first task | Do not start with it; look for a task that repeats more often |
-| Data sensitivity 5 | Personal or confidential data | Deal with the data rules first (Chapter 13) |
+| 1 | Data sensitivity is 4 or 5, **or** error cost is 4 or 5 | Not a first task. Deal with the data or the error risk first (Chapter 13), then review the task design |
+| 2 | Time ≥ 4 **and** repeatability ≥ 4 **and** error cost ≤ 2 **and** sensitivity ≤ 2 | Strong first task. Start it in the 90-day plan |
+| 3 | Time ≥ 3 **and** repeatability ≥ 3 **and** error cost ≤ 3 **and** sensitivity ≤ 3 | Possible first task, only with a written review step and a named checker |
+| 4 | Anything else (for example, time or repeatability of 2 or less) | Weak first task. Choose one that repeats more often or takes more time |
 
-Two readiness gaps block any task: no written procedure, and no one named to check the output. Fix those before choosing a tool.
+Worked check: a task scored time 4, repeatability 4, error cost 2, sensitivity 2 matches rule 2. A task scored time 4, repeatability 4, error cost 3, sensitivity 1 fails rule 2 (error cost is above 2) and matches rule 3. A task scored time 5, repeatability 5, error cost 1, sensitivity 4 matches rule 1 before any other rule is considered.
+
+Two readiness gaps block any task whatever its score: no written procedure, and no one named to check the output. Fix those before choosing a tool.
 
 ## Readiness checklist
 

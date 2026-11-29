@@ -110,7 +110,7 @@ AI is not a single product, and it is not a person. It does not know your busine
 ## The working rule: draft, check, decide
 
 
-![Figure 1.1 — Every AI task in this book follows draft, check, decide. Conceptual diagram.](/home/user/Investing/digital-product-factory/ebooks/EB001/v2/diagrams/04-draft-check-decide.svg)
+![Figure 1.1 — Every AI task in this book follows draft, check, decide. Conceptual diagram.](diagrams/04-draft-check-decide.svg)
 
 Every AI task in this book follows three steps:
 
@@ -120,7 +120,7 @@ Every AI task in this book follows three steps:
 | **Check** | You or a colleague | Confirms the refund amount and the policy wording |
 | **Decide** | You | Sends the reply, or changes it first |
 
-Write the "check" step into your process. Small businesses that skip it usually discover the problem through a customer complaint.
+Write the "check" step into your process. Without it, an error may first be noticed by a customer, which is the most costly place to find it.
 
 ## A hypothetical example (not a real business)
 
@@ -131,12 +131,12 @@ This example is hypothetical. Priya's figures are illustrative; measure your own
 ## What the research says about adoption, and what it does not say
 
 
-![Figure 1.2 — Share of 2,121 small business owners using AI by function. Bookipi 2026, self-reported, collected October 2025. Verified primary source.](/home/user/Investing/digital-product-factory/ebooks/EB001/v2/diagrams/11-chart-function-use.svg)
+![Figure 1.2 — Share of 2,121 small business owners using AI by function. Bookipi 2026, self-reported, collected October 2025. Verified primary source.](diagrams/11-chart-function-use.svg)
 
 - The Federal Reserve Bank of San Francisco's 2026 brief on its 2024 Small Business Credit Survey reports that **nearly 40% of respondents** said they were using or planning to use AI. The brief describes this as a qualitative baseline from survey respondents, not a weighted estimate for all small businesses.
 - A 2026 survey by Bookipi of 2,121 small business owners in 17 industries, collected in October 2025, found the highest use in marketing (36.2%) and customer service (36.1%), and lower use in finance (16.4%), inventory (10.9%) and HR (6.4%). It is a self-reported survey, and the sample is not stated to be representative of all small businesses.
 
-These numbers show that adoption is common but concentrated in a few areas. They do not show that AI will improve your profit. Chapter 14 explains how to measure that for yourself.
+Among the owners surveyed, use was concentrated in a few functions. These are self-reported survey results from respondents; they say nothing certain about your sector, and they do not show that AI will improve your profit. Chapter 14 explains how to measure that for yourself.
 
 ::: {.checklist}
 ::: {.box-title}
@@ -213,7 +213,7 @@ Write down every task that happens more than once a month. Include small ones. A
 For each task, record:
 
 - **Frequency** (daily, weekly, monthly)
-- **Time taken** per occurrence (estimate, then check with a timer for one week)
+- **Time taken** per occurrence (give a first estimate now; the measured baseline in Step 5 takes two weeks)
 - **Who does it**
 - **What goes wrong** when it is done badly
 - **Whether it involves customer, staff or financial data**
@@ -221,7 +221,7 @@ For each task, record:
 ## Step 2: Score each task
 
 
-![Figure 2.1 — The four scoring factors and the profile of a good first task. Conceptual diagram.](/home/user/Investing/digital-product-factory/ebooks/EB001/v2/diagrams/01-readiness-factors.svg)
+![Figure 2.1 — The four scoring factors and the profile of a good first task. Conceptual diagram.](diagrams/01-readiness-factors.svg)
 
 Score each task from 1 to 5 on these four factors.
 
@@ -232,7 +232,7 @@ Score each task from 1 to 5 on these four factors.
 | Error cost | Mistakes are harmless | Mistakes cost money, reputation or legal exposure |
 | Data sensitivity | Public information only | Personal, financial or confidential data |
 
-A useful first AI task scores **high on time and repeatability, and low on error cost and data sensitivity**. Tasks scoring high on sensitivity and error cost are not forbidden, but they need a stricter review process and should not be your first use of AI.
+A useful first AI task scores **high on time and repeatability, and low on error cost and data sensitivity**. The rules in 'What the score means' define this exactly. Tasks scoring high on sensitivity and error cost are not forbidden, but they need a stricter review process and should not be your first use of AI.
 
 ## Step 3: Check your data and records
 
@@ -278,16 +278,18 @@ Practical example (hypothetical)
 
 ## What the score means
 
-Add the four factor scores for each task, using the scale from Step 2 (each factor 1–5, where a higher time spent and repeatability are better, and a higher error cost and data sensitivity are worse). Convert them into a decision:
+Score each task on the four factors (1–5). Note the direction: for **time spent** and **repeatability**, a higher score is better. For **error cost** and **data sensitivity**, a higher score is worse. Do not add the four numbers together; they do not measure the same thing. Apply the rules below **in order**. The first rule that matches decides, and every combination of scores falls under one rule.
 
-| Result | Reading | What to do next |
+| Order | Rule (scores as defined above) | Decision |
 |---|---|---|
-| Time ≥ 4, repeatability ≥ 4, error cost ≤ 2, sensitivity ≤ 2 | Strong first task | Start this task in the 90-day plan |
-| Time ≥ 4 and repeatability ≥ 4, but error cost or sensitivity is 3 or more | Valuable but risky | Start only after a written review step and a named checker exist |
-| Time or repeatability below 3 | Weak first task | Do not start with it; look for a task that repeats more often |
-| Data sensitivity 5 | Personal or confidential data | Deal with the data rules first (Chapter 13) |
+| 1 | Data sensitivity is 4 or 5, **or** error cost is 4 or 5 | Not a first task. Deal with the data or the error risk first (Chapter 13), then review the task design |
+| 2 | Time ≥ 4 **and** repeatability ≥ 4 **and** error cost ≤ 2 **and** sensitivity ≤ 2 | Strong first task. Start it in the 90-day plan |
+| 3 | Time ≥ 3 **and** repeatability ≥ 3 **and** error cost ≤ 3 **and** sensitivity ≤ 3 | Possible first task, only with a written review step and a named checker |
+| 4 | Anything else (for example, time or repeatability of 2 or less) | Weak first task. Choose one that repeats more often or takes more time |
 
-Two readiness gaps block any task: no written procedure, and no one named to check the output. Fix those before choosing a tool.
+Worked check: a task scored time 4, repeatability 4, error cost 2, sensitivity 2 matches rule 2. A task scored time 4, repeatability 4, error cost 3, sensitivity 1 fails rule 2 (error cost is above 2) and matches rule 3. A task scored time 5, repeatability 5, error cost 1, sensitivity 4 matches rule 1 before any other rule is considered.
+
+Two readiness gaps block any task whatever its score: no written procedure, and no one named to check the output. Fix those before choosing a tool.
 
 ## Readiness checklist
 
@@ -355,7 +357,7 @@ There are hundreds of AI tools aimed at small businesses, and their names, plans
 ## The four questions
 
 
-![Figure 3.1 — From four questions to a tool category. Conceptual diagram.](/home/user/Investing/digital-product-factory/ebooks/EB001/v2/diagrams/02-tool-selection.svg)
+![Figure 3.1 — From four questions to a tool category. Conceptual diagram.](diagrams/02-tool-selection.svg)
 
 Before you compare products, answer these:
 
@@ -479,7 +481,7 @@ A prompt is the instruction you give an AI tool. Good prompts are not clever; th
 ## The five-part prompt
 
 
-![Figure 4.1 — The five-part prompt structure, with an example. Conceptual diagram.](/home/user/Investing/digital-product-factory/ebooks/EB001/v2/diagrams/03-prompt-structure.svg)
+![Figure 4.1 — The five-part prompt structure, with an example. Conceptual diagram.](diagrams/03-prompt-structure.svg)
 
 | Part | What it contains | Example |
 |---|---|---|
@@ -824,7 +826,7 @@ Marketing is where many small businesses first use AI, and the Bookipi survey (2
 ## Where AI creates risk
 
 
-![Figure 6.1 — The content production check: draft, check every claim, then decide. Conceptual diagram.](/home/user/Investing/digital-product-factory/ebooks/EB001/v2/diagrams/04-draft-check-decide.svg)
+![Figure 6.1 — The content production check: draft, check every claim, then decide. Conceptual diagram.](diagrams/04-draft-check-decide.svg)
 
 - **Claims.** AI writes superlatives such as "best", "guaranteed" or "clinically proven" unless told not to. Those claims may be illegal or misleading in many markets.
 - **Invented facts.** Statistics, awards and testimonials can be fabricated. Never publish a number you have not verified.
@@ -971,7 +973,7 @@ Sales for a small business is a sequence: a lead arrives, someone responds, a qu
 ## Map your sales sequence
 
 
-![Figure 7.1 — A six-stage sales pipeline with a next-step rule. Conceptual diagram.](/home/user/Investing/digital-product-factory/ebooks/EB001/v2/diagrams/05-sales-pipeline.svg)
+![Figure 7.1 — A six-stage sales pipeline with a next-step rule. Conceptual diagram.](diagrams/05-sales-pipeline.svg)
 
 Write each step in your current process with the time it takes and the typical wait:
 
@@ -1144,7 +1146,7 @@ Customer service is the second most common AI use in the Bookipi survey (36.1%),
 ## Sort enquiries into three lanes
 
 
-![Figure 8.1 — Three support lanes and who answers each. Conceptual diagram.](/home/user/Investing/digital-product-factory/ebooks/EB001/v2/diagrams/06-support-lanes.svg)
+![Figure 8.1 — Three support lanes and who answers each. Conceptual diagram.](diagrams/06-support-lanes.svg)
 
 | Lane | Examples | Who answers |
 |---|---|---|
@@ -1219,7 +1221,7 @@ This prompt helps a manager read faster. The manager still writes the reply.
 ## Measuring customer service
 
 
-![Figure 8.2 — Biggest barrier to AI use: cost or unclear ROI, integration, data or privacy. Bookipi 2026; asked of a subset of 280 responses only; self-reported; not representative of all businesses.](/home/user/Investing/digital-product-factory/ebooks/EB001/v2/diagrams/12-chart-barriers.svg)
+![Figure 8.2 — Biggest barrier to AI use: cost or unclear ROI, integration, data or privacy. Bookipi 2026; asked of a subset of 280 responses only; self-reported; not representative of all businesses.](diagrams/12-chart-barriers.svg)
 
 Track, weekly: median first response time, number of escalations, number of AI drafts sent without changes, number of complaints received, and repeat-contact rate for the same issue. The number of drafts sent without changes is a warning sign: if it is high, your review step is probably too quick.
 
@@ -1328,7 +1330,7 @@ Finance is the least common AI use in the Bookipi survey (16.4%), which suggests
 ## Step 1: Build a cash-flow view
 
 
-![Figure 9.1 — Closing cash equals opening cash plus cash in minus cash out. Worked example is hypothetical.](/home/user/Investing/digital-product-factory/ebooks/EB001/v2/diagrams/07-cashflow-formula.svg)
+![Figure 9.1 — Closing cash equals opening cash plus cash in minus cash out. Worked example is hypothetical.](diagrams/07-cashflow-formula.svg)
 
 Use a simple table you can check by hand:
 
@@ -2001,7 +2003,7 @@ Every time you paste text into an AI tool, you are making a decision about data.
 ## Classify your data
 
 
-![Figure 13.1 — Four data classes and their default rules. Conceptual diagram.](/home/user/Investing/digital-product-factory/ebooks/EB001/v2/diagrams/09-data-classes.svg)
+![Figure 13.1 — Four data classes and their default rules. Conceptual diagram.](diagrams/09-data-classes.svg)
 
 | Class | Examples | Default rule for AI tools |
 |---|---|---|
@@ -2153,7 +2155,7 @@ Include all of these, in your currency:
 ## Step 2: Define the benefit
 
 
-![Figure 14.1 — From measured hours to monthly net benefit. Conceptual diagram; example arithmetic is hypothetical.](/home/user/Investing/digital-product-factory/ebooks/EB001/v2/diagrams/08-roi-logic.svg)
+![Figure 14.1 — From measured hours to monthly net benefit. Conceptual diagram; example arithmetic is hypothetical.](diagrams/08-roi-logic.svg)
 
 Benefits must be measurable. Use one of:
 
@@ -2297,7 +2299,7 @@ This final chapter brings the book together into a 90-day plan. It assumes you h
 ## The principle: one process, then the next
 
 
-![Figure 15.1 — The 90-day roadmap with an exit check for each phase. Conceptual diagram.](/home/user/Investing/digital-product-factory/ebooks/EB001/v2/diagrams/10-roadmap-90-days.svg)
+![Figure 15.1 — The 90-day roadmap with an exit check for each phase. Conceptual diagram.](diagrams/10-roadmap-90-days.svg)
 
 Projects that try many things at once are hard to measure and hard to stop. Your roadmap should have one active process at any time, with a clear decision point before the next begins.
 

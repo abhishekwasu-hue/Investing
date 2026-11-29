@@ -1,37 +1,45 @@
-# EB001 V2.0 — QA Report (28 November 2026)
+# EB001 V2.1 — QA Report (29 Nov 2026, supersedes the V2.0 report; V2.0 remains in git history)
 
-Status: **build complete; NOT approved for publication or sale.** Human editorial review, live AI prompt tests and a mobile device review remain open.
+Status: **build complete; NOT approved for publication or sale.** Human editorial review, live AI prompt tests and physical device tests remain open.
 
-## Automated and direct tests
-| # | Test | Method | Result |
-|---|---|---|---|
-| Q1 | EPUB validation | EPUBCheck 5.4.0 (jar from the official wheel), run with Java | PASS: 0 fatals, 0 errors, 0 warnings (EPUB 3.4 rules) |
-| Q2 | EPUB V1 baseline | Same tool, V1 file | PASS: 0 errors (for comparison) |
-| Q3 | DOCX opens | LibreOffice converted DOCX to PDF | PASS: 56 pages rendered |
-| Q4 | PDF text check | pypdf: "undefined" in extracted text | PASS: not found |
-| Q5 | Orphaned headings / labels | Heuristic on the last text lines of each page | PASS: 0 found after fixes |
-| Q6 | Full-page visual review | All 90 pages rendered; viewed as ten contact sheets (nine pages each) at thumbnail resolution | PASS at thumbnail level. Not every page was viewed at full size. |
-| Q7 | Layout defects found and fixed | Chapter tag was printed on the copyright page | FIXED: tag moved below the chapter heading |
-| Q8 | Figure anchors | Checked each chapter's anchor heading | FIXED: chapter 15 anchor corrected |
-| Q9 | Diagrams well-formed | XML parse of all 12 SVG files | PASS |
-| Q10 | Diagram readability | Rendered three diagrams at full size | PASS for those three; the other nine were inspected only within the contact sheets |
-| Q11 | Workbook formulas | LibreOffice recalculation; values checked by hand | PASS after FIX: planner progress cell referred to itself and showed an error; corrected |
-| Q12 | Workbook: ROI, cash flow, sales, tool comparison, scorecard, calendar | Recalculated and checked by hand | PASS |
-| Q13 | Companion PDFs | Built, text-checked | PASS: prompt library 11 pp, workbook 8 pp, planner 4 pp, sample 15 pp; no "undefined" |
-| Q14 | ZIP integrity | zipfile.testzip | PASS: no bad entries; 26 entries |
-| Q15 | Prompt tests against an AI model | No working model endpoint: the Hugging Face router returned a credential error (401, "Invalid username or password"); no ChatGPT, Claude or Gemini access here | NOT RUN. All prompts are labelled untested. |
-| Q16 | Tool features verified | Official help/privacy pages read (see Research Report) | PARTIAL, as stated in the report |
-| Q17 | Phone and tablet readability | No device available | NOT RUN. The PDF is A5 with reflowable text in the EPUB. |
-| Q18 | Cover review on a phone | No device | NOT RUN |
-| Q19 | Commercial-use rights for images | All images are original SVG diagrams and charts made here; cover made from shapes and text; no third-party photos, icons or fonts | PASS by inspection (source record: this report) |
-| Q20 | Genuine screenshots | None included. No software was accessible to capture screenshots. No simulated screenshots are presented. | NOT APPLICABLE; stated in Appendix A |
-| Q21 | Author and imprint | Not printed; recorded as an owner decision | PASS |
+## Measured results (rerun after the V2.1 changes)
+| Check | Result |
+|---|---|
+| Premium PDF pages | 116 |
+| Premium PDF contains 'undefined' | False |
+| Premium PDF orphaned labels | 0 |
+| Assignment boxes isolated at page top | none |
+| Sample_Preview pages | 16 |
+| AI_Prompt_Library pages | 12 |
+| Business_Workbook pages | 8 |
+| 90_Day_Implementation_Planner pages | 4 |
+| DOCX pages (LibreOffice render) | 60 |
+| ZIP testzip | OK |
+| ZIP entries | 41 |
+| Manifest hash mismatches | none |
+| EPUBCheck 5.4.0 | 0 fatals, 0 errors, 0 warnings (EPUB 3.4 rules) |
+| Static prompt check (rule-based, NOT a live model test) | 42 of 42 prompts pass the wording rules |
+| Simulated viewport test (Chromium, HTML rendering) | 375 px and 768 px: no horizontal overflow. This is simulated, not a physical device. |
+| Toolkit formulas | Recalculated in LibreOffice. Readiness results match the ordered rules; tool scores 4.05 / 3.60 / 3.95; overdue leads 2; net benefit 89.90; ROI ratio 2.2475; prompts NOT RUN 18; planner progress 0% |
+| Exported Markdown and ZIP | Diagram paths are package-relative. After extraction in a separate folder, all 12 referenced diagrams are present. |
+| Release manifest | Covers every file in final/, including the ZIP. All hashes match. |
 
-## Open defects and limitations (recorded, not hidden)
-1. **Live prompt tests** — not possible in this environment (see Q15).
-2. **Human editorial review** — required before any sale.
-3. **Layout cosmetics** — some "Practical assignment" boxes sit alone at the top of a page, and some chapter 5 table columns are narrow. Not fixed in this pass.
-4. **Content depth** — chapters received objectives, takeaways, assignments, colour boxes and figures. The core text was not rewritten chapter by chapter, so depth improvements are structural rather than a full rewrite.
-5. **Vendor pages** — Claude Team/Enterprise and Gemini workspace defaults are not stated; the book says to check them.
-6. **Price** — not set. Kindle INR price not found.
-7. **Google Sheets ROUNDUP and SUMIF** — not verified verbatim on Google's page.
+## Defects fixed since V2.0
+- Chapter 2 scoring: the four factors have opposite directions, and the earlier table left some combinations undefined. Replaced with four rules applied in order, covering every combination. The toolkit scorecard now applies the same rules and no longer adds scores.
+- Chapter 2 timing: a one-week preliminary estimate is now distinct from the two-week baseline.
+- Chapter 1: a conditional risk statement replaces an unsupported claim about how businesses discover errors; survey findings are scoped to the respondents.
+- Figure paths: the exported Markdown no longer contains absolute paths.
+- Assignment boxes: takeaways and assignments travel together; no isolated boxes were found in the rendered PDF.
+- Chapter 5 table: narrowed to five columns.
+- Toolkit planner progress cell: a self-reference was corrected in V2.0 and re-checked.
+- Front matter: states two appendices; the prompt library, workbook, planner and toolkit are companion files.
+
+## Not tested or not done (kept explicit)
+1. **Live AI prompt tests:** not run. No model endpoint is available; a credential was not requested. The static check is not a test of model output.
+2. **Physical phone and tablet devices:** not available. Viewport results are simulated.
+3. **Full-resolution review of every page:** V2.0 covered all pages at thumbnail size. V2.1 checked the changed pages at readable size (chapter 5 table, chapter 10 opener, exception table, chapter 2 and the rule table).
+4. **Core prose of every chapter:** V2.1 targeted chapters 2, 8, 9, 10, 11 and 12, and fixed two unsupported statements in chapters 1 and 7. Other chapters were reviewed and kept.
+5. **Independent review of the binary outputs:** the independent review of 29 Nov noted that binary renderings were not independently checked by the reviewer. This report's rendering checks are the producer's.
+6. **Commercial-use rights:** all figures and diagrams were made in this production run, from data read from named sources. No third-party images or fonts are included.
+7. **Author name and publishing imprint:** not printed; recorded as owner decisions.
+8. **Publication approval:** pending the owner.

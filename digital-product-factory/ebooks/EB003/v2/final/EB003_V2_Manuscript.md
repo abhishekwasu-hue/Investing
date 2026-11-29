@@ -2882,33 +2882,43 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix A: Practical Tutorial
 
-**Tool:** ChatGPT (data setting verified on OpenAI's Help Center)
+**Tool:** A chat assistant of your choice; data setting checked first. No spreadsheet is used in this tutorial.
 
-**Functions and settings used:** Not applicable (chat assistant)
+**Functions used and their verification:** Not applicable. This tutorial tests the wording of a reply against a policy paragraph.
 
-**1. Business objective.** Draft an admin reply from a supplied policy paragraph, with the data setting checked first.
+**1. Business objective.** Draft a reply to a client enquiry using only one policy paragraph, list every fact the reply uses, and escalate questions the policy does not answer.
 
-**2. Required tools.** ChatGPT (data setting verified on OpenAI's Help Center), and the worksheet in the package (worksheets folder).
+**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
 
-**3. Input preparation.** Use synthetic values first. Keep real personal or confidential data out of any tool until its data settings are checked.
+**3. Synthetic input preparation.** Synthetic policy paragraph (invented): 'A client may move an appointment up to 24 hours before its start time at no charge. Later changes are charged 50% of the session fee. Refunds are not given for no-shows.' Synthetic enquiry (invented): 'Can I move my session to tomorrow? I am asking 3 hours before it starts.' Second synthetic enquiry for the escalation test: 'Can I get a refund for a no-show?' Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
 **4. Step-by-step instructions.**
-1. Open Settings, then Data controls. The setting named "Improve the model for everyone" controls training use. The Help Center states that by default business workspaces are not used for training. Record the date and your plan.
-2. Use only synthetic text for the first three tests.
-3. Paste the policy paragraph and one synthetic enquiry into the prompt in workflow 2.
-4. Check each fact in the reply against the paragraph; mark any unmatched fact.
 
-**5. Copy-ready prompt.** Not applicable beyond the steps above unless the chapter prompts are used. Chapter prompts in this book are untested in this environment.
+1. Data setting: OpenAI's ChatGPT Business overview (help.openai.com/en/articles/8792828-chatgpt-business-overview, read 29 Nov 2026) says: "OpenAI won't train on your workspace's data." The page names no data setting. Check your own workspace settings and record what you see, with the date.
+2. Use only the synthetic text above for the first tests. Do not paste real client data until step 1 is recorded.
+3. Paste the policy paragraph and the first enquiry into the prompt below.
+4. Check every fact in the reply against the policy sentence it comes from (see the checklist format in the prompt).
+5. Missing-policy test: delete the rescheduling sentence from the policy, run the prompt again, and confirm the reply escalates instead of guessing.
+6. Policy-answered test: paste the second enquiry. The policy answers it (refunds are not given for no-shows), so the reply must decline the refund, cite the policy sentence, and must not escalate. Confirm that the reply does not offer a refund.
 
-**6. Actual tested output.** Not run in this environment. Test on your own synthetic data and record the result.
+**5. Copy-ready prompt.** Using only the policy paragraph below, draft a reply to the enquiry.
+Rules:
+- Use only facts that appear in the policy.
+- If the policy does not answer the question, begin the reply with ESCALATE: and state the question.
+- Do not state any fee, time limit or refund that is not in the policy.
+After the reply, output a checklist: one line per fact used, giving the fact and the exact policy sentence it comes from.
+Policy: [paste policy]
+Enquiry: [paste enquiry]
 
-**7. Output verification.** Recalculate at least one value by hand and compare it with the tool's result.
+**6. Expected output.** Test 1 (first enquiry): the reply uses the 24-hour and 50% facts, and the checklist cites both sentences. Test 2 (rescheduling sentence removed): the reply starts with ESCALATE:. Test 3 (no-show refund): the reply declines the refund, cites the policy sentence, and does not escalate. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**8. Common errors.** Ranges that do not cover new rows; blank cells treated as zero; formulas copied with relative references that shift.
+**7. Actual tested output.** NOT RUN. No model was accessed in this environment and no credential was requested. The expected results above are the checks to perform. This is a static specification, not a tested output.
 
-**9. Business implementation guidance.** Keep one master copy of the worksheet. Lock the formulas. Review the settings and results on a fixed schedule.
+**8. Common errors and edge cases.** The model may add a fact from general knowledge. The checklist exists to catch this: any fact without a matching policy sentence is a failure. Vague policies such as 'usually' produce vague replies: rewrite the policy with a specific rule.
 
-**10. Expected limitations.** Function support and settings change; check the vendor's current documentation on the day you use them.
+**9. Business implementation guidance.** Keep a fixed policy paragraph under version control. Re-run the three tests after each policy change. A named person checks each reply before it is sent.
+
+**10. Limitations and unverified points.** Not tested with any live model. Model behaviour changes between versions. Specialist review of client-facing policy wording has not been done.
 
 
 # Appendix B: Case Studies (Hypothetical)

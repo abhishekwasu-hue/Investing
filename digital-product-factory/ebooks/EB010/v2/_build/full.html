@@ -1444,42 +1444,72 @@ reconciliation</figcaption>
 </figure>
 <h1 id="appendix-a-practical-tutorial">Appendix A: Practical
 Tutorial</h1>
-<p><strong>Tool:</strong> Claude (Model Improvement setting verified on
-Anthropic’s privacy page); Google Sheets for the rate card</p>
-<p><strong>Functions and settings used:</strong> <code>IF</code> (Google
-Sheets, verified)</p>
-<p><strong>1. Business objective.</strong> Draft a WhatsApp quote reply
-from a rate card, with the training setting checked first.</p>
-<p><strong>2. Required tools.</strong> Claude (Model Improvement setting
-verified on Anthropic’s privacy page); Google Sheets for the rate card,
-and the worksheet in the package (worksheets folder).</p>
-<p><strong>3. Input preparation.</strong> Use synthetic values first.
-Keep real personal or confidential data out of any tool until its data
-settings are checked.</p>
-<p><strong>4. Step-by-step instructions.</strong> 1. In Claude’s privacy
-settings, locate “Model Improvement” (consumer accounts) and record the
-setting you chose and the date. The Team and Enterprise terms were not
-covered in the page read: check them before any business use. 2. Keep
-the rate card in a sheet. Use
-<code>=IF(quantity&gt;=minimum,&quot;Eligible&quot;,&quot;Below minimum&quot;)</code> to
-check eligibility. 3. Paste only the rate card and a synthetic enquiry
-into the prompt. 4. Check every price in the reply against the card.</p>
-<p><strong>5. Copy-ready prompt.</strong> Not applicable beyond the
-steps above unless the chapter prompts are used. Chapter prompts in this
-book are untested in this environment.</p>
-<p><strong>6. Actual tested output.</strong> Not run in this
-environment. Test on your own synthetic data and record the result.</p>
-<p><strong>7. Output verification.</strong> Recalculate at least one
-value by hand and compare it with the tool’s result.</p>
-<p><strong>8. Common errors.</strong> Ranges that do not cover new rows;
-blank cells treated as zero; formulas copied with relative references
-that shift.</p>
-<p><strong>9. Business implementation guidance.</strong> Keep one master
-copy of the worksheet. Lock the formulas. Review the settings and
-results on a fixed schedule.</p>
-<p><strong>10. Expected limitations.</strong> Function support and
-settings change; check the vendor’s current documentation on the day you
-use them.</p>
+<p><strong>Tool:</strong> Excel or Google Sheets, file
+templates/EB010_rupee_cost_worksheet.xlsx (sheet Rupee cost); a chat
+assistant for the reply step, with the data setting checked first</p>
+<p><strong>Functions used and their verification:</strong>
+Multiplication, MAX, IF, COUNT (IF confirmed on Google’s function list;
+MAX and COUNT not confirmed there in this review)</p>
+<p><strong>1. Business objective.</strong> Estimate the monthly cost of
+a vendor plan in rupees with tax and extra units, and draft a rate-card
+reply that uses only the approved card.</p>
+<p><strong>2. Required tools.</strong> The tool above, and the worksheet
+in the package’s worksheets folder.</p>
+<p><strong>3. Synthetic input preparation.</strong> EXAMPLE values only,
+not prices: plan price B2 = 1000 INR before tax; tax B3 = 18%; included
+units B4 = 500; expected units B5 = 650; extra-unit charge B6 = 1.50 INR
+before tax. Synthetic rate card for the reply step (invented, not a real
+business’s card). Use synthetic values first. Do not enter real
+personal, client or confidential data until you have checked your tool’s
+data settings.</p>
+<p><strong>4. Step-by-step instructions.</strong></p>
+<ol type="1">
+<li>Enter the five inputs in B2:B6. Replace each example value with the
+figure from the vendor’s page, with the date and the page address.
+Confirm the tax rate with your accountant.</li>
+<li>Extra units B7: <code>=MAX(0,B5-B4)</code>.</li>
+<li>Subscription with tax B8: <code>=B2*(1+B3/100)</code>.</li>
+<li>Extra units with tax B9: <code>=B7*B6*(1+B3/100)</code>.</li>
+<li>Estimated monthly cost B10:
+<code>=IF(COUNT(B2,B3,B4,B5,B6)&lt;5,&quot;INCOMPLETE INPUT&quot;,B8+B9)</code>.</li>
+<li>Reply step: paste only the synthetic rate card and a synthetic
+enquiry. Ask the assistant to quote only prices on the card and to write
+ESCALATE: for any price not on it. Check every price in the reply
+against the card. Before you paste a real rate card, confirm you are
+allowed to share it.</li>
+</ol>
+<p><strong>5. Copy-ready prompt.</strong> Using only the rate card
+below, draft a reply to the enquiry. Rules: quote only prices that
+appear on the card. If a price is not on the card, write ESCALATE: and
+name the item. Do not add tax unless the card states it. Rate card:
+[paste synthetic card] Enquiry: [paste synthetic enquiry] Output: the
+reply, then one line per price quoted, with the card line it comes
+from.</p>
+<p><strong>6. Expected output.</strong> B7 = 150; B8 = 1,180; B9 =
+265.50; B10 = 1,445.50 (example values). If B2 is blank, B10 shows
+INCOMPLETE INPUT. If expected units are 400, B7 = 0 and B10 = 1,180.
+(Expected values are calculated by hand or independently; they are not
+measured output.)</p>
+<p><strong>7. Actual tested output.</strong> Actual local test
+(worksheet only): LibreOffice headless recalculation, 29 Nov 2026.
+Normal case: B7, B8, B9 and B10 match (pass). Plan price blank: B10 =
+INCOMPLETE INPUT (pass). Expected units 400: B7 = 0, B10 = 1,180 (pass).
+The reply step was NOT run: no model was accessed in this
+environment.</p>
+<p><strong>8. Common errors and edge cases.</strong> Tax applied twice
+(once in the plan price and again in the formula) is a common error: B2
+must be before tax. A blank input must not produce a cost: the COUNT
+guard blocks this. The data setting of the assistant: the page read for
+this review (Anthropic’s Model Improvement help page) returned HTTP 404,
+so this review has NOT verified any Claude setting; check your own
+account’s privacy settings and record what you see.</p>
+<p><strong>9. Business implementation guidance.</strong> Keep the vendor
+page and its date next to the sheet. Re-check prices before each
+renewal.</p>
+<p><strong>10. Limitations and unverified points.</strong> No vendor
+price, tax rate or plan limit was verified in this review; all rupee
+values are examples. The reply step is a static specification, untested.
+Team and Enterprise data terms for any assistant were not verified.</p>
 <h1 id="appendix-b-case-studies-hypothetical">Appendix B: Case Studies
 (Hypothetical)</h1>
 <p>All case studies are hypothetical. Names, businesses and figures are

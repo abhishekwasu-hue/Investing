@@ -1326,33 +1326,37 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix A: Practical Tutorial
 
-**Tool:** Google Sheets (AVERAGE and MAX appear on Google's function list)
+**Tool:** Excel or Google Sheets, file templates/EB004_measurement.xlsx, sheet Weekly measures
 
-**Functions and settings used:** `AVERAGE`, `MAX`
+**Functions used and their verification:** Division, IF, COUNT, AVERAGE, OR (IF and COUNT verified on Google's function list only for IF; AVERAGE is unverified)
 
-**1. Business objective.** Compute weekly averages and compare the first four weeks with the last four.
+**1. Business objective.** Measure the weekly enquiry rate (enquiries per visit) and compare weeks 1-4 with weeks 5-8, without reporting a comparison from incomplete data.
 
-**2. Required tools.** Google Sheets (AVERAGE and MAX appear on Google's function list), and the worksheet in the package (worksheets folder).
+**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
 
-**3. Input preparation.** Use synthetic values first. Keep real personal or confidential data out of any tool until its data settings are checked.
+**3. Synthetic input preparation.** Synthetic eight weeks: visits B2:B9 = 400, 420, 380, 410, 450, 440, 460, 430; enquiries C2:C9 = 20, 22, 18, 21, 25, 24, 26, 23. Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
 **4. Step-by-step instructions.**
-1. Put weeks 1–8 of visits in B2:B9.
-2. In B11 type `=AVERAGE(B2:B5)` for weeks 1–4 and in B12 `=AVERAGE(B6:B9)` for weeks 5–8.
-3. In B13 type `=B12-B11` for the change.
-4. Recalculate one average by hand before you report it.
 
-**5. Copy-ready prompt.** Not applicable beyond the steps above unless the chapter prompts are used. Chapter prompts in this book are untested in this environment.
+1. Type the eight synthetic weeks of visits in B2:B9 and enquiries in C2:C9.
+2. Weekly rate: F2 holds `=IF(B2=0,"",C2/B2)`; copy it down to F9.
+3. Average of all eight weeks: F11 `=IF(COUNT(F2:F9)<8,"INCOMPLETE",AVERAGE(F2:F9))`.
+4. Weeks 1-4 average: F12 `=IF(COUNT(F2:F5)<4,"INCOMPLETE",AVERAGE(F2:F5))`.
+5. Weeks 5-8 average: F13 `=IF(COUNT(F6:F9)<4,"INCOMPLETE",AVERAGE(F6:F9))`.
+6. Change: F14 shows the difference between F13 and F12, or blank if either average is INCOMPLETE.
+7. Report the comparison only when F12 and F13 are numbers.
 
-**6. Actual tested output.** Not run in this environment. Test on your own synthetic data and record the result.
+**5. Copy-ready prompt.** Not applicable. This tutorial uses no AI step.
 
-**7. Output verification.** Recalculate at least one value by hand and compare it with the tool's result.
+**6. Expected output.** F2 = 5.00%; F12 (weeks 1-4) = 5.02%; F13 (weeks 5-8) = 5.50%; F14 = 0.48% (change in percentage points: 0.48). (Expected values are calculated by hand or independently; they are not measured output.)
 
-**8. Common errors.** Ranges that do not cover new rows; blank cells treated as zero; formulas copied with relative references that shift.
+**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: F2 = 0.05, F12 and F13 equal the Python-computed averages, F14 equals their difference (pass). Week 8 missing (visits blank): F9 blank, F11 and F13 show INCOMPLETE, F12 still computed (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
 
-**9. Business implementation guidance.** Keep one master copy of the worksheet. Lock the formulas. Review the settings and results on a fixed schedule.
+**8. Common errors and edge cases.** A missing week silently lowers the average if the formula ignores blanks; the COUNT guard blocks this. A week with zero visits gives a blank rate, not an error. Averaging rates is not the same as dividing total enquiries by total visits: this workbook uses the average of weekly rates.
 
-**10. Expected limitations.** Function support and settings change; check the vendor's current documentation on the day you use them.
+**9. Business implementation guidance.** Enter the same definitions every week. Record any week that is missing and say why, instead of leaving it blank.
+
+**10. Limitations and unverified points.** Excel and Google Sheets not tested directly (LibreOffice only). Google's AVERAGE, COUNT and OR are not confirmed on the function list in this review; check them on the function list before relying on the formulas in Google Sheets.
 
 
 # Appendix B: Case Studies (Hypothetical)

@@ -1292,33 +1292,35 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix A: Practical Tutorial
 
-**Tool:** Google Sheets (MEDIAN appears on Google's function list sidebar)
+**Tool:** Excel or Google Sheets, file templates/EB005_service_response_tracker.xlsx, sheet Response log
 
-**Functions and settings used:** `MEDIAN`, `COUNTIF`
+**Functions used and their verification:** IF, COUNTIF (both confirmed on Google's function list), MEDIAN (not confirmed on the Google page in this review), MEDIAN(IF(...)) array formula (Excel array entry; not tested in Google Sheets)
 
-**1. Business objective.** Calculate the median time to answer and the share of cases within standard.
+**1. Business objective.** Measure median hours to answer and the share of answered cases within the standard, with blank hours excluded from both.
 
-**2. Required tools.** Google Sheets (MEDIAN appears on Google's function list sidebar), and the worksheet in the package (worksheets folder).
+**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
 
-**3. Input preparation.** Use synthetic values first. Keep real personal or confidential data out of any tool until its data settings are checked.
+**3. Synthetic input preparation.** Synthetic eight cases C01-C08 (tier, hours to answer, standard hours already in the sheet): hours in D2:D9 = 20, 6, 60, 10, 30, 30, 15, 22; standards in E2:E9 = 72, 24, 72, 24, 72, 24, 72, 24. Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
 **4. Step-by-step instructions.**
-1. Enter hours to answer in column D from row 2.
-2. In a summary cell type `=MEDIAN(D2:D9)`.
-3. Use `=COUNTIF(F2:F9,"YES")/COUNTA(F2:F9)` for the share within standard (COUNTIF syntax verified; check COUNTA in the function list before use).
-4. Report the median, not the average, for response times.
 
-**5. Copy-ready prompt.** Not applicable beyond the steps above unless the chapter prompts are used. Chapter prompts in this book are untested in this environment.
+1. Type the eight synthetic cases in rows 2-9 (tier in B, hours to acknowledge in C, hours to answer in D, standard in E).
+2. Status in F: `=IF(D2="","",IF(D2<=E2,"YES","NO"))`, copied to F9. A blank hours cell stays blank.
+3. Median of all answered cases: D11 `=MEDIAN(D2:D9)`.
+4. Share within standard: D12 `=IF(COUNTIF(F2:F9,"YES")+COUNTIF(F2:F9,"NO")=0,"",COUNTIF(F2:F9,"YES")/(COUNTIF(F2:F9,"YES")+COUNTIF(F2:F9,"NO")))`. The denominator counts only YES and NO records.
+5. Median for Priority tier: D13 is an array formula `=MEDIAN(IF(B2:B9="Priority",D2:D9))`. Enter it as an array formula in Excel. Check its value by hand before using it in Google Sheets, because the array behaviour was not tested there.
 
-**6. Actual tested output.** Not run in this environment. Test on your own synthetic data and record the result.
+**5. Copy-ready prompt.** Not applicable. This tutorial uses no AI step.
 
-**7. Output verification.** Recalculate at least one value by hand and compare it with the tool's result.
+**6. Expected output.** D12 = 0.875 (7 YES of 8 cases; C06 at 30 hours misses its 24-hour standard). D11 = 21 hours. D13 = 16 hours (Priority cases 6, 10, 30, 22). (Expected values are calculated by hand or independently; they are not measured output.)
 
-**8. Common errors.** Ranges that do not cover new rows; blank cells treated as zero; formulas copied with relative references that shift.
+**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: D12 = 0.875, D11 = 21, D13 = 16 (pass). One hours value blank: F2 blank, D12 = 0.857 (6 of 7), D11 = 22 (pass). All hours blank: D12 blank, no #DIV/0! (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
 
-**9. Business implementation guidance.** Keep one master copy of the worksheet. Lock the formulas. Review the settings and results on a fixed schedule.
+**8. Common errors and edge cases.** Before this correction, a blank hours cell was counted as YES, because a blank is less than the standard. The blank guard in F now prevents that. The share uses YES and NO records only, so a status typed by hand as 'Pending' is not counted. Medians are not averages: use the median for response times.
 
-**10. Expected limitations.** Function support and settings change; check the vendor's current documentation on the day you use them.
+**9. Business implementation guidance.** Enter hours from a fixed rule: the time the first substantive reply is sent. Record the rule in the sheet. Review the standards each quarter.
+
+**10. Limitations and unverified points.** The array formula in D13 was not tested in Google Sheets. Google's MEDIAN and COUNT behaviour is not confirmed on the function list in this review.
 
 
 # Appendix B: Case Studies (Hypothetical)

@@ -1,29 +1,36 @@
 # Appendix A: Practical Tutorial
 
-**Tool:** Claude (Model Improvement setting verified on Anthropic's privacy page); Google Sheets for the rate card
+**Tool:** Excel or Google Sheets, file templates/EB010_rupee_cost_worksheet.xlsx (sheet Rupee cost); a chat assistant for the reply step, with the data setting checked first
 
-**Functions and settings used:** `IF` (Google Sheets, verified)
+**Functions used and their verification:** Multiplication, MAX, IF, COUNT (IF confirmed on Google's function list; MAX and COUNT not confirmed there in this review)
 
-**1. Business objective.** Draft a WhatsApp quote reply from a rate card, with the training setting checked first.
+**1. Business objective.** Estimate the monthly cost of a vendor plan in rupees with tax and extra units, and draft a rate-card reply that uses only the approved card.
 
-**2. Required tools.** Claude (Model Improvement setting verified on Anthropic's privacy page); Google Sheets for the rate card, and the worksheet in the package (worksheets folder).
+**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
 
-**3. Input preparation.** Use synthetic values first. Keep real personal or confidential data out of any tool until its data settings are checked.
+**3. Synthetic input preparation.** EXAMPLE values only, not prices: plan price B2 = 1000 INR before tax; tax B3 = 18%; included units B4 = 500; expected units B5 = 650; extra-unit charge B6 = 1.50 INR before tax. Synthetic rate card for the reply step (invented, not a real business's card). Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
 **4. Step-by-step instructions.**
-1. In Claude's privacy settings, locate "Model Improvement" (consumer accounts) and record the setting you chose and the date. The Team and Enterprise terms were not covered in the page read: check them before any business use.
-2. Keep the rate card in a sheet. Use `=IF(quantity>=minimum,"Eligible","Below minimum")` to check eligibility.
-3. Paste only the rate card and a synthetic enquiry into the prompt.
-4. Check every price in the reply against the card.
 
-**5. Copy-ready prompt.** Not applicable beyond the steps above unless the chapter prompts are used. Chapter prompts in this book are untested in this environment.
+1. Enter the five inputs in B2:B6. Replace each example value with the figure from the vendor's page, with the date and the page address. Confirm the tax rate with your accountant.
+2. Extra units B7: `=MAX(0,B5-B4)`.
+3. Subscription with tax B8: `=B2*(1+B3/100)`.
+4. Extra units with tax B9: `=B7*B6*(1+B3/100)`.
+5. Estimated monthly cost B10: `=IF(COUNT(B2,B3,B4,B5,B6)<5,"INCOMPLETE INPUT",B8+B9)`.
+6. Reply step: paste only the synthetic rate card and a synthetic enquiry. Ask the assistant to quote only prices on the card and to write ESCALATE: for any price not on it. Check every price in the reply against the card. Before you paste a real rate card, confirm you are allowed to share it.
 
-**6. Actual tested output.** Not run in this environment. Test on your own synthetic data and record the result.
+**5. Copy-ready prompt.** Using only the rate card below, draft a reply to the enquiry.
+Rules: quote only prices that appear on the card. If a price is not on the card, write ESCALATE: and name the item. Do not add tax unless the card states it.
+Rate card: [paste synthetic card]
+Enquiry: [paste synthetic enquiry]
+Output: the reply, then one line per price quoted, with the card line it comes from.
 
-**7. Output verification.** Recalculate at least one value by hand and compare it with the tool's result.
+**6. Expected output.** B7 = 150; B8 = 1,180; B9 = 265.50; B10 = 1,445.50 (example values). If B2 is blank, B10 shows INCOMPLETE INPUT. If expected units are 400, B7 = 0 and B10 = 1,180. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**8. Common errors.** Ranges that do not cover new rows; blank cells treated as zero; formulas copied with relative references that shift.
+**7. Actual tested output.** Actual local test (worksheet only): LibreOffice headless recalculation, 29 Nov 2026. Normal case: B7, B8, B9 and B10 match (pass). Plan price blank: B10 = INCOMPLETE INPUT (pass). Expected units 400: B7 = 0, B10 = 1,180 (pass). The reply step was NOT run: no model was accessed in this environment.
 
-**9. Business implementation guidance.** Keep one master copy of the worksheet. Lock the formulas. Review the settings and results on a fixed schedule.
+**8. Common errors and edge cases.** Tax applied twice (once in the plan price and again in the formula) is a common error: B2 must be before tax. A blank input must not produce a cost: the COUNT guard blocks this. The data setting of the assistant: the page read for this review (Anthropic's Model Improvement help page) returned HTTP 404, so this review has NOT verified any Claude setting; check your own account's privacy settings and record what you see.
 
-**10. Expected limitations.** Function support and settings change; check the vendor's current documentation on the day you use them.
+**9. Business implementation guidance.** Keep the vendor page and its date next to the sheet. Re-check prices before each renewal.
+
+**10. Limitations and unverified points.** No vendor price, tax rate or plan limit was verified in this review; all rupee values are examples. The reply step is a static specification, untested. Team and Enterprise data terms for any assistant were not verified.

@@ -4,14 +4,14 @@ All ten titles initiated at research stage, not manuscript complete. User choose
 |---|---|---|---|
 | EB001 | AI for Small Business Owners | Everyday SME workflows and safe adoption | V2.0 Premium Multicolour build complete; human QA, prompt tests and device review pending; not approved for sale |
 | EB002 | The One-Person AI Company | Solo business operating model | V2 template build complete (62 pp); human QA and publication approval pending |
-| EB003 | 100 Practical AI Workflows for Business | Tested workflow recipes | V2 template build complete (96 pp; 100 workflows); human QA and publication approval pending |
+| EB003 | 100 Practical AI Workflows for Business | Tested workflow recipes | V2 template build complete (97 pp; 100 workflows); human QA and publication approval pending |
 | EB004 | AI Marketing Playbook | Marketing content and measurement | V2 template build complete (56 pp); human QA and publication approval pending |
-| EB005 | AI-Powered Sales & Customer Service | Sales follow-up and service workflows | V2 template build complete (54 pp); human QA and publication approval pending |
+| EB005 | AI-Powered Sales & Customer Service | Sales follow-up and service workflows | V2 template build complete (36 pp); human QA and publication approval pending |
 | EB006 | AI for Accounting & Business Finance | Bookkeeping assistance and human review; no tax advice | V2 template build complete (56 pp); accountant review required; publication approval pending |
 | EB007 | AI Automation for Retail Businesses | Retail stock and operations workflows | V2 template build complete (54 pp); human QA and publication approval pending |
 | EB008 | AI Productivity for Entrepreneurs | Personal productivity and task management | V2 template build complete (53 pp); human QA and publication approval pending |
-| EB009 | AI Business Automation Without Coding | No-code integrations and testing | V2 template build complete (41 pp); live automation test not done; publication approval pending |
-| EB010 | AI Implementation Guide for Indian MSMEs | India-specific MSME adoption and local context | V2 template build complete (53 pp); lawyer and accountant review required; publication approval pending |
+| EB009 | AI Business Automation Without Coding | No-code integrations and testing | V2 template build complete (42 pp); live automation test not done; publication approval pending |
+| EB010 | AI Implementation Guide for Indian MSMEs | India-specific MSME adoption and local context | V2 template build complete (54 pp); lawyer and accountant review required; publication approval pending |
 ## Execution
 Start EB001 first for shared editorial workflow; other nine research tracks opened. For each: verify primary sources; compare direct competitors separately in India/global; create brief and differentiated outline; write original manuscript; test every workflow; fact-check, edit, design and package PDF/EPUB; human QA before release. Avoid duplicate content across titles. Keep citations and dated tool versions. Finance book requires particular accuracy and professional review where appropriate.
 ## Trial sales

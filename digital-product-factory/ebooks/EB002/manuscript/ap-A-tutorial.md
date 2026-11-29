@@ -1,30 +1,31 @@
 # Appendix A: Practical Tutorial
 
-**Tool:** Google Sheets
+**Tool:** Excel or Google Sheets, file templates/EB002_worksheets.xlsx, sheet Capacity
 
-**Functions and settings used:** `IF(logical_expression, value_if_true, value_if_false)` (verified on Google's function list)
+**Functions used and their verification:** Multiplication, division, subtraction, IF (IF is confirmed on Google's function list)
 
-**1. Business objective.** Calculate billable capacity and the required rate per hour for your own numbers.
+**1. Business objective.** Turn a yearly income target into the average rate you must earn per billable hour, and see how many hours you can plan each week.
 
-**2. Required tools.** Google Sheets, and the worksheet in the package (worksheets folder).
+**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
 
-**3. Input preparation.** Use synthetic values first. Keep real personal or confidential data out of any tool until its data settings are checked.
+**3. Synthetic input preparation.** Synthetic: B2 = 46 working weeks; B3 = 22 sellable hours per week; B5 = 40000 target; B7 = 0.3 reserve share. Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
 **4. Step-by-step instructions.**
-1. Enter working weeks in B2 and sellable hours per week in B3.
-2. In B4 type `=B2*B3` (billable capacity).
-3. Enter target annual revenue in B5.
-4. In B6 type `=B5/B4` (required rate per billable hour).
-5. In B7 type `=IF(B6>C7,"Above floor","Below floor")` with your floor rate in C7.
 
-**5. Copy-ready prompt.** Not applicable beyond the steps above unless the chapter prompts are used. Chapter prompts in this book are untested in this environment.
+1. Type the four synthetic inputs in B2, B3, B5 and B7 of the Capacity sheet.
+2. B4 (billable hours per year): `=B2*B3`.
+3. B6 (required rate per billable hour): `=IF(B4=0,"",B5/B4)`. The cell stays blank when billable hours are zero.
+4. B8 (plannable hours per week): `=B3*(1-B7)`.
+5. Compare B6 with your own floor rate, kept in a note: use `=IF(B6="","No billable hours",IF(B6>=floor,"Meets floor","Below floor"))`. Equality with the floor counts as "Meets floor". (This comparison is a static check; it is not in the packaged workbook.)
 
-**6. Actual tested output.** Not run in this environment. Test on your own synthetic data and record the result.
+**5. Copy-ready prompt.** Not applicable. This tutorial uses no AI step.
 
-**7. Output verification.** Recalculate at least one value by hand and compare it with the tool's result.
+**6. Expected output.** B4 = 1,012 hours; B6 = 39.53 per hour (40000 / 1012 = 39.5257); B8 = 15.4 hours per week. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**8. Common errors.** Ranges that do not cover new rows; blank cells treated as zero; formulas copied with relative references that shift.
+**7. Actual tested output.** Actual local test: LibreOffice headless recalculation of the packaged template, 29 Nov 2026. Normal case: B4 = 1012, B6 = 39.5257, B8 = 15.4 (pass). Zero working weeks: B4 = 0, B6 blank with no error (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
 
-**9. Business implementation guidance.** Keep one master copy of the worksheet. Lock the formulas. Review the settings and results on a fixed schedule.
+**8. Common errors and edge cases.** Working weeks of zero: B6 is blank by design, so no #DIV/0! error appears. Entering hours as text (for example '22 hrs') makes B4 fail: enter numbers only. A floor comparison written with > instead of >= reports an equal rate as below floor.
 
-**10. Expected limitations.** Function support and settings change; check the vendor's current documentation on the day you use them.
+**9. Business implementation guidance.** Keep one master copy. Change the inputs only when your own figures change, and record the date of each change.
+
+**10. Limitations and unverified points.** Excel and Google Sheets were not tested directly; only LibreOffice recalculation was run. The figures are synthetic. The floor comparison is a static check.

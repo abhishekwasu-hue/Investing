@@ -1,6 +1,10 @@
 """Writes ebooks/EBxxx/v2/qa/QA_V2_REPORT.md for each business book from measured results.
 usage: python3 tools/write_business_qa.py <validation-table-file>   (the table printed by the rebuild script)"""
 import sys, re, glob, os
+NOTE = {
+    'EB005': '\nOpen anomaly: the PDF page count fell from 54 to 36 between the last commit and this rebuild while words rose (7,666 to 7,726). Builder and theme are unchanged; no clipping seen on the sampled page; cause not determined. Needs a page-by-page check before approval.\n',
+    'EB006': '\nFinance specialist gate: no accountant has reviewed the reconciliation or aging method. Publication is blocked until one does.\n',
+}
 from pathlib import Path
 table = Path(sys.argv[1]).read_text().splitlines()
 rows = {}
@@ -10,6 +14,9 @@ for l in table:
 for b, c in rows.items():
     static = Path(f"ebooks/{b}/v2/qa/static_prompt_check.md").read_text().strip().splitlines()[-1]
     rep = f"""# {b} V2 QA report (template edition, 29 Nov 2026)
+
+Review addressed: BUSINESS_V2_TUTORIAL_REVIEW (commit 38d68a8). Corrections: tutorial rewritten against the packaged worksheet cells with synthetic fixtures; workbook guards for zero, blank and boundary inputs; unverified vendor statements removed.
+{NOTE.get(b, '')}
 Status: build complete from the validated business template; NOT approved for sale or publication. Owner approval and human editorial review pending.
 
 ## Measured results
@@ -28,14 +35,17 @@ Status: build complete from the validated business template; NOT approved for sa
 ## Not done for this book
 - Page-by-page visual review at readable size: not performed for this book in this pass (EB001 V2.1 had a dedicated review).
 - Live prompt tests: no model endpoint available.
-- Content review by a subject specialist: not performed. Chapter text is the V1 manuscript; the V2 template adds objectives, takeaways, assignments and colour boxes only.
+- Content review by a subject specialist: not performed. Chapter text is the V1 manuscript. The V2 template adds objectives, takeaways, assignments, colour boxes, a visual-guide appendix (three original diagrams), Appendix A tutorial and Appendix B hypothetical case studies.
+- Live tests of any AI prompt in the tutorial: not run (no model access; no credential requested).
+- Tutorial spreadsheet tests: LibreOffice recalculation of the packaged template with synthetic inputs (ebooks/business_workbook_fixture_results_2026-11-29.md). Excel and Google Sheets were not tested directly.
+- Vendor claims: only text verified in this review is stated. Google Sheets IF, COUNTIF, ARRAYFORMULA and ABS are confirmed on Google's function list; other functions were not confirmed there.
 - Physical device review: not performed.
 - Commercial title and imprint checks: not performed for this book (see series notes for children's titles only).
 - Prices: not set (pending independent India and Global research).
 - Author name and publishing imprint: not printed (owner decision pending).
 
 ## Files
-See final/RELEASE_MANIFEST.sha256 for hashes of every file in ebooks/{b}/v2/final/.
+See final/RELEASE_MANIFEST.sha256 for hashes of every release file in ebooks/{b}/v2/final/ (the manifest excludes itself).
 """
     Path(f"ebooks/{b}/v2/qa/QA_V2_REPORT.md").write_text(rep)
     print("wrote", b)

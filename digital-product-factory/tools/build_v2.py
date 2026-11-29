@@ -84,9 +84,9 @@ def chapter_files():
 def front_md():
     return f"""# About this edition
 
-This is the Version 2.0 premium edition of *{TITLE}*. It is written for owners and managers of small businesses who want to use AI in everyday work: replies, drafts, sorting, summaries, bookkeeping support and simple automation.
+This is the Version 2.1 premium edition of *{TITLE}*. It is written for owners and managers of small businesses who want to use AI in everyday work: replies, drafts, sorting, summaries, bookkeeping support and simple automation.
 
-Version 2.0 adds learning objectives, takeaways and assignments to every chapter; visual learning diagrams; practical tutorials for common tools (Appendix A); and hypothetical case studies (Appendix B). The organised prompt library, the printable business workbook, the 90-day planner and the editable toolkit are companion files in the same package.
+Version 2.1 adds learning objectives, takeaways and assignments to every chapter; visual learning diagrams; practical tutorials for common tools (Appendix A); and hypothetical case studies (Appendix B). The organised prompt library, the printable business workbook, the 90-day planner and the editable toolkit are companion files in the same package.
 
 ## How to read the colour system
 
@@ -198,7 +198,7 @@ h1{{position:absolute;top:270px;left:100px;right:100px;font-size:118px;line-heig
 <div class="rule"></div>
 <div class="chips"><div style="background:#2F5DBA"></div><div style="background:#1E8E5A"></div><div style="background:#6B3FA0"></div><div style="background:#E8772E"></div></div>
 <div class="foot">Learn · Apply · Check · Measure</div>
-<div class="ver">Version 2.0</div>
+<div class="ver">Version 2.1</div>
 </body></html>"""
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 body{{margin:0;width:1200px;height:1800px;background:#fff;font-family:"Helvetica Neue",Arial,sans-serif;color:#1E2433;position:relative;overflow:hidden}}
@@ -235,7 +235,7 @@ def covers():
 
 def pdf_book(md):
     html = pandoc_html(md, TMP / "full.html", depth=1)
-    body = TMP / "body.pdf"; node_render("pdf", html, body, f"{TITLE} · Version 2.0")
+    body = TMP / "body.pdf"; node_render("pdf", html, body, f"{TITLE} · Version 2.1")
     from pypdf import PdfWriter
     cover = []
     for kind in ("front", "back"):
@@ -250,7 +250,7 @@ def sample_pdf():
     parts = [front_md()]
     for c in chapter_files()[:2]:
         n = int(re.search(r"ch(\d\d)-", c).group(1)); parts.append(enrich_chapter(n, Path(c).read_text()))
-    parts.append("---\n\n*This is a sample of Version 2.0. The full edition contains all 15 chapters, two appendices and the references.*")
+    parts.append("---\n\n*This is a sample of Version 2.1. The full edition contains all 15 chapters, two appendices and the references.*")
     s = TMP / "sample.md"; s.write_text("\n\n".join(parts))
     html = pandoc_html(s, TMP / "sample.html", depth=1, title=TITLE + " — Sample")
     node_render("pdf", html, out("sample"), f"{TITLE} · Sample preview")

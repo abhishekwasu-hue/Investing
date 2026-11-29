@@ -88,3 +88,12 @@
 - Page counts after appendices: EB002 62, EB003 96, EB004 56, EB005 54, EB006 56, EB007 54, EB008 53, EB009 41, EB010 53.
 - Not done: subject-specialist content review; visual page review at readable size; live prompt tests (no credential, none requested); tutorials not executed in this environment; case studies are hypothetical; EB011–EB020 not started. No publication or sale. No author name or imprint.
 
+## 29 Nov 2026 checkpoint: correction of the business tutorial review (commit 38d68a8)
+- Review: ebooks/reviews/2026-11-29_BUSINESS_V2_TUTORIAL_REVIEW.md. Addressed: all nine Appendix A tutorials rewritten against the packaged worksheet cells, with synthetic inputs and expected values; each marks what was run and what was not.
+- Workbooks corrected (guards only, no new architecture): EB002 zero-hours rate; EB004 per-week and complete-data averages; EB005 denominator and blank-hours status; EB006 blocked 'Reconciled' on incomplete input; EB007 quantity at equality (minimum one unit, a choice pending owner decision); EB008 zero-total shares; EB009 zero-run rates; EB010 incomplete-input cost.
+- Fixture tests: 72/72 checks pass (LibreOffice recalculation, expected values computed in Python): ebooks/business_workbook_fixture_results_2026-11-29.md; harness tools/business_workbook_tests.py.
+- Vendor claims corrected: OpenAI page says only "OpenAI won't train on your workspace's data" (no setting named, no 'by default'). Anthropic Model Improvement help page returned 404; no retention period stated anywhere now. Google Sheets: IF, COUNTIF, ARRAYFORMULA, ABS verified verbatim; others unverified and labelled.
+- EB001 relabelled Version 2.1 in the front matter and rebuilt; EB001 EPUBCheck 0/0; package testzip OK.
+- Open items: EB005 page count fell 54 to 36 with no content loss found; cause not determined. EB006 finance-specialist gate pending. Owner decision: minimum one unit at reorder-point equality. Excel and Google Sheets not tested directly.
+- Not done: page-by-page visual review at readable size for all books; India and global pricing research; live prompt tests; children's series (suspended per owner priority).
+

@@ -1466,36 +1466,68 @@ contain no data.</p>
 </figure>
 <h1 id="appendix-a-practical-tutorial">Appendix A: Practical
 Tutorial</h1>
-<p><strong>Tool:</strong> Any spreadsheet; platform-neutral method</p>
-<p><strong>Functions and settings used:</strong> Not applicable</p>
-<p><strong>1. Business objective.</strong> Record the eight standard
-test cases with expected and actual results before go-live.</p>
-<p><strong>2. Required tools.</strong> Any spreadsheet; platform-neutral
-method, and the worksheet in the package (worksheets folder).</p>
-<p><strong>3. Input preparation.</strong> Use synthetic values first.
-Keep real personal or confidential data out of any tool until its data
-settings are checked.</p>
-<p><strong>4. Step-by-step instructions.</strong> 1. Create columns:
-case, input, expected result, actual result, PASS or FAIL, tester, date.
-2. Write each expected result before you run the case. 3. Run each case
-once and record the actual result. 4. Mark PASS only when the whole
-expected result matches. 5. After any fix, re-run the whole matrix.</p>
-<p><strong>5. Copy-ready prompt.</strong> Not applicable beyond the
-steps above unless the chapter prompts are used. Chapter prompts in this
-book are untested in this environment.</p>
-<p><strong>6. Actual tested output.</strong> Not run in this
-environment. Test on your own synthetic data and record the result.</p>
-<p><strong>7. Output verification.</strong> Recalculate at least one
-value by hand and compare it with the tool’s result.</p>
-<p><strong>8. Common errors.</strong> Ranges that do not cover new rows;
-blank cells treated as zero; formulas copied with relative references
-that shift.</p>
-<p><strong>9. Business implementation guidance.</strong> Keep one master
-copy of the worksheet. Lock the formulas. Review the settings and
-results on a fixed schedule.</p>
-<p><strong>10. Expected limitations.</strong> Function support and
-settings change; check the vendor’s current documentation on the day you
-use them.</p>
+<p><strong>Tool:</strong> Excel or Google Sheets, file
+templates/EB009_cost_and_test_log.xlsx. The expected-versus-actual test
+matrix is a text template in this tutorial, not a live automation.</p>
+<p><strong>Functions used and their verification:</strong> Division, IF,
+MAX, SUM (IF confirmed on Google’s function list; MAX and SUM not
+confirmed there in this review)</p>
+<p><strong>1. Business objective.</strong> Check run-log arithmetic and
+cost estimates, and record each automation test as expected result,
+actual result and evidence before go-live.</p>
+<p><strong>2. Required tools.</strong> The tool above, and the worksheet
+in the package’s worksheets folder.</p>
+<p><strong>3. Synthetic input preparation.</strong> Synthetic running
+cost: runs per day B2 = 20; days per month B3 = 22; billable steps per
+run B4 = 4; included units B6 = 2000; plan price B8 = 20; overage rate
+B9 = 0.01. Example values only, not prices. Synthetic log: Enquiry
+intake 180 runs, 166 success, 9 exception, 3 retried, 2 failed;
+Availability confirmation 120 runs, 101 success, 14 exception, 2
+retried, 3 failed. Use synthetic values first. Do not enter real
+personal, client or confidential data until you have checked your tool’s
+data settings.</p>
+<p><strong>4. Step-by-step instructions.</strong></p>
+<ol type="1">
+<li>Running cost: B5 <code>=B2*B3*B4</code>; B7
+<code>=MAX(0,B5-B6)</code>; B10 <code>=B7*B9</code>; B11
+<code>=B8+B10</code>.</li>
+<li>Log: G2 <code>=IF(B2=0,&quot;&quot;,F2/B2)</code> (failure rate); H2
+<code>=IF(B2=0,&quot;&quot;,D2/B2)</code> (exception rate); same for row 3.</li>
+<li>Check H4:
+<code>=IF(SUM(C2:C3)+SUM(D2:D3)+SUM(E2:E3)+SUM(F2:F3)=SUM(B2:B3),&quot;YES&quot;,&quot;NO&quot;)</code>.</li>
+<li>Test matrix (copy into a new sheet): columns Case, Input, Expected,
+Actual, PASS/FAIL, Evidence. Write Expected before running the case.
+Mark PASS only if the whole expected result matches.</li>
+<li>After any change, re-run every case in the matrix, not only the
+changed one (regression).</li>
+</ol>
+<p><strong>5. Copy-ready prompt.</strong> Not applicable. This tutorial
+uses no AI step.</p>
+<p><strong>6. Expected output.</strong> B5 = 1,760; B7 = 0; B11 = 20
+(example values). Enquiry intake failure rate = 1.11%; availability
+exception rate = 11.67%; H4 = YES. (Expected values are calculated by
+hand or independently; they are not measured output.)</p>
+<p><strong>7. Actual tested output.</strong> Actual local test:
+LibreOffice headless recalculation, 29 Nov 2026. Normal case: B5, B11,
+G2, H3 and H4 match (pass). 120 runs per day: B7 = 8,560, B10 = 85.60,
+B11 = 105.60 (pass). Zero runs for Enquiry intake: G2 blank and H4 = NO,
+which correctly flags that the outcomes no longer add up to the runs
+(pass). The automation test matrix was NOT run: no automation exists in
+this environment. Results:
+ebooks/business_workbook_fixture_results_2026-11-29.md.</p>
+<p><strong>8. Common errors and edge cases.</strong> A test marked PASS
+without its evidence (a screenshot, a log line, or a row export) is not
+a test record. Testing only the case that was changed misses breaks
+elsewhere: always re-run the full matrix. The plan price and overage
+rate are example values and must be replaced from the vendor’s page with
+its date.</p>
+<p><strong>9. Business implementation guidance.</strong> Keep the matrix
+with the design card. Attach evidence for each FAIL and re-run it after
+the fix. Record the date and the tester.</p>
+<p><strong>10. Limitations and unverified points.</strong> No live
+automation was tested. Platform billing rules and prices were not
+verified; the cost sheet holds example values only. Google’s MAX and SUM
+were not confirmed on the function list in this review.</p>
 <h1 id="appendix-b-case-studies-hypothetical">Appendix B: Case Studies
 (Hypothetical)</h1>
 <p>All case studies are hypothetical. Names, businesses and figures are

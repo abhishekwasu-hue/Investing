@@ -1,11 +1,11 @@
 | Book | PDF pages | words | undefined | orphans | colon artefacts | EPUBCheck | ZIP | manifest |
 |---|---|---|---|---|---|---|---|---|
-| EB002 | 62 | 9077 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
-| EB003 | 96 | 15759 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
-| EB004 | 56 | 7751 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
-| EB005 | 54 | 7666 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
-| EB006 | 56 | 7721 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
-| EB007 | 54 | 7356 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
-| EB008 | 53 | 7169 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
-| EB009 | 41 | 7428 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
-| EB010 | 53 | 8130 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
+| EB002 | 62 | 9232 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
+| EB003 | 97 | 16109 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
+| EB004 | 56 | 7929 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
+| EB005 | 36 | 7726 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
+| EB006 | 56 | 7978 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
+| EB007 | 54 | 7613 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
+| EB008 | 53 | 7307 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
+| EB009 | 42 | 7710 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |
+| EB010 | 54 | 8451 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (11 entries) | OK (8 checked) |

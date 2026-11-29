@@ -1,29 +1,32 @@
 # Appendix A: Practical Tutorial
 
-**Tool:** Google Sheets (arithmetic only)
+**Tool:** Excel or Google Sheets, file templates/EB008_time_audit.xlsx, sheets Time audit and Audit comparison
 
-**Functions and settings used:** Division and addition only; no functions needed
+**Functions used and their verification:** Division, SUM, IF (IF confirmed on Google's function list); SUM is not confirmed there in this review
 
-**1. Business objective.** Calculate each category's share of logged time for one week.
+**1. Business objective.** Calculate each category's share of one logged week, and compare two audits by share in percentage points.
 
-**2. Required tools.** Google Sheets (arithmetic only), and the worksheet in the package (worksheets folder).
+**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
 
-**3. Input preparation.** Use synthetic values first. Keep real personal or confidential data out of any tool until its data settings are checked.
+**3. Synthetic input preparation.** Synthetic week: minutes B2:B7 = Client work 1230; Business admin 360; Sales and marketing 420; Learning 90; Messages and email 510; Personal 60. Comparison sheet: first and second audit shares typed as given in the sheet. Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
 **4. Step-by-step instructions.**
-1. List categories in A2:A7 and minutes logged in B2:B7.
-2. Total minutes in B8: `=B2+B3+B4+B5+B6+B7`.
-3. Share for each row: `=B2/$B$8`, copied down. Format as a percentage.
-4. Check that the shares add to 100%.
 
-**5. Copy-ready prompt.** Not applicable beyond the steps above unless the chapter prompts are used. Chapter prompts in this book are untested in this environment.
+1. Enter the six synthetic minute totals in B2:B7 (round to five minutes first).
+2. Total B8: `=SUM(B2:B7)`.
+3. Share D2: `=IF($B$8=0,"",B2/$B$8)`; copy down to D7. Format as a percentage.
+4. Check D8 `=SUM(D2:D7)` shows 100%.
+5. Audit comparison: column D = `=(C2-B2)*100` gives the change in percentage points for each category.
+6. Check B9 and C9 each equal 1.00 (100%).
 
-**6. Actual tested output.** Not run in this environment. Test on your own synthetic data and record the result.
+**5. Copy-ready prompt.** Not applicable. This tutorial uses no AI step.
 
-**7. Output verification.** Recalculate at least one value by hand and compare it with the tool's result.
+**6. Expected output.** B8 = 2,670 minutes; D2 = 46.07%; D8 = 100%. Comparison: Client work +3.0 points; Interruptions (unlogged) +6.0 points; both audits total 1.00. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**8. Common errors.** Ranges that do not cover new rows; blank cells treated as zero; formulas copied with relative references that shift.
+**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: B8, D2, D8, comparison D2 and D8 match (pass). All minutes zero: D2 blank, D8 = 0, no #DIV/0! (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
 
-**9. Business implementation guidance.** Keep one master copy of the worksheet. Lock the formulas. Review the settings and results on a fixed schedule.
+**8. Common errors and edge cases.** Shares are only as good as the logged minutes: unlogged interruptions appear only in the comparison sheet, not in the log. A share column that uses the wrong total (for example B7 instead of $B$8) gives wrong shares that still look plausible.
 
-**10. Expected limitations.** Function support and settings change; check the vendor's current documentation on the day you use them.
+**9. Business implementation guidance.** Repeat the audit on the same days each time. Log interruptions as a category rather than leaving them out.
+
+**10. Limitations and unverified points.** Synthetic week only. Excel and Google Sheets not tested directly (LibreOffice only).

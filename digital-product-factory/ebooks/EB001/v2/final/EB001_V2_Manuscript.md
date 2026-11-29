@@ -1,8 +1,8 @@
 # About this edition
 
-This is the Version 2.0 premium edition of *AI for Small Business Owners*. It is written for owners and managers of small businesses who want to use AI in everyday work: replies, drafts, sorting, summaries, bookkeeping support and simple automation.
+This is the Version 2.1 premium edition of *AI for Small Business Owners*. It is written for owners and managers of small businesses who want to use AI in everyday work: replies, drafts, sorting, summaries, bookkeeping support and simple automation.
 
-Version 2.0 adds learning objectives, takeaways and assignments to every chapter; visual learning diagrams; practical tutorials for common tools (Appendix A); and hypothetical case studies (Appendix B). The organised prompt library, the printable business workbook, the 90-day planner and the editable toolkit are companion files in the same package.
+Version 2.1 adds learning objectives, takeaways and assignments to every chapter; visual learning diagrams; practical tutorials for common tools (Appendix A); and hypothetical case studies (Appendix B). The organised prompt library, the printable business workbook, the 90-day planner and the editable toolkit are companion files in the same package.
 
 ## How to read the colour system
 
@@ -2399,8 +2399,8 @@ Settings and features below were checked against the vendor's help or privacy pa
 **3. Input preparation.** Create a synthetic practice file: a fake price list, a fake customer enquiry with invented names. Never use real customer data for the first test.
 
 **4. Step-by-step instructions.**
-- *ChatGPT:* open Settings, then Data controls. The setting named **"Improve the model for everyone"** controls whether your conversations help train models. Per the Help Center, personal accounts on Free, Plus or Pro have data sharing enabled by default, and you can turn it off. The Help Center also states that by default OpenAI does not use content from ChatGPT Business, Enterprise or Edu workspaces to train its models; managed-workspace policies can still apply.
-- *Claude:* the consumer setting is **"Model Improvement"**, under Privacy Settings. The Anthropic privacy page states that if you allow chats to be used to improve Claude, data may be retained in de-identified form for up to five years in training pipelines, and that turning the setting off means future chats are not used for training. The page read for this edition does not cover Team or Enterprise plans; check that page before choosing a plan for business data.
+- *ChatGPT:* OpenAI's ChatGPT Business overview (help.openai.com/en/articles/8792828-chatgpt-business-overview, read 29 Nov 2026) says: "OpenAI won't train on your workspace's data." The page names no data setting and does not say "by default". Check your workspace settings and record what you see, with the date.
+- *Claude:* the consumer setting is named "Model Improvement" in the account privacy settings (name taken from the Anthropic help material read for this review; that page could not be re-read on 29 Nov 2026, HTTP 404). This edition does not state any retention period for it. Check the setting in your own account, and check the provider's current terms, including for Team and Enterprise plans, before using it for business data.
 - *Gemini:* review **"Gemini History"**. Google's Gemini privacy notice states that, depending on your settings, Google also uses your history to train generative AI models. Google notes that if you have a work or school account, your use of Gemini may be subject to different data-handling terms.
 - *Microsoft Copilot (Microsoft 365):* Microsoft's privacy page states that prompts, responses and data accessed through Microsoft Graph are not used to train foundation models. Confirm this applies to your licence and tenant settings with your administrator.
 

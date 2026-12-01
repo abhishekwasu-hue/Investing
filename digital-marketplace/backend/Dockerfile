@@ -5,6 +5,7 @@ WORKDIR /srv
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
+RUN mkdir -p /data/private_storage && chown -R app:app /data   # a fresh named volume inherits this ownership, so the non-root API can write uploads
 USER app
 EXPOSE 8000
 HEALTHCHECK CMD curl -fs http://localhost:8000/healthz || exit 1

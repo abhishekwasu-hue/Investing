@@ -27,8 +27,16 @@ def test_status_and_signature_database():
 def test_clean_and_eicar_and_timings():
     t = time.monotonic(); r = scanner.scan_bytes(b"%PDF-1.4\n" + b"hello world " * 1000); small = time.monotonic() - t
     assert r.status == "clean", r
-    r = scanner.scan_bytes(b"prefix " + scanner.EICAR + b" suffix")
+    r = scanner.scan_bytes(scanner.EICAR)
     assert r.status == "infected" and "Eicar" in r.detail, r
+    import io, zipfile
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        z.writestr("book.pdf", scanner.EICAR)
+    r = scanner.scan_bytes(buf.getvalue())
+    assert r.status == "infected", ("EICAR inside a ZIP must be caught", r)
+    # Observation (not an assertion): ClamAV's EICAR signature is whole-file; embedded after a prefix it is not matched.
+    print("EICAR with prefix/suffix ->", scanner.scan_bytes(b"prefix " + scanner.EICAR + b" suffix").status)
     for mb in (10, 50, 150):
         data = os.urandom(mb * 1024 * 1024)
         t = time.monotonic(); r = scanner.scan_bytes(data); dt = time.monotonic() - t

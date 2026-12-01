@@ -18,3 +18,6 @@ Read docs/OWNER_CONFIGURATION_CHECKLIST.md first, then CONTAINER_VULNERABILITY_R
 
 ## Private staging handover
 Read docs/PRIVATE_STAGING_CONFIGURATION.md (exact commands), docs/VPS_ASSESSMENT.md (the one command to run), docs/CREDENTIAL_SECURITY.md (rotation), docs/FACTORY_MERGE_RESULT.md. `scripts/staging_install.sh` defaults to a dry run and refuses without `AMW_CONFIRM_DEPLOY=yes`, enough RAM (2200 MiB available), disk, a free port, and safe staging settings. Do not deploy before the owner approves the configuration.
+
+## Visual review handover
+Open `screenshots/complete-visual-review/AMW_Marketplace_Visual_Gallery.html` or the PDF. To regenerate: seed (`scripts/review_seed.py`, env AMW_DATABASE_URL must contain `amw_review`), start API + `next start`, run `scripts/visual_review_capture.cjs` (from `frontend/`, needs a fresh Next.js fetch cache), then `scripts/visual_review_build.py`.

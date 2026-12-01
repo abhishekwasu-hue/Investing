@@ -60,3 +60,6 @@ Two CI-only failures on the way (fixed, not masked): ClamAV limit of 1.5 GiB too
 - `scripts/staging_install.sh` (dry run, real run on a clean config) and `staging_validate.sh`: pass on real containers locally, twice from scratch; after validation: 0 published products, 0 active test users. Block 3 (draft import into the hardened api image): 11 drafts, 0 published.
 - Credential scan: git history (all refs), working tree, /tmp artifacts, 100 recent CI runs (889 log files), 6 CI artifacts (108 files): 0 hits. CI now runs the backend tests with the real Factory files and on factory path changes.
 - Not tested: anything on the VPS (no access), HTTPS/DNS, real host proxy.
+
+## Visual review capture (2026-12-01)
+222 screenshots (74 screens × desktop/tablet/mobile) from the running app; all 18 route templates + robots/sitemap covered; expected HTTP statuses; 0 uncaught JS errors; horizontal overflow measured from image widths: `/library` on tablet and mobile (finding B1). No automated test changes. Details: docs/VISUAL_REVIEW.md.

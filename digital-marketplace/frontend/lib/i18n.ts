@@ -1,8 +1,14 @@
 // UI strings only. Product content translations live in the product record (separate concern).
 // NOTE: hi/mr strings were machine-drafted and need native-speaker review before launch (see QUESTIONS.md).
-export type Lang = "en" | "hi" | "mr";
-export const LANGS: { code: Lang; label: string; tag: string }[] = [
-  { code: "en", label: "English", tag: "en-IN" }, { code: "hi", label: "हिन्दी", tag: "hi-IN" }, { code: "mr", label: "मराठी", tag: "mr-IN" },
+export type Lang = string; // language code, e.g. "en", "hi", "mr", "es", "ar"
+export type LangMeta = { code: Lang; label: string; tag: string; dir?: "ltr" | "rtl"; reviewed?: boolean };  // reviewed = checked by a native speaker
+// ADD A LANGUAGE: (1) add an entry here, (2) add a dictionary below and register it in DICT (partial is fine — missing keys fall back
+// to English), (3) optionally add category/product translations in the admin (stored per language code in the database).
+export const LANGS: LangMeta[] = [
+  { code: "en", label: "English", tag: "en-IN", reviewed: true }, { code: "hi", label: "हिन्दी", tag: "hi-IN" }, { code: "mr", label: "मराठी", tag: "mr-IN" },
+  { code: "es", label: "Español", tag: "es-ES" }, { code: "fr", label: "Français", tag: "fr-FR" }, { code: "de", label: "Deutsch", tag: "de-DE" },
+  { code: "pt", label: "Português", tag: "pt-BR" }, { code: "ar", label: "العربية", tag: "ar-AE", dir: "rtl" }, { code: "zh", label: "中文", tag: "zh-CN" },
+  { code: "ja", label: "日本語", tag: "ja-JP" },
 ];
 const en = {
   browse: "Browse", login: "Log in", signup: "Sign up", logout: "Log out", cart: "Cart", library: "Library", sell: "Sell", admin: "Admin",
@@ -15,9 +21,10 @@ const en = {
   coupon: "Coupon code", subtotal: "Subtotal", remove: "Remove", my_library: "My library", purchase_history: "Purchase history", download: "Download",
   no_purchases: "You have no purchased products yet.", help: "Help centre & contact", refunds: "Refund policy", terms: "Terms of service", privacy: "Privacy policy",
   licences: "Licences", copyright: "Copyright complaints", footer_tag: "Digital products only. Instant, secure downloads after purchase.", skip: "Skip to content", help_h: "Help", legal_h: "Legal", off: "off",
+  results_for: "Results for", browse_products: "Browse products",
 };
 export type Key = keyof typeof en;
-const hi: Record<Key, string> = {
+const hi: Partial<Record<Key, string>> = {
   browse: "ब्राउज़ करें", login: "लॉग इन", signup: "साइन अप", logout: "लॉग आउट", cart: "कार्ट", library: "लाइब्रेरी", sell: "बेचें", admin: "एडमिन",
   search_ph: "ई-बुक्स, टेम्पलेट, प्लानर खोजें…", hero_kicker: "डिजिटल उत्पाद, तुरंत डिलीवरी",
   hero_title: "ई-बुक्स, टेम्पलेट और टूल्स — आज ही इस्तेमाल के लिए।", hero_sub: "एक बार खरीदें, अपनी लाइब्रेरी से सुरक्षित डाउनलोड करें। हर उत्पाद पर व्यक्तिगत और व्यावसायिक लाइसेंस स्पष्ट रूप से लिखे हैं।",
@@ -28,8 +35,9 @@ const hi: Record<Key, string> = {
   coupon: "कूपन कोड", subtotal: "उप-योग", remove: "हटाएँ", my_library: "मेरी लाइब्रेरी", purchase_history: "खरीद का इतिहास", download: "डाउनलोड",
   no_purchases: "आपने अभी तक कोई उत्पाद नहीं खरीदा है।", help: "सहायता केंद्र और संपर्क", refunds: "रिफ़ंड नीति", terms: "सेवा की शर्तें", privacy: "गोपनीयता नीति",
   licences: "लाइसेंस", copyright: "कॉपीराइट शिकायतें", footer_tag: "केवल डिजिटल उत्पाद। खरीद के बाद तुरंत, सुरक्षित डाउनलोड।", skip: "मुख्य सामग्री पर जाएँ", help_h: "सहायता", legal_h: "कानूनी", off: "की छूट",
+  results_for: "इसके लिए परिणाम", browse_products: "उत्पाद ब्राउज़ करें",
 };
-const mr: Record<Key, string> = {
+const mr: Partial<Record<Key, string>> = {
   browse: "ब्राउझ करा", login: "लॉग इन", signup: "साइन अप", logout: "लॉग आउट", cart: "कार्ट", library: "लायब्ररी", sell: "विक्री करा", admin: "अ‍ॅडमिन",
   search_ph: "ई-पुस्तके, टेम्पलेट, प्लॅनर शोधा…", hero_kicker: "डिजिटल उत्पादने, तात्काळ डिलिव्हरी",
   hero_title: "ई-पुस्तके, टेम्पलेट आणि टूल्स — आजच वापरण्यासाठी.", hero_sub: "एकदा खरेदी करा, तुमच्या लायब्ररीतून सुरक्षित डाउनलोड करा. प्रत्येक उत्पादनावर वैयक्तिक आणि व्यावसायिक परवाने स्पष्टपणे दिले आहेत.",
@@ -40,8 +48,11 @@ const mr: Record<Key, string> = {
   coupon: "कूपन कोड", subtotal: "उप-एकूण", remove: "काढा", my_library: "माझी लायब्ररी", purchase_history: "खरेदीचा इतिहास", download: "डाउनलोड",
   no_purchases: "तुम्ही अजून कोणतेही उत्पादन खरेदी केलेले नाही.", help: "मदत केंद्र आणि संपर्क", refunds: "परतावा धोरण", terms: "सेवा अटी", privacy: "गोपनीयता धोरण",
   licences: "परवाने", copyright: "कॉपीराइट तक्रारी", footer_tag: "फक्त डिजिटल उत्पादने. खरेदीनंतर तात्काळ, सुरक्षित डाउनलोड.", skip: "मुख्य मजकुराकडे जा", help_h: "मदत", legal_h: "कायदेशीर", off: "सूट",
+  results_for: "यासाठी निकाल", browse_products: "उत्पादने ब्राउझ करा",
 };
-export const DICT: Record<Lang, Record<Key, string>> = { en, hi, mr };
-export const t = (lang: Lang, k: Key): string => DICT[lang][k] ?? en[k];
-export const localeTag = (lang: Lang) => LANGS.find((l) => l.code === lang)!.tag;
-export const isLang = (v: unknown): v is Lang => v === "en" || v === "hi" || v === "mr";
+import * as world from "./i18n_world";
+export const DICT: Record<Lang, Partial<Record<Key, string>>> = { en, hi, mr, ...world };
+export const t = (lang: Lang, k: Key): string => DICT[lang]?.[k] ?? en[k]; // per-key fallback to English
+export const localeTag = (lang: Lang) => LANGS.find((l) => l.code === lang)?.tag ?? "en-IN";
+export const langDir = (lang: Lang): "ltr" | "rtl" => LANGS.find((l) => l.code === lang)?.dir ?? "ltr";
+export const isLang = (v: unknown): v is Lang => typeof v === "string" && LANGS.some((l) => l.code === v);

@@ -1,4 +1,4 @@
-# Status — 2026-12-01 (v0.2.0) · main = 1429b3b (PRs #1, #2 merged) · working branch ccr-01cd93fc-zwura6
+# Status — 2026-12-01 (v0.2.0) · main = see git log (PRs #1, #2, #3 merged) · working branch ccr-01cd93fc-zwura6
 | Area | State |
 |---|---|
 | Auth, MFA (TOTP), RBAC, CSRF, rate limit (Redis-shared when `AMW_REDIS_URL` set, else per-process) | Done, tested |
@@ -22,5 +22,6 @@
 | Licence-key verification endpoint (`POST /api/license/verify`; keys revoked on refund) | Done, tested; no per-machine activation limits |
 | Admin UI: product create (+file/cover upload), orders + refund, categories, homepage, moderation/publish | Done, browser-tested (create→review→publish→public) |
 | SEO: robots.txt, sitemap.xml (published only), canonical + Product JSON-LD (no ratings unless real reviews) | Done, browser-tested. hreflang NOT done (UI language is cookie-based, not URL-based) |
-| Docker/CI/nginx/backup scripts | Written; backup/restore executed; CI executed and green on GitHub Actions; Docker not executed (no daemon available) |
+| Affiliate programme (codes, `ref` at checkout, platform-funded commission from an owner-approved `affiliate` rate, ledger-based earnings, refund reversal, no self-referral; migration 0005). Payouts disabled | Done, tested; no UI yet |
+| Docker/CI/nginx/backup scripts | Written; backup/restore executed; CI executed and green on GitHub Actions; Docker images not built (no daemon available); `docker compose config` validates the compose file |
 Next: owner decisions in QUESTIONS.md; wire Razorpay test mode; Redis rate limit + Celery; admin category/CMS UI; LLM provider; then production hardening.

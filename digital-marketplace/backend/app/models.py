@@ -242,6 +242,7 @@ class Order(Base):
     # pending|paid|failed|cancelled|partially_refunded|refunded
     coupon_id: Mapped[int | None] = mapped_column(ForeignKey("coupons.id"))
     idempotency_key: Mapped[str | None] = mapped_column(String(80))
+    affiliate_id: Mapped[int | None] = mapped_column(ForeignKey("affiliates.id"), index=True)
     created_at: Mapped[datetime] = ts()
     paid_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     items: Mapped[list["OrderItem"]] = relationship(cascade="all, delete-orphan")
@@ -264,6 +265,7 @@ class OrderItem(Base):
     commission_minor: Mapped[int] = mapped_column(BigInteger, default=0)
     seller_net_minor: Mapped[int] = mapped_column(BigInteger, default=0)
     refunded_minor: Mapped[int] = mapped_column(BigInteger, default=0)
+    affiliate_minor: Mapped[int] = mapped_column(BigInteger, default=0)  # snapshot of affiliate commission funded by the platform
 
 
 class Payment(Base):
@@ -513,3 +515,12 @@ class CampaignProduct(Base):
     __tablename__ = "campaign_products"
     campaign_id: Mapped[int] = mapped_column(ForeignKey("campaigns.id", ondelete="CASCADE"), primary_key=True)
     product_id: Mapped[int] = mapped_column(ForeignKey("products.id", ondelete="CASCADE"), primary_key=True)
+
+
+class Affiliate(Base):
+    __tablename__ = "affiliates"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id"), unique=True)
+    code: Mapped[str] = mapped_column(String(24), unique=True, index=True)
+    is_active: Mapped[bool] = mapped_column(Boolean, default=True)
+    created_at: Mapped[datetime] = ts()

@@ -10,3 +10,6 @@ Campaigns (0002), GIN full-text search (0003), LLM adapters + reviewable AI jobs
 
 ## 0.3.0
 Password reset, PDF watermark, country pricing (0004), licence verification, admin product/order UI, wishlist/review UI, pinned requirements, configurable register/login limits. PR #2 merged.
+
+## 0.4.0
+Global UI languages (es, fr, de, pt, ar RTL, zh, ja), English-only dashboards, extensible i18n registry, affiliate programme (0005).

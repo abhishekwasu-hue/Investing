@@ -3,14 +3,14 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { api } from "@/lib/api";
-import { LANGS, Lang } from "@/lib/i18n";
+import { LANGS } from "@/lib/i18n";
 import { useLang } from "./LangProvider";
 
 export default function Header() {
   const [user, setUser] = useState<{ email: string; role: string } | null>(null);
   const [q, setQ] = useState("");
   const router = useRouter();
-  const { t, lang, setLang } = useLang();
+  const { t, lang, setLang, dashboard } = useLang();
   useEffect(() => { api("/api/auth/me").then(setUser).catch(() => setUser(null)); }, []);
   const logout = async () => { await api("/api/auth/logout", { method: "POST" }); setUser(null); router.push("/"); router.refresh(); };
   const staff = user && !["customer", "seller"].includes(user.role);
@@ -31,7 +31,7 @@ export default function Header() {
             <button onClick={logout} className="underline">{t("logout")}</button>
           </> : <><Link href="/login">{t("login")}</Link><Link href="/register" className="btn">{t("signup")}</Link></>}
           <Link href="/cart" className="btn btn-ghost">{t("cart")}</Link>
-          <select aria-label="Language" className="input !min-h-[44px] !w-auto" value={lang} onChange={(e) => setLang(e.target.value as Lang)}>{LANGS.map((l) => <option key={l.code} value={l.code}>{l.label}</option>)}</select>
+          {!dashboard && <select aria-label="Language" className="input !min-h-[44px] !w-auto" value={lang} onChange={(e) => setLang(e.target.value)}>{LANGS.map((l) => <option key={l.code} value={l.code}>{l.label}</option>)}</select>}
         </nav>
       </div>
     </header>

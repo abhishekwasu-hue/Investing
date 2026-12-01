@@ -4,6 +4,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import ProductCard from "@/components/ProductCard";
 import { api, Product } from "@/lib/api";
 import { useLang } from "@/components/LangProvider";
+import { LANGS } from "@/lib/i18n";
 
 function Inner() {
   const sp = useSearchParams();
@@ -35,14 +36,14 @@ function Inner() {
           <select className="input mt-1" value={currency} onChange={(e) => set("currency", e.target.value)}><option>INR</option><option>USD</option></select></label>
         <label className="text-sm font-semibold">{t("language")}
           <select className="input mt-1" value={sp.get("language") || ""} onChange={(e) => set("language", e.target.value)}>
-            <option value="">{t("any")}</option><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option></select></label>
+            <option value="">{t("any")}</option>{LANGS.map((l) => <option key={l.code} value={l.code}>{l.label}</option>)}</select></label>
         <label className="text-sm font-semibold">{t("format")}
           <select className="input mt-1" value={sp.get("fmt") || ""} onChange={(e) => set("fmt", e.target.value)}>
             <option value="">{t("any")}</option>{["pdf", "epub", "xlsx", "docx", "zip", "png"].map((f) => <option key={f}>{f}</option>)}</select></label>
         <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={sp.get("free_sample") === "true"} onChange={(e) => set("free_sample", e.target.checked ? "true" : "")} />{t("free_samples")}</label>
       </aside>
       <section aria-live="polite">
-        <h1 className="text-2xl font-bold mb-1">{sp.get("q") ? `Results for “${sp.get("q")}”` : "Browse products"}</h1>
+        <h1 className="text-2xl font-bold mb-1">{sp.get("q") ? `${t("results_for")} “${sp.get("q")}”` : t("browse_products")}</h1>
         {err && <p role="alert" className="text-bad">{err}</p>}
         {!data && !err && <p>Loading…</p>}
         {data && <p className="text-sm text-ink/70 mb-3">{data.total} product{data.total === 1 ? "" : "s"}</p>}

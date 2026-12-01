@@ -4,3 +4,6 @@ Initial implementation: backend (auth/MFA, catalog/category engine, purchase + s
 
 ## 0.1.1
 Redis-backed shared rate limiting (local fallback), configurable login limit, admin categories UI + `GET /api/admin/categories`, seller and category browser E2E tests.
+
+## 0.2.0
+Campaigns (0002), GIN full-text search (0003), LLM adapters + reviewable AI jobs, UI i18n en/hi/mr, CSP + abuse-case tests, bulk upload, shop branding, subscription-plan gating, homepage CMS, seller UI additions, perf smoke, CI fixes. PR #1 merged.

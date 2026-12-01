@@ -2,10 +2,10 @@
 Environment: PostgreSQL 16.15 (local), Python 3.13, Node 22, Chromium 1243 (Playwright 1.65.1), uvicorn + `next start` on localhost.
 | Suite | Passed | Failed | Skipped | Blocked |
 |---|---|---|---|---|
-| Backend pytest (`backend/tests`, 6 files incl. security abuse cases, LLM mock, bulk upload) | 60 | 0 | 0 | 0 |
+| Backend pytest (`backend/tests`, 6 files incl. security abuse cases, LLM mock, bulk upload) | 61 | 0 | 0 | 0 |
 | Vitest (api + i18n) | 5 | 0 | 0 | 0 |
-| Playwright desktop 1280×800 (customer purchase, admin MFA, seller onboarding, category UI, Marathi i18n) | 5 | 0 | 0 | 0 |
-| Playwright mobile (Pixel 7, same 5 flows) | 5 | 0 | 0 | 0 |
+| Playwright desktop 1280×800 (customer purchase, admin MFA, seller onboarding, category UI, Marathi i18n, homepage CMS) | 6 | 0 | 0 | 0 |
+| Playwright mobile (Pixel 7, same 6 flows) | 6 | 0 | 0 | 0 |
 | Alembic upgrade→downgrade→upgrade→check | pass | | | |
 Earlier failed runs (fixed): e2e DB prepared without storage root (download 404); login rate limit (10/min) throttled the E2E suite — now configurable via `AMW_LOGIN_RATE_LIMIT_PER_MINUTE`; locator hit a hidden <option>; e2e used the reserved `.test` email domain (validator rejected it); search input role; admin tab rendered stale data from the previous tab.
 ## §19 coverage map
@@ -16,7 +16,7 @@ Screenshots: `screenshots/{desktop,mobile}-*.png`.
 
 Note: the full-page seller screenshot shows the sticky header mid-page — a screenshot-stitching artefact, not a layout bug.
 
-Dependency audits (2026-12-01): `pip-audit -r requirements.txt` → no known vulnerabilities; `npm audit` → 0 vulnerabilities. GitHub Actions `marketplace-ci` green on 0cf5470 (backend incl. alembic check + pytest on PG16; frontend tsc/vitest/build). Failed earlier runs were a real pg_dump/server version mismatch, fixed.
+Dependency audits (2026-12-01): `pip-audit -r requirements.txt` → no known vulnerabilities; `npm audit` → 0 vulnerabilities. GitHub Actions `marketplace-ci` green on 0cf5470, d5b1e69, 27b1cb5 and 4f8d539 (PR #1 merged to main as 0ca017a) (backend incl. alembic check + pytest on PG16; frontend tsc/vitest/build). Failed earlier runs were a real pg_dump/server version mismatch, fixed.
 
 ## Performance smoke (in-process, local PostgreSQL 16, 5,000 synthetic published products — `scripts/perf_smoke.py`)
 Before GIN index / SQL sort: search p50 290 ms, price-sort p50 238 ms. After migration 0003 + SQL ordering: list p50 67 ms, search p50 68 ms (p95 83), category 56, price filter 80, price-sort 77, detail 32, home 49, categories 32. Single client, no network, no concurrency — NOT a load test; production capacity is unmeasured.

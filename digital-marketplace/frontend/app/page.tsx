@@ -8,9 +8,9 @@ export const dynamic = "force-dynamic";
 
 async function load() {
   try {
-    const [f, c] = await Promise.all([api<{ featured: Product[]; new: Product[]; bundles: Product[]; creators: { slug: string; name: string }[] }>("/api/featured"), api<any[]>("/api/categories")]);
-    return { f, c, down: false };
-  } catch { return { f: { featured: [], new: [], bundles: [], creators: [] }, c: [], down: true }; }
+    const [f, c, home] = await Promise.all([api<{ featured: Product[]; new: Product[]; bundles: Product[]; creators: { slug: string; name: string }[] }>("/api/featured"), api<any[]>("/api/categories"), api<any>("/api/home-content").catch(() => ({}))]);
+    return { f, c, home, down: false };
+  } catch { return { f: { featured: [], new: [], bundles: [], creators: [] }, c: [], home: {}, down: true }; }
 }
 
 function Row({ title, items, href, more }: { title: string; items: Product[]; href?: string; more: string }) {
@@ -20,16 +20,17 @@ function Row({ title, items, href, more }: { title: string; items: Product[]; hr
 }
 
 export default async function Home() {
-  const { f, c, down } = await load();
+  const { f, c, home, down } = await load();
   const ck = (await cookies()).get("amw_lang")?.value;
   const lang = isLang(ck) ? ck : "en";
+  const hero = home?.hero?.[lang] ?? {};
   const t = (k: Parameters<typeof tr>[1]) => tr(lang, k);
   const empty = !f.new.length;
   return (<>
     <section className="rounded-2xl bg-ink text-white p-8 sm:p-12">
-      <p className="text-accent font-semibold text-sm uppercase tracking-wider">{t("hero_kicker")}</p>
-      <h1 className="text-3xl sm:text-5xl font-extrabold mt-2 max-w-2xl leading-tight">{t("hero_title")}</h1>
-      <p className="mt-3 text-white/80 max-w-xl">{t("hero_sub")}</p>
+      <p className="text-accent font-semibold text-sm uppercase tracking-wider">{hero.kicker ?? t("hero_kicker")}</p>
+      <h1 className="text-3xl sm:text-5xl font-extrabold mt-2 max-w-2xl leading-tight">{hero.title ?? t("hero_title")}</h1>
+      <p className="mt-3 text-white/80 max-w-xl">{hero.sub ?? t("hero_sub")}</p>
       <div className="mt-6 flex gap-3 flex-wrap"><Link href="/search" className="btn bg-accent text-ink hover:bg-[#d4912c]">{t("browse_all")}</Link><Link href="/seller" className="btn btn-ghost">{t("become_seller")}</Link></div>
     </section>
     {down && <p role="alert" className="mt-6 card p-4 text-bad">The catalogue is temporarily unavailable. Please try again shortly.</p>}

@@ -1,2 +1,5 @@
 # Handover
 Code map: docs/ARCHITECTURE.md. Gates that must stay closed until verified: `AMW_LIVE_PAYMENTS_ENABLED`, `AMW_LIVE_SETTLEMENTS_ENABLED`, commission approval, tax = 0, invoices "not_reviewed", legal pages marked draft. Research caveats: research/SOURCES.md tags each claim V/S/U — Razorpay India pages and Indian legal pointers are largely unverified. Pitfalls: rate limiter is per-process; storage is local disk by default; `current_version` controls what buyers download (new factory versions are staged until promoted). Factory repo contains research only — no approved ebook exists to import yet.
+
+## Resume point
+Branch ccr-01cd93fc-zwura6 (main contains PR #1). Read TASK_QUEUE.md "Pending". Local services for E2E: PostgreSQL 16 (`pg_ctlcluster 16 main start`; dbs amw_test/amw_e2e/amw_mig/amw_perf, user amw/amw), `scripts/e2e_prepare.py`, uvicorn :8000 with AMW_LOGIN_RATE_LIMIT_PER_MINUTE=100, `next start` :3000, CHROMIUM_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome. A new container needs `pip install -r backend/requirements.txt pytest` and `npm ci`.

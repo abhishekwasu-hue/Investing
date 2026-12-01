@@ -351,3 +351,21 @@ def test_subscription_plans_need_owner_approval_and_paid_billing_blocked(client,
     client.post("/api/admin/subscription-plans", headers=ah, json={"code": "gold", "audience": "customer", "prices": {"INR": 99900}})
     client.post("/api/admin/subscription-plans/gold/approve", headers=ah)
     assert client.post("/api/subscriptions", headers=ch, json={"plan_code": "gold"}).status_code == 409  # paid billing disabled
+
+
+def test_homepage_cms_requires_owner_role_and_download_analytics(client, db, ah, category, ch):
+    from conftest import mk_user
+    assert client.get("/api/home-content").json() == {}
+    adm = mk_user(db, "adm2@example.com", "admin")  # admin lacks settings.manage
+    assert client.put("/api/admin/settings/home", headers=auth(adm), json={"hero": {}}).status_code == 403
+    assert client.put("/api/admin/settings/home", headers=ah, json={"hero": {"en": {"title": "Custom headline"}}}).status_code == 200
+    assert client.get("/api/home-content").json()["hero"]["en"]["title"] == "Custom headline"
+    approve_commission(client, ah)
+    u, h = make_seller(client, db, ah, "dl@example.com", "DL Shop")
+    pid = seller_product(client, h, category, "Download analytics book")
+    publish_seller_product(client, h, ah, pid)
+    buy(client, ch, pid)
+    e = client.get("/api/library", headers=ch).json()[0]
+    client.get(client.post(f"/api/library/{e['entitlement_id']}/files/{e['files'][0]['id']}/link", headers=ch).json()["url"])
+    an = client.get("/api/seller/analytics", headers=h).json()
+    assert an["downloads"] == 1 and an["downloads_by_product"] == [{"product_id": pid, "title": "Download analytics book", "downloads": 1}]

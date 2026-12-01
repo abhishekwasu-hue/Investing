@@ -68,13 +68,13 @@ test("seller: register → KYC → shop → draft product (admin verifies via AP
 });
 
 test("admin: category management UI", async ({ page }, info) => {
-  const tag = info.project.name, slug = `e2e-${tag}-${Date.now()}`;
+  const tag = info.project.name, stamp = Date.now(), slug = `e2e-${tag}-${stamp}`, cname = `E2E Cat ${tag} ${stamp}`;
   await page.goto("/login"); await page.getByLabel("Email").fill("admin@example.com"); await page.getByLabel("Password").fill("e2e-admin-password");
   await page.getByRole("button", { name: "Log in" }).click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.getByRole("button", { name: "Log in" }).click(); await page.waitForURL("/");
   await page.goto("/admin"); await page.getByRole("tab", { name: "Categories" }).click();
-  await page.getByLabel("Slug").fill(slug); await page.getByLabel("English name").fill(`E2E Cat ${tag}`); await page.getByLabel("Formats").fill("pdf, zip"); await page.getByRole("button", { name: "Add category" }).click();
-  await expect(page.locator("li", { hasText: `E2E Cat ${tag}` })).toBeVisible(); await noHScroll(page); await page.screenshot({ path: `${SHOTS}/${tag}-admin-categories.png` });
-  await page.goto("/"); await expect(page.getByRole("link", { name: `E2E Cat ${tag}` })).toBeVisible(); // appears in storefront with no code change
+  await page.getByLabel("Slug").fill(slug); await page.getByLabel("English name").fill(cname); await page.getByLabel("Formats").fill("pdf, zip"); await page.getByRole("button", { name: "Add category" }).click();
+  await expect(page.locator("li", { hasText: cname })).toBeVisible(); await noHScroll(page); await page.screenshot({ path: `${SHOTS}/${tag}-admin-categories.png` });
+  await page.goto("/"); await expect(page.getByRole("link", { name: cname })).toBeVisible(); // appears in storefront with no code change
 });
 
 test("i18n: Marathi UI switch persists, product content untouched, no overflow", async ({ page }, info) => {
@@ -88,4 +88,15 @@ test("i18n: Marathi UI switch persists, product content untouched, no overflow",
   await expect(page.getByRole("heading", { name: /E2E Fixture Ebook/ })).toBeVisible(); // product text is content, not UI
   await expect(page.getByText("क्रम")).toBeVisible(); await noHScroll(page);
   await page.getByLabel("Language").selectOption("en"); await expect(page.locator("html")).toHaveAttribute("lang", "en");
+});
+
+test("admin: homepage CMS edits the storefront hero without code changes", async ({ page }, info) => {
+  const tag = info.project.name, headline = `Headline ${tag} ${Date.now()}`;
+  await page.goto("/login"); await page.getByLabel("Email").fill("admin@example.com"); await page.getByLabel("Password").fill("e2e-admin-password");
+  await page.getByRole("button", { name: "Log in" }).click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.getByRole("button", { name: "Log in" }).click(); await page.waitForURL("/");
+  await page.goto("/admin"); await page.getByRole("tab", { name: "Homepage" }).click();
+  await page.getByLabel("en headline").fill(headline); await page.getByRole("button", { name: "Save homepage" }).click(); await expect(page.getByText("Homepage saved")).toBeVisible();
+  await page.goto("/"); await expect(page.getByRole("heading", { level: 1 })).toHaveText(headline); await noHScroll(page);
+  await page.goto("/admin"); await page.getByRole("tab", { name: "Homepage" }).click(); await page.getByLabel("en headline").fill(""); await page.getByRole("button", { name: "Save homepage" }).click(); // restore defaults
+  await expect(page.getByText("Homepage saved")).toBeVisible();
 });

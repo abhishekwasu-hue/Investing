@@ -93,6 +93,13 @@ def shop(slug: str, db: Session = Depends(get_db)):
     return {"slug": s.slug, "name": s.name, "description": s.description}
 
 
+@router.get("/home-content")
+def home_content(db: Session = Depends(get_db)):
+    """Admin-managed homepage copy (settings key 'home'): {"hero": {"en": {"kicker","title","sub"}, "hi": {...}}}. Empty = built-in defaults."""
+    row = db.get(m.Setting, "home")
+    return row.value if row else {}
+
+
 @router.get("/featured")
 def featured(db: Session = Depends(get_db)):
     """Homepage data: only real, published, admin-flagged content. Empty lists when there is none."""

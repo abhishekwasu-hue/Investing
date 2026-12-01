@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { api, ApiError, money } from "@/lib/api";
 
-const TABS = ["Overview", "Moderation", "Sellers", "Commission", "Categories", "Ledger", "Audit"] as const;
+const TABS = ["Overview", "Moderation", "Sellers", "Commission", "Categories", "Homepage", "Ledger", "Audit"] as const;
 
 export default function Admin() {
   const router = useRouter();
@@ -22,6 +22,7 @@ export default function Admin() {
       if (tab === "Sellers") setD(await api("/api/admin/sellers"));
       if (tab === "Commission") setD(await api("/api/admin/commission-rules"));
       if (tab === "Categories") setD(await api("/api/admin/categories"));
+      if (tab === "Homepage") setD(await api("/api/home-content"));
       if (tab === "Ledger") setD(await api("/api/admin/ledger/reconciliation"));
       if (tab === "Audit") setD(await api("/api/admin/audit-logs"));
     } catch (e) {
@@ -62,6 +63,14 @@ export default function Admin() {
         <select name="parent" className="input" aria-label="Parent"><option value="">No parent (top level)</option>{d.map((c: any) => <option key={c.id} value={c.id}>{c.names.en}</option>)}</select>
         <input name="fmts" className="input sm:col-span-2" placeholder="formats e.g. pdf, epub" aria-label="Formats" /><button className="btn">Add category</button></form>
       <ul className="grid sm:grid-cols-2 gap-2">{d.map((c: any) => <li key={c.id} className="card p-3 text-sm"><b>{c.names.en}</b> <span className="text-ink/60">{c.slug}{c.parent_id ? " · sub" : ""}</span><div className="text-ink/60">{c.supported_formats.join(", ") || "any format"} · {c.attributes.length} attributes</div></li>)}</ul></div>}
+    {tab === "Homepage" && d && <form className="card p-4 flex flex-col gap-3 max-w-xl" onSubmit={async (e) => { e.preventDefault(); const f = new FormData(e.currentTarget); const hero: any = {};
+      for (const l of ["en", "hi", "mr"]) { const v = { kicker: f.get(l + "_k"), title: f.get(l + "_t"), sub: f.get(l + "_s") }; if (v.kicker || v.title || v.sub) hero[l] = Object.fromEntries(Object.entries(v).filter(([, x]) => x)); }
+      try { await api("/api/admin/settings/home", { method: "PUT", body: { hero } }); setMsg("Homepage saved"); } catch (x) { setMsg((x as Error).message); } }}>
+      <p className="text-sm text-ink/70">Leave blank to use built-in text. Featured products are set from the product list (feature flag).</p>
+      {["en", "hi", "mr"].map((l) => <fieldset key={l} className="flex flex-col gap-2"><legend className="font-semibold uppercase">{l}</legend>
+        <input name={l + "_k"} className="input" placeholder="Kicker" defaultValue={d.hero?.[l]?.kicker} aria-label={l + " kicker"} /><input name={l + "_t"} className="input" placeholder="Headline" defaultValue={d.hero?.[l]?.title} aria-label={l + " headline"} />
+        <input name={l + "_s"} className="input" placeholder="Sub-heading" defaultValue={d.hero?.[l]?.sub} aria-label={l + " sub"} /></fieldset>)}
+      <button className="btn">Save homepage</button></form>}
     {tab === "Ledger" && d && <p className="card p-4">{d.ok ? "✔ Ledger balanced: every transaction nets to zero and every paid order reconciles." : `✖ Discrepancies: ${JSON.stringify(d)}`}</p>}
     {tab === "Audit" && d && <div className="overflow-x-auto"><table className="w-full text-sm card"><tbody>{d.map((a: any) => <tr key={a.id} className="border-t"><td className="p-2">{new Date(a.created_at).toLocaleString()}</td><td>{a.action}</td><td>{a.target}</td><td>user {a.actor_id ?? "—"}</td></tr>)}</tbody></table></div>}
   </div>);

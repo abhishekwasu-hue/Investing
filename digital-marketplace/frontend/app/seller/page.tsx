@@ -11,11 +11,12 @@ export default function Seller() {
   const [orders, setOrders] = useState<any[]>([]);
   const [cats, setCats] = useState<any[]>([]);
   const [msg, setMsg] = useState("");
+  const [reviews, setReviews] = useState<any[]>([]);
   const [p, setP] = useState({ title: "", description: "", category_id: "", inr: "", usd: "" });
   const run = async (fn: () => Promise<unknown>, ok = "Done") => { setMsg(""); try { await fn(); setMsg(ok); await load(); } catch (e) { setMsg((e as Error).message); } };
   const load = async () => {
     try { const m = await api("/api/seller/me"); setMe(m);
-      if (m.status === "active" && m.shop) { setProducts(await api("/api/seller/products")); setAn(await api("/api/seller/analytics")); setOrders(await api("/api/seller/orders")); } }
+      if (m.status === "active" && m.shop) { setProducts(await api("/api/seller/products")); setAn(await api("/api/seller/analytics")); setOrders(await api("/api/seller/orders")); setReviews(await api("/api/seller/reviews")); } }
     catch (e) { if (e instanceof ApiError && e.status === 401) router.push("/login"); else setMe(null); }
   };
   useEffect(() => { load(); api("/api/categories").then(setCats); }, []);
@@ -26,6 +27,9 @@ export default function Seller() {
   const addProduct = (e: React.FormEvent) => { e.preventDefault(); run(async () => {
     const prices = [p.inr && { currency: "INR", amount_minor: Math.round(parseFloat(p.inr) * 100) }, p.usd && { currency: "USD", amount_minor: Math.round(parseFloat(p.usd) * 100) }].filter(Boolean);
     await api("/api/seller/products", { method: "POST", body: { title: p.title, description: p.description, category_id: Number(p.category_id) || null, prices } }); setP({ title: "", description: "", category_id: "", inr: "", usd: "" }); }, "Draft created"); };
+  const brand = (kind: "logo" | "banner", file?: File | null) => { if (!file) return; const fd = new FormData(); fd.append("file", file); run(() => api(`/api/seller/shop/${kind}`, { method: "POST", form: fd }), `${kind} updated`); };
+  const bulk = (file?: File | null) => { if (!file) return; const fd = new FormData(); fd.append("file", file); fd.append("version", "1.0");
+    run(async () => { const r = await api("/api/seller/products/bulk", { method: "POST", form: fd }); setMsg(`Bulk upload: ${r.created} created, ${r.results.filter((x: any) => x.status === "error").length} rows failed${r.results.filter((x: any) => x.error).map((x: any) => ` (row ${x.row}: ${x.error})`).join("")}`); }, ""); };
   const upload = (id: number, file?: File | null) => { if (!file) return; const fd = new FormData(); fd.append("file", file); fd.append("version", "1.0"); run(() => api(`/api/seller/products/${id}/files`, { method: "POST", form: fd }), "File uploaded"); };
   return (<div className="flex flex-col gap-6"><h1 className="text-2xl font-bold">Seller dashboard</h1>
     <div className="grid sm:grid-cols-3 gap-3 text-sm">
@@ -46,11 +50,17 @@ export default function Seller() {
         <input className="input" placeholder="Price INR (e.g. 499)" inputMode="decimal" value={p.inr} onChange={(e) => setP({ ...p, inr: e.target.value })} aria-label="Price INR" />
         <input className="input" placeholder="Price USD (e.g. 5.99)" inputMode="decimal" value={p.usd} onChange={(e) => setP({ ...p, usd: e.target.value })} aria-label="Price USD" />
         <textarea className="input py-2 sm:col-span-2" rows={4} placeholder="Description" value={p.description} onChange={(e) => setP({ ...p, description: e.target.value })} aria-label="Description" /><button className="btn sm:col-span-2">Create draft</button></form>
+      <section className="card p-4 flex flex-wrap gap-2 items-center"><h2 className="font-bold mr-2">Shop &amp; bulk tools</h2>
+        <label className="btn btn-ghost cursor-pointer">Upload logo<input type="file" accept="image/*" className="sr-only" onChange={(e) => brand("logo", e.target.files?.[0])} /></label>
+        <label className="btn btn-ghost cursor-pointer">Upload banner<input type="file" accept="image/*" className="sr-only" onChange={(e) => brand("banner", e.target.files?.[0])} /></label>
+        <label className="btn btn-ghost cursor-pointer">Bulk upload (ZIP + manifest.csv)<input type="file" accept=".zip" className="sr-only" onChange={(e) => bulk(e.target.files?.[0])} /></label></section>
       <section><h2 className="font-bold mb-2">My products</h2><ul className="flex flex-col gap-2">{products.map((x) => <li key={x.id} className="card p-3 flex flex-wrap items-center justify-between gap-2">
         <div><b>{x.title}</b> <span className="text-xs rounded bg-[#eee8dc] px-2 py-0.5">{x.status}</span></div>
         <div className="flex gap-2 items-center"><label className="btn btn-ghost cursor-pointer">Upload file<input type="file" className="sr-only" onChange={(e) => upload(x.id, e.target.files?.[0])} /></label>
           {["draft", "rejected"].includes(x.status) && <button className="btn" onClick={() => run(() => api(`/api/seller/products/${x.id}/submit`, { method: "POST" }), "Submitted for review")}>Submit for review</button>}</div></li>)}</ul></section>
       <section><h2 className="font-bold mb-2">Orders</h2>{orders.length === 0 ? <p className="text-ink/60">No sales yet.</p> : <div className="overflow-x-auto"><table className="w-full text-sm card"><thead><tr className="text-left"><th className="p-2">Order</th><th>Product</th><th>Net</th><th>Commission</th><th>Your share</th><th>Status</th></tr></thead>
         <tbody>{orders.map((o, i) => <tr key={i} className="border-t"><td className="p-2">{o.order_number}</td><td>{o.product}</td><td>{money(o.net_minor, o.currency)}</td><td>{money(o.commission_minor, o.currency)}</td><td>{money(o.seller_net_minor, o.currency)}</td><td>{o.status}</td></tr>)}</tbody></table></div>}</section></>}
+    {me.status === "active" && reviews.length > 0 && <section><h2 className="font-bold mb-2">Reviews</h2><ul className="flex flex-col gap-2">{reviews.map((r) => <li key={r.id} className="card p-3 text-sm">★ {r.rating} — {r.body || "(no text)"}
+      {r.seller_reply ? <p className="mt-1 text-ink/70">Your reply: {r.seller_reply}</p> : <button className="underline ml-2" onClick={() => { const t = prompt("Reply"); if (t) run(() => api(`/api/seller/reviews/${r.id}/reply`, { method: "POST", body: { reply: t } }), "Reply saved"); }}>Reply</button>}</li>)}</ul></section>}
     <p role="status" className="text-sm">{msg}</p></div>);
 }

@@ -14,7 +14,7 @@ from ..payments.base import InvalidSignature
 from ..security import rate_limit
 from ..serializers import product_out
 from ..services import commerce
-from ..services.downloads import make_download_token, read_download_token, scan_ok
+from ..services.downloads import make_download_token, read_download_token, scan_ok, watermark_pdf
 from ..storage import get_storage
 
 router = APIRouter(prefix="/api", tags=["account"])
@@ -31,7 +31,7 @@ def get_cart(currency: str = "INR", user: m.User = Depends(current_user), db: Se
     out, total = [], 0
     for ci in db.query(m.CartItem).filter_by(user_id=user.id):
         p = db.get(m.Product, ci.product_id)
-        pr = commerce.price_of(p, currency, ci.license_kind)
+        pr = commerce.price_of(p, currency, ci.license_kind, user.country)
         amt = pr.amount_minor if pr else None
         total += amt or 0
         out.append({"product": product_out(db, p), "license_kind": ci.license_kind, "amount_minor": amt,
@@ -223,6 +223,15 @@ def download(token: str, request: Request, db: Session = Depends(get_db)):
     e.downloads_used += 1
     db.add(m.DownloadLog(entitlement_id=e.id, file_id=f.id, user_id=e.user_id, ip=ip, result="ok"))
     db.commit()
+    prod = db.get(m.Product, e.product_id)
+    if (prod.attributes or {}).get("watermark") and f.filename.lower().endswith(".pdf"):
+        from fastapi.responses import Response
+        buyer = db.get(m.User, e.user_id)
+        item = db.get(m.OrderItem, e.order_item_id)
+        order = db.get(m.Order, item.order_id)
+        data = watermark_pdf(get_storage().open_path(f.storage_key), f"Licensed to {buyer.email} · order {order.number}")
+        return Response(data, media_type=f.mime, headers={"Content-Disposition": f'attachment; filename="{f.filename}"', "X-Content-Type-Options": "nosniff",
+                                                           "Cache-Control": "private, no-store", "X-Watermarked": "1"})
     return FileResponse(get_storage().open_path(f.storage_key), media_type=f.mime, filename=f.filename,
                         headers={"X-Content-Type-Options": "nosniff", "Cache-Control": "private, no-store", "X-File-SHA256": f.sha256})
 
@@ -304,3 +313,14 @@ def subscribe(body: dict, user: m.User = Depends(current_user), db: Session = De
     db.add(m.Subscription(user_id=user.id, plan_code=p.code))
     db.commit()
     return {"ok": True}
+
+
+@router.post("/license/verify")
+def verify_license(body: dict, request: Request, db: Session = Depends(get_db)):
+    """Software licence-key check for products with attributes.license_key. Reveals nothing about other buyers."""
+    rate_limit(request, "license", 30)
+    e = db.query(m.Entitlement).filter_by(license_key=str(body.get("key", ""))).first()
+    if not e:
+        return {"valid": False}
+    p = db.get(m.Product, e.product_id)
+    return {"valid": e.revoked_at is None, "product": p.title, "license_kind": e.license_kind, "version": p.current_version}

@@ -168,7 +168,10 @@ def analytics(shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)
                     "unsettled_minor": commerce.seller_balance(db, shop.id, cur)}
     dl = db.query(func.count(m.DownloadLog.id)).join(m.Entitlement, m.Entitlement.id == m.DownloadLog.entitlement_id).join(
         m.Product, m.Product.id == m.Entitlement.product_id).filter(m.Product.shop_id == shop.id, m.DownloadLog.result == "ok").scalar()
-    return {"by_currency": out, "downloads": dl}
+    per = (db.query(m.Product.id, m.Product.title, func.count(m.DownloadLog.id)).join(m.Entitlement, m.Entitlement.product_id == m.Product.id)
+           .join(m.DownloadLog, m.DownloadLog.entitlement_id == m.Entitlement.id).filter(m.Product.shop_id == shop.id, m.DownloadLog.result == "ok")
+           .group_by(m.Product.id, m.Product.title).all())
+    return {"by_currency": out, "downloads": dl, "downloads_by_product": [{"product_id": i, "title": t, "downloads": c} for i, t, c in per]}
 
 
 @router.get("/settlements")

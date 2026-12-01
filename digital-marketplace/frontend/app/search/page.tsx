@@ -13,11 +13,13 @@ function Inner() {
   const [cats, setCats] = useState<any[]>([]);
   const [err, setErr] = useState("");
   const currency = sp.get("currency") || "INR";
+  const [country, setCountry] = useState("");
+  useEffect(() => { api("/api/auth/me").then((u) => setCountry(u.country)).catch(() => {}); }, []);
   useEffect(() => { api("/api/categories").then(setCats).catch(() => {}); }, []);
   useEffect(() => {
     setData(null);
-    api(`/api/products?${sp.toString()}`).then(setData).catch((e) => setErr(e.message));
-  }, [sp]);
+    api(`/api/products?${sp.toString()}${country ? `&country=${country}` : ""}`).then(setData).catch((e) => setErr(e.message));
+  }, [sp, country]);
   const set = (k: string, v: string) => { const n = new URLSearchParams(sp.toString()); v ? n.set(k, v) : n.delete(k); router.push(`/search?${n}`); };
   return (
     <div className="grid md:grid-cols-[240px_1fr] gap-6">

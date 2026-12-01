@@ -1,10 +1,13 @@
 "use client";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { api, ApiError, discountPct, money, Product } from "@/lib/api";
 import { useLang } from "@/components/LangProvider";
 
-export default function BuyBox({ product }: { product: Product }) {
+export default function BuyBox({ product: initial }: { product: Product }) {
+  const [product, setProduct] = useState(initial);
+  // show the same country-specific price the checkout will charge for the signed-in buyer
+  useEffect(() => { api("/api/auth/me").then((u) => api(`/api/products/${initial.slug}?country=${u.country}`)).then(setProduct).catch(() => {}); }, [initial.slug]);
   const [cur, setCur] = useState("INR");
   const [lic, setLic] = useState("personal");
   const [msg, setMsg] = useState("");

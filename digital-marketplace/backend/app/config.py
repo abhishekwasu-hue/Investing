@@ -40,6 +40,12 @@ class Settings(BaseSettings):
     ai_input_micro_usd_per_mtok: int = 0  # set from the provider's price list; 0 = cost not tracked
     ai_output_micro_usd_per_mtok: int = 0
     ai_daily_budget_micro_usd: int = 5_000_000  # hard daily cap ($5) unless changed
+    smtp_host: str = ""  # empty = console mailer (dev only; mails are logged, not sent)
+    smtp_port: int = 587
+    smtp_user: str = ""
+    smtp_password: str = ""
+    mail_from: str = "no-reply@example.com"
+    reset_token_ttl_seconds: int = 3600
     redis_url: str = ""  # set to enable shared rate limiting
 
     @property

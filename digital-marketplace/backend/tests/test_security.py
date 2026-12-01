@@ -107,3 +107,55 @@ def test_upload_size_limit(client, ah, category, monkeypatch):
     monkeypatch.setattr(settings, "max_upload_bytes", 100)
     pid = client.post("/api/admin/products", headers=ah, json={"title": "Size limit test", "category_id": category.id}).json()["id"]
     assert client.post(f"/api/admin/products/{pid}/files", headers=ah, files={"file": ("a.pdf", PDF)}).status_code == 422
+
+
+def test_password_reset_flow_single_use_and_no_enumeration(client, customer):
+    from app import mailer
+    mailer.outbox.clear()
+    assert client.post("/api/auth/forgot", json={"email": "nobody@example.com"}).json() == {"ok": True}
+    assert mailer.outbox == []  # unknown address: same response, no mail
+    assert client.post("/api/auth/forgot", json={"email": customer.email}).json() == {"ok": True}
+    token = mailer.outbox[-1]["body"].split("\n\n")[1].strip()
+    old = {"Authorization": f"Bearer {__import__('conftest').auth(customer)['Authorization'][7:]}"}
+    assert client.get("/api/auth/me", headers=old).status_code == 200
+    assert client.post("/api/auth/reset", json={"token": token, "new_password": "short"}).status_code == 422
+    assert client.post("/api/auth/reset", json={"token": "garbage", "new_password": "a-brand-new-password"}).status_code == 400
+    assert client.post("/api/auth/reset", json={"token": token, "new_password": "a-brand-new-password"}).status_code == 200
+    assert client.post("/api/auth/reset", json={"token": token, "new_password": "another-new-password"}).status_code == 400  # single use
+    assert client.get("/api/auth/me", headers=old).status_code == 401  # old sessions revoked
+    assert client.post("/api/auth/login", json={"email": customer.email, "password": "correct-horse-battery"}).status_code == 401
+    assert client.post("/api/auth/login", json={"email": customer.email, "password": "a-brand-new-password"}).status_code == 200
+
+
+def test_reset_token_expires(client, customer, monkeypatch):
+    from app import mailer
+    from app.config import settings
+    import time
+    mailer.outbox.clear()
+    client.post("/api/auth/forgot", json={"email": customer.email})
+    token = mailer.outbox[-1]["body"].split("\n\n")[1].strip()
+    monkeypatch.setattr(settings, "reset_token_ttl_seconds", 0)
+    time.sleep(1.1)
+    assert client.post("/api/auth/reset", json={"token": token, "new_password": "a-brand-new-password"}).status_code == 400
+
+
+def test_personalised_pdf_watermark(client, ah, ch, category):
+    import io
+    from pypdf import PdfReader, PdfWriter
+    w = PdfWriter()
+    for _ in range(3):
+        w.add_blank_page(300, 400)
+    buf = io.BytesIO()
+    w.write(buf)
+    pid = client.post("/api/admin/products", headers=ah, json={"title": "Watermarked Guide", "category_id": category.id, "description": "d" * 30,
+                      "attributes": {"watermark": True}, "prices": [{"currency": "INR", "amount_minor": 100}]}).json()["id"]
+    client.post(f"/api/admin/products/{pid}/files", headers=ah, files={"file": ("g.pdf", buf.getvalue())})
+    for s in ("submit", "approve", "publish"):
+        client.post(f"/api/admin/products/{pid}/{s}", headers=ah)
+    buy(client, ch, pid)
+    e = client.get("/api/library", headers=ch).json()[0]
+    r = client.get(client.post(f"/api/library/{e['entitlement_id']}/files/{e['files'][0]['id']}/link", headers=ch).json()["url"])
+    assert r.status_code == 200 and r.headers["x-watermarked"] == "1"
+    pdf = PdfReader(io.BytesIO(r.content))
+    assert len(pdf.pages) == 3 and all("buyer@example.com" in pg.extract_text() for pg in pdf.pages)
+    assert r.content != buf.getvalue()

@@ -40,11 +40,16 @@ def commission_bps(db: Session, product: m.Product) -> int:
     raise CommissionNotConfigured(product.id)
 
 
-def price_of(product: m.Product, currency: str, license_kind: str) -> m.ProductPrice | None:
+def price_of(product: m.Product, currency: str, license_kind: str, country: str | None = None) -> m.ProductPrice | None:
+    """Country-specific price wins over the default (country NULL) price."""
+    best = None
     for p in product.prices:
         if p.currency == currency and p.license_kind == license_kind:
-            return p
-    return None
+            if country and p.country == country.upper():
+                return p
+            if p.country is None:
+                best = p
+    return best
 
 
 def campaign_bps(db: Session, product: m.Product, at=None) -> int:
@@ -92,7 +97,7 @@ def create_order(db: Session, user: m.User, currency: str, coupon_code: str | No
             raise HTTPException(400, f"Product {ci.product_id} is not available")
         if p.id in owned:
             raise HTTPException(400, f"'{p.title}' is already in your library")
-        pr = price_of(p, currency, ci.license_kind)
+        pr = price_of(p, currency, ci.license_kind, user.country)
         if not pr:
             raise HTTPException(400, f"'{p.title}' has no {ci.license_kind} price in {currency}")
         try:

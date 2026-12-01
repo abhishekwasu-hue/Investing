@@ -21,7 +21,7 @@ def categories(db: Session = Depends(get_db)):
 def products(q: str | None = None, category: str | None = None, language: str | None = None, fmt: str | None = None,
              min_price: int | None = None, max_price: int | None = None, currency: str = "INR", sort: str = "new",
              featured: bool | None = None, free_sample: bool | None = None, shop: str | None = None, kind: str | None = None,
-             limit: int = Query(24, le=100), offset: int = 0, db: Session = Depends(get_db)):
+             limit: int = Query(24, le=100), offset: int = 0, country: str | None = Query(None, min_length=2, max_length=2), db: Session = Depends(get_db)):
     shop_id = None
     if shop:
         s = db.query(m.Shop).filter_by(slug=shop).first()
@@ -38,19 +38,19 @@ def products(q: str | None = None, category: str | None = None, language: str | 
             since = datetime.now(timezone.utc) - timedelta(days=30)
             cnt = dict(db.query(m.OrderItem.product_id, func.count(m.OrderItem.id)).join(m.Order).filter(m.Order.status.in_(["paid", "partially_refunded"]), m.Order.paid_at >= since).group_by(m.OrderItem.product_id))
         rows = [p for p in sorted(rows, key=lambda p: cnt.get(p.id, 0), reverse=True) if cnt.get(p.id, 0) > 0][offset:offset + limit]
-        return {"items": [product_out(db, p) for p in rows], "total": len(rows)}
+        return {"items": [product_out(db, p, country=country) for p in rows], "total": len(rows)}
     rows, total = search_products(db, q=q, category=category, language=language, fmt=fmt, min_price=min_price, max_price=max_price,
                                   currency=currency, sort=sort, featured=featured, free_sample=free_sample, shop_id=shop_id, kind=kind,
                                   limit=limit, offset=offset)
-    return {"items": [product_out(db, p) for p in rows], "total": total}
+    return {"items": [product_out(db, p, country=country) for p in rows], "total": total}
 
 
 @router.get("/products/{slug}")
-def product_detail(slug: str, db: Session = Depends(get_db)):
+def product_detail(slug: str, country: str | None = Query(None, min_length=2, max_length=2), db: Session = Depends(get_db)):
     p = db.query(m.Product).filter_by(slug=slug, status="published").first()
     if not p:
         raise HTTPException(404, "Product not found")
-    out = product_out(db, p, detail=True)
+    out = product_out(db, p, detail=True, country=country)
     rel = db.query(m.Product).filter(m.Product.status == "published", m.Product.category_id == p.category_id, m.Product.id != p.id).limit(6).all()
     out["related"] = [product_out(db, r) for r in rel]
     out["bundles_containing"] = [product_out(db, db.get(m.Product, b.bundle_id)) for b in db.query(m.BundleItem).filter_by(item_id=p.id)
@@ -91,6 +91,13 @@ def shop(slug: str, db: Session = Depends(get_db)):
     if not s or s.seller.status != "active":
         raise HTTPException(404)
     return {"slug": s.slug, "name": s.name, "description": s.description}
+
+
+@router.get("/home-content")
+def home_content(db: Session = Depends(get_db)):
+    """Admin-managed homepage copy (settings key 'home'): {"hero": {"en": {"kicker","title","sub"}, "hi": {...}}}. Empty = built-in defaults."""
+    row = db.get(m.Setting, "home")
+    return row.value if row else {}
 
 
 @router.get("/featured")

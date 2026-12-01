@@ -3,7 +3,7 @@ Legend: [x] done · [~] partial · [ ] pending · [B] blocked (see QUESTIONS.md)
 ## Done
 [x] Backend core, schema+migration 0001, payments sandbox, ledger, downloads, seller/admin, factory import, AI helpers, Redis rate limit, storefront/seller/admin UI, E2E, backup/restore, docs
 ## Launch-readiness pass (2026-12-01) — see docs/FUNCTIONAL_AUDIT.md
-[x] repo verification · [x] functional audit + fixes · [x] browser/a11y/screenshot review · [x] real EB001–EB010 draft import · [x] E2E purchase edge cases · [x] Razorpay credential-free integration + guide · [~] container CI (workflow iterating; see TEST_REPORT) · [x] gated features verified off · [x] launch docs
+[x] repo verification · [x] functional audit + fixes · [x] browser/a11y/screenshot review · [x] real EB001–EB010 draft import · [x] E2E purchase edge cases · [x] Razorpay credential-free integration + guide · [x] container CI green · [x] gated features verified off · [x] launch docs
 Next exact action: owner supplies Razorpay test keys → run RAZORPAY_SETUP §4; owner decisions in QUESTIONS 14–19.
 ## Pending
 (Also done: affiliates 0005, global languages, English-only dashboards.)

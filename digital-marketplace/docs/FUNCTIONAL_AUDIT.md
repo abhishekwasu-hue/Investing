@@ -37,7 +37,7 @@ Legend: **FULL** implemented and exercised · **PARTIAL** works but a stated par
 | 16 | Legal gates | EXT | Gates implemented as flags/approvals; legal pages are drafts; GST/TCS/TDS, PA rules, DPDP unresolved |
 | 17 | Database | FULL | 41 tables, 5 migrations verified up/down/up; `customers` modelled as role on `users` (design choice) |
 | 19 | Acceptance tests | FULL | see TEST_REPORT.md |
-| 20 | Deployment | PARTIAL | Images built + stack smoke-tested in CI (see TEST_REPORT.md for the actual result); VPS not audited or touched (reserved approval) |
+| 20 | Deployment | PARTIAL | Images built + stack smoke-tested green in CI; VPS not audited or touched (reserved approval) |
 | 21 | Documentation | FULL | all 17 listed files exist; this audit + 4 launch docs added |
 
 ## What this means for selling company-owned products

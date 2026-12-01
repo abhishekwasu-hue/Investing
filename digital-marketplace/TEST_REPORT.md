@@ -1,24 +1,21 @@
-# Test report — 2026-12-01 (all numbers from executed runs)
-Environment: PostgreSQL 16.15 (local), Python 3.13, Node 22, Chromium 1243 (Playwright 1.65.1), uvicorn + `next start` on localhost.
+# Test report — 2026-12-01 (launch-readiness pass; every number is from an executed run)
+Environment: PostgreSQL 16.15, Redis, Python 3.13, Node 22, Chromium 1243 (Playwright 1.65.1, axe-core 4.11), plus GitHub Actions (ubuntu runners, Docker). Nothing here is a live Razorpay or production test.
 | Suite | Passed | Failed | Skipped | Blocked |
 |---|---|---|---|---|
-| Backend pytest (`backend/tests`, 6 files incl. security abuse cases, LLM mock, bulk upload) | 67 | 0 | 0 | 0 |
+| Backend pytest (`backend/tests`, 11 files; real PostgreSQL) | 80 | 0 | 1 (`test_s3_storage` — needs an S3 endpoint locally) | 0 |
+| Same S3 test inside the CI container stack (moto S3, PostgreSQL, Redis) | 1 | 0 | 0 | 0 |
 | Vitest (api + i18n registry) | 8 | 0 | 0 | 0 |
-| Playwright desktop 1280×800 (customer purchase, admin MFA, seller onboarding, category UI, Marathi i18n, homepage CMS, admin product create→publish, wishlist+review gate, SEO, English-only dashboards, global languages/RTL) | 11 | 0 | 0 | 0 |
-| Playwright mobile (Pixel 7, same 11 flows) | 11 | 0 | 0 | 0 |
-| Alembic upgrade→downgrade→upgrade→check | pass | | | |
-Earlier failed runs (fixed): e2e DB prepared without storage root (download 404); login rate limit (10/min) throttled the E2E suite — now configurable via `AMW_LOGIN_RATE_LIMIT_PER_MINUTE`; locator hit a hidden <option>; e2e used the reserved `.test` email domain (validator rejected it); search input role; admin tab rendered stale data from the previous tab.
-## §19 coverage map
-Registration/auth, MFA, CSRF, rate limit: test_core. Admin product creation, moderation, publication-approval enforcement: test_core/test_marketplace. Seller submission + isolation: test_marketplace. Search/filter/sort: test_core. Cart/checkout/coupons/currency: test_core. Successful & failed sandbox payment, duplicate/replayed/tampered webhooks: test_core. Unauthorised/IDOR/expired/limit downloads, authorised download: test_core. Refund (full/partial, ledger reversal, revocation): test_core/test_marketplace. Commission & settlement ledger: test_marketplace. Factory import, duplicates, versions, rejection, price/author preservation, path traversal: test_factory. Mobile layout (no horizontal overflow on home/search/product/checkout/library/admin): Playwright mobile. Backup & restore (with corruption detection): test_backup_restore.
-## NOT tested / blocked
-Docker image builds & compose (Docker daemon not used); S3/MinIO storage; ClamAV; Razorpay live/test-mode API (no credentials; adapter unverified against live API); Celery/Redis (not wired); performance/load and penetration tests; real factory ebook (none exist yet — a labelled synthetic fixture was used); legal/tax correctness.
-Screenshots: `screenshots/{desktop,mobile}-*.png`.
-
-Note: the full-page seller screenshot shows the sticky header mid-page — a screenshot-stitching artefact, not a layout bug.
-
-Dependency audits (2026-12-01): `pip-audit -r requirements.txt` → no known vulnerabilities; `npm audit` → 0 vulnerabilities. GitHub Actions `marketplace-ci` green on 0cf5470, d5b1e69, 27b1cb5, 4f8d539 and 8351d73 (PR #1 → main 0ca017a; PR #2 → main 1429b3b). CI also caught an unpinned-dependency break (pypdf 7), fixed and pinned (backend incl. alembic check + pytest on PG16; frontend tsc/vitest/build). Failed earlier runs were a real pg_dump/server version mismatch, fixed.
-
-## Performance smoke (in-process, local PostgreSQL 16, 5,000 synthetic published products — `scripts/perf_smoke.py`)
-Before GIN index / SQL sort: search p50 290 ms, price-sort p50 238 ms. After migration 0003 + SQL ordering: list p50 67 ms, search p50 68 ms (p95 83), category 56, price filter 80, price-sort 77, detail 32, home 49, categories 32. Single client, no network, no concurrency — NOT a load test; production capacity is unmeasured.
-
-Migration chain 0001→0005 verified on PostgreSQL 16 (upgrade, downgrade to base, upgrade, `alembic check` clean). `docker compose config` validates deploy/docker-compose.yml (syntax only; images not built).
+| Playwright desktop + mobile (14 flows × 2 projects, incl. real-ebook audit and axe a11y) | 28 | 0 | 0 | 0 |
+| Alembic 0001→0005 up/down/up + `alembic check` | pass | | | |
+| `marketplace-ci` on GitHub Actions (backend+alembic check+pytest on PG16; frontend tsc/vitest/build) | success on every PR head incl. final | | | |
+| `marketplace-containers` (see below) | success on final head | | | |
+## Container workflow (GitHub Actions, final head) — what actually ran
+Docker images for backend and frontend built; compose stack (PostgreSQL 16, Redis, S3-compatible store, api, web, nginx) started; `/healthz` healthy through nginx; frontend served with CSP; migrations at 0005 and 25 categories seeded; register/login smoke; backend tests `test_s3_storage` + `test_core` run inside the api container against real PostgreSQL/S3/Redis; `pg_dump` → `pg_restore` into a second database with data verified. Image pulls that failed on the way and were replaced: `minio/minio` (Docker Hub), `quay.io/minio/minio` (401), `adobe/s3mock` (HTTP 500 on PutObject) → `motoserver/moto`. Not covered by this workflow: ClamAV, real object storage, HTTPS/certbot, the 10-book real files.
+## Launch audit (real EB001–EB010 files, local throw-away DB; set published locally only to exercise the buyer flow)
+Verified in desktop and mobile browsers: home; category page; search + no-result state; product page (₹499 / ₹2,000 / 75% off, author, 10 covers, 10 sample links, no USD, no internal blockers); login redirect; registration; cart; checkout; **failed sandbox payment → no library access**; successful payment; library (set + 10 books, 52 files); **download of EB002 premium PDF whose SHA-256 equals the factory release-manifest hash**; account page; order/invoice page ("not a tax invoice" notice); admin overview, products, orders, ledger ("balanced"), support, coupons, system; seller dashboard; help ticket from a guest reaching the admin queue. axe-core WCAG A/AA: 0 critical/serious violations on home, category, search, product, cart, library, account, order, help, admin overview/products/orders/support/coupons/system, seller. No horizontal overflow on any checked page. Screenshots: `screenshots/audit/{desktop,mobile}-*.png` (18 pages each) plus earlier `screenshots/*.png`.
+## Edge cases covered by automated tests
+Failed payment; duplicate/replayed/tampered webhook (amount mismatch); unauthorised/forged/expired download links, limit reached; refund full/partial with ledger reversal; duplicate factory import; version staging and promotion; tampered release file; customer and seller data isolation (IDOR); Razorpay signature/confirm/`order.paid` (mocked API); watermark; password reset; gates default off; country price; affiliate (disabled by default); backup + corrupted-backup detection; performance smoke (5,000 products: list 67 ms, search 68 ms p50, in-process, not a load test).
+## NOT tested / blocked (exact)
+Live or test-mode calls to Razorpay (no keys); India test card/UPI numbers; ClamAV antivirus; HTTPS/certbot; deployment on the VPS (not touched); load/penetration testing; the real factory files in CI (they are not on main); human editorial quality of the books; legal/tax correctness of invoices and pages; native-speaker correctness of non-English UI text.
+## Earlier failures that were found and fixed (kept for honesty)
+pg_dump major mismatch; unpinned pypdf 7; E2E rate-limit throttling (now configurable); alembic check vs FTS index; MinIO image withdrawal; s3mock 500; env-dependent rate-limit test; a11y contrast; leaked internal attribute on public page.

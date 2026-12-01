@@ -6,7 +6,7 @@ Status key: ✅ done & verified · 🟡 done, awaiting external verification · 
 - ✅ Accessibility (axe WCAG A/AA, 0 critical/serious) and mobile layout checked on the main pages; screenshots in `screenshots/audit/`.
 - ✅ Disabled by default (tested): affiliates, seller payouts/live settlements, paid subscriptions, featured-listing charges, paid AI, international settlements. They do not affect direct sales.
 - 🟡 Razorpay: code complete, mock-tested → run `docs/RAZORPAY_SETUP.md` §4 with real test keys.
-- 🟡 Container images build and the stack smoke test runs in GitHub Actions (`marketplace-containers`) — see TEST_REPORT.md for the latest result.
+- ✅ Container images build and the full stack smoke test passes in GitHub Actions (`marketplace-containers`); 🟡 not yet run on the VPS.
 ## Owner actions (⛔)
 1. Razorpay test keys + webhook secret; later KYC/activation and live keys.
 2. Decide publication of the set; give USD price (if any) and imprint; approve each book (copyright/licence declaration) — then clear blockers in Admin (owner role) and publish.

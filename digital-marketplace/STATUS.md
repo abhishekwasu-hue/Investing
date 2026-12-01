@@ -26,6 +26,6 @@
 | **Real ebook set (EB001–EB010)** imported as drafts via factory adapter (52 real files, hashes verified, covers/samples/page counts); set price ₹499 (list ₹2,000) owner-decided; author Sharayu Gaigole; publication blocked until owner clears blockers | Done on local DB; see docs/FACTORY_INTEGRATION_REPORT.md. Factory outputs live on UNMERGED branch ccr-0b0b0dcc-uue4vt |
 | Razorpay Checkout button + signature-verified confirm + `order.paid` mapping; setup guide | Code done, mock-tested only; needs owner test keys (docs/RAZORPAY_SETUP.md) |
 | Customer account, order/invoice page, category pages, shop page; admin Support/Coupons/System tabs | Done, browser-tested + axe a11y |
-| Container CI (`marketplace-containers`): image builds, compose stack, health, migrations, smoke, S3, Redis, backup/restore | Workflow written; see TEST_REPORT.md for the actual last result |
+| Container CI (`marketplace-containers`): image builds, compose stack, health, migrations, smoke, S3, Redis, backup/restore | **Green on GitHub Actions** (images built, stack run, S3/Redis/PostgreSQL, migrations, smoke, backup/restore); not run on a VPS |
 | Docker/CI/nginx/backup scripts | Written; backup/restore executed; CI executed and green on GitHub Actions; Docker images not built (no daemon available); `docker compose config` validates the compose file |
 Next: owner decisions in QUESTIONS.md; wire Razorpay test mode; Redis rate limit + Celery; admin category/CMS UI; LLM provider; then production hardening.

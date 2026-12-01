@@ -13,6 +13,7 @@ from .catalog import unique_slug
 
 REQUIRED = ["schema_version", "factory_product_id", "version", "title", "author", "description", "category_slug", "language",
             "files", "qa_report", "declarations", "approval_status"]
+PENDING = "pending_owner_approval"  # draft is created, but publication is blocked until the owner clears each blocker
 Loader = Callable[[str], bytes]
 
 
@@ -42,12 +43,14 @@ def validate_manifest(db: Session, mf: dict) -> list[str]:
         return errs
     if str(mf["schema_version"]) != "1":
         errs.append("unsupported schema_version")
-    if mf["approval_status"] != "approved":
-        errs.append("factory approval_status must be 'approved' (owner approval required before import)")
-    if not (mf["qa_report"] or {}).get("passed") is True:
-        errs.append("quality assurance report must have passed=true")
+    pending = mf["approval_status"] == PENDING
+    if mf["approval_status"] not in ("approved", PENDING):
+        errs.append("approval_status must be 'approved' or 'pending_owner_approval'")
+    qa = mf["qa_report"] or {}
+    if not (qa.get("passed") is True or (pending and qa.get("automated_checks_passed") is True)):
+        errs.append("quality assurance report must show passed=true (or automated_checks_passed=true for pending products)")
     d = mf["declarations"] or {}
-    if d.get("copyright_original") is not True:
+    if d.get("copyright_original") is not True and not pending:
         errs.append("declarations.copyright_original must be true")
     if "ai_assisted" not in d:
         errs.append("declarations.ai_assisted must be stated")
@@ -89,6 +92,12 @@ def import_package(db: Session, mf: dict, load: Loader, actor_id: int | None) ->
         db.flush()
     # existing product: title/author/prices are owner-controlled and are NOT overwritten by later imports
     p.ai_declaration = mf["declarations"]
+    if mf["approval_status"] == PENDING:  # publication stays blocked until the owner clears these explicitly
+        blockers = list(mf.get("publication_blockers") or [])
+        if (mf["declarations"] or {}).get("copyright_original") is not True:
+            blockers.append("copyright/licence declaration pending owner")
+        blockers.insert(0, "factory approval pending owner")
+        p.attributes = {**(p.attributes or {}), "publication_blockers": list(dict.fromkeys(blockers))}
     published = p.status == "published"
     keep = p.current_version
     for name in mf["files"]:
@@ -99,7 +108,7 @@ def import_package(db: Session, mf: dict, load: Loader, actor_id: int | None) ->
         if mf.get("cover"):
             ps.set_cover(db, p, Path(mf["cover"]).name, blobs[mf["cover"]])
         for n in mf.get("previews", []):
-            db.add(m.ProductPreview(product_id=p.id, storage_key=ps.get_storage().put(blobs[n]), kind="image"))
+            db.add(m.ProductPreview(product_id=p.id, storage_key=ps.get_storage().put(blobs[n]), kind="pdf_sample" if n.lower().endswith(".pdf") else "image"))
     if not created and p.status in ("approved", "pending_review"):
         p.status = "draft"  # new content needs a fresh review cycle
     db.add(m.FactoryImport(factory_product_id=fid, version=ver, manifest_sha256=h, product_id=p.id, status="imported",

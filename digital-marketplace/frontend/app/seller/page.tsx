@@ -21,7 +21,7 @@ export default function Seller() {
   };
   useEffect(() => { load(); api("/api/categories").then(setCats); }, []);
   if (me === undefined) return <p>Loading…</p>;
-  if (me === null) return <div className="card p-6 max-w-lg"><h1 className="text-2xl font-bold">Sell on AMW</h1><p className="mt-2 text-ink/70">Create a shop, list digital products, and track earnings. Listings are moderated before going live.</p>
+  if (me === null) return <div className="card p-6 max-w-lg"><h1 className="text-2xl font-bold">Sell on AMW</h1><p className="mt-2 text-ink/85">Create a shop, list digital products, and track earnings. Listings are moderated before going live.</p>
     <form className="mt-4 flex flex-col gap-3" onSubmit={(e) => { e.preventDefault(); run(() => api("/api/seller/register", { method: "POST", body: { legal_name: (e.currentTarget.elements.namedItem("n") as HTMLInputElement).value } })); }}>
       <label className="text-sm font-semibold">Legal name / business name<input name="n" className="input mt-1" required minLength={2} /></label><button className="btn">Register as seller</button></form><p role="alert" className="text-bad mt-2">{msg}</p></div>;
   const addProduct = (e: React.FormEvent) => { e.preventDefault(); run(async () => {
@@ -58,9 +58,9 @@ export default function Seller() {
         <div><b>{x.title}</b> <span className="text-xs rounded bg-[#eee8dc] px-2 py-0.5">{x.status}</span></div>
         <div className="flex gap-2 items-center"><label className="btn btn-ghost cursor-pointer">Upload file<input type="file" className="sr-only" onChange={(e) => upload(x.id, e.target.files?.[0])} /></label>
           {["draft", "rejected"].includes(x.status) && <button className="btn" onClick={() => run(() => api(`/api/seller/products/${x.id}/submit`, { method: "POST" }), "Submitted for review")}>Submit for review</button>}</div></li>)}</ul></section>
-      <section><h2 className="font-bold mb-2">Orders</h2>{orders.length === 0 ? <p className="text-ink/60">No sales yet.</p> : <div className="overflow-x-auto"><table className="w-full text-sm card"><thead><tr className="text-left"><th className="p-2">Order</th><th>Product</th><th>Net</th><th>Commission</th><th>Your share</th><th>Status</th></tr></thead>
+      <section><h2 className="font-bold mb-2">Orders</h2>{orders.length === 0 ? <p className="text-ink/80">No sales yet.</p> : <div className="overflow-x-auto"><table className="w-full text-sm card"><thead><tr className="text-left"><th className="p-2">Order</th><th>Product</th><th>Net</th><th>Commission</th><th>Your share</th><th>Status</th></tr></thead>
         <tbody>{orders.map((o, i) => <tr key={i} className="border-t"><td className="p-2">{o.order_number}</td><td>{o.product}</td><td>{money(o.net_minor, o.currency)}</td><td>{money(o.commission_minor, o.currency)}</td><td>{money(o.seller_net_minor, o.currency)}</td><td>{o.status}</td></tr>)}</tbody></table></div>}</section></>}
     {me.status === "active" && reviews.length > 0 && <section><h2 className="font-bold mb-2">Reviews</h2><ul className="flex flex-col gap-2">{reviews.map((r) => <li key={r.id} className="card p-3 text-sm">★ {r.rating} — {r.body || "(no text)"}
-      {r.seller_reply ? <p className="mt-1 text-ink/70">Your reply: {r.seller_reply}</p> : <button className="underline ml-2" onClick={() => { const t = prompt("Reply"); if (t) run(() => api(`/api/seller/reviews/${r.id}/reply`, { method: "POST", body: { reply: t } }), "Reply saved"); }}>Reply</button>}</li>)}</ul></section>}
+      {r.seller_reply ? <p className="mt-1 text-ink/85">Your reply: {r.seller_reply}</p> : <button className="underline ml-2" onClick={() => { const t = prompt("Reply"); if (t) run(() => api(`/api/seller/reviews/${r.id}/reply`, { method: "POST", body: { reply: t } }), "Reply saved"); }}>Reply</button>}</li>)}</ul></section>}
     <p role="status" className="text-sm">{msg}</p></div>);
 }

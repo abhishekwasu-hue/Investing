@@ -97,7 +97,7 @@ def create_product(body: ps.ProductIn, user: m.User = Cat, db: Session = Depends
     p = ps.create_product(db, body, None, "manual")
     audit(db, user.id, "product.create", "product", p.id)
     db.commit()
-    return product_out(db, p, detail=True)
+    return product_out(db, p, detail=True, internal=True)
 
 
 @router.patch("/products/{pid}")
@@ -108,7 +108,7 @@ def patch_product(pid: int, body: ps.ProductPatch, user: m.User = Cat, db: Sessi
     ps.patch_product(db, p, body)
     audit(db, user.id, "product.edit", "product", pid)
     db.commit()
-    return product_out(db, p, detail=True)
+    return product_out(db, p, detail=True, internal=True)
 
 
 @router.post("/products/{pid}/files", status_code=201)
@@ -171,7 +171,7 @@ def get_product(pid: int, user: m.User = Depends(require_perm("product.moderate"
     p = db.get(m.Product, pid)
     if not p:
         raise HTTPException(404)
-    d = product_out(db, p, detail=True)
+    d = product_out(db, p, detail=True, internal=True)
     d["versions"] = [{"version": v.version, "qa_report": v.qa_report, "files": [{"filename": f.filename, "sha256": f.sha256, "scan_status": f.scan_status} for f in v.files]} for v in p.versions]
     return d
 
@@ -221,6 +221,9 @@ def publish(pid: int, user: m.User = Depends(require_perm("product.publish")), d
         raise HTTPException(404)
     if p.status != "approved":
         raise HTTPException(409, "Product must be approved before publication")
+    blockers = (p.attributes or {}).get("publication_blockers") or []
+    if blockers:
+        raise HTTPException(409, {"publication_blocked": blockers})
     if p.shop_id:
         sh = db.get(m.Shop, p.shop_id)
         if sh.seller.status != "active":
@@ -481,3 +484,19 @@ def plan_approve(code: str, user: m.User = Depends(require_perm("settings.manage
     audit(db, user.id, "plan.approve", "plan", code)
     db.commit()
     return {"approved": True}
+
+
+@router.post("/products/{pid}/blockers/clear")
+def clear_blockers(pid: int, body: dict, user: m.User = Depends(require_perm("settings.manage")), db: Session = Depends(get_db)):
+    """Owner-level: explicitly clear named publication blockers (e.g. after approving the book). Each clearance is audited."""
+    p = db.get(m.Product, pid)
+    if not p:
+        raise HTTPException(404)
+    cur = list((p.attributes or {}).get("publication_blockers") or [])
+    to_clear = [b for b in body.get("clear", []) if b in cur]
+    if not to_clear:
+        raise HTTPException(400, {"current_blockers": cur})
+    p.attributes = {**p.attributes, "publication_blockers": [b for b in cur if b not in to_clear]}
+    audit(db, user.id, "product.blockers_cleared", "product", pid, cleared=to_clear)
+    db.commit()
+    return {"remaining": p.attributes["publication_blockers"]}

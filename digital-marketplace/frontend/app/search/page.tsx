@@ -46,7 +46,7 @@ function Inner() {
         <h1 className="text-2xl font-bold mb-1">{sp.get("q") ? `${t("results_for")} “${sp.get("q")}”` : t("browse_products")}</h1>
         {err && <p role="alert" className="text-bad">{err}</p>}
         {!data && !err && <p>Loading…</p>}
-        {data && <p className="text-sm text-ink/70 mb-3">{data.total} product{data.total === 1 ? "" : "s"}</p>}
+        {data && <p className="text-sm text-ink/85 mb-3">{data.total} product{data.total === 1 ? "" : "s"}</p>}
         {data && data.items.length === 0 && <p className="card p-6">{t("no_match")}</p>}
         <div className="grid grid-cols-2 lg:grid-cols-3 gap-3">{data?.items.map((p) => <ProductCard key={p.id} p={p} currency={currency} />)}</div>
       </section>

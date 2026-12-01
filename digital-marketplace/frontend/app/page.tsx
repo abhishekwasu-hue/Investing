@@ -35,11 +35,11 @@ export default async function Home() {
     </section>
     {down && <p role="alert" className="mt-6 card p-4 text-bad">The catalogue is temporarily unavailable. Please try again shortly.</p>}
     {c.length > 0 && <section className="mt-8" aria-label="Categories"><h2 className="text-xl font-bold mb-3">{t("by_category")}</h2>
-      <div className="flex gap-2 overflow-x-auto pb-2">{c.map((x) => <Link key={x.slug} href={`/search?category=${x.slug}`} className="btn btn-ghost whitespace-nowrap">{x.names[lang] ?? x.names.en}</Link>)}</div></section>}
+      <div className="flex gap-2 overflow-x-auto pb-2">{c.map((x) => <Link key={x.slug} href={`/category/${x.slug}`} className="btn btn-ghost whitespace-nowrap">{x.names[lang] ?? x.names.en}</Link>)}</div></section>}
     <Row title={t("featured")} items={f.featured} more="→" />
     <Row title={t("new_releases")} items={f.new} href="/search?sort=new" more="→" />
     <Row title={t("bundles")} items={f.bundles} href="/search?kind=bundle" more="→" />
     {f.creators.length > 0 && <section className="mt-10"><h2 className="text-xl font-bold mb-3">Featured creators</h2><div className="flex gap-2 flex-wrap">{f.creators.map((s) => <Link key={s.slug} href={`/search?shop=${s.slug}`} className="btn btn-ghost">{s.name}</Link>)}</div></section>}
-    {empty && !down && <p className="mt-10 card p-6 text-ink/70">No products have been published yet. Published products appear here automatically once approved.</p>}
+    {empty && !down && <p className="mt-10 card p-6 text-ink/85">No products have been published yet. Published products appear here automatically once approved.</p>}
   </>);
 }

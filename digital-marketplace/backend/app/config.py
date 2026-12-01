@@ -16,7 +16,7 @@ class Settings(BaseSettings):
     s3_bucket: str = ""
     s3_endpoint_url: str = ""
     max_upload_bytes: int = 200 * 1024 * 1024
-    allowed_extensions: str = "pdf,epub,zip,xlsx,xls,csv,docx,png,jpg,jpeg,webp,mp3,mp4,ttf,otf,txt,json"
+    allowed_extensions: str = "pdf,epub,zip,xlsx,xls,csv,docx,png,jpg,jpeg,webp,mp3,mp4,ttf,otf,txt,json,md"
     require_clean_scan: bool = False  # production must set True
     payment_provider: str = "sandbox"  # sandbox | razorpay
     sandbox_webhook_secret: str = "sandbox-webhook-secret"

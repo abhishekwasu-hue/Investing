@@ -146,6 +146,13 @@ async def webhook(provider: str, request: Request, db: Session = Depends(get_db)
     return {"result": result}
 
 
+@router.post("/payments/razorpay/confirm")
+def razorpay_confirm(body: dict, user: m.User = Depends(current_user), db: Session = Depends(get_db)):
+    st = commerce.confirm_checkout(db, user, str(body.get("razorpay_order_id", "")), str(body.get("razorpay_payment_id", "")), str(body.get("razorpay_signature", "")))
+    db.commit()
+    return {"order_status": st}
+
+
 @router.post("/payments/sandbox/{provider_order_id}/{outcome}")
 def sandbox_pay(provider_order_id: str, outcome: str, request: Request, user: m.User = Depends(current_user), db: Session = Depends(get_db)):
     """Dev/test only: the buyer 'completes' a sandbox payment. Builds a correctly signed sandbox webhook and

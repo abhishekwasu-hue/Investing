@@ -4,6 +4,17 @@ from sqlalchemy.orm import Session
 from . import models as m
 
 
+def _bundle_items(db: Session, bundle: m.Product) -> list[dict]:
+    out = []
+    for b in db.query(m.BundleItem).filter_by(bundle_id=bundle.id).order_by(m.BundleItem.item_id):
+        it = db.get(m.Product, b.item_id)
+        cur = next((v for v in reversed(it.versions) if v.version == it.current_version), None)
+        pages = max([f.page_count or 0 for f in (cur.files if cur else []) if f.filename.lower().endswith(".pdf")] or [0])
+        out.append({"id": it.id, "slug": it.slug, "title": it.title, "author": it.author, "has_cover": bool(it.cover_key), "pages": pages or None,
+                    "sample_preview_id": next((pv.id for pv in it.previews if pv.kind == "pdf_sample"), None)})
+    return out
+
+
 def _prices(db: Session, p: m.Product, country: str | None = None) -> list[dict]:
     """Prices with any active campaign applied; the pre-campaign amount is exposed as compare_at_minor."""
     from .money import apply_bps
@@ -25,7 +36,10 @@ def _prices(db: Session, p: m.Product, country: str | None = None) -> list[dict]
     return out
 
 
-def product_out(db: Session, p: m.Product, detail: bool = False, country: str | None = None) -> dict:
+INTERNAL_ATTRS = {"publication_blockers"}  # workflow data: never shown to shoppers
+
+
+def product_out(db: Session, p: m.Product, detail: bool = False, country: str | None = None, internal: bool = False) -> dict:
     d = {
         "id": p.id, "slug": p.slug, "title": p.title, "author": p.author, "language": p.language, "kind": p.kind,
         "category": ({"slug": p.category.slug, "names": p.category.names} if p.category else None),
@@ -38,12 +52,13 @@ def product_out(db: Session, p: m.Product, detail: bool = False, country: str | 
         cur = next((v for v in reversed(p.versions) if v.version == p.current_version), None)
         rv = db.query(func.count(m.Review.id), func.avg(m.Review.rating)).filter_by(product_id=p.id, status="visible").one()
         d.update({
-            "description": p.description, "keywords": p.keywords, "attributes": p.attributes, "translations": p.translations,
+            "description": p.description, "keywords": p.keywords,
+            "attributes": p.attributes if internal else {k: v for k, v in (p.attributes or {}).items() if k not in INTERNAL_ATTRS}, "translations": p.translations,
             "ai_declaration": p.ai_declaration, "source": p.source,
             "files": [{"filename": f.filename, "size_bytes": f.size_bytes, "mime": f.mime, "page_count": f.page_count}
                       for f in (cur.files if cur else [])],
             "previews": [{"id": x.id, "kind": x.kind} for x in p.previews],
-            "bundle_items": [{"id": b.item_id} for b in db.query(m.BundleItem).filter_by(bundle_id=p.id)] if p.kind == "bundle" else [],
+            "bundle_items": _bundle_items(db, p) if p.kind == "bundle" else [],
             "review_count": rv[0], "avg_rating": round(float(rv[1]), 2) if rv[1] is not None else None,
         })
     return d

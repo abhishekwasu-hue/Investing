@@ -44,7 +44,11 @@ def ready_to_submit(p: m.Product) -> list[str]:
     problems = []
     if not p.prices:
         problems.append("at least one price is required")
-    if not p.versions or not any(v.files for v in p.versions):
+    if p.kind == "bundle":
+        from sqlalchemy.orm import object_session
+        if not object_session(p).query(m.BundleItem).filter_by(bundle_id=p.id).count():
+            problems.append("a bundle needs at least one item")
+    elif not p.versions or not any(v.files for v in p.versions):
         problems.append("at least one product file is required")
     if not p.description.strip():
         problems.append("description is required")

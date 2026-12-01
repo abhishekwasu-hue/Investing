@@ -27,13 +27,13 @@ export default function BuyBox({ product: initial }: { product: Product }) {
       {licenses.length > 1 && <label className="text-sm font-semibold">Licence<select className="input mt-1" value={lic} onChange={(e) => setLic(e.target.value)}>
         {licenses.map((l) => <option key={l} value={l}>{l === "personal" ? "Personal use" : "Commercial use"}</option>)}</select></label>}
       {pr ? <p className="text-3xl font-extrabold">{pr.amount_minor === 0 ? t("free") : money(pr.amount_minor, cur, locale)}
-        {discountPct(pr) && <span className="ml-2 text-base font-normal"><s className="text-ink/50">{money(pr.compare_at_minor!, cur, locale)}</s> <b className="text-ok">{discountPct(pr)}% off</b></span>}</p>
-        : <p className="text-ink/70">Not available in {cur}.</p>}
+        {discountPct(pr) && <span className="ml-2 text-base font-normal"><s className="text-ink/80">{money(pr.compare_at_minor!, cur, locale)}</s> <b className="text-ok">{discountPct(pr)}% off</b></span>}</p>
+        : <p className="text-ink/85">Not available in {cur}.</p>}
       <div className="flex gap-2">
         <button className="btn flex-1" disabled={!pr} onClick={() => act(async () => { await api("/api/cart", { method: "POST", body: { product_id: product.id, license_kind: lic } }); router.push("/cart"); }, "")}>{t("add_to_cart")}</button>
         <button className="btn btn-ghost" aria-label="Add to wishlist" onClick={() => act(() => api(`/api/wishlist/${product.id}`, { method: "PUT" }), "Saved to wishlist")}>♡</button>
       </div>
-      <p role="status" className="text-sm text-ink/70">{msg}</p>
+      <p role="status" className="text-sm text-ink/85">{msg}</p>
     </div>
   );
 }

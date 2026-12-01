@@ -84,6 +84,36 @@ def me(user: m.User = Depends(current_user)):
     return user_out(user)
 
 
+@router.patch("/me")
+def update_me(body: dict, user: m.User = Depends(current_user), db: Session = Depends(get_db)):
+    """Self-service profile: display name, country (drives country pricing), UI locale. Email/role are not editable here."""
+    if "display_name" in body:
+        user.display_name = str(body["display_name"])[:120]
+    if "country" in body:
+        c = str(body["country"]).upper()
+        if len(c) != 2 or not c.isalpha():
+            raise HTTPException(422, "country must be a 2-letter ISO code")
+        user.country = c
+    if "locale" in body:
+        user.locale = str(body["locale"])[:10]
+    db.commit()
+    return user_out(user)
+
+
+@router.post("/change-password")
+def change_password(body: dict, user: m.User = Depends(current_user), db: Session = Depends(get_db)):
+    pw = str(body.get("new_password", ""))
+    if not verify_password(str(body.get("current_password", "")), user.password_hash):
+        raise HTTPException(400, "Current password is incorrect")
+    if not 10 <= len(pw) <= 128:
+        raise HTTPException(422, "Password must be 10-128 characters")
+    user.password_hash = hash_password(pw)
+    user.token_version += 1
+    audit(db, user.id, "auth.password_changed", "user", user.id)
+    db.commit()
+    return {"ok": True, "detail": "All sessions were signed out; log in again"}
+
+
 @router.post("/mfa/setup")
 def mfa_setup(user: m.User = Depends(current_user), db: Session = Depends(get_db)):
     if user.mfa_enabled:

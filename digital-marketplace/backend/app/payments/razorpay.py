@@ -31,6 +31,12 @@ class RazorpayProvider:
         return {"provider_order_id": d["id"], "client": {"key_id": settings.razorpay_key_id, "order_id": d["id"],
                                                           "amount": amount_minor, "currency": currency}}
 
+    @staticmethod
+    def verify_checkout_signature(order_id: str, payment_id: str, signature: str) -> bool:
+        """Checkout success callback: hmac_sha256(order_id + "|" + payment_id, key_secret) (Razorpay docs; order_id must be OUR stored id)."""
+        expected = hmac.new(settings.razorpay_key_secret.encode(), f"{order_id}|{payment_id}".encode(), hashlib.sha256).hexdigest()
+        return hmac.compare_digest(expected, signature or "")
+
     def verify_webhook(self, raw: bytes, headers: dict) -> ProviderEvent:
         expected = hmac.new(settings.razorpay_webhook_secret.encode(), raw, hashlib.sha256).hexdigest()
         if not settings.razorpay_webhook_secret or not hmac.compare_digest(headers.get("x-razorpay-signature", ""), expected):

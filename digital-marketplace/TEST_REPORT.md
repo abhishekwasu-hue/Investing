@@ -4,8 +4,8 @@ Environment: PostgreSQL 16.15 (local), Python 3.13, Node 22, Chromium 1243 (Play
 |---|---|---|---|---|
 | Backend pytest (`backend/tests`, 6 files incl. security abuse cases, LLM mock, bulk upload) | 66 | 0 | 0 | 0 |
 | Vitest (api + i18n) | 5 | 0 | 0 | 0 |
-| Playwright desktop 1280×800 (customer purchase, admin MFA, seller onboarding, category UI, Marathi i18n, homepage CMS, admin product create→publish, wishlist+review gate) | 8 | 0 | 0 | 0 |
-| Playwright mobile (Pixel 7, same 8 flows) | 8 | 0 | 0 | 0 |
+| Playwright desktop 1280×800 (customer purchase, admin MFA, seller onboarding, category UI, Marathi i18n, homepage CMS, admin product create→publish, wishlist+review gate, SEO) | 9 | 0 | 0 | 0 |
+| Playwright mobile (Pixel 7, same 9 flows) | 9 | 0 | 0 | 0 |
 | Alembic upgrade→downgrade→upgrade→check | pass | | | |
 Earlier failed runs (fixed): e2e DB prepared without storage root (download 404); login rate limit (10/min) throttled the E2E suite — now configurable via `AMW_LOGIN_RATE_LIMIT_PER_MINUTE`; locator hit a hidden <option>; e2e used the reserved `.test` email domain (validator rejected it); search input role; admin tab rendered stale data from the previous tab.
 ## §19 coverage map

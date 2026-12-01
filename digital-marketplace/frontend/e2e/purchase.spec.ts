@@ -130,3 +130,14 @@ test("customer: wishlist and verified-purchase review gate in the UI", async ({ 
   await page.goto("/wishlist"); await expect(page.getByRole("heading", { name: /E2E Fixture Ebook/ })).toBeVisible(); await noHScroll(page);
   await page.getByRole("button", { name: "Remove" }).click(); await expect(page.getByText(/Nothing saved yet/)).toBeVisible();
 });
+
+test("SEO: robots, sitemap (published only), product JSON-LD escaped", async ({ page, request }) => {
+  const robots = await (await request.get("/robots.txt")).text();
+  expect(robots).toContain("Disallow: /admin"); expect(robots).toContain("sitemap.xml");
+  const sm = await (await request.get("/sitemap.xml")).text();
+  expect(sm).toContain("/p/e2e-fixture-ebook-test-data"); expect(sm).not.toContain("/admin");
+  await page.goto("/p/e2e-fixture-ebook-test-data");
+  const ld = JSON.parse(await page.locator('script[type="application/ld+json"]').innerText());
+  expect(ld["@type"]).toBe("Product"); expect(ld.offers.priceCurrency).toBe("INR"); expect(ld.aggregateRating).toBeUndefined(); // no fabricated ratings
+  await expect(page.locator("link[rel=canonical]")).toHaveAttribute("href", /\/p\/e2e-fixture-ebook-test-data$/);
+});

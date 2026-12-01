@@ -21,5 +21,6 @@
 | Personalised PDF watermark (attribute `watermark: true`; footer with buyer email + order no.) | Done, tested; deterrence only |
 | Licence-key verification endpoint (`POST /api/license/verify`; keys revoked on refund) | Done, tested; no per-machine activation limits |
 | Admin UI: product create (+file/cover upload), orders + refund, categories, homepage, moderation/publish | Done, browser-tested (create→review→publish→public) |
+| SEO: robots.txt, sitemap.xml (published only), canonical + Product JSON-LD (no ratings unless real reviews) | Done, browser-tested. hreflang NOT done (UI language is cookie-based, not URL-based) |
 | Docker/CI/nginx/backup scripts | Written; backup/restore executed; CI executed and green on GitHub Actions; Docker not executed (no daemon available) |
 Next: owner decisions in QUESTIONS.md; wire Razorpay test mode; Redis rate limit + Celery; admin category/CMS UI; LLM provider; then production hardening.

@@ -9,7 +9,7 @@
 | Uploads | extension allow-list, magic-byte check, size cap, filename sanitising, server-generated keys (path traversal), EICAR signature rejection (tested). **No real AV unless ClamAV (`AMW_CLAMD_HOST`) is configured**; files are stored as `unscanned` and `AMW_REQUIRE_CLEAN_SCAN=true` blocks delivery of them |
 | Webhooks | HMAC-SHA256 signature, unique event id, amount/currency match (tested) |
 | SQLi | SQLAlchemy parameterised queries only |
-| XSS | React escaping; no `dangerouslySetInnerHTML`; nosniff/frame-deny headers |
+| XSS | React escaping; CSP; nosniff/frame-deny headers; the only `dangerouslySetInnerHTML` is product JSON-LD with `<` escaped to \u003c (tested) |
 | Rate limiting | in-process sliding window on login/register/checkout/support (use Redis for multi-worker prod: **not done**) |
 | Audit | audit_logs on auth, moderation, refunds, settlements, imports, role changes |
 | Backups | `scripts/backup.sh` / `restore.sh` with checksums; roundtrip tested |

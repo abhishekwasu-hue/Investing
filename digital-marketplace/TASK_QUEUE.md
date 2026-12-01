@@ -12,5 +12,5 @@ Legend: [x] done · [~] partial · [ ] pending · [B] blocked (see QUESTIONS.md)
 7. [x] Bulk product upload (ZIP+CSV, API; no UI yet)
 8. [~] Subscriptions: approval gating + free-plan activation done; paid recurring billing [B] needs provider/legal approval
 9. [~] Shop logo/banner upload done (API); review-management UI + per-product download analytics pending
-10. [~] Security: pip-audit + npm audit clean, CSP, abuse-case tests done; performance smoke test pending
+10. [~] Security: pip-audit + npm audit clean, CSP, abuse-case tests done; in-process perf smoke done (search 290→68 ms via GIN, migration 0003); real load test pending
 11. [B] Razorpay test-mode verification (needs test keys) · [B] ClamAV/S3 (paid/infra) · [B] legal/tax gates · [B] real factory ebooks · [B] password reset/email (needs email service)

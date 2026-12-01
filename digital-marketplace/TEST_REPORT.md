@@ -17,3 +17,6 @@ Screenshots: `screenshots/{desktop,mobile}-*.png`.
 Note: the full-page seller screenshot shows the sticky header mid-page — a screenshot-stitching artefact, not a layout bug.
 
 Dependency audits (2026-12-01): `pip-audit -r requirements.txt` → no known vulnerabilities; `npm audit` → 0 vulnerabilities. GitHub Actions `marketplace-ci` green on 0cf5470 (backend incl. alembic check + pytest on PG16; frontend tsc/vitest/build). Failed earlier runs were a real pg_dump/server version mismatch, fixed.
+
+## Performance smoke (in-process, local PostgreSQL 16, 5,000 synthetic published products — `scripts/perf_smoke.py`)
+Before GIN index / SQL sort: search p50 290 ms, price-sort p50 238 ms. After migration 0003 + SQL ordering: list p50 67 ms, search p50 68 ms (p95 83), category 56, price filter 80, price-sort 77, detail 32, home 49, categories 32. Single client, no network, no concurrency — NOT a load test; production capacity is unmeasured.

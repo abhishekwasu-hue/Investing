@@ -1,7 +1,7 @@
 import re
 
 from fastapi import HTTPException
-from sqlalchemy import or_
+from sqlalchemy import func, literal_column, or_
 from sqlalchemy.orm import Session
 
 from .. import models as m
@@ -53,18 +53,19 @@ def ready_to_submit(p: m.Product) -> list[str]:
     return problems
 
 
+FTS = func.to_tsvector(literal_column("'simple'"), func.coalesce(m.Product.title, "") + " " + func.coalesce(m.Product.description, "") + " " + func.coalesce(m.Product.author, ""))
+
+
 def search_products(db: Session, *, q=None, category=None, language=None, fmt=None, min_price=None, max_price=None,
                     currency="INR", sort="new", featured=None, free_sample=None, shop_id=None, kind=None, limit=24, offset=0):
     qs = db.query(m.Product).filter(m.Product.status == "published")
     if q:
-        if db.bind.dialect.name == "postgresql":
-            from sqlalchemy import func
-            vec = func.to_tsvector("simple", m.Product.title + " " + m.Product.description + " " + m.Product.author)
-            like = f"%{q}%"
-            qs = qs.filter(or_(vec.op("@@")(func.plainto_tsquery("simple", q)), m.Product.title.ilike(like)))
-        else:
-            like = f"%{q}%"
-            qs = qs.filter(or_(m.Product.title.ilike(like), m.Product.description.ilike(like)))
+        toks = re.findall(r"\w+", q, flags=re.UNICODE)[:8]
+        if not toks:
+            return [], 0
+        # prefix match on every token; expression matches the GIN index created in migration 0003
+        tsq = " & ".join(f"{t}:*" for t in toks)
+        qs = qs.filter(FTS.op("@@")(func.to_tsquery("simple", tsq)))
     if category:
         cat = db.query(m.Category).filter_by(slug=category).first()
         if not cat:
@@ -93,9 +94,11 @@ def search_products(db: Session, *, q=None, category=None, language=None, fmt=No
                .filter(m.ProductFile.filename.ilike(f"%.{fmt}")))
         qs = qs.filter(m.Product.id.in_(sub))
     total = qs.count()
-    if sort == "price_asc" or sort == "price_desc":
-        sub = {pp.product_id: pp.amount_minor for pp in db.query(m.ProductPrice).filter_by(currency=currency, license_kind="personal")}
-        rows = sorted(qs.all(), key=lambda p: sub.get(p.id, 10**15), reverse=(sort == "price_desc"))[offset:offset + limit]
-        return rows, total
+    if sort in ("price_asc", "price_desc"):
+        pp = (db.query(m.ProductPrice.product_id.label("pid"), m.ProductPrice.amount_minor.label("amt"))
+              .filter(m.ProductPrice.currency == currency, m.ProductPrice.license_kind == "personal").subquery())
+        qs = qs.outerjoin(pp, pp.c.pid == m.Product.id)
+        col = pp.c.amt.asc().nullslast() if sort == "price_asc" else pp.c.amt.desc().nullslast()
+        return qs.order_by(col, m.Product.id).offset(offset).limit(limit).all(), total
     qs = qs.order_by(m.Product.published_at.desc().nullslast(), m.Product.id.desc())
     return qs.offset(offset).limit(limit).all(), total

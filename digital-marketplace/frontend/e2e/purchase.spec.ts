@@ -47,3 +47,32 @@ test("admin: MFA login and control centre", async ({ page }, info) => {
   await page.getByRole("tab", { name: "Ledger" }).click(); await expect(page.getByText(/Ledger balanced/)).toBeVisible();
   await page.getByRole("tab", { name: "Commission" }).click(); await expect(page.getByText(/inactive until approved/)).toBeVisible();
 });
+
+test("seller: register → KYC → shop → draft product (admin verifies via API)", async ({ page, request }, info) => {
+  const tag = info.project.name, email = `seller-${tag}-${Date.now()}@example.com`;
+  await page.goto("/register"); await page.getByLabel("Email").fill(email); await page.getByLabel(/Password/).fill("a-strong-password-1"); await page.getByRole("button", { name: "Sign up" }).click(); await page.waitForURL("/");
+  await page.goto("/seller"); await page.getByLabel(/Legal name/).fill("E2E Seller LLP"); await page.getByRole("button", { name: "Register as seller" }).click();
+  await expect(page.getByText("Seller dashboard")).toBeVisible(); await expect(page.getByText(/awaiting admin verification/)).toBeVisible();
+  page.once("dialog", (d) => d.accept("1234")); await page.getByRole("button", { name: "Submit KYC details" }).click(); await expect(page.getByText("submitted", { exact: false }).first()).toBeVisible();
+  await page.getByPlaceholder("Shop name").fill(`E2E Shop ${tag}`); await page.getByRole("button", { name: "Create shop" }).click(); await expect(page.getByText(`E2E Shop ${tag}`)).toBeVisible();
+  // staff verifies the seller through the real admin API (MFA login)
+  const login = await request.post("/api/auth/login", { data: { email: "admin@example.com", password: "e2e-admin-password", otp: totp("JBSWY3DPEHPK3PXP") } });
+  const { access_token } = await login.json(); const ah = { Authorization: `Bearer ${access_token}` };
+  const sellers = await (await request.get("/api/admin/sellers", { headers: ah })).json();
+  const mine = sellers.find((s: any) => s.legal_name === "E2E Seller LLP" && s.kyc_status === "submitted");
+  expect((await request.post(`/api/admin/sellers/${mine.id}/decision`, { headers: ah, data: { decision: "approve" } })).ok()).toBeTruthy();
+  await page.reload(); await expect(page.getByRole("heading", { name: "New product" })).toBeVisible(); await noHScroll(page);
+  await page.getByLabel("Title").fill("Seller Draft Planner"); await page.getByLabel("Category").selectOption({ label: "Digital Planners" }); await page.getByLabel("Price INR").fill("299");
+  await page.getByRole("button", { name: "Create draft" }).click(); await expect(page.getByText("Seller Draft Planner")).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/${tag}-seller-dashboard.png`, fullPage: true });
+});
+
+test("admin: category management UI", async ({ page }, info) => {
+  const tag = info.project.name, slug = `e2e-${tag}-${Date.now()}`;
+  await page.goto("/login"); await page.getByLabel("Email").fill("admin@example.com"); await page.getByLabel("Password").fill("e2e-admin-password");
+  await page.getByRole("button", { name: "Log in" }).click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.getByRole("button", { name: "Log in" }).click(); await page.waitForURL("/");
+  await page.goto("/admin"); await page.getByRole("tab", { name: "Categories" }).click();
+  await page.getByLabel("Slug").fill(slug); await page.getByLabel("English name").fill(`E2E Cat ${tag}`); await page.getByLabel("Formats").fill("pdf, zip"); await page.getByRole("button", { name: "Add category" }).click();
+  await expect(page.locator("li", { hasText: `E2E Cat ${tag}` })).toBeVisible(); await noHScroll(page); await page.screenshot({ path: `${SHOTS}/${tag}-admin-categories.png` });
+  await page.goto("/"); await expect(page.getByRole("link", { name: `E2E Cat ${tag}` })).toBeVisible(); // appears in storefront with no code change
+});

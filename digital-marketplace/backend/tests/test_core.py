@@ -272,3 +272,24 @@ def test_rate_limit_login(client):
     reset_rate_limits()
     codes = [client.post("/api/auth/login", json={"email": "a@example.com", "password": "x" * 12}).status_code for _ in range(12)]
     assert 429 in codes
+
+
+def test_rate_limit_uses_redis_when_configured(client, monkeypatch):
+    import shutil, subprocess, time
+    if not shutil.which("redis-server"):
+        import pytest
+        pytest.skip("redis-server not installed")
+    from app import security
+    from app.config import settings
+    proc = subprocess.Popen(["redis-server", "--port", "6390", "--save", ""], stdout=subprocess.DEVNULL)
+    try:
+        time.sleep(0.8)
+        monkeypatch.setattr(settings, "redis_url", "redis://localhost:6390/0")
+        monkeypatch.setattr(security, "_redis", None)
+        security.reset_rate_limits()
+        codes = [client.post("/api/auth/login", json={"email": "a@example.com", "password": "x" * 12}).status_code for _ in range(12)]
+        assert 429 in codes
+        assert security._get_redis().keys("amw:rl:*")  # counters live in Redis, not process memory
+    finally:
+        monkeypatch.setattr(security, "_redis", None)
+        proc.terminate()

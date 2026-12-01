@@ -47,7 +47,7 @@ def register(body: RegisterIn, request: Request, db: Session = Depends(get_db)):
 
 @router.post("/login")
 def login(body: LoginIn, request: Request, response: Response, db: Session = Depends(get_db)):
-    rate_limit(request, "login", 10)
+    rate_limit(request, "login", settings.login_rate_limit_per_minute)
     u = db.query(m.User).filter_by(email=body.email.lower()).first()
     if not u or not u.is_active or not verify_password(body.password, u.password_hash):
         audit(db, None, "auth.login_failed", "user", u.id if u else None, ip=client_ip(request))

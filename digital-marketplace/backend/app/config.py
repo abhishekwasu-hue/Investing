@@ -32,6 +32,8 @@ class Settings(BaseSettings):
     supported_currencies: str = "INR,USD"
     rate_limit_per_minute: int = 20
     cookie_secure: bool = False
+    login_rate_limit_per_minute: int = 10
+    redis_url: str = ""  # set to enable shared rate limiting
 
     @property
     def is_prod(self) -> bool:

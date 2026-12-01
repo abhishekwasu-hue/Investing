@@ -61,6 +61,11 @@ class CatIn(BaseModel):
     attributes: list[dict] = []
 
 
+@router.get("/categories")
+def cat_list(user: m.User = Depends(require_perm("category.manage")), db: Session = Depends(get_db)):
+    return [category_out(c) for c in db.query(m.Category).order_by(m.Category.sort_order, m.Category.id)]
+
+
 @router.post("/categories", status_code=201)
 def cat_create(body: CatIn, user: m.User = Depends(require_perm("category.manage")), db: Session = Depends(get_db)):
     if db.query(m.Category).filter_by(slug=body.slug).first():

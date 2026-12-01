@@ -60,10 +60,35 @@ def verify_totp(secret: str, code: str) -> bool:
 _hits: dict[str, deque] = defaultdict(deque)
 
 
+_redis = None
+
+
+def _get_redis():
+    global _redis
+    if _redis is None and settings.redis_url:
+        import redis
+        _redis = redis.Redis.from_url(settings.redis_url, socket_timeout=1)
+    return _redis
+
+
 def rate_limit(request: Request, bucket: str, limit: int | None = None):
     limit = limit or settings.rate_limit_per_minute
     ip = request.client.host if request.client else "unknown"
     key = f"{bucket}:{ip}"
+    r = _get_redis()
+    if r is not None:  # shared across workers; fixed 60 s window
+        try:
+            k = f"amw:rl:{key}"
+            n = r.incr(k)
+            if n == 1:
+                r.expire(k, 60)
+            if n > limit:
+                raise HTTPException(429, "Too many requests")
+            return
+        except HTTPException:
+            raise
+        except Exception:  # Redis down: fall back to the local limiter rather than failing open
+            pass
     now = time.monotonic()
     q = _hits[key]
     while q and now - q[0] > 60:
@@ -75,3 +100,7 @@ def rate_limit(request: Request, bucket: str, limit: int | None = None):
 
 def reset_rate_limits():
     _hits.clear()
+    r = _get_redis()
+    if r is not None:
+        for k in r.scan_iter("amw:rl:*"):
+            r.delete(k)

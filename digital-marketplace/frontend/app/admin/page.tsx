@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { api, ApiError, money } from "@/lib/api";
 
-const TABS = ["Overview", "Moderation", "Sellers", "Commission", "Ledger", "Audit"] as const;
+const TABS = ["Overview", "Moderation", "Sellers", "Commission", "Categories", "Ledger", "Audit"] as const;
 
 export default function Admin() {
   const router = useRouter();
@@ -21,6 +21,7 @@ export default function Admin() {
       if (tab === "Moderation") setD(await api("/api/admin/products?status=pending_review").then(async (a) => [...a, ...(await api("/api/admin/products?status=approved")), ...(await api("/api/admin/products?status=draft"))]));
       if (tab === "Sellers") setD(await api("/api/admin/sellers"));
       if (tab === "Commission") setD(await api("/api/admin/commission-rules"));
+      if (tab === "Categories") setD(await api("/api/admin/categories"));
       if (tab === "Ledger") setD(await api("/api/admin/ledger/reconciliation"));
       if (tab === "Audit") setD(await api("/api/admin/audit-logs"));
     } catch (e) {
@@ -52,6 +53,15 @@ export default function Admin() {
     {tab === "Sellers" && d && <ul className="flex flex-col gap-2">{d.map((s: any) => <li key={s.id} className="card p-3 flex flex-wrap justify-between gap-2"><span><b>{s.legal_name}</b> · {s.status} · KYC {s.kyc_status}</span><span className="flex gap-2"><button className="btn" onClick={() => act(`/api/admin/sellers/${s.id}/decision`, { decision: "approve" })}>Verify &amp; activate</button><button className="btn btn-ghost" onClick={() => act(`/api/admin/sellers/${s.id}/decision`, { decision: "suspend" })}>Suspend</button></span></li>)}</ul>}
     {tab === "Commission" && d && <div className="flex flex-col gap-2"><p className="card p-3 text-sm bg-[#fff4d6]">Commission terms are inactive until approved by the owner role. No default rate is applied.</p>{d.map((r: any) => <div key={r.id} className="card p-3 flex justify-between"><span>{r.scope} · {(r.rate_bps / 100).toFixed(2)}%</span><span>{r.approved ? "Approved" : <button className="btn" onClick={() => act(`/api/admin/commission-rules/${r.id}/approve`)}>Approve (owner)</button>}</span></div>)}
       <button className="btn w-fit" onClick={() => { const v = prompt("Proposed global commission % (not active until approved)"); if (v) act("/api/admin/commission-rules", { scope: "global", rate_bps: Math.round(parseFloat(v) * 100) }); }}>Propose global rate</button></div>}
+    {tab === "Categories" && d && <div className="flex flex-col gap-3">
+      <form className="card p-4 grid sm:grid-cols-4 gap-2" onSubmit={async (e) => { e.preventDefault(); const f = new FormData(e.currentTarget);
+        try { await api("/api/admin/categories", { method: "POST", body: { slug: f.get("slug"), names: { en: f.get("en"), hi: f.get("hi") || undefined, mr: f.get("mr") || undefined },
+          parent_id: f.get("parent") ? Number(f.get("parent")) : null, supported_formats: String(f.get("fmts") || "").split(",").map((x) => x.trim()).filter(Boolean) } }); (e.target as HTMLFormElement).reset(); await load(); } catch (x) { setMsg((x as Error).message); } }}>
+        <input name="slug" className="input" placeholder="slug" required aria-label="Slug" /><input name="en" className="input" placeholder="English name" required aria-label="English name" />
+        <input name="hi" className="input" placeholder="हिन्दी नाव" aria-label="Hindi name" /><input name="mr" className="input" placeholder="मराठी नाव" aria-label="Marathi name" />
+        <select name="parent" className="input" aria-label="Parent"><option value="">No parent (top level)</option>{d.map((c: any) => <option key={c.id} value={c.id}>{c.names.en}</option>)}</select>
+        <input name="fmts" className="input sm:col-span-2" placeholder="formats e.g. pdf, epub" aria-label="Formats" /><button className="btn">Add category</button></form>
+      <ul className="grid sm:grid-cols-2 gap-2">{d.map((c: any) => <li key={c.id} className="card p-3 text-sm"><b>{c.names.en}</b> <span className="text-ink/60">{c.slug}{c.parent_id ? " · sub" : ""}</span><div className="text-ink/60">{c.supported_formats.join(", ") || "any format"} · {c.attributes.length} attributes</div></li>)}</ul></div>}
     {tab === "Ledger" && d && <p className="card p-4">{d.ok ? "✔ Ledger balanced: every transaction nets to zero and every paid order reconciles." : `✖ Discrepancies: ${JSON.stringify(d)}`}</p>}
     {tab === "Audit" && d && <div className="overflow-x-auto"><table className="w-full text-sm card"><tbody>{d.map((a: any) => <tr key={a.id} className="border-t"><td className="p-2">{new Date(a.created_at).toLocaleString()}</td><td>{a.action}</td><td>{a.target}</td><td>user {a.actor_id ?? "—"}</td></tr>)}</tbody></table></div>}
   </div>);

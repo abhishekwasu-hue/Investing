@@ -50,7 +50,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 This book provides general educational guidance. It is not legal, tax, accounting, insurance, financial or investment advice. For tax registration, invoicing, contracts, insurance and employment matters, consult a qualified professional in your jurisdiction.
 
-*Author and publishing imprint: pending owner decision. No author name or imprint is printed in this edition.*
+*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
 
 
 ::: {.part-royal}

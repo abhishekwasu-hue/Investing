@@ -126,3 +126,7 @@ Older entries in this file are a dated history. Where they conflict with this se
 - Deliverables: workbook PDFs and prompt libraries generated; manifests regenerated. Fact-check reports MISSING for all business books. See ebooks/DELIVERABLE_MATRIX_2026-11-29.md.
 - Final acceptance: ebooks/FINAL_ACCEPTANCE_MATRIX_2026-11-29.md. No book is commercially ready. No publication, no spend, no children's books.
 
+## 1 Dec 2026 owner decisions (price and author)
+- Set of 10 books: list ₹2,000; ₹499 after discount (INR). Author: Sharayu Gaigole, printed as author attribution in all ten front matters. Imprint not given. USD price not given. Recorded in ebooks/COMMERCIAL_TERMS_2026-12-01.md and QUESTIONS.md (Q2, Q4, Q11, Q14).
+- These decisions do NOT authorise publication or sale. All ten books remain NOT READY pending external approvals (EB006 finance, EB010 legal/tax), fact-check verification, page-by-page visual review, and owner publication authorisation.
+- Rebuilt all ten; EPUBCheck 0/0; manifests pass.

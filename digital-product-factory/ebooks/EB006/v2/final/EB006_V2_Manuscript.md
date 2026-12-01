@@ -50,7 +50,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 General educational guidance only. Not tax, accounting, legal or financial advice. Tax rules, accounting standards and reporting obligations differ by jurisdiction and change. Consult a qualified accountant or tax adviser before filing, before preparing statutory accounts, and before any tax decision.
 
-*Author and publishing imprint: pending owner decision. No author name or imprint is printed in this edition.*
+*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
 
 
 ::: {.part-royal}

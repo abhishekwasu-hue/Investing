@@ -123,7 +123,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 {CFG['disclaimer']}
 
-*Author and publishing imprint: pending owner decision. No author name or imprint is printed in this edition.*
+*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
 """
 
 def assemble():

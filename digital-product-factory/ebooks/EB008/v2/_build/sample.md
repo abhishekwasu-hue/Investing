@@ -50,7 +50,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 General educational guidance on personal productivity. This book is not medical, psychological or occupational health advice. If work pressure affects your health or wellbeing, speak to a qualified health professional.
 
-*Author and publishing imprint: pending owner decision. No author name or imprint is printed in this edition.*
+*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
 
 
 ::: {.part-royal}

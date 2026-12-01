@@ -50,7 +50,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 General educational guidance. Consumer-protection, pricing, product-safety, labelling, data-protection and marketplace rules differ by country and platform and change over time. Check the rules that apply to your products and market before automating any price or customer communication.
 
-*Author and publishing imprint: pending owner decision. No author name or imprint is printed in this edition.*
+*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
 
 
 ::: {.part-royal}

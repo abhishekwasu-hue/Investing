@@ -116,7 +116,9 @@ jobs:
           ../scripts/prod_rollback.sh
       - name: Logs on failure
         if: failure()
-        run: docker compose -p amw-marketplace -f docker-compose.prod.yml --env-file .env.production logs --tail=120
+        run: |
+          docker inspect -f 'clamav health={{json .State.Health}} oom={{.State.OOMKilled}}' amw-marketplace-clamav-1 || true
+          docker compose -p amw-marketplace -f docker-compose.prod.yml --env-file .env.production logs --tail=120
       - name: Tear down
         if: always()
         run: docker compose -p amw-marketplace -f docker-compose.prod.yml --env-file .env.production down -v
@@ -224,7 +226,9 @@ jobs:
           ../scripts/prod_deploy.sh || true; ../scripts/prod_rollback.sh || true
       - name: Logs on failure
         if: failure()
-        run: docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging logs --tail=100
+        run: |
+          docker inspect -f 'clamav health={{json .State.Health}} oom={{.State.OOMKilled}}' amw-staging-clamav-1 || true
+          docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging logs --tail=100
       - name: Tear down
         if: always()
         run: docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging down -v

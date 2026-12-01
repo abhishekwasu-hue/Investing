@@ -31,7 +31,7 @@ services:
     restart: unless-stopped
     security_opt: ["no-new-privileges:true"]
     volumes: ["./clamav/clamd.conf:/etc/clamav/clamd.conf:ro", "clamdb:/var/lib/clamav"]
-    healthcheck: { test: ["CMD", "/usr/local/bin/clamdcheck.sh"], interval: 30s, timeout: 10s, retries: 5, start_period: 120s }
+    healthcheck: { test: ["CMD-SHELL", "echo PING | nc -w 5 127.0.0.1 3310 | grep -q PONG"], interval: 30s, timeout: 10s, retries: 5, start_period: 120s }   # explicit IPv4 (the image script uses localhost, which can resolve to ::1 while clamd listens on IPv4 only)
     mem_limit: 3g          # freshclam loads the new signatures once more to test them: steady state ~1.06 GiB, update peak ~2+ GiB (see docs/FINAL_SECURITY_AUDIT.md)
     memswap_limit: 3g
     logging: *logging

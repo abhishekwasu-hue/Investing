@@ -56,3 +56,8 @@ Evidence and implementation instructions: reviews/2026-11-29_CHECKPOINT4_EVIDENC
 | Q33 | All | Is the owner's page definition the gate, or must the strict measure (pages with ≥120 words) also reach 100? | Owner definition is the gate; strict count reported alongside. | OPEN (reviewer decision) | Page gate | tools/page_audit.py |
 | Q34 | EB001 | Contents list spills one entry ('Glossary') onto its own page 3. | Minor layout defect; fix when EB001 is next re-laid out. | OPEN | Layout polish | EB001 PDF page 3 |
 
+
+## Reviewer decision — 1 Dec 2026 (069bce5)
+| Q31 | EB001 first, EB003 second, then EB002 and EB004–EB010; use readable-page ledger, not word threshold alone. | REVIEWER_DECIDED | reviews/2026-12-01_PAGE_AUDIT_REVIEW_069bce5.md |
+| Q30 | Exact model remains unverified; trusted runtime evidence required, no silent substitution. | OPEN | same review |
+| Q32 | Dated India/global competitor-title evidence and differentiated proposals required. | REVIEWER_DECIDED | same review |

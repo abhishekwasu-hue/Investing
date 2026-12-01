@@ -3,9 +3,9 @@ Environment: PostgreSQL 16.15 (local), Python 3.13, Node 22, Chromium 1243 (Play
 | Suite | Passed | Failed | Skipped | Blocked |
 |---|---|---|---|---|
 | Backend pytest (`backend/tests`, 6 files incl. security abuse cases, LLM mock, bulk upload) | 66 | 0 | 0 | 0 |
-| Vitest (api + i18n registry) | 7 | 0 | 0 | 0 |
-| Playwright desktop 1280×800 (customer purchase, admin MFA, seller onboarding, category UI, Marathi i18n, homepage CMS, admin product create→publish, wishlist+review gate, SEO, English-only dashboards) | 10 | 0 | 0 | 0 |
-| Playwright mobile (Pixel 7, same 10 flows) | 10 | 0 | 0 | 0 |
+| Vitest (api + i18n registry) | 8 | 0 | 0 | 0 |
+| Playwright desktop 1280×800 (customer purchase, admin MFA, seller onboarding, category UI, Marathi i18n, homepage CMS, admin product create→publish, wishlist+review gate, SEO, English-only dashboards, global languages/RTL) | 11 | 0 | 0 | 0 |
+| Playwright mobile (Pixel 7, same 11 flows) | 11 | 0 | 0 | 0 |
 | Alembic upgrade→downgrade→upgrade→check | pass | | | |
 Earlier failed runs (fixed): e2e DB prepared without storage root (download 404); login rate limit (10/min) throttled the E2E suite — now configurable via `AMW_LOGIN_RATE_LIMIT_PER_MINUTE`; locator hit a hidden <option>; e2e used the reserved `.test` email domain (validator rejected it); search input role; admin tab rendered stale data from the previous tab.
 ## §19 coverage map

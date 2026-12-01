@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { api, ApiError, money } from "@/lib/api";
+import { LANGS } from "@/lib/i18n";
 
 const TABS = ["Overview", "Products", "Orders", "Moderation", "Sellers", "Commission", "Categories", "Homepage", "Ledger", "Audit"] as const;
 
@@ -59,7 +60,7 @@ export default function Admin() {
         <h2 className="font-bold sm:col-span-2">New first-party product (draft)</h2>
         <input name="title" className="input" placeholder="Title" required aria-label="Product title" /><input name="author" className="input" placeholder="Author" aria-label="Author" />
         <select name="cat" className="input" required aria-label="Product category"><option value="">Category…</option>{d.cats.map((c: any) => <option key={c.id} value={c.id}>{c.names.en}</option>)}</select>
-        <select name="lang" className="input" aria-label="Product language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option></select>
+        <select name="lang" className="input" aria-label="Product language">{LANGS.map((l) => <option key={l.code} value={l.code}>{l.label}</option>)}</select>
         <input name="inr" className="input" placeholder="Price INR (e.g. 499)" inputMode="decimal" aria-label="Price INR" /><input name="usd" className="input" placeholder="Price USD (e.g. 5.99)" inputMode="decimal" aria-label="Price USD" />
         <textarea name="description" className="input py-2 sm:col-span-2" rows={4} placeholder="Description" aria-label="Description" />
         <label className="text-sm">Product file<input name="file" type="file" className="input py-2" aria-label="Product file" /></label><label className="text-sm">Cover image<input name="cover" type="file" accept="image/*" className="input py-2" aria-label="Cover image" /></label>

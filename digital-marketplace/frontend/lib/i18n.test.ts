@@ -7,7 +7,8 @@ describe("i18n registry", () => {
     const en = Object.keys(DICT.en);
     for (const l of LANGS) { expect(DICT[l.code]).toBeDefined(); for (const k of Object.keys(DICT[l.code])) expect(en).toContain(k); }
   });
-  it("hi and mr are complete (launch languages)", () => { for (const c of ["hi", "mr"]) expect(Object.keys(DICT[c]).sort()).toEqual(Object.keys(DICT.en).sort()); });
+  it("all shipped languages are complete (no silent English fallbacks)", () => { for (const l of LANGS) expect(Object.keys(DICT[l.code]).sort()).toEqual(Object.keys(DICT.en).sort()); });
+  it("Arabic is right-to-left; codes are unique", () => { expect(langDir("ar")).toBe("rtl"); expect(new Set(LANGS.map((l) => l.code)).size).toBe(LANGS.length); });
   it("a partially translated new language falls back to English per key", () => {
     DICT.xx = { browse: "XX-browse" }; LANGS.push({ code: "xx", label: "Test", tag: "en-US", dir: "rtl" });
     expect(t("xx", "browse")).toBe("XX-browse"); expect(t("xx", "cart")).toBe(DICT.en.cart);

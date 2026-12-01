@@ -1,0 +1,95 @@
+// Machine-drafted UI dictionaries for global languages. Each needs native-speaker review before it is promoted to production (see docs/ADDING_A_LANGUAGE.md).
+import type { Key } from "./i18n";
+type D = Record<Key, string>;
+
+export const es: D = {
+  browse: "Explorar", login: "Iniciar sesión", signup: "Registrarse", logout: "Cerrar sesión", cart: "Carrito", library: "Biblioteca", sell: "Vender", admin: "Admin",
+  search_ph: "Busca ebooks, plantillas, planificadores…", hero_kicker: "Productos digitales, entrega inmediata",
+  hero_title: "Ebooks, plantillas y herramientas, listos para usar hoy.", hero_sub: "Compra una vez y descarga de forma segura desde tu biblioteca. Licencias personal y comercial, claramente indicadas en cada producto.",
+  browse_all: "Ver todos los productos", become_seller: "Hazte vendedor", by_category: "Comprar por categoría", featured: "Destacados", new_releases: "Novedades", bundles: "Paquetes",
+  add_to_cart: "Añadir al carrito", free: "Gratis", filters_category: "Categoría", sort: "Ordenar", newest: "Más recientes", price_asc: "Precio: de menor a mayor", price_desc: "Precio: de mayor a menor",
+  bestsellers: "Más vendidos", trending: "Tendencias", currency: "Moneda", language: "Idioma", format: "Formato de archivo", free_samples: "Solo muestras gratis",
+  all_categories: "Todas las categorías", any: "Cualquiera", no_match: "Ningún producto coincide con estos filtros.", your_cart: "Tu carrito", checkout: "Pagar", empty_cart: "Tu carrito está vacío.",
+  coupon: "Código de cupón", subtotal: "Subtotal", remove: "Quitar", my_library: "Mi biblioteca", purchase_history: "Historial de compras", download: "Descargar",
+  no_purchases: "Aún no has comprado ningún producto.", help: "Centro de ayuda y contacto", refunds: "Política de reembolso", terms: "Términos del servicio", privacy: "Política de privacidad",
+  licences: "Licencias", copyright: "Reclamaciones de copyright", footer_tag: "Solo productos digitales. Descarga inmediata y segura tras la compra.", skip: "Saltar al contenido", help_h: "Ayuda", legal_h: "Legal", off: "de descuento",
+  results_for: "Resultados para", browse_products: "Explorar productos",
+};
+export const fr: D = {
+  browse: "Parcourir", login: "Se connecter", signup: "S'inscrire", logout: "Se déconnecter", cart: "Panier", library: "Bibliothèque", sell: "Vendre", admin: "Admin",
+  search_ph: "Rechercher ebooks, modèles, agendas…", hero_kicker: "Produits numériques, livraison instantanée",
+  hero_title: "Ebooks, modèles et outils, prêts à l'emploi dès aujourd'hui.", hero_sub: "Achetez une fois, téléchargez en toute sécurité depuis votre bibliothèque. Licences personnelle et commerciale clairement indiquées sur chaque produit.",
+  browse_all: "Voir tous les produits", become_seller: "Devenir vendeur", by_category: "Acheter par catégorie", featured: "À la une", new_releases: "Nouveautés", bundles: "Packs",
+  add_to_cart: "Ajouter au panier", free: "Gratuit", filters_category: "Catégorie", sort: "Trier", newest: "Plus récents", price_asc: "Prix : croissant", price_desc: "Prix : décroissant",
+  bestsellers: "Meilleures ventes", trending: "Tendances", currency: "Devise", language: "Langue", format: "Format de fichier", free_samples: "Échantillons gratuits uniquement",
+  all_categories: "Toutes les catégories", any: "Tous", no_match: "Aucun produit ne correspond à ces filtres.", your_cart: "Votre panier", checkout: "Paiement", empty_cart: "Votre panier est vide.",
+  coupon: "Code promo", subtotal: "Sous-total", remove: "Retirer", my_library: "Ma bibliothèque", purchase_history: "Historique d'achats", download: "Télécharger",
+  no_purchases: "Vous n'avez encore acheté aucun produit.", help: "Centre d'aide et contact", refunds: "Politique de remboursement", terms: "Conditions d'utilisation", privacy: "Politique de confidentialité",
+  licences: "Licences", copyright: "Réclamations de droit d'auteur", footer_tag: "Produits numériques uniquement. Téléchargement immédiat et sécurisé après l'achat.", skip: "Aller au contenu", help_h: "Aide", legal_h: "Mentions légales", off: "de réduction",
+  results_for: "Résultats pour", browse_products: "Parcourir les produits",
+};
+export const de: D = {
+  browse: "Stöbern", login: "Anmelden", signup: "Registrieren", logout: "Abmelden", cart: "Warenkorb", library: "Bibliothek", sell: "Verkaufen", admin: "Admin",
+  search_ph: "E-Books, Vorlagen, Planer suchen…", hero_kicker: "Digitale Produkte, sofort geliefert",
+  hero_title: "E-Books, Vorlagen und Tools, sofort einsatzbereit.", hero_sub: "Einmal kaufen, sicher aus Ihrer Bibliothek herunterladen. Private und kommerzielle Lizenzen sind bei jedem Produkt klar angegeben.",
+  browse_all: "Alle Produkte ansehen", become_seller: "Verkäufer werden", by_category: "Nach Kategorie einkaufen", featured: "Empfohlen", new_releases: "Neuheiten", bundles: "Bundles",
+  add_to_cart: "In den Warenkorb", free: "Kostenlos", filters_category: "Kategorie", sort: "Sortieren", newest: "Neueste", price_asc: "Preis: aufsteigend", price_desc: "Preis: absteigend",
+  bestsellers: "Bestseller", trending: "Im Trend", currency: "Währung", language: "Sprache", format: "Dateiformat", free_samples: "Nur kostenlose Proben",
+  all_categories: "Alle Kategorien", any: "Beliebig", no_match: "Keine Produkte entsprechen diesen Filtern.", your_cart: "Ihr Warenkorb", checkout: "Zur Kasse", empty_cart: "Ihr Warenkorb ist leer.",
+  coupon: "Gutscheincode", subtotal: "Zwischensumme", remove: "Entfernen", my_library: "Meine Bibliothek", purchase_history: "Kaufverlauf", download: "Herunterladen",
+  no_purchases: "Sie haben noch keine Produkte gekauft.", help: "Hilfe & Kontakt", refunds: "Rückerstattungsrichtlinie", terms: "Nutzungsbedingungen", privacy: "Datenschutzerklärung",
+  licences: "Lizenzen", copyright: "Urheberrechtsbeschwerden", footer_tag: "Nur digitale Produkte. Sofortiger, sicherer Download nach dem Kauf.", skip: "Zum Inhalt springen", help_h: "Hilfe", legal_h: "Rechtliches", off: "Rabatt",
+  results_for: "Ergebnisse für", browse_products: "Produkte durchsuchen",
+};
+export const pt: D = {
+  browse: "Explorar", login: "Entrar", signup: "Cadastrar-se", logout: "Sair", cart: "Carrinho", library: "Biblioteca", sell: "Vender", admin: "Admin",
+  search_ph: "Busque ebooks, modelos, planners…", hero_kicker: "Produtos digitais, entrega imediata",
+  hero_title: "Ebooks, modelos e ferramentas prontos para usar hoje.", hero_sub: "Compre uma vez e baixe com segurança na sua biblioteca. Licenças pessoal e comercial indicadas claramente em cada produto.",
+  browse_all: "Ver todos os produtos", become_seller: "Seja um vendedor", by_category: "Comprar por categoria", featured: "Destaques", new_releases: "Lançamentos", bundles: "Pacotes",
+  add_to_cart: "Adicionar ao carrinho", free: "Grátis", filters_category: "Categoria", sort: "Ordenar", newest: "Mais recentes", price_asc: "Preço: menor para maior", price_desc: "Preço: maior para menor",
+  bestsellers: "Mais vendidos", trending: "Em alta", currency: "Moeda", language: "Idioma", format: "Formato do arquivo", free_samples: "Apenas amostras grátis",
+  all_categories: "Todas as categorias", any: "Qualquer", no_match: "Nenhum produto corresponde a estes filtros.", your_cart: "Seu carrinho", checkout: "Finalizar compra", empty_cart: "Seu carrinho está vazio.",
+  coupon: "Código do cupom", subtotal: "Subtotal", remove: "Remover", my_library: "Minha biblioteca", purchase_history: "Histórico de compras", download: "Baixar",
+  no_purchases: "Você ainda não comprou nenhum produto.", help: "Central de ajuda e contato", refunds: "Política de reembolso", terms: "Termos de serviço", privacy: "Política de privacidade",
+  licences: "Licenças", copyright: "Reclamações de direitos autorais", footer_tag: "Somente produtos digitais. Download imediato e seguro após a compra.", skip: "Ir para o conteúdo", help_h: "Ajuda", legal_h: "Legal", off: "de desconto",
+  results_for: "Resultados para", browse_products: "Explorar produtos",
+};
+export const ar: D = {
+  browse: "تصفّح", login: "تسجيل الدخول", signup: "إنشاء حساب", logout: "تسجيل الخروج", cart: "السلة", library: "المكتبة", sell: "بيع", admin: "الإدارة",
+  search_ph: "ابحث عن كتب إلكترونية وقوالب ومخططات…", hero_kicker: "منتجات رقمية، تسليم فوري",
+  hero_title: "كتب إلكترونية وقوالب وأدوات جاهزة للاستخدام اليوم.", hero_sub: "اشترِ مرة واحدة ونزّل بأمان من مكتبتك. تراخيص شخصية وتجارية موضّحة بوضوح على كل منتج.",
+  browse_all: "عرض كل المنتجات", become_seller: "كن بائعًا", by_category: "تسوّق حسب الفئة", featured: "مميّز", new_releases: "وصل حديثًا", bundles: "الحزم",
+  add_to_cart: "أضف إلى السلة", free: "مجاني", filters_category: "الفئة", sort: "ترتيب", newest: "الأحدث", price_asc: "السعر: من الأقل إلى الأعلى", price_desc: "السعر: من الأعلى إلى الأقل",
+  bestsellers: "الأكثر مبيعًا", trending: "الرائج", currency: "العملة", language: "اللغة", format: "صيغة الملف", free_samples: "العيّنات المجانية فقط",
+  all_categories: "كل الفئات", any: "أي", no_match: "لا توجد منتجات تطابق هذه المرشّحات.", your_cart: "سلتك", checkout: "إتمام الشراء", empty_cart: "سلتك فارغة.",
+  coupon: "رمز القسيمة", subtotal: "المجموع الفرعي", remove: "إزالة", my_library: "مكتبتي", purchase_history: "سجل المشتريات", download: "تنزيل",
+  no_purchases: "لم تشترِ أي منتج بعد.", help: "مركز المساعدة والتواصل", refunds: "سياسة الاسترداد", terms: "شروط الخدمة", privacy: "سياسة الخصوصية",
+  licences: "التراخيص", copyright: "شكاوى حقوق النشر", footer_tag: "منتجات رقمية فقط. تنزيل فوري وآمن بعد الشراء.", skip: "انتقل إلى المحتوى", help_h: "مساعدة", legal_h: "قانوني", off: "خصم",
+  results_for: "نتائج البحث عن", browse_products: "تصفّح المنتجات",
+};
+export const zh: D = {
+  browse: "浏览", login: "登录", signup: "注册", logout: "退出", cart: "购物车", library: "我的资料库", sell: "出售", admin: "管理",
+  search_ph: "搜索电子书、模板、手账…", hero_kicker: "数字产品，即时交付",
+  hero_title: "电子书、模板与工具，今天就能用。", hero_sub: "一次购买，从资料库安全下载。每件产品都清楚标明个人与商用许可。",
+  browse_all: "浏览全部产品", become_seller: "成为卖家", by_category: "按分类选购", featured: "精选", new_releases: "新品上架", bundles: "套装",
+  add_to_cart: "加入购物车", free: "免费", filters_category: "分类", sort: "排序", newest: "最新", price_asc: "价格：从低到高", price_desc: "价格：从高到低",
+  bestsellers: "热销", trending: "热门", currency: "货币", language: "语言", format: "文件格式", free_samples: "仅免费试读",
+  all_categories: "全部分类", any: "不限", no_match: "没有符合这些筛选条件的产品。", your_cart: "你的购物车", checkout: "去结算", empty_cart: "购物车是空的。",
+  coupon: "优惠码", subtotal: "小计", remove: "移除", my_library: "我的资料库", purchase_history: "购买记录", download: "下载",
+  no_purchases: "你还没有购买任何产品。", help: "帮助中心与联系", refunds: "退款政策", terms: "服务条款", privacy: "隐私政策",
+  licences: "许可", copyright: "版权投诉", footer_tag: "仅限数字产品。购买后即时、安全下载。", skip: "跳到正文", help_h: "帮助", legal_h: "法律信息", off: "优惠",
+  results_for: "搜索结果：", browse_products: "浏览产品",
+};
+export const ja: D = {
+  browse: "探す", login: "ログイン", signup: "新規登録", logout: "ログアウト", cart: "カート", library: "ライブラリ", sell: "販売する", admin: "管理",
+  search_ph: "電子書籍、テンプレート、手帳を検索…", hero_kicker: "デジタル商品、すぐにお届け",
+  hero_title: "電子書籍、テンプレート、ツール。今日からすぐ使えます。", hero_sub: "一度購入すれば、ライブラリから安全にダウンロード。個人利用・商用ライセンスを各商品に明記しています。",
+  browse_all: "すべての商品を見る", become_seller: "出品者になる", by_category: "カテゴリから探す", featured: "注目", new_releases: "新着", bundles: "バンドル",
+  add_to_cart: "カートに入れる", free: "無料", filters_category: "カテゴリ", sort: "並べ替え", newest: "新着順", price_asc: "価格の安い順", price_desc: "価格の高い順",
+  bestsellers: "売れ筋", trending: "急上昇", currency: "通貨", language: "言語", format: "ファイル形式", free_samples: "無料サンプルのみ",
+  all_categories: "すべてのカテゴリ", any: "指定なし", no_match: "条件に一致する商品がありません。", your_cart: "カート", checkout: "お会計", empty_cart: "カートは空です。",
+  coupon: "クーポンコード", subtotal: "小計", remove: "削除", my_library: "マイライブラリ", purchase_history: "購入履歴", download: "ダウンロード",
+  no_purchases: "まだ購入した商品はありません。", help: "ヘルプ・お問い合わせ", refunds: "返金ポリシー", terms: "利用規約", privacy: "プライバシーポリシー",
+  licences: "ライセンス", copyright: "著作権に関する申し立て", footer_tag: "デジタル商品のみ。購入後すぐに安全にダウンロードできます。", skip: "本文へスキップ", help_h: "ヘルプ", legal_h: "法的情報", off: "オフ",
+  results_for: "検索結果：", browse_products: "商品を探す",
+};

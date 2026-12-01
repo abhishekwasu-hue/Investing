@@ -1,0 +1,45 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import ProductCard, { Cover } from "@/components/ProductCard";
+import BuyBox from "./BuyBox";
+import { api, Product } from "@/lib/api";
+
+export const dynamic = "force-dynamic";
+async function get(slug: string): Promise<(Product & { related: Product[] }) | null> { try { return await api(`/api/products/${slug}`); } catch { return null; } }
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const p = await get((await params).slug);
+  return p ? { title: p.title, description: (p.description ?? "").slice(0, 155) } : {};
+}
+
+const kb = (n: number) => (n > 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
+
+export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
+  const p = await get((await params).slug);
+  if (!p) notFound();
+  const sample = p.previews?.find((x) => x.kind === "pdf_sample");
+  return (<>
+    <div className="grid md:grid-cols-[1.1fr_1fr] gap-8">
+      <div><div className="card overflow-hidden"><Cover p={p} className="aspect-[4/3]" /></div>
+        {p.previews && p.previews.filter((x) => x.kind === "image").length > 0 && <div className="flex gap-2 mt-2 overflow-x-auto">{p.previews.filter((x) => x.kind === "image").map((x) => <img key={x.id} src={`/api/previews/${x.id}`} alt="Preview" className="h-20 rounded-lg border" />)}</div>}
+        {sample && <a className="btn btn-ghost mt-3" href={`/api/previews/${sample.id}`} target="_blank" rel="noopener">View PDF sample</a>}</div>
+      <div className="flex flex-col gap-3">
+        <p className="text-xs uppercase tracking-wide text-ink/60">{p.category?.names.en}</p>
+        <h1 className="text-3xl font-extrabold leading-tight">{p.title}</h1>
+        <p className="text-ink/70">by {p.shop ? <a className="underline" href={`/search?shop=${p.shop.slug}`}>{p.shop.name}</a> : p.author}</p>
+        {p.review_count ? <p aria-label={`Rated ${p.avg_rating} out of 5`}>★ {p.avg_rating} <span className="text-ink/60">({p.review_count} verified review{p.review_count > 1 ? "s" : ""})</span></p> : <p className="text-sm text-ink/60">No reviews yet</p>}
+        <BuyBox product={p} />
+        <dl className="card p-4 grid grid-cols-2 gap-y-2 text-sm">
+          <dt className="text-ink/60">Language</dt><dd>{p.language.toUpperCase()}</dd>
+          <dt className="text-ink/60">Version</dt><dd>{p.version ?? "—"}</dd>
+          {p.files?.map((f) => <><dt key={f.filename} className="text-ink/60">File</dt><dd key={f.filename + "d"}>{f.filename} · {kb(f.size_bytes)}{f.page_count ? ` · ${f.page_count} pages` : ""}</dd></>)}
+          {p.attributes && Object.entries(p.attributes).map(([k, v]) => <><dt key={k} className="text-ink/60 capitalize">{k.replace(/_/g, " ")}</dt><dd key={k + "v"}>{String(v)}</dd></>)}
+        </dl>
+        {p.ai_declaration && (p.ai_declaration as any).ai_assisted && <p className="text-sm card p-3">AI-assisted content: {String((p.ai_declaration as any).ai_disclosure ?? "disclosed by the publisher")}</p>}
+      </div>
+    </div>
+    <section className="mt-8 max-w-3xl"><h2 className="text-xl font-bold mb-2">Description</h2><p className="whitespace-pre-line leading-relaxed">{p.description}</p>
+      <h2 className="text-xl font-bold mt-6 mb-2">After purchase</h2><p className="text-ink/80">Your files appear in your Library immediately after payment. Download links are private and expire after a few minutes; you can generate a fresh link any time (within the download limit).</p></section>
+    {p.related.length > 0 && <section className="mt-10"><h2 className="text-xl font-bold mb-3">Related products</h2><div className="grid grid-cols-2 md:grid-cols-4 gap-3">{p.related.map((r) => <ProductCard key={r.id} p={r} />)}</div></section>}
+  </>);
+}

@@ -1,0 +1,4 @@
+# Minimal monitoring: blackbox-style health probing of /healthz is done with the compose healthchecks;
+# add node_exporter/postgres_exporter in production. Alert on: failed healthchecks, disk > 80%, unscanned_files > 0 (admin /api/admin/health).
+global: { scrape_interval: 30s }
+scrape_configs: []

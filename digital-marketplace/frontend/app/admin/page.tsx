@@ -1,0 +1,58 @@
+"use client";
+import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
+import { api, ApiError, money } from "@/lib/api";
+
+const TABS = ["Overview", "Moderation", "Sellers", "Commission", "Ledger", "Audit"] as const;
+
+export default function Admin() {
+  const router = useRouter();
+  const [tab, setTab] = useState<(typeof TABS)[number]>("Overview");
+  const [raw, setRaw] = useState<{ tab: string; data: any } | null>(null);
+  const d = raw && raw.tab === tab ? raw.data : null; // never render another tab's data
+  const [mfa, setMfa] = useState<{ secret?: string; need?: boolean }>({});
+  const [msg, setMsg] = useState("");
+  const [otp, setOtp] = useState("");
+  const load = async () => {
+    setMsg("");
+    const t = tab; const setD = (data: any) => setRaw({ tab: t, data });
+    try {
+      if (tab === "Overview") setD(await api("/api/admin/overview"));
+      if (tab === "Moderation") setD(await api("/api/admin/products?status=pending_review").then(async (a) => [...a, ...(await api("/api/admin/products?status=approved")), ...(await api("/api/admin/products?status=draft"))]));
+      if (tab === "Sellers") setD(await api("/api/admin/sellers"));
+      if (tab === "Commission") setD(await api("/api/admin/commission-rules"));
+      if (tab === "Ledger") setD(await api("/api/admin/ledger/reconciliation"));
+      if (tab === "Audit") setD(await api("/api/admin/audit-logs"));
+    } catch (e) {
+      if (e instanceof ApiError && e.status === 401) router.push("/login");
+      else if (e instanceof ApiError && e.message.includes("MFA")) setMfa({ need: true });
+      else setMsg((e as Error).message);
+    }
+  };
+  useEffect(() => { load(); }, [tab]);
+  const act = async (path: string, body?: unknown) => { try { await api(path, { method: "POST", body }); await load(); } catch (e) { setMsg((e as Error).message); } };
+  if (mfa.need) return (<div className="card p-6 max-w-md"><h1 className="text-xl font-bold">Multi-factor authentication required</h1><p className="text-sm mt-2">Privileged accounts must use an authenticator app.</p>
+    {!mfa.secret ? <button className="btn mt-3" onClick={async () => setMfa({ need: true, secret: (await api("/api/auth/mfa/setup", { method: "POST" })).secret })}>Set up MFA</button> :
+      <div className="mt-3 flex flex-col gap-2"><p className="text-sm">Add this key to your authenticator app: <code className="break-all">{mfa.secret}</code></p><input className="input" placeholder="6-digit code" value={otp} onChange={(e) => setOtp(e.target.value)} />
+        <button className="btn" onClick={async () => { try { await api("/api/auth/mfa/confirm", { method: "POST", body: { otp } }); window.location.href = "/login"; } catch (e) { setMsg((e as Error).message); } }}>Confirm &amp; re-login</button></div>}
+    <p role="alert" className="text-bad mt-2">{msg}</p></div>);
+  return (<div><h1 className="text-2xl font-bold mb-3">Admin control centre</h1>
+    <div role="tablist" className="flex gap-2 overflow-x-auto mb-4">{TABS.map((t) => <button key={t} role="tab" aria-selected={tab === t} className={`btn ${tab === t ? "" : "btn-ghost"}`} onClick={() => setTab(t)}>{t}</button>)}</div>
+    <p role="alert" className="text-bad">{msg}</p>
+    {tab === "Overview" && d && <div className="flex flex-col gap-4"><div className="grid sm:grid-cols-4 gap-3 text-sm">
+      <div className="card p-3">Customers<b className="block text-lg">{d.customers}</b></div><div className="card p-3">Sellers<b className="block text-lg">{d.sellers}</b></div>
+      <div className="card p-3">Orders<b className="block text-lg">{Object.values<number>(d.orders_by_status).reduce((a, b) => a + b, 0)}</b></div><div className="card p-3">Products<b className="block text-lg">{Object.values<number>(d.products_by_status).reduce((a, b) => a + b, 0)}</b></div></div>
+      {Object.keys(d.by_currency).length === 0 && <p className="card p-4 text-ink/70">No transactions yet. Financial figures are computed from real ledger entries only.</p>}
+      {Object.entries<any>(d.by_currency).map(([c, v]) => <div key={c} className="grid sm:grid-cols-5 gap-3 text-sm">
+        {[["GMV", v.gmv_minor], ["Platform commission", v.platform_commission_minor], ["Direct revenue", v.direct_revenue_minor], ["Refunds", v.refunds_minor], ["Owed to sellers", v.seller_payable_unsettled_minor]].map(([k, n]) => <div key={k as string} className="card p-3">{k} ({c})<b className="block text-lg">{money(n as number, c)}</b></div>)}</div>)}</div>}
+    {tab === "Moderation" && d && <ul className="flex flex-col gap-2">{d.length === 0 && <li className="card p-4">Nothing awaiting action.</li>}{d.map((x: any) => <li key={x.id} className="card p-3 flex flex-wrap justify-between items-center gap-2"><div><b>{x.title}</b> <span className="text-xs rounded bg-[#eee8dc] px-2 py-0.5">{x.status}</span><div className="text-xs text-ink/60">{x.source ?? ""} {x.shop?.name ?? "first-party"}</div></div>
+      <div className="flex gap-2">{x.status === "pending_review" && <><button className="btn" onClick={() => act(`/api/admin/products/${x.id}/approve`)}>Approve</button><button className="btn btn-ghost" onClick={() => act(`/api/admin/products/${x.id}/reject`, { reason: prompt("Reason") ?? "" })}>Reject</button></>}
+        {x.status === "approved" && <button className="btn" onClick={() => confirm(`Publish “${x.title}” to the public store?`) && act(`/api/admin/products/${x.id}/publish`)}>Publish</button>}
+        {x.status === "draft" && <button className="btn btn-ghost" onClick={() => act(`/api/admin/products/${x.id}/submit`)}>Submit for review</button>}</div></li>)}</ul>}
+    {tab === "Sellers" && d && <ul className="flex flex-col gap-2">{d.map((s: any) => <li key={s.id} className="card p-3 flex flex-wrap justify-between gap-2"><span><b>{s.legal_name}</b> · {s.status} · KYC {s.kyc_status}</span><span className="flex gap-2"><button className="btn" onClick={() => act(`/api/admin/sellers/${s.id}/decision`, { decision: "approve" })}>Verify &amp; activate</button><button className="btn btn-ghost" onClick={() => act(`/api/admin/sellers/${s.id}/decision`, { decision: "suspend" })}>Suspend</button></span></li>)}</ul>}
+    {tab === "Commission" && d && <div className="flex flex-col gap-2"><p className="card p-3 text-sm bg-[#fff4d6]">Commission terms are inactive until approved by the owner role. No default rate is applied.</p>{d.map((r: any) => <div key={r.id} className="card p-3 flex justify-between"><span>{r.scope} · {(r.rate_bps / 100).toFixed(2)}%</span><span>{r.approved ? "Approved" : <button className="btn" onClick={() => act(`/api/admin/commission-rules/${r.id}/approve`)}>Approve (owner)</button>}</span></div>)}
+      <button className="btn w-fit" onClick={() => { const v = prompt("Proposed global commission % (not active until approved)"); if (v) act("/api/admin/commission-rules", { scope: "global", rate_bps: Math.round(parseFloat(v) * 100) }); }}>Propose global rate</button></div>}
+    {tab === "Ledger" && d && <p className="card p-4">{d.ok ? "✔ Ledger balanced: every transaction nets to zero and every paid order reconciles." : `✖ Discrepancies: ${JSON.stringify(d)}`}</p>}
+    {tab === "Audit" && d && <div className="overflow-x-auto"><table className="w-full text-sm card"><tbody>{d.map((a: any) => <tr key={a.id} className="border-t"><td className="p-2">{new Date(a.created_at).toLocaleString()}</td><td>{a.action}</td><td>{a.target}</td><td>user {a.actor_id ?? "—"}</td></tr>)}</tbody></table></div>}
+  </div>);
+}

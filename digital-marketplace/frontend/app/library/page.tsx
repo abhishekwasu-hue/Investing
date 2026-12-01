@@ -1,0 +1,27 @@
+"use client";
+import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
+import { api, ApiError, money } from "@/lib/api";
+
+export default function Library() {
+  const [lib, setLib] = useState<any[] | null>(null);
+  const [orders, setOrders] = useState<any[]>([]);
+  const [msg, setMsg] = useState("");
+  const router = useRouter();
+  const load = () => Promise.all([api("/api/library"), api("/api/orders")]).then(([l, o]) => { setLib(l); setOrders(o); })
+    .catch((e) => e instanceof ApiError && e.status === 401 ? router.push("/login") : setMsg(e.message));
+  useEffect(() => { load(); }, []);
+  const download = async (e: any, f: any) => {
+    setMsg("");
+    try { const { url } = await api(`/api/library/${e.entitlement_id}/files/${f.id}/link`, { method: "POST" }); window.location.href = url; setTimeout(load, 1500); }
+    catch (x) { setMsg((x as Error).message); }
+  };
+  return (<div><h1 className="text-2xl font-bold mb-3">My library</h1>
+    {lib?.length === 0 && <p className="card p-6">You have no purchased products yet.</p>}
+    <ul className="grid gap-3 sm:grid-cols-2">{lib?.map((e) => <li key={e.entitlement_id} className="card p-4"><b>{e.product.title}</b>
+      <div className="text-sm text-ink/60">{e.license_kind} licence · {e.downloads_remaining} downloads left{e.license_key ? ` · key ${e.license_key}` : ""}</div>
+      <div className="mt-2 flex flex-col gap-2">{e.files.map((f: any) => <button key={f.id} className="btn btn-ghost justify-between gap-3" onClick={() => download(e, f)}><span>{f.filename}</span><span>Download</span></button>)}</div></li>)}</ul>
+    <p role="alert" className="text-bad mt-2">{msg}</p>
+    <h2 className="text-xl font-bold mt-8 mb-2">Purchase history</h2>
+    <ul className="flex flex-col gap-2">{orders.map((o) => <li key={o.id} className="card p-3 flex justify-between flex-wrap gap-2"><span>{o.number} · {new Date(o.created_at).toLocaleDateString()}</span><span>{money(o.total_minor, o.currency)} · <b>{o.status}</b></span></li>)}</ul></div>);
+}

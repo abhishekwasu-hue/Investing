@@ -1,7 +1,7 @@
 "use client";
 import { createContext, useContext, useEffect } from "react";
 import { usePathname, useRouter } from "next/navigation";
-import { Key, Lang, localeTag, t as tr } from "@/lib/i18n";
+import { Key, Lang, langDir, localeTag, t as tr } from "@/lib/i18n";
 
 // Staff/seller dashboards are English-only (global product); only the customer storefront is translated.
 export const isDashboardPath = (p: string | null) => !!p && /^\/(admin|seller)(\/|$)/.test(p);
@@ -11,7 +11,7 @@ export function LangProvider({ lang, children }: { lang: Lang; children: React.R
   const router = useRouter();
   const dashboard = isDashboardPath(usePathname());
   const effective: Lang = dashboard ? "en" : lang;
-  useEffect(() => { document.documentElement.lang = effective; }, [effective]);
+  useEffect(() => { document.documentElement.lang = effective; document.documentElement.dir = langDir(effective); }, [effective]);
   const setLang = (l: Lang) => { document.cookie = `amw_lang=${l}; path=/; max-age=31536000; samesite=lax`; router.refresh(); };
   return <Ctx.Provider value={{ lang: effective, setLang, dashboard }}>{children}</Ctx.Provider>;
 }

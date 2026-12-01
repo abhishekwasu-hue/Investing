@@ -17,3 +17,4 @@
 | 2026-12-01 | Watermark via reportlab overlay + pypdf merge at download time | Per-buyer traceability; not DRM |
 | 2026-12-01 | Pin all backend requirements to the tested versions (celery dropped from requirements: unused) | CI pulled pypdf 7.x which removed an API we used; unpinned deps caused a real CI failure |
 | 2026-12-01 | Dashboards (/admin, /seller) forced to English; no language switcher there | Owner instruction: global project, dashboards English only |
+| 2026-12-01 | Owner: keep hi/mr, allow more languages later → i18n registry with per-key English fallback and RTL dir | Adding a language = one registry entry + dictionary |

@@ -23,6 +23,8 @@ const en = {
   licences: "Licences", copyright: "Copyright complaints", footer_tag: "Digital products only. Instant, secure downloads after purchase.", skip: "Skip to content", help_h: "Help", legal_h: "Legal", off: "off",
   results_for: "Results for", browse_products: "Browse products",
   description: "Description", after_purchase: "After purchase", after_purchase_text: "Your files appear in your Library immediately after payment. Download links are private and expire after a few minutes; you can generate a fresh link any time (within the download limit).", reviews: "Reviews", no_reviews: "No reviews yet", whats_included: "What's included", free_sample: "Free sample (PDF)", view_pdf_sample: "View PDF sample", by: "by", version: "Version", email: "Email", password: "Password", name: "Name", create_account: "Create account", forgot_password: "Forgot password?", new_here: "New here?", account: "Account", total: "Total", trust_1: "Instant, secure download", trust_2: "Personal & commercial licences", trust_3: "Private links that expire",
+  top_rated: "Top rated", min_price: "Min price", max_price: "Max price", email_me_receipt: "Email me this receipt", trouble_title: "Download trouble?", trouble_text: "Links expire after a few minutes by design — press Download again for a fresh link. If a file will not open, compare its SHA-256 with the one in your library, try another browser, or contact support with your order number.", verify_notice: "Please verify your email address — we sent you a link.", resend: "Resend link",
+  apply: "Apply",
 };
 export type Key = keyof typeof en;
 const hi: Partial<Record<Key, string>> = {
@@ -38,6 +40,8 @@ const hi: Partial<Record<Key, string>> = {
   licences: "लाइसेंस", copyright: "कॉपीराइट शिकायतें", footer_tag: "केवल डिजिटल उत्पाद। खरीद के बाद तुरंत, सुरक्षित डाउनलोड।", skip: "मुख्य सामग्री पर जाएँ", help_h: "सहायता", legal_h: "कानूनी", off: "की छूट",
   results_for: "इसके लिए परिणाम", browse_products: "उत्पाद ब्राउज़ करें",
   description: "विवरण", after_purchase: "खरीद के बाद", after_purchase_text: "भुगतान के तुरंत बाद आपकी फ़ाइलें लाइब्रेरी में दिखेंगी। डाउनलोड लिंक निजी होते हैं और कुछ मिनटों में समाप्त हो जाते हैं; आप (डाउनलोड सीमा के भीतर) कभी भी नया लिंक बना सकते हैं।", reviews: "समीक्षाएँ", no_reviews: "अभी कोई समीक्षा नहीं", whats_included: "इसमें शामिल है", free_sample: "मुफ़्त नमूना (PDF)", view_pdf_sample: "PDF नमूना देखें", by: "लेखक", version: "संस्करण", email: "ईमेल", password: "पासवर्ड", name: "नाम", create_account: "खाता बनाएँ", forgot_password: "पासवर्ड भूल गए?", new_here: "नए हैं?", account: "खाता", total: "कुल", trust_1: "तुरंत, सुरक्षित डाउनलोड", trust_2: "व्यक्तिगत और व्यावसायिक लाइसेंस", trust_3: "निजी लिंक जो समय पर समाप्त होते हैं",
+  top_rated: "सर्वोच्च रेटिंग", min_price: "न्यूनतम मूल्य", max_price: "अधिकतम मूल्य", email_me_receipt: "यह रसीद मुझे ईमेल करें", trouble_title: "डाउनलोड में समस्या?", trouble_text: "लिंक जानबूझकर कुछ मिनटों में समाप्त हो जाते हैं — नया लिंक पाने के लिए फिर से डाउनलोड दबाएँ। फ़ाइल न खुले तो उसका SHA-256 अपनी लाइब्रेरी वाले से मिलाएँ, दूसरा ब्राउज़र आज़माएँ, या ऑर्डर नंबर के साथ सहायता से संपर्क करें।", verify_notice: "कृपया अपना ईमेल सत्यापित करें — हमने आपको एक लिंक भेजा है।", resend: "लिंक दोबारा भेजें",
+  apply: "लागू करें",
 };
 const mr: Partial<Record<Key, string>> = {
   browse: "ब्राउझ करा", login: "लॉग इन", signup: "साइन अप", logout: "लॉग आउट", cart: "कार्ट", library: "लायब्ररी", sell: "विक्री करा", admin: "अ‍ॅडमिन",
@@ -52,6 +56,8 @@ const mr: Partial<Record<Key, string>> = {
   licences: "परवाने", copyright: "कॉपीराइट तक्रारी", footer_tag: "फक्त डिजिटल उत्पादने. खरेदीनंतर तात्काळ, सुरक्षित डाउनलोड.", skip: "मुख्य मजकुराकडे जा", help_h: "मदत", legal_h: "कायदेशीर", off: "सूट",
   results_for: "यासाठी निकाल", browse_products: "उत्पादने ब्राउझ करा",
   description: "वर्णन", after_purchase: "खरेदीनंतर", after_purchase_text: "पैसे भरल्यानंतर तुमच्या फाइल्स लगेच लायब्ररीत दिसतात. डाउनलोड लिंक खाजगी असतात आणि काही मिनिटांत संपतात; (डाउनलोड मर्यादेत) तुम्ही कधीही नवीन लिंक तयार करू शकता.", reviews: "परीक्षणे", no_reviews: "अजून परीक्षण नाही", whats_included: "यात काय आहे", free_sample: "मोफत नमुना (PDF)", view_pdf_sample: "PDF नमुना पहा", by: "लेखक", version: "आवृत्ती", email: "ईमेल", password: "पासवर्ड", name: "नाव", create_account: "खाते तयार करा", forgot_password: "पासवर्ड विसरलात?", new_here: "नवीन आहात?", account: "खाते", total: "एकूण", trust_1: "तात्काळ, सुरक्षित डाउनलोड", trust_2: "वैयक्तिक आणि व्यावसायिक परवाने", trust_3: "खाजगी लिंक ज्या मुदतीनंतर संपतात",
+  top_rated: "सर्वाधिक रेटिंग", min_price: "किमान किंमत", max_price: "कमाल किंमत", email_me_receipt: "ही पावती मला ईमेल करा", trouble_title: "डाउनलोडमध्ये अडचण?", trouble_text: "लिंक मुद्दाम काही मिनिटांत संपतात — नवीन लिंकसाठी पुन्हा डाउनलोड दाबा. फाइल उघडत नसल्यास तिचा SHA-256 तुमच्या लायब्ररीतील मूल्याशी जुळवा, दुसरा ब्राउझर वापरा किंवा ऑर्डर क्रमांकासह मदत केंद्राशी संपर्क साधा.", verify_notice: "कृपया तुमचा ईमेल सत्यापित करा — आम्ही तुम्हाला लिंक पाठवली आहे.", resend: "लिंक पुन्हा पाठवा",
+  apply: "लागू करा",
 };
 import * as world from "./i18n_world";
 export const DICT: Record<Lang, Partial<Record<Key, string>>> = { en, hi, mr, ...world };

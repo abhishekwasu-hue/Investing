@@ -55,7 +55,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     {p.kind === "bundle" && p.bundle_items && p.bundle_items.length > 0 && <section className="mt-8" aria-label="What is included"><h2 className="text-xl font-bold mb-3">{t("whats_included")} ({p.bundle_items.length})</h2>
       <ul className="grid grid-cols-2 md:grid-cols-5 gap-3">{p.bundle_items.map((b) => <li key={b.id} className="card overflow-hidden flex flex-col">
         {b.has_cover ? <img src={`/api/products/${b.slug}/cover`} alt={`Cover of ${b.title}`} className="aspect-[3/4] w-full object-cover" loading="lazy" /> : <div className="aspect-[3/4] bg-[#ece7dc]" />}
-        <div className="p-2 text-sm"><b className="block leading-snug">{b.title}</b><span className="text-ink/85">{b.pages ? `${b.pages} pages` : "PDF + EPUB + more"}</span>
+        <div className="p-2 text-sm"><b className="block leading-snug">{b.title}</b><span className="text-ink/85">{b.pages ? `${b.pages} pages` : ""}</span><span className="block text-xs text-ink/80">{(b.formats ?? []).join(" · ")}{b.size_mb ? ` · ${b.size_mb} MB` : ""}</span>
           {b.sample_preview_id && <a className="underline block mt-1" href={`/api/previews/${b.sample_preview_id}`} target="_blank" rel="noopener">{t("free_sample")}</a>}</div></li>)}</ul></section>}
     <section className="mt-8 max-w-3xl"><h2 className="text-xl font-bold mb-2">{t("description")}</h2><p className="whitespace-pre-line leading-relaxed">{p.description}</p>
       <h2 className="text-xl font-bold mt-6 mb-2">{t("after_purchase")}</h2><p className="text-ink/85">{t("after_purchase_text")}</p></section>

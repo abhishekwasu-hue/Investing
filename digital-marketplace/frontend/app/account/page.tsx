@@ -3,10 +3,12 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { api, ApiError, money } from "@/lib/api";
+import { useLang } from "@/components/LangProvider";
 
 const COUNTRIES = ["IN", "US", "GB", "AE", "SG", "AU", "CA", "DE", "FR", "ES", "BR", "JP", "CN", "SA"];
 export default function Account() {
   const router = useRouter();
+  const { t } = useLang();
   const [me, setMe] = useState<any>(null);
   const [orders, setOrders] = useState<any[]>([]);
   const [msg, setMsg] = useState("");
@@ -18,6 +20,7 @@ export default function Account() {
   return (<div className="grid gap-6 md:grid-cols-2"><h1 className="text-2xl font-bold md:col-span-2">My account</h1>
     <form onSubmit={save} className="card p-4 flex flex-col gap-3"><h2 className="font-bold">Profile</h2>
       <p className="text-sm text-ink/85">Email: <b>{me.email}</b></p>
+      {!me.email_verified && <p role="status" className="text-sm rounded-lg bg-[#fff4d6] p-2">{t("verify_notice")} <button type="button" className="underline" onClick={async () => { await api("/api/auth/resend-verification", { method: "POST" }).catch(() => {}); setMsg("Verification email sent."); }}>{t("resend")}</button></p>}
       <label className="text-sm font-semibold">Name<input className="input mt-1" value={me.display_name} onChange={(e) => setMe({ ...me, display_name: e.target.value })} autoComplete="name" /></label>
       <label className="text-sm font-semibold">Country (used for regional pricing)<select className="input mt-1" value={me.country} onChange={(e) => setMe({ ...me, country: e.target.value })}>{[...new Set([me.country, ...COUNTRIES])].map((c) => <option key={c}>{c}</option>)}</select></label>
       <button className="btn w-fit">Save profile</button></form>

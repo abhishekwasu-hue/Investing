@@ -9,3 +9,6 @@ backups/
 .pytest_cache/
 screenshots/tmp/
 *.tsbuildinfo
+.env.staging
+.env.production
+deploy/staging/

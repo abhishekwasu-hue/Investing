@@ -5,16 +5,17 @@ from sqlalchemy.orm import Session
 
 from .. import models as m
 from ..db import get_db
-from ..serializers import category_out, product_out
+from ..serializers import category_out, product_loads, product_out
 from ..services.catalog import search_products
-from ..storage import get_storage
+from ..storage import get_storage, serve_file
 
 router = APIRouter(prefix="/api", tags=["catalog"])
 
 
 @router.get("/categories")
 def categories(db: Session = Depends(get_db)):
-    return [category_out(c) for c in db.query(m.Category).filter_by(is_active=True).order_by(m.Category.sort_order)]
+    from sqlalchemy.orm import selectinload
+    return [category_out(c) for c in db.query(m.Category).options(selectinload(m.Category.attributes)).filter_by(is_active=True).order_by(m.Category.sort_order)]
 
 
 @router.get("/products")
@@ -47,11 +48,11 @@ def products(q: str | None = None, category: str | None = None, language: str | 
 
 @router.get("/products/{slug}")
 def product_detail(slug: str, country: str | None = Query(None, min_length=2, max_length=2), db: Session = Depends(get_db)):
-    p = db.query(m.Product).filter_by(slug=slug, status="published").first()
+    p = db.query(m.Product).options(*product_loads()).filter_by(slug=slug, status="published").first()
     if not p:
         raise HTTPException(404, "Product not found")
     out = product_out(db, p, detail=True, country=country)
-    rel = db.query(m.Product).filter(m.Product.status == "published", m.Product.category_id == p.category_id, m.Product.id != p.id).limit(6).all()
+    rel = db.query(m.Product).options(*product_loads()).filter(m.Product.status == "published", m.Product.category_id == p.category_id, m.Product.id != p.id).limit(6).all()
     out["related"] = [product_out(db, r) for r in rel]
     out["bundles_containing"] = [product_out(db, db.get(m.Product, b.bundle_id)) for b in db.query(m.BundleItem).filter_by(item_id=p.id)
                                  if db.get(m.Product, b.bundle_id).status == "published"]
@@ -81,7 +82,7 @@ def cover(slug: str, db: Session = Depends(get_db)):
     p = db.query(m.Product).filter_by(slug=slug).first()
     if not _publicly_visible(db, p) or not p.cover_key:
         raise HTTPException(404)
-    return FileResponse(get_storage().open_path(p.cover_key), headers={"X-Content-Type-Options": "nosniff", "Cache-Control": "public, max-age=3600"})
+    return serve_file(p.cover_key, headers={"X-Content-Type-Options": "nosniff", "Cache-Control": "public, max-age=3600"})
 
 
 @router.get("/previews/{preview_id}")
@@ -90,8 +91,7 @@ def preview(preview_id: int, db: Session = Depends(get_db)):
     p = db.get(m.Product, pv.product_id) if pv else None
     if not pv or not _publicly_visible(db, p):
         raise HTTPException(404)
-    return FileResponse(get_storage().open_path(pv.storage_key), media_type="application/pdf" if pv.kind == "pdf_sample" else "image/png",
-                        headers={"X-Content-Type-Options": "nosniff"})
+    return serve_file(pv.storage_key, media_type="application/pdf" if pv.kind == "pdf_sample" else "image/png", headers={"X-Content-Type-Options": "nosniff"})
 
 
 @router.get("/shops/{slug}")
@@ -100,6 +100,15 @@ def shop(slug: str, db: Session = Depends(get_db)):
     if not s or s.seller.status != "active":
         raise HTTPException(404)
     return {"slug": s.slug, "name": s.name, "description": s.description, "has_logo": bool(s.logo_key), "has_banner": bool(s.banner_key)}
+
+
+@router.get("/public-config")
+def public_config():
+    """Storefront-safe commercial settings (no secrets): refund summary, currencies, tax display, download link lifetime."""
+    from ..services.bizconfig import cfg
+    return {"refund_summary": cfg("refund.policy_summary"), "currencies": cfg("currency.supported"), "default_currency": cfg("currency.default"),
+            "tax": {"enabled": cfg("tax.enabled"), "label": cfg("tax.label"), "rate_bps": cfg("tax.rate_bps") if cfg("tax.enabled") else 0, "inclusive": False},
+            "download_link_minutes": max(1, cfg("download.link_ttl_seconds") // 60)}
 
 
 @router.get("/home-content")
@@ -112,9 +121,10 @@ def home_content(db: Session = Depends(get_db)):
 @router.get("/featured")
 def featured(db: Session = Depends(get_db)):
     """Homepage data: only real, published, admin-flagged content. Empty lists when there is none."""
-    f = db.query(m.Product).filter_by(status="published", is_featured=True).limit(12).all()
-    n = db.query(m.Product).filter_by(status="published").order_by(m.Product.published_at.desc().nullslast()).limit(12).all()
-    b = db.query(m.Product).filter_by(status="published", kind="bundle").limit(8).all()
+    base = lambda: db.query(m.Product).options(*product_loads()).filter_by(status="published")  # noqa: E731
+    f = base().filter_by(is_featured=True).limit(12).all()
+    n = base().order_by(m.Product.published_at.desc().nullslast()).limit(12).all()
+    b = base().filter_by(kind="bundle").limit(8).all()
     sh = db.query(m.Shop).filter_by(is_featured=True).limit(8).all()
     return {"featured": [product_out(db, p) for p in f], "new": [product_out(db, p) for p in n], "bundles": [product_out(db, p) for p in b],
             "creators": [{"slug": s.slug, "name": s.name} for s in sh if s.seller.status == "active"]}
@@ -147,4 +157,4 @@ def shop_asset(slug: str, asset: str, db: Session = Depends(get_db)):
     key = {"logo": s.logo_key if s else None, "banner": s.banner_key if s else None}.get(asset)
     if not s or s.seller.status != "active" or not key:
         raise HTTPException(404)
-    return FileResponse(get_storage().open_path(key), headers={"X-Content-Type-Options": "nosniff", "Cache-Control": "public, max-age=300"})
+    return serve_file(key, headers={"X-Content-Type-Options": "nosniff", "Cache-Control": "public, max-age=300"})

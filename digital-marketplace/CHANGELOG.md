@@ -16,3 +16,6 @@ Global UI languages (es, fr, de, pt, ar RTL, zh, ja), English-only dashboards, e
 
 ## 0.5.0
 Factory adapter + real ebook set drafts, publication blockers, Razorpay Checkout flow, account/order/category/shop pages, admin support/coupons/system, accessibility fixes, container CI, launch docs.
+
+## 0.6.0 (Phase 8)
+Hardening, malware-scan quarantine, email framework, S3 readiness, business configuration + tax engine, UX improvements, performance fixes (eager loading, pool config), staging package, Razorpay verification script, legal review pack, launch gates. Migration 0006.

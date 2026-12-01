@@ -9,7 +9,6 @@ import httpx
 from ..config import settings
 from .base import InvalidSignature, ProviderEvent
 
-API = "https://api.razorpay.com/v1"
 
 
 class RazorpayProvider:
@@ -24,7 +23,7 @@ class RazorpayProvider:
         self.auth = (settings.razorpay_key_id, settings.razorpay_key_secret)
 
     def create_order(self, *, order_number: str, amount_minor: int, currency: str) -> dict:
-        r = httpx.post(f"{API}/orders", auth=self.auth, timeout=20,
+        r = httpx.post(f"{settings.razorpay_api_base}/orders", auth=self.auth, timeout=20,
                        json={"amount": amount_minor, "currency": currency, "receipt": order_number})
         r.raise_for_status()
         d = r.json()
@@ -50,6 +49,6 @@ class RazorpayProvider:
                              failure_reason=ent.get("error_description"), raw=d)
 
     def refund(self, *, provider_payment_id: str, amount_minor: int) -> str:
-        r = httpx.post(f"{API}/payments/{provider_payment_id}/refund", auth=self.auth, json={"amount": amount_minor}, timeout=20)
+        r = httpx.post(f"{settings.razorpay_api_base}/payments/{provider_payment_id}/refund", auth=self.auth, json={"amount": amount_minor}, timeout=20)
         r.raise_for_status()
         return r.json()["id"]

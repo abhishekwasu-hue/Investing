@@ -8,4 +8,4 @@ COPY . .
 USER app
 EXPOSE 8000
 HEALTHCHECK CMD curl -fs http://localhost:8000/healthz || exit 1
-CMD ["sh", "-c", "alembic upgrade head && python -c 'from app.db import SessionLocal; from app.seed import *; d=SessionLocal(); seed_core(d); seed_categories(d)' && uvicorn app.main:app --host 0.0.0.0 --port 8000 --proxy-headers"]
+CMD ["sh", "-c", "alembic upgrade head && python -c \"from app.db import SessionLocal; from app.seed import *; d=SessionLocal(); seed_core(d); seed_categories(d)\" && uvicorn app.main:app --host 0.0.0.0 --port 8000 --proxy-headers --workers ${AMW_WORKERS:-2}"]

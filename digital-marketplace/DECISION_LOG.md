@@ -23,3 +23,9 @@
 | 2026-12-01 | Set (bundle) is the only sale unit; single books carry no price | Owner decision: set ₹499 (list ₹2,000), no per-book/USD price |
 | 2026-12-01 | Internal workflow attributes hidden from public API | Audit finding: blockers leaked on product page |
 | 2026-12-01 | Local/CI S3 = adobe/s3mock; boto3 `when_required` checksums | MinIO public images withdrawn; new boto3 checksum defaults break S3-compatible stores |
+
+## Phase 8
+- Unscanned files are never deliverable in hardened production (clean-scan required) unless explicitly acknowledged.
+- Features without owner approval are locked in the business-config registry and cannot be enabled from the dashboard.
+- Factory branch inspected but not merged (owner decision).
+- Guest checkout not built (owner decision, QUESTIONS 27).

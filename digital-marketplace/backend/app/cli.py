@@ -1,4 +1,4 @@
-"""python -m app.cli <command>: init-db | create-admin EMAIL ROLE | import-factory DIR | import-factory-set EBOOKS_DIR"""
+"""python -m app.cli <command>: init-db | create-admin EMAIL ROLE | scan-pending | import-factory DIR | import-factory-set EBOOKS_DIR"""
 import getpass
 import json
 import sys
@@ -29,6 +29,14 @@ def main():
             root = sys.argv[2]
             mf = json.load(open(f"{root}/manifest.json"))
             print(fs.import_package(db, mf, fs.dir_loader(root), None))
+        elif cmd == "scan-pending":  # cron/manual: rescan every non-clean, non-infected file (e.g. after the scanner was down or signatures updated)
+            from .routers.admin import _rescan
+            n = 0
+            for f in db.query(m.ProductFile).filter(m.ProductFile.scan_status.in_(["pending", "unscanned"])):
+                _rescan(db, f, None)
+                n += 1
+            db.commit()
+            print("rescanned", n, "files;", "still not clean:", db.query(m.ProductFile).filter(m.ProductFile.scan_status != "clean").count())
         elif cmd == "import-factory-set":
             from .services.factory_adapter import import_book_set
             import pprint

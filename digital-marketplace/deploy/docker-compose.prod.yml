@@ -15,6 +15,7 @@ services:
     mem_limit: 1g
     logging: *logging
   redis:
+    security_opt: ["no-new-privileges:true"]   # (no cap_drop: the official image starts as root and drops to the redis user itself)
     image: redis:7
     restart: unless-stopped
     command: ["redis-server", "--appendonly", "yes", "--maxmemory", "128mb", "--maxmemory-policy", "allkeys-lru"]
@@ -23,6 +24,8 @@ services:
     mem_limit: 192m
     logging: *logging
   api:
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
     build: ../backend
     image: amw-marketplace-api:${AMW_IMAGE_TAG:-current}
     restart: unless-stopped
@@ -37,6 +40,8 @@ services:
     mem_limit: 768m
     logging: *logging
   web:
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
     build: { context: ../frontend, args: { BACKEND_URL: "http://api:8000" } }
     image: amw-marketplace-web:${AMW_IMAGE_TAG:-current}
     restart: unless-stopped
@@ -45,6 +50,7 @@ services:
     mem_limit: 512m
     logging: *logging
   nginx:
+    security_opt: ["no-new-privileges:true"]
     image: nginx:1.27
     restart: unless-stopped
     volumes: ["./nginx.conf:/etc/nginx/conf.d/default.conf:ro"]

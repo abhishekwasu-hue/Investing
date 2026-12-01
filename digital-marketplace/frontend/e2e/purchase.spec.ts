@@ -45,7 +45,7 @@ test("admin: MFA login and control centre", async ({ page }, info) => {
   await page.goto("/admin"); await expect(page.getByRole("heading", { name: "Admin control centre" })).toBeVisible(); await expect(page.getByText("Customers")).toBeVisible();
   await noHScroll(page); await page.screenshot({ path: `${SHOTS}/${tag}-admin-overview.png`, fullPage: true });
   await page.getByRole("tab", { name: "Ledger" }).click(); await expect(page.getByText(/Ledger balanced/)).toBeVisible();
-  await page.getByRole("tab", { name: "Commission" }).click(); await expect(page.getByText(/inactive until approved/)).toBeVisible();
+  await page.getByRole("tab", { name: "Commission" }).click(); await expect(page.getByText(/inactive until approved/).first()).toBeVisible();
 });
 
 test("seller: register → KYC → shop → draft product (admin verifies via API)", async ({ page, request }, info) => {
@@ -74,7 +74,8 @@ test("admin: category management UI", async ({ page }, info) => {
   await page.goto("/admin"); await page.getByRole("tab", { name: "Categories" }).click();
   await page.getByLabel("Slug").fill(slug); await page.getByLabel("English name").fill(cname); await page.getByLabel("Formats").fill("pdf, zip"); await page.getByRole("button", { name: "Add category" }).click();
   await expect(page.locator("li", { hasText: cname })).toBeVisible(); await noHScroll(page); await page.screenshot({ path: `${SHOTS}/${tag}-admin-categories.png` });
-  await page.goto("/"); await expect(page.getByRole("link", { name: cname })).toBeVisible(); // appears in storefront with no code change
+  await page.goto("/");  // categories are cached up to 30 s on the homepage; the category page itself is live
+  await expect.poll(async () => { await page.reload(); return await page.getByRole("link", { name: cname }).count(); }, { timeout: 45000, intervals: [2000] }).toBe(1); // appears with no code change
 });
 
 test("i18n: Marathi UI switch persists, product content untouched, no overflow", async ({ page }, info) => {
@@ -96,7 +97,8 @@ test("admin: homepage CMS edits the storefront hero without code changes", async
   await page.getByRole("button", { name: "Log in" }).click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.getByRole("button", { name: "Log in" }).click(); await page.waitForURL("/");
   await page.goto("/admin"); await page.getByRole("tab", { name: "Homepage" }).click();
   await page.getByLabel("en headline").fill(headline); await page.getByRole("button", { name: "Save homepage" }).click(); await expect(page.getByText("Homepage saved")).toBeVisible();
-  await page.goto("/"); await expect(page.getByRole("heading", { level: 1 })).toHaveText(headline); await noHScroll(page);
+  await page.goto("/");  // the public homepage data is cached for up to 10 s (performance) -> poll
+  await expect.poll(async () => { await page.reload(); return (await page.getByRole("heading", { level: 1 }).innerText()); }, { timeout: 25000, intervals: [1500] }).toBe(headline); await noHScroll(page);
   await page.goto("/admin"); await page.getByRole("tab", { name: "Homepage" }).click(); await page.getByLabel("en headline").fill(""); await page.getByRole("button", { name: "Save homepage" }).click(); // restore defaults
   await expect(page.getByText("Homepage saved")).toBeVisible();
 });

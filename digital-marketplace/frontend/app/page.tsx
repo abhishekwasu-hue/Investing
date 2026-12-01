@@ -8,7 +8,7 @@ export const dynamic = "force-dynamic";
 
 async function load() {
   try {
-    const [f, c, home] = await Promise.all([api<{ featured: Product[]; new: Product[]; bundles: Product[]; creators: { slug: string; name: string }[] }>("/api/featured"), api<any[]>("/api/categories"), api<any>("/api/home-content").catch(() => ({}))]);
+    const [f, c, home] = await Promise.all([api<{ featured: Product[]; new: Product[]; bundles: Product[]; creators: { slug: string; name: string }[] }>("/api/featured", { revalidate: 10 }), api<any[]>("/api/categories", { revalidate: 30 }), api<any>("/api/home-content", { revalidate: 10 }).catch(() => ({}))]);
     return { f, c, home, down: false };
   } catch { return { f: { featured: [], new: [], bundles: [], creators: [] }, c: [], home: {}, down: true }; }
 }

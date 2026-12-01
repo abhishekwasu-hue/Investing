@@ -143,7 +143,9 @@ def test_download_limit_and_expiry(client, ah, ch, category, monkeypatch):
         assert client.get(client.post(path, headers=ch).json()["url"]).status_code == 200
     assert client.post(path, headers=ch).status_code == 403  # limit reached
     # expiry
-    monkeypatch.setattr(settings, "download_url_ttl_seconds", 0)
+    from app.services import bizconfig
+    orig = bizconfig.cfg
+    monkeypatch.setattr(bizconfig, "cfg", lambda k: 0 if k == "download.link_ttl_seconds" else orig(k))
     from app.services.downloads import make_download_token, read_download_token
     import time
     t = make_download_token(1, 1, 1)
@@ -296,3 +298,20 @@ def test_rate_limit_uses_redis_when_configured(client, monkeypatch):
     finally:
         monkeypatch.setattr(security, "_redis", None)
         proc.terminate()
+
+
+def test_missing_storage_object_returns_503_without_burning_the_download_quota(client, ah, ch, category, db):
+    from conftest import buy, create_published
+    from app import models as m
+    from app.storage import get_storage
+    pid = create_published(client, ah, category)
+    buy(client, ch, pid)
+    e = client.get("/api/library", headers=ch).json()[0]
+    f = db.query(m.ProductFile).one()
+    link = client.post(f"/api/library/{e['entitlement_id']}/files/{e['files'][0]['id']}/link", headers=ch).json()["url"]
+    get_storage().delete(f.storage_key)  # simulate lost/unreachable object
+    r = client.get(link)
+    assert r.status_code == 503 and "not counted" in r.text
+    db.expire_all()
+    assert db.query(m.Entitlement).one().downloads_used == 0
+    assert any(a["action"] == "file.storage_unavailable" for a in client.get("/api/admin/audit-logs", headers=ah).json())

@@ -10,6 +10,7 @@ from sqlalchemy.orm import Session
 from .. import models as m
 from ..audit import audit
 from ..config import settings
+from .bizconfig import cfg
 from ..money import apply_bps
 from ..payments import get_provider
 
@@ -55,15 +56,15 @@ def price_of(product: m.Product, currency: str, license_kind: str, country: str 
 def campaign_bps(db: Session, product: m.Product, at=None) -> int:
     """Highest active campaign percentage applying to this product (0 if none)."""
     at = at or utcnow()
+    # one query per request/session (memoised on the session): [(bps, product_ids|None, shop_id, starts, ends)]
+    cache = db.info.get("campaigns")
+    if cache is None:
+        cache = [(c.percent_bps, {i.product_id for i in c.items} or None, c.shop_id, c.starts_at, c.ends_at) for c in db.query(m.Campaign).filter(m.Campaign.is_active.is_(True)).all()]
+        db.info["campaigns"] = cache
     best = 0
-    q = db.query(m.Campaign).filter(m.Campaign.is_active.is_(True), m.Campaign.starts_at <= at, m.Campaign.ends_at >= at)
-    for c in q:
-        if c.items:
-            applies = any(i.product_id == product.id for i in c.items)
-        else:
-            applies = c.shop_id is not None and c.shop_id == product.shop_id
-        if applies:
-            best = max(best, c.percent_bps)
+    for bps, pids, shop_id, starts, ends in cache:
+        if starts <= at <= ends and ((pid_ok := (product.id in pids)) if pids is not None else (shop_id is not None and shop_id == product.shop_id)):
+            best = max(best, bps)
     return best
 
 
@@ -90,7 +91,7 @@ def create_order(db: Session, user: m.User, currency: str, coupon_code: str | No
         if ex:
             pay = db.query(m.Payment).filter_by(order_id=ex.id).order_by(m.Payment.id.desc()).first()
             return ex, pay, {}
-    if currency not in settings.supported_currencies.split(","):
+    if currency not in cfg("currency.supported"):
         raise HTTPException(400, "Unsupported currency")
     cart = db.query(m.CartItem).filter_by(user_id=user.id).all()
     if not cart:
@@ -128,20 +129,22 @@ def create_order(db: Session, user: m.User, currency: str, coupon_code: str | No
             left -= d
     discounts = [d + c for d, c in zip(discounts, camp)]  # item discount = campaign + coupon share
     disc_total = sum(discounts)
-    total = subtotal - disc_total  # tax: no approved tax configuration -> 0 (see PAYMENT_LEGAL_GATES)
+    taxes = [apply_bps(x[2] - d, cfg("tax.rate_bps")) if cfg("tax.enabled") else 0 for x, d in zip(lines, discounts)]  # tax-exclusive; 0 unless the owner enabled tax
+    tax_total = sum(taxes)
+    total = subtotal - disc_total + tax_total
     aff = db.query(m.Affiliate).filter_by(code=ref.upper(), is_active=True).first() if ref else None
     if aff and aff.user_id == user.id:
         aff = None  # no self-referral
     abps = affiliate_bps(db) if aff else 0
     order = m.Order(affiliate_id=aff.id if aff and abps else None, number=f"AMW-{uuid.uuid4().hex[:10].upper()}", user_id=user.id, currency=currency, subtotal_minor=subtotal,
-                    discount_minor=disc_total, tax_minor=0, total_minor=total, coupon_id=coupon.id if coupon else None,
+                    discount_minor=disc_total, tax_minor=tax_total, total_minor=total, coupon_id=coupon.id if coupon else None,
                     idempotency_key=idem)
-    for (p, lk, amt, bps), d in zip(lines, discounts):
+    for (p, lk, amt, bps), d, tx in zip(lines, discounts, taxes):
         net = amt - d
         com = apply_bps(net, bps)
         order.items.append(m.OrderItem(product_id=p.id, shop_id=p.shop_id, title_snapshot=p.title, version_snapshot=p.current_version,
                                        license_kind=lk, list_price_minor=amt, discount_minor=d, net_minor=net,
-                                       commission_bps=bps, commission_minor=com, seller_net_minor=net - com if p.shop_id else 0,
+                                       tax_minor=tx, commission_bps=bps, commission_minor=com, seller_net_minor=net - com if p.shop_id else 0,
                                        affiliate_minor=min(apply_bps(net, abps), com) if p.shop_id else apply_bps(net, abps)))
     db.add(order)
     db.flush()
@@ -174,7 +177,9 @@ def fulfil_paid(db: Session, order: m.Order, pay: m.Payment) -> None:
     order.status, order.paid_at = "paid", utcnow()
     for it in order.items:
         txn = f"sale:{it.id}"
-        _ledger(db, txn, "sale", "gateway_clearing", it.net_minor, order, it, it.shop_id)
+        _ledger(db, txn, "sale", "gateway_clearing", it.net_minor + it.tax_minor, order, it, it.shop_id)
+        if it.tax_minor:
+            _ledger(db, txn, "sale", "tax_payable", -it.tax_minor, order, it, None)
         if it.shop_id is None:
             _ledger(db, txn, "sale", "direct_revenue", -it.net_minor, order, it)
         else:
@@ -190,7 +195,7 @@ def fulfil_paid(db: Session, order: m.Order, pay: m.Payment) -> None:
         for t in targets:
             if not db.query(m.Entitlement).filter_by(order_item_id=it.id, product_id=t.id).first():
                 db.add(m.Entitlement(user_id=order.user_id, product_id=t.id, order_item_id=it.id, license_kind=it.license_kind,
-                                     max_downloads=settings.default_max_downloads,
+                                     max_downloads=cfg("download.max_per_file"),
                                      license_key=("AMW-" + secrets.token_hex(8).upper()) if (t.attributes or {}).get("license_key") else None))
         if it.shop_id:
             shop = db.get(m.Shop, it.shop_id)
@@ -205,6 +210,8 @@ def fulfil_paid(db: Session, order: m.Order, pay: m.Payment) -> None:
                                "lines": [{"title": i.title_snapshot, "net_minor": i.net_minor} for i in order.items]},
                          legal_review_status="not_reviewed"))
     audit(db, order.user_id, "order.paid", "order", order.id, payment_id=pay.id)
+    from .. import emails
+    emails.order_paid(db, order)
 
 
 def process_event(db: Session, provider, raw: bytes, headers: dict) -> str:
@@ -221,6 +228,8 @@ def process_event(db: Session, provider, raw: bytes, headers: dict) -> str:
         return "unknown_order"
     if ev.amount_minor != pay.amount_minor or ev.currency != pay.currency:
         audit(db, None, "payment.amount_mismatch", "payment", pay.id, got=ev.amount_minor)
+        from .. import emails
+        emails.admin_alert("Payment amount mismatch", f"Webhook amount {ev.amount_minor} {ev.currency} did not match payment {pay.id}. The order was NOT marked paid.")
         return "amount_mismatch"
     order = db.get(m.Order, pay.order_id)
     if ev.type == "payment.captured":
@@ -233,6 +242,8 @@ def process_event(db: Session, provider, raw: bytes, headers: dict) -> str:
             pay.status, pay.failure_reason = "failed", (ev.failure_reason or "")[:255]
             if order.status == "pending":
                 order.status = "failed"
+                from .. import emails
+                emails.payment_failed(db, order)
         return "failed"
     return "ignored"
 
@@ -268,26 +279,32 @@ def refund_order(db: Session, order: m.Order, amount_minor: int | None, reason: 
     pid = f"refund:{uuid.uuid4().hex[:12]}"
     left = amount
     for it in order.items:
-        cap = it.net_minor - it.refunded_minor
+        gross = it.net_minor + it.tax_minor
+        cap = gross - it.refunded_minor
         r = min(cap, left)
         if r <= 0:
             continue
         left -= r
-        com = apply_bps(r, it.commission_bps) if it.shop_id else 0
-        seller = r - com
         prior = it.refunded_minor
         it.refunded_minor += r
-        aff_rev = (it.affiliate_minor * it.refunded_minor // it.net_minor) - (it.affiliate_minor * prior // it.net_minor) if it.affiliate_minor else 0
+        tax_rev = (it.tax_minor * it.refunded_minor // gross) - (it.tax_minor * prior // gross) if it.tax_minor else 0  # tax share of this refund
+        net_part = r - tax_rev
+        com = apply_bps(net_part, it.commission_bps) if it.shop_id else 0
+        seller = net_part - com
+        net_prior, net_after = prior - (it.tax_minor * prior // gross if it.tax_minor else 0), it.refunded_minor - (it.tax_minor * it.refunded_minor // gross if it.tax_minor else 0)
+        aff_rev = (it.affiliate_minor * net_after // it.net_minor) - (it.affiliate_minor * net_prior // it.net_minor) if it.affiliate_minor and it.net_minor else 0
         _ledger(db, pid, "refund", "gateway_clearing", -r, order, it, it.shop_id)
+        if tax_rev:
+            _ledger(db, pid, "refund", "tax_payable", tax_rev, order, it, None)
         if it.shop_id is None:
-            _ledger(db, pid, "refund", "direct_revenue", r, order, it)
+            _ledger(db, pid, "refund", "direct_revenue", net_part, order, it)
         else:
             _ledger(db, pid, "refund", "platform_commission", com, order, it, it.shop_id)
             _ledger(db, pid, "refund", "seller_payable", seller, order, it, it.shop_id)
         if aff_rev:
             _ledger(db, pid, "refund", "platform_commission" if it.shop_id else "direct_revenue", -aff_rev, order, it, None)
             _ledger(db, pid, "refund", "affiliate_payable", aff_rev, order, it, None)
-        if it.refunded_minor == it.net_minor:
+        if it.refunded_minor == gross:
             for e in db.query(m.Entitlement).filter_by(order_item_id=it.id):
                 e.revoked_at = utcnow()
     prov_id = None
@@ -298,13 +315,17 @@ def refund_order(db: Session, order: m.Order, amount_minor: int | None, reason: 
     order.status = "refunded" if amount == remaining else "partially_refunded"
     audit(db, actor.id, "order.refund", "order", order.id, amount=amount)
     db.flush()
+    from .. import emails
+    emails.refund(db, order, amount, order.status == "refunded")
     return rf
 
 
-def seller_balance(db: Session, shop_id: int, currency: str) -> int:
+def seller_balance(db: Session, shop_id: int, currency: str, before=None) -> int:
     """Unsettled amount owed to the shop = -(sum of seller_payable entries not yet settled)."""
-    s = db.query(func.coalesce(func.sum(m.LedgerEntry.amount_minor), 0)).filter_by(
-        shop_id=shop_id, account="seller_payable", currency=currency).scalar()
+    q = db.query(func.coalesce(func.sum(m.LedgerEntry.amount_minor), 0)).filter_by(shop_id=shop_id, account="seller_payable", currency=currency)
+    if before is not None:  # hold period: settlement entries are always counted, earnings only when old enough
+        q = q.filter((m.LedgerEntry.entry_type == "settlement") | (m.LedgerEntry.created_at <= before))
+    s = q.scalar()
     return -int(s)
 
 
@@ -313,8 +334,10 @@ def settle_shop(db: Session, shop_id: int, currency: str, actor: m.User) -> m.Se
         sandbox = True
     else:
         raise HTTPException(409, "Live settlements are not implemented/approved")
-    bal = seller_balance(db, shop_id, currency)
-    if bal <= 0:
+    from datetime import timedelta
+    hold = cfg("payout.hold_days")
+    bal = seller_balance(db, shop_id, currency, before=utcnow() - timedelta(days=hold) if hold else None)
+    if bal <= 0 or bal < cfg("payout.min_minor"):
         return None
     st = m.Settlement(shop_id=shop_id, currency=currency, amount_minor=bal, status="sandbox_paid", is_sandbox=sandbox)
     db.add(st)

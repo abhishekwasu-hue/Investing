@@ -21,7 +21,8 @@ function Inner() {
     setData(null);
     api(`/api/products?${sp.toString()}${country ? `&country=${country}` : ""}`).then(setData).catch((e) => setErr(e.message));
   }, [sp, country]);
-  const set = (k: string, v: string) => { const n = new URLSearchParams(sp.toString()); v ? n.set(k, v) : n.delete(k); router.push(`/search?${n}`); };
+  const set = (k: string, v: string) => { const n = new URLSearchParams(window.location.search);  // read the live URL: two filters changed in quick succession must not overwrite each other
+    v ? n.set(k, v) : n.delete(k); router.push(`/search?${n}`); };
   return (
     <div className="grid md:grid-cols-[240px_1fr] gap-6">
       <aside className="card p-4 h-fit flex flex-col gap-3" aria-label="Filters">
@@ -31,7 +32,13 @@ function Inner() {
         <label className="text-sm font-semibold">{t("sort")}
           <select className="input mt-1" value={sp.get("sort") || "new"} onChange={(e) => set("sort", e.target.value)}>
             <option value="new">{t("newest")}</option><option value="price_asc">{t("price_asc")}</option><option value="price_desc">{t("price_desc")}</option>
-            <option value="bestsellers">{t("bestsellers")}</option><option value="trending">{t("trending")}</option></select></label>
+            <option value="rating">{t("top_rated")}</option><option value="bestsellers">{t("bestsellers")}</option><option value="trending">{t("trending")}</option></select></label>
+        <form className="grid grid-cols-2 gap-2" onSubmit={(e) => { e.preventDefault(); const f = new FormData(e.currentTarget); const n = new URLSearchParams(window.location.search);
+          for (const [k, name] of [["min_price", "min"], ["max_price", "max"]] as const) { const v = String(f.get(name) || "").trim(); if (v && !isNaN(parseFloat(v))) n.set(k, String(Math.round(parseFloat(v) * 100))); else n.delete(k); }
+          router.push(`/search?${n}`); }}>
+          <label className="text-sm font-semibold">{t("min_price")}<input name="min" className="input mt-1" inputMode="decimal" defaultValue={sp.get("min_price") ? String(Number(sp.get("min_price")) / 100) : ""} /></label>
+          <label className="text-sm font-semibold">{t("max_price")}<input name="max" className="input mt-1" inputMode="decimal" defaultValue={sp.get("max_price") ? String(Number(sp.get("max_price")) / 100) : ""} /></label>
+          <button className="btn btn-ghost col-span-2">{t("apply")}</button></form>
         <label className="text-sm font-semibold">{t("currency")}
           <select className="input mt-1" value={currency} onChange={(e) => set("currency", e.target.value)}><option>INR</option><option>USD</option></select></label>
         <label className="text-sm font-semibold">{t("language")}

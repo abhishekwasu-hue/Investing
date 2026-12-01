@@ -24,3 +24,6 @@ Failed payment; duplicate/replayed/tampered webhook (amount mismatch); unauthori
 Live or test-mode calls to Razorpay (no keys); India test card/UPI numbers; ClamAV antivirus; HTTPS/certbot; deployment on the VPS (not touched); load/penetration testing; the real factory files in CI (they are not on main); human editorial quality of the books; legal/tax correctness of invoices and pages; native-speaker correctness of non-English UI text.
 ## Earlier failures that were found and fixed (kept for honesty)
 pg_dump major mismatch; unpinned pypdf 7; E2E rate-limit throttling (now configurable); alembic check vs FTS index; MinIO image withdrawal; s3mock 500; env-dependent rate-limit test; a11y contrast; leaked internal attribute on public page.
+
+## Phase 8 local results (2026-12-01)
+Backend `pytest`: 116 passed, 11 skipped (need real clamd / S3 / SMTP / factory folder). Frontend vitest: 8 passed. Playwright (desktop, tablet, mobile): 48 passed. Alembic upgrade/downgrade/upgrade and `alembic check` clean through 0006. Load-test numbers: docs/PERFORMANCE_REPORT.md. CI results are added below after the PR run.

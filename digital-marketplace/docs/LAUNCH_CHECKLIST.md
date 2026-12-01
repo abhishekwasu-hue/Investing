@@ -9,7 +9,7 @@ Status key: ✅ done & verified · 🟡 done, awaiting external verification · 
 - ✅ Container images build and the full stack smoke test passes in GitHub Actions (`marketplace-containers`); 🟡 not yet run on the VPS.
 ## Owner actions (⛔)
 1. Razorpay test keys + webhook secret; later KYC/activation and live keys.
-2. Decide publication of the set; give USD price (if any) and imprint; approve each book (copyright/licence declaration) — then clear blockers in Admin (owner role) and publish.
+2. Decide publication of the set; give USD price (if any) and imprint; approve each book (copyright declaration and licence-terms declaration) — then clear blockers in Admin (owner role) and publish.
 3. EB006 finance review and EB010 legal/tax review (or remove those titles from the set).
 4. Legal: terms, privacy, refund policy, licence text, GST/invoice format (all pages currently marked draft).
 5. Hosting decision; antivirus (ClamAV) and `AMW_REQUIRE_CLEAN_SCAN=true`; SMTP for password-reset emails; managed S3-compatible storage (MinIO images are no longer published).

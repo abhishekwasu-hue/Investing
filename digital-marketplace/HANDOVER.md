@@ -9,3 +9,6 @@ Open PR #5 on branch ccr-01cd93fc-zwura6 (merge when `marketplace-ci` AND `marke
 
 ## Phase 7 resume point
 PR #6 (branch ccr-01cd93fc-zwura6): merge when `marketplace-ci` and `marketplace-containers` (both jobs) are green. Real-book tests: `FACTORY_EBOOKS_DIR=<scratch>/digital-product-factory/ebooks python -m pytest tests/test_real_books.py`. Audit screenshots (desktop/tablet/mobile) regenerate with `e2e/launch_audit.spec.ts`. Production runbook: docs/PRODUCTION_DEPLOYMENT.md.
+
+## Phase 8 handover
+Start with docs/FINAL_LAUNCH_GATES.md, then STAGING_DEPLOYMENT.md, FINAL_SECURITY_AUDIT.md, BUSINESS_CONFIGURATION.md. Open owner decisions: QUESTIONS.md 14-27. Migrations: 0006 adds email verification, email_logs and scan columns (43 tables).

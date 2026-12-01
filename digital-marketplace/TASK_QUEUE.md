@@ -23,3 +23,6 @@ Next exact action: owner decisions QUESTIONS 14–20 and Razorpay test keys.
 9. [x] Shop logo/banner, review reply UI, bulk-upload UI, per-product download analytics
 10. [~] Security: pip-audit + npm audit clean, CSP, abuse-case tests done; in-process perf smoke done (search 290→68 ms via GIN, migration 0003); real load test pending
 11. [B] Razorpay test-mode verification (needs test keys) · [B] ClamAV/S3 (paid/infra) · [B] legal/tax gates · [B] real factory ebooks · [B] password reset/email (needs email service)
+12. [x] Phase 8 items 1-9, 11, 13 implemented and tested locally (see STATUS.md)
+13. [~] Phase 8 CI: jobs clamav / staging-package / Trivy first run pending; fill placeholders in FINAL_SECURITY_AUDIT.md
+14. [B] Owner items 21-27 in QUESTIONS.md; Razorpay test keys; staging deployment approval

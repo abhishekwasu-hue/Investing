@@ -356,6 +356,33 @@ class CouponIn(BaseModel):
     max_uses: int | None = None
 
 
+@router.get("/coupons")
+def coupon_list(user: m.User = Depends(require_perm("coupon.manage")), db: Session = Depends(get_db)):
+    return [{"id": c.id, "code": c.code, "kind": c.kind, "value": c.value, "currency": c.currency, "used": c.used_count, "max_uses": c.max_uses,
+             "active": c.is_active, "shop_id": c.shop_id} for c in db.query(m.Coupon).order_by(m.Coupon.id.desc()).limit(200)]
+
+
+@router.post("/coupons/{cid}/toggle")
+def coupon_toggle(cid: int, user: m.User = Depends(require_perm("coupon.manage")), db: Session = Depends(get_db)):
+    c = db.get(m.Coupon, cid)
+    if not c:
+        raise HTTPException(404)
+    c.is_active = not c.is_active
+    audit(db, user.id, "coupon.toggle", "coupon", cid, active=c.is_active)
+    db.commit()
+    return {"active": c.is_active}
+
+
+@router.post("/tickets/{tid}/status")
+def ticket_status(tid: int, body: dict, user: m.User = Depends(require_perm("support.manage")), db: Session = Depends(get_db)):
+    t = db.get(m.SupportTicket, tid)
+    if not t or body.get("status") not in ("open", "in_progress", "resolved"):
+        raise HTTPException(400)
+    t.status = body["status"]
+    db.commit()
+    return {"status": t.status}
+
+
 @router.post("/coupons", status_code=201)
 def coupon(body: CouponIn, user: m.User = Depends(require_perm("coupon.manage")), db: Session = Depends(get_db)):
     if body.kind not in ("percent", "fixed") or (body.kind == "percent" and body.value > 10000) or (body.kind == "fixed" and not body.currency):
@@ -404,7 +431,7 @@ def resolve(cid: int, body: dict, user: m.User = Depends(require_perm("copyright
 
 @router.get("/tickets")
 def tickets(user: m.User = Depends(require_perm("support.manage")), db: Session = Depends(get_db)):
-    return [{"id": t.id, "subject": t.subject, "kind": t.kind, "status": t.status, "email": t.email} for t in db.query(m.SupportTicket).order_by(m.SupportTicket.id.desc()).limit(200)]
+    return [{"id": t.id, "subject": t.subject, "body": t.body, "kind": t.kind, "status": t.status, "email": t.email, "order_id": t.order_id, "created_at": t.created_at} for t in db.query(m.SupportTicket).order_by(m.SupportTicket.id.desc()).limit(200)]
 
 
 @router.get("/audit-logs")

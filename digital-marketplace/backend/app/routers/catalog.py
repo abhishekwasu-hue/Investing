@@ -99,7 +99,7 @@ def shop(slug: str, db: Session = Depends(get_db)):
     s = db.query(m.Shop).filter_by(slug=slug).first()
     if not s or s.seller.status != "active":
         raise HTTPException(404)
-    return {"slug": s.slug, "name": s.name, "description": s.description}
+    return {"slug": s.slug, "name": s.name, "description": s.description, "has_logo": bool(s.logo_key), "has_banner": bool(s.banner_key)}
 
 
 @router.get("/home-content")

@@ -1,5 +1,5 @@
 name: marketplace-containers
-# Builds the real backend + frontend images and runs the full stack (nginx -> web/api -> PostgreSQL, Redis, MinIO) with smoke tests,
+# Builds the real backend + frontend images and runs the full stack (nginx -> web/api -> PostgreSQL, Redis, S3 mock) with smoke tests,
 # including migrations, health checks, a purchase flow through nginx, S3 storage, backup and restore. Nothing is deployed anywhere.
 on:
   push: { paths: ["digital-marketplace/**", ".github/workflows/marketplace-containers.yml"] }
@@ -22,14 +22,12 @@ jobs:
           AMW_REDIS_URL=redis://redis:6379/0
           AMW_STORAGE_BACKEND=s3
           AMW_S3_BUCKET=amw-files
-          AMW_S3_ENDPOINT_URL=http://minio:9000
-          AWS_ACCESS_KEY_ID=minio
-          AWS_SECRET_ACCESS_KEY=minio-change-me
+          AMW_S3_ENDPOINT_URL=http://s3:9090
+          AWS_ACCESS_KEY_ID=ci-access-key
+          AWS_SECRET_ACCESS_KEY=ci-secret-key
           AWS_DEFAULT_REGION=us-east-1
           AMW_LOGIN_RATE_LIMIT_PER_MINUTE=100
           AMW_REGISTER_RATE_LIMIT_PER_MINUTE=100
-          MINIO_USER=minio
-          MINIO_PASSWORD=minio-change-me
           EOF2
       - name: Validate compose file
         run: docker compose --profile s3 config -q
@@ -37,7 +35,7 @@ jobs:
         run: docker compose --profile s3 build
       - name: Start stack
         run: |
-          docker compose --profile s3 up -d db redis minio
+          docker compose --profile s3 up -d db redis s3
           docker compose --profile s3 up -d api web nginx
       - name: Wait for health
         run: |
@@ -47,9 +45,6 @@ jobs:
           curl -fs http://localhost:8080/healthz
           curl -fsI http://localhost:8080/ | head -1
           docker compose ps
-      - name: Create bucket (MinIO)
-        run: |
-          docker run --rm --network deploy_default --entrypoint /bin/sh quay.io/minio/mc -c "mc alias set m http://minio:9000 minio minio-change-me && mc mb --ignore-existing m/amw-files"
       - name: Migrations applied and taxonomy seeded
         run: |
           docker compose exec -T db psql -U amw -d amw -tc "select version_num from alembic_version" | grep -q 0005
@@ -60,10 +55,10 @@ jobs:
           curl -fs -X POST localhost:8080/api/auth/login -H 'content-type: application/json' -d '{"email":"ci@example.com","password":"ci-password-12345"}' | grep -q access_token
           curl -sI localhost:8080/ | grep -i "content-security-policy"
           curl -sI localhost:8080/api/categories | grep -i "x-content-type-options"
-      - name: Backend test suite inside the api container (real PostgreSQL + MinIO + Redis)
+      - name: Backend test suite inside the api container (real PostgreSQL + S3-compatible store + Redis)
         run: |
           docker compose exec -T db psql -U amw -d postgres -c "create database amw_test owner amw" || true
-          docker compose exec -T -e AMW_DATABASE_URL=postgresql+psycopg://amw:ci-postgres-password@db:5432/amw_test -e AMW_TEST_S3_ENDPOINT=http://minio:9000 -e AMW_STORAGE_BACKEND=local api sh -c "pip install -q pytest && python -m pytest -q tests/test_s3_storage.py tests/test_core.py -x"
+          docker compose exec -T -e AMW_DATABASE_URL=postgresql+psycopg://amw:ci-postgres-password@db:5432/amw_test -e AMW_TEST_S3_ENDPOINT=http://s3:9090 -e AMW_STORAGE_BACKEND=local api sh -c "pip install -q pytest && python -m pytest -q tests/test_s3_storage.py tests/test_core.py -x"
       - name: Backup and restore through the compose database
         run: |
           docker compose exec -T db pg_dump -U amw --format=custom amw > /tmp/amw.dump

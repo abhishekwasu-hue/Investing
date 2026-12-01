@@ -62,3 +62,17 @@ test("staff dashboards: seller and admin with the real set (drafts visible, publ
   await page.getByRole("tab", { name: "Ledger" }).click(); await expect(page.getByText(/Ledger balanced/)).toBeVisible(); await shot(page, tag, "13-admin-ledger");
   await page.goto("/seller"); await expect(page.getByRole("heading", { name: /Sell on AMW|Seller dashboard/ })).toBeVisible(); await a11y(page, "seller"); await shot(page, tag, "14-seller");
 });
+
+test("admin support, coupons, system; customer help ticket reaches the admin queue", async ({ page, browser }, info) => {
+  const tag = info.project.name, subject = `Audit ticket ${tag} ${Date.now()}`;
+  const guestCtx = await browser.newContext(info.project.use as any); const guest = await guestCtx.newPage(); await guest.goto("/help");
+  await guest.getByLabel("Email", { exact: true }).fill("customer@example.com"); await guest.getByLabel("Subject").fill(subject); await guest.getByLabel("Message").fill("I cannot find my download."); await guest.getByRole("button", { name: "Send" }).click();
+  await expect(guest.getByText(/we received your message/)).toBeVisible(); await a11y(guest, "help"); await shot(guest, tag, "15-help"); await guestCtx.close();
+  await page.goto("/login"); await page.getByLabel("Email").fill("admin@example.com"); await page.getByLabel("Password").fill("e2e-admin-password");
+  await page.getByRole("button", { name: "Log in" }).click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.getByRole("button", { name: "Log in" }).click(); await page.waitForURL("/");
+  await page.goto("/admin"); await page.getByRole("tab", { name: "Support" }).click(); await expect(page.getByText(subject)).toBeVisible(); await a11y(page, "admin-support"); await shot(page, tag, "16-admin-support");
+  const li = page.locator("li", { hasText: subject }); await li.getByRole("button", { name: "Mark resolved" }).click(); await expect(page.locator("li", { hasText: subject }).getByText(/resolved/)).toBeVisible();
+  await page.getByRole("tab", { name: "Coupons" }).click(); const code = `LAUNCH${Date.now() % 100000}`;
+  await page.getByLabel("Coupon code").fill(code); await page.getByLabel("Coupon value").fill("10"); await page.getByRole("button", { name: "Create coupon" }).click(); await expect(page.getByText(code)).toBeVisible(); await a11y(page, "admin-coupons"); await shot(page, tag, "17-admin-coupons");
+  await page.getByRole("tab", { name: "System" }).click(); await expect(page.getByText("Stored files")).toBeVisible(); await expect(page.getByText(/unscanned/i).first()).toBeVisible(); await a11y(page, "admin-system"); await shot(page, tag, "18-admin-system");
+});

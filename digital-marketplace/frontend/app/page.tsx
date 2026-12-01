@@ -39,7 +39,7 @@ export default async function Home() {
     <Row title={t("featured")} items={f.featured} more="→" />
     <Row title={t("new_releases")} items={f.new} href="/search?sort=new" more="→" />
     <Row title={t("bundles")} items={f.bundles} href="/search?kind=bundle" more="→" />
-    {f.creators.length > 0 && <section className="mt-10"><h2 className="text-xl font-bold mb-3">Featured creators</h2><div className="flex gap-2 flex-wrap">{f.creators.map((s) => <Link key={s.slug} href={`/search?shop=${s.slug}`} className="btn btn-ghost">{s.name}</Link>)}</div></section>}
+    {f.creators.length > 0 && <section className="mt-10"><h2 className="text-xl font-bold mb-3">Featured creators</h2><div className="flex gap-2 flex-wrap">{f.creators.map((s) => <Link key={s.slug} href={`/shop/${s.slug}`} className="btn btn-ghost">{s.name}</Link>)}</div></section>}
     {empty && !down && <p className="mt-10 card p-6 text-ink/85">No products have been published yet. Published products appear here automatically once approved.</p>}
   </>);
 }

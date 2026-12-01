@@ -29,14 +29,14 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
     <div className="grid md:grid-cols-[1.1fr_1fr] gap-8">
       <div><div className="card overflow-hidden">{p.kind === "bundle" && p.bundle_items?.some((b) => b.has_cover)
-        ? <div className="grid grid-cols-5 gap-1 p-2 bg-[#ece7dc]" aria-label="Covers of the titles in this set">{p.bundle_items.map((b) => b.has_cover && <img key={b.id} src={`/api/products/${b.slug}/cover`} alt="" className="aspect-[3/4] w-full object-cover rounded-sm" loading="lazy" />)}</div>
+        ? <div className="grid grid-cols-5 gap-1 p-2 bg-[#ece7dc]" role="group" aria-label="Covers of the titles in this set">{p.bundle_items.map((b) => b.has_cover && <img key={b.id} src={`/api/products/${b.slug}/cover`} alt="" className="aspect-[3/4] w-full object-cover rounded-sm" loading="lazy" />)}</div>
         : <Cover p={p} className="aspect-[4/3]" />}</div>
         {p.previews && p.previews.filter((x) => x.kind === "image").length > 0 && <div className="flex gap-2 mt-2 overflow-x-auto">{p.previews.filter((x) => x.kind === "image").map((x) => <img key={x.id} src={`/api/previews/${x.id}`} alt="Preview" className="h-20 rounded-lg border" />)}</div>}
         {sample && <a className="btn btn-ghost mt-3" href={`/api/previews/${sample.id}`} target="_blank" rel="noopener">View PDF sample</a>}</div>
       <div className="flex flex-col gap-3">
         <p className="text-xs uppercase tracking-wide text-ink/80">{p.category?.names.en}</p>
         <h1 className="text-3xl font-extrabold leading-tight">{p.title}</h1>
-        <p className="text-ink/85">by {p.shop ? <a className="underline" href={`/search?shop=${p.shop.slug}`}>{p.shop.name}</a> : p.author}</p>
+        <p className="text-ink/85">by {p.shop ? <a className="underline" href={`/shop/${p.shop.slug}`}>{p.shop.name}</a> : p.author}</p>
         {p.review_count ? <p aria-label={`Rated ${p.avg_rating} out of 5`}>★ {p.avg_rating} <span className="text-ink/80">({p.review_count} verified review{p.review_count > 1 ? "s" : ""})</span></p> : <p className="text-sm text-ink/80">No reviews yet</p>}
         <BuyBox product={p} />
         <dl className="card p-4 grid grid-cols-2 gap-y-2 text-sm">

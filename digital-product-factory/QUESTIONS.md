@@ -53,3 +53,8 @@ Evidence and implementation instructions: reviews/2026-11-29_CHECKPOINT4_EVIDENC
 | Q30 | All | Opus model for deep review and corrections (OWNER_100_PAGE_OPUS_REVIEW.md). | A subagent launched with the opus option reported its identifier as claude-opus-5-5 on 1 Dec 2026. This is self-reported model output, not a verified system value; no paid upgrade used. | OPEN (verify model identifier before claiming Opus review) | Review evidence | ebooks/PAGE_AUDIT_2026-12-01.md |
 | Q31 | All | 100 substantive rendered A5 pages per book. Audit: EB001 90; EB002 47; EB003 92; EB004 41; EB005 37; EB006 40; EB007 38; EB008 32; EB009 36; EB010 40 (approximate method). | Expand only with researched, useful content; no padding or duplication. Work not started at scale. | OPEN (producer plan; reviewer to decide scope order) | Manufacturing gate | ebooks/PAGE_AUDIT_2026-12-01.md |
 | Q32 | All | Titles and subtitles (research requested). | Not yet researched; current titles kept. | OPEN | Publication metadata | — |
+
+## Reviewer decision — 1 Dec 2026 (069bce5)
+| Q31 | EB001 first, EB003 second, then EB002 and EB004–EB010; use readable-page ledger, not word threshold alone. | REVIEWER_DECIDED | reviews/2026-12-01_PAGE_AUDIT_REVIEW_069bce5.md |
+| Q30 | Exact model remains unverified; trusted runtime evidence required, no silent substitution. | OPEN | same review |
+| Q32 | Dated India/global competitor-title evidence and differentiated proposals required. | REVIEWER_DECIDED | same review |

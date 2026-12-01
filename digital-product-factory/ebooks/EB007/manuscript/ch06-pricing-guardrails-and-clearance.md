@@ -44,6 +44,36 @@ For SKU [code], unit cost [amount], proposed clearance prices [list]. For each p
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
+
+## A margin floor, calculated
+
+A pricing guardrail is easiest to apply as a minimum price per item. If the owner sets a minimum gross margin of 35% on an item that costs 12.50:
+
+**Minimum price = cost ÷ (1 − minimum margin) = 12.50 ÷ 0.65 = 19.23.**
+
+Any proposed price below 19.23 breaks the guardrail and needs the owner's written approval with a reason. The margin floor is the owner's decision; 35% here is only an example.
+
+## Clearance, worked
+
+A clearance markdown should still be checked against cost. For the same item at a normal price of 30.00:
+
+| Price point | Price | Margin on cost of 12.50 |
+|---|---|---|
+| Normal | 30.00 | 58.3% |
+| 20% markdown | 24.00 | 47.9% |
+
+*Hypothetical figures.* Margin = (price − cost) ÷ price. The 20% markdown still clears the 35% floor. Record every clearance price with its start and end date in the price change record, and check that the end date is applied on both channels.
+
+
+## A price change record, filled in
+
+| Item | Old price | New price | Reason | Effective date | End date (if temporary) | Approved by | Channels updated |
+|---|---|---|---|---|---|---|---|
+| HM-101 | 29.00 | 30.00 | Supplier cost increase | (date) | — | Owner | Shop, website, marketplace |
+| HM-205 | 9.00 | 7.20 | Clearance, 20% | (date) | (date) | Owner | Shop, website |
+
+*Hypothetical rows.* Every change has a reason, an approver and the channels updated. Temporary prices carry an end date, and someone is named to restore the price on that date.
+
 ## Hypothetical example
 
 *A hypothetical kitchen-goods shop ("Pan & Pantry", a fictional name) found that three online listings showed prices different from the shelf labels for two weeks. The price-consistency check caught them. The owner corrected the listings through the change record and added the consistency check to the weekly routine.*

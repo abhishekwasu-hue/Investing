@@ -41,6 +41,34 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Make changes in a copy of the product list. Record each change with the old value, the new value, the date, the person who approved it, and the reason. Import the changed file only after a sample of ten records has been checked against the source documents (supplier invoice, price list).
 
+
+## A product data standard, filled in
+
+Every item record should have the same fields, filled the same way. A hypothetical standard for a small shop:
+
+| Field | Rule | Example |
+|---|---|---|
+| Item code | Unique; letters and numbers only; never reused | HM-101 |
+| Name | Brand, product, key attribute; no abbreviations | Linen cushion cover, 45 cm, sage |
+| Unit | The unit you sell and count in | Each |
+| Supplier and supplier code | As on the supplier's invoice | Supplier code LC45-SG |
+| Cost | Latest invoice cost per unit, with date | 12.50 (date) |
+| Price | Current price, from the price change record (Chapter 6) | 29.00 |
+| Category | From the fixed category list | Soft furnishings |
+| Barcode | As printed on the item, if any | — |
+| Status | Active, discontinued or seasonal | Active |
+
+*Hypothetical standard.* Write the rule for each field, not just its name. The rule is what lets a person or a tool find inconsistencies.
+
+## A data clean-up, worked
+
+Take an export of all items and check each field against its rule. Typical findings: the same item entered twice with different names ("Cushion 45 sage" and "Linen cushion cover, 45 cm, sage"); costs not updated after a supplier price rise; discontinued items still marked active. An AI tool can list possible duplicates and fields that break a rule; a person confirms each change. Fix the data in small batches, and keep the export from before the clean-up so that any mistake can be reversed.
+
+
+## Drafting descriptions from the record
+
+AI tools can draft product descriptions quickly, but a description is a set of claims about the product. Draft only from the product record and the supplier's documents, and check the draft line by line. A simple rule: every fact in the description (material, size, care, origin, safety) must match a field in the record or a line in the supplier's specification. Anything else is removed or marked for the owner to confirm. Keep the approved description in the product record, so that every channel uses the same text.
+
 ## Hypothetical example
 
 *A hypothetical stationery shop ("Paper Lantern", a fictional name) found 41 products with prices that differed between the till and the price list. The owner checked the price list against the most recent supplier invoices, corrected 36 entries, and recorded the four others as queries for the supplier. After the import, a sample of ten products matched the invoices.*

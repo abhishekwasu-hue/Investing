@@ -162,3 +162,7 @@ Older entries in this file are a dated history. Where they conflict with this se
 - The finance specialist package now lists the new passages and calculations for qualified review. The external gate remains open.
 - Gate status: EB001–EB006 PASS; EB007–EB010 FAIL.
 
+## 1 Dec 2026 milestone: EB007 passes the 100-page gate
+- EB007: chapter 3 corrected to match the order-up-to policy used by the workbook and tutorial (a real inconsistency found during expansion). Chapters 1–10 deepened; ten chapters added; Appendix B rewritten. 106 rendered pages; 101 substantive (strict 91). Arithmetic 31/31; fixtures 113/113. EPUBCheck 0/0; ZIP clean.
+- Gate status: EB001–EB007 PASS; EB008–EB010 FAIL.
+

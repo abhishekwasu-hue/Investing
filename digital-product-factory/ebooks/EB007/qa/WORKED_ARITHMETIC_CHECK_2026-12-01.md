@@ -1,0 +1,39 @@
+# EB007 worked-arithmetic check (1 Dec 2026)
+
+Each figure in the EB007 worked examples was recomputed in Python. Ch 3 now uses the order-up-to policy, matching the workbook and Appendix A (worksheet fixture tests also pass). Shares in Ch 14 are stated to one decimal.
+
+| Location | Calculation | Recomputed | Stated | Result |
+|---|---|---|---|---|
+| Ch 3 example | (12+15+9+14)/4 | 12.5000 | 12.5 | PASS |
+| Ch 3 example | 12.5×2+6 | 31.0000 | 31 | PASS |
+| Ch 3 example | 31+12.5×1 | 43.5000 | 43.5 | PASS |
+| Ch 3 example | ROUNDUP(43.5−28) | 16.0000 | 16 | PASS |
+| Ch 3 check | mean(13,11,14,12) | 12.5000 | 12.5 | PASS |
+| Ch 3 check | mean abs miss | 1.0000 | 1.0 | PASS |
+| Ch 4 draft | 24×12.50 | 300.0000 | 300 | PASS |
+| Ch 4 draft | 14×4.00 | 56.0000 | 56 | PASS |
+| Ch 4 draft | 300+56 | 356.0000 | 356 | PASS |
+| Ch 5 variance | −1×12.50 + 0 + −4×6 | -36.5000 | -36.5 | PASS |
+| Ch 6 floor | 12.50/0.65 | 19.2308 | 19.23 | PASS |
+| Ch 6 markdown | 30×0.8 | 24.0000 | 24 | PASS |
+| Ch 6 margin | (24−12.5)/24×100 | 47.9167 | 47.92 | PASS |
+| Ch 6 margin | (30−12.5)/30×100 | 58.3333 | 58.33 | PASS |
+| Ch 6 record | 9.00×0.8 | 7.2000 | 7.2 | PASS |
+| Ch 11 lead time | 16/7 | 2.2857 | 2.29 | PASS |
+| Ch 12 seasonal | 12.5×1.4 | 17.5000 | 17.5 | PASS |
+| Ch 12 promotion | 25×2+6 | 56.0000 | 56 | PASS |
+| Ch 14 ABC A1 | 9000/26,000×100 | 34.6154 | 34.62 | PASS |
+| Ch 14 ABC A2 | 7000/26,000×100 | 26.9231 | 26.92 | PASS |
+| Ch 14 ABC running A | 16,000/26,000×100 | 61.5385 | 61.54 | PASS |
+| Ch 14 ABC running B | 23,500/26,000×100 | 90.3846 | 90.38 | PASS |
+| Ch 15 cover | 40/12.5 | 3.2000 | 3.2 | PASS |
+| Ch 15 sell-through | 60/80×100 | 75.0000 | 75 | PASS |
+| Ch 15 stock-out | 3/120×100 | 2.5000 | 2.5 | PASS |
+| Ch 16 marketplace | 30×0.15+0.30 | 4.8000 | 4.8 | PASS |
+| Ch 16 marketplace | 30−4.80 | 25.2000 | 25.2 | PASS |
+| Ch 16 marketplace | (25.20−12.50)/30×100 | 42.3333 | 42.33 | PASS |
+| Ch 16 floor | (12.50+0.30)/(0.85−0.35) | 25.6000 | 25.6 | PASS |
+| Ch 19 budget to buy | 6,000+9,000−8,500−1,500 | 5000.0000 | 5000 | PASS |
+| Ch 20 trial | 18/24×100 | 75.0000 | 75 | PASS |
+
+Result: 31/31 PASS.

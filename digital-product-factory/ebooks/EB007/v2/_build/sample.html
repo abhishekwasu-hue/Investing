@@ -96,7 +96,11 @@ check each result by hand.</p>
 purchase orders, returns, pricing guardrails and omnichannel stock.
 Single-task recipes are in EB003, and general business operations are in
 EB001 Chapter 10. This book is about retail-specific routines and the
-controls that make automation safe.</p>
+controls that make automation safe. Later chapters cover suppliers and
+lead times, seasonal and promotional demand, the till and daily close,
+ABC analysis and slow movers, the measures that show whether the
+routines work, selling on marketplaces, merchandising and shelf space,
+shop staff routines, planning the retail year, and range reviews.</p>
 <p><strong>How to use it.</strong> Map your current routines in Chapter
 1, fix your product data (Chapter 2), then add one automation at a time
 using the rollout in Chapter 10.</p>
@@ -261,6 +265,115 @@ variances).</li>
 <li><strong>Decide tasks:</strong> a person decides; the tool may only
 summarise options (prices, clearance, supplier choice).</li>
 </ul>
+<h2 id="a-routine-map-filled-in">A routine map, filled in</h2>
+<p>The routine map lists every recurring operations task with its
+frequency, time and owner. The example below is hypothetical, for a
+small homeware shop with one physical store and an online shop.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Routine</th>
+<th>Frequency</th>
+<th>Time each time</th>
+<th>Owner</th>
+<th>Kind of task</th>
+<th>Candidate for automation?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Update stock after deliveries</td>
+<td>Twice a week</td>
+<td>45 min</td>
+<td>Assistant</td>
+<td>Rule-based data entry</td>
+<td>Yes, from the delivery note</td>
+</tr>
+<tr class="even">
+<td>Check reorder levels</td>
+<td>Weekly</td>
+<td>60 min</td>
+<td>Owner</td>
+<td>Calculation</td>
+<td>Yes, worksheet flags</td>
+</tr>
+<tr class="odd">
+<td>Draft supplier orders</td>
+<td>Weekly</td>
+<td>40 min</td>
+<td>Owner</td>
+<td>Drafting</td>
+<td>Draft only; owner approves</td>
+</tr>
+<tr class="even">
+<td>Count a section of stock</td>
+<td>Weekly</td>
+<td>30 min</td>
+<td>Assistant</td>
+<td>Physical check</td>
+<td>No; record and compare only</td>
+</tr>
+<tr class="odd">
+<td>Update online stock</td>
+<td>Daily</td>
+<td>20 min</td>
+<td>Assistant</td>
+<td>Data sync</td>
+<td>Yes, if one stock source (Chapter 7)</td>
+</tr>
+<tr class="even">
+<td>Change prices</td>
+<td>As needed</td>
+<td>15 min</td>
+<td>Owner</td>
+<td>Decision</td>
+<td>No; record and check only (Chapter 6)</td>
+</tr>
+<tr class="odd">
+<td>Process returns</td>
+<td>Daily</td>
+<td>20 min</td>
+<td>Assistant</td>
+<td>Rule-based with judgement</td>
+<td>Partly; grading stays with a person</td>
+</tr>
+<tr class="even">
+<td>Reply to stock questions</td>
+<td>Daily</td>
+<td>30 min</td>
+<td>Assistant</td>
+<td>Drafting</td>
+<td>Draft from the stock record</td>
+</tr>
+</tbody>
+</table>
+<p><em>Hypothetical map.</em> The last column applies the three kinds of
+task in this chapter: rule-based tasks are candidates; decisions are
+not; physical checks stay with people, with the tool helping only to
+record and compare.</p>
+<h2 id="scoring-candidates">Scoring candidates</h2>
+<p>Rank candidates by three questions, scored 1 to 3: how often the task
+runs, how long it takes, and how costly an error would be (score 3 for
+low cost). Start with the highest total. In the example, “update stock
+after deliveries” and “check reorder levels” score highest: frequent,
+time-consuming, and errors are caught at the next count. Price changes
+score low on error cost, which is why they stay manual.</p>
+<h2 id="measuring-the-time-actually-saved">Measuring the time actually
+saved</h2>
+<p>Before automating a routine, record how long it takes for two weeks.
+After the change, record the time again, including the new checking
+time. Net time saved = time before − (time after + checking time). If
+the net figure is not positive after a month, change or stop the
+automation. Record the figures in the automation register (Chapter 10),
+so that the decision rests on evidence rather than impressions.</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -417,6 +530,93 @@ the old value, the new value, the date, the person who approved it, and
 the reason. Import the changed file only after a sample of ten records
 has been checked against the source documents (supplier invoice, price
 list).</p>
+<h2 id="a-product-data-standard-filled-in">A product data standard,
+filled in</h2>
+<p>Every item record should have the same fields, filled the same way. A
+hypothetical standard for a small shop:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Rule</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Item code</td>
+<td>Unique; letters and numbers only; never reused</td>
+<td>HM-101</td>
+</tr>
+<tr class="even">
+<td>Name</td>
+<td>Brand, product, key attribute; no abbreviations</td>
+<td>Linen cushion cover, 45 cm, sage</td>
+</tr>
+<tr class="odd">
+<td>Unit</td>
+<td>The unit you sell and count in</td>
+<td>Each</td>
+</tr>
+<tr class="even">
+<td>Supplier and supplier code</td>
+<td>As on the supplier’s invoice</td>
+<td>Supplier code LC45-SG</td>
+</tr>
+<tr class="odd">
+<td>Cost</td>
+<td>Latest invoice cost per unit, with date</td>
+<td>12.50 (date)</td>
+</tr>
+<tr class="even">
+<td>Price</td>
+<td>Current price, from the price change record (Chapter 6)</td>
+<td>29.00</td>
+</tr>
+<tr class="odd">
+<td>Category</td>
+<td>From the fixed category list</td>
+<td>Soft furnishings</td>
+</tr>
+<tr class="even">
+<td>Barcode</td>
+<td>As printed on the item, if any</td>
+<td>—</td>
+</tr>
+<tr class="odd">
+<td>Status</td>
+<td>Active, discontinued or seasonal</td>
+<td>Active</td>
+</tr>
+</tbody>
+</table>
+<p><em>Hypothetical standard.</em> Write the rule for each field, not
+just its name. The rule is what lets a person or a tool find
+inconsistencies.</p>
+<h2 id="a-data-clean-up-worked">A data clean-up, worked</h2>
+<p>Take an export of all items and check each field against its rule.
+Typical findings: the same item entered twice with different names
+(“Cushion 45 sage” and “Linen cushion cover, 45 cm, sage”); costs not
+updated after a supplier price rise; discontinued items still marked
+active. An AI tool can list possible duplicates and fields that break a
+rule; a person confirms each change. Fix the data in small batches, and
+keep the export from before the clean-up so that any mistake can be
+reversed.</p>
+<h2 id="drafting-descriptions-from-the-record">Drafting descriptions
+from the record</h2>
+<p>AI tools can draft product descriptions quickly, but a description is
+a set of claims about the product. Draft only from the product record
+and the supplier’s documents, and check the draft line by line. A simple
+rule: every fact in the description (material, size, care, origin,
+safety) must match a field in the record or a line in the supplier’s
+specification. Anything else is removed or marked for the owner to
+confirm. Keep the approved description in the product record, so that
+every channel uses the same text.</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>

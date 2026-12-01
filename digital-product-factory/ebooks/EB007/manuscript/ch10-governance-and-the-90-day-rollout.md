@@ -43,10 +43,24 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
+
+## An automation register, filled in
+
+Every automation in the shop appears in one register. A hypothetical example:
+
+| Automation | Owner | Inputs | Output | Human approval point | Tested (date) | Switch-off step |
+|---|---|---|---|---|---|---|
+| Reorder flags | Owner | Sales history, stock, lead times | Flags and quantities | Owner approves every order | Date | Stop using the worksheet flags |
+| Online stock sync | Assistant | Stock source | Online availability | Weekly mismatch review | Date | Set items to manual availability |
+| Return confirmation message | Assistant | Return record | Customer email | Grade C and D handled by a person | Date | Disable template; send manually |
+
+The register is reviewed monthly. An automation without an owner, a test date or a switch-off step is paused until they are added.
+
+
+## Reviewing an automation after thirty days
+
+Thirty days after an automation starts, review it against its register entry: net time saved (Chapter 1); errors caught by the human approval point; any failure or mismatch and its cause; and whether the switch-off step still works. Decide keep, change or stop, and record the decision with the date. Repeat the review quarterly while the automation runs.
+
 ## Hypothetical example
 
 *A hypothetical toy shop ("Playhouse Market", a fictional name) ran its stock-mismatch routine alongside the manual count for four weeks. The automation found all the variances the manual count found, plus one the manual count had missed. The owner then made the automation the primary routine, kept the manual count for the high-value items, and recorded the switch-off steps in the register.*
-
-## Closing note
-
-Retail automation works when the shop knows its routines, its data is clean, every money or customer decision has an owner, and every automation can be checked and stopped. The tools change quickly; this discipline does not.

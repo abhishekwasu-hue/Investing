@@ -41,6 +41,34 @@ The approval record holds the name, date, the total approved, and any change mad
 
 When goods arrive, compare the delivery note with the purchase order and the supplier invoice before the invoice is paid (see EB006, Chapter 6). Record any shortage or damage the same day.
 
+
+## Checking a draft order, line by line
+
+Before approving, the approver checks each line of the draft against four sources. A hypothetical draft for one supplier:
+
+| Item | Quantity (from the worksheet) | Unit cost (agreed list) | Line total | Checks |
+|---|---|---|---|---|
+| HM-101 | 24 | 12.50 | 300.00 | Quantity matches the worksheet; cost matches the agreed list |
+| HM-205 | 14 | 4.00 | 56.00 | As above |
+| **Total** | | | **356.00** | Above the supplier's minimum order; within the month's budget |
+
+*Hypothetical draft.* If the total is below the supplier's minimum order, the approver decides whether to add items that are close to their reorder point, wait for the next cycle, or accept a delivery charge. That is a judgement for a person; the worksheet does not add quantities to meet a minimum.
+
+## When the delivery does not match
+
+On receipt, compare the delivery note and the goods with the order (the three-way check). Record any difference in the receiving log: short delivery, wrong item, damaged goods. Do not update stock for goods not received, and hold the supplier invoice until the difference is resolved (EB006 Chapter 6 covers the payment side).
+
+
+## The receiving log
+
+Record every delivery in one log, so that differences are visible and suppliers can be scored (Chapter 11). A hypothetical layout:
+
+| Date | Supplier | Order ref. | Delivery note ref. | Lines ordered | Lines received complete | Differences | Action | Received by |
+|---|---|---|---|---|---|---|---|---|
+| (date) | Supplier A | PO-0142 | DN-8831 | 6 | 5 | 2 units short on one line | Supplier queried; invoice held | Initials |
+
+Stock is updated only for goods actually received. The log, the delivery note and the order are kept together as the record of the delivery.
+
 ## Hypothetical example
 
 *A hypothetical bicycle-accessories shop ("Spoke & Chain", a fictional name) drafted orders from its reorder flags. The draft for one supplier used a unit cost that was six weeks out of date. The approval check, which required the cost date to appear on the draft, caught it before the order was sent. The owner confirmed the new price with the supplier.*

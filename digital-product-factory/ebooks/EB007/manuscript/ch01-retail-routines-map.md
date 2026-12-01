@@ -33,6 +33,33 @@ Automate first where repetition and structure are high and error cost is low. Ro
 - **Calculate and flag tasks:** the tool calculates from data you supply and flags exceptions (reorder points, count variances).
 - **Decide tasks:** a person decides; the tool may only summarise options (prices, clearance, supplier choice).
 
+
+## A routine map, filled in
+
+The routine map lists every recurring operations task with its frequency, time and owner. The example below is hypothetical, for a small homeware shop with one physical store and an online shop.
+
+| Routine | Frequency | Time each time | Owner | Kind of task | Candidate for automation? |
+|---|---|---|---|---|---|
+| Update stock after deliveries | Twice a week | 45 min | Assistant | Rule-based data entry | Yes, from the delivery note |
+| Check reorder levels | Weekly | 60 min | Owner | Calculation | Yes, worksheet flags |
+| Draft supplier orders | Weekly | 40 min | Owner | Drafting | Draft only; owner approves |
+| Count a section of stock | Weekly | 30 min | Assistant | Physical check | No; record and compare only |
+| Update online stock | Daily | 20 min | Assistant | Data sync | Yes, if one stock source (Chapter 7) |
+| Change prices | As needed | 15 min | Owner | Decision | No; record and check only (Chapter 6) |
+| Process returns | Daily | 20 min | Assistant | Rule-based with judgement | Partly; grading stays with a person |
+| Reply to stock questions | Daily | 30 min | Assistant | Drafting | Draft from the stock record |
+
+*Hypothetical map.* The last column applies the three kinds of task in this chapter: rule-based tasks are candidates; decisions are not; physical checks stay with people, with the tool helping only to record and compare.
+
+## Scoring candidates
+
+Rank candidates by three questions, scored 1 to 3: how often the task runs, how long it takes, and how costly an error would be (score 3 for low cost). Start with the highest total. In the example, "update stock after deliveries" and "check reorder levels" score highest: frequent, time-consuming, and errors are caught at the next count. Price changes score low on error cost, which is why they stay manual.
+
+
+## Measuring the time actually saved
+
+Before automating a routine, record how long it takes for two weeks. After the change, record the time again, including the new checking time. Net time saved = time before − (time after + checking time). If the net figure is not positive after a month, change or stop the automation. Record the figures in the automation register (Chapter 10), so that the decision rests on evidence rather than impressions.
+
 ## Hypothetical example
 
 *A hypothetical independent homeware shop ("Hearth & Home", a fictional name) mapped eight routines. Replenishment and count variance were scored as high-repetition and well-structured, so they were automated first. Price changes were scored high on error cost, so they stayed manual with an approval step. The owner's timer showed that counting took four hours a month before the change; the measure is kept in Chapter 10.*

@@ -33,6 +33,39 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Compare the total variance value with your stock value at cost each month. Do not set a fixed percentage target until you have several months of reliable counts; early figures reflect the cleaning-up of the records, not the true rate.
 
+
+## The variance worksheet, worked through
+
+The count-variance sheet in the workbook compares counted with system quantities and values the difference at unit cost:
+
+| Item | System | Counted | Variance | Unit cost | Value of variance | Investigate? (threshold 50) |
+|---|---|---|---|---|---|---|
+| HM-101 | 20 | 19 | −1 | 12.50 | −12.50 | No |
+| HM-205 | 8 | 8 | 0 | 4.00 | 0.00 | No |
+| HM-310 | 40 | 36 | −4 | 6.00 | −24.00 | No |
+| **Total** | | | | | **−36.50** | |
+
+*Synthetic data from the workbook.* No single line exceeds the threshold, so no line needs a formal investigation, but the total is still recorded. If the same item shows a shortfall in several counts, investigate it even if each shortfall is below the threshold.
+
+## A cycle-count schedule
+
+Count high-value and fast-moving items more often. A simple schedule: items in the top sales group (Chapter 14) every month; the middle group every quarter; the rest twice a year. Spread the counts across weeks so that each count takes no more than about thirty minutes.
+
+
+## Where shrinkage comes from
+
+Count differences have several possible causes, each with a different fix:
+
+| Cause | Typical sign | Where to look |
+|---|---|---|
+| Receiving errors | Shortfalls soon after deliveries | Receiving log (Chapter 4) |
+| Till errors | Items sold under the wrong code | Daily close unusual-sales check (Chapter 13) |
+| Unrecorded movements | Samples, damages, staff use | Movement records; closing checklist |
+| Returns not restocked or restocked twice | Gains or losses on returned items | Return records and grading (Chapter 8) |
+| Theft | Repeated shortfalls on small, valuable items | Display position, access, counting frequency |
+
+Investigate the process causes first; they are the most common and the easiest to fix.
+
 ## Hypothetical example
 
 *A hypothetical gift shop ("Ribbon Row", a fictional name) moved from one annual count to weekly cycle counts of about one-fifth of its range. In the first two months, most variances were under the threshold. Three variances above the threshold were investigated: two were unrecorded sales from a phone order and one was a supplier short delivery. The shop's process for phone orders was changed to record the sale at the time.*

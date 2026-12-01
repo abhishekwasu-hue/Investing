@@ -34,6 +34,34 @@ Here is a message template with its merge fields (below) and the list of fields 
 - Every automated message has a log with the customer reference, template and date.
 - Any message that mentions a price, date or outcome is checked against its source before automation is switched on.
 
+
+## A consent record, filled in
+
+For each customer who receives marketing messages, record the consent details. A hypothetical row:
+
+| Field | Entry |
+|---|---|
+| Customer reference | C-1042 |
+| Channel | Email |
+| What they agreed to | Monthly newsletter and offers |
+| How consent was given | Tick box at online checkout (wording saved, with version) |
+| Date | Date of consent |
+| Withdrawn? | No |
+
+Service messages (order confirmations, delivery updates) are different from marketing; customers usually receive them because of the purchase. Keep the two types separate in your tools, and never add marketing content to a service message. The rules on consent and on what counts as marketing differ by country; check those that apply to you.
+
+
+## Templates for retail service messages
+
+Write a template for each recurring service message and check each filled version against the order record before sending:
+
+- **Order confirmation:** items, quantities, prices and total from the order; expected dispatch date from the stock record.
+- **Dispatch notice:** the courier and tracking reference; no promised delivery date beyond what the courier states.
+- **Delay notice:** what is delayed, the new expected date, and the customer's options.
+- **Back-in-stock notice:** sent only to customers who asked to be told, with that request recorded.
+
+None of these templates carries marketing content. A back-in-stock notice is sent only because the customer asked for it; adding other offers turns it into a marketing message that needs consent.
+
 ## Hypothetical example
 
 *A hypothetical wine shop ("Cellar Door", a fictional name) automated order dispatch messages, tested with ten orders including one with a split delivery. A promotional email was not automated; instead, the shop built a consent record from its checkout form, which recorded consent separately, before any promotional message was scheduled.*

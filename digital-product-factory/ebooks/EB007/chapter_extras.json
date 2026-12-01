@@ -9,7 +9,17 @@
   "7": "III",
   "8": "III",
   "9": "III",
-  "10": "IV"
+  "10": "IV",
+  "11": "IV",
+  "12": "IV",
+  "13": "IV",
+  "14": "IV",
+  "15": "IV",
+  "16": "IV",
+  "17": "IV",
+  "18": "IV",
+  "19": "IV",
+  "20": "IV"
  },
  "1": {
   "objectives": [
@@ -140,5 +150,135 @@
    "Add one automation at a time."
   ],
   "assignment": "Write the register entry for one synthetic automation, including its tests and switch-off step."
+ },
+ "11": {
+  "objectives": [
+   "Record actual lead times from order and delivery dates.",
+   "Base safety stock changes on recorded stock-outs.",
+   "Review suppliers quarterly with a scorecard."
+  ],
+  "takeaways": [
+   "Use the lead time you experience, not the one promised.",
+   "Variable suppliers need more protection on important items.",
+   "Evidence makes supplier conversations productive."
+  ],
+  "assignment": "Record order and delivery dates for your last ten orders from one supplier and fill the scorecard."
+ },
+ "12": {
+  "objectives": [
+   "Flag weeks affected by promotions, holidays, events or stock-outs.",
+   "Plan seasonal items with a ratio from last year's records.",
+   "Set a stop rule for every promotion."
+  ],
+  "takeaways": [
+   "Flagged weeks should not distort normal averages.",
+   "Start seasonal ordering early enough to cover the lead time.",
+   "Switch back before the season ends."
+  ],
+  "assignment": "Flag last year's unusual weeks for three items and calculate a seasonal ratio for one seasonal item."
+ },
+ "13": {
+  "objectives": [
+   "Run a daily close that checks cash, payments, refunds, discounts and unusual sales.",
+   "Investigate differences above a threshold the same day.",
+   "Correct sales-data errors before they reach stock."
+  ],
+  "takeaways": [
+   "Every refund and void needs a reason and an approval.",
+   "Fix the sales error, not the stock figure it distorted.",
+   "The close is signed by the person who did it."
+  ],
+  "assignment": "Write your daily close checklist and run it for one week, recording every difference and its cause."
+ },
+ "14": {
+  "objectives": [
+   "Rank items by sales value and group them A, B and C.",
+   "Match counting, replenishment and attention to the groups.",
+   "Define and review slow movers monthly."
+  ],
+  "takeaways": [
+   "A few items usually produce most sales.",
+   "Check margin and linked sales before acting on a group.",
+   "Every slow mover gets a recorded decision."
+  ],
+  "assignment": "Run an ABC analysis on last year's sales and decide one action for your five slowest movers."
+ },
+ "15": {
+  "objectives": [
+   "Define five core retail measures precisely.",
+   "Read them monthly on one page with a three-month average.",
+   "Act on measures that move the wrong way for two months."
+  ],
+  "takeaways": [
+   "Compare weeks of cover with lead time and order cycle.",
+   "Watch stock-outs for group A items most closely.",
+   "Never change a definition quietly."
+  ],
+  "assignment": "Build your monthly operations page with the five measures for the last three months."
+ },
+ "16": {
+  "objectives": [
+   "Calculate margin after marketplace fees before listing.",
+   "Build listings from the product data standard.",
+   "Review each marketplace channel monthly."
+  ],
+  "takeaways": [
+   "Fees change the margin; record terms with the date read.",
+   "Marketplace stock draws on the single stock source.",
+   "Platform return standards apply to platform orders."
+  ],
+  "assignment": "Calculate margin after fees for five items on one platform using its current published terms, recorded with the date."
+ },
+ "17": {
+  "objectives": [
+   "Plan shelf space from the ABC groups with judgement.",
+   "Keep a dated layout record.",
+   "Keep shelf labels consistent with the till."
+  ],
+  "takeaways": [
+   "Compare share of space with share of sales.",
+   "Print labels from the price change record.",
+   "Check labels against the till weekly."
+  ],
+  "assignment": "Compare share of shelf space with share of sales for your main categories and check twenty labels against the till."
+ },
+ "18": {
+  "objectives": [
+   "Write short opening and closing checklists.",
+   "Use a written shift handover note.",
+   "Train new staff on the systems with practical checks."
+  ],
+  "takeaways": [
+   "Short checklists are used; long ones are skipped.",
+   "The handover note is read and initialled.",
+   "A written approval list protects staff and the business."
+  ],
+  "assignment": "Write your opening and closing checklists and a handover note template, and use them for one week."
+ },
+ "19": {
+  "objectives": [
+   "Set a monthly budget for stock purchases.",
+   "Compare planned and actual figures each month.",
+   "Place the year's larger operations tasks on a calendar."
+  ],
+  "takeaways": [
+   "Every budget line needs a recorded basis.",
+   "The budget guides purchases; the owner decides exceptions.",
+   "Next year's plan starts from this year's comparisons."
+  ],
+  "assignment": "Calculate next month's budget to buy from your own figures at cost and draft your annual operations calendar."
+ },
+ "20": {
+  "objectives": [
+   "Run a range review with four pieces of evidence.",
+   "Give every item a recorded outcome.",
+   "Trial new products with a decision rule set in advance."
+  ],
+  "takeaways": [
+   "A range that only grows fills with slow movers.",
+   "Set the trial rule before the product arrives.",
+   "Small trial orders limit the cost of a failed product."
+  ],
+  "assignment": "Run a range review for one category and write a trial plan for the next new product you consider."
  }
 }

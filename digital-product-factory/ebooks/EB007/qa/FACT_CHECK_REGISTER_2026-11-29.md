@@ -6,11 +6,11 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 
 ## Counts
 
-- Claim-bearing sentences: 10
-- Hypothetical (labelled): 0
+- Claim-bearing sentences: 22
+- Hypothetical (labelled): 4
 - Calculation-tested (tutorial figures): 4
-- Vendor or legal statements, partly checked: 4
-- Unverified: 2
+- Vendor or legal statements, partly checked: 6
+- Unverified: 8
 
 ## Register
 
@@ -25,4 +25,16 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 7 | ap-A-tutorial.md | Excel and Google Sheets were not tested directly. | VENDOR-PARTLY (see note) |
 | 8 | ap-A-tutorial.md | ROUNDUP, AND and AVERAGE are not confirmed on Google's function list in this review. | VENDOR-PARTLY (see note) |
 | 9 | ch03-demand-and-replenishment-basics.md | With a supplier lead time of 2 weeks, lead time demand is 12.5 × 2 = 25 units. | UNVERIFIED |
-| 10 | ch10-governance-and-the-90-day-rollout.md | From this log of the first 60 days (automation name, runs, failures, errors reaching customers, approvals returned), produce a summary table with each measure, ... | UNVERIFIED |
+| 10 | ch06-pricing-guardrails-and-clearance.md | If the owner sets a minimum gross margin of 35% on an item that costs 12.50: | UNVERIFIED |
+| 11 | ch06-pricing-guardrails-and-clearance.md | The margin floor is the owner's decision; 35% here is only an example. | HYPOTHETICAL |
+| 12 | ch06-pricing-guardrails-and-clearance.md | The 20% markdown still clears the 35% floor. | UNVERIFIED |
+| 13 | ch08-returns-and-exchanges.md | Customers' rights to return and refund are set by law in many countries and may differ for online and in-store purchases. | VENDOR-PARTLY (see note) |
+| 14 | ch10-governance-and-the-90-day-rollout.md | From this log of the first 60 days (automation name, runs, failures, errors reaching customers, approvals returned), produce a summary table with each measure, ... | UNVERIFIED |
+| 15 | ch11-suppliers-and-lead-times.md | *Worked example (hypothetical):* a typical actual lead time of 16 days is 16 ÷ 7 = 2.29 weeks; enter 2.3, or round up to the next half week if you prefer a caut... | HYPOTHETICAL |
+| 16 | ch14-abc-analysis-and-slow-movers.md | Group the items: A for the items that together make up roughly the first 60–70% of sales value; B for the next group up to roughly 90%; C for the rest. | UNVERIFIED |
+| 17 | ch14-abc-analysis-and-slow-movers.md | Two items produce 61.5% of sales; five C items together produce under 10%. | UNVERIFIED |
+| 18 | ch14-abc-analysis-and-slow-movers.md | Before acting on the grouping, check margin (EB006 Chapter 12) and whether the item supports other sales. | VENDOR-PARTLY (see note) |
+| 19 | ch16-selling-on-marketplaces.md | Suppose the marketplace charges 15% of the price plus a fixed 0.30 per sale. | UNVERIFIED |
+| 20 | ch16-selling-on-marketplaces.md | *The fee structure is invented to show the arithmetic; real fees vary by platform, category and time, and may include payment, shipping or advertising charges.*... | HYPOTHETICAL |
+| 21 | ch20-range-reviews-and-new-products.md | **Set the review date and the decision rule before the product arrives.** For example: after eight weeks, keep it if sell-through is at least 75% (Chapter 15) a... | HYPOTHETICAL |
+| 22 | ch20-range-reviews-and-new-products.md | After eight weeks, 18 have sold, a sell-through of 75%, and its margin is above the floor, so it meets the rule and moves into the normal replenishment routine. | UNVERIFIED |

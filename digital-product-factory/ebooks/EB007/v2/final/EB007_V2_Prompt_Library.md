@@ -106,3 +106,12 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 Status: UNTESTED in this environment.
+
+## Prompt 12 (source: ch13-the-till-and-the-daily-close.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From today's sales lines below, list for human review: (1) any line whose quantity is more than three times the item's normal single-sale quantity, (2) any line whose price differs from the price list, (3) any identical lines within two minutes of each other. Do not correct anything. Sales lines: [paste] Price list: [paste] Normal quantities: [paste]
+```
+
+Status: UNTESTED in this environment.

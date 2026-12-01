@@ -2,7 +2,7 @@
 
 This guide is for owners and managers of small shops, including physical stores, online shops and businesses selling through marketplaces. It shows which retail operations tasks can be automated with AI-assisted tools, which must keep a person's approval, and how to check each result by hand.
 
-The focus is operations: product data, stock counts, replenishment, purchase orders, returns, pricing guardrails and omnichannel stock. Single-task recipes are in EB003, and general business operations are in EB001 Chapter 10. This book is about retail-specific routines and the controls that make automation safe.
+The focus is operations: product data, stock counts, replenishment, purchase orders, returns, pricing guardrails and omnichannel stock. Single-task recipes are in EB003, and general business operations are in EB001 Chapter 10. This book is about retail-specific routines and the controls that make automation safe. Later chapters cover suppliers and lead times, seasonal and promotional demand, the till and daily close, ABC analysis and slow movers, the measures that show whether the routines work, selling on marketplaces, merchandising and shelf space, shop staff routines, planning the retail year, and range reviews.
 
 **How to use it.** Map your current routines in Chapter 1, fix your product data (Chapter 2), then add one automation at a time using the rollout in Chapter 10.
 
@@ -103,6 +103,33 @@ Automate first where repetition and structure are high and error cost is low. Ro
 - **Draft and check tasks:** the tool drafts; a person checks and sends (order emails, replies, descriptions).
 - **Calculate and flag tasks:** the tool calculates from data you supply and flags exceptions (reorder points, count variances).
 - **Decide tasks:** a person decides; the tool may only summarise options (prices, clearance, supplier choice).
+
+
+## A routine map, filled in
+
+The routine map lists every recurring operations task with its frequency, time and owner. The example below is hypothetical, for a small homeware shop with one physical store and an online shop.
+
+| Routine | Frequency | Time each time | Owner | Kind of task | Candidate for automation? |
+|---|---|---|---|---|---|
+| Update stock after deliveries | Twice a week | 45 min | Assistant | Rule-based data entry | Yes, from the delivery note |
+| Check reorder levels | Weekly | 60 min | Owner | Calculation | Yes, worksheet flags |
+| Draft supplier orders | Weekly | 40 min | Owner | Drafting | Draft only; owner approves |
+| Count a section of stock | Weekly | 30 min | Assistant | Physical check | No; record and compare only |
+| Update online stock | Daily | 20 min | Assistant | Data sync | Yes, if one stock source (Chapter 7) |
+| Change prices | As needed | 15 min | Owner | Decision | No; record and check only (Chapter 6) |
+| Process returns | Daily | 20 min | Assistant | Rule-based with judgement | Partly; grading stays with a person |
+| Reply to stock questions | Daily | 30 min | Assistant | Drafting | Draft from the stock record |
+
+*Hypothetical map.* The last column applies the three kinds of task in this chapter: rule-based tasks are candidates; decisions are not; physical checks stay with people, with the tool helping only to record and compare.
+
+## Scoring candidates
+
+Rank candidates by three questions, scored 1 to 3: how often the task runs, how long it takes, and how costly an error would be (score 3 for low cost). Start with the highest total. In the example, "update stock after deliveries" and "check reorder levels" score highest: frequent, time-consuming, and errors are caught at the next count. Price changes score low on error cost, which is why they stay manual.
+
+
+## Measuring the time actually saved
+
+Before automating a routine, record how long it takes for two weeks. After the change, record the time again, including the new checking time. Net time saved = time before − (time after + checking time). If the net figure is not positive after a month, change or stop the automation. Record the figures in the automation register (Chapter 10), so that the decision rests on evidence rather than impressions.
 
 
 ::: {.example}
@@ -229,6 +256,34 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 ## Changing data safely
 
 Make changes in a copy of the product list. Record each change with the old value, the new value, the date, the person who approved it, and the reason. Import the changed file only after a sample of ten records has been checked against the source documents (supplier invoice, price list).
+
+
+## A product data standard, filled in
+
+Every item record should have the same fields, filled the same way. A hypothetical standard for a small shop:
+
+| Field | Rule | Example |
+|---|---|---|
+| Item code | Unique; letters and numbers only; never reused | HM-101 |
+| Name | Brand, product, key attribute; no abbreviations | Linen cushion cover, 45 cm, sage |
+| Unit | The unit you sell and count in | Each |
+| Supplier and supplier code | As on the supplier's invoice | Supplier code LC45-SG |
+| Cost | Latest invoice cost per unit, with date | 12.50 (date) |
+| Price | Current price, from the price change record (Chapter 6) | 29.00 |
+| Category | From the fixed category list | Soft furnishings |
+| Barcode | As printed on the item, if any | — |
+| Status | Active, discontinued or seasonal | Active |
+
+*Hypothetical standard.* Write the rule for each field, not just its name. The rule is what lets a person or a tool find inconsistencies.
+
+## A data clean-up, worked
+
+Take an export of all items and check each field against its rule. Typical findings: the same item entered twice with different names ("Cushion 45 sage" and "Linen cushion cover, 45 cm, sage"); costs not updated after a supplier price rise; discontinued items still marked active. An AI tool can list possible duplicates and fields that break a rule; a person confirms each change. Fix the data in small batches, and keep the export from before the clean-up so that any mistake can be reversed.
+
+
+## Drafting descriptions from the record
+
+AI tools can draft product descriptions quickly, but a description is a set of claims about the product. Draft only from the product record and the supplier's documents, and check the draft line by line. A simple rule: every fact in the description (material, size, care, origin, safety) must match a field in the record or a line in the supplier's specification. Anything else is removed or marked for the owner to confirm. Keep the approved description in the product record, so that every channel uses the same text.
 
 
 ::: {.example}

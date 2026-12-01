@@ -27,6 +27,22 @@ Compare these stock counts by SKU: source count, shop channel, online channel, m
 
 When a customer buys an item that is not in stock, the order is held, not cancelled automatically. The owner decides: find the item, offer a substitute the customer accepts in writing, or refund. Log the incident and its cause. A pattern of oversells in one channel points to a sync or buffer problem.
 
+
+## A buffer, worked
+
+A buffer holds back part of the stock from online sale, so that a sale in the shop just before the online figure updates does not oversell. If 20 units are in stock and the owner sets a buffer of 2, the online channel shows 18 available. When the stock record falls to the buffer, the item shows as unavailable online while it can still be sold in the shop.
+
+The right buffer depends on how quickly the stock record updates after a shop sale and how fast the item sells. Start with a small buffer for fast movers, record oversells each month, and adjust.
+
+## A daily mismatch check
+
+Once a day, compare the stock figure in the stock source with the figure shown on each sales channel for a sample of items, including the fastest movers. Record any mismatch, its cause (a missed update, a failed sync, a manual change on one channel) and the fix. A recurring cause is a process problem to fix, not a daily correction to repeat.
+
+
+## When an oversell happens
+
+Even with a buffer, an oversell can happen. Handle it the same way every time: tell the customer the same day, plainly, that the item is not available after all; offer the options you can actually provide (a refund, a similar item, or a confirmed date if more stock is due); process their choice promptly; and record the oversell with its cause. On marketplaces, follow the platform's process for cancellations (Chapter 16), because a late or unexplained cancellation may count against your account.
+
 ## Hypothetical example
 
 *A hypothetical outdoor-gear shop ("Trailhead Supply", a fictional name) sold through its shop, website and one marketplace. Over a month, the weekly mismatch routine found three oversell incidents, all on the marketplace, all caused by the marketplace's update running once a day. The owner increased the marketplace buffer for the three fastest-moving items and changed the update time. No oversells were recorded in the following month.*

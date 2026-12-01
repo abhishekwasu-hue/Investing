@@ -36,6 +36,27 @@ A reply for each outcome should state the decision, the amount or the exchange i
 Write a reply under 80 words for this return outcome: [outcome, amount or exchange item, next step, date]. Use only these facts. Do not add any term not listed.
 ```
 
+
+## Grading returned items
+
+Grade every returned item before it goes back into stock. A simple scale:
+
+| Grade | Condition | Where it goes |
+|---|---|---|
+| A | Unused, original packaging, saleable as new | Back to stock |
+| B | Unused, packaging damaged | Stock, possibly at a reduced price with a note |
+| C | Used or slightly damaged | Clearance or repair, decided by a person |
+| D | Faulty or unsaleable | Supplier return or write-off with an approved note |
+
+*Hypothetical scale.* Grading is done by a person who has seen the item. A tool may record the grade and update stock for grade A only.
+
+Customers' rights to return and refund are set by law in many countries and may differ for online and in-store purchases. Your published policy and messages must be consistent with those rights; check the rules that apply to you.
+
+
+## Reading the reasons for returns
+
+Record a reason for every return from a short fixed list: wrong size, not as described, damaged on arrival, changed mind, faulty, and other. Review the reasons monthly by item. A pattern tells you where to act: "not as described" points at the product description or photographs (Chapter 2); "damaged on arrival" points at packaging or the courier; "wrong size" may point at missing size information. Treat a high return rate on one item as a data or product problem to fix, not only a cost to absorb.
+
 ## Hypothetical example
 
 *A hypothetical stationery and art shop ("Easel Corner", a fictional name) found that returned items were being put back on the shelf before inspection. A grading step was added, and returns graded as repair were moved to a separate bin. The next stock count showed fewer variances on the sellable range, and the owner recorded the change in the log.*

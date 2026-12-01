@@ -48,6 +48,8 @@ def product_out(db: Session, p: m.Product, detail: bool = False, country: str | 
         "is_featured": p.is_featured, "is_free_sample": p.is_free_sample, "has_cover": bool(p.cover_key),
         "version": p.current_version, "status": p.status,
     }
+    if p.kind == "bundle":  # covers of the first titles, for collage presentation (public once the bundle is published)
+        d["cover_slugs"] = [it.slug for it in (db.get(m.Product, b.item_id) for b in db.query(m.BundleItem).filter_by(bundle_id=p.id).order_by(m.BundleItem.item_id).limit(10)) if it and it.cover_key][:6]
     if detail:
         cur = next((v for v in reversed(p.versions) if v.version == p.current_version), None)
         rv = db.query(func.count(m.Review.id), func.avg(m.Review.rating)).filter_by(product_id=p.id, status="visible").one()

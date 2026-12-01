@@ -22,6 +22,7 @@ const en = {
   no_purchases: "You have no purchased products yet.", help: "Help centre & contact", refunds: "Refund policy", terms: "Terms of service", privacy: "Privacy policy",
   licences: "Licences", copyright: "Copyright complaints", footer_tag: "Digital products only. Instant, secure downloads after purchase.", skip: "Skip to content", help_h: "Help", legal_h: "Legal", off: "off",
   results_for: "Results for", browse_products: "Browse products",
+  description: "Description", after_purchase: "After purchase", after_purchase_text: "Your files appear in your Library immediately after payment. Download links are private and expire after a few minutes; you can generate a fresh link any time (within the download limit).", reviews: "Reviews", no_reviews: "No reviews yet", whats_included: "What's included", free_sample: "Free sample (PDF)", view_pdf_sample: "View PDF sample", by: "by", version: "Version", email: "Email", password: "Password", name: "Name", create_account: "Create account", forgot_password: "Forgot password?", new_here: "New here?", account: "Account", total: "Total", trust_1: "Instant, secure download", trust_2: "Personal & commercial licences", trust_3: "Private links that expire",
 };
 export type Key = keyof typeof en;
 const hi: Partial<Record<Key, string>> = {
@@ -36,6 +37,7 @@ const hi: Partial<Record<Key, string>> = {
   no_purchases: "आपने अभी तक कोई उत्पाद नहीं खरीदा है।", help: "सहायता केंद्र और संपर्क", refunds: "रिफ़ंड नीति", terms: "सेवा की शर्तें", privacy: "गोपनीयता नीति",
   licences: "लाइसेंस", copyright: "कॉपीराइट शिकायतें", footer_tag: "केवल डिजिटल उत्पाद। खरीद के बाद तुरंत, सुरक्षित डाउनलोड।", skip: "मुख्य सामग्री पर जाएँ", help_h: "सहायता", legal_h: "कानूनी", off: "की छूट",
   results_for: "इसके लिए परिणाम", browse_products: "उत्पाद ब्राउज़ करें",
+  description: "विवरण", after_purchase: "खरीद के बाद", after_purchase_text: "भुगतान के तुरंत बाद आपकी फ़ाइलें लाइब्रेरी में दिखेंगी। डाउनलोड लिंक निजी होते हैं और कुछ मिनटों में समाप्त हो जाते हैं; आप (डाउनलोड सीमा के भीतर) कभी भी नया लिंक बना सकते हैं।", reviews: "समीक्षाएँ", no_reviews: "अभी कोई समीक्षा नहीं", whats_included: "इसमें शामिल है", free_sample: "मुफ़्त नमूना (PDF)", view_pdf_sample: "PDF नमूना देखें", by: "लेखक", version: "संस्करण", email: "ईमेल", password: "पासवर्ड", name: "नाम", create_account: "खाता बनाएँ", forgot_password: "पासवर्ड भूल गए?", new_here: "नए हैं?", account: "खाता", total: "कुल", trust_1: "तुरंत, सुरक्षित डाउनलोड", trust_2: "व्यक्तिगत और व्यावसायिक लाइसेंस", trust_3: "निजी लिंक जो समय पर समाप्त होते हैं",
 };
 const mr: Partial<Record<Key, string>> = {
   browse: "ब्राउझ करा", login: "लॉग इन", signup: "साइन अप", logout: "लॉग आउट", cart: "कार्ट", library: "लायब्ररी", sell: "विक्री करा", admin: "अ‍ॅडमिन",
@@ -49,6 +51,7 @@ const mr: Partial<Record<Key, string>> = {
   no_purchases: "तुम्ही अजून कोणतेही उत्पादन खरेदी केलेले नाही.", help: "मदत केंद्र आणि संपर्क", refunds: "परतावा धोरण", terms: "सेवा अटी", privacy: "गोपनीयता धोरण",
   licences: "परवाने", copyright: "कॉपीराइट तक्रारी", footer_tag: "फक्त डिजिटल उत्पादने. खरेदीनंतर तात्काळ, सुरक्षित डाउनलोड.", skip: "मुख्य मजकुराकडे जा", help_h: "मदत", legal_h: "कायदेशीर", off: "सूट",
   results_for: "यासाठी निकाल", browse_products: "उत्पादने ब्राउझ करा",
+  description: "वर्णन", after_purchase: "खरेदीनंतर", after_purchase_text: "पैसे भरल्यानंतर तुमच्या फाइल्स लगेच लायब्ररीत दिसतात. डाउनलोड लिंक खाजगी असतात आणि काही मिनिटांत संपतात; (डाउनलोड मर्यादेत) तुम्ही कधीही नवीन लिंक तयार करू शकता.", reviews: "परीक्षणे", no_reviews: "अजून परीक्षण नाही", whats_included: "यात काय आहे", free_sample: "मोफत नमुना (PDF)", view_pdf_sample: "PDF नमुना पहा", by: "लेखक", version: "आवृत्ती", email: "ईमेल", password: "पासवर्ड", name: "नाव", create_account: "खाते तयार करा", forgot_password: "पासवर्ड विसरलात?", new_here: "नवीन आहात?", account: "खाते", total: "एकूण", trust_1: "तात्काळ, सुरक्षित डाउनलोड", trust_2: "वैयक्तिक आणि व्यावसायिक परवाने", trust_3: "खाजगी लिंक ज्या मुदतीनंतर संपतात",
 };
 import * as world from "./i18n_world";
 export const DICT: Record<Lang, Partial<Record<Key, string>>> = { en, hi, mr, ...world };

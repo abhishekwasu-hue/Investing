@@ -2,13 +2,18 @@
 Environment: PostgreSQL 16.15, Redis, Python 3.13, Node 22, Chromium 1243 (Playwright 1.65.1, axe-core 4.11), plus GitHub Actions (ubuntu runners, Docker). Nothing here is a live Razorpay or production test.
 | Suite | Passed | Failed | Skipped | Blocked |
 |---|---|---|---|---|
-| Backend pytest (`backend/tests`, 11 files; real PostgreSQL) | 80 | 0 | 1 (`test_s3_storage` — needs an S3 endpoint locally) | 0 |
+| Backend pytest (`backend/tests`, 12 files; real PostgreSQL; with the real factory folder available) | 83 | 0 | 1 (`test_s3_storage` — needs an S3 endpoint locally) | 0 |
+| Same suite without the factory folder | 80 | 0 | 4 (3 real-book tests + S3) | 0 |
 | Same S3 test inside the CI container stack (moto S3, PostgreSQL, Redis) | 1 | 0 | 0 | 0 |
 | Vitest (api + i18n registry) | 8 | 0 | 0 | 0 |
-| Playwright desktop + mobile (14 flows × 2 projects, incl. real-ebook audit and axe a11y) | 28 | 0 | 0 | 0 |
+| Playwright desktop + tablet (820×1180) + mobile (14 flows × 3 projects, incl. real-ebook audit and axe a11y) | 42 | 0 | 0 | 0 |
 | Alembic 0001→0005 up/down/up + `alembic check` | pass | | | |
 | `marketplace-ci` on GitHub Actions (backend+alembic check+pytest on PG16; frontend tsc/vitest/build) | success on every PR head incl. final | | | |
 | `marketplace-containers` (see below) | success on final head | | | |
+## Phase 7 additions (all executed)
+- Real EB001–EB010 integrity test: 52 files downloaded, SHA-256 equal to the factory release manifests; idempotent checkout; replayed payment; unauthorised/garbage/post-refund links rejected; refund balanced (`test_real_books.py`, see FACTORY_INTEGRATION_REPORT.md).
+- `marketplace-containers` job `production-package` runs the PRODUCTION compose + `prod_deploy.sh`, `verify_deploy.sh` (8 checks), loopback-only publishing check, `prod_backup.sh` → `prod_restore.sh` into a scratch DB (users and categories verified; live-DB overwrite refused), second deploy and `prod_rollback.sh`. Measured idle memory in CI: web 75 MiB, api 79, db 33, redis 4, nginx 5 (≈0.2 GB).
+- Defects found and fixed: per-purchase download limit (now per file); `verify_deploy.sh` judged the stack before containers were ready after rollback (now waits).
 ## Container workflow (GitHub Actions, final head) — what actually ran
 Docker images for backend and frontend built; compose stack (PostgreSQL 16, Redis, S3-compatible store, api, web, nginx) started; `/healthz` healthy through nginx; frontend served with CSP; migrations at 0005 and 25 categories seeded; register/login smoke; backend tests `test_s3_storage` + `test_core` run inside the api container against real PostgreSQL/S3/Redis; `pg_dump` → `pg_restore` into a second database with data verified. Image pulls that failed on the way and were replaced: `minio/minio` (Docker Hub), `quay.io/minio/minio` (401), `adobe/s3mock` (HTTP 500 on PutObject) → `motoserver/moto`. Not covered by this workflow: ClamAV, real object storage, HTTPS/certbot, the 10-book real files.
 ## Launch audit (real EB001–EB010 files, local throw-away DB; set published locally only to exercise the buyer flow)

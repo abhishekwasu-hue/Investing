@@ -14,6 +14,7 @@ export const es: D = {
   no_purchases: "Aún no has comprado ningún producto.", help: "Centro de ayuda y contacto", refunds: "Política de reembolso", terms: "Términos del servicio", privacy: "Política de privacidad",
   licences: "Licencias", copyright: "Reclamaciones de copyright", footer_tag: "Solo productos digitales. Descarga inmediata y segura tras la compra.", skip: "Saltar al contenido", help_h: "Ayuda", legal_h: "Legal", off: "de descuento",
   results_for: "Resultados para", browse_products: "Explorar productos",
+  description: "Descripción", after_purchase: "Después de la compra", after_purchase_text: "Tus archivos aparecen en tu Biblioteca justo después del pago. Los enlaces de descarga son privados y caducan en pocos minutos; puedes generar uno nuevo cuando quieras (dentro del límite de descargas).", reviews: "Reseñas", no_reviews: "Aún no hay reseñas", whats_included: "Qué incluye", free_sample: "Muestra gratis (PDF)", view_pdf_sample: "Ver muestra en PDF", by: "de", version: "Versión", email: "Correo electrónico", password: "Contraseña", name: "Nombre", create_account: "Crear cuenta", forgot_password: "¿Olvidaste tu contraseña?", new_here: "¿Nuevo aquí?", account: "Cuenta", total: "Total", trust_1: "Descarga inmediata y segura", trust_2: "Licencias personal y comercial", trust_3: "Enlaces privados que caducan",
 };
 export const fr: D = {
   browse: "Parcourir", login: "Se connecter", signup: "S'inscrire", logout: "Se déconnecter", cart: "Panier", library: "Bibliothèque", sell: "Vendre", admin: "Admin",
@@ -27,6 +28,7 @@ export const fr: D = {
   no_purchases: "Vous n'avez encore acheté aucun produit.", help: "Centre d'aide et contact", refunds: "Politique de remboursement", terms: "Conditions d'utilisation", privacy: "Politique de confidentialité",
   licences: "Licences", copyright: "Réclamations de droit d'auteur", footer_tag: "Produits numériques uniquement. Téléchargement immédiat et sécurisé après l'achat.", skip: "Aller au contenu", help_h: "Aide", legal_h: "Mentions légales", off: "de réduction",
   results_for: "Résultats pour", browse_products: "Parcourir les produits",
+  description: "Description", after_purchase: "Après l'achat", after_purchase_text: "Vos fichiers apparaissent dans votre bibliothèque dès le paiement. Les liens de téléchargement sont privés et expirent après quelques minutes ; vous pouvez en générer un nouveau à tout moment (dans la limite de téléchargements).", reviews: "Avis", no_reviews: "Aucun avis pour le moment", whats_included: "Contenu du pack", free_sample: "Échantillon gratuit (PDF)", view_pdf_sample: "Voir l'échantillon PDF", by: "par", version: "Version", email: "E-mail", password: "Mot de passe", name: "Nom", create_account: "Créer un compte", forgot_password: "Mot de passe oublié ?", new_here: "Nouveau ici ?", account: "Compte", total: "Total", trust_1: "Téléchargement immédiat et sécurisé", trust_2: "Licences personnelle et commerciale", trust_3: "Liens privés qui expirent",
 };
 export const de: D = {
   browse: "Stöbern", login: "Anmelden", signup: "Registrieren", logout: "Abmelden", cart: "Warenkorb", library: "Bibliothek", sell: "Verkaufen", admin: "Admin",
@@ -40,6 +42,7 @@ export const de: D = {
   no_purchases: "Sie haben noch keine Produkte gekauft.", help: "Hilfe & Kontakt", refunds: "Rückerstattungsrichtlinie", terms: "Nutzungsbedingungen", privacy: "Datenschutzerklärung",
   licences: "Lizenzen", copyright: "Urheberrechtsbeschwerden", footer_tag: "Nur digitale Produkte. Sofortiger, sicherer Download nach dem Kauf.", skip: "Zum Inhalt springen", help_h: "Hilfe", legal_h: "Rechtliches", off: "Rabatt",
   results_for: "Ergebnisse für", browse_products: "Produkte durchsuchen",
+  description: "Beschreibung", after_purchase: "Nach dem Kauf", after_purchase_text: "Ihre Dateien erscheinen direkt nach der Zahlung in Ihrer Bibliothek. Download-Links sind privat und laufen nach wenigen Minuten ab; Sie können jederzeit einen neuen erzeugen (im Rahmen des Download-Limits).", reviews: "Bewertungen", no_reviews: "Noch keine Bewertungen", whats_included: "Enthalten", free_sample: "Kostenlose Probe (PDF)", view_pdf_sample: "PDF-Probe ansehen", by: "von", version: "Version", email: "E-Mail", password: "Passwort", name: "Name", create_account: "Konto erstellen", forgot_password: "Passwort vergessen?", new_here: "Neu hier?", account: "Konto", total: "Gesamt", trust_1: "Sofortiger, sicherer Download", trust_2: "Private & kommerzielle Lizenzen", trust_3: "Private Links mit Ablaufzeit",
 };
 export const pt: D = {
   browse: "Explorar", login: "Entrar", signup: "Cadastrar-se", logout: "Sair", cart: "Carrinho", library: "Biblioteca", sell: "Vender", admin: "Admin",
@@ -53,6 +56,7 @@ export const pt: D = {
   no_purchases: "Você ainda não comprou nenhum produto.", help: "Central de ajuda e contato", refunds: "Política de reembolso", terms: "Termos de serviço", privacy: "Política de privacidade",
   licences: "Licenças", copyright: "Reclamações de direitos autorais", footer_tag: "Somente produtos digitais. Download imediato e seguro após a compra.", skip: "Ir para o conteúdo", help_h: "Ajuda", legal_h: "Legal", off: "de desconto",
   results_for: "Resultados para", browse_products: "Explorar produtos",
+  description: "Descrição", after_purchase: "Após a compra", after_purchase_text: "Seus arquivos aparecem na sua Biblioteca logo após o pagamento. Os links de download são privados e expiram em poucos minutos; você pode gerar um novo a qualquer momento (dentro do limite de downloads).", reviews: "Avaliações", no_reviews: "Ainda sem avaliações", whats_included: "O que está incluído", free_sample: "Amostra grátis (PDF)", view_pdf_sample: "Ver amostra em PDF", by: "por", version: "Versão", email: "E-mail", password: "Senha", name: "Nome", create_account: "Criar conta", forgot_password: "Esqueceu a senha?", new_here: "Novo por aqui?", account: "Conta", total: "Total", trust_1: "Download imediato e seguro", trust_2: "Licenças pessoal e comercial", trust_3: "Links privados que expiram",
 };
 export const ar: D = {
   browse: "تصفّح", login: "تسجيل الدخول", signup: "إنشاء حساب", logout: "تسجيل الخروج", cart: "السلة", library: "المكتبة", sell: "بيع", admin: "الإدارة",
@@ -66,6 +70,7 @@ export const ar: D = {
   no_purchases: "لم تشترِ أي منتج بعد.", help: "مركز المساعدة والتواصل", refunds: "سياسة الاسترداد", terms: "شروط الخدمة", privacy: "سياسة الخصوصية",
   licences: "التراخيص", copyright: "شكاوى حقوق النشر", footer_tag: "منتجات رقمية فقط. تنزيل فوري وآمن بعد الشراء.", skip: "انتقل إلى المحتوى", help_h: "مساعدة", legal_h: "قانوني", off: "خصم",
   results_for: "نتائج البحث عن", browse_products: "تصفّح المنتجات",
+  description: "الوصف", after_purchase: "بعد الشراء", after_purchase_text: "تظهر ملفاتك في مكتبتك فور الدفع. روابط التنزيل خاصة وتنتهي صلاحيتها بعد دقائق؛ ويمكنك إنشاء رابط جديد في أي وقت (ضمن حد التنزيل).", reviews: "التقييمات", no_reviews: "لا توجد تقييمات بعد", whats_included: "ما يتضمنه", free_sample: "عيّنة مجانية (PDF)", view_pdf_sample: "عرض عيّنة PDF", by: "بقلم", version: "الإصدار", email: "البريد الإلكتروني", password: "كلمة المرور", name: "الاسم", create_account: "إنشاء حساب", forgot_password: "نسيت كلمة المرور؟", new_here: "جديد هنا؟", account: "الحساب", total: "الإجمالي", trust_1: "تنزيل فوري وآمن", trust_2: "تراخيص شخصية وتجارية", trust_3: "روابط خاصة تنتهي صلاحيتها",
 };
 export const zh: D = {
   browse: "浏览", login: "登录", signup: "注册", logout: "退出", cart: "购物车", library: "我的资料库", sell: "出售", admin: "管理",
@@ -79,6 +84,7 @@ export const zh: D = {
   no_purchases: "你还没有购买任何产品。", help: "帮助中心与联系", refunds: "退款政策", terms: "服务条款", privacy: "隐私政策",
   licences: "许可", copyright: "版权投诉", footer_tag: "仅限数字产品。购买后即时、安全下载。", skip: "跳到正文", help_h: "帮助", legal_h: "法律信息", off: "优惠",
   results_for: "搜索结果：", browse_products: "浏览产品",
+  description: "简介", after_purchase: "购买之后", after_purchase_text: "付款后，文件会立即出现在你的资料库中。下载链接为私有链接，几分钟后失效；你可以随时重新生成（在下载次数限制内）。", reviews: "评价", no_reviews: "暂无评价", whats_included: "包含内容", free_sample: "免费试读（PDF）", view_pdf_sample: "查看 PDF 试读", by: "作者", version: "版本", email: "电子邮箱", password: "密码", name: "姓名", create_account: "创建账户", forgot_password: "忘记密码？", new_here: "新用户？", account: "账户", total: "合计", trust_1: "即时、安全下载", trust_2: "个人与商用许可", trust_3: "会过期的私有链接",
 };
 export const ja: D = {
   browse: "探す", login: "ログイン", signup: "新規登録", logout: "ログアウト", cart: "カート", library: "ライブラリ", sell: "販売する", admin: "管理",
@@ -92,4 +98,5 @@ export const ja: D = {
   no_purchases: "まだ購入した商品はありません。", help: "ヘルプ・お問い合わせ", refunds: "返金ポリシー", terms: "利用規約", privacy: "プライバシーポリシー",
   licences: "ライセンス", copyright: "著作権に関する申し立て", footer_tag: "デジタル商品のみ。購入後すぐに安全にダウンロードできます。", skip: "本文へスキップ", help_h: "ヘルプ", legal_h: "法的情報", off: "オフ",
   results_for: "検索結果：", browse_products: "商品を探す",
+  description: "説明", after_purchase: "購入後", after_purchase_text: "お支払い後すぐにファイルがライブラリに表示されます。ダウンロードリンクは非公開で数分で失効しますが、（ダウンロード回数の範囲内で）いつでも再発行できます。", reviews: "レビュー", no_reviews: "まだレビューはありません", whats_included: "内容", free_sample: "無料サンプル（PDF）", view_pdf_sample: "PDFサンプルを見る", by: "著者", version: "バージョン", email: "メールアドレス", password: "パスワード", name: "お名前", create_account: "アカウント作成", forgot_password: "パスワードをお忘れですか？", new_here: "初めての方は", account: "アカウント", total: "合計", trust_1: "即時・安全なダウンロード", trust_2: "個人・商用ライセンス", trust_3: "期限付きの非公開リンク",
 };

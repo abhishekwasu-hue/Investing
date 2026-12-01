@@ -144,8 +144,8 @@ test("SEO: robots, sitemap (published only), product JSON-LD escaped", async ({ 
 
 test("dashboards are English-only even when the storefront language is Marathi", async ({ page }) => {
   await page.goto("/"); await page.getByLabel("Language").selectOption("mr"); await expect(page.locator("html")).toHaveAttribute("lang", "mr");
-  await page.goto("/login"); await page.getByLabel("ईमेल", { exact: false }).or(page.getByLabel("Email")).first().fill("admin@example.com"); await page.getByLabel("Password").fill("e2e-admin-password");
-  await page.getByRole("button", { name: "Log in" }).click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.getByRole("button", { name: "Log in" }).click(); await page.waitForURL("/");
+  await page.goto("/login"); await page.locator("input[type=email]").fill("admin@example.com"); await page.locator("input[type=password]").fill("e2e-admin-password");
+  await page.locator("form button.btn").click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.locator("form button.btn").click(); await page.waitForURL("/");
   await page.goto("/admin");
   await expect(page.getByRole("heading", { name: "Admin control centre" })).toBeVisible();
   await expect(page.locator("html")).toHaveAttribute("lang", "en");

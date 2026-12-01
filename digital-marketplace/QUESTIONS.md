@@ -18,3 +18,4 @@
 17. Razorpay test keys + webhook secret (docs/RAZORPAY_SETUP.md), then KYC/live activation [sandbox only].
 18. Hosting target + antivirus + SMTP + managed S3-compatible storage (MinIO public images withdrawn) [local/CI test-grade only].
 19. VPS audit/deploy approval (instructions in docs/DEPLOYMENT.md; nothing executed on the VPS).
+20. Approve production deployment to the Hostinger VPS (read-only audit first per docs/PRODUCTION_DEPLOYMENT.md §0): hostname/DNS, free loopback port, Docker present?, backup destination off-VPS [package ready; nothing run on the VPS].

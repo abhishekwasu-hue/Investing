@@ -1,5 +1,5 @@
 export type Price = { currency: string; license_kind: string; amount_minor: number; compare_at_minor: number | null };
-export type Product = { id: number; slug: string; title: string; author: string; language: string; kind: string; prices: Price[]; has_cover: boolean;
+export type Product = { cover_slugs?: string[]; id: number; slug: string; title: string; author: string; language: string; kind: string; prices: Price[]; has_cover: boolean;
   category: { slug: string; names: Record<string, string> } | null; shop: { slug: string; name: string } | null; is_featured: boolean; version: string | null;
   description?: string; files?: { filename: string; size_bytes: number; page_count: number | null }[]; previews?: { id: number; kind: string }[];
   bundle_items?: { id: number; slug: string; title: string; author: string; has_cover: boolean; pages: number | null; sample_preview_id: number | null }[]; review_count?: number; avg_rating?: number | null; related?: Product[]; attributes?: Record<string, unknown>; ai_declaration?: Record<string, unknown> };

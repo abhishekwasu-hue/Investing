@@ -1,0 +1,55 @@
+# PRODUCTION stack for a shared VPS. Run as its OWN compose project:  docker compose -p amw-marketplace -f docker-compose.prod.yml --env-file .env.production <cmd>
+# Isolation guarantees: no host ports except ONE loopback port for the internal nginx; own network; own named volumes; nothing is shared with
+# AMW Trading, BagMitra or any other service on the host. TLS is terminated by the host's existing reverse proxy (see host-nginx-amw.conf.example).
+name: amw-marketplace
+x-logging: &logging
+  driver: json-file
+  options: { max-size: "10m", max-file: "5" }
+services:
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment: { POSTGRES_USER: amw, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}", POSTGRES_DB: amw }
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: { test: ["CMD-SHELL", "pg_isready -U amw -d amw"], interval: 10s, timeout: 5s, retries: 10 }
+    mem_limit: 1g
+    logging: *logging
+  redis:
+    image: redis:7
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "128mb", "--maxmemory-policy", "allkeys-lru"]
+    volumes: [redisdata:/data]
+    healthcheck: { test: ["CMD", "redis-cli", "ping"], interval: 10s, timeout: 3s, retries: 10 }
+    mem_limit: 192m
+    logging: *logging
+  api:
+    build: ../backend
+    image: amw-marketplace-api:${AMW_IMAGE_TAG:-current}
+    restart: unless-stopped
+    env_file: [.env.production]
+    environment:
+      AMW_DATABASE_URL: "postgresql+psycopg://amw:${POSTGRES_PASSWORD}@db:5432/amw"
+      AMW_REDIS_URL: "redis://redis:6379/0"
+      AMW_STORAGE_ROOT: /data/private_storage
+    volumes: [files:/data/private_storage]
+    depends_on: { db: { condition: service_healthy }, redis: { condition: service_healthy } }
+    healthcheck: { test: ["CMD", "curl", "-fs", "http://localhost:8000/healthz"], interval: 15s, timeout: 5s, retries: 5, start_period: 40s }
+    mem_limit: 768m
+    logging: *logging
+  web:
+    build: { context: ../frontend, args: { BACKEND_URL: "http://api:8000" } }
+    image: amw-marketplace-web:${AMW_IMAGE_TAG:-current}
+    restart: unless-stopped
+    environment: { SITE_URL: "${AMW_PUBLIC_URL:?set AMW_PUBLIC_URL}" }
+    depends_on: [api]
+    mem_limit: 512m
+    logging: *logging
+  nginx:
+    image: nginx:1.27
+    restart: unless-stopped
+    volumes: ["./nginx.conf:/etc/nginx/conf.d/default.conf:ro"]
+    ports: ["127.0.0.1:${AMW_HTTP_PORT:-18080}:80"]   # loopback only; the host proxy forwards the public hostname here
+    depends_on: [web, api]
+    mem_limit: 64m
+    logging: *logging
+volumes: { pgdata: {}, redisdata: {}, files: {} }

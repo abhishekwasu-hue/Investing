@@ -30,7 +30,7 @@ test("customer journey on the real ebook set: discover → buy → library → a
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Business E-book Set"); await expect(page.getByText("₹499.00").first()).toBeVisible(); await expect(page.getByText("₹2,000.00").first()).toBeVisible();
   await expect(page.getByText("75% off").first()).toBeVisible(); await expect(page.getByText(/Sharayu Gaigole/).first()).toBeVisible(); await expect(page.getByText(/USD/)).toHaveCount(0); // no invented international price
   await expect(page.getByText(/Publication Blockers/i)).toHaveCount(0); // internal workflow data stays private
-  await expect(page.getByRole("heading", { name: /What.s included \(10 titles\)/ })).toBeVisible(); await expect(page.getByRole("img", { name: /Cover of AI Marketing Playbook/ })).toBeVisible(); await expect(page.getByRole("link", { name: "Free sample (PDF)" })).toHaveCount(10);
+  await expect(page.getByRole("heading", { name: /What.s included \(10\)/ })).toBeVisible(); await expect(page.getByRole("img", { name: /Cover of AI Marketing Playbook/ })).toBeVisible(); await expect(page.getByRole("link", { name: "Free sample (PDF)" })).toHaveCount(10);
   await noHScroll(page); await a11y(page, "product"); await shot(page, tag, "04-product");
   const email = `real-${tag}-${Date.now()}@example.com`;
   await page.getByRole("button", { name: "Add to cart" }).click(); await expect(page).toHaveURL(/login/);

@@ -209,3 +209,15 @@ def test_profile_update_and_change_password(client, customer, ch):
     assert client.post("/api/auth/change-password", headers=ch, json={"current_password": "correct-horse-battery", "new_password": "a-brand-new-password"}).status_code == 200
     assert client.get("/api/auth/me", headers=ch).status_code == 401  # sessions revoked
     assert client.post("/api/auth/login", json={"email": customer.email, "password": "a-brand-new-password"}).status_code == 200
+
+
+def test_razorpay_order_paid_and_authorized_events(monkeypatch):
+    import hashlib, hmac, json
+    from app.config import settings
+    from app.payments.razorpay import RazorpayProvider
+    for k, v in (("razorpay_key_id", "rzp_test_abc"), ("razorpay_key_secret", "s"), ("razorpay_webhook_secret", "whsec")):
+        monkeypatch.setattr(settings, k, v)
+    def ev(name):
+        body = json.dumps({"event": name, "payload": {"payment": {"entity": {"id": "pay_1", "order_id": "order_1", "amount": 100, "currency": "INR"}}}}).encode()
+        return RazorpayProvider().verify_webhook(body, {"x-razorpay-signature": hmac.new(b"whsec", body, hashlib.sha256).hexdigest(), "x-razorpay-event-id": "e1"}).type
+    assert ev("order.paid") == "payment.captured" and ev("payment.failed") == "payment.failed" and ev("payment.authorized").startswith("ignored.")

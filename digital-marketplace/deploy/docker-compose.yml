@@ -9,7 +9,7 @@ services:
     image: redis:7
     healthcheck: { test: ["CMD", "redis-cli", "ping"], interval: 5s, retries: 10 }
   minio:   # S3-compatible private storage for local testing (use AMW_STORAGE_BACKEND=s3)
-    image: minio/minio
+    image: quay.io/minio/minio
     command: server /data --console-address ":9001"
     environment: { MINIO_ROOT_USER: "${MINIO_USER:-minio}", MINIO_ROOT_PASSWORD: "${MINIO_PASSWORD:-minio-change-me}" }
     volumes: [miniodata:/data]

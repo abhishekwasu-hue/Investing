@@ -42,8 +42,9 @@ class RazorpayProvider:
         if not settings.razorpay_webhook_secret or not hmac.compare_digest(headers.get("x-razorpay-signature", ""), expected):
             raise InvalidSignature("bad signature")
         d = json.loads(raw)
+        # payment.captured / order.paid both mean "money captured for our order"; payment.failed = failure; others (e.g. payment.authorized) are ignored.
+        etype = {"payment.captured": "payment.captured", "order.paid": "payment.captured", "payment.failed": "payment.failed"}.get(d["event"], "ignored." + d["event"])
         ent = d["payload"]["payment"]["entity"]
-        etype = {"payment.captured": "payment.captured", "payment.failed": "payment.failed"}.get(d["event"], d["event"])
         return ProviderEvent(event_id=headers.get("x-razorpay-event-id", ""), type=etype, provider_order_id=ent["order_id"],
                              provider_payment_id=ent["id"], amount_minor=int(ent["amount"]), currency=ent["currency"],
                              failure_reason=ent.get("error_description"), raw=d)

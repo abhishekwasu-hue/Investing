@@ -49,7 +49,7 @@ jobs:
           docker compose ps
       - name: Create bucket (MinIO)
         run: |
-          docker run --rm --network deploy_default --entrypoint /bin/sh minio/mc -c "mc alias set m http://minio:9000 minio minio-change-me && mc mb --ignore-existing m/amw-files"
+          docker run --rm --network deploy_default --entrypoint /bin/sh quay.io/minio/mc -c "mc alias set m http://minio:9000 minio minio-change-me && mc mb --ignore-existing m/amw-files"
       - name: Migrations applied and taxonomy seeded
         run: |
           docker compose exec -T db psql -U amw -d amw -tc "select version_num from alembic_version" | grep -q 0005

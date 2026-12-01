@@ -12,3 +12,9 @@
 11. Email provider (SMTP/SES) for password reset and notifications [console mailer in dev; production refuses to start mailing without SMTP]. Email verification at signup not implemented.
 12. Affiliate commission rate and payout terms [rule scope "affiliate" is inactive until the owner role approves a rate; payouts disabled].
 13. Featured-listing fees and customer subscription pricing [not built: need approved prices and billing provider].
+14. Publish the ten-book set? Owner must clear publication blockers (approval, copyright/licence declaration per book, human editorial review, EB006 finance review, EB010 legal/tax review) [drafts only; nothing public].
+15. USD price for the set and publishing imprint [OPEN in factory COMMERCIAL_TERMS; no international price shown].
+16. Merge factory branch ccr-0b0b0dcc-uue4vt (real EB001–EB010 files) into main, or supply the ebooks/ folder [read-only use so far].
+17. Razorpay test keys + webhook secret (docs/RAZORPAY_SETUP.md), then KYC/live activation [sandbox only].
+18. Hosting target + antivirus + SMTP + managed S3-compatible storage (MinIO public images withdrawn) [local/CI test-grade only].
+19. VPS audit/deploy approval (instructions in docs/DEPLOYMENT.md; nothing executed on the VPS).

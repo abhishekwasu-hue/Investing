@@ -3,3 +3,6 @@ Code map: docs/ARCHITECTURE.md. Gates that must stay closed until verified: `AMW
 
 ## Resume point
 Branch ccr-01cd93fc-zwura6 (main contains PR #1). Read TASK_QUEUE.md "Pending". Local services for E2E: PostgreSQL 16 (`pg_ctlcluster 16 main start`; dbs amw_test/amw_e2e/amw_mig/amw_perf, user amw/amw), `scripts/e2e_prepare.py`, uvicorn :8000 with AMW_LOGIN_RATE_LIMIT_PER_MINUTE=100, `next start` :3000, CHROMIUM_PATH=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome. A new container needs `pip install -r backend/requirements.txt pytest` and `npm ci`.
+
+## Launch-readiness resume point (2026-12-01)
+Open PR #5 on branch ccr-01cd93fc-zwura6 (merge when `marketplace-ci` AND `marketplace-containers` are green). Real factory files: `git archive origin/ccr-0b0b0dcc-uue4vt digital-product-factory/ebooks | tar -x -C <scratch>` then `python -m app.cli import-factory-set <scratch>/digital-product-factory/ebooks`. Audit e2e: `FACTORY_EBOOKS_DIR=<that folder> python scripts/e2e_prepare.py` (local DB only; it also publishes the set locally), start API/web, `npx playwright test e2e/launch_audit.spec.ts` (writes screenshots/audit/). Never publish the set on a shared system without the owner clearing blockers.

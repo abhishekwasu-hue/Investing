@@ -36,4 +36,17 @@ with SessionLocal() as db:
     ps.make_pdf_sample(db, p, 2)
     p.status = "published"
     db.commit()
+REAL = os.environ.get("FACTORY_EBOOKS_DIR")
+if REAL:  # LOCAL THROW-AWAY DB ONLY: real factory books imported as drafts, then the set is published locally so the purchase flow can be exercised
+    from app.services.factory_adapter import import_book_set
+    with SessionLocal() as db:
+        rep = import_book_set(db, REAL, None)
+        assert rep["bundle"], rep
+        b = db.get(m.Product, rep["bundle"]["product_id"])
+        b.attributes = {**b.attributes, "publication_blockers": []}
+        b.status, b.is_featured = "published", True
+        from datetime import datetime, timezone
+        b.published_at = datetime.now(timezone.utc)
+        db.commit()
+        print("real factory set imported; bundle published in this LOCAL test DB only:", rep["bundle"])
 print("e2e db ready")

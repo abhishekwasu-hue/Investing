@@ -19,3 +19,7 @@
 | 2026-12-01 | Dashboards (/admin, /seller) forced to English; no language switcher there | Owner instruction: global project, dashboards English only |
 | 2026-12-01 | Owner: keep hi/mr, allow more languages later → i18n registry with per-key English fallback and RTL dir | Adding a language = one registry entry + dictionary |
 | 2026-12-01 | Added global UI languages es, fr, de, pt, ar(RTL), zh, ja (storefront only) | Owner: "add global languages"; chosen as widest-reach set beyond hi/mr; more can be added via registry |
+| 2026-12-01 | Factory books imported with approval_status `pending_owner_approval` + publication blockers | Real builds are QA-checked but not owner-approved; the importer must not assert approval or copyright |
+| 2026-12-01 | Set (bundle) is the only sale unit; single books carry no price | Owner decision: set ₹499 (list ₹2,000), no per-book/USD price |
+| 2026-12-01 | Internal workflow attributes hidden from public API | Audit finding: blockers leaked on product page |
+| 2026-12-01 | Local/CI S3 = adobe/s3mock; boto3 `when_required` checksums | MinIO public images withdrawn; new boto3 checksum defaults break S3-compatible stores |

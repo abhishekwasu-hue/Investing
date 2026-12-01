@@ -67,10 +67,19 @@ def reviews(slug: str, db: Session = Depends(get_db)):
             for r in db.query(m.Review).filter_by(product_id=p.id, status="visible").order_by(m.Review.id.desc())]
 
 
+def _publicly_visible(db: Session, p: m.Product | None) -> bool:
+    """Published products, plus items of a PUBLISHED bundle (their covers/samples are shown on the bundle page)."""
+    if not p:
+        return False
+    if p.status == "published":
+        return True
+    return db.query(m.BundleItem).join(m.Product, m.Product.id == m.BundleItem.bundle_id).filter(m.BundleItem.item_id == p.id, m.Product.status == "published").first() is not None
+
+
 @router.get("/products/{slug}/cover")
 def cover(slug: str, db: Session = Depends(get_db)):
-    p = db.query(m.Product).filter_by(slug=slug, status="published").first()
-    if not p or not p.cover_key:
+    p = db.query(m.Product).filter_by(slug=slug).first()
+    if not _publicly_visible(db, p) or not p.cover_key:
         raise HTTPException(404)
     return FileResponse(get_storage().open_path(p.cover_key), headers={"X-Content-Type-Options": "nosniff", "Cache-Control": "public, max-age=3600"})
 
@@ -79,7 +88,7 @@ def cover(slug: str, db: Session = Depends(get_db)):
 def preview(preview_id: int, db: Session = Depends(get_db)):
     pv = db.get(m.ProductPreview, preview_id)
     p = db.get(m.Product, pv.product_id) if pv else None
-    if not pv or p.status != "published":
+    if not pv or not _publicly_visible(db, p):
         raise HTTPException(404)
     return FileResponse(get_storage().open_path(pv.storage_key), media_type="application/pdf" if pv.kind == "pdf_sample" else "image/png",
                         headers={"X-Content-Type-Options": "nosniff"})
@@ -90,7 +99,7 @@ def shop(slug: str, db: Session = Depends(get_db)):
     s = db.query(m.Shop).filter_by(slug=slug).first()
     if not s or s.seller.status != "active":
         raise HTTPException(404)
-    return {"slug": s.slug, "name": s.name, "description": s.description}
+    return {"slug": s.slug, "name": s.name, "description": s.description, "has_logo": bool(s.logo_key), "has_banner": bool(s.banner_key)}
 
 
 @router.get("/home-content")

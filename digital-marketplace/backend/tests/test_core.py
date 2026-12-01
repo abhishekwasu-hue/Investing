@@ -267,8 +267,10 @@ def test_pdf_sample_preview(client, ah, category):
     assert r.status_code == 200 and len(PdfReader(io.BytesIO(r.content)).pages) == 3
 
 
-def test_rate_limit_login(client):
+def test_rate_limit_login(client, monkeypatch):
+    from app.config import settings
     from app.security import reset_rate_limits
+    monkeypatch.setattr(settings, "login_rate_limit_per_minute", 10)  # independent of the environment (CI/E2E raise it)
     reset_rate_limits()
     codes = [client.post("/api/auth/login", json={"email": "a@example.com", "password": "x" * 12}).status_code for _ in range(12)]
     assert 429 in codes
@@ -281,6 +283,7 @@ def test_rate_limit_uses_redis_when_configured(client, monkeypatch):
         pytest.skip("redis-server not installed")
     from app import security
     from app.config import settings
+    monkeypatch.setattr(settings, "login_rate_limit_per_minute", 10)
     proc = subprocess.Popen(["redis-server", "--port", "6390", "--save", ""], stdout=subprocess.DEVNULL)
     try:
         time.sleep(0.8)

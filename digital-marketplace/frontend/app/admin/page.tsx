@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { api, ApiError, money } from "@/lib/api";
 import { LANGS } from "@/lib/i18n";
 
-const TABS = ["Overview", "Products", "Orders", "Moderation", "Sellers", "Commission", "Categories", "Homepage", "Ledger", "Audit"] as const;
+const TABS = ["Overview", "Products", "Orders", "Moderation", "Sellers", "Commission", "Categories", "Homepage", "Coupons", "Support", "System", "Ledger", "Audit"] as const;
 
 export default function Admin() {
   const router = useRouter();
@@ -25,6 +25,9 @@ export default function Admin() {
       if (tab === "Sellers") setD(await api("/api/admin/sellers"));
       if (tab === "Commission") setD(await api("/api/admin/commission-rules"));
       if (tab === "Categories") setD(await api("/api/admin/categories"));
+      if (tab === "Coupons") setD(await api("/api/admin/coupons"));
+      if (tab === "Support") { const [t, c] = await Promise.all([api("/api/admin/tickets"), api("/api/admin/copyright-complaints")]); setD({ tickets: t, complaints: c }); }
+      if (tab === "System") { const [h, u, j] = await Promise.all([api("/api/admin/health"), api("/api/admin/users").catch(() => null), api("/api/admin/ai/jobs").catch(() => [])]); setD({ health: h, users: u, jobs: j }); }
       if (tab === "Homepage") setD(await api("/api/home-content"));
       if (tab === "Ledger") setD(await api("/api/admin/ledger/reconciliation"));
       if (tab === "Audit") setD(await api("/api/admin/audit-logs"));
@@ -47,7 +50,7 @@ export default function Admin() {
     {tab === "Overview" && d && <div className="flex flex-col gap-4"><div className="grid sm:grid-cols-4 gap-3 text-sm">
       <div className="card p-3">Customers<b className="block text-lg">{d.customers}</b></div><div className="card p-3">Sellers<b className="block text-lg">{d.sellers}</b></div>
       <div className="card p-3">Orders<b className="block text-lg">{Object.values<number>(d.orders_by_status).reduce((a, b) => a + b, 0)}</b></div><div className="card p-3">Products<b className="block text-lg">{Object.values<number>(d.products_by_status).reduce((a, b) => a + b, 0)}</b></div></div>
-      {Object.keys(d.by_currency).length === 0 && <p className="card p-4 text-ink/70">No transactions yet. Financial figures are computed from real ledger entries only.</p>}
+      {Object.keys(d.by_currency).length === 0 && <p className="card p-4 text-ink/85">No transactions yet. Financial figures are computed from real ledger entries only.</p>}
       {Object.entries<any>(d.by_currency).map(([c, v]) => <div key={c} className="grid sm:grid-cols-5 gap-3 text-sm">
         {[["GMV", v.gmv_minor], ["Platform commission", v.platform_commission_minor], ["Direct revenue", v.direct_revenue_minor], ["Refunds", v.refunds_minor], ["Owed to sellers", v.seller_payable_unsettled_minor]].map(([k, n]) => <div key={k as string} className="card p-3">{k} ({c})<b className="block text-lg">{money(n as number, c)}</b></div>)}</div>)}</div>}
     {tab === "Products" && d && <div className="flex flex-col gap-4">
@@ -72,7 +75,7 @@ export default function Admin() {
       {d.length === 0 && <tr><td className="p-3" colSpan={4}>No orders yet.</td></tr>}
       {d.map((o: any) => <tr key={o.number} className="border-t"><td className="p-2">{o.number}</td><td>{o.status}</td><td>{money(o.total_minor, o.currency)}</td>
         <td>{["paid", "partially_refunded"].includes(o.status) && <button className="underline" onClick={() => { const r = prompt("Refund reason (full refund)"); if (r !== null) act(`/api/admin/orders/${o.number}/refund`, { reason: r }); }}>Refund</button>}</td></tr>)}</tbody></table></div>}
-    {tab === "Moderation" && d && <ul className="flex flex-col gap-2">{d.length === 0 && <li className="card p-4">Nothing awaiting action.</li>}{d.map((x: any) => <li key={x.id} className="card p-3 flex flex-wrap justify-between items-center gap-2"><div><b>{x.title}</b> <span className="text-xs rounded bg-[#eee8dc] px-2 py-0.5">{x.status}</span><div className="text-xs text-ink/60">{x.source ?? ""} {x.shop?.name ?? "first-party"}</div></div>
+    {tab === "Moderation" && d && <ul className="flex flex-col gap-2">{d.length === 0 && <li className="card p-4">Nothing awaiting action.</li>}{d.map((x: any) => <li key={x.id} className="card p-3 flex flex-wrap justify-between items-center gap-2"><div><b>{x.title}</b> <span className="text-xs rounded bg-[#eee8dc] px-2 py-0.5">{x.status}</span><div className="text-xs text-ink/80">{x.source ?? ""} {x.shop?.name ?? "first-party"}</div></div>
       <div className="flex gap-2">{x.status === "pending_review" && <><button className="btn" onClick={() => act(`/api/admin/products/${x.id}/approve`)}>Approve</button><button className="btn btn-ghost" onClick={() => act(`/api/admin/products/${x.id}/reject`, { reason: prompt("Reason") ?? "" })}>Reject</button></>}
         {x.status === "approved" && <button className="btn" onClick={() => confirm(`Publish “${x.title}” to the public store?`) && act(`/api/admin/products/${x.id}/publish`)}>Publish</button>}
         {x.status === "draft" && <button className="btn btn-ghost" onClick={() => act(`/api/admin/products/${x.id}/submit`)}>Submit for review</button>}</div></li>)}</ul>}
@@ -87,15 +90,33 @@ export default function Admin() {
         <input name="hi" className="input" placeholder="हिन्दी नाव" aria-label="Hindi name" /><input name="mr" className="input" placeholder="मराठी नाव" aria-label="Marathi name" />
         <select name="parent" className="input" aria-label="Parent"><option value="">No parent (top level)</option>{d.map((c: any) => <option key={c.id} value={c.id}>{c.names.en}</option>)}</select>
         <input name="fmts" className="input sm:col-span-2" placeholder="formats e.g. pdf, epub" aria-label="Formats" /><button className="btn">Add category</button></form>
-      <ul className="grid sm:grid-cols-2 gap-2">{d.map((c: any) => <li key={c.id} className="card p-3 text-sm"><b>{c.names.en}</b> <span className="text-ink/60">{c.slug}{c.parent_id ? " · sub" : ""}</span><div className="text-ink/60">{c.supported_formats.join(", ") || "any format"} · {c.attributes.length} attributes</div></li>)}</ul></div>}
+      <ul className="grid sm:grid-cols-2 gap-2">{d.map((c: any) => <li key={c.id} className="card p-3 text-sm"><b>{c.names.en}</b> <span className="text-ink/80">{c.slug}{c.parent_id ? " · sub" : ""}</span><div className="text-ink/80">{c.supported_formats.join(", ") || "any format"} · {c.attributes.length} attributes</div></li>)}</ul></div>}
     {tab === "Homepage" && d && <form className="card p-4 flex flex-col gap-3 max-w-xl" onSubmit={async (e) => { e.preventDefault(); const f = new FormData(e.currentTarget); const hero: any = {};
       for (const l of ["en", "hi", "mr"]) { const v = { kicker: f.get(l + "_k"), title: f.get(l + "_t"), sub: f.get(l + "_s") }; if (v.kicker || v.title || v.sub) hero[l] = Object.fromEntries(Object.entries(v).filter(([, x]) => x)); }
       try { await api("/api/admin/settings/home", { method: "PUT", body: { hero } }); setMsg("Homepage saved"); } catch (x) { setMsg((x as Error).message); } }}>
-      <p className="text-sm text-ink/70">Leave blank to use built-in text. Featured products are set from the product list (feature flag).</p>
+      <p className="text-sm text-ink/85">Leave blank to use built-in text. Featured products are set from the product list (feature flag).</p>
       {["en", "hi", "mr"].map((l) => <fieldset key={l} className="flex flex-col gap-2"><legend className="font-semibold uppercase">{l}</legend>
         <input name={l + "_k"} className="input" placeholder="Kicker" defaultValue={d.hero?.[l]?.kicker} aria-label={l + " kicker"} /><input name={l + "_t"} className="input" placeholder="Headline" defaultValue={d.hero?.[l]?.title} aria-label={l + " headline"} />
         <input name={l + "_s"} className="input" placeholder="Sub-heading" defaultValue={d.hero?.[l]?.sub} aria-label={l + " sub"} /></fieldset>)}
       <button className="btn">Save homepage</button></form>}
+    {tab === "Coupons" && d && <div className="flex flex-col gap-3">
+      <form className="card p-4 grid sm:grid-cols-5 gap-2" onSubmit={async (e) => { e.preventDefault(); const f = new FormData(e.currentTarget); const kind = String(f.get("kind"));
+        const raw = parseFloat(String(f.get("value"))); try { await api("/api/admin/coupons", { method: "POST", body: { code: f.get("code"), kind, value: kind === "percent" ? Math.round(raw * 100) : Math.round(raw * 100), currency: kind === "fixed" ? f.get("cur") : null, max_uses: f.get("max") ? Number(f.get("max")) : null } }); (e.target as HTMLFormElement).reset(); await load(); setMsg("Coupon created."); } catch (x) { setMsg((x as Error).message); } }}>
+        <input name="code" className="input" placeholder="CODE" required aria-label="Coupon code" /><select name="kind" className="input" aria-label="Coupon type"><option value="percent">Percent off</option><option value="fixed">Fixed amount</option></select>
+        <input name="value" className="input" placeholder="Value (10 = 10% or 50.00)" required inputMode="decimal" aria-label="Coupon value" /><select name="cur" className="input" aria-label="Currency for fixed coupons"><option>INR</option><option>USD</option></select>
+        <input name="max" className="input" placeholder="Max uses (optional)" inputMode="numeric" aria-label="Max uses" /><button className="btn sm:col-span-5">Create coupon</button></form>
+      <ul className="flex flex-col gap-2">{d.length === 0 && <li className="card p-4">No coupons yet.</li>}{d.map((c: any) => <li key={c.id} className="card p-3 flex flex-wrap justify-between gap-2"><span><b>{c.code}</b> · {c.kind === "percent" ? `${c.value / 100}%` : money(c.value, c.currency)} · used {c.used}{c.max_uses ? `/${c.max_uses}` : ""}{c.shop_id ? " · seller coupon" : ""}</span>
+        <button className="underline" onClick={() => act(`/api/admin/coupons/${c.id}/toggle`)}>{c.active ? "Deactivate" : "Activate"}</button></li>)}</ul></div>}
+    {tab === "Support" && d && <div className="flex flex-col gap-4"><section><h2 className="font-bold mb-2">Customer tickets</h2><ul className="flex flex-col gap-2">{d.tickets.length === 0 && <li className="card p-4">No tickets.</li>}
+      {d.tickets.map((t: any) => <li key={t.id} className="card p-3"><div className="flex flex-wrap justify-between gap-2"><b>{t.subject}</b><span className="text-xs rounded bg-[#eee8dc] px-2 py-0.5">{t.kind} · {t.status}</span></div><p className="text-sm text-ink/85">{t.email}</p><p className="mt-1 whitespace-pre-line">{t.body}</p>
+        <div className="mt-2 flex gap-2">{["in_progress", "resolved"].map((s) => <button key={s} className="btn btn-ghost" onClick={() => act(`/api/admin/tickets/${t.id}/status`, { status: s })}>{s === "resolved" ? "Mark resolved" : "In progress"}</button>)}</div></li>)}</ul></section>
+      <section><h2 className="font-bold mb-2">Copyright complaints</h2><ul className="flex flex-col gap-2">{d.complaints.length === 0 && <li className="card p-4">No complaints.</li>}
+      {d.complaints.map((c: any) => <li key={c.id} className="card p-3"><b>Product #{c.product_id}</b> · {c.name} · {c.status}<p className="mt-1">{c.details}</p>{c.status === "open" && <div className="mt-2 flex gap-2"><button className="btn" onClick={() => confirm("Uphold complaint and take the product down?") && act(`/api/admin/copyright-complaints/${c.id}/resolve`, { outcome: "upheld" })}>Uphold (take down)</button><button className="btn btn-ghost" onClick={() => act(`/api/admin/copyright-complaints/${c.id}/resolve`, { outcome: "dismissed" })}>Dismiss</button></div>}</li>)}</ul></section></div>}
+    {tab === "System" && d && <div className="flex flex-col gap-4"><div className="grid sm:grid-cols-4 gap-3 text-sm"><div className="card p-3">Database<b className="block text-lg">{d.health.database}</b></div><div className="card p-3">Stored files<b className="block text-lg">{d.health.storage_files}</b></div>
+      <div className="card p-3">Storage used<b className="block text-lg">{(d.health.storage_bytes / 1048576).toFixed(1)} MB</b></div><div className="card p-3">Unscanned files<b className="block text-lg">{d.health.unscanned_files}</b></div></div>
+      {d.health.unscanned_files > 0 && <p className="card p-3 text-sm bg-[#fff4d6]">Files are stored as <b>unscanned</b> until an antivirus (ClamAV) is configured; production should set AMW_REQUIRE_CLEAN_SCAN=true.</p>}
+      <section><h2 className="font-bold mb-2">AI jobs</h2><p className="text-sm text-ink/85">{d.jobs.length} job(s). AI is disabled unless a provider is configured; every output needs human approval.</p></section>
+      {d.users && <section><h2 className="font-bold mb-2">Accounts ({d.users.length})</h2><div className="overflow-x-auto"><table className="w-full text-sm card"><tbody>{d.users.map((u: any) => <tr key={u.id} className="border-t"><td className="p-2">{u.email}</td><td>{u.role}</td><td>{u.mfa_enabled ? "MFA on" : "MFA off"}</td></tr>)}</tbody></table></div></section>}</div>}
     {tab === "Ledger" && d && <p className="card p-4">{d.ok ? "✔ Ledger balanced: every transaction nets to zero and every paid order reconciles." : `✖ Discrepancies: ${JSON.stringify(d)}`}</p>}
     {tab === "Audit" && d && <div className="overflow-x-auto"><table className="w-full text-sm card"><tbody>{d.map((a: any) => <tr key={a.id} className="border-t"><td className="p-2">{new Date(a.created_at).toLocaleString()}</td><td>{a.action}</td><td>{a.target}</td><td>user {a.actor_id ?? "—"}</td></tr>)}</tbody></table></div>}
   </div>);

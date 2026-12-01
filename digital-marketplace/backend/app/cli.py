@@ -1,4 +1,4 @@
-"""python -m app.cli <command>: init-db | create-admin EMAIL ROLE | import-factory DIR"""
+"""python -m app.cli <command>: init-db | create-admin EMAIL ROLE | import-factory DIR | import-factory-set EBOOKS_DIR"""
 import getpass
 import json
 import sys
@@ -29,6 +29,10 @@ def main():
             root = sys.argv[2]
             mf = json.load(open(f"{root}/manifest.json"))
             print(fs.import_package(db, mf, fs.dir_loader(root), None))
+        elif cmd == "import-factory-set":
+            from .services.factory_adapter import import_book_set
+            import pprint
+            pprint.pprint(import_book_set(db, sys.argv[2]))
         else:
             print(__doc__)
 

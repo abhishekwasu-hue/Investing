@@ -6,7 +6,7 @@ export default function Footer() {
   const { t } = useLang();
   return (
     <footer className="border-t border-[#e6e1d8] bg-white mt-10"><div className="mx-auto max-w-6xl px-4 py-8 grid gap-6 sm:grid-cols-3 text-sm">
-      <div><b>AMW Digital Marketplace</b><p className="text-ink/70 mt-1">{t("footer_tag")}</p></div>
+      <div><b>AMW Digital Marketplace</b><p className="text-ink/85 mt-1">{t("footer_tag")}</p></div>
       <div className="flex flex-col gap-1"><b>{t("help_h")}</b><Link href="/help">{t("help")}</Link><Link href="/legal/refunds">{t("refunds")}</Link><Link href="/legal/copyright">{t("copyright")}</Link></div>
       <div className="flex flex-col gap-1"><b>{t("legal_h")}</b><Link href="/legal/terms">{t("terms")}</Link><Link href="/legal/privacy">{t("privacy")}</Link><Link href="/legal/licenses">{t("licences")}</Link></div>
     </div></footer>

@@ -159,3 +159,65 @@ def test_personalised_pdf_watermark(client, ah, ch, category):
     pdf = PdfReader(io.BytesIO(r.content))
     assert len(pdf.pages) == 3 and all("buyer@example.com" in pg.extract_text() for pg in pdf.pages)
     assert r.content != buf.getvalue()
+
+
+def _razorpay_env(monkeypatch):
+    import httpx
+    from app.config import settings
+    for k, v in (("payment_provider", "razorpay"), ("razorpay_key_id", "rzp_test_abc"), ("razorpay_key_secret", "secret_xyz"), ("razorpay_webhook_secret", "whsec")):
+        monkeypatch.setattr(settings, k, v)
+    sent = {}
+
+    def fake_post(url, **kw):
+        sent["url"], sent["json"], sent["auth"] = url, kw.get("json"), kw.get("auth")
+        return httpx.Response(200, json={"id": "order_TEST123"}, request=httpx.Request("POST", url))
+    monkeypatch.setattr(httpx, "post", fake_post)
+    return sent
+
+
+def test_razorpay_checkout_flow_with_mocked_api(client, ah, ch, category, monkeypatch, db):
+    """Exercises create-order (paise amount, receipt <= 40 chars, basic auth), client-signature confirm, and webhook idempotency. API is mocked: NOT a live Razorpay test."""
+    import hashlib, hmac, json
+    from conftest import create_published
+    pid = create_published(client, ah, category, inr=49900)
+    sent = _razorpay_env(monkeypatch)
+    client.post("/api/cart", headers=ch, json={"product_id": pid})
+    o = client.post("/api/checkout", headers=ch, json={"currency": "INR"}).json()
+    assert sent["url"].endswith("/v1/orders") and sent["json"]["amount"] == 49900 and sent["json"]["currency"] == "INR" and len(sent["json"]["receipt"]) <= 40
+    assert sent["auth"] == ("rzp_test_abc", "secret_xyz")
+    assert o["client"]["key_id"] == "rzp_test_abc" and o["client"]["order_id"] == "order_TEST123" and o["payment"]["sandbox"] is True
+    good = hmac.new(b"secret_xyz", b"order_TEST123|pay_1", hashlib.sha256).hexdigest()
+    assert client.post("/api/payments/razorpay/confirm", headers=ch, json={"razorpay_order_id": "order_TEST123", "razorpay_payment_id": "pay_1", "razorpay_signature": "bad"}).status_code == 400
+    assert client.get("/api/library", headers=ch).json() == []  # forged signature grants nothing
+    from conftest import auth, mk_user
+    assert client.post("/api/payments/razorpay/confirm", headers=auth(mk_user(db, "thief@example.com")), json={"razorpay_order_id": "order_TEST123", "razorpay_payment_id": "pay_1", "razorpay_signature": good}).status_code == 404
+    assert client.post("/api/payments/razorpay/confirm", headers=ch, json={"razorpay_order_id": "order_TEST123", "razorpay_payment_id": "pay_1", "razorpay_signature": good}).json() == {"order_status": "paid"}
+    # the webhook for the same payment afterwards is a harmless no-op
+    body = json.dumps({"event": "payment.captured", "payload": {"payment": {"entity": {"id": "pay_1", "order_id": "order_TEST123", "amount": 49900, "currency": "INR"}}}}).encode()
+    sig = hmac.new(b"whsec", body, hashlib.sha256).hexdigest()
+    r = client.post("/api/payments/webhooks/razorpay", content=body, headers={"x-razorpay-signature": sig, "x-razorpay-event-id": "evt_9"})
+    assert r.status_code == 200
+    assert len(client.get("/api/library", headers=ch).json()) == 1 and db.query(m.Invoice).count() == 1
+    assert client.post("/api/payments/webhooks/razorpay", content=body, headers={"x-razorpay-signature": sig, "x-razorpay-event-id": "evt_9"}).json()["result"] == "duplicate"
+
+
+def test_profile_update_and_change_password(client, customer, ch):
+    r = client.patch("/api/auth/me", headers=ch, json={"display_name": "Asha", "country": "us", "role": "super_admin", "email": "x@example.com"})
+    assert r.json()["country"] == "US" and r.json()["display_name"] == "Asha" and r.json()["role"] == "customer" and r.json()["email"] == customer.email
+    assert client.patch("/api/auth/me", headers=ch, json={"country": "USA"}).status_code == 422
+    assert client.post("/api/auth/change-password", headers=ch, json={"current_password": "wrong-wrong-wrong", "new_password": "a-brand-new-password"}).status_code == 400
+    assert client.post("/api/auth/change-password", headers=ch, json={"current_password": "correct-horse-battery", "new_password": "a-brand-new-password"}).status_code == 200
+    assert client.get("/api/auth/me", headers=ch).status_code == 401  # sessions revoked
+    assert client.post("/api/auth/login", json={"email": customer.email, "password": "a-brand-new-password"}).status_code == 200
+
+
+def test_razorpay_order_paid_and_authorized_events(monkeypatch):
+    import hashlib, hmac, json
+    from app.config import settings
+    from app.payments.razorpay import RazorpayProvider
+    for k, v in (("razorpay_key_id", "rzp_test_abc"), ("razorpay_key_secret", "s"), ("razorpay_webhook_secret", "whsec")):
+        monkeypatch.setattr(settings, k, v)
+    def ev(name):
+        body = json.dumps({"event": name, "payload": {"payment": {"entity": {"id": "pay_1", "order_id": "order_1", "amount": 100, "currency": "INR"}}}}).encode()
+        return RazorpayProvider().verify_webhook(body, {"x-razorpay-signature": hmac.new(b"whsec", body, hashlib.sha256).hexdigest(), "x-razorpay-event-id": "e1"}).type
+    assert ev("order.paid") == "payment.captured" and ev("payment.failed") == "payment.failed" and ev("payment.authorized").startswith("ignored.")

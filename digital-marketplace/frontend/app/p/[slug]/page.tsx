@@ -28,24 +28,31 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   return (<>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
     <div className="grid md:grid-cols-[1.1fr_1fr] gap-8">
-      <div><div className="card overflow-hidden"><Cover p={p} className="aspect-[4/3]" /></div>
+      <div><div className="card overflow-hidden">{p.kind === "bundle" && p.bundle_items?.some((b) => b.has_cover)
+        ? <div className="grid grid-cols-5 gap-1 p-2 bg-[#ece7dc]" role="group" aria-label="Covers of the titles in this set">{p.bundle_items.map((b) => b.has_cover && <img key={b.id} src={`/api/products/${b.slug}/cover`} alt="" className="aspect-[3/4] w-full object-cover rounded-sm" loading="lazy" />)}</div>
+        : <Cover p={p} className="aspect-[4/3]" />}</div>
         {p.previews && p.previews.filter((x) => x.kind === "image").length > 0 && <div className="flex gap-2 mt-2 overflow-x-auto">{p.previews.filter((x) => x.kind === "image").map((x) => <img key={x.id} src={`/api/previews/${x.id}`} alt="Preview" className="h-20 rounded-lg border" />)}</div>}
         {sample && <a className="btn btn-ghost mt-3" href={`/api/previews/${sample.id}`} target="_blank" rel="noopener">View PDF sample</a>}</div>
       <div className="flex flex-col gap-3">
-        <p className="text-xs uppercase tracking-wide text-ink/60">{p.category?.names.en}</p>
+        <p className="text-xs uppercase tracking-wide text-ink/80">{p.category?.names.en}</p>
         <h1 className="text-3xl font-extrabold leading-tight">{p.title}</h1>
-        <p className="text-ink/70">by {p.shop ? <a className="underline" href={`/search?shop=${p.shop.slug}`}>{p.shop.name}</a> : p.author}</p>
-        {p.review_count ? <p aria-label={`Rated ${p.avg_rating} out of 5`}>★ {p.avg_rating} <span className="text-ink/60">({p.review_count} verified review{p.review_count > 1 ? "s" : ""})</span></p> : <p className="text-sm text-ink/60">No reviews yet</p>}
+        <p className="text-ink/85">by {p.shop ? <a className="underline" href={`/shop/${p.shop.slug}`}>{p.shop.name}</a> : p.author}</p>
+        {p.review_count ? <p aria-label={`Rated ${p.avg_rating} out of 5`}>★ {p.avg_rating} <span className="text-ink/80">({p.review_count} verified review{p.review_count > 1 ? "s" : ""})</span></p> : <p className="text-sm text-ink/80">No reviews yet</p>}
         <BuyBox product={p} />
         <dl className="card p-4 grid grid-cols-2 gap-y-2 text-sm">
-          <dt className="text-ink/60">Language</dt><dd>{p.language.toUpperCase()}</dd>
-          <dt className="text-ink/60">Version</dt><dd>{p.version ?? "—"}</dd>
-          {p.files?.map((f) => <><dt key={f.filename} className="text-ink/60">File</dt><dd key={f.filename + "d"}>{f.filename} · {kb(f.size_bytes)}{f.page_count ? ` · ${f.page_count} pages` : ""}</dd></>)}
-          {p.attributes && Object.entries(p.attributes).map(([k, v]) => <><dt key={k} className="text-ink/60 capitalize">{k.replace(/_/g, " ")}</dt><dd key={k + "v"}>{String(v)}</dd></>)}
+          <dt className="text-ink/80">Language</dt><dd>{p.language.toUpperCase()}</dd>
+          <dt className="text-ink/80">Version</dt><dd>{p.version ?? "—"}</dd>
+          {p.files?.map((f) => <><dt key={f.filename} className="text-ink/80">File</dt><dd key={f.filename + "d"}>{f.filename} · {kb(f.size_bytes)}{f.page_count ? ` · ${f.page_count} pages` : ""}</dd></>)}
+          {p.attributes && Object.entries(p.attributes).map(([k, v]) => <><dt key={k} className="text-ink/80 capitalize">{k.replace(/_/g, " ")}</dt><dd key={k + "v"}>{String(v)}</dd></>)}
         </dl>
         {p.ai_declaration && (p.ai_declaration as any).ai_assisted && <p className="text-sm card p-3">AI-assisted content: {String((p.ai_declaration as any).ai_disclosure ?? "disclosed by the publisher")}</p>}
       </div>
     </div>
+    {p.kind === "bundle" && p.bundle_items && p.bundle_items.length > 0 && <section className="mt-8" aria-label="What is included"><h2 className="text-xl font-bold mb-3">What&apos;s included ({p.bundle_items.length} titles)</h2>
+      <ul className="grid grid-cols-2 md:grid-cols-5 gap-3">{p.bundle_items.map((b) => <li key={b.id} className="card overflow-hidden flex flex-col">
+        {b.has_cover ? <img src={`/api/products/${b.slug}/cover`} alt={`Cover of ${b.title}`} className="aspect-[3/4] w-full object-cover" loading="lazy" /> : <div className="aspect-[3/4] bg-[#ece7dc]" />}
+        <div className="p-2 text-sm"><b className="block leading-snug">{b.title}</b><span className="text-ink/85">{b.pages ? `${b.pages} pages` : "PDF + EPUB + more"}</span>
+          {b.sample_preview_id && <a className="underline block mt-1" href={`/api/previews/${b.sample_preview_id}`} target="_blank" rel="noopener">Free sample (PDF)</a>}</div></li>)}</ul></section>}
     <section className="mt-8 max-w-3xl"><h2 className="text-xl font-bold mb-2">Description</h2><p className="whitespace-pre-line leading-relaxed">{p.description}</p>
       <h2 className="text-xl font-bold mt-6 mb-2">After purchase</h2><p className="text-ink/80">Your files appear in your Library immediately after payment. Download links are private and expire after a few minutes; you can generate a fresh link any time (within the download limit).</p></section>
     <Reviews slug={p.slug} productId={p.id} />

@@ -237,6 +237,25 @@ def process_event(db: Session, provider, raw: bytes, headers: dict) -> str:
     return "ignored"
 
 
+def confirm_checkout(db: Session, user: m.User, provider_order_id: str, payment_id: str, signature: str) -> str:
+    """Razorpay Checkout callback. Signature is verified against OUR stored provider order id, then fulfilment runs through the same
+    idempotent path as the webhook (whichever arrives first wins; the other is a no-op)."""
+    from ..payments.razorpay import RazorpayProvider
+    prov = get_provider("razorpay")
+    pay = db.query(m.Payment).filter_by(provider="razorpay", provider_order_id=provider_order_id).with_for_update().first()
+    order = db.get(m.Order, pay.order_id) if pay else None
+    if not pay or order.user_id != user.id:
+        raise HTTPException(404, "Payment not found")
+    if not RazorpayProvider.verify_checkout_signature(pay.provider_order_id, payment_id, signature):
+        audit(db, user.id, "payment.bad_checkout_signature", "payment", pay.id)
+        db.commit()
+        raise HTTPException(400, "Invalid payment signature")
+    if pay.status != "succeeded":
+        pay.status, pay.provider_payment_id = "succeeded", payment_id
+        fulfil_paid(db, order, pay)
+    return order.status
+
+
 def refund_order(db: Session, order: m.Order, amount_minor: int | None, reason: str, actor: m.User) -> m.Refund:
     """Refund up to the remaining paid amount; allocated across items in order; ledger is reversed proportionally."""
     if order.status not in ("paid", "partially_refunded"):

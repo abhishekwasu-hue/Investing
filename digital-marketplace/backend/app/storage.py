@@ -62,7 +62,8 @@ class S3Storage:
     def put(self, data: bytes) -> str:
         h = uuid.uuid4().hex
         key = f"{h[:2]}/{h}"
-        self.client.put_object(Bucket=self.bucket, Key=key, Body=data, ServerSideEncryption="AES256")
+        extra = {"ServerSideEncryption": settings.s3_sse} if settings.s3_sse else {}
+        self.client.put_object(Bucket=self.bucket, Key=key, Body=data, **extra)
         return key
 
     def open_path(self, key: str) -> Path:

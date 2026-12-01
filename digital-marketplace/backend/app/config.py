@@ -15,6 +15,7 @@ class Settings(BaseSettings):
     storage_root: str = "./var/private_storage"
     s3_bucket: str = ""
     s3_endpoint_url: str = ""
+    s3_sse: str = ""  # e.g. "AES256" to request server-side encryption explicitly (AWS S3 encrypts new objects by default; some S3-compatible stores reject the header)
     max_upload_bytes: int = 200 * 1024 * 1024
     allowed_extensions: str = "pdf,epub,zip,xlsx,xls,csv,docx,png,jpg,jpeg,webp,mp3,mp4,ttf,otf,txt,json,md"
     require_clean_scan: bool = False  # production must set True

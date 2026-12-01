@@ -49,3 +49,7 @@ No test was credential-dependent, none exposed an implementation defect, none is
 Zero fixable HIGH/CRITICAL in api, web, nginx, postgres, redis, clamav; the CI job `image-security` enforces it and passed on GitHub Actions. Details and the classified no-fix items: docs/CONTAINER_VULNERABILITY_REPORT.md.
 ### Bugs found only by running real containers (fixed)
 htpasswd unreadable by nginx; private-file volume read-only for the non-root API; Next.js cache directory not writable; clamd `LogFile /dev/stdout`; no scanner service in staging/production compose; nginx throttling `/api/auth/me`; ZIP bombs scored "clean" by real clamd.
+
+### CI evidence for the final commit (GitHub Actions, all green)
+backend, frontend, containers, image-security, clamav, production-package, staging-package. `image-security`: fresh `--no-cache --pull` builds, zero fixable HIGH/CRITICAL in api, web, nginx, postgres, redis, clamav; api image 426 MB, web image 869 MB. `clamav` job: real clamd 1.5.5 — 150 MB scan 5.8 s (≈26 MB/s), 300 MB zero-bomb: raw clamd says *clean* after 25 s, application policy rejects it in 0.00 s. `staging-package`: `staging_validate.sh` passed (all PASS lines), ClamAV memory peak since container start 1,666,244,608 B (limit 3 GiB), idle container memory api 105 MiB, web 49 MiB, db 37 MiB, redis 4 MiB, nginx 5 MiB.
+Two CI-only failures on the way (fixed, not masked): ClamAV limit of 1.5 GiB too small for the signature update test; the vendor healthcheck uses `localhost` which resolved to IPv6 on the runner.

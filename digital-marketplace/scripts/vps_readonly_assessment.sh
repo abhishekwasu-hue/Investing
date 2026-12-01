@@ -90,12 +90,12 @@ echo "firewall: $( (have ufw && ufw status 2>/dev/null | head -1) || (have firew
 hr "7. Estimated requirements of the AMW marketplace (measured on the sandbox, see docs/FINAL_SECURITY_AUDIT.md and PERFORMANCE_REPORT.md)"
 cat <<'TXT'
 Idle resident memory (staging stack, measured): api 80-105 MiB, web 40-75 MiB, nginx 5 MiB, postgres 40 MiB, redis 4 MiB  => about 0.2 GiB without ClamAV.
-ClamAV (clamd): about 1.06 GiB resident in steady state. The daily signature update (freshclam downloads, then loads the new database once more to test it) needs roughly another ~1 GiB for a short time; the compose limit is 3 GiB (vendor minimum). Reloads of clamd itself stay at ~1.06 GiB with ConcurrentDatabaseReload=no (default would peak ~2.0 GiB).
+ClamAV (clamd): about 1.06 GiB resident in steady state. The daily signature update (freshclam downloads, then loads the new database once more to test it) peaked at 1.55 GiB in total (measured in CI, cgroup memory.peak); the compose limit is 3 GiB (vendor minimum). Reloads of clamd itself stay at ~1.06 GiB with ConcurrentDatabaseReload=no (default would peak ~2.0 GiB).
 Under load (100 simulated users, zero think time): api 110-140 MiB per process tree, Next.js 160-330 MiB, PostgreSQL connections up to 77.
-Container limits in the compose files: api 768m, web 512m, db 1g, redis 192m, nginx 64m, clamav 3g  => 5.5 GiB ceiling; about 1.4 GiB typical, about 2.5 GiB during a signature update.
+Container limits in the compose files: api 768m, web 512m, db 1g, redis 192m, nginx 64m, clamav 3g  => 5.5 GiB ceiling; about 1.4 GiB typical, about 2.2 GiB while ClamAV updates its signatures.
 Disk: images ~1.5 GiB; database and files grow with the catalogue; keep >= 10 GiB free plus room for encrypted backups.
 TXT
-NEED_MIN=1600; NEED_PEAK=2600; NEED_NOSCAN=450
+NEED_MIN=1600; NEED_PEAK=2200; NEED_NOSCAN=450
 echo "-- verdict against THIS host (advisory; headroom for the existing applications is not included)"
 if [ "$MEM_AVAIL" -ge $((NEED_PEAK*3/2)) ]; then echo "[OK] available RAM ${MEM_AVAIL} MiB covers the signature-update peak (~${NEED_PEAK} MiB) with headroom for the existing applications"
 elif [ "$MEM_AVAIL" -ge "$NEED_PEAK" ]; then note WARN "available RAM ${MEM_AVAIL} MiB covers the signature-update peak (~${NEED_PEAK} MiB) but with little headroom"

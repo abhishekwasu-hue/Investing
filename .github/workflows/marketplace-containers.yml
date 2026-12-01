@@ -223,7 +223,10 @@ jobs:
           C="docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging"
           test "$($C exec -T db psql -U amw -d amw_restore -tAc "select count(*) from users where email like 'staging-buyer-%@example.com'")" -ge 1
           ( unset BACKUP_PASSPHRASE_FILE; STAMP=$STAMP ../scripts/prod_restore.sh ) && { echo "restore without passphrase must fail"; exit 1; } || echo "restore without passphrase correctly refused"
-          ../scripts/prod_deploy.sh || true; ../scripts/prod_rollback.sh || true
+          # second deploy keeps the first images as :previous, then roll back to them (strict: any failing verification fails the job)
+          export AMW_HTTP_PORT=18081 CURL_AUTH=reviewer:ci-staging-pass
+          ../scripts/prod_deploy.sh
+          ../scripts/prod_rollback.sh
       - name: Logs on failure
         if: failure()
         run: |

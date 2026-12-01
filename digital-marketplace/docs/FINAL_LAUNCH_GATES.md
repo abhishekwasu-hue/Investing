@@ -22,7 +22,7 @@ Code, tests and docs complete for the approved scope: 116 backend tests + 8 fron
 | 1 | Razorpay test run with real test keys (docs/RAZORPAY_SETUP.md; `scripts/razorpay_testmode_verify.py`) then KYC/activation and live keys | owner | ⛔ keys not provided |
 | 2 | Owner publication decision for the ten-book set: clear blockers (factory approval, human editorial review, live prompt tests, copyright and licence declarations; EB006 finance and EB010 legal/tax specialist reviews), USD price (if any), imprint | owner + specialists | ⛔ all ten books are drafts |
 | 3 | Legal: terms, privacy, refund, licensing, copyright-complaint, seller, support and AI-content policies reviewed by advocates (drafts in LEGAL_REVIEW_PACK.md); grievance officer appointed; tax invoice format and GST position confirmed by a CA; payments/RBI counsel on the money flow | owner + professionals | ⛔ |
-| 4 | Hosting decision, VPS capacity audit (run the assessment script; stack ≈1.4 GiB typical incl. ClamAV ≈1.06 GiB, ≈2.6 GiB during a ClamAV signature update, ceiling 5.5 GiB), DNS/TLS, off-VPS backups, restore rehearsal on the VPS | owner/ops | ⛔ |
+| 4 | Hosting decision, VPS capacity audit (run the assessment script; stack ≈1.4 GiB typical incl. ClamAV ≈1.06 GiB, ≈2.2 GiB during a ClamAV signature update, ceiling 5.5 GiB), DNS/TLS, off-VPS backups, restore rehearsal on the VPS | owner/ops | ⛔ |
 | 5 | Antivirus running with `AMW_REQUIRE_CLEAN_SCAN=true` | ops | ⛔ (production refuses to start without it unless explicitly acknowledged) |
 | 6 | SMTP provider + DNS records (SPF/DKIM/DMARC) | owner | ⛔ (paid services need approval) |
 | 7 | Object storage decision (local disk is adequate at launch scale; managed storage optional) | owner | ⛔ optional |

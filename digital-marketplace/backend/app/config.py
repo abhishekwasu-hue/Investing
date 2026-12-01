@@ -33,6 +33,13 @@ class Settings(BaseSettings):
     rate_limit_per_minute: int = 20
     cookie_secure: bool = False
     login_rate_limit_per_minute: int = 10
+    ai_provider: str = "none"  # none | anthropic | openai_compatible
+    ai_api_key: str = ""
+    ai_model: str = "claude-sonnet-5-5"
+    ai_base_url: str = ""  # openai_compatible only
+    ai_input_micro_usd_per_mtok: int = 0  # set from the provider's price list; 0 = cost not tracked
+    ai_output_micro_usd_per_mtok: int = 0
+    ai_daily_budget_micro_usd: int = 5_000_000  # hard daily cap ($5) unless changed
     redis_url: str = ""  # set to enable shared rate limiting
 
     @property

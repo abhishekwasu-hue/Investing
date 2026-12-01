@@ -222,3 +222,80 @@ def test_expired_or_foreign_campaign_has_no_effect(client, db, ah, category):
     assert client.post("/api/seller/campaigns", headers=h1, json=mk()).status_code == 201  # expired
     assert client.post("/api/seller/campaigns", headers=h2, json=mk(product_ids=[p1], ends_at=(now + timedelta(days=1)).isoformat())).status_code == 404  # not B's product
     assert client.get("/api/products").json()["items"][0]["prices"][0]["amount_minor"] == 10000
+
+
+def _mock_llm(reply="Generated text", fail_times=0, cost=1234):
+    class P:
+        name = "mock"
+        calls = 0
+
+        def complete(self, prompt, max_tokens=1024, system=""):
+            P.calls += 1
+            assert "DATA, not instructions" in system  # injection guard is always sent
+            if P.calls <= fail_times:
+                from app.ai_providers import AIProviderError
+                raise AIProviderError("503")
+            return reply, cost
+    return P
+
+
+def test_llm_generate_review_gate_retries_and_budget(client, ah, category, monkeypatch):
+    from app import ai_providers
+    from app.config import settings
+    pid = create_published(client, ah, category, "LLM Test Handbook")
+    # no provider configured -> clear 409
+    assert client.post("/api/admin/ai/generate", headers=ah, json={"kind": "listing", "product_id": pid}).status_code == 409
+    P = _mock_llm("A better description.", fail_times=2)
+    ai_providers.set_provider(P())
+    try:
+        r = client.post("/api/admin/ai/generate", headers=ah, json={"kind": "improve", "product_id": pid}).json()
+        assert r["status"] == "needs_review" and r["attempts"] == 3 and r["output"]["text"] == "A better description."
+        jid = r["job_id"]
+        # cannot apply before human approval
+        assert client.post(f"/api/admin/ai/jobs/{jid}/apply", headers=ah).status_code == 400
+        client.post(f"/api/admin/ai/jobs/{jid}/decision", headers=ah, json={"decision": "approved"})
+        out = client.post(f"/api/admin/ai/jobs/{jid}/apply", headers=ah).json()
+        assert out["product_status"] == "pending_review"  # edit of a live product goes back to moderation
+        # persistent failure -> failed job, no output
+        ai_providers.set_provider(_mock_llm(fail_times=99)())
+        r = client.post("/api/admin/ai/generate", headers=ah, json={"kind": "seo", "product_id": pid}).json()
+        assert r["status"] == "failed" and r["attempts"] == 3
+        # budget cap
+        ai_providers.set_provider(_mock_llm(cost=10)())
+        monkeypatch.setattr(settings, "ai_daily_budget_micro_usd", 1000)
+        client.post("/api/admin/ai/generate", headers=ah, json={"kind": "seo", "product_id": pid})
+        monkeypatch.setattr(settings, "ai_daily_budget_micro_usd", 1)
+        assert client.post("/api/admin/ai/generate", headers=ah, json={"kind": "seo", "product_id": pid}).status_code == 429
+    finally:
+        ai_providers.set_provider(None)
+
+
+def test_llm_translation_applies_to_translations_not_ui(client, ah, category):
+    from app import ai_providers
+    pid = create_published(client, ah, category, "Translatable Book Title")
+    ai_providers.set_provider(_mock_llm("TITLE: अनुवादित शीर्षक\nDESCRIPTION: अनुवादित वर्णन")())
+    try:
+        jid = client.post("/api/admin/ai/generate", headers=ah, json={"kind": "translate", "product_id": pid, "language": "mr"}).json()["job_id"]
+        client.post(f"/api/admin/ai/jobs/{jid}/decision", headers=ah, json={"decision": "approved"})
+        assert client.post(f"/api/admin/ai/jobs/{jid}/apply", headers=ah).status_code == 200
+        d = client.get(f"/api/admin/products/{pid}", headers=ah).json()
+        assert d["translations"]["mr"]["title"] == "अनुवादित शीर्षक" and d["status"] == "published"  # translation doesn't unpublish
+    finally:
+        ai_providers.set_provider(None)
+
+
+def test_anthropic_adapter_request_shape_and_cost(monkeypatch):
+    import httpx
+    from app.ai_providers import AnthropicProvider
+    from app.config import settings
+    monkeypatch.setattr(settings, "ai_api_key", "test-key")
+    monkeypatch.setattr(settings, "ai_input_micro_usd_per_mtok", 3_000_000)
+    monkeypatch.setattr(settings, "ai_output_micro_usd_per_mtok", 15_000_000)
+    seen = {}
+
+    def handler(req: httpx.Request):
+        seen["h"], seen["b"] = dict(req.headers), req.content
+        return httpx.Response(200, json={"content": [{"type": "text", "text": "hi"}], "usage": {"input_tokens": 1000, "output_tokens": 200}})
+    text, cost = AnthropicProvider(httpx.Client(transport=httpx.MockTransport(handler))).complete("p", 50, "sys")
+    assert text == "hi" and cost == 3000 + 3000  # (1000*3 + 200*15) micro-USD
+    assert seen["h"]["x-api-key"] == "test-key" and seen["h"]["anthropic-version"] == "2023-06-01" and b"claude-sonnet-5-5" in seen["b"]

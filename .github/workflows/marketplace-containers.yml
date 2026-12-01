@@ -67,7 +67,7 @@ jobs:
           test "$(docker compose exec -T db psql -U amw -d amw_restore -tAc 'select count(*) from categories')" = "25"
       - name: Logs on failure
         if: failure()
-        run: docker compose logs --tail=200
+        run: docker compose --profile s3 logs --tail=120 s3 api
       - name: Tear down
         if: always()
         run: docker compose --profile s3 down -v

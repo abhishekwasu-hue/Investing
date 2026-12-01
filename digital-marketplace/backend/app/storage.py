@@ -56,8 +56,11 @@ class S3Storage:
 
     def __init__(self):
         import boto3
+        from botocore.config import Config
         self.bucket = settings.s3_bucket
-        self.client = boto3.client("s3", endpoint_url=settings.s3_endpoint_url or None)
+        # "when_required": newer botocore adds trailing CRC checksums by default, which several S3-compatible stores (and mocks) reject with HTTP 500
+        self.client = boto3.client("s3", endpoint_url=settings.s3_endpoint_url or None,
+                                   config=Config(request_checksum_calculation="when_required", response_checksum_validation="when_required"))
 
     def put(self, data: bytes) -> str:
         h = uuid.uuid4().hex

@@ -32,7 +32,7 @@ def user_out(u: m.User) -> dict:
 
 @router.post("/register", status_code=201)
 def register(body: RegisterIn, request: Request, db: Session = Depends(get_db)):
-    rate_limit(request, "register", 10)
+    rate_limit(request, "register", settings.register_rate_limit_per_minute)
     email = body.email.lower()
     if db.query(m.User).filter_by(email=email).first():
         raise HTTPException(409, "Email already registered")

@@ -3,6 +3,7 @@ Legend: [x] done · [~] partial · [ ] pending · [B] blocked (see QUESTIONS.md)
 ## Done
 [x] Backend core, schema+migration 0001, payments sandbox, ledger, downloads, seller/admin, factory import, AI helpers, Redis rate limit, storefront/seller/admin UI, E2E, backup/restore, docs
 ## Pending
+(PR #2 merged to main 1429b3b. Added since: password reset, PDF watermark, country pricing 0004, licence verify, admin product/orders UI, wishlist + review UI.)
 0. [x] Homepage CMS (hero copy per language, admin UI, settings.manage-gated)
 1. [x] PR #1 merged to main (0ca017a) after green CI. Continue on branch ccr-01cd93fc-zwura6 → next PR
 2. [B] Docker build/compose smoke test — no Docker daemon in this environment

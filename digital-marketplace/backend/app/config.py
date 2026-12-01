@@ -33,6 +33,7 @@ class Settings(BaseSettings):
     rate_limit_per_minute: int = 20
     cookie_secure: bool = False
     login_rate_limit_per_minute: int = 10
+    register_rate_limit_per_minute: int = 10
     ai_provider: str = "none"  # none | anthropic | openai_compatible
     ai_api_key: str = ""
     ai_model: str = "claude-sonnet-5-5"

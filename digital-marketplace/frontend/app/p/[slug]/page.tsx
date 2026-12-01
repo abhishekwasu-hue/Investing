@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ProductCard, { Cover } from "@/components/ProductCard";
 import BuyBox from "./BuyBox";
+import Reviews from "./Reviews";
 import { api, Product } from "@/lib/api";
 
 export const dynamic = "force-dynamic";
@@ -40,6 +41,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     </div>
     <section className="mt-8 max-w-3xl"><h2 className="text-xl font-bold mb-2">Description</h2><p className="whitespace-pre-line leading-relaxed">{p.description}</p>
       <h2 className="text-xl font-bold mt-6 mb-2">After purchase</h2><p className="text-ink/80">Your files appear in your Library immediately after payment. Download links are private and expire after a few minutes; you can generate a fresh link any time (within the download limit).</p></section>
+    <Reviews slug={p.slug} productId={p.id} />
     {p.related.length > 0 && <section className="mt-10"><h2 className="text-xl font-bold mb-3">Related products</h2><div className="grid grid-cols-2 md:grid-cols-4 gap-3">{p.related.map((r) => <ProductCard key={r.id} p={r} />)}</div></section>}
   </>);
 }

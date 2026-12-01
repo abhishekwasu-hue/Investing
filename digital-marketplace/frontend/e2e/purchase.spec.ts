@@ -120,3 +120,13 @@ test("admin: create product in UI → upload → review → publish → visible"
   await page.goto("/search?q=" + encodeURIComponent(title.split(" ").slice(0, 3).join(" "))); await expect(page.getByRole("heading", { name: title })).toBeVisible();
   await page.screenshot({ path: `${SHOTS}/${tag}-admin-created-product-live.png` });
 });
+
+test("customer: wishlist and verified-purchase review gate in the UI", async ({ page }, info) => {
+  const tag = info.project.name, email = `rev-${tag}-${Date.now()}@example.com`;
+  await page.goto("/register"); await page.getByLabel("Email").fill(email); await page.getByLabel(/Password/).fill("a-strong-password-1"); await page.getByRole("button", { name: "Sign up" }).click(); await page.waitForURL("/");
+  await page.goto("/search?q=fixture"); await page.getByRole("link", { name: /E2E Fixture Ebook/ }).first().click();
+  await page.getByRole("button", { name: "Add to wishlist" }).click(); await expect(page.getByText("Saved to wishlist")).toBeVisible();
+  await page.getByRole("button", { name: "Submit review" }).click(); await expect(page.getByText(/Only customers who bought/)).toBeVisible(); // not purchased -> blocked
+  await page.goto("/wishlist"); await expect(page.getByRole("heading", { name: /E2E Fixture Ebook/ })).toBeVisible(); await noHScroll(page);
+  await page.getByRole("button", { name: "Remove" }).click(); await expect(page.getByText(/Nothing saved yet/)).toBeVisible();
+});

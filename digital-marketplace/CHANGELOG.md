@@ -7,3 +7,6 @@ Redis-backed shared rate limiting (local fallback), configurable login limit, ad
 
 ## 0.2.0
 Campaigns (0002), GIN full-text search (0003), LLM adapters + reviewable AI jobs, UI i18n en/hi/mr, CSP + abuse-case tests, bulk upload, shop branding, subscription-plan gating, homepage CMS, seller UI additions, perf smoke, CI fixes. PR #1 merged.
+
+## 0.3.0
+Password reset, PDF watermark, country pricing (0004), licence verification, admin product/order UI, wishlist/review UI, pinned requirements, configurable register/login limits. PR #2 merged.

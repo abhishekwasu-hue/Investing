@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ProductCard, { Cover } from "@/components/ProductCard";
 import BuyBox from "./BuyBox";
+import Reviews from "./Reviews";
 import { api, Product } from "@/lib/api";
 
 export const dynamic = "force-dynamic";
@@ -9,7 +10,7 @@ async function get(slug: string): Promise<(Product & { related: Product[] }) | n
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const p = await get((await params).slug);
-  return p ? { title: p.title, description: (p.description ?? "").slice(0, 155) } : {};
+  return p ? { title: p.title, description: (p.description ?? "").slice(0, 155), alternates: { canonical: `/p/${p.slug}` }, openGraph: { title: p.title, type: "website", url: `/p/${p.slug}` } } : {};
 }
 
 const kb = (n: number) => (n > 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
@@ -17,8 +18,15 @@ const kb = (n: number) => (n > 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${M
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
   const p = await get((await params).slug);
   if (!p) notFound();
+  const inr = p.prices.find((x) => x.currency === "INR" && x.license_kind === "personal");
+  const jsonLd = { "@context": "https://schema.org", "@type": "Product", name: p.title, description: (p.description ?? "").slice(0, 300), inLanguage: p.language,
+    ...(p.author ? { author: { "@type": "Person", name: p.author } } : {}),
+    ...(inr ? { offers: { "@type": "Offer", price: (inr.amount_minor / 100).toFixed(2), priceCurrency: "INR", availability: "https://schema.org/InStock" } } : {}),
+    // rating markup only when real verified reviews exist
+    ...(p.review_count ? { aggregateRating: { "@type": "AggregateRating", ratingValue: p.avg_rating, reviewCount: p.review_count } } : {}) };
   const sample = p.previews?.find((x) => x.kind === "pdf_sample");
   return (<>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
     <div className="grid md:grid-cols-[1.1fr_1fr] gap-8">
       <div><div className="card overflow-hidden"><Cover p={p} className="aspect-[4/3]" /></div>
         {p.previews && p.previews.filter((x) => x.kind === "image").length > 0 && <div className="flex gap-2 mt-2 overflow-x-auto">{p.previews.filter((x) => x.kind === "image").map((x) => <img key={x.id} src={`/api/previews/${x.id}`} alt="Preview" className="h-20 rounded-lg border" />)}</div>}
@@ -40,6 +48,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     </div>
     <section className="mt-8 max-w-3xl"><h2 className="text-xl font-bold mb-2">Description</h2><p className="whitespace-pre-line leading-relaxed">{p.description}</p>
       <h2 className="text-xl font-bold mt-6 mb-2">After purchase</h2><p className="text-ink/80">Your files appear in your Library immediately after payment. Download links are private and expire after a few minutes; you can generate a fresh link any time (within the download limit).</p></section>
+    <Reviews slug={p.slug} productId={p.id} />
     {p.related.length > 0 && <section className="mt-10"><h2 className="text-xl font-bold mb-3">Related products</h2><div className="grid grid-cols-2 md:grid-cols-4 gap-3">{p.related.map((r) => <ProductCard key={r.id} p={r} />)}</div></section>}
   </>);
 }

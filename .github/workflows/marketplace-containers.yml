@@ -52,7 +52,7 @@ jobs:
           docker compose ps
       - name: Migrations applied and taxonomy seeded
         run: |
-          docker compose exec -T db psql -U amw -d amw -tc "select version_num from alembic_version" | grep -q 0005
+          docker compose exec -T db psql -U amw -d amw -tc "select version_num from alembic_version" | grep -q 0006
           test "$(curl -fs http://localhost:8080/api/categories | python3 -c 'import sys,json;print(len(json.load(sys.stdin)))')" = "25"
       - name: Smoke - register, login, security headers
         run: |
@@ -86,7 +86,8 @@ jobs:
       - name: Production env (throw-away values, Razorpay TEST-style dummy keys, nothing live)
         run: |
           cp .env.production.example .env.production
-          sed -i "s/^POSTGRES_PASSWORD=.*/POSTGRES_PASSWORD=ci-$(openssl rand -hex 8)/; s/^AMW_SECRET_KEY=.*/AMW_SECRET_KEY=$(openssl rand -hex 32)/; s#^AMW_PUBLIC_URL=.*#AMW_PUBLIC_URL=http://127.0.0.1:18080#; s/^AMW_RAZORPAY_KEY_ID=.*/AMW_RAZORPAY_KEY_ID=rzp_test_ci_dummy/; s/^AMW_RAZORPAY_KEY_SECRET=.*/AMW_RAZORPAY_KEY_SECRET=ci_dummy_secret/; s/^AMW_RAZORPAY_WEBHOOK_SECRET=.*/AMW_RAZORPAY_WEBHOOK_SECRET=ci_dummy_webhook/; s/^AMW_COOKIE_SECURE=.*/AMW_COOKIE_SECURE=false/" .env.production
+          sed -i "s/^POSTGRES_PASSWORD=.*/POSTGRES_PASSWORD=ci-$(openssl rand -hex 8)/; s/^AMW_SECRET_KEY=.*/AMW_SECRET_KEY=$(openssl rand -hex 32)/; s#^AMW_PUBLIC_URL=.*#AMW_PUBLIC_URL=http://127.0.0.1:18080#; s/^AMW_RAZORPAY_KEY_ID=.*/AMW_RAZORPAY_KEY_ID=rzp_test_ci_dummy/; s/^AMW_RAZORPAY_KEY_SECRET=.*/AMW_RAZORPAY_KEY_SECRET=ci_dummy_secret/; s/^AMW_RAZORPAY_WEBHOOK_SECRET=.*/AMW_RAZORPAY_WEBHOOK_SECRET=ci_dummy_webhook/" .env.production
+          echo "AMW_ALLOW_UNSCANNED_IN_PRODUCTION=true" >> .env.production   # explicit CI acknowledgement: no scanner in this job (the clamav job covers scanning)
       - name: Script syntax
         run: for f in ../scripts/prod_*.sh ../scripts/verify_deploy.sh; do bash -n "$f"; done
       - name: Deploy script (build, up, health wait, verification checklist)
@@ -162,16 +163,12 @@ jobs:
         run: |
           cp .env.staging.example .env.staging
           sed -i "s/^POSTGRES_PASSWORD=.*/POSTGRES_PASSWORD=ci-$(openssl rand -hex 8)/; s/^AMW_SECRET_KEY=.*/AMW_SECRET_KEY=$(openssl rand -hex 32)/; s#^AMW_PUBLIC_URL=.*#AMW_PUBLIC_URL=http://127.0.0.1:18081#" .env.staging
-          sed -i "s/^AMW_COOKIE_SECURE=.*/AMW_COOKIE_SECURE=false/" .env.staging   # CI talks plain HTTP on loopback; the hardening guard is unit-tested separately
           STAGING_PASSWORD=ci-staging-pass ../scripts/staging_make_htpasswd.sh reviewer
           stat -c '%a %n' staging/htpasswd
       - name: Deploy staging with the same scripts as production
         run: |
           export AMW_PROJECT=amw-staging AMW_COMPOSE_FILE=docker-compose.staging.yml AMW_ENV_FILE=.env.staging AMW_HTTP_PORT=18081
-          sed -i 's/^AMW_COOKIE_SECURE=false/AMW_COOKIE_SECURE=true/' .env.staging  # prove the hardened default works...
-          ( ../scripts/prod_deploy.sh && echo "unexpected: deploy passed with secure cookies over http verify" ) || true
-          sed -i 's/^AMW_COOKIE_SECURE=true/AMW_COOKIE_SECURE=false/' .env.staging
-          docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging up -d
+          docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging up -d --build
           for i in $(seq 1 60); do curl -fs http://127.0.0.1:18081/healthz >/dev/null && break; sleep 3; done
       - name: Access restriction, noindex, health monitoring, verification checklist
         run: |

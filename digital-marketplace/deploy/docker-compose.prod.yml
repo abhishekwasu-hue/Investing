@@ -25,15 +25,15 @@ services:
     healthcheck: { test: ["CMD", "redis-cli", "ping"], interval: 10s, timeout: 3s, retries: 10 }
     mem_limit: 192m
     logging: *logging
-  clamav:   # antivirus daemon (ClamAV). Measured: ~1.06 GiB resident; with ConcurrentDatabaseReload no (clamav/clamd.conf) it does not exceed that during signature reloads
+  clamav:   # antivirus daemon (ClamAV). Steady state ~1.06 GiB; the daily signature update (freshclam test + reload) peaks higher — limit follows the vendor minimum of 3 GiB
     build: ./images/clamav
     image: amw-clamav:${AMW_IMAGE_TAG:-current}
     restart: unless-stopped
     security_opt: ["no-new-privileges:true"]
     volumes: ["./clamav/clamd.conf:/etc/clamav/clamd.conf:ro", "clamdb:/var/lib/clamav"]
     healthcheck: { test: ["CMD", "/usr/local/bin/clamdcheck.sh"], interval: 30s, timeout: 10s, retries: 5, start_period: 120s }
-    mem_limit: 1536m
-    memswap_limit: 1536m
+    mem_limit: 3g          # freshclam loads the new signatures once more to test them: steady state ~1.06 GiB, update peak ~2+ GiB (see docs/FINAL_SECURITY_AUDIT.md)
+    memswap_limit: 3g
     logging: *logging
   api:
     security_opt: ["no-new-privileges:true"]

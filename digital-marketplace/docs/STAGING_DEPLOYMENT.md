@@ -11,7 +11,7 @@ A production-like stack for owner review with **sandbox payments**, access restr
 | Data | own PostgreSQL volume, own private-file volume, own Redis — nothing shared with production or other apps | — |
 | Loopback port | 18081 | 18080 |
 | Mail | none unless you configure a *test* mailbox; logged as `not_configured` | real SMTP |
-| Malware scanning | ClamAV service in the stack (`AMW_REQUIRE_CLEAN_SCAN=true`, fail closed); ~1.06 GiB RAM, limit 1.5 GiB | same |
+| Malware scanning | ClamAV service in the stack (`AMW_REQUIRE_CLEAN_SCAN=true`, fail closed); ~1.06 GiB RAM steady, ~2+ GiB while updating signatures, container limit 3 GiB | same |
 | Images | api/web multi-stage runtime images (no pip/npm), nginx/postgres(Alpine, runs as `postgres`)/redis/clamav thin patched images — all pass the vulnerability gate | same |
 | Safety rails | secrets must be unique per environment (`openssl rand -hex 32`) | same |
 ## Steps (after owner approval; read-only audit first — PRODUCTION_DEPLOYMENT.md §0)
@@ -32,6 +32,6 @@ A production-like stack for owner review with **sandbox payments**, access restr
 Real host-proxy behaviour (X-Forwarded-For, HTTPS redirects), certbot, Hostinger firewall rules, external uptime monitoring, ClamAV capacity on that VPS, real Razorpay webhooks to a public URL, mail delivery.
 
 ## Evidence (Phase 9)
-Executed on real containers built from this repository (local Docker 29.9 and GitHub Actions job `staging-package`): `staging_validate.sh` passes end-to-end; staging idle memory api ≈106 MiB, web ≈52 MiB, nginx ≈5 MiB, postgres ≈44 MiB, redis ≈4 MiB, clamav ≈0.5–1.06 GiB (limit 1.5 GiB); encrypted backup → restore into a scratch database → wrong passphrase refused → restore over the live database refused. **Still not validated:** behaviour behind the real host proxy with HTTPS and real DNS, Hostinger firewall, external uptime monitoring, the VPS's actual free RAM (run `scripts/vps_readonly_assessment.sh` first), real Razorpay webhooks.
+Executed on real containers built from this repository (local Docker 29.9 and GitHub Actions job `staging-package`): `staging_validate.sh` passes end-to-end; staging idle memory api ≈106 MiB, web ≈52 MiB, nginx ≈5 MiB, postgres ≈44 MiB, redis ≈4 MiB, clamav ≈0.5–1.06 GiB steady (limit 3 GiB; an update needs more — see FINAL_SECURITY_AUDIT.md); encrypted backup → restore into a scratch database → wrong passphrase refused → restore over the live database refused. **Still not validated:** behaviour behind the real host proxy with HTTPS and real DNS, Hostinger firewall, external uptime monitoring, the VPS's actual free RAM (run `scripts/vps_readonly_assessment.sh` first), real Razorpay webhooks.
 ## Defects the real-container run found (all fixed)
 `htpasswd` unreadable by nginx (mode 600) · private-file volume not writable by the non-root API · Next.js cache directory not writable · clamd `LogFile /dev/stdout` refused to start · staging/production compose had no scanner · nginx throttled `/api/auth/me` · smoke script not repeatable.

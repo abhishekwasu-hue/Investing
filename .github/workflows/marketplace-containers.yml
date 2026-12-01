@@ -202,6 +202,10 @@ jobs:
           C="docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging"
           for i in $(seq 1 60); do [ "$($C ps --format '{{.Health}}' clamav)" = healthy ] && break; sleep 5; done
           test "$($C ps --format '{{.Health}}' clamav)" = healthy
+      - name: ClamAV memory over the first start (includes the freshclam signature update + test)
+        run: |
+          echo "--- ClamAV memory: peak since container start (cgroup memory.peak) and limit"
+          for P in "amw-staging"; do docker exec ${P}-clamav-1 sh -c 'echo peak_bytes=$(cat /sys/fs/cgroup/memory.peak 2>/dev/null) limit_bytes=$(cat /sys/fs/cgroup/memory.max 2>/dev/null) current_bytes=$(cat /sys/fs/cgroup/memory.current 2>/dev/null)' || true; done
       - name: Staging validation (access control, noindex, rate limits, ClamAV, MFA, secure cookies, sandbox purchase/download/refund, fail-closed, isolation, limits)
         run: STAGING_PASSWORD=ci-staging-pass ../scripts/staging_validate.sh
       - name: Encrypted backup, restore into scratch DB, rollback

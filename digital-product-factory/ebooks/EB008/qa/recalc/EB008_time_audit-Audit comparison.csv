@@ -1,0 +1,11 @@
+Category,First audit share,Second audit share,Change (percentage points)
+Client work,41%,44%,3
+Business admin,12%,10%,-2
+Sales and marketing,14%,13%,-1
+Learning,3%,5%,2
+Messages and email,21%,12%,-9
+Personal,2%,3%,1
+Interruptions (unlogged),7%,13%,6
+Total,100%,100%,
+,,,
+Check: each audit's shares should total 100%. Largest change: see column D.,,,

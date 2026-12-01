@@ -1,0 +1,24 @@
+{
+  "id": "EB008",
+  "title": "AI Productivity for Entrepreneurs",
+  "subtitle": "A Personal System for Capture, Focus, Time Audits and Delegation to AI with Checks",
+  "accent": "#b8860b",
+  "kicker": "PERSONAL PRODUCTIVITY GUIDE",
+  "about": [
+    "This book is about the individual entrepreneur's own working day: capturing what needs doing, deciding what matters, protecting focus, measuring where time actually goes, and using AI tools without losing control of quality or attention.",
+    "It is not the business operating model (EB002) or the functions of a business (EB001). It is the personal layer that makes those possible, and it avoids the common trap of adding tools to a day that has no structure.",
+    "**How to use it.** Start with the time audit in Chapter 2, then build the capture and triage system in Chapters 3–4. Use the focus and review chapters to keep it running."
+  ],
+  "cover_bullets": [
+    "A one-week time audit with a worksheet that recalculates the shares",
+    "One capture inbox and a triage rule that every item passes",
+    "Focus blocks, energy planning and interruption rules",
+    "Delegating drafting and research to AI, with verification steps",
+    "A monthly review that keeps the system honest"
+  ],
+  "cover_box": "A personal system, not a tool list. Measure your time, capture everything once, and use AI only where you can check its output.",
+  "cover_title_px": 90,
+  "cover_sub_top": 900,
+  "cover_foot": "Capture · Triage · Focus · Review",
+  "disclaimer": "General educational guidance on personal productivity. This book is not medical, psychological or occupational health advice. If work pressure affects your health or wellbeing, speak to a qualified health professional."
+}

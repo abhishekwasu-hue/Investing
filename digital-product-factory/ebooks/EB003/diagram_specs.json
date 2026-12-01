@@ -1,0 +1,88 @@
+[
+ {
+  "id": "eb003-run-a-workflow",
+  "title": "How to run any workflow in this book",
+  "subtitle": "One at a time, measured, then kept or dropped",
+  "steps": [
+   {
+    "title": "Choose one",
+    "text": "One workflow from the chapter that matches your work.",
+    "color": "royal"
+   },
+   {
+    "title": "Test on examples",
+    "text": "Run it on three synthetic examples first.",
+    "color": "purple"
+   },
+   {
+    "title": "Human check",
+    "text": "A named person checks the output before use.",
+    "color": "orange"
+   },
+   {
+    "title": "Measure",
+    "text": "Record time and errors against a baseline.",
+    "color": "emerald"
+   },
+   {
+    "title": "Decide",
+    "text": "Keep, change or stop. Write the reason.",
+    "color": "navy"
+   }
+  ]
+ },
+ {
+  "id": "eb003-human-check",
+  "title": "The human check",
+  "subtitle": "The step that catches the errors (all chapters)",
+  "steps": [
+   {
+    "title": "Read the output",
+    "text": "Read every line, not a summary of it.",
+    "color": "royal"
+   },
+   {
+    "title": "Verify facts",
+    "text": "Match each fact to the source you supplied.",
+    "color": "orange"
+   },
+   {
+    "title": "Recalculate",
+    "text": "Recompute every total and difference yourself.",
+    "color": "emerald"
+   },
+   {
+    "title": "Approve or return",
+    "text": "Approve, or send back with the reason.",
+    "color": "navy"
+   }
+  ]
+ },
+ {
+  "id": "eb003-workflow-card",
+  "title": "The workflow card",
+  "subtitle": "Every workflow uses the same five fields",
+  "steps": [
+   {
+    "title": "When",
+    "text": "The situation that calls for this workflow.",
+    "color": "royal"
+   },
+   {
+    "title": "Steps",
+    "text": "Numbered actions, one per line.",
+    "color": "purple"
+   },
+   {
+    "title": "Check",
+    "text": "The named human check and what it confirms.",
+    "color": "orange"
+   },
+   {
+    "title": "Measure",
+    "text": "One number with its baseline.",
+    "color": "emerald"
+   }
+  ]
+ }
+]

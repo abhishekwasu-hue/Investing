@@ -1,0 +1,83 @@
+[
+ {
+  "id": "eb010-readiness-path",
+  "title": "Readiness path for an MSME",
+  "subtitle": "Records before tools (Chapter 1)",
+  "steps": [
+   {
+    "title": "Five questions",
+    "text": "Work, language, channels, records, people.",
+    "color": "royal"
+   },
+   {
+    "title": "Score",
+    "text": "Each question 1–3; a total of 12+ supports one process.",
+    "color": "orange"
+   },
+   {
+    "title": "Choose one process",
+    "text": "Weekly, one owner, data at hand.",
+    "color": "purple"
+   },
+   {
+    "title": "Records first",
+    "text": "Rate card and order sheet in use.",
+    "color": "emerald"
+   }
+  ]
+ },
+ {
+  "id": "eb010-payment-reconciliation",
+  "title": "Payment matching and reconciliation",
+  "subtitle": "UPI, bank transfer, cash and card (Chapter 4)",
+  "steps": [
+   {
+    "title": "Record payment",
+    "text": "Method, reference, invoice, account.",
+    "color": "royal"
+   },
+   {
+    "title": "Match",
+    "text": "Amount, date window, reference together.",
+    "color": "purple"
+   },
+   {
+    "title": "Query names",
+    "text": "Payer name differs: query, do not guess.",
+    "color": "orange"
+   },
+   {
+    "title": "Reconcile",
+    "text": "Bank balance adjusted to ledger; differences explained.",
+    "color": "emerald"
+   }
+  ]
+ },
+ {
+  "id": "eb010-rollout",
+  "title": "Four-phase rollout",
+  "subtitle": "Each phase has an exit check (Chapter 10)",
+  "steps": [
+   {
+    "title": "Readiness",
+    "text": "Days 1–20: records, rate card, data list.",
+    "color": "navy"
+   },
+   {
+    "title": "Pilot",
+    "text": "Days 21–45: one process, trained users.",
+    "color": "royal"
+   },
+   {
+    "title": "Extend",
+    "text": "Days 46–70: one month reconciled.",
+    "color": "purple"
+   },
+   {
+    "title": "Review",
+    "text": "Days 71–90: keep, change or stop in writing.",
+    "color": "emerald"
+   }
+  ]
+ }
+]

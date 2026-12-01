@@ -1,0 +1,144 @@
+{
+ "part": {
+  "1": "I",
+  "2": "I",
+  "3": "I",
+  "4": "II",
+  "5": "II",
+  "6": "II",
+  "7": "III",
+  "8": "III",
+  "9": "III",
+  "10": "IV"
+ },
+ "1": {
+  "objectives": [
+   "List the core records and keep each linked to a document.",
+   "Write a chart of accounts with definitions.",
+   "Apply five control rules."
+  ],
+  "takeaways": [
+   "Every transaction traces to a document or a bank line.",
+   "Unknown items are cleared weekly, never left to month-end.",
+   "Closed periods change only through dated adjustments."
+  ],
+  "assignment": "Write your chart of accounts with definitions and check it with your accountant before use."
+ },
+ "2": {
+  "objectives": [
+   "Separate AI tasks that are allowed from those that are not.",
+   "Test a categorisation feature on known transactions.",
+   "Read vendor data terms and record the date."
+  ],
+  "takeaways": [
+   "AI drafts and checks arithmetic; it does not decide tax treatment.",
+   "Test before trusting a confidence label.",
+   "A person approves every entry that reaches the ledger."
+  ],
+  "assignment": "Test one categorisation feature on fifty synthetic transactions with known categories and record correct, incorrect and unknown results."
+ },
+ "3": {
+  "objectives": [
+   "Run a weekly capture routine with a status for each document.",
+   "Check drafted fields against the original document.",
+   "Query missing evidence instead of guessing."
+  ],
+  "takeaways": [
+   "Capture on a fixed schedule.",
+   "Net plus tax must equal total; otherwise query.",
+   "Duplicates are prevented at capture."
+  ],
+  "assignment": "Capture ten synthetic documents, draft the fields, and check each draft against its document, recording every correction."
+ },
+ "4": {
+  "objectives": [
+   "Reconcile a bank account from statement to ledger.",
+   "Check the reconciliation arithmetic by hand.",
+   "Explain every difference with a document."
+  ],
+  "takeaways": [
+   "Start from the bank balance, adjust for timing items, and compare with the ledger.",
+   "Never force a difference to zero.",
+   "A difference that is a multiple of nine can indicate a transposition; confirm against the document."
+  ],
+  "assignment": "Reconcile one synthetic statement with two timing items and one bank charge. Show every adjustment."
+ },
+ "5": {
+  "objectives": [
+   "Run the collection routine by stage.",
+   "Build an aging report and check its total.",
+   "Use credit notes instead of editing sent invoices."
+  ],
+  "takeaways": [
+   "Reminders state only facts from the invoice.",
+   "Write-offs are the owner's decision and are recorded.",
+   "Late fees only if the written terms state them."
+  ],
+  "assignment": "Build an aging report for ten synthetic invoices and check that the buckets add up to the open total."
+ },
+ "6": {
+  "objectives": [
+   "Run the three-way check before paying.",
+   "Control payments and bank detail changes.",
+   "Check invoice numbers for duplicate payments."
+  ],
+  "takeaways": [
+   "Pay only against an approved invoice with a confirmation.",
+   "Confirm bank detail changes through a separate channel.",
+   "Check invoice numbers, not only supplier names."
+  ],
+  "assignment": "Run the three-way match on five synthetic invoices and check each payment record for duplicates by invoice number."
+ },
+ "7": {
+  "objectives": [
+   "Run the month-end close in three working days.",
+   "Use a close checklist with owners and sign-off.",
+   "Apply controls for separation of duties and locked periods."
+  ],
+  "takeaways": [
+   "Clear the Unknown category weekly.",
+   "No reports before reconciliation.",
+   "Sign and date each close."
+  ],
+  "assignment": "Run a close on a synthetic month using the checklist and record the day each task was completed."
+ },
+ "8": {
+  "objectives": [
+   "Build a four-page reporting pack with defined figures.",
+   "Report cash movement as well as profit.",
+   "Write commentary that quotes its figures."
+  ],
+  "takeaways": [
+   "Profit and cash answer different questions.",
+   "Commentary does not state causes the records do not show.",
+   "Keep definitions fixed so comparisons hold."
+  ],
+  "assignment": "Build a four-page synthetic pack from two months of figures and write three sentences of commentary with the arithmetic shown."
+ },
+ "9": {
+  "objectives": [
+   "Send the accountant a consistent monthly pack.",
+   "Write questions and record the answers.",
+   "Know which data must not go into AI tools."
+  ],
+  "takeaways": [
+   "Consistency reduces the accountant's questions.",
+   "Advice given verbally must be written down.",
+   "Disagreements between a tool and the accountant go to the accountant."
+  ],
+  "assignment": "Write the monthly pack structure and five questions for your accountant, then record the answers in your procedures."
+ },
+ "10": {
+  "objectives": [
+   "Write a control set with evidence for each control.",
+   "Keep an audit trail with reasons.",
+   "Redact documents before AI use."
+  ],
+  "takeaways": [
+   "A control without evidence has not operated.",
+   "Bank detail changes are checked through a separate channel.",
+   "Redaction happens before any document reaches a tool."
+  ],
+  "assignment": "Write the control set for your business, with evidence for each control, and redact one synthetic document before any AI use."
+ }
+}

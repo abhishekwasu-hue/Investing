@@ -1,0 +1,6 @@
+SKU,Wk1,Wk2,Wk3,Wk4,Wk5,Wk6,Wk7,Wk8,4-week avg (wk5-8),Lead time (weeks),Lead-time demand,Safety stock (units),Reorder point,On hand,On order,Position (on hand + on order),Order? (YES/NO),"Order quantity to reach point (whole units, rounded up)"
+HM-101,10,12,9,11,12,15,9,14,12.5,2,25,6,31,20,0,20,YES,11
+HM-205,4,5,3,4,6,5,4,4,4.75,3,14.25,3,17.25,8,0,8,YES,10
+HM-310,20,22,25,18,21,19,23,22,21.25,1,21.25,10,31.25,25,15,40,NO,0
+,,,,,,,,,,,,,,,,,,
+Note: hypothetical figures. Weeks are oldest (Wk1) to newest (Wk8); the average uses the last four weeks (Wk5–Wk8). Adjust for promotions before using. Safety stock is set by the owner.,,,,,,,,,,,,,,,,,,

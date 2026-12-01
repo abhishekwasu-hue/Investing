@@ -1,0 +1,54 @@
+# Chapter 8: Returns and Exchanges
+
+Returns are a routine that touches money, stock and customer trust at once. Each return must be checked against the return policy, the item must be inspected, the stock record must be updated correctly, and the customer must be told what happens. Automation can route returns and draft replies; the eligibility decision and the refund remain with a person.
+
+## The return routine
+
+1. **Record:** the return is logged with order number, item SKU, reason and the customer's preferred outcome (refund, exchange, credit).
+2. **Check eligibility:** against the written policy, by a person or by a rule the owner has approved.
+3. **Inspect:** the item is inspected and graded: resaleable, resaleable with a mark, repair, or dispose.
+4. **Update stock:** only resaleable items return to stock, with the correct location.
+5. **Refund or exchange:** approved by the person responsible for money, and recorded.
+6. **Close:** the customer is told the outcome; the case is closed in the record.
+
+## Eligibility rules
+
+Write the eligibility rules as conditions, for example: "returned within the set number of days, with proof of purchase, in unused condition, or defective on arrival." Any case that does not fit a rule goes to a person. A tool may classify a request against the rules, but may not decide a case outside them.
+
+**Prompt (untested in this environment):**
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Policy: [paste return conditions]. Return request: [paste order details, reason, days since purchase, item condition as reported]. Classify as ELIGIBLE, NOT ELIGIBLE or NEEDS REVIEW. Quote the policy condition used. If the policy does not cover the case, choose NEEDS REVIEW. Do not promise a refund.
+```
+
+## Grading and stock
+
+Grading decides whether the item can be sold again. Record the grade with a photo where your process requires it. Items graded as repair or dispose do not go back into the sellable stock count; they are held in a separate location so that they do not inflate stock figures.
+
+## Customer messages
+
+A reply for each outcome should state the decision, the amount or the exchange item, and the next step with a date. Draft the reply from the outcome record, not from the customer's message alone.
+
+**Prompt (untested in this environment):**
+
+```
+Write a reply under 80 words for this return outcome: [outcome, amount or exchange item, next step, date]. Use only these facts. Do not add any term not listed.
+```
+
+## Hypothetical example
+
+*A hypothetical stationery and art shop ("Easel Corner", a fictional name) found that returned items were being put back on the shelf before inspection. A grading step was added, and returns graded as repair were moved to a separate bin. The next stock count showed fewer variances on the sellable range, and the owner recorded the change in the log.*
+
+## Checklist
+
+- [ ] Each return is logged with reason and preferred outcome.
+- [ ] Eligibility is checked against written conditions.
+- [ ] Returned items are graded before going back to stock.
+- [ ] Refunds and exchanges are approved and recorded.
+
+## Common mistakes
+
+- **Restocking before inspection.**
+- **Automated refunds without eligibility checks.**
+- **Replies drafted from the customer message rather than the outcome.**

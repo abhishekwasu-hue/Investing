@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>The One-Person AI Company — Sample</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{--ink:#1d2433;--muted:#5b6475;--accent:#5a3d8a;--soft:#f3f6fa}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.5pt;background:#fff;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:22pt;margin:0 0 14pt;border-bottom:3px solid var(--accent);padding-bottom:8pt;page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 7pt}
+a{color:var(--accent);text-decoration:none}
+pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:9pt;background:var(--soft);padding:0 2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:8pt 0 10pt;font-size:9pt}
+th{background:var(--accent);color:#fff;text-align:left;padding:4pt 6pt;font-family:"Helvetica Neue",Arial,sans-serif}
+td{border-bottom:1px solid #d8dee8;padding:4pt 6pt;vertical-align:top}
+tr{page-break-inside:avoid}
+blockquote{border-left:3px solid #1b7f4b;margin:8pt 0;padding:4pt 10pt;background:#eef7f1}
+ul,ol{margin:0 0 8pt 18pt;padding:0}li{margin-bottom:3pt}
+nav#TOC ul{list-style:none;margin-left:0;padding-left:0}
+nav#TOC>ul>li{margin:4pt 0;font-family:"Helvetica Neue",Arial,sans-serif}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">The One-Person AI Company — Sample</h1>
+</header>
+<h1 id="about-this-book">About this book</h1>
+<p>This guide is for a person who runs, or is starting, a business with
+no employees and uses AI tools in place of a team for research,
+drafting, checking and administration. It is written for an
+international readership.</p>
+<p>It is not a list of functions. EB001 covers how AI supports
+marketing, sales, service, finance and operations in a small business.
+This book covers how one person designs and runs the whole business: the
+model, the roles, the weekly routine, the quality checks, the money
+boundaries and the decisions about when to add people or tools.</p>
+<p><strong>How to use it.</strong> Read Chapters 1–3 first. Then build
+your own weekly routine using Chapter 4, and return to the other
+chapters when you reach each problem.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>Hypothetical examples are labelled as such. Named companies in
+examples are not real businesses. Figures are quoted from cited sources
+with their stated limitations (see References).</p>
+<p>Prompts in this book were drafted for this edition. Prompts are
+marked <strong>untested</strong> unless a test record is given in the QA
+report. Test each prompt on your own examples before relying on it.</p>
+<p>This book provides general educational guidance. It is not legal,
+tax, accounting, insurance, financial or investment advice. For tax
+registration, invoicing, contracts, insurance and employment matters,
+consult a qualified professional in your jurisdiction.</p>
+<p>Trademarks belong to their owners. Mention of a tool does not imply
+endorsement.</p>
+<h1 id="chapter-1-the-one-person-company">Chapter 1: The One-Person
+Company</h1>
+<p>A one-person company is a business where the owner does the selling,
+delivering, administering and deciding, and uses tools to extend their
+capacity. AI tools have made this model more practical for many people,
+but they have not removed the constraint that matters most: there is
+only one person’s attention, judgement and working time.</p>
+<p>This chapter defines the model, sets out what AI changes and what it
+does not, and establishes the owner’s role. Everything in later chapters
+depends on that role being clear.</p>
+<h2 id="what-the-model-is">What the model is</h2>
+<p>A one-person company has no employees. The owner may use contractors
+for specific tasks, and may outsource accounting or legal work to
+professionals, but the core operation runs through one person. That
+person is responsible for:</p>
+<ul>
+<li><strong>Direction:</strong> choosing what the business sells, to
+whom, and at what standard.</li>
+<li><strong>Quality:</strong> checking every output that reaches a
+customer.</li>
+<li><strong>Money:</strong> pricing, cash, tax registration and records,
+with professional help where needed.</li>
+<li><strong>Continuity:</strong> keeping the business running when the
+owner is ill, travelling or busy.</li>
+</ul>
+<h2 id="what-ai-changes">What AI changes</h2>
+<p>AI tools can absorb work that used to require a second person: first
+drafts, summaries, research notes, reformatting, checklists, routine
+replies and data cleaning. For a one-person business, this changes the
+economics of small tasks. A task that used to take an hour of
+administration may take fifteen minutes plus checking.</p>
+<h2 id="what-ai-does-not-change">What AI does not change</h2>
+<ul>
+<li><strong>Hours in a day.</strong> Tools reduce the time per task;
+they do not add to your available hours.</li>
+<li><strong>Responsibility.</strong> A customer holds you responsible
+for an error, even one an AI tool produced.</li>
+<li><strong>Judgement on the hard questions.</strong> Price, scope,
+refunds, contracts, hiring and strategy still need a person who
+understands the context.</li>
+<li><strong>Demand.</strong> A tool can help you produce more; it cannot
+create customers who want what you offer.</li>
+</ul>
+<h2 id="the-owners-three-roles">The owner’s three roles</h2>
+<p>Write these three roles on one page and keep them visible:</p>
+<ol type="1">
+<li><strong>Decision-maker.</strong> You decide what to offer, what to
+decline and what to change. No tool decides on your behalf.</li>
+<li><strong>Quality gate.</strong> Nothing reaches a customer, supplier
+or bank without your check, or a documented check by a rule you
+wrote.</li>
+<li><strong>Operator of the routine.</strong> You protect the time for
+planning, delivery and review (see Chapter 4).</li>
+</ol>
+<h2 id="a-hypothetical-example">A hypothetical example</h2>
+<p><em>A hypothetical freelance bookkeeper, “Marta Lin” (a fictional
+name), wanted to take on more clients. She first measured her working
+week for a month: 32 billable hours, 9 hours on client emails, 4 hours
+on invoices, and 6 hours of unplanned fixes. Using AI drafting cut the
+email and invoice time, but the unplanned fixes rose because a draft had
+carried a wrong account code into a client report. She added a check
+step, and the net gain was real only after the check time was
+counted.</em></p>
+<p>The numbers in this example are illustrative and are not a
+benchmark.</p>
+<h2 id="checklist-am-i-running-a-one-person-company">Checklist: am I
+running a one-person company?</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I have no employees, and any helpers
+are defined contractors for named tasks.</label></li>
+<li><label><input type="checkbox"></input>I can state my three roles in one
+sentence each.</label></li>
+<li><label><input type="checkbox"></input>I know which outputs reach customers
+and who checks them.</label></li>
+<li><label><input type="checkbox"></input>I have counted my real billable
+hours for the last month.</label></li>
+</ul>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Treating AI as a second person.</strong> Tools have no
+accountability; you do.</li>
+<li><strong>Measuring output instead of hours.</strong> More drafts do
+not mean more work completed.</li>
+<li><strong>Skipping the quality gate because the tool seems
+reliable.</strong> Errors come from confident outputs too.</li>
+</ul>
+<h1 id="chapter-2-choosing-a-business-model-you-can-run-alone">Chapter
+2: Choosing a Business Model You Can Run Alone</h1>
+<p>Not every business model suits one person. Some depend on volume that
+a single operator cannot deliver; others rely on relationships that
+cannot be scaled through tools. This chapter helps you choose a model
+that fits your hours, skills and tolerance for variability, before you
+invest in tools or branding.</p>
+<h2 id="the-four-common-models">The four common models</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>How money is made</th>
+<th>Typical constraint</th>
+<th>Where AI helps most</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Time-based service</strong> (consulting, bookkeeping,
+design)</td>
+<td>Hours or fixed fee per engagement</td>
+<td>Your hours</td>
+<td>Drafting, research, admin</td>
+</tr>
+<tr class="even">
+<td><strong>Productised service</strong> (fixed-scope package)</td>
+<td>One price per defined deliverable</td>
+<td>Scope discipline</td>
+<td>Templates, checklists, delivery steps</td>
+</tr>
+<tr class="odd">
+<td><strong>Digital product</strong> (guide, template, course)</td>
+<td>One sale, many buyers</td>
+<td>Demand and marketing</td>
+<td>Drafting, editing, variants</td>
+</tr>
+<tr class="even">
+<td><strong>Hybrid</strong> (service plus a product)</td>
+<td>Both</td>
+<td>Two sets of work</td>
+<td>Shared assets</td>
+</tr>
+</tbody>
+</table>
+<p>No model is better in general. Choose the one that matches your
+capacity and the constraints you can accept.</p>
+<h2 id="capacity-math">Capacity math</h2>
+<p>Use this calculation before choosing a model.</p>
+<ol type="1">
+<li>Working weeks per year: weeks you can realistically work, after
+holidays and illness allowance.</li>
+<li>Hours per week you can sell: total working hours minus admin and
+planning time (usually 30–40%).</li>
+<li>Billable capacity per year = working weeks × sellable hours per
+week.</li>
+<li>Target annual revenue ÷ billable capacity = required average rate
+per hour.</li>
+</ol>
+<p><strong>Worked example (hypothetical):</strong> 46 working weeks × 22
+sellable hours = 1,012 billable hours a year. A target of 40,000 in your
+currency requires an average of about 39.5 per billable hour. If that
+rate is not realistic in your market, the model or the target must
+change.</p>
+<p>Use your own currency and your own numbers. The formula does not
+depend on any particular price.</p>
+<h2 id="test-the-model-on-paper-first">Test the model on paper
+first</h2>
+<p>Before building anything, write a one-page model description:</p>
+<ul>
+<li>Who pays you, and what they buy</li>
+<li>What you deliver, and in what form</li>
+<li>The unit of sale (hour, package, download, subscription)</li>
+<li>The main bottleneck and how you would handle a 50% increase in
+demand</li>
+<li>The part of the work you would least like to do every week</li>
+</ul>
+<p>If the bottleneck is you, and you cannot remove it through templates
+or a clear scope, a time-based model will reach its ceiling. A
+productised or digital model may suit you better.</p>
+<h2 id="scope-discipline">Scope discipline</h2>
+<p>A productised service is only productised if the scope is written.
+Write each package as:</p>
+<ul>
+<li>Inputs the client must provide</li>
+<li>Deliverables, with a count (for example, “up to three rounds of
+revisions”)</li>
+<li>Exclusions, stated plainly</li>
+<li>Delivery time from the date inputs are complete</li>
+</ul>
+<p>Scope creep is the most common reason a one-person business loses
+margin. AI drafting makes it easier to accept requests that were
+previously declined, so the written scope matters more, not less.</p>
+<h2 id="checklist">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I have chosen one primary model for
+the next 12 months.</label></li>
+<li><label><input type="checkbox"></input>I have calculated billable capacity
+and the required rate per hour.</label></li>
+<li><label><input type="checkbox"></input>My package or product has written
+inputs, deliverables and exclusions.</label></li>
+<li><label><input type="checkbox"></input>I know my bottleneck and my response
+to a demand spike.</label></li>
+</ul>
+<h2 id="common-mistakes-1">Common mistakes</h2>
+<ul>
+<li><strong>Choosing a model for the income figure alone.</strong> Check
+it against capacity.</li>
+<li><strong>Writing no exclusions.</strong> Every unwritten exclusion
+becomes a negotiation.</li>
+<li><strong>Running two unrelated models at once.</strong> Each one
+costs the other attention.</li>
+</ul>
+<hr />
+<p><em>This is a sample of The One-Person AI Company. The full book
+contains all chapters, references and a glossary.</em></p>
+</body>
+</html>

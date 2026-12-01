@@ -1,0 +1,11 @@
+| Book | PDF pages | words | undefined | orphans | colon artefacts | EPUBCheck | ZIP | manifest |
+|---|---|---|---|---|---|---|---|---|
+| EB002 | 56 | 9389 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+| EB003 | 99 | 17607 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+| EB004 | 50 | 8036 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+| EB005 | 48 | 7978 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+| EB006 | 49 | 7985 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+| EB007 | 48 | 7984 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+| EB008 | 44 | 7359 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+| EB009 | 47 | 7924 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+| EB010 | 48 | 8481 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |

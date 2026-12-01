@@ -1,0 +1,52 @@
+# Question and decision register — EB001–EB010 (updated 29 Nov 2026, checkpoint 4)
+
+Protocol (prompts/AUTOMATED_REVIEW_AND_CLAUDE_HANDOFF.md): every question, uncertainty, proposed decision and blocker is recorded here before each checkpoint is pushed. Statuses: OPEN (no decision yet, default in force), REVIEWER_DECIDED (ChatGPT decision recorded; not owner approval), IMPLEMENTED (correction committed; verification pending), VERIFIED (evidence checked), EXTERNAL_BLOCKED (needs a qualified external person), OWNER_REQUIRED (genuine owner matter: expenditure, credentials, legal rights, final prices, publication).
+
+A REVIEWER_DECIDED or IMPLEMENTED status is never owner approval. OWNER_DECIDED records an owner instruction on that item only; it is not publication authorisation.
+
+| ID | Book | Question / uncertainty | Default in force | Status | Blocking scope | Evidence / commit |
+|---|---|---|---|---|---|---|
+| Q1 | EB001 | Human editor before publication? | Yes, required. | EXTERNAL_BLOCKED | Publication | — |
+| Q2 | EB001–EB010 | Selling price. | OWNER_DECIDED for INR: list ₹2,000; ₹499 after discount, for the set of 10 (1 Dec 2026). USD not set. | OWNER_DECIDED (INR); USD OPEN (owner) | USD price; publication | ebooks/COMMERCIAL_TERMS_2026-12-01.md |
+| Q3 | All | Run AI prompts on a live account and send results? | Not run; prompts marked untested. Needs a credential (see Q13). | OWNER_REQUIRED | Live-test claims | — |
+| Q4 | All | Author name and publishing imprint? | Author: Sharayu Gaigole (owner, 1 Dec 2026). Imprint not given. | OWNER_DECIDED (author); imprint OWNER_REQUIRED | Imprint; publication | ebooks/COMMERCIAL_TERMS_2026-12-01.md |
+| Q5 | All | Diagrams required in every book? | Answered by owner: where educationally useful. | VERIFIED (owner instruction) | — | — |
+| Q6 | All | EPUB validation before release? | EPUBCheck 5.4.0: 0 errors / 0 warnings on all ten. Kindle Previewer not available. | IMPLEMENTED (Kindle Previewer pending) | Kindle claim | business_v2_validation_2026-11-29.md |
+| Q7 | EB010 | Indian survey sources unreadable (HTTP 403). | Use only readable sources; re-attempt. | OPEN | EB010 statistics | — |
+| Q8 | EB010 | Cite self-reported Bookipi figures (2,121 owners, Oct 2025) as is? | Yes, with caveats in the book. | OPEN (reviewer editorial decision) | EB010 claims | — |
+| Q9 | EB001 | Premium handbook V2 built? | Done: EB001 V2.1 built. | VERIFIED | — | ebooks/EB001/v2/final |
+| Q10 | EB010 | DPDP Act commencement dates and small-business exemption. | Dates and exemption excluded; owner/lawyer to check the Gazette. | EXTERNAL_BLOCKED | EB010 legal | — |
+| Q11 | All | Selling prices for all ten books. | OWNER_DECIDED: the set of 10 is the sale unit (₹2,000 list; ₹499 after discount). No per-book price. | OWNER_DECIDED | USD price | ebooks/COMMERCIAL_TERMS_2026-12-01.md |
+| Q12 | All | Human editorial review of all ten; accountant (EB006); lawyer/tax (EB010). | Scheduled after manufacturing. | EXTERNAL_BLOCKED (EB006 finance; EB010 legal/tax); editorial OPEN | Publication | SPECIALIST_REVIEW_PACKAGE files |
+| Q13 | All | Model credential for prompt testing (the Hugging Face router returned 401 earlier). | No credential requested; prompts untested. | OWNER_REQUIRED (credential; possible cost) | Live tests | — |
+| Q14 | All | Author name and imprint (duplicate of Q4). | Author printed: Sharayu Gaigole. Imprint pending. | OWNER_REQUIRED (imprint only) | Imprint | — |
+| Q15 | All | Depth of text rewrite for V2. | Structural upgrade only. | OPEN (reviewer decision) | Editorial depth | — |
+| Q16 | All | Phone and tablet visual check; genuine tool screenshots. | Not possible here; simulated viewport only. | OWNER_REQUIRED (device) | Device claims | — |
+| Q17 | EB002–EB010 | Chapter starts and sparse pages (reviewer decision: prefer new pages where justified, allow flow with clear heading if it removes stranded boxes/whitespace). | Flow applied to the nine business books; chapter headings and part tags kept. | IMPLEMENTED (verification of all pages pending) | Layout gate | theme.css h1 break; EB005 contact sheet check (29 Nov); re-measured: EB002 56, EB003 99, EB004 50, EB005 48, EB006 49, EB007 48, EB008 44, EB009 47, EB010 48 pages |
+| Q18 | EB007 | Order cycle and safety stock; validation of nonnegative values and zero demand; policy source; no universal values. | Per-SKU inputs (column U cycle, column V input check); order-up-to rule; examples labelled synthetic. | IMPLEMENTED | Owner must still set real values | tools/business_workbook_tests.py: 113/113; qa/REORDER_POLICY_RESEARCH |
+| Q19 | All | INR/USD pricing: continue fetched research, propose bands, leave unsupported INR pending. | USD bands from fetched rows; INR pending for all ten. | IMPLEMENTED (research); final price OWNER_REQUIRED | Publication | PRICING_RESEARCH_2026-11-29.md |
+| Q20 | EB006, EB010 | Specialist approvals. | Packages prepared; qualified review not obtained. | EXTERNAL_BLOCKED | Publication | EB006/qa, EB010/qa packages |
+| Q21 | All | Fact-check (verify register against sources or remove unsupported claims) and page-by-page visual QA at readable size. | Registers generated (INCOMPLETE); EB001 V2.0 fact file marked superseded; contact-sheet sampling only. | OPEN (partially implemented) | Fact-check gate; visual gate | ebooks/EBxxx/qa/FACT_CHECK_REGISTER_2026-11-29.md |
+| Q22 | EB004 | Enquiry rate: average of weekly rates (current) or total enquiries divided by total visits? | Average of weekly rates, as implemented and tested. | OPEN (reviewer decision) | EB004 definition | workbook F12–F14 |
+| Q23 | EB002–EB010 | Google Sheets support for AVERAGE, ROUNDUP, MEDIAN, SUMIF, COUNT, COUNTA, MAX, ROUND, MIN, SUM not confirmed on the function page read here (its later part was not readable). | Tutorials label these unverified and test in LibreOffice only. | OPEN (verification of Google's function page) | Tool claims | ebooks/business_workbook_fixture_results_2026-11-29.md |
+| Q24 | EB002, EB003, EB006 | Short final end-matter pages (glossary tail, last definition). | Accepted as end matter; not padded. | OPEN (reviewer decision) | Layout polish | FINAL_ACCEPTANCE_MATRIX |
+| Q25 | EB007 | Add an economic order quantity option (needs ordering and holding cost inputs)? | Not implemented; documented as an alternative. | OPEN (reviewer decision) | EB007 scope | qa/REORDER_POLICY_RESEARCH |
+| Q26 | EB010 | Anthropic 'Model Improvement' page returned 404; statements about retention removed. | No vendor retention claim in any book. | IMPLEMENTED | Privacy claim | ebooks/EB001 and EB010 tutorials |
+| Q27 | All | Which claims to verify against sources first in the fact-check pass (about 180 claim-bearing sentences)? | Verify vendor, legal and numeric claims first; remove what cannot be sourced. | OPEN (reviewer decision) | Fact-check gate | FACT_CHECK_REGISTER files |
+| Q28 | All | Is contact-sheet sampling enough for the visual gate, or is a full page-by-page render required before readiness? | Full page-by-page render not done; sampling only. | OPEN (reviewer decision) | Visual gate | — |
+| Q29 | EB001–EB010 | Producer proposal: keep the wrap fix and flow layout as the standard for business books. | Applied to all business books pending reviewer decision. | OPEN (producer proposal, awaiting reviewer decision) | Layout | theme.css |
+
+## Reviewer decisions — checkpoint 4 (4f474740)
+| ID | Decision (not owner approval) | Status |
+|---|---|---|
+| Q7/Q8 | Verify original survey and scope; remove unsupported statistics if unavailable. | REVIEWER_DECIDED |
+| Q15 | Prioritize substantive chapter improvements where gaps are evidenced; no blanket rewrite or padding. | REVIEWER_DECIDED |
+| Q22 | Show both weekly mean and weighted aggregate, labelled and fixture-tested. | REVIEWER_DECIDED |
+| Q23 | Verify official Google Sheets function references; distinguish documentation from execution. | REVIEWER_DECIDED |
+| Q24 | Accept natural end matter only after readable-page inspection; no padding. | REVIEWER_DECIDED |
+| Q25 | No EOQ expansion; source and validate existing policy. | REVIEWER_DECIDED |
+| Q27 | Prioritize legal, financial, numerical and vendor claims; all remaining claims still require disposition. | REVIEWER_DECIDED |
+| Q28 | Full readable page review required; contact sheets insufficient. | REVIEWER_DECIDED |
+| Q29 | Keep wrap fix and business flow layout subject to actual page QA. | REVIEWER_DECIDED |
+
+Evidence and implementation instructions: reviews/2026-11-29_CHECKPOINT4_EVIDENCE_HANDOFF_4f474740.md.

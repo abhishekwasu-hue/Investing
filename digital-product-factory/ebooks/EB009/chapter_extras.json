@@ -1,0 +1,144 @@
+{
+ "part": {
+  "1": "I",
+  "2": "I",
+  "3": "I",
+  "4": "II",
+  "5": "II",
+  "6": "II",
+  "7": "III",
+  "8": "III",
+  "9": "III",
+  "10": "IV"
+ },
+ "1": {
+  "objectives": [
+   "Describe an automation as trigger, steps and output.",
+   "Name what the owner must still do.",
+   "Decide which steps need a person."
+  ],
+  "takeaways": [
+   "No-code still needs design, data and tests.",
+   "Describe every automation before opening a tool.",
+   "Money and legal decisions keep a human step."
+  ],
+  "assignment": "Describe one process as trigger, steps and output, and mark every point where a person decides."
+ },
+ "2": {
+  "objectives": [
+   "Build a data map with formats and conversion rules.",
+   "Check the map by hand on ten records.",
+   "Record unmapped values, do not guess."
+  ],
+  "takeaways": [
+   "Fields that look similar may not hold the same data.",
+   "Decide time zones and formats before building.",
+   "Test the map on real records before the build."
+  ],
+  "assignment": "Build a data map for one form and apply it by hand to ten synthetic records."
+ },
+ "3": {
+  "objectives": [
+   "Write a design card with its twelve fields.",
+   "Write each step as a condition, action, data and log.",
+   "Keep the card current."
+  ],
+  "takeaways": [
+   "The card is written before the build.",
+   "Every step states its condition.",
+   "Include a switch-off step."
+  ],
+  "assignment": "Write a design card for one synthetic automation, with every step in the required form."
+ },
+ "4": {
+  "objectives": [
+   "Choose a small, low-risk first project.",
+   "Build against a test copy only.",
+   "Check the first live outputs by hand."
+  ],
+  "takeaways": [
+   "Test each step with one record before the next.",
+   "Never build against live data.",
+   "Check the first week's outputs by hand."
+  ],
+  "assignment": "Plan the first build with its test copy, step order and manual check, and record the result of the first test run."
+ },
+ "5": {
+  "objectives": [
+   "Give each AI step one bounded task and a fixed output.",
+   "Validate every AI output with a rule.",
+   "Place approval points before customer or money actions."
+  ],
+  "takeaways": [
+   "Open-ended AI tasks cannot be validated.",
+   "Validation failures go to a review queue, never onward.",
+   "Test the step on at least twenty examples."
+  ],
+  "assignment": "Write one bounded AI step with its validation rules, and test it on twenty synthetic examples recording correct, incorrect and unclear results."
+ },
+ "6": {
+  "objectives": [
+   "Run the eight standard test cases.",
+   "Write expected results before each run.",
+   "Re-run the whole matrix after any fix."
+  ],
+  "takeaways": [
+   "A failed case is never explained away.",
+   "Expected results are written before the run.",
+   "The go-live date and version are recorded."
+  ],
+  "assignment": "Run the eight standard cases on a synthetic automation and record expected and actual results."
+ },
+ "7": {
+  "objectives": [
+   "Set exception, retry and alert routes.",
+   "Write log lines with record identifiers.",
+   "Run the weekly log check."
+  ],
+  "takeaways": [
+   "Alerts name the automation, time and record.",
+   "Logs hold identifiers rather than personal data.",
+   "Visible failures are fixed; silent ones are the danger."
+  ],
+  "assignment": "Design the three routes and the log format for one synthetic automation, and summarise a synthetic week of runs."
+ },
+ "8": {
+  "objectives": [
+   "Apply the credentials rules.",
+   "Calculate running cost from runs and billable steps.",
+   "Record the price source and date."
+  ],
+  "takeaways": [
+   "Use the minimum access each connection needs.",
+   "No credentials in documents, sheets or prompts.",
+   "Confirm billing units on the vendor's own price page."
+  ],
+  "assignment": "Calculate the monthly units and cost for one synthetic automation using the worksheet, with example inputs labelled as examples."
+ },
+ "9": {
+  "objectives": [
+   "Run the change routine: write, copy, test, approve, deploy, watch, close.",
+   "Keep versions so a restore is possible.",
+   "Set the maintenance schedule."
+  ],
+  "takeaways": [
+   "Never edit the live automation directly.",
+   "Re-run the full matrix after any change.",
+   "Write stop and hand-over rules."
+  ],
+  "assignment": "Write one change request for a synthetic automation with the matrix cases that must be re-run."
+ },
+ "10": {
+  "objectives": [
+   "Run the 90-day rollout for the first automation.",
+   "Keep a portfolio register.",
+   "Review the portfolio quarterly."
+  ],
+  "takeaways": [
+   "Add one automation at a time.",
+   "Each automation has an owner, a matrix and a log.",
+   "Keep, change, pause or retire, with a reason."
+  ],
+  "assignment": "Create a portfolio register with one row per automation and record the quarter's decision for each."
+ }
+}

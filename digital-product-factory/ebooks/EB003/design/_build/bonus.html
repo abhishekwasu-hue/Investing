@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Bonus Prompt Pack — 100 Practical AI Workflows for Business</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{--ink:#1d2433;--muted:#5b6475;--accent:#b5542d;--soft:#f3f6fa}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.5pt;background:#fff;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:22pt;margin:0 0 14pt;border-bottom:3px solid var(--accent);padding-bottom:8pt;page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 7pt}
+a{color:var(--accent);text-decoration:none}
+pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:9pt;background:var(--soft);padding:0 2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:8pt 0 10pt;font-size:9pt}
+th{background:var(--accent);color:#fff;text-align:left;padding:4pt 6pt;font-family:"Helvetica Neue",Arial,sans-serif}
+td{border-bottom:1px solid #d8dee8;padding:4pt 6pt;vertical-align:top}
+tr{page-break-inside:avoid}
+blockquote{border-left:3px solid #1b7f4b;margin:8pt 0;padding:4pt 10pt;background:#eef7f1}
+ul,ol{margin:0 0 8pt 18pt;padding:0}li{margin-bottom:3pt}
+nav#TOC ul{list-style:none;margin-left:0;padding-left:0}
+nav#TOC>ul>li{margin:4pt 0;font-family:"Helvetica Neue",Arial,sans-serif}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Bonus Prompt Pack — 100 Practical AI Workflows for
+Business</h1>
+</header>
+<h1 id="bonus-prompt-pack-100-practical-ai-workflows-for-business">Bonus
+Prompt Pack: 100 Practical AI Workflows for Business</h1>
+<p>Prompts from this book, reproduced for copying. Each prompt is
+<strong>untested</strong> unless the QA report records a test.</p>
+<h2 id="p01-1-inbox-triage-into-five-folders">P01 1. Inbox triage into
+five folders</h2>
+<pre><code>Sort these email subject lines and first lines into five folders: Action today, Reply this week, Waiting on others, Reference, Ignore. Return a table with columns: Item number, Folder, Reason in under 10 words. If unsure, choose Action today and say why. Items: [paste]</code></pre>
+<h2 id="p02-2-policy-based-reply-from-a-source-note">P02 2. Policy-based
+reply from a source note</h2>
+<pre><code>Use only the policy text below. Write a reply to the customer question in under 100 words. If the policy does not answer the question, reply with &quot;NOT COVERED: [question]&quot; instead. Policy: [paste] Question: [paste]</code></pre>
+<h2 id="p03-3-week-calendar-summary">P03 3. Week calendar summary</h2>
+<pre><code>Here are my calendar events for the week (plain text below). List: 1) day-by-day summary, 2) overlapping events, 3) total hours in meetings per day. Show arithmetic for totals. Events: [paste]</code></pre>
+<h2 id="p04-4-meeting-agenda-from-an-open-issues-list">P04 4. Meeting
+agenda from an open-issues list</h2>
+<pre><code>Create a 45-minute meeting agenda from these open issues (owner and age given). Time boxes must total 45 minutes. Include every issue, either on the agenda or in a &quot;Deferred&quot; list with a reason. Issues: [paste]</code></pre>
+<h2 id="p05-5-receipt-list-to-reimbursement-table">P05 5. Receipt list
+to reimbursement table</h2>
+<pre><code>From the receipt list below, create a table: Date, Supplier, Amount, Purpose, Missing info. Add a total row with the arithmetic shown. Do not judge whether any expense is allowed. Receipts: [paste]</code></pre>
+<h2 id="p06-6-contract-clause-finder-with-a-legal-flag">P06 6. Contract
+clause finder with a legal flag</h2>
+<pre><code>In the contract text below, find clauses about: payment terms, termination, liability limits, and governing law. For each: clause number, a verbatim quote of up to 40 words, and the words &quot;FOR PROFESSIONAL REVIEW&quot;. Do not interpret or advise. Contract: [paste]</code></pre>
+<h2 id="p07-7-job-description-from-a-role-brief">P07 7. Job description
+from a role brief</h2>
+<pre><code>Write a job description from this brief only: [paste five bullets]. Sections: Purpose, Responsibilities, Essential skills, Desirable skills, Working arrangement. Do not add requirements not in the brief. Use inclusive language and plain English.</code></pre>
+<h2 id="p08-8-file-naming-check">P08 8. File naming check</h2>
+<pre><code>Our convention: YYYY-MM-DD_Client_Document-type_vN. Check each file name below. Return only the names that break the convention, with a suggested corrected name, and a note on any duplicate. Do not change anything. Names: [paste]</code></pre>
+<h2 id="p09-9-recurring-checklist-generator">P09 9. Recurring checklist
+generator</h2>
+<pre><code>Create a monthly checklist for this task: [describe]. Each line: step, owner, due day of the month. Keep to the steps I described; list anything unclear under &quot;To confirm&quot;.</code></pre>
+<h2 id="p10-10-weekly-admin-digest">P10 10. Weekly admin digest</h2>
+<pre><code>From the items below, produce a digest with three sections: Decisions needed, Deadlines (with dates as written), For information. Each line must reference the item number. Items: [paste]</code></pre>
+<h2 id="p11-11-lead-scoring-from-a-fixed-rubric">P11 11. Lead scoring
+from a fixed rubric</h2>
+<pre><code>Score this enquiry on four criteria from the rubric below (0, 1 or 2 each). For each score, quote the words from the enquiry that justify it. If there is no evidence, score 0 and write &quot;no evidence&quot;. Rubric: [paste]. Enquiry: [paste]</code></pre>
+<h2 id="p12-12-proposal-first-draft-from-a-scope-template">P12 12.
+Proposal first draft from a scope template</h2>
+<pre><code>Write a proposal from the scope template and client inputs below. Use only these. Keep the headings: Background, Scope, Exclusions, Timeline, Price (as given), Next step. If a field is missing, write &quot;TO CONFIRM&quot;. Template: [paste] Inputs: [paste]</code></pre>
+<h2 id="p13-13-objection-notes-from-call-notes">P13 13. Objection notes
+from call notes</h2>
+<pre><code>From the call notes below, group objections by theme. For each theme: the number of calls that raised it, and one short verbatim phrase. Do not create themes from single mentions unless marked &quot;single mention&quot;. Notes: [paste]</code></pre>
+<h2 id="p14-14-call-summary-and-next-steps">P14 14. Call summary and
+next steps</h2>
+<pre><code>Summarise this call in five lines: context, customer need, agreed points, open questions, next steps with owners and dates. Only include what is in my notes. Notes: [paste]</code></pre>
+<h2 id="p15-15-quote-variant-comparison">P15 15. Quote variant
+comparison</h2>
+<pre><code>Compare these three quote options. Table: option name, included items, excluded items, total price (show the sum of items). Do not recommend an option. Options: [paste]</code></pre>
+<h2 id="p16-16-win-and-loss-reason-coding">P16 16. Win and loss reason
+coding</h2>
+<pre><code>Code each deal&#39;s outcome reason using only this list: price, timing, fit, competitor, no response, other, unknown. For each, quote the note text that supports the code. Deals: [paste]</code></pre>
+<h2 id="p17-17-re-engagement-message-for-dormant-leads">P17 17.
+Re-engagement message for dormant leads</h2>
+<pre><code>Write a re-engagement message under 70 words for this lead. Refer only to the original enquiry text below. Do not offer a discount or any term not listed. Enquiry: [paste]</code></pre>
+<h2 id="p18-18-pitch-in-three-lengths">P18 18. Pitch in three
+lengths</h2>
+<pre><code>Using only the approved facts below, write three pitches: 15 seconds, 60 seconds, 3 minutes. No claims beyond these facts. Facts: [paste]</code></pre>
+<h2 id="p19-19-lead-list-tidy-up">P19 19. Lead list tidy-up</h2>
+<pre><code>Review this contact list (CSV). List possible duplicates as pairs of row numbers with the reason. Propose standard formats for names, phone numbers and emails. Change nothing. List: [paste]</code></pre>
+<h2 id="p20-20-case-study-outline-from-a-project-record">P20 20.
+Case-study outline from a project record</h2>
+<pre><code>Create a case-study outline from this project record: Challenge, Approach, Work done, Results, Client quote. For Results and Client quote, write &quot;PLACEHOLDER: [what is needed]&quot; unless the record contains the figure or quote. Record: [paste]</code></pre>
+<h2 id="p21-21-blog-outline-from-a-keyword-brief">P21 21. Blog outline
+from a keyword brief</h2>
+<pre><code>Create an article outline using these keywords and key points only: Keywords: [paste]. Key points: [paste]. Give 5–7 headings with two sub-points each. Do not add facts. Mark any heading that has no supplied point as &quot;NEEDS POINT&quot;.</code></pre>
+<h2 id="p22-22-product-description-from-a-specification-sheet">P22 22.
+Product description from a specification sheet</h2>
+<pre><code>Write a product description of 60–90 words from this specification sheet only. Use plain language. Every number must appear exactly as in the sheet. No superlatives. Sheet: [paste]</code></pre>
+<h2 id="p23-23-social-posts-from-one-update">P23 23. Social posts from
+one update</h2>
+<pre><code>From this update, write three posts: a 280-character post, a 120-word post, and a single-sentence caption. Use only facts in the update. Update: [paste]</code></pre>
+<h2 id="p24-24-newsletter-draft-from-an-update-list">P24 24. Newsletter
+draft from an update list</h2>
+<pre><code>Draft a newsletter with these sections in order: Opening (2 sentences), Updates (one paragraph per item), Next date. Use only the items below with their dates. Items: [paste]</code></pre>
+<h2 id="p25-25-ad-copy-variants-within-limits">P25 25. Ad copy variants
+within limits</h2>
+<pre><code>Write 5 headlines (max 30 characters each) and 5 descriptions (max 90 characters each) for this offer. Use only these facts: [paste]. Count the characters for each line and show the count.</code></pre>
+<h2 id="p26-26-keyword-relevance-check">P26 26. Keyword relevance
+check</h2>
+<pre><code>I sell: [one-sentence description]. For each keyword below, mark RELEVANT, UNCLEAR or IRRELEVANT, with a one-line reason. Do not add search volumes or costs. Keywords: [paste]</code></pre>
+<h2 id="p27-27-image-alt-text">P27 27. Image alt text</h2>
+<pre><code>Write alt text of up to 125 characters for each image description below. Describe only what the description states. Do not add interpretation. Descriptions: [paste]</code></pre>
+<h2 id="p28-28-landing-page-section-rewrite">P28 28. Landing page
+section rewrite</h2>
+<pre><code>Rewrite this section to half its length. List the facts in the original first, then write the rewrite using every listed fact and no new facts. Section: [paste]</code></pre>
+<h2 id="p29-29-review-response-drafts">P29 29. Review response
+drafts</h2>
+<pre><code>Write a reply to this review in under 80 words. Thank the reviewer. If a concern is raised, refer to this policy only: [paste policy or NONE]. Do not admit fault or offer compensation unless the policy says so. Review: [paste]</code></pre>
+<h2 id="p30-30-campaign-results-summary">P30 30. Campaign results
+summary</h2>
+<pre><code>From these campaign figures, produce: cost per click, click-through rate, cost per enquiry (show arithmetic). If a figure is missing, write &quot;MISSING&quot;. Do not compare with any benchmark. Figures: [paste]</code></pre>
+<h2 id="p31-31-faq-from-ticket-themes">P31 31. FAQ from ticket
+themes</h2>
+<pre><code>From these anonymised ticket summaries, group the questions by theme and give the count for each. Count only what is listed. Do not write answers. Tickets: [paste]</code></pre>
+<h2 id="p32-32-order-status-reply-from-tracking-facts">P32 32. Order
+status reply from tracking facts</h2>
+<pre><code>Write a reply under 80 words using only these order fields: [paste]. If expected date is blank, say it is not yet confirmed. Do not estimate any date.</code></pre>
+<h2 id="p33-33-return-request-triage">P33 33. Return request triage</h2>
+<pre><code>Policy: [paste]. Request: [paste]. Classify as ELIGIBLE, NOT ELIGIBLE or NEEDS REVIEW. Cite the policy line you used. If the policy does not cover the case, choose NEEDS REVIEW.</code></pre>
+<h2 id="p34-34-complaint-acknowledgement">P34 34. Complaint
+acknowledgement</h2>
+<pre><code>Write a complaint acknowledgement under 70 words. Confirm receipt, name our response standard of [time], and say a team member will contact them. Do not promise any outcome. Complaint: [paste]</code></pre>
+<h2 id="p35-35-chat-handoff-summary">P35 35. Chat handoff summary</h2>
+<pre><code>Create a handoff note from this transcript with four lines: Issue, Tried so far, Customer wants, Promises made (quote the exact words). Add nothing not in the transcript. Transcript: [paste]</code></pre>
+<h2 id="p36-36-survey-comment-coding">P36 36. Survey comment coding</h2>
+<pre><code>Code each comment with one code from this list only: delivery, product, price, staff, website, other, uncoded. Give the comment number and the phrase that supports the code. Comments: [paste]</code></pre>
+<h2 id="p37-37-refund-policy-explainer">P37 37. Refund policy
+explainer</h2>
+<pre><code>Explain this refund policy in plain English in under 150 words. List each condition as a bullet. Add no conditions that are not written in the policy. Policy: [paste]</code></pre>
+<h2 id="p38-38-appointment-rescheduling-message">P38 38. Appointment
+rescheduling message</h2>
+<pre><code>Write a rescheduling message under 60 words. Original time: [paste exactly]. Proposed time: [paste exactly, with time zone]. Ask the customer to reply to confirm. Do not confirm the change yourself.</code></pre>
+<h2 id="p39-39-escalation-summary-for-a-manager">P39 39. Escalation
+summary for a manager</h2>
+<pre><code>Summarise this case in five lines: what happened (dates and facts only), what the customer asked for, what we offered, a suggested risk level (low, medium, high) with one reason, and the next step. Thread: [paste]</code></pre>
+<h2 id="p40-40-post-purchase-guide">P40 40. Post-purchase guide</h2>
+<pre><code>Create a one-page setup guide with numbered steps from these manual sections only. Keep every safety warning exactly as written. Mark any step that is missing from the manual as &quot;NOT IN MANUAL&quot;. Sections: [paste]</code></pre>
+<h2 id="p41-41-invoice-to-purchase-order-match">P41 41.
+Invoice-to-purchase-order match</h2>
+<pre><code>Compare these invoice lines with the purchase order lines. For each item: MATCHED, QUANTITY DIFFERS or PRICE DIFFERS, with both values and the difference (show arithmetic). Invoice: [paste] Purchase order: [paste]</code></pre>
+<h2 id="p42-42-payment-reminder-schedule">P42 42. Payment reminder
+schedule</h2>
+<pre><code>Write three payment reminders for invoice [number], amount [amount and currency], due [date]. Stage 1 friendly (after 1 day), Stage 2 firm (after 7 days), Stage 3 final notice (after 14 days). Under 80 words each. Do not add late fees or interest unless these terms say so: [paste or NONE].</code></pre>
+<h2 id="p43-43-expense-category-suggestions-for-a-bookkeeper">P43 43.
+Expense category suggestions for a bookkeeper</h2>
+<pre><code>Chart of accounts: [paste list]. For each supplier below, suggest one account from the list with High, Medium or Low confidence and a 10-word reason. Do not decide tax treatment. Suppliers: [paste]</code></pre>
+<h2 id="p44-44-monthly-variance-explanation">P44 44. Monthly variance
+explanation</h2>
+<pre><code>Budget and actual by line (table below). List the three largest variances (actual minus budget) with the arithmetic. For each, write &quot;CAUSE: OWNER TO CONFIRM&quot;. Do not speculate about causes. Table: [paste]</code></pre>
+<h2 id="p45-45-cash-flow-scenario-table">P45 45. Cash-flow scenario
+table</h2>
+<pre><code>Here is my monthly cash table (below). Create two scenarios: (A) one customer pays 30 days late, (B) a cost rises by 10%. For each scenario, give closing cash for each month with arithmetic. Table: [paste]</code></pre>
+<h2 id="p46-46-quote-margin-check">P46 46. Quote margin check</h2>
+<pre><code>Quoted price: [amount]. Direct costs: [list with amounts]. Calculate total direct cost, gross margin amount, and gross margin percentage (show arithmetic). State BELOW FLOOR if the margin is under [your floor]%. Do not suggest a price.</code></pre>
+<h2 id="p47-47-payment-run-checklist">P47 47. Payment run checklist</h2>
+<pre><code>From this payment list, produce a verification checklist: each invoice matched to an approved record, each amount confirmed, each bank detail confirmed by a separate channel, and a total with arithmetic. Do not approve any payment. List: [paste]</code></pre>
+<h2 id="p48-48-receipt-data-to-table">P48 48. Receipt data to table</h2>
+<pre><code>Extract from each receipt: date, supplier name, net amount, tax amount, total. If a field is missing, write &quot;?&quot;. Add a column &quot;Check&quot; showing YES if net + tax = total, otherwise NO. Receipts: [paste]</code></pre>
+<h2 id="p49-49-budget-template-variance">P49 49. Budget template
+variance</h2>
+<pre><code>From this budget sheet data, state the total budget, total actual and total variance, with arithmetic shown. Name any line where actual exceeds budget by more than 10%. Data: [paste]</code></pre>
+<h2 id="p50-50-subscription-audit-list">P50 50. Subscription audit
+list</h2>
+<pre><code>From these recurring charges, list each with monthly amount, annual amount (monthly times 12), and a blank column &quot;Still used?&quot;. Add a total of annual amounts with arithmetic. Charges: [paste]</code></pre>
+<h2 id="p51-51-reorder-point-check">P51 51. Reorder point check</h2>
+<pre><code>For each item, calculate reorder point = (average weekly use × lead time in weeks) + safety stock (given). Show arithmetic. Flag items where on-hand is at or below the reorder point. Items: [paste]. Mark missing values as MISSING.</code></pre>
+<h2 id="p52-52-supplier-comparison-table">P52 52. Supplier comparison
+table</h2>
+<pre><code>Compare these supplier quotes for an order of [quantity] units. For each: unit price, order total (unit price × quantity), delivery days, minimum order met (yes/no). Show arithmetic. Do not rank on quality. Quotes: [paste]</code></pre>
+<h2 id="p53-53-stocktake-discrepancy-report">P53 53. Stocktake
+discrepancy report</h2>
+<pre><code>For each item: system quantity, counted quantity, difference (counted minus system), unit cost, value of difference (difference × unit cost). Show arithmetic and total. Flag differences above [threshold]. Data: [paste]</code></pre>
+<h2 id="p54-54-production-schedule-from-orders">P54 54. Production
+schedule from orders</h2>
+<pre><code>Schedule these orders on a line with capacity [units per day]. Keep each day within capacity. Meet each due date where possible; list any order that cannot be met with the reason. Orders: [paste]</code></pre>
+<h2 id="p55-55-delivery-exceptions-log">P55 55. Delivery exceptions
+log</h2>
+<pre><code>Convert these delivery exception notes into a log with columns: Date, Order, Exception type (damaged, missing, late, wrong item, other), Action taken, Open or closed. Do not infer causes. Notes: [paste]</code></pre>
+<h2 id="p56-56-work-instruction-with-photo-list">P56 56. Work
+instruction with photo list</h2>
+<pre><code>Turn these observed steps into a numbered work instruction. After each step, add &quot;PHOTO: [what the photo should show]&quot;. Do not add steps. Observed steps: [paste]</code></pre>
+<h2 id="p57-57-quality-check-sheet">P57 57. Quality check sheet</h2>
+<pre><code>Create a quality check sheet from these inspection points: [paste]. Columns: Point, Standard, Pass (tick), Fail (tick), Notes. Do not add points that are not in the list.</code></pre>
+<h2 id="p58-58-shipping-address-validation">P58 58. Shipping address
+validation</h2>
+<pre><code>Check these shipping addresses for missing fields (street, city, postal code, country) and format issues. List each problem by row number. Do not correct or complete any address. Addresses: [paste]</code></pre>
+<h2 id="p59-59-returned-items-routing">P59 59. Returned items
+routing</h2>
+<pre><code>Route each returned item to RESALE, REPAIR or DISPOSE using only the condition note. Give the reason in under 12 words. If the note is unclear, write UNCLEAR. Notes: [paste]</code></pre>
+<h2 id="p60-60-supplier-scorecard">P60 60. Supplier scorecard</h2>
+<pre><code>For each supplier: on-time rate (on-time deliveries divided by total deliveries) and defect rate (defective units divided by total units), with arithmetic. Mark &quot;small sample&quot; when total deliveries are under 10. Data: [paste]</code></pre>
+<h2 id="p61-61-onboarding-checklist">P61 61. Onboarding checklist</h2>
+<pre><code>Create an onboarding checklist for a new team member. Use only these steps: [paste]. Columns: Day, Step, Owner, Done (tick). Mark any legal or payroll step as &quot;PROFESSIONAL REVIEW&quot;.</code></pre>
+<h2 id="p62-62-interview-question-bank">P62 62. Interview question
+bank</h2>
+<pre><code>Write six interview questions for this job description. Each question must link to one listed responsibility. Do not ask about personal characteristics, family, health, age or religion. Job description: [paste]</code></pre>
+<h2 id="p63-63-shift-handover-note">P63 63. Shift handover note</h2>
+<pre><code>From this shift log, write a handover note with three sections: Done, Open (with owner and time), Attention first. Do not omit any open item. Log: [paste]</code></pre>
+<h2 id="p64-64-training-quiz-from-an-sop">P64 64. Training quiz from an
+SOP</h2>
+<pre><code>Write ten multiple-choice questions from this SOP. For each: question, four options, correct answer, and the SOP sentence (quoted) that supports it. SOP: [paste]</code></pre>
+<h2 id="p65-65-goal-drafting-for-a-development-plan">P65 65. Goal
+drafting for a development plan</h2>
+<pre><code>Draft three development goals for the next quarter from these priorities: [paste]. Each goal: statement, measure, due date. Do not write any performance rating or judgement about the person.</code></pre>
+<h2 id="p66-66-leave-request-tracker">P66 66. Leave request tracker</h2>
+<pre><code>Create a table of these leave requests: name, start, end, working days (count Monday to Friday only). List any date where more than [number] people are absent. Do not approve any request. Requests: [paste]</code></pre>
+<h2 id="p67-67-policy-question-answering-with-citation">P67 67. Policy
+question answering with citation</h2>
+<pre><code>Answer this question using only the handbook section below. Quote the sentence you rely on. If the section does not answer it, write &quot;NOT COVERED&quot;. Question: [paste]. Section: [paste]</code></pre>
+<h2 id="p68-68-internal-announcement">P68 68. Internal announcement</h2>
+<pre><code>Write an internal announcement under 150 words. Sections: What changes, Why, Effective date, What you need to do. Use only these facts: [paste].</code></pre>
+<h2 id="p69-69-recognition-message">P69 69. Recognition message</h2>
+<pre><code>Write a recognition message under 60 words for this result. Name the action and the result exactly as recorded. Do not add any praise not supported by the record. Record: [paste]</code></pre>
+<h2 id="p70-70-skills-matrix">P70 70. Skills matrix</h2>
+<pre><code>Build a skills matrix from this input: tasks in rows, people in columns, levels given as TRAINED, ALONE, TEACH, or blank. Count how many tasks have only one person at ALONE or TEACH. Input: [paste]</code></pre>
+<h2 id="p71-71-explain-a-spreadsheet-formula">P71 71. Explain a
+spreadsheet formula</h2>
+<pre><code>Explain this spreadsheet formula in plain English, step by step. Then show it working on this example row: [paste values]. Show the result and the arithmetic. Formula: [paste]</code></pre>
+<h2 id="p72-72-pivot-summary-request-with-checks">P72 72. Pivot summary
+request with checks</h2>
+<pre><code>Describe a pivot table with rows [field], columns [field], values [sum of field]. Add a check formula that compares the grand total with the raw column total and shows the difference. Headers and sample rows: [paste]</code></pre>
+<h2 id="p73-73-dashboard-narrative">P73 73. Dashboard narrative</h2>
+<pre><code>From these metrics (current and previous), write three sentences: the largest percentage change (show arithmetic), the metric that most needs attention, and one question for the team. Do not state causes. Metrics: [paste]</code></pre>
+<h2 id="p74-74-data-cleaning-rules">P74 74. Data cleaning rules</h2>
+<pre><code>From this sample and the target formats below, write numbered cleaning rules (for example: trim spaces, convert dates to YYYY-MM-DD, treat duplicate rows by rule). Do not apply the rules. Sample: [paste]. Targets: [paste]</code></pre>
+<h2 id="p75-75-survey-result-summary">P75 75. Survey result summary</h2>
+<pre><code>From these response counts (per option, with total responses), calculate each percentage to one decimal place and show the arithmetic. State the base in each sentence. Counts: [paste]</code></pre>
+<h2 id="p76-76-kpi-definition-sheet">P76 76. KPI definition sheet</h2>
+<pre><code>For each KPI below, write a definition sheet entry: name, formula in words, data source, owner (write OWNER TO CONFIRM), update frequency (write TO CONFIRM). KPIs: [paste]</code></pre>
+<h2 id="p77-77-data-dictionary-draft">P77 77. Data dictionary draft</h2>
+<pre><code>Draft a data dictionary from these column names and sample values. For each column: name, likely meaning labelled INFERRED, data type, one example value. Do not present any meaning as confirmed. Columns and sample: [paste]</code></pre>
+<h2 id="p78-78-anomaly-listing-for-review">P78 78. Anomaly listing for
+review</h2>
+<pre><code>Calculate the average of these values. List each value that differs from the average by more than [threshold] percent, with the date and the arithmetic. Do not remove or correct any value. Values: [paste]</code></pre>
+<h2 id="p79-79-one-page-management-report">P79 79. One-page management
+report</h2>
+<pre><code>Create a one-page monthly report from these approved figures. Sections: Headline figures, Change against last month (with arithmetic), Three points for discussion. Use only these figures. Figures: [paste]</code></pre>
+<h2 id="p80-80-formula-review">P80 80. Formula review</h2>
+<pre><code>Review these spreadsheet formulas. List any that: reference a blank cell, contain a typed-in number, or use a range that differs from neighbouring formulas. For each, give the cell and the reason. Formulas: [paste]</code></pre>
+<h2 id="p81-81-form-to-spreadsheet-intake-with-validation">P81 81.
+Form-to-spreadsheet intake with validation</h2>
+<pre><code>Design an automation card for a form-to-spreadsheet intake. Fields: [list]. Required fields: [list]. Allowed values: [list]. Output sections: Trigger, Check, Action, Exception route, Log. Flag any step that writes customer data.</code></pre>
+<h2 id="p82-82-message-routing-by-category-with-approval">P82 82.
+Message routing by category with approval</h2>
+<pre><code>Classify this message into one category from: [list]. If unsure, choose TRIAGE. Give the one-line reason. Do not write a reply. Message: [paste]</code></pre>
+<h2 id="p83-83-scheduled-reminders">P83 83. Scheduled reminders</h2>
+<pre><code>Write a reminder message under 40 words for this deadline. Use only these facts: item [name], owner [name], due date [date exactly as recorded]. Do not add urgency wording beyond the facts.</code></pre>
+<h2 id="p84-84-document-generation-from-a-template">P84 84. Document
+generation from a template</h2>
+<pre><code>List the placeholders in this template and the record field each should use. Flag any placeholder with no matching field as MISSING. Do not fill any value. Template: [paste] Fields: [list]</code></pre>
+<h2 id="p85-85-webhook-notification-triage">P85 85. Webhook notification
+triage</h2>
+<pre><code>Classify each alert as CRITICAL, REVIEW or IGNORE using only these rules: [paste]. For each, give the rule number used. If no rule applies, choose REVIEW. Alerts: [paste]</code></pre>
+<h2 id="p86-86-approval-chain-design">P86 86. Approval chain design</h2>
+<pre><code>Design an approval chain for this action: [describe]. For each step: approver role, time limit, escalation if time passes. Rule: the requester cannot approve their own request. Do not name individuals.</code></pre>
+<h2 id="p87-87-error-alert-design">P87 87. Error alert design</h2>
+<pre><code>Write an error alert design for this automation: [describe]. Include: failure conditions, alert recipient role, alert message template under 40 words, first action for the recipient. Do not invent failure conditions not described.</code></pre>
+<h2 id="p88-88-backup-checklist">P88 88. Backup checklist</h2>
+<pre><code>For these systems and data: [list], create a backup checklist: system, data to back up, frequency, where stored (TO CONFIRM), restore test date. Do not include any credential. List anything unclear under TO CONFIRM.</code></pre>
+<h2 id="p89-89-test-cases-for-a-workflow">P89 89. Test cases for a
+workflow</h2>
+<pre><code>For this workflow: [describe trigger and actions], write test cases in a table: case, input, expected result. Include a normal case, a missing field, a duplicate, and a case that must go to a human. Do not run anything.</code></pre>
+<h2 id="p90-90-workflow-documentation-card">P90 90. Workflow
+documentation card</h2>
+<pre><code>Create a one-page workflow card from this description: [paste]. Headings: Purpose, Owner, Trigger, Steps, Approval points, Data used, Log location, How to switch off. Mark any unknown item as TO CONFIRM.</code></pre>
+<h2 id="p91-91-competitor-comparison-from-pages-you-have-read">P91 91.
+Competitor comparison from pages you have read</h2>
+<pre><code>Using only the copied lines below (with URLs and dates), build a comparison table: competitor, feature, what the page states. Mark anything not stated as NOT STATED. Do not add any information from memory. Copied lines: [paste]</code></pre>
+<h2 id="p92-92-swot-from-owner-notes">P92 92. SWOT from owner notes</h2>
+<pre><code>From these notes, build a SWOT. Each point must include the line number of the note it comes from. Do not add points without a note. Notes: [paste]</code></pre>
+<h2 id="p93-93-pricing-experiment-plan">P93 93. Pricing experiment
+plan</h2>
+<pre><code>Design a pricing test: current price [amount], test price [amount], sample rule [describe]. Output: hypothesis, measures, duration, stop rule written before start, and what is not measured. Do not predict the result.</code></pre>
+<h2 id="p94-94-quarterly-objectives-draft">P94 94. Quarterly objectives
+draft</h2>
+<pre><code>Draft three objectives from these priorities: [paste]. For each, two key results with a number, a unit and a due date. Use last quarter&#39;s results only as given: [paste]. Do not invent targets; mark any target not supported as TO CONFIRM.</code></pre>
+<h2 id="p95-95-risk-register">P95 95. Risk register</h2>
+<pre><code>From these risks, create a register: risk, cause (from the description), likelihood, impact, owner (TO CONFIRM), mitigation (TO CONFIRM). Mark any rating you suggest as SUGGESTED. Risks: [paste]</code></pre>
+<h2 id="p96-96-customer-interview-guide">P96 96. Customer interview
+guide</h2>
+<pre><code>Write an interview guide of eight open questions to inform this decision: [describe]. Avoid leading questions. Do not ask for personal, health or financial data. Add a note on what each question tests.</code></pre>
+<h2 id="p97-97-decision-memo">P97 97. Decision memo</h2>
+<pre><code>Write a decision memo with headings: Decision needed, Options, Facts (each with its source), Risks, Recommendation (marked OWNER TO DECIDE), Date. Use only these facts: [paste].</code></pre>
+<h2 id="p98-98-roadmap-from-a-backlog">P98 98. Roadmap from a
+backlog</h2>
+<pre><code>Order this backlog into quarters with an effort limit of [number] per quarter. Show the effort total per quarter. Do not schedule items without an estimate; list them as NO ESTIMATE. Backlog: [paste]</code></pre>
+<h2 id="p99-99-market-entry-checklist">P99 99. Market-entry
+checklist</h2>
+<pre><code>Create a market-entry checklist for a small business selling to [market]. List the questions to answer in these areas: legal, tax, payments, language, delivery, support. Give answers only as TO RESEARCH. Do not state any legal or tax position.</code></pre>
+<h2 id="p100-100-annual-review-questions">P100 100. Annual review
+questions</h2>
+<pre><code>From these key measures and decisions for the year, write twelve review questions. Each question must refer to one input item by name. Do not write answers. Inputs: [paste]</code></pre>
+</body>
+</html>

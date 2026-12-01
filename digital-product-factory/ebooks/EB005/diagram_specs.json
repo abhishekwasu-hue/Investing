@@ -1,0 +1,88 @@
+[
+ {
+  "id": "eb005-enquiry-to-close",
+  "title": "From enquiry to close",
+  "subtitle": "Each stage has an exit criterion (Chapter 5)",
+  "steps": [
+   {
+    "title": "Enquiry",
+    "text": "Logged in the shared record within the hour.",
+    "color": "royal"
+   },
+   {
+    "title": "Route",
+    "text": "A written rule sends it to one owner in time.",
+    "color": "navy"
+   },
+   {
+    "title": "Qualify",
+    "text": "Four criteria, scored with quoted evidence.",
+    "color": "purple"
+   },
+   {
+    "title": "Discover",
+    "text": "Five-part discovery; next step dated.",
+    "color": "orange"
+   },
+   {
+    "title": "Propose",
+    "text": "Six-part proposal; approver signs price and terms.",
+    "color": "emerald"
+   },
+   {
+    "title": "Follow up",
+    "text": "Agreed cadence; decision recorded with a reason.",
+    "color": "royal"
+   }
+  ]
+ },
+ {
+  "id": "eb005-service-lanes",
+  "title": "Customer service: three lanes",
+  "subtitle": "The owner writes the lane rules (Chapter 8)",
+  "steps": [
+   {
+    "title": "Routine",
+    "text": "Approved answer exists. AI drafts; a person sends.",
+    "color": "emerald"
+   },
+   {
+    "title": "Judgement",
+    "text": "Refund or exception. AI drafts; a person decides.",
+    "color": "orange"
+   },
+   {
+    "title": "Escalate",
+    "text": "Legal, safety, data or distress. A person, same day.",
+    "color": "red"
+   }
+  ]
+ },
+ {
+  "id": "eb005-handoff",
+  "title": "The handoff note",
+  "subtitle": "Nothing is promised that the record does not hold (Chapter 5)",
+  "steps": [
+   {
+    "title": "Record promises",
+    "text": "Every promise made is written in the record.",
+    "color": "royal"
+   },
+   {
+    "title": "Five-line note",
+    "text": "Wants, promised, outstanding, dates, contact.",
+    "color": "purple"
+   },
+   {
+    "title": "Accept",
+    "text": "The receiving person accepts the note.",
+    "color": "emerald"
+   },
+   {
+    "title": "Contact",
+    "text": "Only then does the customer hear from the new owner.",
+    "color": "navy"
+   }
+  ]
+ }
+]

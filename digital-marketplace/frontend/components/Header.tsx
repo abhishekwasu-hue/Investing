@@ -26,7 +26,7 @@ export default function Header() {
           {user ? <>
             <Link href="/library">{t("library")}</Link>
             <Link href="/wishlist" aria-label="Wishlist">♡</Link>
-            <Link href="/account">Account</Link>
+            <Link href="/account">{t("account")}</Link>
             {user.role === "seller" || user.role === "customer" ? <Link href="/seller">{t("sell")}</Link> : null}
             {staff && <Link href="/admin">{t("admin")}</Link>}
             <button onClick={logout} className="underline">{t("logout")}</button>

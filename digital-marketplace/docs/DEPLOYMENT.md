@@ -10,3 +10,5 @@ Production checklist (do not deploy without owner approval): audit the Hostinger
 5. **Data safety:** this stack has its own PostgreSQL; do not point it at an existing database. Schedule `scripts/backup.sh` (pg_dump major version must match the server's 16) and rehearse `scripts/restore.sh` into a scratch DB before going live.
 6. **Rollback:** `docker compose -p amw-marketplace down` removes only this project (omit `-v` to keep volumes).
 7. Requires explicit owner approval before step 2 is executed.
+
+> The operational runbook (production compose, scripts, HTTPS block, rollback, verification checklist) is now `docs/PRODUCTION_DEPLOYMENT.md`.

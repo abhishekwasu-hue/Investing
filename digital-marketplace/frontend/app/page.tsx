@@ -25,20 +25,29 @@ export default async function Home() {
   const lang = isLang(ck) ? ck : "en";
   const hero = home?.hero?.[lang] ?? {};
   const t = (k: Parameters<typeof tr>[1]) => tr(lang, k);
-  const empty = !f.new.length;
+  const bundle = f.featured.find((p) => p.kind === "bundle" && p.cover_slugs?.length) ?? f.bundles.find((p) => p.cover_slugs?.length);
+  const seen = new Set<number>();
+  const uniq = (xs: Product[]) => xs.filter((p) => !seen.has(p.id) && seen.add(p.id));
+  const featured = uniq(f.featured), bundles = uniq(f.bundles), fresh = uniq(f.new);
+  const empty = !featured.length && !bundles.length && !fresh.length;
   return (<>
-    <section className="rounded-2xl bg-ink text-white p-8 sm:p-12">
-      <p className="text-accent font-semibold text-sm uppercase tracking-wider">{hero.kicker ?? t("hero_kicker")}</p>
-      <h1 className="text-3xl sm:text-5xl font-extrabold mt-2 max-w-2xl leading-tight">{hero.title ?? t("hero_title")}</h1>
-      <p className="mt-3 text-white/80 max-w-xl">{hero.sub ?? t("hero_sub")}</p>
-      <div className="mt-6 flex gap-3 flex-wrap"><Link href="/search" className="btn bg-accent text-ink hover:bg-[#d4912c]">{t("browse_all")}</Link><Link href="/seller" className="btn btn-ghost">{t("become_seller")}</Link></div>
+    <section className="rounded-3xl bg-ink text-white overflow-hidden grid md:grid-cols-[1.2fr_1fr] gap-6 items-center">
+      <div className="p-8 sm:p-12">
+        <p className="text-accent font-semibold text-sm uppercase tracking-wider">{hero.kicker ?? t("hero_kicker")}</p>
+        <h1 className="text-3xl sm:text-5xl font-extrabold mt-2 leading-tight">{hero.title ?? t("hero_title")}</h1>
+        <p className="mt-3 text-white/85 max-w-xl">{hero.sub ?? t("hero_sub")}</p>
+        <div className="mt-6 flex gap-3 flex-wrap items-center"><Link href="/search" className="btn bg-accent text-ink hover:bg-[#d4912c]">{t("browse_all")}</Link>{bundle && <Link href={`/p/${bundle.slug}`} className="btn btn-ghost">{bundle.title}</Link>}</div>
+      </div>
+      {bundle?.cover_slugs && <div className="hidden md:flex justify-center items-center py-8 pr-10" aria-hidden="true"><div className="flex -space-x-10">
+        {bundle.cover_slugs.slice(0, 3).map((s, i) => <img key={s} src={`/api/products/${s}/cover`} alt="" className="h-60 w-44 object-cover rounded-md shadow-2xl border border-white/20" style={{ transform: `rotate(${(i - 1) * 6}deg) translateY(${Math.abs(i - 1) * 10}px)` }} />)}</div></div>}
     </section>
+    <ul className="mt-4 grid sm:grid-cols-3 gap-3 text-sm font-medium" aria-label="Why buy here">{(["trust_1", "trust_2", "trust_3"] as const).map((k) => <li key={k} className="card px-4 py-3 flex items-center gap-2"><span aria-hidden="true" className="text-ok">✓</span>{t(k)}</li>)}</ul>
     {down && <p role="alert" className="mt-6 card p-4 text-bad">The catalogue is temporarily unavailable. Please try again shortly.</p>}
     {c.length > 0 && <section className="mt-8" aria-label="Categories"><h2 className="text-xl font-bold mb-3">{t("by_category")}</h2>
       <div className="flex gap-2 overflow-x-auto pb-2">{c.map((x) => <Link key={x.slug} href={`/category/${x.slug}`} className="btn btn-ghost whitespace-nowrap">{x.names[lang] ?? x.names.en}</Link>)}</div></section>}
-    <Row title={t("featured")} items={f.featured} more="→" />
-    <Row title={t("new_releases")} items={f.new} href="/search?sort=new" more="→" />
-    <Row title={t("bundles")} items={f.bundles} href="/search?kind=bundle" more="→" />
+    <Row title={t("featured")} items={featured} more="→" />
+    <Row title={t("bundles")} items={bundles} href="/search?kind=bundle" more="→" />
+    <Row title={t("new_releases")} items={fresh} href="/search?sort=new" more="→" />
     {f.creators.length > 0 && <section className="mt-10"><h2 className="text-xl font-bold mb-3">Featured creators</h2><div className="flex gap-2 flex-wrap">{f.creators.map((s) => <Link key={s.slug} href={`/shop/${s.slug}`} className="btn btn-ghost">{s.name}</Link>)}</div></section>}
     {empty && !down && <p className="mt-10 card p-6 text-ink/85">No products have been published yet. Published products appear here automatically once approved.</p>}
   </>);

@@ -71,3 +71,46 @@ jobs:
       - name: Tear down
         if: always()
         run: docker compose --profile s3 down -v
+  production-package:
+    # Runs the PRODUCTION compose file and the deploy/verify/backup/restore scripts exactly as an operator would (no VPS involved; nothing deployed).
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults: { run: { working-directory: digital-marketplace/deploy } }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Production env (throw-away values, Razorpay TEST-style dummy keys, nothing live)
+        run: |
+          cp .env.production.example .env.production
+          sed -i "s/^POSTGRES_PASSWORD=.*/POSTGRES_PASSWORD=ci-$(openssl rand -hex 8)/; s/^AMW_SECRET_KEY=.*/AMW_SECRET_KEY=$(openssl rand -hex 32)/; s#^AMW_PUBLIC_URL=.*#AMW_PUBLIC_URL=http://127.0.0.1:18080#; s/^AMW_RAZORPAY_KEY_ID=.*/AMW_RAZORPAY_KEY_ID=rzp_test_ci_dummy/; s/^AMW_RAZORPAY_KEY_SECRET=.*/AMW_RAZORPAY_KEY_SECRET=ci_dummy_secret/; s/^AMW_RAZORPAY_WEBHOOK_SECRET=.*/AMW_RAZORPAY_WEBHOOK_SECRET=ci_dummy_webhook/; s/^AMW_COOKIE_SECURE=.*/AMW_COOKIE_SECURE=false/" .env.production
+      - name: Script syntax
+        run: for f in ../scripts/prod_*.sh ../scripts/verify_deploy.sh; do bash -n "$f"; done
+      - name: Deploy script (build, up, health wait, verification checklist)
+        run: ../scripts/prod_deploy.sh
+      - name: Resource usage of the running stack (measured)
+        run: docker stats --no-stream --format 'table {{.Name}}\t{{.MemUsage}}\t{{.CPUPerc}}'
+      - name: Loopback-only publishing
+        run: |
+          docker compose -p amw-marketplace -f docker-compose.prod.yml --env-file .env.production ps --format '{{.Name}} {{.Publishers}}'
+          ! (ss -ltn | grep -E '0\.0\.0\.0:(5432|6379|8000|3000)')
+          ss -ltn | grep '127.0.0.1:18080'
+      - name: Backup and restore verification (scratch database)
+        run: |
+          curl -fs -X POST localhost:18080/api/auth/register -H 'content-type: application/json' -d '{"email":"prod-smoke@example.com","password":"ci-password-12345"}' >/dev/null
+          export BACKUP_DIR=/tmp/amw-backups
+          ../scripts/prod_backup.sh
+          STAMP=$(ls $BACKUP_DIR/db-*.dump | head -1 | sed 's#.*/db-##; s#.dump##')
+          STAMP=$STAMP ../scripts/prod_restore.sh
+          C="docker compose -p amw-marketplace -f docker-compose.prod.yml --env-file .env.production"
+          test "$($C exec -T db psql -U amw -d amw_restore -tAc "select count(*) from users where email='prod-smoke@example.com'")" = "1"
+          test "$($C exec -T db psql -U amw -d amw_restore -tAc 'select count(*) from categories')" = "25"
+          ! (CONFIRM_LIVE= TARGET_DB=amw STAMP=$STAMP ../scripts/prod_restore.sh)   # refuses to touch the live DB without confirmation
+      - name: Rollback script (second deploy, then rollback to previous images)
+        run: |
+          ../scripts/prod_deploy.sh
+          ../scripts/prod_rollback.sh
+      - name: Logs on failure
+        if: failure()
+        run: docker compose -p amw-marketplace -f docker-compose.prod.yml --env-file .env.production logs --tail=120
+      - name: Tear down
+        if: always()
+        run: docker compose -p amw-marketplace -f docker-compose.prod.yml --env-file .env.production down -v

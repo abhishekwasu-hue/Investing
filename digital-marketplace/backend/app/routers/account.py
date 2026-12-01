@@ -180,12 +180,18 @@ def sandbox_pay(provider_order_id: str, outcome: str, request: Request, user: m.
 @router.get("/library")
 def library(user: m.User = Depends(current_user), db: Session = Depends(get_db)):
     out = []
+    from sqlalchemy import func as _f
+    used_by = {}
+    for eid, fid, n in db.query(m.DownloadLog.entitlement_id, m.DownloadLog.file_id, _f.count(m.DownloadLog.id)).filter(m.DownloadLog.user_id == user.id, m.DownloadLog.result == "ok").group_by(m.DownloadLog.entitlement_id, m.DownloadLog.file_id):
+        used_by.setdefault(eid, {})[fid] = n
     for e in db.query(m.Entitlement).filter_by(user_id=user.id).filter(m.Entitlement.revoked_at.is_(None)):
         p = db.get(m.Product, e.product_id)
+        used_by_file = used_by.get(e.id, {})
         cur = next((v for v in reversed(p.versions) if v.version == p.current_version), None)
         out.append({"entitlement_id": e.id, "product": product_out(db, p), "license_kind": e.license_kind, "license_key": e.license_key,
-                    "downloads_remaining": max(0, e.max_downloads - e.downloads_used),
-                    "files": [{"id": f.id, "filename": f.filename, "size_bytes": f.size_bytes, "sha256": f.sha256} for f in (cur.files if cur else [])]})
+                    "downloads_remaining": max(0, e.max_downloads - e.downloads_used), "max_downloads_per_file": e.max_downloads,
+                    "files": [{"id": f.id, "filename": f.filename, "size_bytes": f.size_bytes, "sha256": f.sha256,
+                               "downloads_remaining": max(0, e.max_downloads - used_by_file.get(f.id, 0))} for f in (cur.files if cur else [])]})
     return out
 
 
@@ -199,9 +205,10 @@ def download_link(entitlement_id: int, file_id: int, request: Request, user: m.U
 
 
 def _check_entitlement_file(db: Session, e: m.Entitlement, file_id: int) -> m.ProductFile:
-    if e.revoked_at or e.downloads_used >= e.max_downloads:
-        raise HTTPException(403, "Download not permitted (revoked or limit reached)")
     f = db.get(m.ProductFile, file_id)
+    used = db.query(m.DownloadLog).filter_by(entitlement_id=e.id, file_id=file_id, result="ok").count()  # limit is PER FILE (multi-file products)
+    if e.revoked_at or used >= e.max_downloads:
+        raise HTTPException(403, "Download not permitted (revoked or limit reached)")
     p = db.get(m.Product, e.product_id)
     v = db.get(m.ProductVersion, f.version_id) if f else None
     if not f or v.product_id != p.id or v.version != p.current_version:

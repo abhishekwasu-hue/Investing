@@ -1,0 +1,21 @@
+# ADD AS A NEW FILE on the host (e.g. /etc/nginx/conf.d/amw-staging.conf). Do NOT edit existing server blocks of other apps.
+# Replace STAGING_HOST (e.g. staging.example.com). Order (the certificate does not exist yet, so start with HTTP only):
+#   1. install this file as is (HTTP block below)      2.  nginx -t   and only if it passes:  systemctl reload nginx   (graceful; other sites keep serving)
+#   3. certbot --nginx -d STAGING_HOST --redirect      (certbot adds the HTTPS server block and the redirect for THIS server_name only)
+#   4. nginx -t && systemctl reload nginx;  then check:  curl -sI https://STAGING_HOST/healthz
+# The staging stack's own nginx (loopback 18081) enforces the password and sends X-Robots-Tag noindex; this block only forwards and (after certbot) terminates HTTPS.
+server {
+  listen 80;
+  server_name STAGING_HOST;
+  client_max_body_size 210m;
+  add_header X-Robots-Tag "noindex, nofollow, noarchive" always;
+  location / {
+    proxy_pass http://127.0.0.1:18081;            # AMW_HTTP_PORT of the staging stack
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-For $remote_addr;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_read_timeout 120s;
+  }
+}
+# After certbot, add inside the generated 443 server block:   add_header Strict-Transport-Security "max-age=31536000" always;
+# Basic-auth credentials are forwarded to the stack unchanged (nginx forwards the Authorization header by default).

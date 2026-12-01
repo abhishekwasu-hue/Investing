@@ -11,7 +11,7 @@ Code, tests and docs complete for the approved scope: 116 backend tests + 8 fron
 | Container vulnerabilities: zero fixable HIGH/CRITICAL in api, web, nginx, postgres, redis, clamav; SBOMs; enforced CI gate | ✅ | CONTAINER_VULNERABILITY_REPORT.md; the unfixable Debian items are classified there |
 | Private staging stack validated end-to-end in real containers | ✅ | `scripts/staging_validate.sh`; STAGING_DEPLOYMENT.md |
 | VPS read-only assessment script | ✅ ready, **not run** (needs your authorisation) | `scripts/vps_readonly_assessment.sh` |
-| Factory branch merge-readiness | ✅ report + draft PR, **not merged** | FACTORY_MERGE_READINESS.md |
+| Factory content on `main` and marketplace integration tests on the real files | ✅ merged `3b22c14`; 142 backend tests pass incl. real-file integrity | FACTORY_MERGE_RESULT.md |
 | S3-compatible storage path (presigned delivery, outage recovery) | ✅ against moto | test_s3_integration.py; real provider untested |
 | SMTP path | ✅ against Mailpit | test_email.py |
 | Load behaviour measured | ✅ sandbox host | PERFORMANCE_REPORT.md (not the VPS) |
@@ -28,7 +28,7 @@ Code, tests and docs complete for the approved scope: 116 backend tests + 8 fron
 | 7 | Object storage decision (local disk is adequate at launch scale; managed storage optional) | owner | ⛔ optional |
 | 8 | Independent penetration test; real-VPS load test | owner | ⛔ recommended |
 | 9 | Native-speaker review of non-English UI text, or hide unreviewed languages | owner | ⛔ |
-| 10 | Factory branch `ccr-0b0b0dcc-uue4vt` merged into main (inspected: 56 commits, 887 files, all inside `digital-product-factory/`, 885 added / 2 modified, 0 files elsewhere — a conflict-free, scope-confined merge) or the approved `ebooks/` folder supplied | owner | ⛔ not merged by me (owner-guarded) |
+| 10 | Factory branch merged into main | owner | ✅ done (squash `3b22c14`, owner-authorised; see FACTORY_MERGE_RESULT.md). The books are still unpublished drafts (gate 2) |
 | 11 | Staging sign-off by the owner, then written approval to deploy production | owner | ⛔ |
 ## Features that stay disabled (and do not block direct sales — tested)
 Affiliate commissions · seller payouts / live settlements · paid subscriptions · featured-listing charges · paid AI integrations · international seller settlements · tax (off until a CA confirms). Switching any of them on needs a separate decision; the dashboard shows the locked ones with the reason.

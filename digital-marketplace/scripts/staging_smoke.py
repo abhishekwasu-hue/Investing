@@ -56,4 +56,17 @@ assert hashlib.sha256(got.content).hexdigest() == f["sha256"] == hashlib.sha256(
 ok(httpx.post(f"{BASE}/api/admin/orders/{o['number']}/refund", headers=ah, json={}), 200, "refund")
 assert httpx.get(f"{BASE}/api/library", headers=ch).json() == [], "access not revoked"
 assert httpx.get(f"{BASE}/api/admin/ledger/reconciliation", headers=ah).json()["ok"], "ledger unbalanced"
+# --- leave the staging site clean: nothing published, no usable test accounts (they carry passwords that are visible in the repository) ---
+ok(httpx.post(f"{BASE}/api/admin/products/{pid}/archive", headers=ah), 200, "archive the smoke product")
+listing = httpx.get(f"{BASE}/api/products?q=Staging smoke book").json()
+items = listing.get("items", listing) if isinstance(listing, dict) else listing
+assert not any(f"Staging smoke book {TAG}" in str(i.get("title", "")) for i in items), "smoke product still public after archive"
+import secrets as _s
+with SessionLocal() as db:
+    for u in db.query(m.User).filter(m.User.email.in_([f"staging-root-{TAG}@example.com", f"staging-buyer-{TAG}@example.com", f"staging-mfa-{TAG}@example.com"])):
+        u.is_active = False; u.password_hash = hash_password(_s.token_urlsafe(32)); u.mfa_enabled = False; u.mfa_secret = None; u.token_version += 1
+    db.commit()
+r = httpx.post(f"{BASE}/api/auth/login", json={"email": f"staging-mfa-{TAG}@example.com", "password": "y" * 20})
+assert r.status_code in (401, 403), f"deactivated smoke account can still log in: {r.status_code}"
+assert httpx.get(f"{BASE}/api/admin/overview", headers=ah).status_code in (401, 403), "deactivated smoke admin token still works"
 print("STAGING SMOKE PASSED: publish -> buy (sandbox) -> download (hash verified) -> refund -> revoked -> ledger balanced")

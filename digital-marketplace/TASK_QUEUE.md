@@ -28,3 +28,6 @@ Next exact action: owner decisions QUESTIONS 14–20 and Razorpay test keys.
 14. [B] Owner items 21-27 in QUESTIONS.md; Razorpay test keys; staging deployment approval
 15. [x] Phase 9: container vulnerability closure + gate, ClamAV validation + bomb policy, skipped tests executed, factory merge-readiness, staging validated in real containers, VPS assessment script, owner checklist
 16. [B] Run scripts/vps_readonly_assessment.sh (needs owner authorisation) → staging deploy approval → owner review of the private staging site (next milestone; no automatic new phase)
+
+17. [x] Verify Phase 9 main + CI; Factory PR #9 merged; integration tests on real Factory files (142 passed); credential exposure review (no repo/CI exposure); staging installer + exact configuration prepared and tested locally
+18. [B] VPS assessment output (owner runs one command) → owner approves configuration → run Block 1/2 → owner reviews the private staging site (next milestone)

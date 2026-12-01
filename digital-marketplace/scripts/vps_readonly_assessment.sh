@@ -4,10 +4,11 @@
 # Guarantees: no writes (stdout only), no sudo, no service restarts, no package installs, no config changes, no network calls.
 # It never prints environment variables, process command lines (they can contain secrets), container env/inspect output, file contents of
 # secrets/keys, or whole config files: reverse-proxy files are reduced to routing directives (listen/server_name/location/proxy_pass/upstream).
-# Optional inputs (environment): AMW_HOST=staging.example.com  AMW_PORTS="18080 18081"  BACKUP_DIR=/var/backups  EXTRA_APP_DIRS="/opt/trading /opt/bagmitra"
+# Optional inputs (environment): AMW_HOST=staging.example.com  AMW_PORTS="18080 18081"  BACKUP_DIR=/var/backups  EXTRA_APP_DIRS="/path/one /path/two"
+#   APP_HINTS="trading bagmitra"  (case-insensitive words found in container, service or process NAMES; used to attribute resource use to your existing apps)
 set -u
 LC_ALL=C
-PORTS="${AMW_PORTS:-18080 18081}"; HOST="${AMW_HOST:-}"; BK="${BACKUP_DIR:-/var/backups}"
+PORTS="${AMW_PORTS:-18080 18081}"; HOST="${AMW_HOST:-}"; BK="${BACKUP_DIR:-/var/backups}"; HINTS="${APP_HINTS:-trading bagmitra}"
 # Listening TCP sockets as "address:port" lines. Prefers ss; falls back to /proc/net/tcp{,6} (state 0A = LISTEN) so a missing tool can never look like "no ports".
 listen_ports() {
   if have ss; then ss -ltnH 2>/dev/null | awk '{print $4}'; return; fi
@@ -75,6 +76,28 @@ for p in $PORTS; do
   elif listen_ports | grep -qE "[:.]$p$"; then note FAIL "port $p is already in use — choose another AMW_HTTP_PORT"; else echo "port $p is free (loopback publish target for the marketplace)"; fi
 done
 for d in ${EXTRA_APP_DIRS:-}; do [ -d "$d" ] && echo "app dir $d exists: $(du -sh "$d" 2>/dev/null | cut -f1) (read only)"; done
+
+hr "5b. Existing applications attributed by name (APP_HINTS: ${HINTS}) — CPU/RAM they use today"
+for h in $HINTS; do
+  echo "-- '$h'"
+  if have docker && docker info >/dev/null 2>&1; then
+    docker stats --no-stream --format '{{.Name}}|{{.CPUPerc}}|{{.MemUsage}}' 2>/dev/null | grep -i "$h" | awk -F'|' '{printf "   container %-34s cpu %-8s mem %s\n",$1,$2,$3}'
+  fi
+  have systemctl && systemctl list-units --type=service --state=running --no-legend --no-pager 2>/dev/null | awk '{print $1}' | grep -i "$h" | sed 's/^/   service   /'
+  ps -eo comm,pcpu,rss 2>/dev/null | awk -v h="$h" 'BEGIN{IGNORECASE=1} tolower($1) ~ tolower(h) {n++; c+=$2; m+=$3} END{ if (n) printf "   processes matching name: %d, cpu %.1f%%, rss %d MiB\n", n, c, m/1024 }'
+  have crontab && echo "   (cron/timer schedules are not read: they may start jobs that spike CPU/RAM at fixed times — ask the app owner or check 'systemctl list-timers' as that user)"
+done
+echo "-- apps that cannot be matched by name appear in sections 4 (containers), 5 (ports/services/top memory); send those lines back if the hints did not match."
+
+hr "5c. Who owns ports 80/443 (reverse-proxy compatibility)"
+for p in 80 443; do
+  owner=$( (ss -ltnpH 2>/dev/null | awk -v p=":$p" '$4 ~ p"$" {print $NF}' | sort -u | tr '\n' ' ') ); 
+  if [ -z "$owner" ] && ! have ss; then owner=$(listen_ports | grep -E "[:.]$p$" | sort -u | tr '\n' ' '); fi
+  echo "port $p: ${owner:-nobody listening (or not visible without root)}"
+done
+if have docker && docker info >/dev/null 2>&1; then echo "containers publishing 80/443:"; docker ps --format '{{.Names}} {{.Ports}}' 2>/dev/null | grep -E '(:|->)(80|443)(/|->| )' | sed 's/^/   /'; fi
+echo "host nginx: $(have nginx && echo present || echo absent); certbot: $(have certbot && echo present || echo absent); caddy: $(have caddy && echo present || echo absent)"
+echo "compatibility: the marketplace needs only ONE new server block that proxies a hostname to 127.0.0.1:<AMW_HTTP_PORT>; it publishes nothing on 80/443 and never edits existing blocks (deploy/host-nginx-amw.conf.example)."
 
 hr "6. Reverse proxy (routing directives only)"
 for NG in /etc/nginx/nginx.conf /etc/nginx/conf.d /etc/nginx/sites-enabled; do [ -e "$NG" ] && echo "found $NG"; done

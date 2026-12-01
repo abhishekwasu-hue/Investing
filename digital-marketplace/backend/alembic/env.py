@@ -7,9 +7,14 @@ from app.db import Base, engine
 target_metadata = Base.metadata
 
 
+def include_object(obj, name, type_, reflected, compare_to):
+    # expression GIN index is managed by raw SQL in migration 0003 (not declarable in metadata portably)
+    return not (type_ == "index" and name == "ix_products_fts")
+
+
 def run_migrations_online():
     with engine.connect() as conn:
-        context.configure(connection=conn, target_metadata=target_metadata, compare_type=True)
+        context.configure(connection=conn, target_metadata=target_metadata, compare_type=True, include_object=include_object)
         with context.begin_transaction():
             context.run_migrations()
 

@@ -35,6 +35,8 @@ jobs:
         run: docker compose --profile s3 build
       - name: Image vulnerability scan (Trivy, HIGH/CRITICAL, informational — results recorded in docs/FINAL_SECURITY_AUDIT.md)
         run: |
+          echo "=== where the flagged Python packages live in the api image"
+          docker run --rm --entrypoint sh deploy-api -c 'pip list --format=freeze 2>/dev/null | grep -iE "^(msgpack|setuptools|urllib3)=="; find / \( -name "urllib3-*" -o -name "msgpack-*" -o -name "setuptools-*" \) -maxdepth 8 -not -path "/proc/*" 2>/dev/null'
           for img in deploy-api deploy-web; do
             echo "=== $img"; docker run --rm -v /var/run/docker.sock:/var/run/docker.sock aquasec/trivy:0.58.1 image --quiet --severity HIGH,CRITICAL --ignore-unfixed --scanners vuln --exit-code 0 --format table "$img" || true
           done

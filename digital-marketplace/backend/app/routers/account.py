@@ -31,7 +31,7 @@ def get_cart(currency: str = "INR", user: m.User = Depends(current_user), db: Se
     out, total = [], 0
     for ci in db.query(m.CartItem).filter_by(user_id=user.id):
         p = db.get(m.Product, ci.product_id)
-        pr = commerce.price_of(p, currency, ci.license_kind)
+        pr = commerce.price_of(p, currency, ci.license_kind, user.country)
         amt = pr.amount_minor if pr else None
         total += amt or 0
         out.append({"product": product_out(db, p), "license_kind": ci.license_kind, "amount_minor": amt,
@@ -313,3 +313,14 @@ def subscribe(body: dict, user: m.User = Depends(current_user), db: Session = De
     db.add(m.Subscription(user_id=user.id, plan_code=p.code))
     db.commit()
     return {"ok": True}
+
+
+@router.post("/license/verify")
+def verify_license(body: dict, request: Request, db: Session = Depends(get_db)):
+    """Software licence-key check for products with attributes.license_key. Reveals nothing about other buyers."""
+    rate_limit(request, "license", 30)
+    e = db.query(m.Entitlement).filter_by(license_key=str(body.get("key", ""))).first()
+    if not e:
+        return {"valid": False}
+    p = db.get(m.Product, e.product_id)
+    return {"valid": e.revoked_at is None, "product": p.title, "license_kind": e.license_kind, "version": p.current_version}

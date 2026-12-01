@@ -14,10 +14,11 @@
 | AI: deterministic keyword/category/duplicate/copyright-flag/quality + human-approval jobs | Done. LLM provider (Claude/OpenAI) interface only — NOT wired; no translation/semantic search/support assistant |
 | Subscriptions, affiliate, featured-listing fees | Tables only (plans need owner approval); no logic |
 | Regional pricing by country,  | Product translations column + category names only; UI is English |
-| Celery, shadcn/ui, license-key activation API, password reset/email verify, bulk upload, discount campaigns | NOT done |
+| Celery, shadcn/ui,  password reset/email verify, bulk upload, discount campaigns | NOT done |
 | Seller extras: bulk ZIP+CSV upload, shop logo/banner (API), subscription plan approval gate | Done API, tested; no UI |
 | Homepage CMS (hero copy en/hi/mr) | Done, browser-tested |
 | Password reset (signed single-use code by email; console mailer in dev, SMTP when configured — SMTP path untested) + UI | Done, tested with console mailer |
 | Personalised PDF watermark (attribute `watermark: true`; footer with buyer email + order no.) | Done, tested; deterrence only |
+| Licence-key verification endpoint (`POST /api/license/verify`; keys revoked on refund) | Done, tested; no per-machine activation limits |
 | Docker/CI/nginx/backup scripts | Written; backup/restore executed; CI executed and green on GitHub Actions; Docker not executed (no daemon available) |
 Next: owner decisions in QUESTIONS.md; wire Razorpay test mode; Redis rate limit + Celery; admin category/CMS UI; LLM provider; then production hardening.

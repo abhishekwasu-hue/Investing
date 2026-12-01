@@ -25,6 +25,7 @@ class PriceIn(BaseModel):
     amount_minor: int = Field(ge=0)
     license_kind: str = "personal"
     compare_at_minor: int | None = Field(default=None, ge=0)
+    country: str | None = Field(default=None, min_length=2, max_length=2)  # ISO-3166 alpha-2; None = default price
 
 
 class ProductIn(BaseModel):
@@ -62,8 +63,11 @@ def set_prices(db: Session, p: m.Product, prices: list[PriceIn]):
             raise HTTPException(400, f"Unsupported currency {pr.currency}")
         if pr.license_kind not in ("personal", "commercial"):
             raise HTTPException(400, "Unknown license kind")
+    keys = [(x.currency, x.license_kind, (x.country or "").upper()) for x in prices]
+    if len(keys) != len(set(keys)):
+        raise HTTPException(400, "Duplicate price rows (currency, licence, country)")
     p.prices = [m.ProductPrice(currency=x.currency, amount_minor=x.amount_minor, license_kind=x.license_kind,
-                               compare_at_minor=x.compare_at_minor) for x in prices]
+                               compare_at_minor=x.compare_at_minor, country=x.country.upper() if x.country else None) for x in prices]
 
 
 def create_product(db: Session, body: ProductIn, shop_id: int | None, source: str) -> m.Product:

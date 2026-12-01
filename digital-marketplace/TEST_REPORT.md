@@ -2,7 +2,7 @@
 Environment: PostgreSQL 16.15 (local), Python 3.13, Node 22, Chromium 1243 (Playwright 1.65.1), uvicorn + `next start` on localhost.
 | Suite | Passed | Failed | Skipped | Blocked |
 |---|---|---|---|---|
-| Backend pytest (`backend/tests`, 6 files incl. security abuse cases, LLM mock, bulk upload) | 64 | 0 | 0 | 0 |
+| Backend pytest (`backend/tests`, 6 files incl. security abuse cases, LLM mock, bulk upload) | 66 | 0 | 0 | 0 |
 | Vitest (api + i18n) | 5 | 0 | 0 | 0 |
 | Playwright desktop 1280×800 (customer purchase, admin MFA, seller onboarding, category UI, Marathi i18n, homepage CMS) | 6 | 0 | 0 | 0 |
 | Playwright mobile (Pixel 7, same 6 flows) | 6 | 0 | 0 | 0 |

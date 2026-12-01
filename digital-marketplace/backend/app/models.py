@@ -179,7 +179,7 @@ class ProductPreview(Base):
 
 class ProductPrice(Base):
     __tablename__ = "product_prices"
-    __table_args__ = (UniqueConstraint("product_id", "currency", "license_kind"),
+    __table_args__ = (UniqueConstraint("product_id", "currency", "license_kind", "country"),
                       CheckConstraint("amount_minor >= 0", name="ck_price_nonneg"))
     id: Mapped[int] = mapped_column(primary_key=True)
     product_id: Mapped[int] = mapped_column(ForeignKey("products.id", ondelete="CASCADE"), index=True)

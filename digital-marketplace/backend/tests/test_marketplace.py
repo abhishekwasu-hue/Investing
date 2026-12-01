@@ -369,3 +369,34 @@ def test_homepage_cms_requires_owner_role_and_download_analytics(client, db, ah,
     client.get(client.post(f"/api/library/{e['entitlement_id']}/files/{e['files'][0]['id']}/link", headers=ch).json()["url"])
     an = client.get("/api/seller/analytics", headers=h).json()
     assert an["downloads"] == 1 and an["downloads_by_product"] == [{"product_id": pid, "title": "Download analytics book", "downloads": 1}]
+
+
+def test_country_specific_pricing_in_display_and_checkout(client, ah, ch, category, db):
+    r = client.post("/api/admin/products", headers=ah, json={"title": "Regional Price Book", "category_id": category.id, "description": "d" * 30, "prices": [
+        {"currency": "INR", "amount_minor": 49900}, {"currency": "INR", "amount_minor": 19900, "country": "in"}, {"currency": "USD", "amount_minor": 599}]})
+    pid = r.json()["id"]
+    client.post(f"/api/admin/products/{pid}/files", headers=ah, files={"file": ("a.pdf", PDF)})
+    for s in ("submit", "approve", "publish"):
+        client.post(f"/api/admin/products/{pid}/{s}", headers=ah)
+    inr = lambda **k: next(x for x in client.get("/api/products", params=k).json()["items"][0]["prices"] if x["currency"] == "INR")["amount_minor"]  # noqa: E731
+    assert inr() == 49900 and inr(country="DE") == 49900 and inr(country="IN") == 19900
+    # customer is IN (default) -> pays the regional price
+    o = buy(client, ch, pid)
+    assert o["total_minor"] == 19900
+    dup = client.post("/api/admin/products", headers=ah, json={"title": "Dup price rows", "prices": [{"currency": "INR", "amount_minor": 1}, {"currency": "INR", "amount_minor": 2}]})
+    assert dup.status_code == 400
+
+
+def test_license_key_verification(client, ah, ch, category):
+    pid = client.post("/api/admin/products", headers=ah, json={"title": "Licensed Software Tool", "category_id": category.id, "description": "d" * 30,
+                      "attributes": {"license_key": True}, "prices": [{"currency": "INR", "amount_minor": 100}]}).json()["id"]
+    client.post(f"/api/admin/products/{pid}/files", headers=ah, files={"file": ("app.zip", b"PK\x03\x04zip")})
+    for s in ("submit", "approve", "publish"):
+        client.post(f"/api/admin/products/{pid}/{s}", headers=ah)
+    o = buy(client, ch, pid)
+    key = client.get("/api/library", headers=ch).json()[0]["license_key"]
+    assert key.startswith("AMW-")
+    assert client.post("/api/license/verify", json={"key": key}).json() == {"valid": True, "product": "Licensed Software Tool", "license_kind": "personal", "version": "1.0"}
+    assert client.post("/api/license/verify", json={"key": "AMW-NOPE"}).json() == {"valid": False}
+    client.post(f"/api/admin/orders/{o['number']}/refund", headers=ah, json={})
+    assert client.post("/api/license/verify", json={"key": key}).json()["valid"] is False  # revoked on refund

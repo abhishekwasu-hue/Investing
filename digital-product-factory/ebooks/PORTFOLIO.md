@@ -1,8 +1,11 @@
 # Ten ebook portfolio — user approved 2026-11-28
 All ten titles initiated at research stage, not manuscript complete. User chooses trial-and-error sales rather than limiting portfolio to three. No unsupported claims, no invented sales data. Titles and scope below are working hypotheses.
+## Commercial terms (owner decision, 1 Dec 2026)
+Set of 10 books (EB001–EB010): list ₹2,000; ₹499 after discount. Author: Sharayu Gaigole. Imprint and USD price: pending. Publication: not authorised. Source: ebooks/COMMERCIAL_TERMS_2026-12-01.md.
+
 | ID | Working title | Proposed scope | Status |
 |---|---|---|---|
-| EB001 | AI for Small Business Owners | Everyday SME workflows and safe adoption | V2.0 Premium Multicolour build complete; human QA, prompt tests and device review pending; not approved for sale |
+| EB001 | AI for Small Business Owners | Everyday SME workflows and safe adoption | V2.1 premium build (126 pp; Appendix C added 1 Dec 2026); 100-page gate PASS; QA, fact-check verification, device and live tests pending; publication not authorised |
 | EB002 | The One-Person AI Company | Solo business operating model | V2 template build complete (56 pp); human QA and publication approval pending |
 | EB003 | 100 Practical AI Workflows for Business | Tested workflow recipes | V2 template build complete (112 pp; 100 workflows); human QA and publication approval pending |
 | EB004 | AI Marketing Playbook | Marketing content and measurement | V2 template build complete (50 pp); human QA and publication approval pending |

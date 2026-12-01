@@ -61,3 +61,12 @@ Evidence and implementation instructions: reviews/2026-11-29_CHECKPOINT4_EVIDENC
 | Q31 | EB001 first, EB003 second, then EB002 and EB004–EB010; use readable-page ledger, not word threshold alone. | REVIEWER_DECIDED | reviews/2026-12-01_PAGE_AUDIT_REVIEW_069bce5.md |
 | Q30 | Exact model remains unverified; trusted runtime evidence required, no silent substitution. | OPEN | same review |
 | Q32 | Dated India/global competitor-title evidence and differentiated proposals required. | REVIEWER_DECIDED | same review |
+
+## Producer implementation — 1 Dec 2026 (after review 069bce5)
+| ID | Implementation and evidence | Status |
+|---|---|---|
+| Q30 | Runtime evidence: the harness confirmed the owner's model-switch command for this session on 1 Dec 2026; work since then runs on the requested Opus model. The exact identifier is kept in the session record, not in repository files (environment policy). Reviewer cannot inspect the session record directly. | IMPLEMENTED (runtime evidence in session record) |
+| Q31 | Order followed: EB001 then EB003 (both now PASS on the owner definition). Page ledger per book with PDF hash, A5 size, content type, inclusion reason and chapter anchor: tools/page_ledger.py, ebooks/EBxxx/qa/PAGE_LEDGER_2026-12-01.md. Audit uses the same classifier: tools/page_audit.py. Visual-review column pending. | IMPLEMENTED (ledger); visual review OPEN |
+| Q32 | Title research not yet started. | OPEN |
+| PORTFOLIO | Updated with author, INR set pricing, EB001 V2.1; USD and imprint pending; publication not authorised. | IMPLEMENTED |
+

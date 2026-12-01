@@ -6,7 +6,7 @@ Three separate questions. Passing one does not imply the next.
 
 | Criterion | EB001 | EB002 | EB003 | EB004 | EB005 | EB006 | EB007 | EB008 | EB009 | EB010 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 100 substantive A5 pages (owner definition; strict count in brackets) | PASS (116; strict 97) | FAIL (50; strict 47) | PASS (107; strict 105) | FAIL (46; strict 41) | FAIL (43; strict 37) | FAIL (44; strict 40) | FAIL (44; strict 39) | FAIL (38; strict 32) | FAIL (43; strict 37) | FAIL (43; strict 40) |
+| 100 substantive A5 pages (owner definition; strict count in brackets) | PASS (116; strict 97) | FAIL (50; strict 47) | PASS (108; strict 106) | FAIL (46; strict 41) | FAIL (43; strict 37) | FAIL (44; strict 40) | FAIL (44; strict 39) | FAIL (40; strict 33) | FAIL (43; strict 37) | FAIL (43; strict 40) |
 | EPUBCheck 5.4.0 (0 errors / 0 warnings) | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
 | ZIP testzip and release-manifest SHA-256 | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
 | Workbook fixture tests (formulas, boundaries) | PASS (EB001 toolkit recalc, V2.1 QA) | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |

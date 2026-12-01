@@ -1,5 +1,6 @@
 """Product authoring logic shared by admin (first-party) and seller (shop) endpoints."""
 import io
+from datetime import datetime, timezone
 
 from fastapi import HTTPException
 from pydantic import BaseModel, Field
@@ -7,7 +8,10 @@ from sqlalchemy.orm import Session
 
 from .. import models as m
 from ..config import settings
-from ..storage import UploadError, get_storage, scan_bytes, sha256_hex, validate_upload
+from ..audit import audit
+from ..storage import UploadError, get_storage, sha256_hex, validate_upload
+from .scanner import scan_bytes
+from .bizconfig import cfg
 from .catalog import unique_slug, validate_attributes
 
 TRANSITIONS = {
@@ -59,7 +63,7 @@ class ProductPatch(BaseModel):
 
 def set_prices(db: Session, p: m.Product, prices: list[PriceIn]):
     for pr in prices:
-        if pr.currency not in settings.supported_currencies.split(","):
+        if pr.currency not in cfg("currency.supported"):
             raise HTTPException(400, f"Unsupported currency {pr.currency}")
         if pr.license_kind not in ("personal", "commercial"):
             raise HTTPException(400, "Unknown license kind")
@@ -113,10 +117,18 @@ def add_file(db: Session, p: m.Product, filename: str, data: bytes, version: str
         ver = m.ProductVersion(product_id=p.id, version=version, changelog=changelog, qa_report=qa_report)
         p.versions.append(ver)
         db.flush()
-    scan = scan_bytes(data)
-    if scan == "infected":
+    res = scan_bytes(data)
+    sha = sha256_hex(data)
+    if res.status == "infected":  # rejected before anything is stored
+        audit(db, None, "file.scan", "file", sha[:16], result="infected", signature=res.detail, scanner=res.scanner, filename=name, step="rejected_at_upload")
+        db.commit()
         raise HTTPException(422, "Upload rejected: malware signature detected")
-    key = get_storage().put(data)
+    # scanner failure -> file is kept in QUARANTINE ('pending'); it cannot be delivered or published until a rescan says clean
+    status = {"clean": "clean", "unscanned": "unscanned", "error": "pending"}[res.status]
+    try:
+        key = get_storage().put(data)
+    except Exception:  # noqa: BLE001 - storage outage: no DB row, clear error for the uploader
+        raise HTTPException(503, "Storage is temporarily unavailable; nothing was saved. Please retry.")
     pages = None
     if name.lower().endswith(".pdf"):
         try:
@@ -125,19 +137,30 @@ def add_file(db: Session, p: m.Product, filename: str, data: bytes, version: str
         except Exception:
             pages = None
     f = m.ProductFile(version_id=ver.id, storage_key=key, filename=name, mime=mime, size_bytes=len(data), sha256=sha256_hex(data),
-                      scan_status=scan, page_count=pages)
+                      scan_status=status, scan_detail=(res.detail or None), scanned_at=datetime.now(timezone.utc) if res.status != "unscanned" else None, page_count=pages)
     db.add(f)
-    p.current_version = version
     db.flush()
+    audit(db, None, "file.scan", "file", f.id, result=res.status, signature=res.detail, scanner=res.scanner, ms=res.ms, sha256=sha[:16], quarantined=status == "pending")
+    p.current_version = version
     return f
+
+
+def scan_or_reject(db: Session, data: bytes, what: str) -> None:
+    """Covers/previews have no quarantine state: infected -> rejected; scanner failure -> rejected when clean scans are required."""
+    res = scan_bytes(data)
+    if res.status == "infected":
+        audit(db, None, "file.scan", "file", sha256_hex(data)[:16], result="infected", signature=res.detail, what=what, step="rejected_at_upload")
+        db.commit()
+        raise HTTPException(422, "Upload rejected: malware signature detected")
+    if res.status in ("error", "unscanned") and settings.require_clean_scan:
+        raise HTTPException(503, f"{what} could not be scanned; try again later")
 
 
 def set_cover(db: Session, p: m.Product, filename: str, data: bytes):
     name, mime = validate_upload(filename, data) if True else (None, None)
     if not mime.startswith("image/"):
         raise HTTPException(422, "Cover must be an image")
-    if scan_bytes(data) == "infected":
-        raise HTTPException(422, "Upload rejected")
+    scan_or_reject(db, data, "cover")
     p.cover_key = get_storage().put(data)
 
 
@@ -148,13 +171,13 @@ def make_pdf_sample(db: Session, p: m.Product, pages: int = 3) -> m.ProductPrevi
     pdf = next((f for f in (cur.files if cur else []) if f.filename.lower().endswith(".pdf")), None)
     if not pdf:
         raise HTTPException(409, "No PDF file to sample")
-    rd = PdfReader(str(get_storage().open_path(pdf.storage_key)))
+    rd = PdfReader(io.BytesIO(get_storage().read(pdf.storage_key)))
     w = PdfWriter()
     for pg in rd.pages[:pages]:
         w.add_page(pg)
     buf = io.BytesIO()
     w.write(buf)
-    pv = m.ProductPreview(product_id=p.id, storage_key=get_storage().put(buf.getvalue()), kind="pdf_sample")
+    pv = m.ProductPreview(product_id=p.id, storage_key=get_storage().put(buf.getvalue()), kind="pdf_sample")  # generated by us from an already-scanned file
     db.add(pv)
     db.flush()
     return pv

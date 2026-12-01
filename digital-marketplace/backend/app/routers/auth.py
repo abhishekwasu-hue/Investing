@@ -27,7 +27,7 @@ class LoginIn(BaseModel):
 
 def user_out(u: m.User) -> dict:
     return {"id": u.id, "email": u.email, "role": u.role, "display_name": u.display_name, "country": u.country,
-            "locale": u.locale, "mfa_enabled": u.mfa_enabled}
+            "locale": u.locale, "mfa_enabled": u.mfa_enabled, "email_verified": u.email_verified_at is not None}
 
 
 @router.post("/register", status_code=201)
@@ -42,6 +42,8 @@ def register(body: RegisterIn, request: Request, db: Session = Depends(get_db)):
     db.flush()
     audit(db, u.id, "user.register", "user", u.id, ip=client_ip(request))
     db.commit()
+    from .. import emails
+    emails.verification(u)
     return user_out(u)
 
 
@@ -49,6 +51,12 @@ def register(body: RegisterIn, request: Request, db: Session = Depends(get_db)):
 def login(body: LoginIn, request: Request, response: Response, db: Session = Depends(get_db)):
     rate_limit(request, "login", settings.login_rate_limit_per_minute)
     u = db.query(m.User).filter_by(email=body.email.lower()).first()
+    if u:  # per-account brute-force lock: too many recent failures -> 429 regardless of source IP (the password is not even checked)
+        from datetime import datetime, timedelta, timezone
+        since = datetime.now(timezone.utc) - timedelta(minutes=settings.lockout_minutes)
+        fails = db.query(m.AuditLog).filter(m.AuditLog.action == "auth.login_failed", m.AuditLog.target_id == str(u.id), m.AuditLog.created_at >= since).count()
+        if fails >= settings.lockout_threshold:
+            raise HTTPException(429, "Too many failed attempts for this account. Try again later or reset your password.")
     if not u or not u.is_active or not verify_password(body.password, u.password_hash):
         audit(db, None, "auth.login_failed", "user", u.id if u else None, ip=client_ip(request))
         db.commit()
@@ -143,13 +151,12 @@ def _reset_serializer():
 def forgot(body: dict, request: Request, db: Session = Depends(get_db)):
     """Always answers 200 (no account enumeration). The token embeds a fragment of the current password hash,
     so it becomes invalid as soon as the password changes (single use)."""
-    from ..mailer import send_mail
+    from .. import emails
     rate_limit(request, "forgot", 5)
     u = db.query(m.User).filter_by(email=str(body.get("email", "")).lower()).first()
     if u and u.is_active:
         tok = _reset_serializer().dumps({"u": u.id, "h": u.password_hash[-16:]})
-        send_mail(u.email, f"{settings.brand_name}: reset your password",
-                  f"Use this code to reset your password (valid {settings.reset_token_ttl_seconds // 60} minutes):\n\n{tok}\n\nIf you did not ask, ignore this email.")
+        emails.password_reset(u, tok, settings.reset_token_ttl_seconds // 60)
         audit(db, u.id, "auth.reset_requested", "user", u.id, ip=client_ip(request))
         db.commit()
     return {"ok": True}
@@ -173,4 +180,31 @@ def reset(body: dict, request: Request, db: Session = Depends(get_db)):
     u.token_version += 1  # signs out every existing session
     audit(db, u.id, "auth.password_reset", "user", u.id, ip=client_ip(request))
     db.commit()
+    return {"ok": True}
+
+
+@router.post("/verify-email")
+def verify_email(body: dict, request: Request, db: Session = Depends(get_db)):
+    from datetime import datetime, timezone
+
+    from .. import emails
+    rate_limit(request, "verify", 20)
+    d = emails.read_verify_token(str(body.get("token", "")))
+    u = db.get(m.User, d["u"]) if d else None
+    if not u or u.email != d["e"]:  # token is bound to the address it was issued for
+        raise HTTPException(400, "Invalid or expired verification link")
+    if not u.email_verified_at:
+        u.email_verified_at = datetime.now(timezone.utc)
+        audit(db, u.id, "auth.email_verified", "user", u.id)
+        db.commit()
+    return {"ok": True}
+
+
+@router.post("/resend-verification")
+def resend_verification(request: Request, user: m.User = Depends(current_user)):
+    from .. import emails
+    rate_limit(request, "resend_verify", 3)
+    if user.email_verified_at:
+        return {"ok": True, "already_verified": True}
+    emails.verification(user)
     return {"ok": True}

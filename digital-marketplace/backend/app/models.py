@@ -48,6 +48,7 @@ class User(Base):
     mfa_secret: Mapped[str | None] = mapped_column(String(64))
     mfa_enabled: Mapped[bool] = mapped_column(Boolean, default=False)
     token_version: Mapped[int] = mapped_column(Integer, default=0)  # bump to revoke sessions
+    email_verified_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     created_at: Mapped[datetime] = ts()
 
 
@@ -163,7 +164,9 @@ class ProductFile(Base):
     mime: Mapped[str] = mapped_column(String(100))
     size_bytes: Mapped[int] = mapped_column(BigInteger)
     sha256: Mapped[str] = mapped_column(String(64))
-    scan_status: Mapped[str] = mapped_column(String(12), default="pending")  # pending|clean|infected|unscanned
+    scan_status: Mapped[str] = mapped_column(String(12), default="pending")  # pending(quarantine)|clean|infected|unscanned|error
+    scan_detail: Mapped[str | None] = mapped_column(String(255))  # signature name / error / manual-release note
+    scanned_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     page_count: Mapped[int | None] = mapped_column(Integer)
     created_at: Mapped[datetime] = ts()
 
@@ -264,7 +267,8 @@ class OrderItem(Base):
     commission_bps: Mapped[int] = mapped_column(Integer, default=0)
     commission_minor: Mapped[int] = mapped_column(BigInteger, default=0)
     seller_net_minor: Mapped[int] = mapped_column(BigInteger, default=0)
-    refunded_minor: Mapped[int] = mapped_column(BigInteger, default=0)
+    refunded_minor: Mapped[int] = mapped_column(BigInteger, default=0)  # total refunded including the tax share
+    tax_minor: Mapped[int] = mapped_column(BigInteger, default=0)  # tax charged on this line (0 unless tax.enabled)
     affiliate_minor: Mapped[int] = mapped_column(BigInteger, default=0)  # snapshot of affiliate commission funded by the platform
 
 
@@ -523,4 +527,16 @@ class Affiliate(Base):
     user_id: Mapped[int] = mapped_column(ForeignKey("users.id"), unique=True)
     code: Mapped[str] = mapped_column(String(24), unique=True, index=True)
     is_active: Mapped[bool] = mapped_column(Boolean, default=True)
+    created_at: Mapped[datetime] = ts()
+
+
+class EmailLog(Base):
+    """Delivery audit for transactional email. Recipient is stored masked (a***@domain) to limit PII."""
+    __tablename__ = "email_logs"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    kind: Mapped[str] = mapped_column(String(40), index=True)
+    user_id: Mapped[int | None] = mapped_column(ForeignKey("users.id", ondelete="SET NULL"))
+    to_masked: Mapped[str] = mapped_column(String(320))
+    status: Mapped[str] = mapped_column(String(16))  # sent|failed|not_configured
+    error: Mapped[str | None] = mapped_column(String(255))
     created_at: Mapped[datetime] = ts()

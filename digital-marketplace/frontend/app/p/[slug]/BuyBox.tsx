@@ -11,6 +11,8 @@ export default function BuyBox({ product: initial }: { product: Product }) {
   const [cur, setCur] = useState("INR");
   const [lic, setLic] = useState("personal");
   const [msg, setMsg] = useState("");
+  const [cfgInfo, setCfgInfo] = useState<{ refund_summary: string; tax: { enabled: boolean; label: string } } | null>(null);
+  useEffect(() => { api("/api/public-config").then(setCfgInfo).catch(() => {}); }, []);
   const router = useRouter();
   const { t, locale } = useLang();
   const currencies = [...new Set(product.prices.map((x) => x.currency))];
@@ -33,6 +35,8 @@ export default function BuyBox({ product: initial }: { product: Product }) {
         <button className="btn flex-1" disabled={!pr} onClick={() => act(async () => { await api("/api/cart", { method: "POST", body: { product_id: product.id, license_kind: lic } }); router.push("/cart"); }, "")}>{t("add_to_cart")}</button>
         <button className="btn btn-ghost" aria-label="Add to wishlist" onClick={() => act(() => api(`/api/wishlist/${product.id}`, { method: "PUT" }), "Saved to wishlist")}>♡</button>
       </div>
+      {cfgInfo?.refund_summary && <p className="text-xs text-ink/85">{cfgInfo.refund_summary} <a className="underline" href="/legal/refunds">Refund policy</a></p>}
+      {cfgInfo?.tax.enabled && <p className="text-xs text-ink/85">{cfgInfo.tax.label} is added at checkout.</p>}
       <p role="status" className="text-sm text-ink/85">{msg}</p>
     </div>
   );

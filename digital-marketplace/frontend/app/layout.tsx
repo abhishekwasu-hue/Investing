@@ -6,8 +6,9 @@ import Footer from "@/components/Footer";
 import { LangProvider } from "@/components/LangProvider";
 import { isLang, t } from "@/lib/i18n";
 
+export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: { default: "AMW Digital Marketplace", template: "%s · AMW Digital Marketplace" },
-  description: "Digital products — ebooks, templates, planners and more." };
+  description: "Digital products — ebooks, templates, planners and more.", ...(process.env.NOINDEX === "true" ? { robots: { index: false, follow: false } } : {}) };
 export const viewport = { width: "device-width", initialScale: 1 };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {

@@ -32,6 +32,8 @@ def register(body: SellerIn, user: m.User = Depends(current_user), db: Session =
     user.role = "seller"
     audit(db, user.id, "seller.register", "seller", None)
     db.commit()
+    from .. import emails
+    emails.seller_registered(user, body.legal_name)
     return {"id": s.id, "status": s.status, "kyc_status": s.kyc_status}
 
 
@@ -246,14 +248,16 @@ def campaign_stop(cid: int, shop: m.Shop = Depends(active_shop), db: Session = D
 
 # ---------------- shop branding ----------------
 async def _brand(db: Session, shop: m.Shop, file: UploadFile, field: str):
-    from ..storage import UploadError, get_storage, scan_bytes, validate_upload
+    from ..services.products import scan_or_reject
+    from ..storage import UploadError, get_storage, validate_upload
     data = await file.read()
     try:
         _, mime = validate_upload(file.filename or "", data)
     except UploadError as e:
         raise HTTPException(422, str(e))
-    if not mime.startswith("image/") or len(data) > 5 * 1024 * 1024 or scan_bytes(data) == "infected":
+    if not mime.startswith("image/") or len(data) > 5 * 1024 * 1024:
         raise HTTPException(422, "Image required (max 5 MB)")
+    scan_or_reject(db, data, "shop image")
     old = getattr(shop, field)
     setattr(shop, field, get_storage().put(data))
     if old:

@@ -24,7 +24,8 @@ export default function Library() {
       <div className="text-sm text-ink/80">{e.license_kind} licence · up to {e.max_downloads_per_file} downloads per file{e.license_key ? ` · key ${e.license_key}` : ""}</div>
       {e.product.kind === "bundle" && e.files.length === 0 && <p className="mt-2 text-sm text-ink/85">Set — every title in this bundle is listed in your library.</p>}
       <div className="mt-2 flex flex-col gap-2">{e.files.map((f: any) => <button key={f.id} className="btn btn-ghost justify-between gap-3" onClick={() => download(e, f)}><span>{f.filename}</span><span>{t("download")}</span></button>)}</div></li>)}</ul>
+    <details className="card p-3 mt-3 text-sm"><summary className="font-semibold cursor-pointer">{t("trouble_title")}</summary><p className="mt-2 text-ink/85">{t("trouble_text")}</p></details>
     <p role="alert" className="text-bad mt-2">{msg}</p>
     <h2 className="text-xl font-bold mt-8 mb-2">{t("purchase_history")}</h2>
-    <ul className="flex flex-col gap-2">{orders.map((o) => <li key={o.id} className="card p-3 flex justify-between flex-wrap gap-2"><a className="underline" href={`/orders/${o.number}`}>{o.number} · {new Date(o.created_at).toLocaleDateString()}</a><span>{money(o.total_minor, o.currency, locale)} · <b>{o.status}</b></span></li>)}</ul></div>);
+    <ul className="flex flex-col gap-2">{orders.map((o) => <li key={o.id} className="card p-3 flex justify-between flex-wrap gap-2"><a className="underline" href={`/orders/${o.number}`}>{o.number} · {new Date(o.created_at).toLocaleDateString()}</a><span>{money(o.total_minor, o.currency, locale)} · <b>{o.status}</b>{["paid", "partially_refunded"].includes(o.status) && <> · <button className="underline" onClick={async () => { try { await api(`/api/orders/${o.number}/resend-email`, { method: "POST" }); setMsg("Receipt sent to your email."); } catch (x) { setMsg((x as Error).message); } }}>{t("email_me_receipt")}</button></>}</span></li>)}</ul></div>);
 }

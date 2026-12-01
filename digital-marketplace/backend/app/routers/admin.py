@@ -1,3 +1,4 @@
+from ..config import settings as settings_obj
 from datetime import datetime, timezone
 
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, UploadFile
@@ -11,6 +12,7 @@ from ..db import get_db
 from ..deps import client_ip, require_perm
 from ..serializers import category_out, product_out
 from ..services import commerce, products as ps
+from ..services.bizconfig import REGISTRY, cfg, invalidate, validate
 
 router = APIRouter(prefix="/api/admin", tags=["admin"])
 Cat = Depends(require_perm("catalog.manage"))
@@ -198,6 +200,8 @@ def approve(pid: int, user: m.User = Depends(require_perm("product.moderate")), 
     ps.transition(p, "approved")
     audit(db, user.id, "product.approve", "product", pid)
     db.commit()
+    from .. import emails
+    emails.product_decision(db, p, "approved")
     return {"status": p.status}
 
 
@@ -210,6 +214,8 @@ def reject(pid: int, body: DecisionIn, user: m.User = Depends(require_perm("prod
     p.rejection_reason = body.reason
     audit(db, user.id, "product.reject", "product", pid, reason=body.reason)
     db.commit()
+    from .. import emails
+    emails.product_decision(db, p, "rejected", body.reason)
     return {"status": p.status}
 
 
@@ -224,6 +230,10 @@ def publish(pid: int, user: m.User = Depends(require_perm("product.publish")), d
     blockers = (p.attributes or {}).get("publication_blockers") or []
     if blockers:
         raise HTTPException(409, {"publication_blocked": blockers})
+    from ..services.catalog import ready_to_submit
+    unclean = [x for x in ready_to_submit(p) if x.startswith("files not scanned clean")]
+    if unclean:
+        raise HTTPException(409, {"publication_blocked": unclean})
     if p.shop_id:
         sh = db.get(m.Shop, p.shop_id)
         if sh.seller.status != "active":
@@ -232,6 +242,8 @@ def publish(pid: int, user: m.User = Depends(require_perm("product.publish")), d
     p.published_at = datetime.now(timezone.utc)
     audit(db, user.id, "product.publish", "product", pid)
     db.commit()
+    from .. import emails
+    emails.product_decision(db, p, "published")
     return {"status": p.status}
 
 
@@ -280,6 +292,8 @@ def seller_decision(sid: int, body: dict, user: m.User = Depends(require_perm("s
         raise HTTPException(400, "decision must be approve|reject|suspend")
     audit(db, user.id, f"seller.{d}", "seller", sid)
     db.commit()
+    from .. import emails
+    emails.seller_decision(db, s, d)
     return {"status": s.status}
 
 
@@ -294,6 +308,10 @@ def refund(number: str, body: dict, request: Request, user: m.User = Depends(req
     o = db.query(m.Order).filter_by(number=number).with_for_update().first()
     if not o:
         raise HTTPException(404)
+    window = cfg("refund.window_days")
+    if window is not None and o.paid_at and (datetime.now(timezone.utc) - o.paid_at).days > window:
+        if not (body.get("override_window") and db.get(m.RolePermission, (user.role, "settings.manage"))):
+            raise HTTPException(409, f"Refund window of {window} days has passed; only the owner role can override")
     r = commerce.refund_order(db, o, body.get("amount_minor"), str(body.get("reason", "")), user)
     db.commit()
     return {"refund_id": r.id, "order_status": o.status, "amount_minor": r.amount_minor}
@@ -464,7 +482,7 @@ def health(user: m.User = Depends(require_perm("catalog.manage")), db: Session =
     db.execute(func.now().select()) if False else db.execute(__import__("sqlalchemy").text("select 1"))
     stor = db.query(func.coalesce(func.sum(m.ProductFile.size_bytes), 0), func.count(m.ProductFile.id)).one()
     return {"database": "ok", "storage_bytes": int(stor[0]), "storage_files": stor[1],
-            "unscanned_files": db.query(m.ProductFile).filter_by(scan_status="unscanned").count()}
+            "unscanned_files": db.query(m.ProductFile).filter(m.ProductFile.scan_status.in_(["unscanned", "pending", "infected"])).count(), "quarantined_files": db.query(m.ProductFile).filter(m.ProductFile.scan_status != "clean").count()}
 
 
 class CampaignIn(BaseModel):
@@ -527,3 +545,133 @@ def clear_blockers(pid: int, body: dict, user: m.User = Depends(require_perm("se
     audit(db, user.id, "product.blockers_cleared", "product", pid, cleared=to_clear)
     db.commit()
     return {"remaining": p.attributes["publication_blockers"]}
+
+
+# ---------- malware-scan quarantine & review ----------
+def _file_out(f: m.ProductFile, db: Session) -> dict:
+    v = db.get(m.ProductVersion, f.version_id)
+    p = db.get(m.Product, v.product_id)
+    return {"id": f.id, "filename": f.filename, "product_id": p.id, "product": p.title, "version": v.version, "size_bytes": f.size_bytes, "sha256": f.sha256,
+            "scan_status": f.scan_status, "scan_detail": f.scan_detail, "scanned_at": f.scanned_at}
+
+
+@router.get("/quarantine")
+def quarantine(user: m.User = Depends(require_perm("product.moderate")), db: Session = Depends(get_db)):
+    """Every stored file that is not scanned clean (pending quarantine, scanner error, unscanned, infected)."""
+    rows = db.query(m.ProductFile).filter(m.ProductFile.scan_status != "clean").order_by(m.ProductFile.id.desc()).limit(500).all()
+    return [_file_out(f, db) for f in rows]
+
+
+@router.get("/scanner/status")
+def scanner_status_ep(user: m.User = Depends(require_perm("catalog.manage"))):
+    from ..services.scanner import scanner_status
+    return scanner_status()
+
+
+def _rescan(db: Session, f: m.ProductFile, actor_id: int | None) -> m.ProductFile:
+    from datetime import datetime, timezone
+    from ..services.scanner import scan_bytes
+    from ..storage import get_storage
+    res = scan_bytes(get_storage().read(f.storage_key))
+    f.scan_status = {"clean": "clean", "infected": "infected", "error": "pending", "unscanned": "unscanned"}[res.status]
+    f.scan_detail, f.scanned_at = (res.detail or None), datetime.now(timezone.utc)
+    audit(db, actor_id, "file.scan", "file", f.id, result=res.status, signature=res.detail, scanner=res.scanner, ms=res.ms, step="rescan")
+    return f
+
+
+@router.post("/files/{fid}/rescan")
+def file_rescan(fid: int, user: m.User = Depends(require_perm("product.moderate")), db: Session = Depends(get_db)):
+    f = db.get(m.ProductFile, fid)
+    if not f:
+        raise HTTPException(404)
+    _rescan(db, f, user.id)
+    db.commit()
+    return _file_out(f, db)
+
+
+@router.post("/files/{fid}/release")
+def file_release(fid: int, body: dict, user: m.User = Depends(require_perm("settings.manage")), db: Session = Depends(get_db)):
+    """Owner-level manual release of a quarantined file whose scan could not complete (never for infected files). Reason is mandatory and audited."""
+    from datetime import datetime, timezone
+    f = db.get(m.ProductFile, fid)
+    reason = str(body.get("reason", "")).strip()
+    if not f or f.scan_status == "infected" or f.scan_status == "clean" or len(reason) < 10:
+        raise HTTPException(400, "File must be quarantined/unscanned (not infected) and a reason of at least 10 characters is required")
+    f.scan_status, f.scan_detail, f.scanned_at = "clean", f"manual release by user {user.id}: {reason}"[:255], datetime.now(timezone.utc)
+    audit(db, user.id, "file.manual_release", "file", fid, reason=reason)
+    db.commit()
+    return _file_out(f, db)
+
+
+@router.post("/files/{fid}/purge")
+def file_purge(fid: int, user: m.User = Depends(require_perm("product.moderate")), db: Session = Depends(get_db)):
+    """Delete an infected file from storage and the catalogue (audited)."""
+    from ..storage import get_storage
+    f = db.get(m.ProductFile, fid)
+    if not f or f.scan_status != "infected":
+        raise HTTPException(400, "Only infected files can be purged")
+    get_storage().delete(f.storage_key)
+    audit(db, user.id, "file.purged", "file", fid, sha256=f.sha256[:16], signature=f.scan_detail)
+    db.query(m.DownloadLog).filter_by(file_id=fid).update({"file_id": None})  # keep the access history, drop the dangling reference
+    db.delete(f)
+    db.commit()
+    return {"purged": True}
+
+
+# ---------- business configuration (owner-managed, no code changes) ----------
+@router.get("/business-config")
+def business_config(user: m.User = Depends(require_perm("finance.view")), db: Session = Depends(get_db)):
+    rows = {s.key[4:]: s for s in db.query(m.Setting).filter(m.Setting.key.like("cfg.%"))}
+    owner = bool(db.get(m.RolePermission, (user.role, "settings.manage")))
+    out = []
+    for k, (group, desc, default, _v, locked) in REGISTRY.items():
+        out.append({"key": k, "group": group, "description": desc, "default": default, "value": rows[k].value["value"] if k in rows else default,
+                    "is_default": k not in rows, "locked_reason": locked, "editable": owner and not locked})
+    commission = [{"scope": r.scope, "rate_bps": r.rate_bps, "approved": r.approved} for r in db.query(m.CommissionRule).order_by(m.CommissionRule.id.desc()).limit(20)]
+    plans = [{"code": p.code, "audience": p.audience, "prices": p.prices, "approved": p.approved} for p in db.query(m.SubscriptionPlan)]
+    return {"settings": out, "commission_rules": commission, "subscription_plans": plans,
+            "gates": {"live_payments_enabled": settings_obj.live_payments_enabled, "live_settlements_enabled": settings_obj.live_settlements_enabled, "ai_provider": settings_obj.ai_provider,
+                      "note": "Live payments/settlements and the AI provider are deployment gates (environment), deliberately not switchable from the dashboard."}}
+
+
+@router.put("/business-config/{key}")
+def business_config_set(key: str, body: dict, user: m.User = Depends(require_perm("settings.manage")), db: Session = Depends(get_db)):
+    if key not in REGISTRY:
+        raise HTTPException(404, "Unknown setting")
+    try:
+        value = validate(key, body.get("value"))
+    except PermissionError as e:
+        raise HTTPException(409, str(e))
+    except (ValueError, KeyError) as e:
+        raise HTTPException(422, str(e))
+    if key == "tax.enabled" and value and not cfg("tax.rate_bps") and not body.get("confirm_rate_set"):
+        raise HTTPException(422, "Set tax.rate_bps first, then enable tax")
+    row = db.get(m.Setting, f"cfg.{key}")
+    before = row.value["value"] if row else REGISTRY[key][2]
+    if row:
+        row.value = {"value": value}
+    else:
+        db.add(m.Setting(key=f"cfg.{key}", value={"value": value}))
+    audit(db, user.id, "config.update", "setting", key, before=before, after=value)
+    db.commit()
+    invalidate()
+    return {"key": key, "value": value}
+
+
+@router.get("/subscription-plans")
+def plan_list(user: m.User = Depends(require_perm("commission.manage")), db: Session = Depends(get_db)):
+    return [{"code": p.code, "audience": p.audience, "prices": p.prices, "approved": p.approved, "active": p.is_active} for p in db.query(m.SubscriptionPlan)]
+
+
+@router.get("/products-governance")
+def governance(user: m.User = Depends(require_perm("product.moderate")), db: Session = Depends(get_db)):
+    """Publication readiness per product: workflow status, outstanding blockers, unscanned files, price lock, factory provenance."""
+    out = []
+    for p in db.query(m.Product).order_by(m.Product.id):
+        cur = next((v for v in reversed(p.versions) if v.version == p.current_version), None)
+        files = cur.files if cur else []
+        out.append({"id": p.id, "title": p.title, "kind": p.kind, "status": p.status, "source": p.source, "factory_product_id": p.factory_product_id, "author": p.author,
+                    "version": p.current_version, "price_locked": p.price_locked, "blockers": (p.attributes or {}).get("publication_blockers") or [],
+                    "files": len(files), "files_not_clean": sum(1 for f in files if f.scan_status != "clean"),
+                    "prices": [{"currency": x.currency, "amount_minor": x.amount_minor, "compare_at_minor": x.compare_at_minor, "country": x.country, "license_kind": x.license_kind} for x in p.prices]})
+    return out

@@ -95,7 +95,9 @@ def import_package(db: Session, mf: dict, load: Loader, actor_id: int | None) ->
     if mf["approval_status"] == PENDING:  # publication stays blocked until the owner clears these explicitly
         blockers = list(mf.get("publication_blockers") or [])
         if (mf["declarations"] or {}).get("copyright_original") is not True:
-            blockers.append("copyright/licence declaration pending owner")
+            blockers.append("copyright declaration pending owner")
+        if (mf["declarations"] or {}).get("licence_declared") is not True:
+            blockers.append("licence terms declaration pending owner")
         blockers.insert(0, "factory approval pending owner")
         p.attributes = {**(p.attributes or {}), "publication_blockers": list(dict.fromkeys(blockers))}
     published = p.status == "published"
@@ -108,6 +110,7 @@ def import_package(db: Session, mf: dict, load: Loader, actor_id: int | None) ->
         if mf.get("cover"):
             ps.set_cover(db, p, Path(mf["cover"]).name, blobs[mf["cover"]])
         for n in mf.get("previews", []):
+            ps.scan_or_reject(db, blobs[n], "preview")
             db.add(m.ProductPreview(product_id=p.id, storage_key=ps.get_storage().put(blobs[n]), kind="pdf_sample" if n.lower().endswith(".pdf") else "image"))
     if not created and p.status in ("approved", "pending_review"):
         p.status = "draft"  # new content needs a fresh review cycle

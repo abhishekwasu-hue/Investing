@@ -14,6 +14,7 @@ from ..payments.base import InvalidSignature
 from ..security import rate_limit
 from ..serializers import product_out
 from ..services import commerce
+from ..services.bizconfig import cfg
 from ..services.downloads import make_download_token, read_download_token, scan_ok, watermark_pdf
 from ..storage import get_storage
 
@@ -103,7 +104,7 @@ def order_out(o: m.Order, pay: m.Payment | None = None) -> dict:
 
 @router.post("/checkout", status_code=201)
 def checkout(body: CheckoutIn, request: Request, user: m.User = Depends(current_user), db: Session = Depends(get_db)):
-    rate_limit(request, "checkout", 30)
+    rate_limit(request, "checkout", settings.checkout_rate_limit_per_minute)
     idem = request.headers.get("idempotency-key")
     order, pay, client = commerce.create_order(db, user, body.currency, body.coupon_code, idem, body.ref)
     db.commit()
@@ -126,6 +127,18 @@ def my_order(number: str, user: m.User = Depends(current_user), db: Session = De
     out = order_out(o, db.query(m.Payment).filter_by(order_id=o.id).order_by(m.Payment.id.desc()).first())
     out["invoice"] = {"number": inv.number, "legal_review_status": inv.legal_review_status} if inv else None
     return out
+
+
+@router.post("/orders/{number}/resend-email")
+def resend_order_email(number: str, request: Request, user: m.User = Depends(current_user), db: Session = Depends(get_db)):
+    """Lost-link recovery: re-send the confirmation/library email for the caller's own paid order."""
+    from .. import emails
+    rate_limit(request, "resend_order", 5)
+    o = db.query(m.Order).filter_by(number=number, user_id=user.id).first()
+    if not o or o.status not in ("paid", "partially_refunded"):
+        raise HTTPException(404)
+    emails.order_paid(db, o)
+    return {"ok": True}
 
 
 # ---------------- payment webhooks ----------------
@@ -158,7 +171,7 @@ def sandbox_pay(provider_order_id: str, outcome: str, request: Request, user: m.
     """Dev/test only: the buyer 'completes' a sandbox payment. Builds a correctly signed sandbox webhook and
     runs it through the same verified webhook path. Disabled in production."""
     if settings.is_prod or settings.payment_provider != "sandbox":
-        raise HTTPException(404)
+        raise HTTPException(404)  # allowed in development, test and staging only
     import json
     import uuid
     from ..payments.sandbox import SandboxProvider, sign
@@ -201,7 +214,7 @@ def download_link(entitlement_id: int, file_id: int, request: Request, user: m.U
     if not e or e.user_id != user.id:  # IDOR-safe: other users' entitlements look nonexistent
         raise HTTPException(404)
     _check_entitlement_file(db, e, file_id)
-    return {"url": f"/api/downloads/{make_download_token(e.id, file_id, user.id)}", "expires_in": settings.download_url_ttl_seconds}
+    return {"url": f"/api/downloads/{make_download_token(e.id, file_id, user.id)}", "expires_in": cfg("download.link_ttl_seconds")}
 
 
 def _check_entitlement_file(db: Session, e: m.Entitlement, file_id: int) -> m.ProductFile:
@@ -235,6 +248,18 @@ def download(token: str, request: Request, db: Session = Depends(get_db)):
         db.add(m.DownloadLog(entitlement_id=e.id, user_id=e.user_id, ip=ip, result=f"denied_{ex.status_code}"))
         db.commit()
         raise
+    st = get_storage()
+    try:  # storage health is checked BEFORE the download is counted: a missing/unreachable object must not burn the customer's quota
+        if hasattr(st, "presign"):
+            st.client.head_object(Bucket=st.bucket, Key=f.storage_key)
+        else:
+            st.open_path(f.storage_key)
+    except Exception:  # noqa: BLE001 - FileNotFoundError (local) or ClientError/connection errors (S3)
+        db.add(m.DownloadLog(entitlement_id=e.id, file_id=f.id, user_id=e.user_id, ip=ip, result="denied_storage_missing"))
+        from ..audit import audit
+        audit(db, None, "file.storage_unavailable", "file", f.id, sha256=f.sha256[:16])
+        db.commit()
+        raise HTTPException(503, "This file is temporarily unavailable. Your download was not counted; please try again later or contact support.")
     e.downloads_used += 1
     db.add(m.DownloadLog(entitlement_id=e.id, file_id=f.id, user_id=e.user_id, ip=ip, result="ok"))
     db.commit()
@@ -244,10 +269,15 @@ def download(token: str, request: Request, db: Session = Depends(get_db)):
         buyer = db.get(m.User, e.user_id)
         item = db.get(m.OrderItem, e.order_item_id)
         order = db.get(m.Order, item.order_id)
-        data = watermark_pdf(get_storage().open_path(f.storage_key), f"Licensed to {buyer.email} · order {order.number}")
+        data = watermark_pdf(get_storage().read(f.storage_key), f"Licensed to {buyer.email} · order {order.number}")
         return Response(data, media_type=f.mime, headers={"Content-Disposition": f'attachment; filename="{f.filename}"', "X-Content-Type-Options": "nosniff",
                                                            "Cache-Control": "private, no-store", "X-Watermarked": "1"})
-    return FileResponse(get_storage().open_path(f.storage_key), media_type=f.mime, filename=f.filename,
+    st = get_storage()
+    if hasattr(st, "presign"):  # S3-compatible: the file is private in the bucket; hand the browser a short-lived signed URL (authorisation + counting already done)
+        from fastapi.responses import RedirectResponse
+        return RedirectResponse(st.presign(f.storage_key, f.filename, min(cfg("download.link_ttl_seconds"), 300), f.mime), status_code=302,
+                                headers={"Cache-Control": "private, no-store", "X-File-SHA256": f.sha256})
+    return FileResponse(st.open_path(f.storage_key), media_type=f.mime, filename=f.filename,
                         headers={"X-Content-Type-Options": "nosniff", "Cache-Control": "private, no-store", "X-File-SHA256": f.sha256})
 
 
@@ -288,6 +318,9 @@ def support(body: TicketIn, request: Request, user: m.User | None = Depends(opti
                         order_id=order.id if order else None, shop_id=shop_id, kind="dispute" if body.kind == "dispute" else "support")
     db.add(t)
     db.commit()
+    if t.kind == "dispute":
+        from .. import emails
+        emails.admin_alert("New customer dispute", f"Dispute ticket #{t.id}: {t.subject}")
     return {"id": t.id}
 
 
@@ -306,6 +339,8 @@ def complaint(body: ComplaintIn, request: Request, db: Session = Depends(get_db)
         raise HTTPException(404)
     db.add(m.CopyrightComplaint(product_id=p.id, complainant_name=body.name, complainant_email=body.email, details=body.details))
     db.commit()
+    from .. import emails
+    emails.admin_alert("New copyright complaint", f"A complaint was filed against “{p.title}” by {body.name}. Review it in Admin → Support.")
     return {"ok": True}
 
 

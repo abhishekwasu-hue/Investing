@@ -12,10 +12,17 @@
 11. Email provider (SMTP/SES) for password reset and notifications [console mailer in dev; production refuses to start mailing without SMTP]. Email verification at signup not implemented.
 12. Affiliate commission rate and payout terms [rule scope "affiliate" is inactive until the owner role approves a rate; payouts disabled].
 13. Featured-listing fees and customer subscription pricing [not built: need approved prices and billing provider].
-14. Publish the ten-book set? Owner must clear publication blockers (approval, copyright/licence declaration per book, human editorial review, EB006 finance review, EB010 legal/tax review) [drafts only; nothing public].
+14. Publish the ten-book set? Owner must clear publication blockers (approval, copyright declaration and licence-terms declaration per book, human editorial review, EB006 finance review, EB010 legal/tax review) [drafts only; nothing public].
 15. USD price for the set and publishing imprint [OPEN in factory COMMERCIAL_TERMS; no international price shown].
 16. Merge factory branch ccr-0b0b0dcc-uue4vt (real EB001–EB010 files) into main, or supply the ebooks/ folder [read-only use so far].
 17. Razorpay test keys + webhook secret (docs/RAZORPAY_SETUP.md), then KYC/live activation [sandbox only].
 18. Hosting target + antivirus + SMTP + managed S3-compatible storage (MinIO public images withdrawn) [local/CI test-grade only].
 19. VPS audit/deploy approval (instructions in docs/DEPLOYMENT.md; nothing executed on the VPS).
 20. Approve production deployment to the Hostinger VPS (read-only audit first per docs/PRODUCTION_DEPLOYMENT.md §0): hostname/DNS, free loopback port, Docker present?, backup destination off-VPS [package ready; nothing run on the VPS].
+21. SMTP provider and sender domain (SPF/DKIM/DMARC) [console/Mailpit only; paid service needs approval].
+22. ClamAV host and capacity (needs >= 3 GiB free RAM or a separate scanner host) [production requires clean-scan mode].
+23. Object-storage provider choice (research/STORAGE_PROVIDERS.md) [local disk; nothing activated].
+24. Enable tax (GST) and its rate/label after CA confirmation [tax off by default; engine tested].
+25. Professional legal review of docs/LEGAL_REVIEW_PACK.md; grievance officer name [drafts only].
+26. Private staging host, hostname and reviewer credentials; approval to deploy staging on the VPS [package ready, not deployed].
+27. Guest checkout (competitor review shows it is common) [not built: account required; owner decision].

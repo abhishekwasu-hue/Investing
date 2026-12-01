@@ -1,5 +1,5 @@
 from sqlalchemy import func
-from sqlalchemy.orm import Session
+from sqlalchemy.orm import Session, joinedload, selectinload
 
 from . import models as m
 
@@ -10,7 +10,9 @@ def _bundle_items(db: Session, bundle: m.Product) -> list[dict]:
         it = db.get(m.Product, b.item_id)
         cur = next((v for v in reversed(it.versions) if v.version == it.current_version), None)
         pages = max([f.page_count or 0 for f in (cur.files if cur else []) if f.filename.lower().endswith(".pdf")] or [0])
-        out.append({"id": it.id, "slug": it.slug, "title": it.title, "author": it.author, "has_cover": bool(it.cover_key), "pages": pages or None,
+        formats = sorted({f.filename.rsplit(".", 1)[-1].upper() for f in (cur.files if cur else []) if "." in f.filename})
+        size_mb = round(sum(f.size_bytes for f in (cur.files if cur else [])) / 1048576, 1)
+        out.append({"id": it.id, "slug": it.slug, "title": it.title, "author": it.author, "has_cover": bool(it.cover_key), "pages": pages or None, "formats": formats, "size_mb": size_mb,
                     "sample_preview_id": next((pv.id for pv in it.previews if pv.kind == "pdf_sample"), None)})
     return out
 
@@ -34,6 +36,11 @@ def _prices(db: Session, p: m.Product, country: str | None = None) -> list[dict]
             cmp_, amt = x.amount_minor, x.amount_minor - apply_bps(x.amount_minor, bps)
         out.append({"currency": x.currency, "license_kind": x.license_kind, "amount_minor": amt, "compare_at_minor": cmp_})
     return out
+
+
+def product_loads():
+    """Eager loading for catalogue queries (avoids ~3 lazy queries per product)."""
+    return (selectinload(m.Product.prices), joinedload(m.Product.category), joinedload(m.Product.shop))
 
 
 INTERNAL_ATTRS = {"publication_blockers"}  # workflow data: never shown to shoppers

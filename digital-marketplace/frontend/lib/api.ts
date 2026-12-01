@@ -2,7 +2,7 @@ export type Price = { currency: string; license_kind: string; amount_minor: numb
 export type Product = { cover_slugs?: string[]; id: number; slug: string; title: string; author: string; language: string; kind: string; prices: Price[]; has_cover: boolean;
   category: { slug: string; names: Record<string, string> } | null; shop: { slug: string; name: string } | null; is_featured: boolean; version: string | null;
   description?: string; files?: { filename: string; size_bytes: number; page_count: number | null }[]; previews?: { id: number; kind: string }[];
-  bundle_items?: { id: number; slug: string; title: string; author: string; has_cover: boolean; pages: number | null; sample_preview_id: number | null }[]; review_count?: number; avg_rating?: number | null; related?: Product[]; attributes?: Record<string, unknown>; ai_declaration?: Record<string, unknown> };
+  bundle_items?: { id: number; slug: string; title: string; author: string; has_cover: boolean; pages: number | null; formats?: string[]; size_mb?: number; sample_preview_id: number | null }[]; review_count?: number; avg_rating?: number | null; related?: Product[]; attributes?: Record<string, unknown>; ai_declaration?: Record<string, unknown> };
 
 const SERVER = process.env.BACKEND_URL || "http://localhost:8000";
 const base = () => (typeof window === "undefined" ? SERVER : "");
@@ -12,11 +12,13 @@ function csrf(): string {
   return document.cookie.split("; ").find((c) => c.startsWith("amw_csrf="))?.split("=")[1] ?? "";
 }
 
-export async function api<T = any>(path: string, opts: { method?: string; body?: unknown; form?: FormData; headers?: Record<string, string> } = {}): Promise<T> {
+export async function api<T = any>(path: string, opts: { method?: string; body?: unknown; form?: FormData; headers?: Record<string, string>; revalidate?: number } = {}): Promise<T> {
   const headers: Record<string, string> = { ...(opts.headers ?? {}) };
   if (opts.body !== undefined) headers["Content-Type"] = "application/json";
   if ((opts.method ?? "GET") !== "GET") headers["X-CSRF-Token"] = csrf();
-  const res = await fetch(base() + path, { method: opts.method ?? "GET", headers, credentials: "include", cache: "no-store",
+  // public, non-personal server-side reads may opt in to a short shared cache (opts.revalidate seconds); everything else is never cached
+  const cacheOpts: RequestInit = opts.revalidate && typeof window === "undefined" ? ({ next: { revalidate: opts.revalidate } } as RequestInit) : { cache: "no-store" };
+  const res = await fetch(base() + path, { method: opts.method ?? "GET", headers, credentials: "include", ...cacheOpts,
     body: opts.form ?? (opts.body !== undefined ? JSON.stringify(opts.body) : undefined) });
   const data = res.headers.get("content-type")?.includes("json") ? await res.json() : null;
   if (!res.ok) throw new ApiError(res.status, typeof data?.detail === "string" ? data.detail : JSON.stringify(data?.detail ?? res.statusText));

@@ -10,6 +10,8 @@ export default function Cart() {
   const [coupon, setCoupon] = useState("");
   const [order, setOrder] = useState<any>(null);
   const [msg, setMsg] = useState("");
+  const [info, setInfo] = useState<{ refund_summary: string; tax: { enabled: boolean; label: string } } | null>(null);
+  useEffect(() => { api("/api/public-config").then(setInfo).catch(() => {}); }, []);
   const router = useRouter();
   const { t, locale } = useLang();
   const load = () => api(`/api/cart?currency=${cur}`).then(setCart).catch((e) => { if (e instanceof ApiError && e.status === 401) router.push("/login"); else setMsg(e.message); });
@@ -35,7 +37,7 @@ export default function Cart() {
   };
   if (order) return (
     <div className="max-w-xl mx-auto card p-6"><h1 className="text-2xl font-bold">Order {order.number}</h1>
-      <p className="mt-2">Total: <b>{money(order.total_minor, order.currency)}</b></p>
+      <p className="mt-2">Total: <b>{money(order.total_minor, order.currency)}</b>{order.tax_minor > 0 && <span className="text-sm text-ink/85"> (includes tax {money(order.tax_minor, order.currency)})</span>}</p>
       {order.status === "paid" ? <button className="btn mt-4" onClick={() => router.push("/library")}>Go to library</button> :
         order.payment?.provider === "sandbox" ? <div className="mt-4 flex flex-col gap-2"><p className="rounded-lg bg-[#fff4d6] p-3 text-sm">Sandbox mode — no real money is charged. Live payments are disabled until provider and legal approvals are complete.</p>
           <button className="btn" onClick={() => sandboxPay("success")}>Complete sandbox payment</button><button className="btn btn-ghost" onClick={() => sandboxPay("fail")}>Simulate failed payment</button></div>
@@ -51,6 +53,8 @@ export default function Cart() {
       {cart?.items.length > 0 && <div className="card p-4 mt-4 flex flex-col gap-3">
         <div className="flex gap-2"><input className="input" placeholder={t("coupon")} value={coupon} onChange={(e) => setCoupon(e.target.value)} aria-label="Coupon code" /></div>
         <p className="text-lg">{t("subtotal")}: <b>{money(cart.subtotal_minor, cur, locale)}</b></p>
+        {info?.tax.enabled && <p className="text-sm text-ink/85">{info.tax.label} is added at checkout.</p>}
+        {info?.refund_summary && <p className="text-sm text-ink/85">{info.refund_summary} <a className="underline" href="/legal/refunds">Refund policy</a></p>}
         <button className="btn" onClick={checkout}>{t("checkout")}</button></div>}
       <p role="alert" className="text-bad mt-2">{msg}</p></div>);
 }

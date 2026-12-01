@@ -76,3 +76,39 @@ test("admin support, coupons, system; customer help ticket reaches the admin que
   await page.getByLabel("Coupon code").fill(code); await page.getByLabel("Coupon value").fill("10"); await page.getByRole("button", { name: "Create coupon" }).click(); await expect(page.getByText(code)).toBeVisible(); await a11y(page, "admin-coupons"); await shot(page, tag, "17-admin-coupons");
   await page.getByRole("tab", { name: "System" }).click(); await expect(page.getByText("Stored files")).toBeVisible(); await expect(page.getByText(/unscanned/i).first()).toBeVisible(); await a11y(page, "admin-system"); await shot(page, tag, "18-admin-system");
 });
+
+async function adminLogin(page: Page) {
+  await page.goto("/login"); await page.locator("input[type=email]").fill("admin@example.com"); await page.locator("input[type=password]").fill("e2e-admin-password");
+  await page.locator("form button.btn").click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.locator("form button.btn").click(); await page.waitForURL("/");
+}
+
+test("admin business configuration, price editor, governance and scanner/quarantine panels", async ({ page }, info) => {
+  const tag = info.project.name;
+  await adminLogin(page); await page.goto("/admin");
+  await page.getByRole("tab", { name: "Business" }).click(); await expect(page.getByText("download.max_per_file")).toBeVisible();
+  await expect(page.getByText(/Locked: Not available/).first()).toBeVisible();       // unapproved features are visibly locked
+  const box = page.getByLabel("download.max_per_file"); await box.fill("7"); await box.locator("xpath=following-sibling::button").click();
+  await expect(page.getByText("Saved download.max_per_file")).toBeVisible();
+  await box.fill("5"); await box.locator("xpath=following-sibling::button").click();  // restore default
+  await a11y(page, "admin-business"); await shot(page, tag, "19-admin-business");
+  await page.getByRole("tab", { name: "Products", exact: true }).click();
+  const bundle = page.locator("li", { hasText: "Business E-book Set" }).first();
+  await expect(bundle.getByText(/bundle/)).toBeVisible(); await bundle.getByRole("button", { name: "Prices" }).click();
+  await expect(bundle.getByText(/locked \(owner-approved\).*₹499\.00.*₹2,000\.00/)).toBeVisible(); // set price is protected
+  const book = page.locator("li", { hasText: "AI Marketing Playbook" }).first();
+  await expect(book.getByText(/Publication blocked by \d+ item/)).toBeVisible(); await expect(book.getByText("factory EB004")).toBeVisible();
+  const fixture = page.locator("li", { hasText: "E2E Fixture Ebook" }).first(); await fixture.getByRole("button", { name: "Prices" }).click();
+  await expect(fixture.getByLabel("Price").first()).toHaveValue("499"); await a11y(page, "admin-products-governance"); await shot(page, tag, "20-admin-products-governance");
+  await page.getByRole("tab", { name: "System" }).click(); await expect(page.getByText("Malware scanner")).toBeVisible(); await expect(page.getByText(/No scanner configured/)).toBeVisible();
+  await expect(page.getByText(/Quarantine and scan review/)).toBeVisible(); await a11y(page, "admin-system-quarantine"); await shot(page, tag, "21-admin-system-quarantine");
+});
+
+test("storefront: price filter, top-rated sort, verify-email page, library help", async ({ page }, info) => {
+  const tag = info.project.name;
+  await page.goto("/search"); await page.getByLabel("Sort").selectOption("rating"); await expect(page).toHaveURL(/sort=rating/);
+  await page.getByLabel("Min price").fill("100"); await page.getByLabel("Max price").fill("600"); await page.getByRole("button", { name: "Apply" }).click(); await expect(page).toHaveURL(/min_price=10000.*max_price=60000|max_price=60000.*min_price=10000/);
+  await expect(page.getByRole("heading", { name: /Business E-book Set/ })).toBeVisible(); await a11y(page, "search-filters"); await shot(page, tag, "22-search-price-rating");
+  await page.getByLabel("Min price").fill("1000"); await page.getByRole("button", { name: "Apply" }).click(); await expect(page.getByText(/No products match/)).toBeVisible(); // price filter really filters
+  await page.goto("/verify-email?token=garbage"); await expect(page.locator("p[role=alert]")).toContainText("invalid or has expired"); await a11y(page, "verify-email");
+  await page.goto("/p/e2e-fixture-ebook-test-data"); await expect(page.getByText(/Refund policy|Instant, secure download/).first()).toBeVisible();
+});

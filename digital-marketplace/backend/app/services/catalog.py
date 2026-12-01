@@ -50,6 +50,12 @@ def ready_to_submit(p: m.Product) -> list[str]:
             problems.append("a bundle needs at least one item")
     elif not p.versions or not any(v.files for v in p.versions):
         problems.append("at least one product file is required")
+    from ..config import settings
+    if settings.require_clean_scan:
+        cur = next((v for v in reversed(p.versions) if v.version == p.current_version), None)
+        bad = [f"{f.filename} ({f.scan_status})" for f in (cur.files if cur else []) if f.scan_status != "clean"]
+        if bad:
+            problems.append("files not scanned clean: " + ", ".join(bad))
     if not p.description.strip():
         problems.append("description is required")
     if p.category_id is None:
@@ -62,7 +68,8 @@ FTS = func.to_tsvector(literal_column("'simple'"), func.coalesce(m.Product.title
 
 def search_products(db: Session, *, q=None, category=None, language=None, fmt=None, min_price=None, max_price=None,
                     currency="INR", sort="new", featured=None, free_sample=None, shop_id=None, kind=None, limit=24, offset=0):
-    qs = db.query(m.Product).filter(m.Product.status == "published")
+    from ..serializers import product_loads
+    qs = db.query(m.Product).options(*product_loads()).filter(m.Product.status == "published")
     if q:
         toks = re.findall(r"\w+", q, flags=re.UNICODE)[:8]
         if not toks:
@@ -104,5 +111,10 @@ def search_products(db: Session, *, q=None, category=None, language=None, fmt=No
         qs = qs.outerjoin(pp, pp.c.pid == m.Product.id)
         col = pp.c.amt.asc().nullslast() if sort == "price_asc" else pp.c.amt.desc().nullslast()
         return qs.order_by(col, m.Product.id).offset(offset).limit(limit).all(), total
+    if sort == "rating":  # highest average of visible, verified-purchase reviews first; unrated products last
+        rv = (db.query(m.Review.product_id.label("pid"), func.avg(m.Review.rating).label("avg"), func.count(m.Review.id).label("n"))
+              .filter(m.Review.status == "visible").group_by(m.Review.product_id).subquery())
+        qs = qs.outerjoin(rv, rv.c.pid == m.Product.id)
+        return qs.order_by(rv.c.avg.desc().nullslast(), rv.c.n.desc().nullslast(), m.Product.id).offset(offset).limit(limit).all(), total
     qs = qs.order_by(m.Product.published_at.desc().nullslast(), m.Product.id.desc())
     return qs.offset(offset).limit(limit).all(), total

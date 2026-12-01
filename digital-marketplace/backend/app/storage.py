@@ -15,6 +15,7 @@ class Storage(Protocol):
     def put(self, data: bytes) -> str: ...
     def open_path(self, key: str) -> Path: ...
     def delete(self, key: str) -> None: ...
+    def read(self, key: str) -> bytes: ...
 
 
 class LocalPrivateStorage:
@@ -50,6 +51,9 @@ class LocalPrivateStorage:
     def delete(self, key: str) -> None:
         self._path(key).unlink(missing_ok=True)
 
+    def read(self, key: str) -> bytes:
+        return self.open_path(key).read_bytes()
+
 
 class S3Storage:
     """S3-compatible (AWS S3 / MinIO). Delivery uses presigned URLs; see services/downloads.py. Not exercised in unit tests."""
@@ -72,13 +76,26 @@ class S3Storage:
     def open_path(self, key: str) -> Path:
         raise NotImplementedError("S3 objects are served via presigned URL")
 
-    def presign(self, key: str, filename: str, ttl: int) -> str:
+    def presign(self, key: str, filename: str, ttl: int, content_type: str = "application/octet-stream") -> str:
+        safe = filename.replace('"', "")
         return self.client.generate_presigned_url(
             "get_object", ExpiresIn=ttl,
-            Params={"Bucket": self.bucket, "Key": key, "ResponseContentDisposition": f'attachment; filename="{filename}"'})
+            Params={"Bucket": self.bucket, "Key": key, "ResponseContentDisposition": f'attachment; filename="{safe}"', "ResponseContentType": content_type})
 
     def delete(self, key: str) -> None:
         self.client.delete_object(Bucket=self.bucket, Key=key)
+
+    def read(self, key: str) -> bytes:
+        return self.client.get_object(Bucket=self.bucket, Key=key)["Body"].read()
+
+
+def serve_file(key: str, media_type: str | None = None, filename: str | None = None, headers: dict | None = None):
+    """Response for a stored object: local -> streamed file; S3-compatible -> bytes (small public assets such as covers). Product downloads use presigned URLs instead."""
+    from fastapi.responses import FileResponse, Response
+    st = get_storage()
+    if isinstance(st, S3Storage):
+        return Response(st.read(key), media_type=media_type or "application/octet-stream", headers=headers or {})
+    return FileResponse(st.open_path(key), media_type=media_type, filename=filename, headers=headers or {})
 
 
 _storage: Storage | None = None
@@ -133,27 +150,3 @@ def validate_upload(filename: str, data: bytes) -> tuple[str, str]:
 
 def sha256_hex(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
-
-
-# ---- malware-scan workflow ----------------------------------------------------------------
-EICAR = b"X5O!P%@AP[4\\PZX54(P^)7CC)7}$EICAR-STANDARD-ANTIVIRUS-TEST-FILE!$H+H*"
-
-
-def scan_bytes(data: bytes) -> str:
-    """Returns clean|infected|unscanned. Real AV is ClamAV (clamd) when AMW_CLAMD_HOST is set; otherwise
-    only the EICAR test signature is detected and everything else is 'unscanned' (never claimed clean)."""
-    host = os.environ.get("AMW_CLAMD_HOST")
-    if host:
-        import socket
-        s = socket.create_connection((host, int(os.environ.get("AMW_CLAMD_PORT", "3310"))), timeout=30)
-        try:
-            s.sendall(b"zINSTREAM\0")
-            for i in range(0, len(data), 8192):
-                chunk = data[i:i + 8192]
-                s.sendall(len(chunk).to_bytes(4, "big") + chunk)
-            s.sendall((0).to_bytes(4, "big"))
-            resp = s.recv(4096)
-        finally:
-            s.close()
-        return "clean" if b"OK" in resp else "infected" if b"FOUND" in resp else "unscanned"
-    return "infected" if EICAR in data else "unscanned"

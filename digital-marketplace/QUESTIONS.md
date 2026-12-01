@@ -9,3 +9,4 @@
 8. Hosted ClamAV / object storage (paid services) [local disk, unscanned].
 9. Native-speaker review of Hindi/Marathi UI strings (lib/i18n.ts) [machine-drafted, in use].
 10. AI provider choice + API key and monthly budget (paid service) [adapters ready, provider "none"].
+11. Email provider (SMTP/SES) for password reset and notifications [console mailer in dev; production refuses to start mailing without SMTP]. Email verification at signup not implemented.

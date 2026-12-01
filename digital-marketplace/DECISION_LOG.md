@@ -13,3 +13,5 @@
 | 2026-12-01 | UI i18n via local dictionary + cookie, not next-intl | 3 languages, ~60 strings; avoids routing changes; product content translations kept in DB |
 | 2026-12-01 | LLM cost from env-configured per-Mtok prices; default model claude-sonnet-5-5 | No hard-coded prices; budget cap default $5/day |
 | 2026-12-01 | FTS: GIN index on to_tsvector(simple) + prefix tsquery; price sort in SQL | Measured 4x speed-up at 5k products |
+| 2026-12-01 | Password reset token = itsdangerous signed {user, hash fragment}, 1 h TTL | Single-use without a token table; changes invalidate; no enumeration |
+| 2026-12-01 | Watermark via reportlab overlay + pypdf merge at download time | Per-buyer traceability; not DRM |

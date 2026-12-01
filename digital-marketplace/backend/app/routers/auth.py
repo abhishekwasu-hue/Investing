@@ -102,3 +102,45 @@ def mfa_confirm(body: dict, user: m.User = Depends(current_user), db: Session = 
     audit(db, user.id, "auth.mfa_enabled", "user", user.id)
     db.commit()
     return {"ok": True, "detail": "MFA enabled; log in again with a one-time code"}
+
+
+def _reset_serializer():
+    from itsdangerous import URLSafeTimedSerializer
+    return URLSafeTimedSerializer(settings.secret_key, salt="pwd-reset-v1")
+
+
+@router.post("/forgot")
+def forgot(body: dict, request: Request, db: Session = Depends(get_db)):
+    """Always answers 200 (no account enumeration). The token embeds a fragment of the current password hash,
+    so it becomes invalid as soon as the password changes (single use)."""
+    from ..mailer import send_mail
+    rate_limit(request, "forgot", 5)
+    u = db.query(m.User).filter_by(email=str(body.get("email", "")).lower()).first()
+    if u and u.is_active:
+        tok = _reset_serializer().dumps({"u": u.id, "h": u.password_hash[-16:]})
+        send_mail(u.email, f"{settings.brand_name}: reset your password",
+                  f"Use this code to reset your password (valid {settings.reset_token_ttl_seconds // 60} minutes):\n\n{tok}\n\nIf you did not ask, ignore this email.")
+        audit(db, u.id, "auth.reset_requested", "user", u.id, ip=client_ip(request))
+        db.commit()
+    return {"ok": True}
+
+
+@router.post("/reset")
+def reset(body: dict, request: Request, db: Session = Depends(get_db)):
+    from itsdangerous import BadSignature
+    rate_limit(request, "reset", 10)
+    pw = str(body.get("new_password", ""))
+    if not 10 <= len(pw) <= 128:
+        raise HTTPException(422, "Password must be 10-128 characters")
+    try:
+        d = _reset_serializer().loads(str(body.get("token", "")), max_age=settings.reset_token_ttl_seconds)
+    except BadSignature:
+        raise HTTPException(400, "Invalid or expired reset code")
+    u = db.get(m.User, d["u"])
+    if not u or u.password_hash[-16:] != d["h"]:
+        raise HTTPException(400, "Invalid or expired reset code")
+    u.password_hash = hash_password(pw)
+    u.token_version += 1  # signs out every existing session
+    audit(db, u.id, "auth.password_reset", "user", u.id, ip=client_ip(request))
+    db.commit()
+    return {"ok": True}

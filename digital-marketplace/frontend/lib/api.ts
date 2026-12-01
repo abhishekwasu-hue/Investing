@@ -1,0 +1,35 @@
+export type Price = { currency: string; license_kind: string; amount_minor: number; compare_at_minor: number | null };
+export type Product = { id: number; slug: string; title: string; author: string; language: string; kind: string; prices: Price[]; has_cover: boolean;
+  category: { slug: string; names: Record<string, string> } | null; shop: { slug: string; name: string } | null; is_featured: boolean; version: string | null;
+  description?: string; files?: { filename: string; size_bytes: number; page_count: number | null }[]; previews?: { id: number; kind: string }[];
+  review_count?: number; avg_rating?: number | null; related?: Product[]; attributes?: Record<string, unknown>; ai_declaration?: Record<string, unknown> };
+
+const SERVER = process.env.BACKEND_URL || "http://localhost:8000";
+const base = () => (typeof window === "undefined" ? SERVER : "");
+
+function csrf(): string {
+  if (typeof document === "undefined") return "";
+  return document.cookie.split("; ").find((c) => c.startsWith("amw_csrf="))?.split("=")[1] ?? "";
+}
+
+export async function api<T = any>(path: string, opts: { method?: string; body?: unknown; form?: FormData; headers?: Record<string, string> } = {}): Promise<T> {
+  const headers: Record<string, string> = { ...(opts.headers ?? {}) };
+  if (opts.body !== undefined) headers["Content-Type"] = "application/json";
+  if ((opts.method ?? "GET") !== "GET") headers["X-CSRF-Token"] = csrf();
+  const res = await fetch(base() + path, { method: opts.method ?? "GET", headers, credentials: "include", cache: "no-store",
+    body: opts.form ?? (opts.body !== undefined ? JSON.stringify(opts.body) : undefined) });
+  const data = res.headers.get("content-type")?.includes("json") ? await res.json() : null;
+  if (!res.ok) throw new ApiError(res.status, typeof data?.detail === "string" ? data.detail : JSON.stringify(data?.detail ?? res.statusText));
+  return data as T;
+}
+export class ApiError extends Error { constructor(public status: number, message: string) { super(message); } }
+
+const SYMBOL: Record<string, string> = { INR: "₹", USD: "$", EUR: "€", GBP: "£" };
+export function money(minor: number, currency: string, locale = "en-IN"): string {
+  const exp = currency === "JPY" ? 0 : 2;
+  return (SYMBOL[currency] ?? currency + " ") + new Intl.NumberFormat(locale, { minimumFractionDigits: exp, maximumFractionDigits: exp }).format(minor / 10 ** exp);
+}
+export const priceOf = (p: Product, cur: string, lic = "personal") => p.prices.find((x) => x.currency === cur && x.license_kind === lic);
+export function discountPct(pr?: Price): number | null {
+  return pr?.compare_at_minor && pr.compare_at_minor > pr.amount_minor ? Math.round((1 - pr.amount_minor / pr.compare_at_minor) * 100) : null;
+}

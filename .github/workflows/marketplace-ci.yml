@@ -1,0 +1,37 @@
+name: marketplace-ci
+on:
+  push: { paths: ["digital-marketplace/**"] }
+  pull_request: { paths: ["digital-marketplace/**"] }
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env: { POSTGRES_USER: amw, POSTGRES_PASSWORD: amw, POSTGRES_DB: amw_test }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U amw" --health-interval 5s --health-retries 10
+    defaults: { run: { working-directory: digital-marketplace/backend } }
+    env: { AMW_DATABASE_URL: "postgresql+psycopg://amw:amw@localhost:5432/amw_test" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - name: PostgreSQL 16 client (pg_dump major version must match the server)
+        run: |
+          sudo apt-get update && sudo apt-get install -y postgresql-common
+          sudo /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y
+          sudo apt-get install -y postgresql-client-16
+          echo /usr/lib/postgresql/16/bin >> "$GITHUB_PATH"
+      - run: pip install -r requirements.txt pytest
+      - run: alembic upgrade head && alembic check
+      - run: python -m pytest -q
+  frontend:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: digital-marketplace/frontend } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npx tsc --noEmit && npm test && npm run build

@@ -1,0 +1,11 @@
+# Architecture (as implemented)
+Modular monolith. `backend/app/`: `models.py` (38 tables) · `services/` (commerce, catalog, products, downloads, factory import) · `routers/` (auth, catalog, account, seller, admin, ai, factory) · `payments/` (provider abstraction: sandbox, razorpay) · `storage.py` (private storage, upload validation, scan workflow) · `security.py` (argon2, JWT, TOTP, rate limit) · `ai.py` (deterministic helpers + provider interface).
+Frontend: Next.js 16 (App Router, TypeScript, Tailwind 4) proxies `/api/*` to FastAPI (same-origin cookies). Compose: nginx → web + api → PostgreSQL 16; Redis and MinIO profiles provisioned but NOT yet used by code (see STATUS).
+## Key flows
+- **Purchase**: cart → `POST /api/checkout` (prices re-read server-side per currency/licence, coupon allocation, commission bps snapshot on each OrderItem; seller items blocked if no *approved* commission rule) → provider order → webhook (HMAC verified, event-id unique, amount/currency matched) → `fulfil_paid` (single transaction: order paid, ledger, entitlements, invoice, notifications).
+- **Ledger**: double-entry, integer minor units, every txn nets to 0; accounts gateway_clearing / direct_revenue / platform_commission / seller_payable / settlement_cash. Refunds and settlements post reversing entries. `/api/admin/ledger/reconciliation` verifies balance and order tie-out.
+- **Download**: entitlement owner requests link → itsdangerous-signed token (default 300 s) → `GET /api/downloads/{token}` re-checks entitlement/limit/revocation/scan status, increments counter, logs. Storage keys are server-generated; files outside web root.
+- **Product states**: draft → pending_review → approved → published (explicit admin publish); edits to approved/published products return them to review.
+- **Factory import** (contract v1): manifest + files → validated → DRAFT product; idempotent by (factory_product_id, version, manifest hash); new versions of a published product are *staged* until an admin promotes them; owner price/author/title never overwritten.
+## Deviations from the master prompt (honest list)
+shadcn/ui not used (plain Tailwind components); Celery/Redis not wired (AI jobs run synchronously, deterministic); PostgreSQL FTS used via `to_tsvector`/ILIKE without a stored index/GIN yet; S3 storage class written but untested; no watermarking.

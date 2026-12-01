@@ -38,6 +38,34 @@ From the record notes below, write a handoff note with five lines: Customer want
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
+
+## Reading the pipeline: a worked example
+
+Stage counts tell you where work flows and where it stalls. The figures below are hypothetical, for one quarter.
+
+| Stage | Count | Conversion from the previous stage |
+|---|---|---|
+| Qualified (score 6 or more) | 40 | — |
+| Discovery call held | 22 | 55% |
+| Proposal sent | 15 | 68% |
+| Won | 6 | 40% |
+
+Overall, 6 of 40 qualified leads became customers, a 15% conversion. The weakest step here is from qualified lead to discovery call: almost half of the qualified leads never had a call. That points at follow-up speed or the booking process, not at the proposal. Improving that step would likely add more customers than polishing proposals.
+
+Use the same table each quarter, with the same definitions, so that changes can be compared.
+
+## The weekly pipeline review, as an agenda
+
+Keep the review to thirty minutes with a fixed agenda.
+
+1. **New since last week** (5 minutes): new qualified leads; confirm each has an owner and a next action.
+2. **Stale items** (10 minutes): every item past its next-action date; decide act, reschedule or close.
+3. **Proposals out** (5 minutes): each proposal's validity date and the follow-up planned.
+4. **Handoffs** (5 minutes): sales won since last week; confirm the handoff note is complete and received.
+5. **One improvement** (5 minutes): one change to a stage, template or rule, with an owner.
+
+Record the decisions in the shared record, not in the meeting notes alone.
+
 ## Hypothetical example
 
 *A hypothetical event-catering company ("Table Eight", a fictional name) had handoffs from sales to operations by phone. The owner introduced the five-line handoff note and a rule that operations would not contact the client until the note was accepted in the record. In the first month, the number of clients contacted twice about the same question fell in her log, and two promises that had been made by phone were found and added to the record.*

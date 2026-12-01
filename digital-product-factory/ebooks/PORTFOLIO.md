@@ -9,7 +9,7 @@ Set of 10 books (EB001–EB010): list ₹2,000; ₹499 after discount. Author: S
 | EB002 | The One-Person AI Company | Solo business operating model | V2 template build complete (104 pp; 16 chapters; 100-page gate PASS); human QA and publication approval pending |
 | EB003 | 100 Practical AI Workflows for Business | Tested workflow recipes | V2 template build complete (112 pp; 100 workflows); human QA and publication approval pending |
 | EB004 | AI Marketing Playbook | Marketing content and measurement | V2 template build complete (105 pp; 16 chapters; 100-page gate PASS); human QA and publication approval pending |
-| EB005 | AI-Powered Sales & Customer Service | Sales follow-up and service workflows | V2 template build complete (48 pp); human QA and publication approval pending |
+| EB005 | AI-Powered Sales & Customer Service | Sales follow-up and service workflows | V2 template build complete (105 pp; 17 chapters; 100-page gate PASS); human QA and publication approval pending |
 | EB006 | AI for Accounting & Business Finance | Bookkeeping assistance and human review; no tax advice | V2 template build complete (49 pp); accountant review required; publication approval pending |
 | EB007 | AI Automation for Retail Businesses | Retail stock and operations workflows | V2 template build complete (48 pp); human QA and publication approval pending |
 | EB008 | AI Productivity for Entrepreneurs | Personal productivity and task management | V2 template build complete (44 pp); human QA and publication approval pending |

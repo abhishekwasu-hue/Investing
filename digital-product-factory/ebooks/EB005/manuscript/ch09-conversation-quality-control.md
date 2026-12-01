@@ -48,6 +48,33 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Return the answer as short labelled sections, in plain text.
 ```
 
+
+## Scoring one conversation
+
+The example below applies the five-item scorecard to a hypothetical reply about a late delivery.
+
+**Customer:** "My order was meant to arrive yesterday and it hasn't. Can you tell me where it is?"
+
+**Reply sent:** "Sorry for the delay. Your parcel left our warehouse on Monday and the courier shows it at the local depot. It should arrive tomorrow. We'll refund your delivery charge."
+
+| Item | Score | Reason |
+|---|---|---|
+| Accurate | PARTLY | The depot status matches the tracking record; "should arrive tomorrow" does not appear in the record |
+| Complete | YES | The customer's question (where is it) is answered |
+| Promise-safe | NO | The delivery-charge refund is not in the approved answers and was not approved |
+| Tone | YES | Apologetic and plain, as the voice card requires |
+| Next step | PARTLY | A date is given, but not what to do if it does not arrive |
+
+*Hypothetical reply.* The action from this score is not "be more careful". It is specific: add an approved answer for late deliveries that says what the customer can expect and what happens next, and confirm who may approve a delivery-charge refund.
+
+## How large should the sample be?
+
+Use the rule in the chapter: ten conversations or five percent, whichever is larger. A team handling 160 conversations a week samples 10, because five percent would be only 8. A team handling 400 a week samples 20. A sample is meant to show patterns, not to grade individuals; if one person's replies appear often in the problems, discuss it privately as coaching, using the examples.
+
+## Turning scores into a monthly trend
+
+Each month, report the share of sampled conversations scoring YES on each item. Look for the item with the lowest share, and choose one action for it. Over several months, the trend shows whether the knowledge base, the templates and the coaching are working. Report AI-assisted and human-only replies separately, so that a problem in one is not hidden by the other.
+
 ## Hypothetical example
 
 *A hypothetical furniture retailer ("Oak & Lane", a fictional name) sampled ten conversations a week. In the first four weeks, the most common error was "Promise-safe": delivery dates given in replies that the record did not contain. The cause was an out-of-date delivery calendar. The owner updated the calendar, and the team added a rule that dates come only from the record. In the next four weeks, the number of promise errors in the sample fell.*

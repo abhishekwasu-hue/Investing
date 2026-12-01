@@ -43,6 +43,37 @@ Write the matrix as a table: trigger, destination, time limit, and what the pers
 
 Keep the matrix to one page. Test it once a quarter by sending a test case to each destination.
 
+
+## A knowledge-base article, written out
+
+Each approved answer should follow the same structure, so that people and AI tools can find and use it safely. The example below is hypothetical.
+
+**Title:** Can I change my delivery date after ordering?
+
+**Answer (customer-facing):** "Yes, you can change your delivery date up to two working days before the scheduled date at no charge. Reply to your order confirmation or call us with your order reference and the new date you would like."
+
+**Conditions:** applies to standard deliveries only; not to made-to-order items in production.
+
+**Source:** delivery policy, section 3, version dated in the policy register.
+
+**Owner:** service lead.
+
+**Last reviewed:** date. **Next review:** date, or earlier if the policy changes.
+
+**Escalate if:** the customer asks for a change inside two working days, or for a made-to-order item.
+
+An answer without a source, an owner and a review date is not approved, and should not be used by people or by an AI assistant.
+
+## Keeping the knowledge base healthy
+
+Three routines keep the knowledge base reliable.
+
+1. **Gap capture.** Every time someone answers a question that has no approved answer, they record it on a gap list. The service lead reviews the list weekly and writes or rejects an answer for each item.
+2. **Expiry review.** Each month, list answers whose review date has passed, and confirm or update them.
+3. **Policy link.** When a policy changes, search the knowledge base for every answer that cites it, and update them before the change takes effect.
+
+Measure the gap list size and the number of expired answers each month. A growing gap list means the team is answering from memory, which is when inconsistent and incorrect replies appear.
+
 ## Hypothetical example
 
 *A hypothetical pet-food subscription business ("Bowl & Basket", a fictional name) found that its assistant answered delivery-delay questions with an estimated date that was not in its approved answers. The owner removed the estimate, added an approved answer that gave only the recorded status, and added a rule that any date question escalates. The following month, date-related complaints in the record fell.*

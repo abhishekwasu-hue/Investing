@@ -2,7 +2,7 @@
 
 This book is for small teams, from two to ten people, and for owners who have one assistant. It treats sales and customer service as one operating system: how leads are routed and qualified, how the team hands over, how objections are answered, how service tiers and escalation work, and how conversations are checked for quality.
 
-EB001 introduces AI in sales and service, and EB003 gives single-task recipes. This book is about the structure around the tasks: who owns what, what the standards are, and how the team keeps them when AI drafts are part of the workflow.
+EB001 introduces AI in sales and service, and EB003 gives single-task recipes. This book is about the structure around the tasks: who owns what, what the standards are, and how the team keeps them when AI drafts are part of the workflow. Later chapters cover quotes and pricing conversations, complaints and recovery, onboarding and account care, the weekly dashboard, training the team, running phone, email and messaging to one standard, and selling more to existing customers responsibly.
 
 **How to use it.** Work through Chapters 1–3 as a team, then build the routing and standards in Chapters 4–7. Chapter 10 gives a 60-day implementation plan.
 
@@ -106,6 +106,34 @@ Use one shared record, even if it is a spreadsheet, for every lead and every cus
 ## Where AI fits in the system
 
 AI can draft, summarise, classify and suggest. It must not set prices, approve refunds, change a record's owner, or make a promise the record does not contain. Chapters 3, 5 and 8 set these boundaries in detail.
+
+
+## Who owns each layer: a filled responsibility table
+
+The five layers become real when every activity has one owner. The table below is a hypothetical example for a four-person team: an owner, a sales lead, a service lead and an assistant who handles first replies.
+
+| Activity | Owner | Sales lead | Service lead | Assistant |
+|---|---|---|---|---|
+| Routing rules (Chapter 2) | Approves | Writes sales rules | Writes service rules | Applies rules daily |
+| Qualification standard (Chapter 3) | Approves | Owns and scores | — | Records evidence |
+| Proposals (Chapter 4) | Approves prices and exceptions | Writes and sends | — | Prepares templates |
+| Handoff notes (Chapter 5) | — | Writes at sale | Receives and confirms | — |
+| Service tiers and standards (Chapter 6) | Approves | — | Owns and measures | Sends acknowledgements |
+| Knowledge base (Chapter 7) | Approves policy answers | Supplies sales answers | Owns and maintains | Flags missing answers |
+| AI assistant (Chapter 8) | Approves its job statement | — | Owns its boundaries | Reviews its hand-overs |
+| Quality control (Chapter 9) | Reviews monthly | Checks service replies | Checks sales replies | — |
+
+*Hypothetical allocation.* Notice that the sales lead checks service replies and the service lead checks sales replies. That keeps the checker separate from the writer.
+
+## Mapping the system for your business
+
+Before changing anything, draw the current path of one enquiry from first contact to resolution. Write each step on a line with who does it, where it is recorded, and how long it typically takes. Then mark three kinds of problem:
+
+- **Gaps:** a step where nobody is responsible, or where nothing is recorded.
+- **Duplicates:** two people doing the same step, or the same information typed twice.
+- **Waits:** a step where the enquiry sits for more than a day without action.
+
+The marked map is your starting point. Each of the next chapters closes a particular kind of gap: routing and triage close the first wait, qualification and proposals close the sales gaps, handoffs close the gap between sale and service, and tiers, knowledge and escalation close the service gaps.
 
 ## A hypothetical example
 
@@ -216,6 +244,32 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 ## Fair distribution
 
 When several people can take the same type of lead, use a simple rule: round-robin for equal-value leads, or a fixed owner for an account that already has a relationship. Record which rule applied. Changing the rule without writing it down causes disputes.
+
+
+## A routing table, filled in
+
+Routing rules work best as a table that anyone can apply without judgement. The example below is hypothetical, for a small installation business.
+
+| # | If the enquiry… | Route to | Time limit | Notes |
+|---|---|---|---|---|
+| 1 | Asks for a quote for a new installation | Sales lead | Within four working hours | Use the qualification questions |
+| 2 | Is from an existing customer about an order in progress | Service lead | Within the Priority tier time | Check the order record first |
+| 3 | Reports a fault with a completed installation | Service lead | Within the Priority tier time | Ask for photos if safe to do so |
+| 4 | Mentions a safety concern | Owner | Immediately | Follow the safety procedure |
+| 5 | Asks about invoices or payments | Assistant, then owner if disputed | Within one working day | No payment details in replies |
+| 6 | Is a supplier or partner message | Owner | Within two working days | Not a customer enquiry |
+| 7 | Is a job application | Owner | Within five working days | Do not store beyond need |
+| 8 | Fits none of the above | Triage queue | Within one working day | Write a new rule if it recurs |
+
+*Hypothetical rules.* Rule 8 matters: every enquiry that lands in the triage queue is a sign that a rule may be missing.
+
+## Testing the rules before relying on them
+
+Take twenty recent enquiries, remove names and contact details, and apply the routing table to each without looking at what actually happened. Then compare your routing with the real outcome. Every disagreement shows either a rule that needs rewording or a case the table does not cover. Repeat the test whenever you change a rule, and once a quarter even if you do not.
+
+## Measuring routing
+
+Record two numbers each week: the share of enquiries routed correctly the first time (judged at the weekly review), and the time from arrival to first routing decision. A rising number of reroutes usually means the rules are unclear, not that people are careless.
 
 
 ::: {.example}

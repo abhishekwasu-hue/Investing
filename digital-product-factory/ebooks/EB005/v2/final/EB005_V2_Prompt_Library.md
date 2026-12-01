@@ -110,3 +110,21 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 Status: UNTESTED in this environment.
+
+## Prompt 12 (source: ch12-complaints-and-recovery.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Draft a resolution message (under 150 words) using only the facts and decision below. Include: what happened, what we will do, by when, and who to contact. Do not admit legal liability, do not add any remedy not in the decision, and do not blame the customer. Facts: [paste] Decision: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 13 (source: ch17-selling-more-to-existing-customers.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From the account notes below, list any recorded goal, problem or change in situation that one of the listed products directly addresses. For each match, quote the note and name the product. If there is no clear match, write NO FIT. Do not draft a sales message. Account notes: [paste] Products: [paste from price list]
+```
+
+Status: UNTESTED in this environment.

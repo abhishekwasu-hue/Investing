@@ -51,6 +51,40 @@ Return the answer as short labelled sections, in plain text.
 
 Agree on a follow-up cadence in advance and record it. A common pattern is a check-in on the agreed date, then one further message at a set interval, then a close-out message. Each message refers to something the lead said.
 
+
+## A thirty-minute discovery call
+
+The discovery guide becomes easier to follow as a timed agenda. The times below are a guide for a thirty-minute call; keep the order.
+
+| Minutes | Section | Purpose |
+|---|---|---|
+| 0–3 | Opening | Confirm the time available and the purpose of the call |
+| 3–12 | Situation and problem | The customer describes their situation and the problem in their own words |
+| 12–18 | Impact and timing | What happens if nothing changes; any dates or triggers |
+| 18–23 | Decision | Who else is involved and how the decision is made |
+| 23–28 | Fit | A short description of how you would approach it, and any limits |
+| 28–30 | Next step | Agree one next step with a date, and confirm it in writing |
+
+Take notes in the customer's words during the call. Those words become the evidence for the qualification score and the opening of the proposal.
+
+## Objection answers, written once
+
+Common objections recur. Write an approved answer for each, with its source, so that every person on the team answers the same way and nobody invents a promise.
+
+| Objection | Approved answer (summary) | Source |
+|---|---|---|
+| "It's more than we expected." | Explain what is included and the cost of the problem the customer described; offer a smaller scope if one exists. Never offer an unapproved discount. | Price list; scope options |
+| "We need to think about it." | Agree a date to talk again, and ask what information would help the decision. | Follow-up rule |
+| "Another firm offered it faster." | State your actual delivery time from your records; do not comment on the other firm. | Delivery records |
+| "Can you guarantee the result?" | Describe what you will do and how progress is measured; do not guarantee outcomes you do not control. | Offer specification |
+| "We had a bad experience before." | Ask what went wrong, and explain the specific steps you take to prevent it. | Delivery procedure |
+
+*Hypothetical answers.* Keep the table in the knowledge base (Chapter 7) and review it quarterly.
+
+## A proposal outline, filled in
+
+A one-to-two page proposal for a small service sale might run: (1) the customer's situation and goal, in their words from the call; (2) the recommended scope, from your offer specification, with inclusions and exclusions; (3) how the work will run, in three to five steps with dates; (4) the price and payment terms; (5) what you need from the customer to start; (6) the validity date and the next step. Draft it from a template, check every fact against the call notes and the price list, and have the approver sign off any non-standard term before sending.
+
 ## Hypothetical example
 
 *A hypothetical accounting-software reseller ("Ledgerwise", a fictional name) noticed that proposals lost to competitors often lacked a timeline the client could keep. The team added a "what the client must provide" line to the timeline section. Over the next quarter, the proportion of proposals with a missing client input fell, and the team recorded the change in the log.*

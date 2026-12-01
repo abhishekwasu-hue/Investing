@@ -153,3 +153,7 @@ Older entries in this file are a dated history. Where they conflict with this se
 - Arithmetic 17/17 recomputed; one rounding error found and corrected before commit. EPUBCheck 0/0; ZIP clean; manifest refreshed.
 - Gate status: EB001–EB004 PASS; EB005–EB010 FAIL.
 
+## 1 Dec 2026 milestone: EB005 passes the 100-page gate
+- EB005: chapters 1–10 deepened with worked tools; seven chapters added; Appendix B rewritten. 105 rendered pages; 100 substantive (strict 99). Arithmetic 17/17. EPUBCheck 0/0; ZIP clean.
+- Gate status: EB001–EB005 PASS; EB006–EB010 FAIL.
+

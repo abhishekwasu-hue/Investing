@@ -9,7 +9,14 @@
   "7": "III",
   "8": "III",
   "9": "III",
-  "10": "IV"
+  "10": "IV",
+  "11": "IV",
+  "12": "IV",
+  "13": "IV",
+  "14": "IV",
+  "15": "IV",
+  "16": "IV",
+  "17": "IV"
  },
  "1": {
   "objectives": [
@@ -39,7 +46,7 @@
  },
  "3": {
   "objectives": [
-   "Use four criteria scored 0–2 with quoted evidence.",
+   "Use four criteria scored 0\u20132 with quoted evidence.",
    "Set pursue, nurture and decline thresholds in advance.",
    "Review the standard quarterly against outcomes."
   ],
@@ -140,5 +147,96 @@
    "Every change has one owner."
   ],
   "assignment": "Write a 60-day plan for your sales or service process with an exit check for each phase."
+ },
+ "11": {
+  "objectives": [
+   "Build every quote from one approved price list.",
+   "Set who may change a price, and record every exception.",
+   "Handle price conversations with scope options before discounts."
+  ],
+  "takeaways": [
+   "Discount requests carry the margin effect.",
+   "Quotes have a validity date.",
+   "A rising discount share signals a price or offer problem."
+  ],
+  "assignment": "Write an authority table for your team and record the margin effect of the last three discounts you gave."
+ },
+ "12": {
+  "objectives": [
+   "Define complaints broadly and log every one.",
+   "Follow five stages from acknowledgement to learning.",
+   "Categorise root causes and act on the largest."
+  ],
+  "takeaways": [
+   "Never promise an outcome in the acknowledgement.",
+   "Remedies follow an authority table consistent with consumer law.",
+   "Fix the cause, not only the case."
+  ],
+  "assignment": "Set up a complaint log with the fields in the chapter and categorise your last ten complaints by root cause."
+ },
+ "13": {
+  "objectives": [
+   "Write an onboarding checklist for each main offer.",
+   "Keep account notes that anyone on the team can use.",
+   "Watch for signals that a customer may leave."
+  ],
+  "takeaways": [
+   "The first check-in is the cheapest time to fix problems.",
+   "Care messages are not sales offers.",
+   "Two or more leaving signals call for a personal contact."
+  ],
+  "assignment": "Write the onboarding checklist for your main offer and a care calendar for your customer groups."
+ },
+ "14": {
+  "objectives": [
+   "Choose no more than eight sales and service measures.",
+   "Lay out a one-page dashboard read in ten minutes.",
+   "Read measures together and agree a response for each marked one."
+  ],
+  "takeaways": [
+   "Rolling four-week figures smooth small numbers.",
+   "Never change a definition quietly.",
+   "A moved measure is an observation until checked."
+  ],
+  "assignment": "Build your one-page dashboard with up to eight defined measures and use it at your next weekly review."
+ },
+ "15": {
+  "objectives": [
+   "Write one-page guides for the main conversation types.",
+   "Run a first-week plan and readiness check for new team members.",
+   "Use quality samples for private, specific coaching."
+  ],
+  "takeaways": [
+   "Guides work better than scripts for most conversations.",
+   "No one replies alone before passing the readiness check.",
+   "Every system change is a training event."
+  ],
+  "assignment": "Write the guide for your most common conversation type and run the readiness check with a colleague using synthetic material."
+ },
+ "16": {
+  "objectives": [
+   "Make every channel's conversations reach the shared record.",
+   "Set standards for phone, email and messaging apps.",
+   "Handle one customer consistently across channels."
+  ],
+  "takeaways": [
+   "Confirm phone commitments in writing the same day.",
+   "Use shared inboxes and business messaging accounts.",
+   "Report measures by channel to find where coaching is needed."
+  ],
+  "assignment": "For each channel you use, write how its conversations reach the shared record, and check last week's records for any commitment that was never written down."
+ },
+ "17": {
+  "objectives": [
+   "Recommend only what fits the customer's recorded goal.",
+   "Choose suitable moments and avoid pressure.",
+   "Keep AI tools to identifying and drafting, never recommending."
+  ],
+  "takeaways": [
+   "No fit reason, no recommendation.",
+   "Never sell during a complaint or a fault.",
+   "Complaints about feeling pushed are the guard measure."
+  ],
+  "assignment": "Review ten account notes, record any fit reason for an additional product, and mark NO FIT where there is none."
  }
 }

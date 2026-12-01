@@ -36,6 +36,34 @@ Use one shared record, even if it is a spreadsheet, for every lead and every cus
 
 AI can draft, summarise, classify and suggest. It must not set prices, approve refunds, change a record's owner, or make a promise the record does not contain. Chapters 3, 5 and 8 set these boundaries in detail.
 
+
+## Who owns each layer: a filled responsibility table
+
+The five layers become real when every activity has one owner. The table below is a hypothetical example for a four-person team: an owner, a sales lead, a service lead and an assistant who handles first replies.
+
+| Activity | Owner | Sales lead | Service lead | Assistant |
+|---|---|---|---|---|
+| Routing rules (Chapter 2) | Approves | Writes sales rules | Writes service rules | Applies rules daily |
+| Qualification standard (Chapter 3) | Approves | Owns and scores | — | Records evidence |
+| Proposals (Chapter 4) | Approves prices and exceptions | Writes and sends | — | Prepares templates |
+| Handoff notes (Chapter 5) | — | Writes at sale | Receives and confirms | — |
+| Service tiers and standards (Chapter 6) | Approves | — | Owns and measures | Sends acknowledgements |
+| Knowledge base (Chapter 7) | Approves policy answers | Supplies sales answers | Owns and maintains | Flags missing answers |
+| AI assistant (Chapter 8) | Approves its job statement | — | Owns its boundaries | Reviews its hand-overs |
+| Quality control (Chapter 9) | Reviews monthly | Checks service replies | Checks sales replies | — |
+
+*Hypothetical allocation.* Notice that the sales lead checks service replies and the service lead checks sales replies. That keeps the checker separate from the writer.
+
+## Mapping the system for your business
+
+Before changing anything, draw the current path of one enquiry from first contact to resolution. Write each step on a line with who does it, where it is recorded, and how long it typically takes. Then mark three kinds of problem:
+
+- **Gaps:** a step where nobody is responsible, or where nothing is recorded.
+- **Duplicates:** two people doing the same step, or the same information typed twice.
+- **Waits:** a step where the enquiry sits for more than a day without action.
+
+The marked map is your starting point. Each of the next chapters closes a particular kind of gap: routing and triage close the first wait, qualification and proposals close the sales gaps, handoffs close the gap between sale and service, and tiers, knowledge and escalation close the service gaps.
+
 ## A hypothetical example
 
 *A hypothetical two-person home-renovation firm ("Brick & Lintel", a fictional name) found that three customers had been told different completion dates. The owner and the office manager each had a separate list. They moved to one shared record with a "promises made" column. After a month, the number of conflicting dates in customer messages fell to zero in their own count. The example is hypothetical.*

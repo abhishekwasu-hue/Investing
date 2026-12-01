@@ -36,6 +36,21 @@ This chapter turns the operating system into a sequence of steps for a small tea
 
 **Exit check:** a written review with one decision for each layer and one owner for each change.
 
+
+## A filled sixty-day plan, with hours
+
+The plan below shows how the four phases might look for a hypothetical four-person team that can give the rollout about five hours a week in total, shared between people. Record actual hours at each weekly review.
+
+| Weeks | Phase | Main tasks | Team hours per week | Exit evidence |
+|---|---|---|---|---|
+| 1–2 | Map and agree | System map with gaps, duplicates and waits; roles table; routing rules tested on twenty anonymised enquiries | 5 | Routing test results; agreed roles |
+| 3 | Map and agree | Qualification standard; shared record fields | 4 | Three enquiries scored with evidence |
+| 4–5 | Standards and knowledge | Two-week response baseline; tier standards; acknowledgements; first twenty approved answers | 5 | Baseline report; published standards |
+| 6–7 | Assistant and handoffs | Assistant job statement and boundary test; handoff note template; pipeline stages | 5 | Ten boundary cases handed over correctly |
+| 8 | Review and decide | Dashboard from the measures; quality sample; keep, change or stop each part | 4 | Rollout summary with decisions |
+
+*Hypothetical plan.* About 38 team hours over eight weeks. If a phase overruns, do not start the assistant before the knowledge base has approved answers; that order protects customers.
+
 ## The rollout summary
 
 | Phase | Outputs | Exit check | Done (date) |
@@ -58,7 +73,3 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 ## Hypothetical example
 
 *A hypothetical three-person wedding-florist business ("Bloom Route", a fictional name) ran this rollout. Phase 2 found that the median time to acknowledgement was over a day for enquiries sent on Fridays, which led to the Priority tier covering weekend enquiries. At day 60, the owner's review kept the routing rules and the scorecard, changed the knowledge base for two questions, and stopped the assistant because its handoffs were not yet reliable.*
-
-## Closing note
-
-A sales and service operating system is a set of owned roles, written standards, a shared record and a regular check. Tools can speed each part, but the standards and the decisions belong to the people who run the business.

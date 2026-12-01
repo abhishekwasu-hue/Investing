@@ -1,0 +1,144 @@
+{
+ "part": {
+  "1": "I",
+  "2": "I",
+  "3": "I",
+  "4": "II",
+  "5": "II",
+  "6": "II",
+  "7": "III",
+  "8": "III",
+  "9": "III",
+  "10": "IV"
+ },
+ "1": {
+  "objectives": [
+   "Describe the five layers of the sales and service system.",
+   "Write roles for a small team.",
+   "Keep one shared record for every case."
+  ],
+  "takeaways": [
+   "Every layer needs one owner, a written standard and a record.",
+   "An unrecorded promise was not made.",
+   "AI suggests; the record is written by people."
+  ],
+  "assignment": "Write the five layers with owners and list every place where a customer case is currently recorded."
+ },
+ "2": {
+  "objectives": [
+   "Write routing rules with a condition, destination and time limit.",
+   "Run one triage queue with a named owner.",
+   "Check AI classification on the first twenty results."
+  ],
+  "takeaways": [
+   "Four to eight rules are enough for most teams.",
+   "One queue, one triage owner.",
+   "Escalate when the time limit passes."
+  ],
+  "assignment": "Write six routing rules for your enquiry channels and test them on twenty synthetic enquiries."
+ },
+ "3": {
+  "objectives": [
+   "Use four criteria scored 0–2 with quoted evidence.",
+   "Set pursue, nurture and decline thresholds in advance.",
+   "Review the standard quarterly against outcomes."
+  ],
+  "takeaways": [
+   "No evidence means a score of zero.",
+   "Change one criterion at a time and record it.",
+   "Thresholds are not changed to hit a target."
+  ],
+  "assignment": "Score ten synthetic leads on the four criteria, with a quote for every score, and compare the scores with the outcomes you have."
+ },
+ "4": {
+  "objectives": [
+   "Run the five-part discovery guide.",
+   "Write sourced responses to objections.",
+   "Use the six-part proposal structure."
+  ],
+  "takeaways": [
+   "Objection responses need a source; otherwise mark them to be sourced.",
+   "Proposals say what the client must provide to keep the timeline.",
+   "The approver signs price and terms."
+  ],
+  "assignment": "Draft a six-part proposal from synthetic discovery notes. Mark every missing input TO CONFIRM."
+ },
+ "5": {
+  "objectives": [
+   "Define stages with exit criteria.",
+   "Write a five-line handoff note.",
+   "Run the weekly pipeline review."
+  ],
+  "takeaways": [
+   "An item cannot move to the next stage without its exit criterion.",
+   "Close lost items with a reason.",
+   "Handoffs go through a note, not memory."
+  ],
+  "assignment": "Write exit criteria for your pipeline stages and a handoff note for one synthetic case."
+ },
+ "6": {
+  "objectives": [
+   "Define three service tiers by rule.",
+   "Measure median response times from a baseline.",
+   "Write an acknowledgement that names the tier."
+  ],
+  "takeaways": [
+   "Use the median, not the average, for response times.",
+   "Publish standards only after a baseline and team agreement.",
+   "Fix the cause of each out-of-standard case."
+  ],
+  "assignment": "Measure two weeks of response times, set a standard you achieved 80% of the time, and write an acknowledgement template."
+ },
+ "7": {
+  "objectives": [
+   "Build a knowledge base with sources, owners and dates.",
+   "Write an escalation matrix that has been tested.",
+   "Limit AI use to approved answers."
+  ],
+  "takeaways": [
+   "No approved answer means escalation with a reason.",
+   "Test each escalation destination once a quarter.",
+   "Date every answer and review it after each policy change."
+  ],
+  "assignment": "Write five approved answers with sources and dates, and a one-page escalation matrix. Test each destination with a synthetic case."
+ },
+ "8": {
+  "objectives": [
+   "Write the assistant's job in one sentence.",
+   "Set boundaries on promises, data and disclosure.",
+   "Apply data minimisation."
+  ],
+  "takeaways": [
+   "A narrow job is safer and easier to check.",
+   "Check automated-contact disclosure rules for your market.",
+   "Ask only for data the question needs."
+  ],
+  "assignment": "Write the job statement and the boundaries for an assistant, and test it with ten synthetic questions, recording each escalation."
+ },
+ "9": {
+  "objectives": [
+   "Score conversations on five items.",
+   "Sample weekly from AI-assisted and human replies.",
+   "Test any AI checker against human scores first."
+  ],
+  "takeaways": [
+   "A checker score is a first pass; a person decides.",
+   "Name the cause of every error pattern.",
+   "Sampling must include unassisted replies for comparison."
+  ],
+  "assignment": "Score twenty synthetic conversations on the five items, then test an AI checker against your scores and report the agreement."
+ },
+ "10": {
+  "objectives": [
+   "Run four phases with exit checks.",
+   "Measure against the baseline at day 60.",
+   "Decide keep, change or stop for each layer."
+  ],
+  "takeaways": [
+   "Do not skip an exit check to move faster.",
+   "Review measures against the baseline, not against feelings.",
+   "Every change has one owner."
+  ],
+  "assignment": "Write a 60-day plan for your sales or service process with an exit check for each phase."
+ }
+}

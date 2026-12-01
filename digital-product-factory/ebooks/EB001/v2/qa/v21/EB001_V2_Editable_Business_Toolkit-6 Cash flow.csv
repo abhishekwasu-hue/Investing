@@ -1,0 +1,9 @@
+Cash Flow Worksheet (3 months),,,,
+"Cash received and paid, from the bank statement. Synthetic example figures, no currency.",,,,
+,,,,
+Month,Opening cash,Cash in,Cash out,Closing cash
+Month 1,6000,4200,3100,7100
+Month 2,7100,2800,3300,6600
+Month 3,6600,3500,2900,7200
+,,,,
+Check: closing cash equals opening + in − out for every row,YES,,,

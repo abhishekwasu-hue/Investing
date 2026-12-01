@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AI Business Automation Without Coding — Sample</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{
+--navy:#1B2A4A; --royal:#2F5DBA; --emerald:#1E8E5A; --purple:#6B3FA0;
+--orange:#E8772E; --gold:#D9A400; --red:#B3261E; --grey:#F2F4F7; --grey-ink:#4A5366; --ink:#1E2433;
+}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+html,body{background:#fff}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.2pt;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:21pt;margin:18pt 0 10pt;padding:10pt 0 8pt;border-bottom:4px solid var(--royal);page-break-before:auto;break-before:auto}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:12.5pt;margin:16pt 0 5pt;padding-left:7pt;border-left:4px solid var(--royal);page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--royal);font-size:10.8pt;margin:11pt 0 3pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--purple);font-size:9.4pt;margin:9pt 0 3pt;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 6pt}
+a{color:var(--royal);text-decoration:none}
+strong{color:var(--navy)}
+pre{background:#F6F2FB;border:1px solid #D8C9EC;border-left:4px solid var(--purple);padding:7pt 9pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.2pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:4px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;background:var(--grey);padding:0 2px;border-radius:2px;white-space:normal;overflow-wrap:anywhere}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:6pt 0 9pt;font-size:8.6pt}
+th{background:var(--navy);color:#fff;text-align:left;padding:4pt 5pt;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600}
+td{border-bottom:1px solid #D9DEE7;padding:3.5pt 5pt;vertical-align:top}
+tr:nth-child(even) td{background:#FAFBFD}
+tr{page-break-inside:avoid}
+ul,ol{margin:0 0 7pt 16pt;padding:0}li{margin-bottom:2.5pt}
+figure{margin:8pt 0 10pt;page-break-inside:avoid;text-align:center}
+img{max-width:100%;height:auto}
+figcaption{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;color:var(--grey-ink);margin-top:3pt}
+.objectives{border-left:5px solid var(--gold);background:#FFF9E6;padding:7pt 10pt;margin:6pt 0 10pt;page-break-inside:avoid}
+.takeaway{border-left:5px solid var(--emerald);background:#EAF7F0;padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.example{border-left:5px solid var(--emerald);background:#F3FBF7;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.prompt{border-left:5px solid var(--purple);background:#F7F3FC;padding:6pt 10pt 4pt;margin:8pt 0;page-break-inside:avoid}
+.tip{border-left:5px solid var(--orange);background:#FFF4EC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.warning{border-left:5px solid var(--red);background:#FDEEEC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.checklist{border:1px solid #C9D2E0;background:var(--grey);padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.assignment{border:2px dashed var(--royal);padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.box-title{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:8.3pt;letter-spacing:.4px;text-transform:uppercase;margin:0 0 3pt}
+.objectives .box-title{color:#8A6500}.takeaway .box-title{color:var(--emerald)}.example .box-title{color:var(--emerald)}
+.prompt .box-title{color:var(--purple)}.tip .box-title{color:#B85214}.warning .box-title{color:var(--red)}
+.checklist .box-title{color:var(--navy)}.assignment .box-title{color:var(--royal)}
+.chapter-tag{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;font-weight:700;letter-spacing:.6px;color:#fff;padding:2pt 7pt;border-radius:3px;display:inline-block;margin-bottom:6pt}
+.part-royal .chapter-tag{background:var(--royal)} .part-emerald .chapter-tag{background:var(--emerald)}
+.part-orange .chapter-tag{background:#C8561A} .part-navy .chapter-tag{background:var(--navy)}
+nav#TOC ul{list-style:none;margin:0;padding:0}
+nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.4pt;border-bottom:1px dotted #D0D6E2;padding-bottom:2pt}
+nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
+
+p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">AI Business Automation Without Coding — Sample</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#about-this-edition" id="toc-about-this-edition">About this
+edition</a></li>
+<li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
+<li><a href="#chapter-1-what-no-code-automation-is" id="toc-chapter-1-what-no-code-automation-is">Chapter 1: What No-Code
+Automation Is</a></li>
+<li><a href="#chapter-2-the-data-map" id="toc-chapter-2-the-data-map">Chapter 2: The Data Map</a></li>
+</ul>
+</nav>
+<h1 id="about-this-edition">About this edition</h1>
+<p>This guide shows a non-programmer how to design, build, test and
+maintain business automations that use no-code workflow tools and AI
+steps. It is platform-neutral: the method stays the same when any
+particular product changes its screens, plans or prices.</p>
+<p>It assumes you can use a spreadsheet and a few business apps. It does
+not teach programming. It covers the data map, the trigger and action
+design, the AI step with its validation, the error and log design, the
+test matrix, the credentials rule, the running cost, and change
+control.</p>
+<p><strong>How to use it.</strong> Read Chapters 1–3 before building
+anything. Build your first automation using Chapter 4, test it with the
+matrix in Chapter 6, and then use Chapter 10 for the rollout.</p>
+<h2 id="how-to-read-the-colour-system">How to read the colour
+system</h2>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<p>Gold: what you will be able to do by the end of the chapter.</p>
+</div>
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<p>Green: the points to keep, and practical examples.</p>
+</div>
+<div class="prompt">
+<div class="box-title">
+<p>Prompt</p>
+</div>
+<p>Purple: copy-ready AI prompts. Each is marked untested unless a test
+record is given.</p>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning</p>
+</div>
+<p>Red: risks, warnings and common mistakes.</p>
+</div>
+<h2 id="testing-status-of-this-edition">Testing status of this
+edition</h2>
+<p>Prompts in this edition have <strong>not</strong> been run against
+live AI services. Each is marked untested. Record your own results on
+the test-tracking sheet supplied with the book.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>General educational guidance. Platform features, plans and prices
+change; check each vendor’s current documentation and price page on the
+day you decide. Data-protection, security and sector rules apply to any
+automation that handles personal or financial data; take professional
+advice where needed.</p>
+<p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
+decision.</em></p>
+<section id="chapter-1-what-no-code-automation-is" class="part-royal">
+<h1>Chapter 1: What No-Code Automation Is</h1>
+<div class="chapter-tag">
+<p>PART I · CHAPTER 1</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Describe an automation as trigger, steps and output.</li>
+<li>Name what the owner must still do.</li>
+<li>Decide which steps need a person.</li>
+</ul>
+</div>
+<p>No-code automation lets you connect business apps so that something
+happens automatically: a form submission creates a row in a spreadsheet,
+an invoice reminder is drafted when a payment is late, a new customer
+enquiry is routed to the right person. You design these connections in a
+visual builder instead of writing programming code. AI steps, such as
+classifying a message or drafting a reply, can sit inside the same
+flow.</p>
+<p>No-code does not mean no design. Every automation still needs a clear
+purpose, reliable data, tests, error handling and an owner. Most failed
+no-code projects fail on these things, not on the visual builder.</p>
+<h2 id="the-three-parts-of-every-automation">The three parts of every
+automation</h2>
+<ol type="1">
+<li><strong>Trigger:</strong> the event that starts the automation (a
+new row, an incoming email, a scheduled time, a form submission).</li>
+<li><strong>Steps:</strong> the actions in order, which may include
+lookups, conditions, AI steps and messages.</li>
+<li><strong>Output:</strong> the record created, the message sent or the
+file produced, and where it is logged.</li>
+</ol>
+<p>Describe every automation in these three parts before you open any
+tool. If you cannot write the three parts in plain words, the design is
+not ready.</p>
+<h2 id="what-the-owner-must-still-do">What the owner must still do</h2>
+<ul>
+<li>Decide the rule the automation applies (for example, “send reminders
+only to customers with an unpaid invoice older than seven days”).</li>
+<li>Provide the data in a reliable form, or fix it first.</li>
+<li>Test the automation on realistic cases before switching it on.</li>
+<li>Watch the log, at least weekly, for failures.</li>
+<li>Switch off or change the automation when the process changes.</li>
+</ul>
+<h2 id="the-main-kinds-of-task-suited-to-no-code">The main kinds of task
+suited to no-code</h2>
+<ul>
+<li>Moving information between two apps (form to sheet, sheet to
+document).</li>
+<li>Sending a standard message when a stated condition is met.</li>
+<li>Collecting and organising information for a person to review.</li>
+<li>Calling an AI step for a bounded task, such as labelling an enquiry
+from a fixed list.</li>
+</ul>
+<p>Tasks that involve money movement, legal decisions or personal
+judgement need a human step, whether or not they are automated.</p>
+<h2 id="a-hypothetical-example">A hypothetical example</h2>
+<p><em>A hypothetical tutoring agency (“Study Route”, a fictional name)
+wanted to stop copying enquiries from its website form into a
+spreadsheet by hand. The owner wrote the three parts: trigger (new form
+submission), steps (check required fields, add a row, send the owner a
+notification), output (row in the enquiry sheet, log entry). The design
+took an hour, and the first test found that the form allowed an empty
+phone field, which the owner then made required.</em></p>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every automation is described as
+trigger, steps and output.</label></li>
+<li><label><input type="checkbox"></input>I know which decisions stay with a
+person.</label></li>
+<li><label><input type="checkbox"></input>The data source is reliable, or I
+know how it will be cleaned.</label></li>
+<li><label><input type="checkbox"></input>I have time in my week to watch the
+log.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Starting with the tool rather than the
+process.</strong></li>
+<li><strong>Automating a process nobody understands.</strong></li>
+<li><strong>No owner for the log.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>No-code still needs design, data and tests.</li>
+<li>Describe every automation before opening a tool.</li>
+<li>Money and legal decisions keep a human step.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Describe one process as trigger, steps and output, and mark every
+point where a person decides.</p>
+</div>
+</div>
+</section>
+<section id="chapter-2-the-data-map" class="part-royal">
+<h1>Chapter 2: The Data Map</h1>
+<div class="chapter-tag">
+<p>PART I · CHAPTER 2</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Build a data map with formats and conversion rules.</li>
+<li>Check the map by hand on ten records.</li>
+<li>Record unmapped values, do not guess.</li>
+</ul>
+</div>
+<p>Every automation moves data from one place to another, and the most
+common cause of failure is data that does not match: a field called
+“phone” in one app and “mobile” in another, a date stored as text, an
+amount with a currency symbol that a calculation cannot read. A data map
+records each field, its source, its destination, and the rule that
+converts it. Building the map before the automation saves most of the
+debugging later.</p>
+<h2 id="build-the-map">Build the map</h2>
+<p>For each automation, make a table:</p>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+<col style="width: 12%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Source app</th>
+<th>Source field</th>
+<th>Format in source</th>
+<th>Destination app</th>
+<th>Destination field</th>
+<th>Format required</th>
+<th>Conversion rule</th>
+<th>Required?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Form</td>
+<td>Full name</td>
+<td>Text</td>
+<td>Sheet</td>
+<td>Customer name</td>
+<td>Text, trimmed</td>
+<td>Trim spaces</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Form</td>
+<td>Enquiry date</td>
+<td>Date and time</td>
+<td>Sheet</td>
+<td>Date received</td>
+<td>YYYY-MM-DD</td>
+<td>Convert to date only</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Form</td>
+<td>Budget</td>
+<td>Dropdown text</td>
+<td>Sheet</td>
+<td>Budget band</td>
+<td>One of four bands</td>
+<td>Map to band code</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p>Fill every row before building. A field with no conversion rule is a
+field that will fail.</p>
+<h2 id="common-conversion-rules">Common conversion rules</h2>
+<ul>
+<li><strong>Trim spaces</strong> from text fields.</li>
+<li><strong>Standardise dates</strong> to one format, with the time zone
+decided in advance.</li>
+<li><strong>Strip currency symbols</strong> from amounts and store them
+as numbers, with the currency in its own field.</li>
+<li><strong>Map free text to a fixed list</strong> using the list, not
+the tool’s guess; record anything that does not fit as “unmapped”.</li>
+<li><strong>Set a default</strong> only where the owner has decided it
+is correct, and record the default in the map.</li>
+</ul>
+<h2 id="check-the-map-with-a-sample">Check the map with a sample</h2>
+<p>Take ten real records from the source and apply the map by hand.
+Write the destination values. Compare with what the automation produces
+in a test (Chapter 6). A mismatch means the map or the conversion rule
+is wrong.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Here is a data map (table below) and ten sample source records. For each record, apply the conversion rule for every field and write the destination value. Mark any field that cannot be converted under the rules as &quot;UNMAPPED&quot; with the field name. Do not guess. Map: [paste] Records: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.</code></pre>
+</div>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical property-cleaning business (“Fresh Keys”, a
+fictional name) built its map for a quote-request form. Applying the map
+by hand to ten records showed that the “postcode” field sometimes
+contained a city name. The map was updated so that the form asked for
+postcode in its own field, and the automation was not switched on until
+the sample passed.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every field in the automation is in
+the data map.</label></li>
+<li><label><input type="checkbox"></input>Every field has a format and a
+conversion rule.</label></li>
+<li><label><input type="checkbox"></input>The map has been checked by hand on
+ten real records.</label></li>
+<li><label><input type="checkbox"></input>Unmapped values are recorded, not
+guessed.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Assuming two fields with similar names hold the same
+data.</strong></li>
+<li><strong>Dates without a time zone decision.</strong></li>
+<li><strong>Free text sent directly to fields that need a fixed
+list.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Fields that look similar may not hold the same data.</li>
+<li>Decide time zones and formats before building.</li>
+<li>Test the map on real records before the build.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Build a data map for one form and apply it by hand to ten synthetic
+records.</p>
+</div>
+</div>
+</section>
+<p><em>This is a sample. The full edition contains all chapters,
+references and the glossary.</em></p>
+</body>
+</html>

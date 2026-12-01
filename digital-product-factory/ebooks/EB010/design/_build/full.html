@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AI Implementation Guide for Indian MSMEs</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{--ink:#1d2433;--muted:#5b6475;--accent:#c2571a;--soft:#f3f6fa}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.5pt;background:#fff;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:22pt;margin:0 0 14pt;border-bottom:3px solid var(--accent);padding-bottom:8pt;page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 7pt}
+a{color:var(--accent);text-decoration:none}
+pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:9pt;background:var(--soft);padding:0 2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:8pt 0 10pt;font-size:9pt}
+th{background:var(--accent);color:#fff;text-align:left;padding:4pt 6pt;font-family:"Helvetica Neue",Arial,sans-serif}
+td{border-bottom:1px solid #d8dee8;padding:4pt 6pt;vertical-align:top}
+tr{page-break-inside:avoid}
+blockquote{border-left:3px solid #1b7f4b;margin:8pt 0;padding:4pt 10pt;background:#eef7f1}
+ul,ol{margin:0 0 8pt 18pt;padding:0}li{margin-bottom:3pt}
+nav#TOC ul{list-style:none;margin-left:0;padding-left:0}
+nav#TOC>ul>li{margin:4pt 0;font-family:"Helvetica Neue",Arial,sans-serif}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">AI Implementation Guide for Indian MSMEs</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#about-this-book" id="toc-about-this-book">About this
+book</a></li>
+<li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
+<li><a href="#chapter-1-readiness-in-an-indian-msme" id="toc-chapter-1-readiness-in-an-indian-msme">Chapter 1: Readiness in
+an Indian MSME</a></li>
+<li><a href="#chapter-2-language-and-channels" id="toc-chapter-2-language-and-channels">Chapter 2: Language and
+Channels</a></li>
+<li><a href="#chapter-3-gst-ready-document-routines" id="toc-chapter-3-gst-ready-document-routines">Chapter 3: GST-Ready
+Document Routines</a></li>
+<li><a href="#chapter-4-upi-and-bank-reconciliation" id="toc-chapter-4-upi-and-bank-reconciliation">Chapter 4: UPI and Bank
+Reconciliation</a></li>
+<li><a href="#chapter-5-sales-by-phone-and-whatsapp" id="toc-chapter-5-sales-by-phone-and-whatsapp">Chapter 5: Sales by Phone
+and WhatsApp</a></li>
+<li><a href="#chapter-6-choosing-tools-in-rupees" id="toc-chapter-6-choosing-tools-in-rupees">Chapter 6: Choosing Tools in
+Rupees</a></li>
+<li><a href="#chapter-7-data-protection-under-the-dpdp-act" id="toc-chapter-7-data-protection-under-the-dpdp-act">Chapter 7: Data
+Protection under the DPDP Act</a></li>
+<li><a href="#chapter-8-people-and-shift-teams" id="toc-chapter-8-people-and-shift-teams">Chapter 8: People and Shift
+Teams</a></li>
+<li><a href="#chapter-9-schemes-finance-and-advice" id="toc-chapter-9-schemes-finance-and-advice">Chapter 9: Schemes,
+Finance and Advice</a></li>
+<li><a href="#chapter-10-the-90-day-rollout" id="toc-chapter-10-the-90-day-rollout">Chapter 10: The 90-Day
+Rollout</a></li>
+<li><a href="#references" id="toc-references">References</a></li>
+<li><a href="#glossary" id="toc-glossary">Glossary</a></li>
+</ul>
+</nav>
+<h1 id="about-this-book">About this book</h1>
+<p>This guide is for owners and managers of micro, small and medium
+enterprises in India. It shows how to introduce AI tools in a way that
+fits Indian business practice: multilingual customers, WhatsApp and
+phone-led sales, UPI and bank payments, GST-compliant documents prepared
+with your professional, shift-based teams, and the data-protection
+duties the Digital Personal Data Protection Act, 2023 places on
+businesses.</p>
+<p>It is not a general AI guide (see EB001) and does not repeat the
+functional tasks in EB003 or EB005. It is about implementation in an
+Indian setting, and it treats every legal, tax and scheme question as
+one for a qualified professional.</p>
+<p><strong>Important.</strong> Statements about rule dates, thresholds
+and scheme eligibility are deliberately absent where they could not be
+verified from a primary source. Check the official Gazette, the GST
+portal and the relevant ministry pages on the day you act.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>Hypothetical examples are labelled as such. Named companies in
+examples are not real businesses. Figures are quoted from cited sources
+with their stated limitations (see References).</p>
+<p>Prompts in this book were drafted for this edition. Prompts are
+marked <strong>untested</strong> unless a test record is given in the QA
+report. Test each prompt on your own examples before relying on it.</p>
+<p>General educational guidance. This book is not legal, tax,
+accounting, insurance, financial or investment advice. Statutory dates,
+GST invoicing requirements, e-invoicing applicability, data-protection
+obligations and government scheme terms change; verify them on official
+sources and with a qualified professional before acting.</p>
+<p>Trademarks belong to their owners. Mention of a tool does not imply
+endorsement.</p>
+<h1 id="chapter-1-readiness-in-an-indian-msme">Chapter 1: Readiness in
+an Indian MSME</h1>
+<p>An Indian micro, small or medium business is often run by an owner
+who also handles customers, suppliers, money and staff. Teams may be
+small, shifts may vary, and much of the work happens by phone, WhatsApp
+and in person. AI can help with that work, but only if the
+implementation fits how the business actually runs. This chapter sets
+out a readiness check suited to that context, before any tool is
+bought.</p>
+<h2 id="what-readiness-means-here">What readiness means here</h2>
+<p>Readiness is not a survey of how many businesses use AI. It is your
+own answer to five questions:</p>
+<ol type="1">
+<li><strong>Work:</strong> which processes take the most time each week,
+and which of them repeat?</li>
+<li><strong>Language:</strong> in which languages do customers and staff
+communicate, and what is written down in English?</li>
+<li><strong>Channels:</strong> which channels bring customers and orders
+(shop visits, phone, WhatsApp, marketplaces, your own website)?</li>
+<li><strong>Records:</strong> which documents are kept, where, and who
+checks them before filing or payment?</li>
+<li><strong>People:</strong> who will own each process, and who can
+learn to check its output?</li>
+</ol>
+<p>Write the answers on one page. Any question you cannot answer is the
+first task.</p>
+<h2 id="the-readiness-score">The readiness score</h2>
+<p>Score each of the five questions from 1 (not in place) to 3 (in place
+and written down). A total of 12 or more suggests you can start with one
+process. A total below 8 suggests starting with records and written
+procedures first, which AI can help you draft, but which must be settled
+by you and your accountant.</p>
+<h2 id="start-with-one-process">Start with one process</h2>
+<p>Choose one process that is weekly or more often, has one owner, uses
+information you already hold, and where a mistake can be corrected
+without major loss. Common first choices are replies to routine
+enquiries in the customer’s language, the monthly reconciliation of
+payments, or a standard quote format. Chapter 10 sets out the 90-day
+rollout.</p>
+<h2 id="a-hypothetical-example">A hypothetical example</h2>
+<p><em>A hypothetical garment-finishing unit (“Thread &amp; Press”, a
+fictional name) in a mid-sized town scored 7 out of 15 at first: orders
+came by phone and WhatsApp, the owner wrote rates in a notebook, and no
+one held the rate list in one place. The first project was not
+AI-generated replies. It was a single written rate card and an order
+sheet, which the owner checked each evening for a month. After that, AI
+was used only to draft replies from the rate card, with the owner
+approving each reply.</em></p>
+<p>The score and the sequence are illustrative.</p>
+<h2 id="checklist">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The five readiness questions are
+answered on one page.</label></li>
+<li><label><input type="checkbox"></input>I have scored each
+question.</label></li>
+<li><label><input type="checkbox"></input>I have chosen one process and its
+owner.</label></li>
+<li><label><input type="checkbox"></input>I know which records must be settled
+with my accountant first.</label></li>
+</ul>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Choosing a tool before a process.</strong></li>
+<li><strong>Assuming a national trend applies to my business.</strong>
+Measure your own work.</li>
+<li><strong>Skipping the written rate card or price list.</strong></li>
+</ul>
+<h1 id="chapter-2-language-and-channels">Chapter 2: Language and
+Channels</h1>
+<p>Indian customers and staff move between languages: a customer may ask
+in Hindi and type in English, a supplier may send a quote in a regional
+language, and a staff member may read best in a language other than the
+one on the price list. AI tools can translate and draft in many
+languages, but translation accuracy varies, and a mistranslated price or
+delivery term causes disputes. This chapter sets a language plan and a
+channel plan that keep the owner in control.</p>
+<h2 id="a-language-plan">A language plan</h2>
+<p>For each customer-facing text (price list, delivery terms, returns,
+standard replies), decide:</p>
+<ul>
+<li>the <strong>source language</strong>, in which the approved text is
+written;</li>
+<li>the <strong>customer languages</strong>, the ones in which you will
+send the text;</li>
+<li>the <strong>reviewer</strong>, a person who reads each translated
+version and confirms that prices, dates and terms match the source;</li>
+<li>the <strong>review record</strong>, the date and the reviewer’s
+name.</li>
+</ul>
+<p>Translation without a reviewer is not a finished text. Where a
+regional language is needed and no reviewer is available in your team,
+use a qualified translator for the approved text, and let the AI tool
+draft only the routine replies in that language, with checks.</p>
+<h4 id="prompt-untested-in-this-environment">Prompt (untested in this
+environment)</h4>
+<pre><code>Translate the approved text below into [target language] for a customer. Keep every number, date, price, unit and name exactly as written. Do not add or remove any term. Mark any term you are unsure how to translate as UNSURE with the English word. Approved text: [paste]</code></pre>
+<h2 id="a-channel-plan">A channel plan</h2>
+<p>List every channel through which customers reach you, and for each
+write its purpose, its owner, its response standard and its record:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Channel</th>
+<th>Purpose</th>
+<th>Owner</th>
+<th>Response standard</th>
+<th>Where it is recorded</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Phone</td>
+<td>Enquiries, orders</td>
+<td>Named person</td>
+<td>Same working day</td>
+<td>Order sheet</td>
+</tr>
+<tr class="even">
+<td>WhatsApp Business</td>
+<td>Enquiries, order updates, catalogue</td>
+<td>Named person</td>
+<td>Same working day</td>
+<td>Order sheet with message reference</td>
+</tr>
+<tr class="odd">
+<td>Shop visit</td>
+<td>Walk-in sales</td>
+<td>Shop staff</td>
+<td>At the counter</td>
+<td>Till and order sheet</td>
+</tr>
+<tr class="even">
+<td>Marketplace or website</td>
+<td>Orders</td>
+<td>Named person</td>
+<td>Per platform rule</td>
+<td>Order sheet</td>
+</tr>
+</tbody>
+</table>
+<p>Use the channel’s own business features only after reading the
+platform’s current documentation, and check any message template with
+the platform’s rules before sending.</p>
+<h2 id="whatsapp-and-records">WhatsApp and records</h2>
+<p>WhatsApp is a working channel for many businesses, but conversations
+are not a record. Any order, price or promise made in a chat must be
+copied to the order sheet, with the date, the message reference and the
+name of the person who agreed. Do not use a personal phone as the only
+record of a business commitment.</p>
+<h2 id="data-in-chats">Data in chats</h2>
+<p>Customers share personal information in chats: addresses, phone
+numbers and sometimes identity details. Do not paste whole chat
+histories into a general AI tool. Remove personal details first, as in
+Chapter 7.</p>
+<h2 id="a-hypothetical-example-1">A hypothetical example</h2>
+<p><em>A hypothetical handloom seller (“Loom Lane”, a fictional name)
+sold to customers in three languages. The owner wrote the delivery and
+returns terms in English, then had a qualified translator produce
+approved versions in the two regional languages. The AI tool drafted
+routine replies in each language, and a staff member who reads the
+language checked every reply for prices and dates before sending. The
+first month’s replies were logged with the reviewer’s initials.</em></p>
+<h2 id="checklist-1">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The source language and customer
+languages are decided.</label></li>
+<li><label><input type="checkbox"></input>Each translated text has a named
+reviewer and a record.</label></li>
+<li><label><input type="checkbox"></input>Each channel has an owner, a
+response standard and a record.</label></li>
+<li><label><input type="checkbox"></input>Commitments made in chats are copied
+to the order record.</label></li>
+</ul>
+<h2 id="common-mistakes-1">Common mistakes</h2>
+<ul>
+<li><strong>Sending machine translations of prices and terms
+unchecked.</strong></li>
+<li><strong>Keeping orders only in a personal chat.</strong></li>
+<li><strong>Pasting full customer chats into an AI tool.</strong></li>
+</ul>
+<h1 id="chapter-3-gst-ready-document-routines">Chapter 3: GST-Ready
+Document Routines</h1>
+<p>GST, the goods and services tax in India, requires specific
+information on invoices, returns and records. The exact requirements
+depend on your business, your turnover, your registration and your
+supply, and they change. This chapter does not explain GST rates,
+thresholds, return filing or e-invoicing applicability, because those
+must come from your accountant or tax adviser and from the official GST
+portal on the day you act. It shows how to build a document routine that
+makes your professional’s work easier and reduces errors, with AI used
+for drafting and checking, never for tax decisions.</p>
+<h2 id="the-routine">The routine</h2>
+<ol type="1">
+<li><strong>Capture:</strong> every sales invoice, purchase bill and
+expense receipt is captured within a set time (for example, weekly) with
+a file name and a status (Captured, Drafted, Checked, Filed).</li>
+<li><strong>Draft:</strong> an AI tool may extract fields from a bill or
+draft an invoice from the order record. The fields are: supplier or
+customer name and identifiers as they appear on the document, invoice
+number and date, description, quantities, values, and any tax amounts
+shown.</li>
+<li><strong>Check:</strong> a person compares each drafted field to the
+original document. Where net, tax and total do not add up, the document
+is queried.</li>
+<li><strong>Hand over:</strong> the checked documents go to your
+accountant in the monthly pack (EB006, Chapter 9), with the query
+list.</li>
+</ol>
+<h2 id="fields-to-check-by-hand">Fields to check by hand</h2>
+<ul>
+<li>Your business name, address and identifiers exactly as
+registered.</li>
+<li>The customer’s identifiers, where the invoice type requires
+them.</li>
+<li>The invoice number sequence, with no gaps or duplicates.</li>
+<li>Place of supply and any state details as your accountant
+advises.</li>
+<li>Tax lines: rate, amount and total, checked by recalculation.</li>
+</ul>
+<p>The arithmetic check is simple: net amount plus tax amount must equal
+the total. The tax rate must be confirmed by your accountant for each
+product or service, not taken from a tool.</p>
+<h4 id="prompt-untested-in-this-environment-1">Prompt (untested in this
+environment)</h4>
+<pre><code>From the document text below, extract these fields exactly as printed: seller name, seller identifier, buyer name, buyer identifier, invoice number, invoice date, description lines, quantity, unit price, taxable value, tax lines (name, rate, amount), total. If a field is not printed, write &quot;NOT PRINTED&quot;. Check that taxable value plus tax equals total and write YES or NO. Do not decide any tax rate or treatment. Document: [paste]</code></pre>
+<h2 id="invoice-sequence">Invoice sequence</h2>
+<p>Keep one invoice sequence per registration, with no reuse of numbers.
+A cancelled invoice is recorded as cancelled, not deleted. Changes to an
+issued invoice follow the procedure your accountant gives you, such as a
+credit note.</p>
+<h2 id="hypothetical-example">Hypothetical example</h2>
+<p><em>A hypothetical packaging supplier (“Carton Works”, a fictional
+name) found two invoices in one month with the same number, issued from
+two different billing tools. The owner moved all invoicing to one tool
+with a locked sequence, and recorded the duplicate with the accountant’s
+instructions. The checked document pack went to the accountant on time
+for the first time that quarter, in the owner’s own record.</em></p>
+<h2 id="checklist-2">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Documents are captured on a fixed
+schedule with a status.</label></li>
+<li><label><input type="checkbox"></input>Every drafted field is checked
+against the original.</label></li>
+<li><label><input type="checkbox"></input>Net plus tax equals total for every
+document, checked by a person.</label></li>
+<li><label><input type="checkbox"></input>Tax rates and invoice requirements
+are confirmed by my accountant.</label></li>
+</ul>
+<h2 id="common-mistakes-2">Common mistakes</h2>
+<ul>
+<li><strong>Taking tax rates from an AI tool or a blog.</strong></li>
+<li><strong>Two invoice sequences from two tools.</strong></li>
+<li><strong>Deleting cancelled invoices.</strong></li>
+</ul>
+<h1 id="chapter-4-upi-and-bank-reconciliation">Chapter 4: UPI and Bank
+Reconciliation</h1>
+<p>Many Indian small businesses receive payments through UPI, bank
+transfers, cards and cash, often into more than one account. Each
+payment must match an invoice or sale, or be explained. Without that
+matching, cash appears to be missing, and disputes with customers take
+longer to resolve. This chapter applies the reconciliation method from
+EB006 to the payment mix common in Indian businesses, with checks that
+keep a person in control.</p>
+<h2 id="the-payment-record">The payment record</h2>
+<p>For every payment received, record: date, amount, payer name as
+shown, payment method (UPI, bank transfer, card, cash, cheque), the
+reference or transaction identifier, the invoice or order it settles,
+and the account it reached. Payment screens and transfer confirmations
+are the evidence; keep a copy with the record.</p>
+<p>Cash must be recorded at the time it is received, and banked on a
+fixed schedule. Keep the cash book separate from the bank
+reconciliation, and reconcile the cash book to the amount banked.</p>
+<h2 id="matching-payments-to-invoices">Matching payments to
+invoices</h2>
+<p>Matching is the first step, and AI can suggest matches, but the rule
+is the same as in EB006: the amount must agree, the date must fall
+within a set window, and the reference should be checked. A payer name
+that differs from the customer name is a query, not an automatic match,
+because a family member or an employer may pay on someone else’s
+behalf.</p>
+<h4 id="prompt-untested-in-this-environment-2">Prompt (untested in this
+environment)</h4>
+<pre><code>Match these received payments to open invoices. A match needs the same amount and a payment date within the window [number] days after the invoice date. Payer name may differ; flag it. For each payment, return the invoice number or &quot;NO MATCH&quot;, the amounts (show difference), and any reason for a query. Do not change any record. Payments: [paste] Open invoices: [paste]</code></pre>
+<h2 id="reconciliation">Reconciliation</h2>
+<p>Reconcile each bank account monthly as in EB006, Chapter 4: bank
+statement balance, adjusted for deposits in transit and outstanding
+payments, equals the ledger balance. Differences caused by payment
+gateway deductions, refunds and bank charges must each be recorded with
+the document that supports them. The gateway’s statement is a document;
+ask your payment provider for it on your own account.</p>
+<h2 id="refunds-and-reversals">Refunds and reversals</h2>
+<p>A refund sent back by UPI or transfer is a payment out, recorded
+against the original invoice. Do not net a refund against a new sale
+without a record. Failed or reversed payments must be recorded, not left
+unexplained.</p>
+<h2 id="a-hypothetical-example-2">A hypothetical example</h2>
+<p><em>A hypothetical sweet shop (“Mithai Corner”, a fictional name)
+took UPI payments to one account and cash to another, banked daily. The
+owner’s month-end reconciliation found a gap of 2,400 units of currency.
+The gap was traced to a day when cash was banked the next day and
+recorded twice in the cash book. The correction was recorded with the
+bank deposit slip, and the cash book routine was changed to bank on the
+same day.</em></p>
+<p>The figures are hypothetical.</p>
+<h2 id="checklist-3">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each payment is recorded with
+method, reference and invoice.</label></li>
+<li><label><input type="checkbox"></input>Payer names that differ from
+customers are queried, not matched automatically.</label></li>
+<li><label><input type="checkbox"></input>Each bank account is reconciled
+monthly, with differences explained.</label></li>
+<li><label><input type="checkbox"></input>Refunds and reversals are recorded
+against their original invoices.</label></li>
+</ul>
+<h2 id="common-mistakes-3">Common mistakes</h2>
+<ul>
+<li><strong>Matching only on amount.</strong></li>
+<li><strong>Netting refunds against new sales.</strong></li>
+<li><strong>Cash banked later than recorded.</strong></li>
+</ul>
+<h1 id="chapter-5-sales-by-phone-and-whatsapp">Chapter 5: Sales by Phone
+and WhatsApp</h1>
+<p>Phone calls and WhatsApp conversations are how many Indian MSMEs win
+and keep customers. They are fast and personal, and they are hard to
+measure. AI can help prepare replies, quotes and follow-ups, and
+summarise conversations, but the owner must keep the promises, the
+prices and the relationship. This chapter sets out a simple sales
+routine for phone and WhatsApp that fits a small team.</p>
+<h2 id="the-enquiry-routine">The enquiry routine</h2>
+<ol type="1">
+<li>Record the enquiry in the order sheet within the same hour: name,
+product, quantity, delivery place, deadline, and the channel.</li>
+<li>Qualify with the three questions your standard gives (need,
+quantity, timing).</li>
+<li>Send the quote from the approved rate card, not from memory.</li>
+<li>Confirm the order in writing, in the customer’s language, with the
+reference.</li>
+<li>Log every follow-up with its date.</li>
+</ol>
+<h2 id="the-approved-rate-card">The approved rate card</h2>
+<p>A rate card is the single list of prices, minimum orders, delivery
+terms and validity period. Every reply, quote and follow-up uses it.
+Changes are dated and approved by the owner. A staff member who quotes a
+price not on the card must record it as an exception for the owner to
+review.</p>
+<h4 id="prompt-untested-in-this-environment-3">Prompt (untested in this
+environment)</h4>
+<pre><code>Using only the rate card below, draft a WhatsApp reply in [language] for this enquiry: [paste enquiry]. The reply must include: product, quantity, the rate from the card, the minimum order, delivery terms, validity date and the reference line [REF]. If the enquiry asks for a product or rate not on the card, reply with &quot;NOT ON CARD: [item]&quot; instead. Keep it under 120 words. Rate card: [paste]</code></pre>
+<h2 id="follow-ups-without-pressure">Follow-ups without pressure</h2>
+<p>A follow-up is a short message that refers to the quote and offers
+one clear next step. Record each follow-up. If a customer has not
+replied after the agreed number of follow-ups, close the enquiry with a
+reason. Do not send messages outside agreed hours or to people who have
+asked you to stop.</p>
+<h2 id="records-of-whatsapp-conversations">Records of WhatsApp
+conversations</h2>
+<p>Summarise a long conversation into the order record at the end of
+each working day: what was agreed, what is pending, and any price or
+promise. The summary is written by a person; an AI tool may draft it,
+and the person checks it against the chat.</p>
+<h2 id="a-hypothetical-example-3">A hypothetical example</h2>
+<p><em>A hypothetical tiffin-service operator (“Dabba Route”, a
+fictional name) took subscription enquiries by WhatsApp. Earlier, prices
+were quoted from memory and differed by staff member. After a single
+rate card and a rule that any other price is an exception, the owner’s
+log showed fewer price disputes in the next month. The card was reviewed
+at the end of the month, and one price was changed with a dated
+note.</em></p>
+<h2 id="checklist-4">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each enquiry is logged within the
+hour.</label></li>
+<li><label><input type="checkbox"></input>Every quote uses the approved rate
+card.</label></li>
+<li><label><input type="checkbox"></input>Exceptions to the card are recorded
+for the owner.</label></li>
+<li><label><input type="checkbox"></input>Chat agreements are summarised into
+the order record daily.</label></li>
+</ul>
+<h2 id="common-mistakes-4">Common mistakes</h2>
+<ul>
+<li><strong>Quoting from memory.</strong></li>
+<li><strong>Promises made in chats and not recorded.</strong></li>
+<li><strong>Follow-ups at any hour with no limit.</strong></li>
+</ul>
+<h1 id="chapter-6-choosing-tools-in-rupees">Chapter 6: Choosing Tools in
+Rupees</h1>
+<p>Choosing an AI or business tool for an Indian MSME involves more than
+the headline price. You need to know the price in rupees, whether it
+includes tax, what it costs in use, where your data is stored, how
+support is provided, and whether the tool fits your language and
+records. This chapter gives a comparison method. It does not name tools
+or prices, because prices are changing and must be read on the vendor’s
+page on the day you decide.</p>
+<h2 id="the-comparison-sheet">The comparison sheet</h2>
+<p>For each candidate tool, record:</p>
+<ul>
+<li><strong>Price in rupees</strong> from the vendor’s page, with the
+date and the plan name.</li>
+<li><strong>Tax:</strong> whether the displayed price includes tax, and
+what your invoice will show. Confirm with your accountant.</li>
+<li><strong>Usage charges:</strong> any charge per message, per
+document, per user or per transaction.</li>
+<li><strong>Currency of billing:</strong> whether you pay in rupees or
+in another currency, and any conversion charge on your card.</li>
+<li><strong>Data:</strong> where data is stored, whether it is used for
+model training by default, and how to opt out, from the vendor’s own
+terms.</li>
+<li><strong>Language:</strong> the languages the tool supports for your
+work, tested on your own examples.</li>
+<li><strong>Support:</strong> the support hours and languages, and how a
+problem is escalated.</li>
+<li><strong>Exit:</strong> how you export your records if you stop using
+the tool.</li>
+</ul>
+<h2 id="cost-in-use">Cost in use</h2>
+<p>The monthly cost of a tool is the subscription plus all usage
+charges, plus the time spent checking its output. Calculate it with the
+worksheet in this package (EB010_rupee_cost_worksheet.xlsx), entering
+each figure from the vendor’s page with the date.</p>
+<h4 id="prompt-untested-in-this-environment-4">Prompt (untested in this
+environment)</h4>
+<pre><code>Here are the vendor&#39;s plan details I have read on [date]: plan price in rupees, tax shown (yes/no) and rate, included usage, charge per extra unit. My expected monthly usage: [number of units]. Calculate the monthly cost before and after tax, and the cost with extra units. Show arithmetic. Do not assume any figure I have not entered.</code></pre>
+<h2 id="trial">Trial</h2>
+<p>Test each shortlisted tool on five real tasks, in the language your
+team uses, and record the time and the number of corrections. The trial,
+not the brochure, decides.</p>
+<h2 id="a-hypothetical-example-4">A hypothetical example</h2>
+<p><em>A hypothetical stationery distributor (“Paper Route”, a fictional
+name) compared two tools for drafting customer replies. The plan with
+the lower headline rupee price required a separate charge for each reply
+above a monthly allowance; the owner’s trial showed the expected volume
+would exceed the allowance. The choice was made on the calculated
+monthly cost, not the headline price.</em></p>
+<h2 id="checklist-5">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each price is recorded in rupees,
+with the date and plan.</label></li>
+<li><label><input type="checkbox"></input>Tax treatment is confirmed with my
+accountant.</label></li>
+<li><label><input type="checkbox"></input>Usage charges are included in the
+cost.</label></li>
+<li><label><input type="checkbox"></input>Data terms are read on the vendor
+site, with the date.</label></li>
+<li><label><input type="checkbox"></input>A trial on my own tasks is
+recorded.</label></li>
+</ul>
+<h2 id="common-mistakes-5">Common mistakes</h2>
+<ul>
+<li><strong>Comparing headline prices only.</strong></li>
+<li><strong>Ignoring usage charges.</strong></li>
+<li><strong>Choosing a tool whose data terms I have not
+read.</strong></li>
+</ul>
+<h1 id="chapter-7-data-protection-under-the-dpdp-act">Chapter 7: Data
+Protection under the DPDP Act</h1>
+<p>India’s Digital Personal Data Protection Act, 2023 (the DPDP Act)
+sets duties for businesses that process digital personal data, including
+customer and employee information held by a small business. Rules made
+under the Act set out how those duties are carried out. This chapter
+explains the practical duties in plain terms, so that you can prepare.
+It is not legal advice. Commencement dates, the scope of obligations for
+your business, and any exemption that applies must be confirmed from the
+official Gazette notifications and with a qualified lawyer before you
+rely on them.</p>
+<h2 id="what-the-act-is-about-in-practice">What the Act is about, in
+practice</h2>
+<p>The Act concerns personal data: information about an identifiable
+person that is processed in digital form, or collected in digital form.
+Practically, a small business processes personal data when it keeps a
+customer list, takes orders with names and addresses, records staff
+details, or runs a WhatsApp list of customers.</p>
+<p>Core ideas you should understand and confirm with your adviser:</p>
+<ul>
+<li><strong>Notice:</strong> telling people what data is collected and
+why.</li>
+<li><strong>Consent or other lawful basis:</strong> the Act sets out the
+grounds on which personal data may be processed.</li>
+<li><strong>Purpose limitation and minimisation:</strong> collect only
+what the stated purpose requires.</li>
+<li><strong>Security safeguards:</strong> reasonable steps to protect
+data.</li>
+<li><strong>Rights of the individual:</strong> to access, correction,
+erasure and grievance redress, through a channel the business
+provides.</li>
+<li><strong>Breach response:</strong> the duty to inform the authorities
+and the affected persons in the cases the Act sets out.</li>
+</ul>
+<h2 id="practical-steps-for-a-small-business">Practical steps for a
+small business</h2>
+<ol type="1">
+<li><strong>List your personal data:</strong> every place names, phone
+numbers, addresses or identity details are kept (order sheet, WhatsApp
+groups, payroll, CCTV, the website).</li>
+<li><strong>Write the purpose</strong> for each list, and delete what is
+not needed for that purpose.</li>
+<li><strong>Limit access:</strong> staff see only the data their job
+needs. Remove access when staff leave.</li>
+<li><strong>Secure the records:</strong> strong passwords, two-factor
+authentication where offered, device locks, and no sharing of
+logins.</li>
+<li><strong>Set a channel for requests:</strong> a published way for
+customers to ask for access, correction or deletion, with a response
+record.</li>
+<li><strong>Plan a breach response:</strong> who is told, in what order,
+and how the facts are recorded.</li>
+<li><strong>Check your vendors:</strong> for each tool that holds
+personal data, read its data terms and its security commitments on its
+own site, and record the date.</li>
+</ol>
+<h2 id="ai-tools-and-personal-data">AI tools and personal data</h2>
+<p>Do not paste customer lists, identity numbers, bank details or
+payroll data into a general AI tool. Remove personal details before any
+AI use, and where a task needs personal data, use a tool whose data
+terms you have read and whose use you have approved in writing.</p>
+<h4 id="prompt-untested-in-this-environment-5">Prompt (untested in this
+environment)</h4>
+<pre><code>Scan the text below for personal data: names, phone numbers, email addresses, postal addresses, identity numbers, bank details, dates of birth. Return each item with its line number and a placeholder such as [NAME_1]. Do not return any full value. Text: [paste]</code></pre>
+<h2 id="hypothetical-example-1">Hypothetical example</h2>
+<p><em>A hypothetical coaching institute (“Learn Bright”, a fictional
+name) kept student details in three places. It listed the personal data,
+wrote the purpose for each list, deleted two copies that were no longer
+needed, and set a single email address for access and correction
+requests. The owner asked a lawyer to confirm the notice wording before
+it was published.</em></p>
+<h2 id="checklist-6">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Personal data is listed by place and
+purpose.</label></li>
+<li><label><input type="checkbox"></input>Unneeded copies are
+deleted.</label></li>
+<li><label><input type="checkbox"></input>Staff access is limited and removed
+when staff leave.</label></li>
+<li><label><input type="checkbox"></input>A request channel and a breach
+response exist, with the wording checked by a lawyer.</label></li>
+<li><label><input type="checkbox"></input>Vendor data terms are recorded with
+the date.</label></li>
+</ul>
+<h2 id="common-mistakes-6">Common mistakes</h2>
+<ul>
+<li><strong>Treating a WhatsApp group as outside the rules.</strong>
+Check with your adviser.</li>
+<li><strong>Pasting personal lists into AI tools.</strong></li>
+<li><strong>No channel for customer requests.</strong></li>
+</ul>
+<h1 id="chapter-8-people-and-shift-teams">Chapter 8: People and Shift
+Teams</h1>
+<p>Many Indian MSMEs run on shifts, in shops, workshops and kitchens,
+where staff have different levels of formal schooling and use phones in
+several languages. An AI tool introduced over the top of such a team
+fails if the people who must use it were not involved in choosing it,
+and were not trained in the language they read best. This chapter sets
+out how to introduce AI with the team, how to train in practical steps,
+and how to keep the owner in charge of decisions.</p>
+<h2 id="involve-the-people-who-do-the-work">Involve the people who do
+the work</h2>
+<p>Ask the people who do each process what slows them down. Record their
+words. Choose the first process from their answers, not from the owner’s
+list alone. People who helped shape a change are more likely to check
+its output carefully.</p>
+<h2 id="training-in-practical-steps">Training in practical steps</h2>
+<ul>
+<li>Show one task, end to end, in the language the trainee reads
+best.</li>
+<li>Let the trainee do the task with the tool while you watch, and
+correct the steps aloud.</li>
+<li>Give a one-page card with the steps, the check and the escalation
+contact, written with pictures or short phrases where that helps.</li>
+<li>Review after one week: what went wrong, and what the trainee now
+does alone.</li>
+</ul>
+<h2 id="roles-and-checks">Roles and checks</h2>
+<p>Each AI-assisted process has an owner (the person accountable), a
+user (who operates the tool), and a checker (who reviews the output
+before it leaves the business). For small teams, the owner can also be
+the checker, but the review step must still happen.</p>
+<h2 id="shift-handover">Shift handover</h2>
+<p>When an AI-assisted process spans shifts, the handover note must say
+what was done with the tool, what is pending, and which outputs need
+checking. The next shift does not assume a draft was approved.</p>
+<h4 id="prompt-untested-in-this-environment-6">Prompt (untested in this
+environment)</h4>
+<pre><code>Write a one-page training card for this task, in [language] with short sentences: task name, steps (numbered), the check before sending, what to do if the tool output looks wrong, and who to call. Use only these steps: [paste]. Do not add steps not listed.</code></pre>
+<h2 id="protecting-trust">Protecting trust</h2>
+<p>Staff who worry that AI will replace them need honest information.
+State what the tool is for and what decisions remain with people. Record
+any change in roles in writing, and discuss it with the people affected
+before it happens.</p>
+<h2 id="a-hypothetical-example-5">A hypothetical example</h2>
+<p><em>A hypothetical cold-storage contractor (“Frost Line”, a fictional
+name) introduced an AI-drafted delivery-confirmation message across
+three shifts. The first version was written in English only, and the
+night-shift staff did not read it well. The owner asked the staff what
+they read most easily, rewrote the card in the language they chose, and
+added a check step that a shift supervisor signed at handover. The
+following week, the number of messages returned for correction fell in
+the owner’s log.</em></p>
+<h2 id="checklist-7">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Staff who do the work were asked
+what slows them down.</label></li>
+<li><label><input type="checkbox"></input>Training is done task by task, in
+the trainee’s language.</label></li>
+<li><label><input type="checkbox"></input>Each process has an owner, a user
+and a checker.</label></li>
+<li><label><input type="checkbox"></input>Shift handover notes say what is
+pending and what needs checking.</label></li>
+</ul>
+<h2 id="common-mistakes-7">Common mistakes</h2>
+<ul>
+<li><strong>Training in one language only.</strong></li>
+<li><strong>Assuming the first person trained will train
+everyone.</strong></li>
+<li><strong>Changing roles without telling the people
+concerned.</strong></li>
+</ul>
+<h1 id="chapter-9-schemes-finance-and-advice">Chapter 9: Schemes,
+Finance and Advice</h1>
+<p>Many Indian MSMEs look for government schemes, subsidies, credit
+lines and training programmes to support digital adoption. Terms,
+eligibility and amounts change, and many offers are made through
+intermediaries. This chapter explains how to find, check and record such
+offers. It does not list any scheme, because no scheme was verified in
+this production run, and it does not advise on borrowing or
+investment.</p>
+<h2 id="how-to-check-a-scheme">How to check a scheme</h2>
+<ol type="1">
+<li><strong>Find it on an official source:</strong> a government
+department, a public-sector bank, or the scheme’s official portal.
+Record the address and the date you read it.</li>
+<li><strong>Read the eligibility rules yourself,</strong> in full, and
+note the documents required.</li>
+<li><strong>Check the cost:</strong> any fee, insurance, interest or
+commitment, in writing.</li>
+<li><strong>Confirm the deadline and the validity</strong> of the
+offer.</li>
+<li><strong>Ask your accountant</strong> whether the scheme affects your
+tax or accounts.</li>
+<li><strong>Beware of intermediaries</strong> who ask for an upfront fee
+or access to your bank login. Do not share login details, passwords or
+one-time codes with anyone.</li>
+</ol>
+<h2 id="finance-decisions">Finance decisions</h2>
+<p>A loan or credit line is a commitment that outlasts the project it
+funds. Before borrowing for AI or digital tools, write the purpose, the
+amount, the repayment source, the monthly cost, and what happens if the
+project does not deliver. Discuss the decision with your banker or
+accountant. This book does not recommend a financial product.</p>
+<h4 id="prompt-untested-in-this-environment-7">Prompt (untested in this
+environment)</h4>
+<pre><code>Here is a scheme or credit offer as written (below). List: eligibility conditions, documents required, all costs and fees, deadlines, and any statement that needs a lawyer&#39;s or accountant&#39;s check. Mark any term not stated as NOT STATED. Do not recommend whether to apply. Offer: [paste]</code></pre>
+<h2 id="records-for-schemes">Records for schemes</h2>
+<p>Keep the scheme’s documents, the application, the approval letter,
+and the conditions in one folder, linked to the project. Schemes often
+require reports and proof of expenditure; the records in Chapter 4 and
+Chapter 3 are the source for them.</p>
+<h2 id="a-hypothetical-example-6">A hypothetical example</h2>
+<p><em>A hypothetical packaging-design studio (“Box Atelier”, a
+fictional name) was contacted by an intermediary offering a fee-based
+service to arrange a subsidy. The owner checked the offer against the
+official portal of the relevant ministry, found that the scheme’s
+application was free, and declined the fee-based service. The check and
+the decision were recorded in the folder.</em></p>
+<p>The example is hypothetical; the process is the point.</p>
+<h2 id="checklist-8">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each scheme is checked on an
+official source, with the date.</label></li>
+<li><label><input type="checkbox"></input>Eligibility, costs and deadlines are
+written down.</label></li>
+<li><label><input type="checkbox"></input>No login, password or one-time code
+is shared with anyone.</label></li>
+<li><label><input type="checkbox"></input>Borrowing decisions are discussed
+with my banker or accountant.</label></li>
+</ul>
+<h2 id="common-mistakes-8">Common mistakes</h2>
+<ul>
+<li><strong>Paying upfront fees to an intermediary for a free
+scheme.</strong></li>
+<li><strong>Sharing bank logins or one-time codes.</strong></li>
+<li><strong>Borrowing without a repayment source written
+down.</strong></li>
+</ul>
+<h1 id="chapter-10-the-90-day-rollout">Chapter 10: The 90-Day
+Rollout</h1>
+<p>This final chapter brings the earlier chapters into one plan for an
+Indian MSME. It is designed for an owner with a small team, and it
+introduces one process at a time, with a check at the end of each phase.
+Adjust the dates to your business; keep the order.</p>
+<h2 id="phase-1-days-120-readiness-and-records">Phase 1: Days 1–20,
+Readiness and records</h2>
+<ul>
+<li>Complete the readiness check and score (Chapter 1).</li>
+<li>Write the approved rate card and the order sheet (Chapter 5).</li>
+<li>Set the language plan and the channel plan (Chapter 2).</li>
+<li>Confirm with your accountant the document routine, GST-related
+fields and reconciliation approach (Chapters 3 and 4).</li>
+<li>List personal data and set the request channel (Chapter 7).</li>
+</ul>
+<p><strong>Exit check:</strong> the rate card, order sheet and document
+routine are in use, and the accountant has reviewed them.</p>
+<h2 id="phase-2-days-2145-one-pilot-process">Phase 2: Days 21–45, One
+pilot process</h2>
+<ul>
+<li>Choose the pilot process from the readiness check.</li>
+<li>Choose tools using the rupee comparison sheet (Chapter 6), and run a
+five-task trial.</li>
+<li>Train the users task by task (Chapter 8), and name the owner, user
+and checker.</li>
+<li>Run the pilot alongside the current method for two weeks.</li>
+</ul>
+<p><strong>Exit check:</strong> the pilot’s correction rate and time are
+recorded against the baseline, and the checker has reviewed every
+output.</p>
+<h2 id="phase-3-days-4670-extend-carefully">Phase 3: Days 46–70, Extend
+carefully</h2>
+<ul>
+<li>Extend the pilot to all relevant channels and shifts.</li>
+<li>Reconcile payments for one full month (Chapter 4).</li>
+<li>Check each scheme or credit offer under consideration (Chapter
+9).</li>
+</ul>
+<p><strong>Exit check:</strong> one month of reconciliation is complete
+with differences explained, and any scheme or credit decision is written
+with its reasons.</p>
+<h2 id="phase-4-days-7190-review-and-decide">Phase 4: Days 71–90, Review
+and decide</h2>
+<ul>
+<li>Compare the pilot’s measures with the baseline.</li>
+<li>Decide, for the pilot, to keep, change or stop.</li>
+<li>Choose the next process from the readiness list, and update the rate
+card, the language plan and the data list with what you learned.</li>
+</ul>
+<p><strong>Exit check:</strong> a written decision for the pilot and a
+chosen next process with an owner.</p>
+<h2 id="the-rollout-summary">The rollout summary</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Phase</th>
+<th>Output</th>
+<th>Exit check</th>
+<th>Done (date)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 Readiness and records</td>
+<td>Score, rate card, order sheet, document routine, data list</td>
+<td>In use; accountant reviewed</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>2 Pilot</td>
+<td>One process, trained users, trial record</td>
+<td>Correction rate and time vs baseline</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>3 Extend</td>
+<td>Reconciliation, scheme checks</td>
+<td>One month reconciled</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>4 Review</td>
+<td>Keep/change/stop; next process</td>
+<td>Written decision</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-measures">The measures</h2>
+<p>Track for the pilot: time per cycle before and after, corrections per
+100 outputs, the number of disputes about price or delivery, and the
+monthly cost in rupees with all charges (Chapter 6).</p>
+<h4 id="prompt-untested-in-this-environment-8">Prompt (untested in this
+environment)</h4>
+<pre><code>From the baseline and pilot figures below (time per cycle, corrections per 100 outputs, disputes, monthly cost in rupees), produce a table with each measure, baseline, pilot, change (arithmetic shown) and direction. Do not state causes or recommend a decision. Figures: [paste]</code></pre>
+<h2 id="hypothetical-example-2">Hypothetical example</h2>
+<p><em>A hypothetical electrical-goods shop in a mid-sized city
+(“Circuit Bazaar”, a fictional name) ran the first pilot on quotes from
+the rate card. After 90 days, its own records showed fewer price
+disputes and a shorter time per quote. The owner kept the pilot,
+extended it to WhatsApp enquiries, and chose the next process,
+reconciling UPI payments, with a named owner and a monthly
+check.</em></p>
+<h2 id="closing-note">Closing note</h2>
+<p>AI implementation in an Indian MSME works when the owner starts with
+a real process, keeps records that an accountant can check, uses the
+languages and channels the team already uses, respects personal data,
+and decides with the people who do the work. The tools will change; this
+sequence will still apply.</p>
+<h1 id="references">References</h1>
+<p>Accessed 28 November 2026 unless stated. Statistics on Indian MSME AI
+adoption from the CII–ISB study and the OECD were NOT used: the primary
+pages could not be read in this production run (HTTP 403). Dates of DPDP
+Rules commencement were NOT verified at primary level and are not stated
+in this book. Check the official Gazette, the GST portal and the
+relevant ministry or public-sector bank pages on the day you act.</p>
+<ol type="1">
+<li>Digital Personal Data Protection Act, 2023 (India). Verify the text
+and its commencement notifications on the official Gazette.</li>
+<li>Digital Personal Data Protection Rules, 2025 (India). Secondary
+coverage reports notification in November 2025; the commencement
+schedule must be confirmed from the notification itself.</li>
+<li>World Economic Forum, <em>Transforming Small Businesses: An AI
+Playbook for India’s MSMEs</em> (free report). Listed as further
+reading; no figures from it are used in this book.</li>
+</ol>
+<h1 id="glossary">Glossary</h1>
+<p><strong>DPDP Act.</strong> The Digital Personal Data Protection Act,
+2023, which governs digital personal data in India.</p>
+<p><strong>GST.</strong> Goods and services tax. Rates, registration and
+invoicing rules must be confirmed with your accountant and the official
+GST portal.</p>
+<p><strong>MSME.</strong> Micro, small and medium enterprise, as defined
+for the purposes concerned; the classification must be confirmed for
+your business.</p>
+<p><strong>Rate card.</strong> The approved list of prices, minimum
+orders, delivery terms and validity used for every quote.</p>
+<p><strong>UPI.</strong> Unified Payments Interface, a payment method
+common in India. Records must show the transaction reference and the
+invoice it settles.</p>
+</body>
+</html>

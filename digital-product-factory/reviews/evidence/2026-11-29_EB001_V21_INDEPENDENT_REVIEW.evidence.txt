@@ -1,0 +1,10 @@
+VERIFIED: yes
+REVIEW: reviews/2026-11-29_EB001_V21_INDEPENDENT_REVIEW.md
+BLOB: 01c7a4a83e0dfd314f4ccde8f58656feb1e2fada
+CORRECTIONS: ca725ea1108d61c5605a3fefb5e3955a60d21787
+Item 1 runner: empty corrections refused; correction older than review refused; unpushed correction refused; 'VERIFIED: yes-but' refused; untracked evidence refused; wrong CORRECTIONS line refused. Evidence: tools/handoff/test_results.md (20 passed, 0 failed, isolated).
+Item 2 detection: review listing uses the repository prefix; the real review is detected as pending; revisions detected by blob SHA (test T7); staged or unstaged changes refuse a run (T8); state-write failure reports exit 6 (T9).
+Item 3 figure paths: exported Markdown uses diagrams/<name>.svg; the ZIP ships diagrams/ at matching paths; after extraction into a separate folder all 12 referenced files are present.
+Item 4 chapter 2: four ordered rules cover every score combination; the toolkit scorecard applies the same rules and no longer sums scores; the one-week estimate is separated from the two-week baseline. Recalculated worksheet results match the rules by hand.
+Item 5 chapter 1: unsupported statement replaced with conditional wording; survey findings scoped to respondents.
+Item 6 QA: V2.1 reports regenerated (final/EB001_V2_QA_Report.md supersedes V2.0; V2.0 remains in git history). Measured: 116-page PDF; DOCX renders to 60 pages; EPUBCheck 0 errors, 0 warnings; ZIP testzip OK; manifest hashes match. Not tested: live model prompts; physical phone and tablet devices.

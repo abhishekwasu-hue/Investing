@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AI-Powered Sales &amp; Customer Service — Sample</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{
+--navy:#1B2A4A; --royal:#2F5DBA; --emerald:#1E8E5A; --purple:#6B3FA0;
+--orange:#E8772E; --gold:#D9A400; --red:#B3261E; --grey:#F2F4F7; --grey-ink:#4A5366; --ink:#1E2433;
+}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+html,body{background:#fff}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.2pt;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:21pt;margin:18pt 0 10pt;padding:10pt 0 8pt;border-bottom:4px solid var(--royal);page-break-before:auto;break-before:auto}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:12.5pt;margin:16pt 0 5pt;padding-left:7pt;border-left:4px solid var(--royal);page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--royal);font-size:10.8pt;margin:11pt 0 3pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--purple);font-size:9.4pt;margin:9pt 0 3pt;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 6pt}
+a{color:var(--royal);text-decoration:none}
+strong{color:var(--navy)}
+pre{background:#F6F2FB;border:1px solid #D8C9EC;border-left:4px solid var(--purple);padding:7pt 9pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.2pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:4px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;background:var(--grey);padding:0 2px;border-radius:2px;white-space:normal;overflow-wrap:anywhere}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:6pt 0 9pt;font-size:8.6pt}
+th{background:var(--navy);color:#fff;text-align:left;padding:4pt 5pt;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600}
+td{border-bottom:1px solid #D9DEE7;padding:3.5pt 5pt;vertical-align:top}
+tr:nth-child(even) td{background:#FAFBFD}
+tr{page-break-inside:avoid}
+ul,ol{margin:0 0 7pt 16pt;padding:0}li{margin-bottom:2.5pt}
+figure{margin:8pt 0 10pt;page-break-inside:avoid;text-align:center}
+img{max-width:100%;height:auto}
+figcaption{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;color:var(--grey-ink);margin-top:3pt}
+.objectives{border-left:5px solid var(--gold);background:#FFF9E6;padding:7pt 10pt;margin:6pt 0 10pt;page-break-inside:avoid}
+.takeaway{border-left:5px solid var(--emerald);background:#EAF7F0;padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.example{border-left:5px solid var(--emerald);background:#F3FBF7;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.prompt{border-left:5px solid var(--purple);background:#F7F3FC;padding:6pt 10pt 4pt;margin:8pt 0;page-break-inside:avoid}
+.tip{border-left:5px solid var(--orange);background:#FFF4EC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.warning{border-left:5px solid var(--red);background:#FDEEEC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.checklist{border:1px solid #C9D2E0;background:var(--grey);padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.assignment{border:2px dashed var(--royal);padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.box-title{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:8.3pt;letter-spacing:.4px;text-transform:uppercase;margin:0 0 3pt}
+.objectives .box-title{color:#8A6500}.takeaway .box-title{color:var(--emerald)}.example .box-title{color:var(--emerald)}
+.prompt .box-title{color:var(--purple)}.tip .box-title{color:#B85214}.warning .box-title{color:var(--red)}
+.checklist .box-title{color:var(--navy)}.assignment .box-title{color:var(--royal)}
+.chapter-tag{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;font-weight:700;letter-spacing:.6px;color:#fff;padding:2pt 7pt;border-radius:3px;display:inline-block;margin-bottom:6pt}
+.part-royal .chapter-tag{background:var(--royal)} .part-emerald .chapter-tag{background:var(--emerald)}
+.part-orange .chapter-tag{background:#C8561A} .part-navy .chapter-tag{background:var(--navy)}
+nav#TOC ul{list-style:none;margin:0;padding:0}
+nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.4pt;border-bottom:1px dotted #D0D6E2;padding-bottom:2pt}
+nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
+
+p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">AI-Powered Sales &amp; Customer Service — Sample</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#about-this-edition" id="toc-about-this-edition">About this
+edition</a></li>
+<li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
+<li><a href="#chapter-1-the-sales-and-service-operating-system" id="toc-chapter-1-the-sales-and-service-operating-system">Chapter 1: The
+Sales and Service Operating System</a></li>
+<li><a href="#chapter-2-lead-routing" id="toc-chapter-2-lead-routing">Chapter 2: Lead Routing</a></li>
+</ul>
+</nav>
+<h1 id="about-this-edition">About this edition</h1>
+<p>This book is for small teams, from two to ten people, and for owners
+who have one assistant. It treats sales and customer service as one
+operating system: how leads are routed and qualified, how the team hands
+over, how objections are answered, how service tiers and escalation
+work, and how conversations are checked for quality.</p>
+<p>EB001 introduces AI in sales and service, and EB003 gives single-task
+recipes. This book is about the structure around the tasks: who owns
+what, what the standards are, and how the team keeps them when AI drafts
+are part of the workflow.</p>
+<p><strong>How to use it.</strong> Work through Chapters 1–3 as a team,
+then build the routing and standards in Chapters 4–7. Chapter 10 gives a
+60-day implementation plan.</p>
+<h2 id="how-to-read-the-colour-system">How to read the colour
+system</h2>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<p>Gold: what you will be able to do by the end of the chapter.</p>
+</div>
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<p>Green: the points to keep, and practical examples.</p>
+</div>
+<div class="prompt">
+<div class="box-title">
+<p>Prompt</p>
+</div>
+<p>Purple: copy-ready AI prompts. Each is marked untested unless a test
+record is given.</p>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning</p>
+</div>
+<p>Red: risks, warnings and common mistakes.</p>
+</div>
+<h2 id="testing-status-of-this-edition">Testing status of this
+edition</h2>
+<p>Prompts in this edition have <strong>not</strong> been run against
+live AI services. Each is marked untested. Record your own results on
+the test-tracking sheet supplied with the book.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>This book provides general educational guidance. Consumer-protection,
+data-protection, telemarketing and AI-disclosure rules differ by country
+and change over time. Check the rules that apply to your market, and
+take professional advice on contracts, refunds and regulated sales.</p>
+<p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
+decision.</em></p>
+<section id="chapter-1-the-sales-and-service-operating-system" class="part-royal">
+<h1>Chapter 1: The Sales and Service Operating System</h1>
+<div class="chapter-tag">
+<p>PART I · CHAPTER 1</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Describe the five layers of the sales and service system.</li>
+<li>Write roles for a small team.</li>
+<li>Keep one shared record for every case.</li>
+</ul>
+</div>
+<p>In a small business, sales and service are often run by whoever is
+free: a promise made on a call is not written down, a complaint sits in
+an inbox, and a lead goes cold because two people each thought the other
+was following up. The problem is not effort. It is the lack of a shared
+operating system: clear owners, shared standards and records that
+everyone can read.</p>
+<p>AI tools can speed up almost every step: drafting replies,
+summarising calls, suggesting next actions. They make the operating
+system more important, not less, because faster output spreads an
+unclear standard faster.</p>
+<h2 id="the-five-layers">The five layers</h2>
+<ol type="1">
+<li><strong>Routing.</strong> Who receives each enquiry, and by what
+rule.</li>
+<li><strong>Qualification.</strong> How a lead is judged worth pursuing,
+in writing.</li>
+<li><strong>Selling.</strong> The discovery conversation, the proposal
+and the follow-up.</li>
+<li><strong>Service.</strong> The response standards, the service tiers
+and the escalation path.</li>
+<li><strong>Quality.</strong> How conversations are checked and how the
+standards are improved.</li>
+</ol>
+<p>Each layer needs one owner, a written standard, and a record. The
+rest of this book builds those.</p>
+<h2 id="roles-in-a-small-team">Roles in a small team</h2>
+<p>Even a two-person business needs these roles written down:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Role</th>
+<th>Responsibility</th>
+<th>Typical person</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lead owner</td>
+<td>Qualification rules and pipeline hygiene</td>
+<td>Owner or senior seller</td>
+</tr>
+<tr class="even">
+<td>Seller</td>
+<td>Discovery, proposals, negotiation within limits</td>
+<td>Owner or sales lead</td>
+</tr>
+<tr class="odd">
+<td>Service lead</td>
+<td>Response standards, escalations, knowledge base</td>
+<td>Owner or support lead</td>
+</tr>
+<tr class="even">
+<td>Quality checker</td>
+<td>Samples conversations and reports patterns</td>
+<td>Anyone with the standards in hand, not the author of the reply</td>
+</tr>
+<tr class="odd">
+<td>Approver</td>
+<td>Prices, refunds, exceptions</td>
+<td>Owner, always</td>
+</tr>
+</tbody>
+</table>
+<p>One person may hold several roles, but the checker should not be the
+person whose replies are being checked, where that is possible.</p>
+<h2 id="the-shared-record">The shared record</h2>
+<p>Use one shared record, even if it is a spreadsheet, for every lead
+and every customer case. Each entry holds: source, owner, status, last
+contact, next step with a date, and any promise made. If a promise is
+not in the record, it was not made.</p>
+<h2 id="where-ai-fits-in-the-system">Where AI fits in the system</h2>
+<p>AI can draft, summarise, classify and suggest. It must not set
+prices, approve refunds, change a record’s owner, or make a promise the
+record does not contain. Chapters 3, 5 and 8 set these boundaries in
+detail.</p>
+<h2 id="a-hypothetical-example">A hypothetical example</h2>
+<p><em>A hypothetical two-person home-renovation firm (“Brick &amp;
+Lintel”, a fictional name) found that three customers had been told
+different completion dates. The owner and the office manager each had a
+separate list. They moved to one shared record with a “promises made”
+column. After a month, the number of conflicting dates in customer
+messages fell to zero in their own count. The example is
+hypothetical.</em></p>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each of the five layers has an
+owner.</label></li>
+<li><label><input type="checkbox"></input>Roles are written, and the approver
+is named.</label></li>
+<li><label><input type="checkbox"></input>One shared record is used for every
+lead and case.</label></li>
+<li><label><input type="checkbox"></input>Promises are recorded in the
+record.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Two lists of the same customers.</strong></li>
+<li><strong>Promises made by phone and never recorded.</strong></li>
+<li><strong>AI output becoming the record.</strong> The record is
+written by people.</li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Every layer needs one owner, a written standard and a record.</li>
+<li>An unrecorded promise was not made.</li>
+<li>AI suggests; the record is written by people.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write the five layers with owners and list every place where a
+customer case is currently recorded.</p>
+</div>
+</div>
+</section>
+<section id="chapter-2-lead-routing" class="part-royal">
+<h1>Chapter 2: Lead Routing</h1>
+<div class="chapter-tag">
+<p>PART I · CHAPTER 2</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Write routing rules with a condition, destination and time
+limit.</li>
+<li>Run one triage queue with a named owner.</li>
+<li>Check AI classification on the first twenty results.</li>
+</ul>
+</div>
+<p>Routing decides who sees a lead first. Poor routing causes the common
+failures: a lead waits a day for an answer, two people reply to the same
+person, or an enquiry about a service you do not offer sits in a queue.
+A routing rule is a short, written decision that anyone on the team can
+apply the same way.</p>
+<h2 id="write-the-routing-rules">Write the routing rules</h2>
+<p>A routing rule has three parts: a condition, a destination and a time
+limit. For example:</p>
+<ul>
+<li><strong>If</strong> the enquiry asks for a quote for the product
+line A, <strong>then</strong> route to the lead owner for A,
+<strong>within</strong> one working hour.</li>
+<li><strong>If</strong> the enquiry is about an existing customer’s
+order, <strong>then</strong> route to service, <strong>within</strong>
+four working hours.</li>
+<li><strong>If</strong> the enquiry matches no rule,
+<strong>then</strong> route to the lead owner for triage,
+<strong>within</strong> two working hours.</li>
+</ul>
+<p>Keep the rules to the number you can remember. Most small teams need
+between four and eight.</p>
+<h2 id="the-triage-queue">The triage queue</h2>
+<p>Every enquiry enters one queue, even if it arrives through many
+channels. The queue has a single owner who checks it at fixed times, and
+anything older than the time limit is escalated. A queue with many
+owners has no owner.</p>
+<h2 id="classification-with-ai">Classification with AI</h2>
+<p>AI can suggest a category for each enquiry from your list. The rule
+is that it suggests and the triage owner decides. Use a prompt like this
+one, and check the first twenty results before relying on the
+suggestion.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Classify the enquiry below into one of these categories only: [list your categories]. If it matches none, choose TRIAGE. Give the category, a confidence of High, Medium or Low, and the words in the enquiry that support your choice. Enquiry: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="fair-distribution">Fair distribution</h2>
+<p>When several people can take the same type of lead, use a simple
+rule: round-robin for equal-value leads, or a fixed owner for an account
+that already has a relationship. Record which rule applied. Changing the
+rule without writing it down causes disputes.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical training company (“Skillhouse”, a fictional name)
+had four enquiry channels and one person checking them, irregularly. The
+owner wrote six routing rules and a two-hour triage limit. The first
+month, the number of enquiries waiting longer than the limit fell in her
+own log from most days to a few per week. The rules were reviewed after
+the first month and one rule was split into two.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Routing rules exist, each with
+condition, destination and time limit.</label></li>
+<li><label><input type="checkbox"></input>One queue and one named triage
+owner.</label></li>
+<li><label><input type="checkbox"></input>AI classification is checked on the
+first twenty results.</label></li>
+<li><label><input type="checkbox"></input>The fair-distribution rule is
+written.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Routing by who is free, not by rule.</strong></li>
+<li><strong>Too many rules to remember.</strong></li>
+<li><strong>No escalation when the limit passes.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Four to eight rules are enough for most teams.</li>
+<li>One queue, one triage owner.</li>
+<li>Escalate when the time limit passes.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write six routing rules for your enquiry channels and test them on
+twenty synthetic enquiries.</p>
+</div>
+</div>
+</section>
+<p><em>This is a sample. The full edition contains all chapters,
+references and the glossary.</em></p>
+</body>
+</html>

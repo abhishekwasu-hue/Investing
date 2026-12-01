@@ -1,0 +1,88 @@
+[
+ {
+  "id": "eb006-month-end-close",
+  "title": "The month-end close",
+  "subtitle": "Three working days; owner signs (Chapter 7)",
+  "steps": [
+   {
+    "title": "Collect",
+    "text": "All documents for the month; bank feeds complete.",
+    "color": "royal"
+   },
+   {
+    "title": "Reconcile",
+    "text": "Each bank account to its statement; differences explained.",
+    "color": "emerald"
+   },
+   {
+    "title": "Process",
+    "text": "Approved payables and receivables recorded.",
+    "color": "purple"
+   },
+   {
+    "title": "Clear unknowns",
+    "text": "Unknown category cleared or documented.",
+    "color": "orange"
+   },
+   {
+    "title": "Review and sign",
+    "text": "Management summary from reconciled figures; owner signs.",
+    "color": "navy"
+   }
+  ]
+ },
+ {
+  "id": "eb006-three-way-match",
+  "title": "Three-way match before payment",
+  "subtitle": "Purchase order, confirmation, invoice (Chapter 6)",
+  "steps": [
+   {
+    "title": "Purchase order",
+    "text": "What was agreed: item, quantity, price.",
+    "color": "royal"
+   },
+   {
+    "title": "Confirmation",
+    "text": "What was received or delivered.",
+    "color": "purple"
+   },
+   {
+    "title": "Invoice",
+    "text": "What is being charged.",
+    "color": "orange"
+   },
+   {
+    "title": "Agree?",
+    "text": "All three agree: pay. Any difference: query first.",
+    "color": "emerald"
+   }
+  ]
+ },
+ {
+  "id": "eb006-capture-routine",
+  "title": "Document capture routine",
+  "subtitle": "Status for every document (Chapter 3)",
+  "steps": [
+   {
+    "title": "Collect",
+    "text": "Weekly, into one inbox.",
+    "color": "royal"
+   },
+   {
+    "title": "Name",
+    "text": "One naming pattern for every file.",
+    "color": "purple"
+   },
+   {
+    "title": "Draft fields",
+    "text": "AI drafts date, supplier, amounts.",
+    "color": "orange"
+   },
+   {
+    "title": "Check by hand",
+    "text": "Net plus tax equals total, else query.",
+    "color": "emerald"
+   }
+  ]
+ }
+]

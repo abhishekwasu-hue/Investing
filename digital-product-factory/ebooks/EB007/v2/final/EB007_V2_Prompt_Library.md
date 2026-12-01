@@ -1,0 +1,108 @@
+# EB007 V2 Prompt Library (extracted from the book)
+
+Every prompt was copied from the book. None has been run against a live AI service in this environment. Record your own test results. Before pasting any prompt, follow its input-safety line.
+
+## Prompt 1 (source: ch02-product-data-quality.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here are product records (CSV below) and the product data standard. For each record, list each breach of the standard by row number and field, with the rule breached. Do not correct any value. List possible duplicates as pairs of row numbers with the reason. Standard: [paste]. Records: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 2 (source: ch03-demand-and-replenishment-basics.md)
+
+```
+For item [name], here are the last eight weeks of sales (listed): [paste]. Lead time (weeks): [number]. Safety stock (units): [number]. Stock on hand: [number]. On order: [number]. Calculate the four-week moving average, lead time demand, reorder point and the position against it. Show each step's arithmetic. Do not change the safety stock. Flag any week marked as a promotion: [paste notes].
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 3 (source: ch04-purchase-orders-and-approvals.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Draft purchase orders grouped by supplier from these flagged items: [paste item, quantity to order, agreed unit cost with date]. Supplier minimum orders: [paste]. For each supplier, show the line total (quantity times unit cost), the order total, and whether the minimum is met. Do not change quantities or prices. Mark any line missing a unit cost as MISSING.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 4 (source: ch05-stock-counts-and-shrinkage.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From this count sheet (item, system quantity, counted quantity, unit cost), calculate each variance (counted minus system), the value of each variance (variance times unit cost), and the total. List items with a value above [threshold]. Do not assign a cause. Count sheet: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 5 (source: ch06-pricing-guardrails-and-clearance.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Compare these three price lists by SKU: price list (approved), till export, online listing. For each SKU where any two differ, list the three prices and the difference between the approved price and each other. Do not decide which price is correct. Lists: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 6 (source: ch06-pricing-guardrails-and-clearance.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+For SKU [code], unit cost [amount], proposed clearance prices [list]. For each price, calculate the gross margin per unit (price minus cost) and the margin percentage (margin divided by price), with arithmetic. Mark any price below cost. Do not recommend a price.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 7 (source: ch07-omnichannel-stock.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Compare these stock counts by SKU: source count, shop channel, online channel, marketplace channel. For each SKU where any channel differs from the source, list the difference by channel and the value difference using unit cost (show arithmetic). Do not change any count. Data: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 8 (source: ch08-returns-and-exchanges.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Policy: [paste return conditions]. Return request: [paste order details, reason, days since purchase, item condition as reported]. Classify as ELIGIBLE, NOT ELIGIBLE or NEEDS REVIEW. Quote the policy condition used. If the policy does not cover the case, choose NEEDS REVIEW. Do not promise a refund.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 9 (source: ch08-returns-and-exchanges.md)
+
+```
+Write a reply under 80 words for this return outcome: [outcome, amount or exchange item, next step, date]. Use only these facts. Do not add any term not listed.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 10 (source: ch09-customer-messages-and-consent.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here is a message template with its merge fields (below) and the list of fields available in our order record. For each merge field, state whether it is needed for this message type, and list any field that is used but not needed. Do not add fields. Template: [paste] Fields: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 11 (source: ch10-governance-and-the-90-day-rollout.md)
+
+```
+From this log of the first 60 days (automation name, runs, failures, errors reaching customers, approvals returned), produce a summary table with each measure, its value, and the arithmetic for any rate. Do not state causes or recommend a decision. Log: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+```
+
+Status: UNTESTED in this environment.

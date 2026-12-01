@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Bonus Prompt Pack — EB001</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{--ink:#1d2433;--muted:#5b6475;--accent:#1F4E79;--green:#1b7f4b;--red:#b3261e;--paper:#fff;--soft:#f3f6fa}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.5pt;background:var(--paper);margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:22pt;margin:0 0 14pt;border-bottom:3px solid var(--accent);padding-bottom:8pt;page-break-before:always}
+h1.first{page-break-before:avoid}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 7pt}
+a{color:var(--accent);text-decoration:none}
+pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:9pt;background:var(--soft);padding:0 2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:8pt 0 10pt;font-size:9pt;page-break-inside:auto}
+th{background:var(--accent);color:#fff;text-align:left;padding:4pt 6pt;font-family:"Helvetica Neue",Arial,sans-serif}
+td{border-bottom:1px solid #d8dee8;padding:4pt 6pt;vertical-align:top}
+tr{page-break-inside:avoid}
+blockquote{border-left:3px solid var(--green);margin:8pt 0;padding:4pt 10pt;background:#eef7f1}
+ul,ol{margin:0 0 8pt 18pt;padding:0}li{margin-bottom:3pt}
+ul.task-list{list-style:none;margin-left:0}
+ul.task-list li input{margin-right:6pt}
+nav#TOC ul{list-style:none;margin-left:0;padding-left:0}
+nav#TOC>ul>li{margin:4pt 0;font-family:"Helvetica Neue",Arial,sans-serif}
+nav#TOC ul ul{margin-left:14pt;font-size:9.5pt}
+.hyp{font-style:italic;color:var(--muted)}
+.ref li{margin-bottom:6pt}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Bonus Prompt Pack — EB001</h1>
+</header>
+<h1 id="bonus-prompt-pack-for-eb001">Bonus: Prompt Pack for EB001</h1>
+<p>Each prompt below was drafted for this edition. <strong>Not tested
+against live AI tools during production.</strong> Test each on your own
+examples, record the result date and tool version, and keep a human
+reviewer in the loop.</p>
+<h2 id="p01-rewrite-for-a-specific-reader">P01 Rewrite for a specific
+reader</h2>
+<pre><code>You are an assistant helping a small business owner write clearly.
+Rewrite the text below for a customer who is not an expert. Keep every fact unchanged.
+Use short sentences. Maximum 150 words. Do not add new information.
+If a fact seems missing, list it under &quot;Questions&quot; after the rewrite.
+Text: [paste text]</code></pre>
+<h2 id="p02-sort-and-draft-replies">P02 Sort and draft replies</h2>
+<pre><code>Context: [paste business facts sheet section]
+For each customer message below:
+1. Label it as one of: PRICING, DELIVERY, RETURNS, COMPLAINT, OTHER.
+2. Draft a reply in under 100 words using only the context above.
+3. If the context does not answer the question, write &quot;NEEDS HUMAN&quot; and do not draft.
+Output as a table with columns: Message number, Label, Draft reply, Flag.
+Messages: [paste]</code></pre>
+<h2 id="p03-summary-with-source-quotes">P03 Summary with source
+quotes</h2>
+<pre><code>Summarise the document below in five bullet points for a business owner.
+After each bullet, quote the sentence from the document that supports it.
+If you cannot find support, write &quot;NOT IN DOCUMENT&quot; instead of guessing.
+Document: [paste text]</code></pre>
+<h2 id="p04-convert-notes-to-a-table">P04 Convert notes to a table</h2>
+<pre><code>Convert the notes below into a table with columns: Date, Customer, Item, Amount, Status.
+Do not calculate totals. If a field is missing, write &quot;?&quot; in that cell.
+Notes: [paste notes]</code></pre>
+<h2 id="p05-review-customer-reviews-by-theme">P05 Review customer
+reviews by theme</h2>
+<pre><code>I have pasted the text of reviews below.
+Group the reviews by theme. For each theme, give a count of reviews that mention it and quote one short phrase.
+Do not estimate counts if you cannot count them; say &quot;cannot count&quot; instead.
+Do not add information that is not in the reviews.
+Reviews: [paste]</code></pre>
+<h2 id="p06-brand-safe-social-posts">P06 Brand-safe social posts</h2>
+<pre><code>Brand facts (use only these facts): [paste]
+Brand voice: [three words]. Avoid: [three words]. Forbidden claims: [list].
+Create: one Instagram caption under 80 words with a question at the end; one Facebook post under 120 words; one email subject line and preview text under 90 characters total.
+Do not add any statistic, award or testimonial that is not in the brand facts. If a detail is missing, write &quot;MISSING: [detail]&quot;.</code></pre>
+<h2 id="p07-first-reply-to-an-enquiry">P07 First reply to an
+enquiry</h2>
+<pre><code>Business facts: [paste price list, lead times and service areas].
+Enquiry: [paste].
+Write a reply that thanks the customer in one sentence, answers only questions covered by the facts, asks up to two qualifying questions (budget range, deadline), and states that a person will confirm the quote within [time].
+Under 120 words. If the enquiry asks for something not in the facts, write &quot;NEEDS HUMAN&quot; and list what is missing.</code></pre>
+<h2 id="p08-follow-up-sequence">P08 Follow-up sequence</h2>
+<pre><code>Customer first name: [name]. Quote sent on [date] for [item], value [amount in your currency].
+Write three follow-ups: Day 3 check-in; Day 7 one specific benefit from the quote, no pressure; Day 14 final message offering to close the enquiry.
+Use only the facts above. Under 80 words each.</code></pre>
+<h2 id="p09-customer-complaint-summary-for-a-manager">P09 Customer
+complaint summary for a manager</h2>
+<pre><code>Summarise this complaint thread in five lines: 1. What happened (dates and facts only). 2. What the customer asked for. 3. What we have already offered. 4. Risk level: low, medium or high, with one reason. 5. Suggested next step for a human.
+Quote the customer&#39;s exact words for any claim about what they said.
+Thread: [paste]</code></pre>
+<h2 id="p10-routine-reply-from-a-knowledge-base">P10 Routine reply from
+a knowledge base</h2>
+<pre><code>Knowledge base (use only this): [paste relevant section].
+Customer message: [paste].
+Write a reply under 100 words, friendly and professional. If the answer is not in the knowledge base, reply with exactly: &quot;ESCALATE: [reason]&quot;.
+Do not promise refunds, compensation or dates that are not in the knowledge base.</code></pre>
+<h2 id="p11-categorise-bank-rows-for-review">P11 Categorise bank rows
+for review</h2>
+<pre><code>Categories (use only these): Sales, Supplies, Rent, Utilities, Software, Travel, Bank charges, Owner transfer, Unknown.
+For each row return: Date, Description (unchanged), Suggested category, Confidence (High/Medium/Low), Reason in 10 words.
+Mark Low when the description is unclear. Do not decide tax treatment.
+Rows: [paste, with personal account details removed]</code></pre>
+<h2 id="p12-weekly-pipeline-check">P12 Weekly pipeline check</h2>
+<pre><code>Pipeline export (CSV below). Today is [date].
+1. List leads with no contact in the last 7 days.
+2. Count leads and total value by stage. Show your arithmetic.
+3. Suggest one action per lead: call, send follow-up, close, or no action.
+Do not invent any value not in the export. CSV: [paste]</code></pre>
+<h2 id="p13-sop-from-rough-notes">P13 SOP from rough notes</h2>
+<pre><code>Rough notes on how we [describe task]: [paste].
+Produce a one-page SOP with headings: Purpose, Owner, Steps (numbered), Checks, Exceptions.
+Do not add steps not in my notes. Put missing information in &quot;To confirm&quot;.</code></pre>
+<h2 id="p14-meeting-notes-to-actions">P14 Meeting notes to actions</h2>
+<pre><code>Meeting notes: [paste].
+Produce: 1. Decisions made (quoting the note). 2. Action items table: Task, Owner (&quot;NOT STATED&quot; if missing), Due date (&quot;NOT STATED&quot; if missing). 3. Open questions.
+Do not add any decision or owner that is not in the notes.</code></pre>
+<h2 id="p15-find-personal-data-before-sharing">P15 Find personal data
+before sharing</h2>
+<pre><code>Scan the text below for personal data: names, phone numbers, email addresses, postal addresses, account numbers, ID numbers, dates of birth.
+Return each item with its line number and a suggested placeholder. Show only the first two characters of each value followed by asterisks.
+Text: [paste]</code></pre>
+<h2 id="p16-log-analysis-for-roi">P16 Log analysis for ROI</h2>
+<pre><code>Weekly time log for [task], before and after AI use (CSV below).
+1. Average minutes per week for each period, with arithmetic.
+2. Net saving after checking time.
+3. State whether the number of weeks is enough to draw a conclusion, and why.
+Do not extrapolate beyond the data. CSV: [paste]</code></pre>
+</body>
+</html>

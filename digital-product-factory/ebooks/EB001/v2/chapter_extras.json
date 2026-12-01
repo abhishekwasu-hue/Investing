@@ -1,0 +1,285 @@
+{
+ "part": {
+  "1": "I",
+  "2": "I",
+  "3": "I",
+  "4": "I",
+  "5": "II",
+  "6": "II",
+  "7": "II",
+  "8": "II",
+  "9": "II",
+  "10": "II",
+  "11": "II",
+  "12": "III",
+  "13": "III",
+  "14": "III",
+  "15": "IV"
+ },
+ "tag_color": {
+  "I": "royal",
+  "II": "emerald",
+  "III": "orange",
+  "IV": "navy"
+ },
+ "1": {
+  "objectives": [
+   "Explain in plain words what AI can and cannot do for a small business.",
+   "Apply the draft, check, decide cycle to any task.",
+   "Name the three most common AI risks in daily work."
+  ],
+  "figure": {
+   "after": "The working rule: draft, check, decide",
+   "svg": "04-draft-check-decide",
+   "caption": "Figure 1.1 — Every AI task in this book follows draft, check, decide. Conceptual diagram."
+  },
+  "figure2": {
+   "after": "What the research says about adoption, and what it does not say",
+   "svg": "11-chart-function-use",
+   "caption": "Figure 1.2 — Share of 2,121 small business owners using AI by function. Bookipi 2026, self-reported, collected October 2025. Verified primary source."
+  },
+  "takeaways": [
+   "AI drafts quickly, but it cannot know your business or be accountable for a result.",
+   "Every output that reaches a customer, supplier or bank needs a named human check.",
+   "Adoption figures show where others use AI, not whether it pays off for you; Chapter 14 shows how to measure that."
+  ],
+  "assignment": "Pick one repetitive task you did this week. Write it as a one-line brief, run it through a chat assistant on a synthetic example, and list every statement in the output that needs a source before you could use it."
+ },
+ "2": {
+  "objectives": [
+   "Score your recurring tasks on four factors.",
+   "Identify the data and records you need before starting.",
+   "Set one measurable goal with a baseline."
+  ],
+  "figure": {
+   "after": "Step 2: Score each task",
+   "svg": "01-readiness-factors",
+   "caption": "Figure 2.1 — The four scoring factors and the profile of a good first task. Conceptual diagram."
+  },
+  "takeaways": [
+   "A good first task has high time and repeatability, and low error cost and data sensitivity.",
+   "Your data must be findable before any tool can use it.",
+   "A goal without a baseline cannot show whether AI helped."
+  ],
+  "assignment": "Score your five most frequent tasks on the four factors. Choose one for the 90-day plan and write its baseline measure, using two weeks of timing."
+ },
+ "3": {
+  "objectives": [
+   "Use four questions to narrow the tool categories.",
+   "Record price, data terms and exit options with a date.",
+   "Run a fair five-task trial before choosing."
+  ],
+  "figure": {
+   "after": "The four questions",
+   "svg": "02-tool-selection",
+   "caption": "Figure 3.1 — From four questions to a tool category. Conceptual diagram."
+  },
+  "takeaways": [
+   "Start from the task and the data, not from the brand.",
+   "Read the vendor's own data terms and price page on the day you decide, and record the date.",
+   "The trial on your own examples outranks any comparison table, including this one."
+  ],
+  "assignment": "Complete the comparison worksheet for two tools in the business toolkit. Include the date you read each price and data term, and the trial score for five synthetic tasks."
+ },
+ "4": {
+  "objectives": [
+   "Build prompts from five parts: role, context, task, constraints, format.",
+   "Write a prompt that states what to do when information is missing.",
+   "Keep a prompt library with test records."
+  ],
+  "figure": {
+   "after": "The five-part prompt",
+   "svg": "03-prompt-structure",
+   "caption": "Figure 4.1 — The five-part prompt structure, with an example. Conceptual diagram."
+  },
+  "takeaways": [
+   "Missing context causes most poor output; the facts sheet solves it.",
+   "Tell the tool what to do when it does not know. Ask it to flag gaps.",
+   "A prompt is only reliable after it has been tested on several real examples and recorded."
+  ],
+  "assignment": "Rewrite one prompt you use. Add the five parts and a 'do not guess' rule. Run both versions on three synthetic examples and record which output needed fewer corrections."
+ },
+ "5": {
+  "objectives": [
+   "Organise public and internal sources into one research register.",
+   "Use AI to group evidence without inventing counts.",
+   "Turn research into one testable gap statement."
+  ],
+  "takeaways": [
+   "Every market fact needs a source you have opened, with a date.",
+   "AI can count only what you give it; check two counts by hand.",
+   "A gap is a testable sentence, not an opinion."
+  ],
+  "assignment": "Build a source register with at least eight entries for your market. Use the gap sentence format from the chapter and name the test you will run."
+ },
+ "6": {
+  "objectives": [
+   "Plan AI-assisted content with a brief, a claims check and an approval.",
+   "Separate facts from claims in every draft.",
+   "Measure marketing by response and outcome, not activity."
+  ],
+  "figure": {
+   "after": "Where AI creates risk",
+   "svg": "04-draft-check-decide",
+   "caption": "Figure 6.1 — The content production check: draft, check every claim, then decide. Conceptual diagram."
+  },
+  "takeaways": [
+   "Claims are the highest-risk part of marketing; verify each one.",
+   "Volume is not strategy: measure responses against your offer.",
+   "Approval is a human step with a named owner."
+  ],
+  "assignment": "Write one social post and one email from a synthetic fact sheet. List every claim and mark its source. Remove any claim without one and record what changed."
+ },
+ "7": {
+  "objectives": [
+   "Map the sales sequence and find the slowest step.",
+   "Qualify leads with a fixed rubric and quoted evidence.",
+   "Run a weekly pipeline check with recalculated totals."
+  ],
+  "figure": {
+   "after": "Map your sales sequence",
+   "svg": "05-sales-pipeline",
+   "caption": "Figure 7.1 — A six-stage sales pipeline with a next-step rule. Conceptual diagram."
+  },
+  "takeaways": [
+   "Speed to first reply and follow-up are usually the best places to start.",
+   "Every lead needs a next step and a date.",
+   "Totals reported by AI must be recomputed before use."
+  ],
+  "assignment": "Map your sales stages with the time each one takes. Build a pipeline list of ten synthetic leads and run the weekly check, recalculating every total by hand."
+ },
+ "8": {
+  "objectives": [
+   "Sort enquiries into routine, judgement and escalation lanes.",
+   "Build a knowledge base with dates and owners.",
+   "Monitor quality with a fixed sample and a scorecard."
+  ],
+  "figure": {
+   "after": "Sort enquiries into three lanes",
+   "svg": "06-support-lanes",
+   "caption": "Figure 8.1 — Three support lanes and who answers each. Conceptual diagram."
+  },
+  "figure2": {
+   "after": "Measuring customer service",
+   "svg": "12-chart-barriers",
+   "caption": "Figure 8.2 — Biggest barrier to AI use: cost or unclear ROI, integration, data or privacy. Bookipi 2026; asked of a subset of 280 responses only; self-reported; not representative of all businesses."
+  },
+  "takeaways": [
+   "Decide the lane before drafting; the AI suggests, the owner sets the rule.",
+   "Use only approved facts; escalate anything without one.",
+   "Sample replies every week, including those sent without changes."
+  ],
+  "assignment": "Write five knowledge-base answers for a synthetic shop with dates and owners. Test each lane with three synthetic messages and record the lane each message landed in."
+ },
+ "9": {
+  "objectives": [
+   "Read a cash-flow table and recalculate closing cash.",
+   "Separate AI-assisted categorisation from tax decisions.",
+   "Use a monthly review routine with reconciliation."
+  ],
+  "figure": {
+   "after": "Step 1: Build a cash-flow view",
+   "svg": "07-cashflow-formula",
+   "caption": "Figure 9.1 — Closing cash equals opening cash plus cash in minus cash out. Worked example is hypothetical."
+  },
+  "takeaways": [
+   "Cash is not profit: track money that actually moved.",
+   "Every Low-confidence line is reviewed by a person.",
+   "Tax treatment and filing belong to a qualified professional."
+  ],
+  "assignment": "Build a 3-month cash-flow table for a synthetic business with the worksheet, recalculate each closing balance by hand, and write three plain-language sentences about the largest movement."
+ },
+ "10": {
+  "objectives": [
+   "Turn a process into an SOP with checks and exceptions.",
+   "Recalculate stock figures from supplied data.",
+   "Build a weekly operations checklist with owners."
+  ],
+  "takeaways": [
+   "An SOP written from observation beats one written from imagination.",
+   "Recalculate every quantity and total the AI reports.",
+   "Exceptions need a named owner and a response time."
+  ],
+  "assignment": "Write an SOP for one task you run, from observation, with a 'To confirm' list. Test it with a colleague and record which step was missing."
+ },
+ "11": {
+  "objectives": [
+   "Choose three friction points and measure them.",
+   "Protect focus by batching AI requests.",
+   "Measure time saved net of correction time."
+  ],
+  "takeaways": [
+   "Measure net time saved: time saved minus time spent correcting.",
+   "Use two good tools consistently rather than six sometimes.",
+   "Check every summary against its source."
+  ],
+  "assignment": "Time three weekly tasks for two weeks. Apply one AI prompt to one of them and record net saving after corrections."
+ },
+ "12": {
+  "objectives": [
+   "Design an automation as trigger, check, action and log.",
+   "Mark every point where a person must approve.",
+   "Test an automation with the standard cases before going live."
+  ],
+  "takeaways": [
+   "Automate only processes you already run well by hand.",
+   "Every automation needs a log, an owner and a tested switch-off step.",
+   "Customer messages and money movements keep a human approval point."
+  ],
+  "assignment": "Design a four-part automation card for a synthetic enquiry form. List its test cases: normal, missing field, duplicate, human route. Do not build it yet."
+ },
+ "13": {
+  "objectives": [
+   "Classify data into four classes and apply the default rule.",
+   "Redact before any AI use.",
+   "Write a one-page staff rule that someone will follow."
+  ],
+  "figure": {
+   "after": "Classify your data",
+   "svg": "09-data-classes",
+   "caption": "Figure 13.1 — Four data classes and their default rules. Conceptual diagram."
+  },
+  "takeaways": [
+   "When in doubt, treat data as the stricter class.",
+   "Redact in a copy of the file before pasting anything.",
+   "Vendor data-use terms are read on the vendor's site, and dated."
+  ],
+  "assignment": "Classify the data your business holds into the four classes. Write the staff rule for the two classes you handle most."
+ },
+ "14": {
+  "objectives": [
+   "Include checking time in the cost of AI.",
+   "Calculate net monthly benefit with the worksheet.",
+   "Make a continue, revise or stop decision from measured data."
+  ],
+  "figure": {
+   "after": "Step 2: Define the benefit",
+   "svg": "08-roi-logic",
+   "caption": "Figure 14.1 — From measured hours to monthly net benefit. Conceptual diagram; example arithmetic is hypothetical."
+  },
+  "takeaways": [
+   "Checking time is a real cost; count it.",
+   "Net benefit is money; the ROI ratio is a separate number.",
+   "Decide on a fixed period, not on one good or bad week."
+  ],
+  "assignment": "Use the ROI calculator with your own timed log for two weeks before and two weeks after. Record the net monthly benefit and the decision."
+ },
+ "15": {
+  "objectives": [
+   "Plan a 90-day roadmap with one process at a time.",
+   "Write exit checks for each phase.",
+   "Set up a governance page with named owners."
+  ],
+  "figure": {
+   "after": "The principle: one process, then the next",
+   "svg": "10-roadmap-90-days",
+   "caption": "Figure 15.1 — The 90-day roadmap with an exit check for each phase. Conceptual diagram."
+  },
+  "takeaways": [
+   "One process at a time; extend only after an exit check passes.",
+   "Every phase ends with a written check.",
+   "The governance page names who approves tools, data and decisions."
+  ],
+  "assignment": "Complete the 90-day planner in the toolkit for one process. Write the exit check for each phase and name the person who decides continue, revise or stop."
+ }
+}

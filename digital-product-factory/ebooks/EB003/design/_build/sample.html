@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>100 Practical AI Workflows for Business — Sample</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{--ink:#1d2433;--muted:#5b6475;--accent:#b5542d;--soft:#f3f6fa}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.5pt;background:#fff;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:22pt;margin:0 0 14pt;border-bottom:3px solid var(--accent);padding-bottom:8pt;page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 7pt}
+a{color:var(--accent);text-decoration:none}
+pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:9pt;background:var(--soft);padding:0 2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:8pt 0 10pt;font-size:9pt}
+th{background:var(--accent);color:#fff;text-align:left;padding:4pt 6pt;font-family:"Helvetica Neue",Arial,sans-serif}
+td{border-bottom:1px solid #d8dee8;padding:4pt 6pt;vertical-align:top}
+tr{page-break-inside:avoid}
+blockquote{border-left:3px solid #1b7f4b;margin:8pt 0;padding:4pt 10pt;background:#eef7f1}
+ul,ol{margin:0 0 8pt 18pt;padding:0}li{margin-bottom:3pt}
+nav#TOC ul{list-style:none;margin-left:0;padding-left:0}
+nav#TOC>ul>li{margin:4pt 0;font-family:"Helvetica Neue",Arial,sans-serif}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">100 Practical AI Workflows for Business — Sample</h1>
+</header>
+<h1 id="about-this-book">About this book</h1>
+<p>This book is a catalogue of 100 business workflows. Each workflow is
+a short, repeatable recipe: when to use it, the steps, the human check,
+one measure, and a prompt you can adapt.</p>
+<p>It is organised by business function so you can go straight to the
+area that matters. It does not repeat the general method of EB001 (how
+to choose and use AI in a small business); it assumes you have that
+basis, or that you can judge the examples for yourself.</p>
+<p><strong>How to use it.</strong> Pick one workflow from the chapter
+that matches your work. Run it on three real examples, check every
+output, record the time taken, and only then add it to your routine. Do
+not run several workflows at the same time.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>Hypothetical examples are labelled as such. Named companies in
+examples are not real businesses. Figures are quoted from cited sources
+with their stated limitations (see References).</p>
+<p>Prompts in this book were drafted for this edition. Prompts are
+marked <strong>untested</strong> unless a test record is given in the QA
+report. Test each prompt on your own examples before relying on it.</p>
+<p>This book provides general educational guidance. Workflows touching
+money, employment, customer data or legal documents require the human
+review and professional advice described in each workflow.</p>
+<p>Trademarks belong to their owners. Mention of a tool does not imply
+endorsement.</p>
+<h1 id="chapter-1-admin-and-office-workflows">Chapter 1: Admin and
+Office Workflows</h1>
+<p>Administrative work is repetitive, easy to delay and easy to get
+slightly wrong. The workflows in this chapter reduce the effort of inbox
+handling, filing, scheduling and document preparation. Every one ends
+with a human check, because administrative errors often reach a client,
+a supplier or a tax file before anyone notices.</p>
+<h2 id="1-inbox-triage-into-five-folders">1. Inbox triage into five
+folders</h2>
+<p><strong>When:</strong> the inbox holds more than fifty unsorted
+messages at the start of the day. <strong>Steps:</strong> 1) Paste the
+subject lines and first two lines of each message (remove personal
+details). 2) Assign each message to one of five folders: Action today,
+Reply this week, Waiting on others, Reference, Ignore. 3) Review the
+Action today folder yourself before opening anything else.
+<strong>Check:</strong> no message from a customer or supplier is placed
+in Ignore without you reading it. <strong>Measure:</strong> minutes from
+opening the inbox to the first completed action. <strong>Prompt
+(untested in this environment):</strong></p>
+<pre><code>Sort these email subject lines and first lines into five folders: Action today, Reply this week, Waiting on others, Reference, Ignore. Return a table with columns: Item number, Folder, Reason in under 10 words. If unsure, choose Action today and say why. Items: [paste]</code></pre>
+<h2 id="2-policy-based-reply-from-a-source-note">2. Policy-based reply
+from a source note</h2>
+<p><strong>When:</strong> a customer asks a question that a written
+policy answers. <strong>Steps:</strong> 1) Paste the policy paragraph
+only. 2) Ask for a reply that uses only that paragraph. 3) Send after
+confirming the policy is current. <strong>Check:</strong> every fact in
+the reply appears in the pasted policy; the policy date is checked.
+<strong>Measure:</strong> minutes per reply, and the number of follow-up
+questions from the same customer. <strong>Prompt (untested in this
+environment):</strong></p>
+<pre><code>Use only the policy text below. Write a reply to the customer question in under 100 words. If the policy does not answer the question, reply with &quot;NOT COVERED: [question]&quot; instead. Policy: [paste] Question: [paste]</code></pre>
+<h2 id="3-week-calendar-summary">3. Week calendar summary</h2>
+<p><strong>When:</strong> every Monday before the first meeting.
+<strong>Steps:</strong> 1) Export the calendar events for the week as
+plain text (title, start, end, location). 2) Ask for a day-by-day
+summary and a list of clashes. 3) Confirm each clash manually before
+moving anything. <strong>Check:</strong> the total meeting hours match
+the export. <strong>Measure:</strong> minutes spent on weekly planning,
+before and after. <strong>Prompt (untested in this
+environment):</strong></p>
+<pre><code>Here are my calendar events for the week (plain text below). List: 1) day-by-day summary, 2) overlapping events, 3) total hours in meetings per day. Show arithmetic for totals. Events: [paste]</code></pre>
+<h2 id="4-meeting-agenda-from-an-open-issues-list">4. Meeting agenda
+from an open-issues list</h2>
+<p><strong>When:</strong> a recurring meeting needs a fixed agenda.
+<strong>Steps:</strong> 1) Paste the open issues with owner and age. 2)
+Ask for an agenda with time boxes that sum to the meeting length. 3)
+Edit the order yourself based on priority. <strong>Check:</strong> time
+boxes sum to the meeting length; every open issue is on the agenda or
+marked deferred. <strong>Measure:</strong> number of open issues older
+than 30 days. <strong>Prompt (untested in this
+environment):</strong></p>
+<pre><code>Create a 45-minute meeting agenda from these open issues (owner and age given). Time boxes must total 45 minutes. Include every issue, either on the agenda or in a &quot;Deferred&quot; list with a reason. Issues: [paste]</code></pre>
+<h2 id="5-receipt-list-to-reimbursement-table">5. Receipt list to
+reimbursement table</h2>
+<p><strong>When:</strong> an employee or owner has a folder of receipts
+to submit. <strong>Steps:</strong> 1) Type each receipt’s date,
+supplier, amount and purpose from the image. 2) Ask for a table with
+totals. 3) Check each total against the receipts.
+<strong>Check:</strong> the sum equals the total you calculate yourself;
+any receipt without a purpose is flagged. This workflow does not decide
+whether an expense is deductible. <strong>Measure:</strong> minutes per
+month spent on reimbursements. <strong>Prompt (untested in this
+environment):</strong></p>
+<pre><code>From the receipt list below, create a table: Date, Supplier, Amount, Purpose, Missing info. Add a total row with the arithmetic shown. Do not judge whether any expense is allowed. Receipts: [paste]</code></pre>
+<h2 id="6-contract-clause-finder-with-a-legal-flag">6. Contract clause
+finder with a legal flag</h2>
+<p><strong>When:</strong> you need to locate clauses on payment,
+termination or liability in a contract you have been given.
+<strong>Steps:</strong> 1) Paste the contract text. 2) Ask for the
+clause numbers and short quotes for each topic. 3) Pass every located
+clause to a qualified professional before relying on it.
+<strong>Check:</strong> every quote appears word-for-word in the
+contract. Output is a finding list, not advice.
+<strong>Measure:</strong> minutes to locate clauses before a lawyer
+review. <strong>Prompt (untested in this environment):</strong></p>
+<pre><code>In the contract text below, find clauses about: payment terms, termination, liability limits, and governing law. For each: clause number, a verbatim quote of up to 40 words, and the words &quot;FOR PROFESSIONAL REVIEW&quot;. Do not interpret or advise. Contract: [paste]</code></pre>
+<h2 id="7-job-description-from-a-role-brief">7. Job description from a
+role brief</h2>
+<p><strong>When:</strong> you are recruiting for a defined role.
+<strong>Steps:</strong> 1) Write the role brief in five bullets:
+purpose, main tasks, required skills, location and hours, and pay range
+(if set). 2) Ask for a draft description with those facts only. 3)
+Remove any requirement you cannot justify from the work.
+<strong>Check:</strong> no requirement is added that is not in the
+brief; the pay range matches your approved figure.
+<strong>Measure:</strong> days from brief to published advert.
+<strong>Prompt (untested in this environment):</strong></p>
+<pre><code>Write a job description from this brief only: [paste five bullets]. Sections: Purpose, Responsibilities, Essential skills, Desirable skills, Working arrangement. Do not add requirements not in the brief. Use inclusive language and plain English.</code></pre>
+<h2 id="8-file-naming-check">8. File naming check</h2>
+<p><strong>When:</strong> a shared folder has inconsistent file names.
+<strong>Steps:</strong> 1) Paste the file names. 2) Ask for a list of
+files that break your convention, with a suggested name. 3) Rename files
+yourself after checking the suggestions. <strong>Check:</strong> no file
+is renamed without checking its content; duplicates are listed, not
+deleted. <strong>Measure:</strong> number of files that do not match the
+convention per month. <strong>Prompt (untested in this
+environment):</strong></p>
+<pre><code>Our convention: YYYY-MM-DD_Client_Document-type_vN. Check each file name below. Return only the names that break the convention, with a suggested corrected name, and a note on any duplicate. Do not change anything. Names: [paste]</code></pre>
+<h2 id="9-recurring-checklist-generator">9. Recurring checklist
+generator</h2>
+<p><strong>When:</strong> a task repeats monthly and is often forgotten.
+<strong>Steps:</strong> 1) Describe the task in your own words. 2) Ask
+for a checklist with an owner and a due day. 3) Keep the checklist in
+the place where you already work. <strong>Check:</strong> every step is
+one you actually perform; the list matches your real process, not a
+generic one. <strong>Measure:</strong> number of late monthly tasks per
+quarter. <strong>Prompt (untested in this environment):</strong></p>
+<pre><code>Create a monthly checklist for this task: [describe]. Each line: step, owner, due day of the month. Keep to the steps I described; list anything unclear under &quot;To confirm&quot;.</code></pre>
+<h2 id="10-weekly-admin-digest">10. Weekly admin digest</h2>
+<p><strong>When:</strong> you receive many forwarded updates and need
+one summary. <strong>Steps:</strong> 1) Paste the forwarded items
+(remove personal data). 2) Ask for a digest of decisions needed,
+deadlines and information only. 3) Act on each decision item yourself.
+<strong>Check:</strong> each digest line quotes or references its source
+item. <strong>Measure:</strong> minutes spent reading forwarded items
+per week. <strong>Prompt (untested in this environment):</strong></p>
+<pre><code>From the items below, produce a digest with three sections: Decisions needed, Deadlines (with dates as written), For information. Each line must reference the item number. Items: [paste]</code></pre>
+<h1 id="chapter-2-sales-workflows">Chapter 2: Sales Workflows</h1>
+<p>Sales work combines routine tasks (summaries, follow-ups, quotes)
+with judgement (which lead to pursue, what to offer). These workflows
+handle the routine parts and keep the judgement with the seller. None of
+them guarantees a result; each is measured against your own conversion
+and response times.</p>
+<h2 id="11-lead-scoring-from-a-fixed-rubric">11. Lead scoring from a
+fixed rubric</h2>
+<p><strong>When:</strong> enquiries arrive faster than you can qualify
+them. <strong>Steps:</strong> 1) Write a rubric with four criteria, each
+scored 0–2 (for example: budget stated, deadline stated, need matches
+your offer, decision-maker identified). 2) Paste the enquiry text. 3)
+Review every lead scored 5 or more yourself before replying.
+<strong>Check:</strong> each score cites the words in the enquiry that
+justify it; missing information scores 0, not an estimate.
+<strong>Measure:</strong> share of scored leads that become quotes,
+compared with the previous month. <strong>Prompt (untested in this
+environment):</strong></p>
+<pre><code>Score this enquiry on four criteria from the rubric below (0, 1 or 2 each). For each score, quote the words from the enquiry that justify it. If there is no evidence, score 0 and write &quot;no evidence&quot;. Rubric: [paste]. Enquiry: [paste]</code></pre>
+<h2 id="12-proposal-first-draft-from-a-scope-template">12. Proposal
+first draft from a scope template</h2>
+<p><strong>When:</strong> a quote is requested for a service you deliver
+regularly. <strong>Steps:</strong> 1) Fill the scope template with the
+client’s inputs. 2) Ask for a first-draft proposal using only the
+template and the inputs. 3) Check price, dates and exclusions against
+your standard terms. <strong>Check:</strong> the price and dates are
+copied from your approved figures, not generated.
+<strong>Measure:</strong> minutes from enquiry to sent proposal.
+<strong>Prompt (untested in this environment):</strong></p>
+<pre><code>Write a proposal from the scope template and client inputs below. Use only these. Keep the headings: Background, Scope, Exclusions, Timeline, Price (as given), Next step. If a field is missing, write &quot;TO CONFIRM&quot;. Template: [paste] Inputs: [paste]</code></pre>
+<h2 id="13-objection-notes-from-call-notes">13. Objection notes from
+call notes</h2>
+<p><strong>When:</strong> you have notes from several sales calls and
+want to see recurring objections. <strong>Steps:</strong> 1) Paste the
+notes with the call date and outcome. 2) Ask for objections grouped by
+theme, each with the number of calls that raised it. 3) Count two calls
+yourself to confirm the method. <strong>Check:</strong> every count
+matches the notes; themes raised once are not presented as patterns.
+<strong>Measure:</strong> number of calls where the top objection was
+answered in the proposal. <strong>Prompt (untested in this
+environment):</strong></p>
+<pre><code>From the call notes below, group objections by theme. For each theme: the number of calls that raised it, and one short verbatim phrase. Do not create themes from single mentions unless marked &quot;single mention&quot;. Notes: [paste]</code></pre>
+<h2 id="14-call-summary-and-next-steps">14. Call summary and next
+steps</h2>
+<p><strong>When:</strong> immediately after a sales call.
+<strong>Steps:</strong> 1) Paste your rough notes. 2) Ask for a summary
+with agreed next steps and dates. 3) Correct any detail before saving to
+the customer record. <strong>Check:</strong> every next step is one that
+was actually agreed; dates are as spoken. <strong>Measure:</strong>
+share of calls with a recorded next step within 24 hours. <strong>Prompt
+(untested in this environment):</strong></p>
+<pre><code>Summarise this call in five lines: context, customer need, agreed points, open questions, next steps with owners and dates. Only include what is in my notes. Notes: [paste]</code></pre>
+<h2 id="15-quote-variant-comparison">15. Quote variant comparison</h2>
+<p><strong>When:</strong> you want to show two or three options at
+different scope levels. <strong>Steps:</strong> 1) Enter each option’s
+scope items and price in a table. 2) Ask for a comparison table in plain
+language. 3) Check that the differences in the table match your price
+list. <strong>Check:</strong> prices and differences are computed from
+your table; the total of each option is shown with arithmetic.
+<strong>Measure:</strong> share of quotes accepted by option.
+<strong>Prompt (untested in this environment):</strong></p>
+<pre><code>Compare these three quote options. Table: option name, included items, excluded items, total price (show the sum of items). Do not recommend an option. Options: [paste]</code></pre>
+<h2 id="16-win-and-loss-reason-coding">16. Win and loss reason
+coding</h2>
+<p><strong>When:</strong> you have closed deals and want to know why you
+win or lose. <strong>Steps:</strong> 1) Paste closing notes for each
+deal. 2) Ask for a single primary reason from a fixed list you define.
+3) Review the coding of every lost deal yourself.
+<strong>Check:</strong> each code is supported by a quote from the
+notes; “unknown” is allowed. <strong>Measure:</strong> share of losses
+coded to your most common reason, month by month. <strong>Prompt
+(untested in this environment):</strong></p>
+<pre><code>Code each deal&#39;s outcome reason using only this list: price, timing, fit, competitor, no response, other, unknown. For each, quote the note text that supports the code. Deals: [paste]</code></pre>
+<h2 id="17-re-engagement-message-for-dormant-leads">17. Re-engagement
+message for dormant leads</h2>
+<p><strong>When:</strong> leads have not replied for ninety days.
+<strong>Steps:</strong> 1) Select leads by a fixed rule. 2) Ask for a
+short message that refers to their original enquiry. 3) Send only after
+checking that the lead has not opted out. <strong>Check:</strong> no
+message references a detail that is not in the original enquiry;
+opt-outs are excluded. <strong>Measure:</strong> reply rate from the
+re-engagement list. <strong>Prompt (untested in this
+environment):</strong></p>
+<pre><code>Write a re-engagement message under 70 words for this lead. Refer only to the original enquiry text below. Do not offer a discount or any term not listed. Enquiry: [paste]</code></pre>
+<h2 id="18-pitch-in-three-lengths">18. Pitch in three lengths</h2>
+<p><strong>When:</strong> you need a short, medium and long version of
+the same offer. <strong>Steps:</strong> 1) Paste your approved offer
+facts. 2) Ask for a 15-second, 60-second and 3-minute version. 3) Say
+each version aloud once and remove anything you would not say.
+<strong>Check:</strong> every claim matches the approved facts; no
+unverified result appears. <strong>Measure:</strong> number of follow-up
+questions that ask for information already in the pitch. <strong>Prompt
+(untested in this environment):</strong></p>
+<pre><code>Using only the approved facts below, write three pitches: 15 seconds, 60 seconds, 3 minutes. No claims beyond these facts. Facts: [paste]</code></pre>
+<h2 id="19-lead-list-tidy-up">19. Lead list tidy-up</h2>
+<p><strong>When:</strong> your contact list has duplicates and mixed
+formats. <strong>Steps:</strong> 1) Export the list. 2) Ask for
+duplicate pairs and a standard format for names, phones and emails. 3)
+Merge records yourself. <strong>Check:</strong> no record is deleted by
+the tool; all changes are listed for review. <strong>Measure:</strong>
+number of duplicate records per 100 contacts. <strong>Prompt (untested
+in this environment):</strong></p>
+<pre><code>Review this contact list (CSV). List possible duplicates as pairs of row numbers with the reason. Propose standard formats for names, phone numbers and emails. Change nothing. List: [paste]</code></pre>
+<h2 id="20-case-study-outline-from-a-project-record">20. Case-study
+outline from a project record</h2>
+<p><strong>When:</strong> you want to write a case study from a
+completed project. <strong>Steps:</strong> 1) Paste the project record
+with the client’s approval noted. 2) Ask for an outline with
+placeholders where results are missing. 3) Fill results only from
+measured data and written client approval. <strong>Check:</strong> no
+result or quote appears without a source in the record; missing results
+stay as placeholders. <strong>Measure:</strong> number of case studies
+published with client approval on file. <strong>Prompt (untested in this
+environment):</strong></p>
+<pre><code>Create a case-study outline from this project record: Challenge, Approach, Work done, Results, Client quote. For Results and Client quote, write &quot;PLACEHOLDER: [what is needed]&quot; unless the record contains the figure or quote. Record: [paste]</code></pre>
+<hr />
+<p><em>This is a sample of 100 Practical AI Workflows for Business. The
+full book contains all chapters, references and a glossary.</em></p>
+</body>
+</html>

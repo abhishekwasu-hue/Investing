@@ -1,0 +1,9 @@
+Item,Amount,Notes
+Bank statement closing balance,12400,"From statement, date:"
+Add: deposits in transit,800,"Recorded in ledger, not yet in bank"
+Less: outstanding payments,1150,"Recorded in ledger, not yet cleared (enter as positive)"
+Adjusted bank balance,12050,Bank + deposits in transit - outstanding payments
+Ledger closing balance,12050,"From ledger, same date"
+Difference (must be 0),0,"If not zero, explain each item with its document"
+,,
+Note: hypothetical figures in no currency. Replace with your own.,,

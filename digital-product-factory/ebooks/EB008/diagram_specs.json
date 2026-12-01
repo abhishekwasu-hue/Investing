@@ -1,0 +1,83 @@
+[
+ {
+  "id": "eb008-daily-system",
+  "title": "A personal productivity system",
+  "subtitle": "Capture once, decide, focus, review (Chapter 1)",
+  "steps": [
+   {
+    "title": "Capture",
+    "text": "One inbox; every item written once.",
+    "color": "royal"
+   },
+   {
+    "title": "Triage",
+    "text": "Four outcomes for every item.",
+    "color": "purple"
+   },
+   {
+    "title": "Focus",
+    "text": "One protected block for a must-finish task.",
+    "color": "emerald"
+   },
+   {
+    "title": "Review",
+    "text": "Monthly: time audit and rule changes.",
+    "color": "orange"
+   }
+  ]
+ },
+ {
+  "id": "eb008-triage-outcomes",
+  "title": "Four triage outcomes",
+  "subtitle": "'Maybe later' is not an outcome (Chapter 4)",
+  "steps": [
+   {
+    "title": "Do now",
+    "text": "Under two minutes, or due today.",
+    "color": "emerald"
+   },
+   {
+    "title": "Schedule",
+    "text": "Needs a block of time, with a date.",
+    "color": "royal"
+   },
+   {
+    "title": "Delegate",
+    "text": "Brief written, check date set.",
+    "color": "purple"
+   },
+   {
+    "title": "Drop or file",
+    "text": "Not needed, or reference only.",
+    "color": "navy"
+   }
+  ]
+ },
+ {
+  "id": "eb008-delegation-check",
+  "title": "Delegation with a check",
+  "subtitle": "The owner keeps responsibility (Chapter 6)",
+  "steps": [
+   {
+    "title": "Brief",
+    "text": "Task, facts allowed, output format.",
+    "color": "royal"
+   },
+   {
+    "title": "Draft",
+    "text": "A tool produces the first version.",
+    "color": "purple"
+   },
+   {
+    "title": "Number the facts",
+    "text": "Each factual statement listed.",
+    "color": "orange"
+   },
+   {
+    "title": "Check sources",
+    "text": "Open each source; remove what fails.",
+    "color": "emerald"
+   }
+  ]
+ }
+]

@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AI Automation for Retail Businesses</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{--ink:#1d2433;--muted:#5b6475;--accent:#8a3b6b;--soft:#f3f6fa}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.5pt;background:#fff;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:22pt;margin:0 0 14pt;border-bottom:3px solid var(--accent);padding-bottom:8pt;page-break-before:always}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--accent);font-size:13pt;margin:18pt 0 6pt;page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;font-size:11pt;margin:12pt 0 4pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.5pt;margin:10pt 0 3pt;color:#5b6475;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 7pt}
+a{color:var(--accent);text-decoration:none}
+pre{background:var(--soft);border-left:3px solid var(--accent);padding:8pt 10pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:3px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:9pt;background:var(--soft);padding:0 2px}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:8pt 0 10pt;font-size:9pt}
+th{background:var(--accent);color:#fff;text-align:left;padding:4pt 6pt;font-family:"Helvetica Neue",Arial,sans-serif}
+td{border-bottom:1px solid #d8dee8;padding:4pt 6pt;vertical-align:top}
+tr{page-break-inside:avoid}
+blockquote{border-left:3px solid #1b7f4b;margin:8pt 0;padding:4pt 10pt;background:#eef7f1}
+ul,ol{margin:0 0 8pt 18pt;padding:0}li{margin-bottom:3pt}
+nav#TOC ul{list-style:none;margin-left:0;padding-left:0}
+nav#TOC>ul>li{margin:4pt 0;font-family:"Helvetica Neue",Arial,sans-serif}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">AI Automation for Retail Businesses</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#about-this-book" id="toc-about-this-book">About this
+book</a></li>
+<li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
+<li><a href="#chapter-1-mapping-your-retail-routines" id="toc-chapter-1-mapping-your-retail-routines">Chapter 1: Mapping Your
+Retail Routines</a></li>
+<li><a href="#chapter-2-product-data-quality" id="toc-chapter-2-product-data-quality">Chapter 2: Product Data
+Quality</a></li>
+<li><a href="#chapter-3-demand-and-replenishment-basics" id="toc-chapter-3-demand-and-replenishment-basics">Chapter 3: Demand and
+Replenishment Basics</a></li>
+<li><a href="#chapter-4-purchase-orders-and-approvals" id="toc-chapter-4-purchase-orders-and-approvals">Chapter 4: Purchase
+Orders and Approvals</a></li>
+<li><a href="#chapter-5-stock-counts-and-shrinkage" id="toc-chapter-5-stock-counts-and-shrinkage">Chapter 5: Stock Counts
+and Shrinkage</a></li>
+<li><a href="#chapter-6-pricing-guardrails-and-clearance" id="toc-chapter-6-pricing-guardrails-and-clearance">Chapter 6: Pricing
+Guardrails and Clearance</a></li>
+<li><a href="#chapter-7-omnichannel-stock" id="toc-chapter-7-omnichannel-stock">Chapter 7: Omnichannel
+Stock</a></li>
+<li><a href="#chapter-8-returns-and-exchanges" id="toc-chapter-8-returns-and-exchanges">Chapter 8: Returns and
+Exchanges</a></li>
+<li><a href="#chapter-9-customer-messages-and-consent" id="toc-chapter-9-customer-messages-and-consent">Chapter 9: Customer
+Messages and Consent</a></li>
+<li><a href="#chapter-10-governance-and-the-90-day-rollout" id="toc-chapter-10-governance-and-the-90-day-rollout">Chapter 10:
+Governance and the 90-Day Rollout</a></li>
+<li><a href="#references" id="toc-references">References</a></li>
+<li><a href="#glossary" id="toc-glossary">Glossary</a></li>
+</ul>
+</nav>
+<h1 id="about-this-book">About this book</h1>
+<p>This guide is for owners and managers of small shops, including
+physical stores, online shops and businesses selling through
+marketplaces. It shows which retail operations tasks can be automated
+with AI-assisted tools, which must keep a person’s approval, and how to
+check each result by hand.</p>
+<p>The focus is operations: product data, stock counts, replenishment,
+purchase orders, returns, pricing guardrails and omnichannel stock.
+Single-task recipes are in EB003, and general business operations are in
+EB001 Chapter 10. This book is about retail-specific routines and the
+controls that make automation safe.</p>
+<p><strong>How to use it.</strong> Map your current routines in Chapter
+1, fix your product data (Chapter 2), then add one automation at a time
+using the rollout in Chapter 10.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>Hypothetical examples are labelled as such. Named companies in
+examples are not real businesses. Figures are quoted from cited sources
+with their stated limitations (see References).</p>
+<p>Prompts in this book were drafted for this edition. Prompts are
+marked <strong>untested</strong> unless a test record is given in the QA
+report. Test each prompt on your own examples before relying on it.</p>
+<p>General educational guidance. Consumer-protection, pricing,
+product-safety, labelling, data-protection and marketplace rules differ
+by country and platform and change over time. Check the rules that apply
+to your products and market before automating any price or customer
+communication.</p>
+<p>Trademarks belong to their owners. Mention of a tool does not imply
+endorsement.</p>
+<h1 id="chapter-1-mapping-your-retail-routines">Chapter 1: Mapping Your
+Retail Routines</h1>
+<p>Retail is a set of repeating routines: receiving stock, pricing,
+selling, counting, ordering, handling returns and answering customers.
+Most small shops run these routines from memory, which works until staff
+change or volume grows. Automation should start with a map of these
+routines, because the map shows which steps are repetitive enough to
+automate and which carry risk that needs a person.</p>
+<h2 id="the-routine-map">The routine map</h2>
+<p>For each routine, record one line in a table:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Routine</th>
+<th>Frequency</th>
+<th>Owner</th>
+<th>Systems used</th>
+<th>Time per cycle</th>
+<th>Main error</th>
+<th>Risk if wrong</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Receive delivery</td>
+<td>Weekly</td>
+<td>Stock lead</td>
+<td>Paper note, spreadsheet</td>
+<td>45 min</td>
+<td>Quantity mismatch</td>
+<td>Low</td>
+</tr>
+<tr class="even">
+<td>Update prices</td>
+<td>Monthly</td>
+<td>Owner</td>
+<td>Price list, till</td>
+<td>60 min</td>
+<td>Old price on shelf</td>
+<td>High</td>
+</tr>
+<tr class="odd">
+<td>Reorder</td>
+<td>Weekly</td>
+<td>Owner</td>
+<td>Stock sheet, supplier email</td>
+<td>30 min</td>
+<td>Stock-out</td>
+<td>High</td>
+</tr>
+<tr class="even">
+<td>Count stock</td>
+<td>Monthly</td>
+<td>Stock lead</td>
+<td>Count sheet</td>
+<td>4 h</td>
+<td>Counting error</td>
+<td>Medium</td>
+</tr>
+<tr class="odd">
+<td>Handle returns</td>
+<td>Daily</td>
+<td>Any staff</td>
+<td>Till, return note</td>
+<td>5 min each</td>
+<td>Refund error</td>
+<td>High</td>
+</tr>
+</tbody>
+</table>
+<p>Fill the table with your own figures. The time column should come
+from a timer over at least two cycles, not from memory.</p>
+<h2 id="what-to-automate-first">What to automate first</h2>
+<p>Score each routine on four criteria from 1 to 3:</p>
+<ol type="1">
+<li><strong>Repetition:</strong> how often the same steps happen.</li>
+<li><strong>Structure:</strong> whether inputs and outputs are
+predictable.</li>
+<li><strong>Error cost:</strong> what a mistake costs in money or
+customer trust (low scores are better to automate).</li>
+<li><strong>Data readiness:</strong> whether the data needed exists in
+one place.</li>
+</ol>
+<p>Automate first where repetition and structure are high and error cost
+is low. Routines with high error cost (pricing, refunds) keep an
+approval gate even when AI assists.</p>
+<h2 id="three-kinds-of-task">Three kinds of task</h2>
+<ul>
+<li><strong>Draft and check tasks:</strong> the tool drafts; a person
+checks and sends (order emails, replies, descriptions).</li>
+<li><strong>Calculate and flag tasks:</strong> the tool calculates from
+data you supply and flags exceptions (reorder points, count
+variances).</li>
+<li><strong>Decide tasks:</strong> a person decides; the tool may only
+summarise options (prices, clearance, supplier choice).</li>
+</ul>
+<h2 id="hypothetical-example">Hypothetical example</h2>
+<p><em>A hypothetical independent homeware shop (“Hearth &amp; Home”, a
+fictional name) mapped eight routines. Replenishment and count variance
+were scored as high-repetition and well-structured, so they were
+automated first. Price changes were scored high on error cost, so they
+stayed manual with an approval step. The owner’s timer showed that
+counting took four hours a month before the change; the measure is kept
+in Chapter 10.</em></p>
+<h2 id="checklist">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every routine in the shop is listed
+with owner and frequency.</label></li>
+<li><label><input type="checkbox"></input>Times are measured over at least two
+cycles.</label></li>
+<li><label><input type="checkbox"></input>Each routine has a score on the four
+criteria.</label></li>
+<li><label><input type="checkbox"></input>High error-cost routines have an
+approval gate written in.</label></li>
+</ul>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul>
+<li><strong>Automating the most visible routine rather than the most
+repetitive.</strong></li>
+<li><strong>Scoring from memory without timing the
+routine.</strong></li>
+<li><strong>No approval gate for prices or refunds.</strong></li>
+</ul>
+<h1 id="chapter-2-product-data-quality">Chapter 2: Product Data
+Quality</h1>
+<p>Every retail automation depends on product data: SKUs, names, sizes,
+colours, prices, costs, suppliers and stock locations. If the data is
+inconsistent, automated replenishment, listings and reports are
+inconsistent too. Data quality work is the first and least glamorous
+step, and AI tools are useful here, because they can find
+inconsistencies quickly, as long as a person approves every change.</p>
+<h2 id="the-product-data-standard">The product data standard</h2>
+<p>Write one standard for each product record. A simple version has
+these fields, each with a rule:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>SKU</td>
+<td>Unique; never reused after a product is discontinued</td>
+</tr>
+<tr class="even">
+<td>Name</td>
+<td>Follows the naming pattern: type, attribute, size (for example, “Oak
+Shelf 80 cm”)</td>
+</tr>
+<tr class="odd">
+<td>Attributes</td>
+<td>Colour, size and material from fixed lists</td>
+</tr>
+<tr class="even">
+<td>Cost price</td>
+<td>The supplier price excluding tax, dated</td>
+</tr>
+<tr class="odd">
+<td>Selling price</td>
+<td>The current price, dated, matching the price list</td>
+</tr>
+<tr class="even">
+<td>Supplier</td>
+<td>One named primary supplier, with supplier code</td>
+</tr>
+<tr class="odd">
+<td>Stock location</td>
+<td>Shop floor, back room, online warehouse</td>
+</tr>
+<tr class="even">
+<td>Status</td>
+<td>Active, seasonal, discontinued</td>
+</tr>
+</tbody>
+</table>
+<h2 id="finding-inconsistencies">Finding inconsistencies</h2>
+<p>Export the product list and check for:</p>
+<ul>
+<li>duplicate SKUs or near-duplicate names;</li>
+<li>missing attributes;</li>
+<li>prices that differ between the price list and the shelf label;</li>
+<li>costs that changed without a dated record;</li>
+<li>discontinued items still shown as active.</li>
+</ul>
+<p>AI can help find these by comparing rows against the rules. The
+output is a list for review, not a set of changes.</p>
+<h4 id="prompt-untested-in-this-environment">Prompt (untested in this
+environment)</h4>
+<pre><code>Here are product records (CSV below) and the product data standard. For each record, list each breach of the standard by row number and field, with the rule breached. Do not correct any value. List possible duplicates as pairs of row numbers with the reason. Standard: [paste]. Records: [paste]</code></pre>
+<h2 id="changing-data-safely">Changing data safely</h2>
+<p>Make changes in a copy of the product list. Record each change with
+the old value, the new value, the date, the person who approved it, and
+the reason. Import the changed file only after a sample of ten records
+has been checked against the source documents (supplier invoice, price
+list).</p>
+<h2 id="hypothetical-example-1">Hypothetical example</h2>
+<p><em>A hypothetical stationery shop (“Paper Lantern”, a fictional
+name) found 41 products with prices that differed between the till and
+the price list. The owner checked the price list against the most recent
+supplier invoices, corrected 36 entries, and recorded the four others as
+queries for the supplier. After the import, a sample of ten products
+matched the invoices.</em></p>
+<h2 id="checklist-1">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The product data standard is written
+and used.</label></li>
+<li><label><input type="checkbox"></input>Inconsistencies are listed for
+review, not changed automatically.</label></li>
+<li><label><input type="checkbox"></input>Changes are logged with old value,
+new value, date and approver.</label></li>
+<li><label><input type="checkbox"></input>A sample of records is checked
+against source documents before import.</label></li>
+</ul>
+<h2 id="common-mistakes-1">Common mistakes</h2>
+<ul>
+<li><strong>Automated bulk edits without a copy and a sample
+check.</strong></li>
+<li><strong>Reusing SKUs.</strong></li>
+<li><strong>Prices with no date.</strong></li>
+</ul>
+<h1 id="chapter-3-demand-and-replenishment-basics">Chapter 3: Demand and
+Replenishment Basics</h1>
+<p>Replenishment answers two questions: when to order, and how much.
+Small shops often answer by feel, which leads to stock-outs for popular
+items and overstock for slow ones. A basic calculation, using your own
+sales history, gives a defensible starting point. This chapter sets out
+the method, a worksheet you can check by hand, and the limits of simple
+forecasting.</p>
+<h2 id="the-method-in-four-steps">The method in four steps</h2>
+<ol type="1">
+<li><strong>Average demand.</strong> Take the last eight weeks of sales
+for each item and calculate the four-week moving average (the average of
+the last four weeks).</li>
+<li><strong>Lead time demand.</strong> Multiply average weekly demand by
+the supplier’s lead time in weeks.</li>
+<li><strong>Safety stock.</strong> Add a buffer you set, in units, for
+variation. The owner decides the buffer; the calculation does not.</li>
+<li><strong>Reorder point and quantity.</strong> The reorder point is
+lead time demand plus safety stock. Order when stock on hand plus on
+order falls to that point, in the quantity you agree.</li>
+</ol>
+<p>The worksheet in this package (EB007_replenishment_worksheet.xlsx)
+performs steps 1 to 4 with formulas. Order quantities are rounded up to
+whole units, because a fractional unit cannot be ordered. Recalculate
+one item by hand before using the worksheet.</p>
+<h2 id="an-example-calculation-hypothetical">An example calculation
+(hypothetical)</h2>
+<p>Suppose a shop sold these units in the last four weeks: 12, 15, 9 and
+14. The moving average is (12 + 15 + 9 + 14) ÷ 4 = 12.5 units a week.
+With a supplier lead time of 2 weeks, lead time demand is 12.5 × 2 = 25
+units. With a safety stock of 6 units, the reorder point is 31 units. If
+28 units are on hand and none are on order, the item is below the
+reorder point and should be ordered.</p>
+<h2 id="why-simple-methods-have-limits">Why simple methods have
+limits</h2>
+<p>A moving average reacts slowly to change and cannot see promotions,
+weather, seasonality or a new competitor. Use it to set a baseline and
+to flag items for review. For seasonal lines, compare with the same
+period last year, and record the reason for any unusual week (a
+promotion, a closure) so that it is not treated as normal demand.</p>
+<h2 id="prompt-explain-a-reorder-flag-untested-in-this-environment">Prompt:
+Explain a reorder flag (untested in this environment)</h2>
+<h4 id="prompt-untested-in-this-environment-1">Prompt (untested in this
+environment)</h4>
+<pre><code>For item [name], here are the last eight weeks of sales (listed): [paste]. Lead time (weeks): [number]. Safety stock (units): [number]. Stock on hand: [number]. On order: [number]. Calculate the four-week moving average, lead time demand, reorder point and the position against it. Show each step&#39;s arithmetic. Do not change the safety stock. Flag any week marked as a promotion: [paste notes].</code></pre>
+<p>Check the arithmetic yourself, using the worksheet.</p>
+<h2 id="hypothetical-example-2">Hypothetical example</h2>
+<p><em>A hypothetical garden-supplies shop (“Green Spade”, a fictional
+name) used the worksheet for its ten fastest-moving items. For three
+items, the reorder point was above the stock on hand, and the owner
+placed orders. For one item, a two-week promotion had inflated the sales
+history; the owner excluded the promotion weeks from the average and
+recorded the decision.</em></p>
+<h2 id="checklist-2">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The moving average uses the last
+eight weeks, with the last four as the average base.</label></li>
+<li><label><input type="checkbox"></input>Lead time and safety stock come from
+documented sources or the owner’s decision.</label></li>
+<li><label><input type="checkbox"></input>Promotion and closure weeks are
+flagged and handled consistently.</label></li>
+<li><label><input type="checkbox"></input>One item is recalculated by hand
+before the worksheet is trusted.</label></li>
+</ul>
+<h2 id="common-mistakes-2">Common mistakes</h2>
+<ul>
+<li><strong>Using sales history that includes a promotion without
+adjustment.</strong></li>
+<li><strong>Setting safety stock to zero for everything.</strong></li>
+<li><strong>Treating the reorder point as a target to
+overstock.</strong></li>
+</ul>
+<h1 id="chapter-4-purchase-orders-and-approvals">Chapter 4: Purchase
+Orders and Approvals</h1>
+<p>A purchase order is a commitment of money. Automating its drafting
+saves time; automating its approval removes the control that stops
+over-ordering and fraud. This chapter sets out how to draft purchase
+orders from reorder flags, how to check them against supplier terms and
+budget, and where the approval gate sits.</p>
+<h2 id="from-reorder-flag-to-draft-order">From reorder flag to draft
+order</h2>
+<ol type="1">
+<li>The replenishment worksheet flags items below reorder point (Chapter
+3).</li>
+<li>The order drafter groups flagged items by supplier.</li>
+<li>The draft lists each item, quantity, agreed unit cost and delivery
+date.</li>
+<li>The approver checks the draft against the budget and the supplier’s
+minimum order.</li>
+<li>Once approved, the order is sent and logged.</li>
+</ol>
+<p>The tool may draft steps 2 and 3. Steps 4 and 5 belong to a
+person.</p>
+<h2 id="checks-before-approval">Checks before approval</h2>
+<ul>
+<li>Each unit cost matches the most recent agreed price, with its
+date.</li>
+<li>Quantities respect the supplier’s minimum order and pack size.</li>
+<li>The total is calculated from quantity times unit cost, shown on the
+draft.</li>
+<li>The delivery date is within the lead time, and the shop can receive
+stock on that day.</li>
+<li>The order does not exceed the budget line you set for the
+period.</li>
+</ul>
+<h4 id="prompt-untested-in-this-environment-2">Prompt (untested in this
+environment)</h4>
+<pre><code>Draft purchase orders grouped by supplier from these flagged items: [paste item, quantity to order, agreed unit cost with date]. Supplier minimum orders: [paste]. For each supplier, show the line total (quantity times unit cost), the order total, and whether the minimum is met. Do not change quantities or prices. Mark any line missing a unit cost as MISSING.</code></pre>
+<h2 id="the-approval-gate">The approval gate</h2>
+<p>Set a rule about who approves what. A simple version:</p>
+<ul>
+<li>Orders up to an agreed amount are approved by the stock lead.</li>
+<li>Orders above that amount, or any order from a new supplier, are
+approved by the owner.</li>
+<li>No order is sent by automation without an approval record.</li>
+</ul>
+<p>The approval record holds the name, date, the total approved, and any
+change made to the draft.</p>
+<h2 id="three-way-check-on-receipt">Three-way check on receipt</h2>
+<p>When goods arrive, compare the delivery note with the purchase order
+and the supplier invoice before the invoice is paid (see EB006, Chapter
+6). Record any shortage or damage the same day.</p>
+<h2 id="hypothetical-example-3">Hypothetical example</h2>
+<p><em>A hypothetical bicycle-accessories shop (“Spoke &amp; Chain”, a
+fictional name) drafted orders from its reorder flags. The draft for one
+supplier used a unit cost that was six weeks out of date. The approval
+check, which required the cost date to appear on the draft, caught it
+before the order was sent. The owner confirmed the new price with the
+supplier.</em></p>
+<h2 id="checklist-3">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Drafts show unit cost with date,
+quantity and totals.</label></li>
+<li><label><input type="checkbox"></input>Minimum orders and pack sizes are
+checked.</label></li>
+<li><label><input type="checkbox"></input>The approval rule is written, with
+thresholds.</label></li>
+<li><label><input type="checkbox"></input>Receipts are checked against orders
+and invoices.</label></li>
+</ul>
+<h2 id="common-mistakes-3">Common mistakes</h2>
+<ul>
+<li><strong>Sending orders from drafts without approval.</strong></li>
+<li><strong>Using old unit costs in drafts.</strong></li>
+<li><strong>No record of changes made to a draft before
+approval.</strong></li>
+</ul>
+<h1 id="chapter-5-stock-counts-and-shrinkage">Chapter 5: Stock Counts
+and Shrinkage</h1>
+<p>Stock counts show whether the stock you think you have is the stock
+you have. The difference, called shrinkage or variance, comes from
+damage, theft, counting error, unrecorded sales and supplier short
+deliveries. Counts are costly to do well, so automation should focus on
+finding the variances worth investigating and on keeping the count
+record reliable.</p>
+<h2 id="cycle-counting-instead-of-one-big-count">Cycle counting instead
+of one big count</h2>
+<p>A cycle count counts a small group of items each week, rotating
+through the range, so every item is counted several times a year and the
+shop never closes for a full stocktake. Choose the groups by value and
+by variance history: high-value items and items with frequent variances
+are counted more often.</p>
+<h2 id="calculating-the-variance">Calculating the variance</h2>
+<p>For each counted item:</p>
+<ul>
+<li><strong>Expected</strong> = system quantity.</li>
+<li><strong>Counted</strong> = physical count (counted twice for items
+above your value threshold).</li>
+<li><strong>Variance</strong> = counted minus expected.</li>
+<li><strong>Value of variance</strong> = variance times unit cost.</li>
+</ul>
+<p>The arithmetic is simple and should be checked by hand for the first
+few counts. The worksheet in this package includes a variance sheet with
+these formulas.</p>
+<h2 id="investigating-variances">Investigating variances</h2>
+<p>Set a threshold, in value, above which every variance is
+investigated. Investigation means checking the sales records, deliveries
+and returns for the period, and recounting if needed. Record the cause
+in one of a fixed list: counting error, unrecorded sale, supplier
+shortage, damage, return not recorded, other, unknown.</p>
+<h4 id="prompt-untested-in-this-environment-3">Prompt (untested in this
+environment)</h4>
+<pre><code>From this count sheet (item, system quantity, counted quantity, unit cost), calculate each variance (counted minus system), the value of each variance (variance times unit cost), and the total. List items with a value above [threshold]. Do not assign a cause. Count sheet: [paste]</code></pre>
+<h2 id="keeping-shrinkage-in-proportion">Keeping shrinkage in
+proportion</h2>
+<p>Compare the total variance value with your stock value at cost each
+month. Do not set a fixed percentage target until you have several
+months of reliable counts; early figures reflect the cleaning-up of the
+records, not the true rate.</p>
+<h2 id="hypothetical-example-4">Hypothetical example</h2>
+<p><em>A hypothetical gift shop (“Ribbon Row”, a fictional name) moved
+from one annual count to weekly cycle counts of about one-fifth of its
+range. In the first two months, most variances were under the threshold.
+Three variances above the threshold were investigated: two were
+unrecorded sales from a phone order and one was a supplier short
+delivery. The shop’s process for phone orders was changed to record the
+sale at the time.</em></p>
+<h2 id="checklist-4">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Cycle counting is scheduled with
+item groups.</label></li>
+<li><label><input type="checkbox"></input>Variances are calculated by formula
+and checked by hand for the first counts.</label></li>
+<li><label><input type="checkbox"></input>A threshold triggers
+investigation.</label></li>
+<li><label><input type="checkbox"></input>Causes are recorded from a fixed
+list.</label></li>
+</ul>
+<h2 id="common-mistakes-4">Common mistakes</h2>
+<ul>
+<li><strong>Adjusting the system to match the count without a
+cause.</strong></li>
+<li><strong>Setting shrinkage targets from the first few
+counts.</strong></li>
+<li><strong>Counting only fast-moving items.</strong></li>
+</ul>
+<h1 id="chapter-6-pricing-guardrails-and-clearance">Chapter 6: Pricing
+Guardrails and Clearance</h1>
+<p>Price is the most sensitive lever in a shop. A wrong price on a shelf
+label or online can lose money for days, create complaints, and in some
+markets breach pricing rules. This chapter does not recommend any
+pricing strategy. It sets out guardrails: what must never change without
+a person’s decision, how to check price consistency, and how to plan
+clearance with explicit limits.</p>
+<h2 id="what-must-never-be-automated">What must never be automated</h2>
+<ul>
+<li>Changing the selling price of any product without an approved change
+record.</li>
+<li>Changing a price shown in an advertisement or a marketplace listing
+without matching the shelf and till price.</li>
+<li>Offering a discount that is not in the approved promotion
+sheet.</li>
+<li>Setting a price below cost without a written decision by the
+owner.</li>
+</ul>
+<h2 id="the-price-change-record">The price change record</h2>
+<p>Each change records: product SKU, old price, new price, effective
+date and time, the reason, the approver, and the channels to update
+(shelf label, till, online, marketplace). A change is not complete until
+every listed channel shows the new price, checked by a person.</p>
+<h2 id="consistency-check">Consistency check</h2>
+<p>Compare the price list with the till export and the online listing
+each week. Differences are listed for review. The tool lists
+differences; the owner decides which price is correct, and the
+correction is recorded as a price change.</p>
+<h4 id="prompt-untested-in-this-environment-4">Prompt (untested in this
+environment)</h4>
+<pre><code>Compare these three price lists by SKU: price list (approved), till export, online listing. For each SKU where any two differ, list the three prices and the difference between the approved price and each other. Do not decide which price is correct. Lists: [paste]</code></pre>
+<h2 id="clearance-with-limits">Clearance with limits</h2>
+<p>Clearance plans need four limits, set in writing before the sale:</p>
+<ol type="1">
+<li><strong>Stock to clear:</strong> SKUs and quantities.</li>
+<li><strong>Minimum price:</strong> the lowest price allowed, which must
+not be below cost unless the owner decides otherwise in writing.</li>
+<li><strong>Dates:</strong> start and end of the clearance.</li>
+<li><strong>Stop rule:</strong> the condition under which the clearance
+ends early (for example, sales below a set count in a week).</li>
+</ol>
+<p>Calculate the margin at each proposed price from the cost on the
+record. Check the calculation by hand before approval.</p>
+<h4 id="prompt-untested-in-this-environment-5">Prompt (untested in this
+environment)</h4>
+<pre><code>For SKU [code], unit cost [amount], proposed clearance prices [list]. For each price, calculate the gross margin per unit (price minus cost) and the margin percentage (margin divided by price), with arithmetic. Mark any price below cost. Do not recommend a price.</code></pre>
+<h2 id="hypothetical-example-5">Hypothetical example</h2>
+<p><em>A hypothetical kitchen-goods shop (“Pan &amp; Pantry”, a
+fictional name) found that three online listings showed prices different
+from the shelf labels for two weeks. The price-consistency check caught
+them. The owner corrected the listings through the change record and
+added the consistency check to the weekly routine.</em></p>
+<h2 id="checklist-5">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Price changes require an approved
+record.</label></li>
+<li><label><input type="checkbox"></input>Weekly consistency check across the
+price list, till and online.</label></li>
+<li><label><input type="checkbox"></input>Clearance plans have stock, minimum
+price, dates and a stop rule.</label></li>
+<li><label><input type="checkbox"></input>Margins are calculated and checked
+by hand before approval.</label></li>
+</ul>
+<h2 id="common-mistakes-5">Common mistakes</h2>
+<ul>
+<li><strong>Letting a tool push price updates to channels.</strong></li>
+<li><strong>Clearance without a minimum price.</strong></li>
+<li><strong>Changing one channel and not the others.</strong></li>
+</ul>
+<h1 id="chapter-7-omnichannel-stock">Chapter 7: Omnichannel Stock</h1>
+<p>Omnichannel retail means the same product may be sold in the shop, on
+your website and on one or more marketplaces. Each channel that sells
+stock it cannot see creates a risk of overselling: a customer buys the
+last item online while it is being sold at the till. This chapter sets
+out a single stock source, sync rules, buffer rules for each channel,
+and a routine that catches mismatches.</p>
+<h2 id="one-stock-source">One stock source</h2>
+<p>Choose one system or one sheet as the single source of stock truth.
+Every sale, return, receipt and adjustment is recorded there first.
+Channels receive updates from it; they do not hold their own counts.</p>
+<p>If a channel cannot update automatically, use a fixed update routine
+(for example, twice a day) and set a buffer for that channel.</p>
+<h2 id="buffer-rules">Buffer rules</h2>
+<p>A buffer is stock held back from a channel to avoid overselling
+during updates. Set buffers by channel and by product type, in writing.
+For example: “Online buffer: two units for items above a set value; zero
+for items under it.” Review buffers monthly against the number of
+oversell incidents.</p>
+<h2 id="mismatch-routine">Mismatch routine</h2>
+<p>Each week, compare the stock on each channel with the source for a
+sample of items, and for all items above the value threshold. Record
+each mismatch with its cause (sync delay, manual edit, unrecorded sale,
+return not recorded). Fix the cause, then correct the count.</p>
+<h4 id="prompt-untested-in-this-environment-6">Prompt (untested in this
+environment)</h4>
+<pre><code>Compare these stock counts by SKU: source count, shop channel, online channel, marketplace channel. For each SKU where any channel differs from the source, list the difference by channel and the value difference using unit cost (show arithmetic). Do not change any count. Data: [paste]</code></pre>
+<h2 id="oversell-handling">Oversell handling</h2>
+<p>When a customer buys an item that is not in stock, the order is held,
+not cancelled automatically. The owner decides: find the item, offer a
+substitute the customer accepts in writing, or refund. Log the incident
+and its cause. A pattern of oversells in one channel points to a sync or
+buffer problem.</p>
+<h2 id="hypothetical-example-6">Hypothetical example</h2>
+<p><em>A hypothetical outdoor-gear shop (“Trailhead Supply”, a fictional
+name) sold through its shop, website and one marketplace. Over a month,
+the weekly mismatch routine found three oversell incidents, all on the
+marketplace, all caused by the marketplace’s update running once a day.
+The owner increased the marketplace buffer for the three fastest-moving
+items and changed the update time. No oversells were recorded in the
+following month.</em></p>
+<h2 id="checklist-6">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>One stock source is
+named.</label></li>
+<li><label><input type="checkbox"></input>Buffers are written by channel and
+product type.</label></li>
+<li><label><input type="checkbox"></input>The weekly mismatch routine is in
+place with causes recorded.</label></li>
+<li><label><input type="checkbox"></input>Oversell handling is decided by the
+owner.</label></li>
+</ul>
+<h2 id="common-mistakes-6">Common mistakes</h2>
+<ul>
+<li><strong>Each channel holding its own count.</strong></li>
+<li><strong>Automatic order cancellation for oversells.</strong></li>
+<li><strong>Buffers never reviewed.</strong></li>
+</ul>
+<h1 id="chapter-8-returns-and-exchanges">Chapter 8: Returns and
+Exchanges</h1>
+<p>Returns are a routine that touches money, stock and customer trust at
+once. Each return must be checked against the return policy, the item
+must be inspected, the stock record must be updated correctly, and the
+customer must be told what happens. Automation can route returns and
+draft replies; the eligibility decision and the refund remain with a
+person.</p>
+<h2 id="the-return-routine">The return routine</h2>
+<ol type="1">
+<li><strong>Record:</strong> the return is logged with order number,
+item SKU, reason and the customer’s preferred outcome (refund, exchange,
+credit).</li>
+<li><strong>Check eligibility:</strong> against the written policy, by a
+person or by a rule the owner has approved.</li>
+<li><strong>Inspect:</strong> the item is inspected and graded:
+resaleable, resaleable with a mark, repair, or dispose.</li>
+<li><strong>Update stock:</strong> only resaleable items return to
+stock, with the correct location.</li>
+<li><strong>Refund or exchange:</strong> approved by the person
+responsible for money, and recorded.</li>
+<li><strong>Close:</strong> the customer is told the outcome; the case
+is closed in the record.</li>
+</ol>
+<h2 id="eligibility-rules">Eligibility rules</h2>
+<p>Write the eligibility rules as conditions, for example: “returned
+within the set number of days, with proof of purchase, in unused
+condition, or defective on arrival.” Any case that does not fit a rule
+goes to a person. A tool may classify a request against the rules, but
+may not decide a case outside them.</p>
+<h4 id="prompt-untested-in-this-environment-7">Prompt (untested in this
+environment)</h4>
+<pre><code>Policy: [paste return conditions]. Return request: [paste order details, reason, days since purchase, item condition as reported]. Classify as ELIGIBLE, NOT ELIGIBLE or NEEDS REVIEW. Quote the policy condition used. If the policy does not cover the case, choose NEEDS REVIEW. Do not promise a refund.</code></pre>
+<h2 id="grading-and-stock">Grading and stock</h2>
+<p>Grading decides whether the item can be sold again. Record the grade
+with a photo where your process requires it. Items graded as repair or
+dispose do not go back into the sellable stock count; they are held in a
+separate location so that they do not inflate stock figures.</p>
+<h2 id="customer-messages">Customer messages</h2>
+<p>A reply for each outcome should state the decision, the amount or the
+exchange item, and the next step with a date. Draft the reply from the
+outcome record, not from the customer’s message alone.</p>
+<h4 id="prompt-untested-in-this-environment-8">Prompt (untested in this
+environment)</h4>
+<pre><code>Write a reply under 80 words for this return outcome: [outcome, amount or exchange item, next step, date]. Use only these facts. Do not add any term not listed.</code></pre>
+<h2 id="hypothetical-example-7">Hypothetical example</h2>
+<p><em>A hypothetical stationery and art shop (“Easel Corner”, a
+fictional name) found that returned items were being put back on the
+shelf before inspection. A grading step was added, and returns graded as
+repair were moved to a separate bin. The next stock count showed fewer
+variances on the sellable range, and the owner recorded the change in
+the log.</em></p>
+<h2 id="checklist-7">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each return is logged with reason
+and preferred outcome.</label></li>
+<li><label><input type="checkbox"></input>Eligibility is checked against
+written conditions.</label></li>
+<li><label><input type="checkbox"></input>Returned items are graded before
+going back to stock.</label></li>
+<li><label><input type="checkbox"></input>Refunds and exchanges are approved
+and recorded.</label></li>
+</ul>
+<h2 id="common-mistakes-7">Common mistakes</h2>
+<ul>
+<li><strong>Restocking before inspection.</strong></li>
+<li><strong>Automated refunds without eligibility checks.</strong></li>
+<li><strong>Replies drafted from the customer message rather than the
+outcome.</strong></li>
+</ul>
+<h1 id="chapter-9-customer-messages-and-consent">Chapter 9: Customer
+Messages and Consent</h1>
+<p>Retail customers hear from shops through receipts, order updates,
+newsletters and promotions. Each type of message has different rules:
+order messages are part of the service, while promotions usually require
+consent and an easy way to opt out. Automating messages without a clear
+map of these rules is a common source of complaints and legal risk. This
+chapter sets out the message types, the consent record, and the rules
+for automation.</p>
+<h2 id="three-message-types">Three message types</h2>
+<ol type="1">
+<li><strong>Service messages:</strong> order confirmation, dispatch,
+return outcome. These relate to a transaction the customer made.</li>
+<li><strong>Relationship messages:</strong> loyalty points, reminders of
+a product bought before, a personal thank-you. Rules differ by market;
+check them.</li>
+<li><strong>Promotional messages:</strong> offers and newsletters. These
+normally require the customer’s consent and a working opt-out.</li>
+</ol>
+<p>Automate service messages first, using the order record as the source
+of every fact. Automate promotional messages only after the consent
+record is complete.</p>
+<h2 id="the-consent-record">The consent record</h2>
+<p>For each customer who receives promotional messages, the record
+holds: the date and method of consent, the wording they agreed to, the
+channels, and any withdrawal with its date. A customer with no consent
+record does not receive promotional messages. Withdrawal is applied
+within the time your rules require, and the withdrawal date is
+recorded.</p>
+<p>Store consent records separately from marketing lists, with access
+limited to the people who need it.</p>
+<h2 id="data-minimisation">Data minimisation</h2>
+<p>Message templates should use only the fields needed for the message.
+A dispatch message needs the order number and delivery status, not the
+customer’s full address history. Review each template every six
+months.</p>
+<h4 id="prompt-untested-in-this-environment-9">Prompt (untested in this
+environment)</h4>
+<pre><code>Here is a message template with its merge fields (below) and the list of fields available in our order record. For each merge field, state whether it is needed for this message type, and list any field that is used but not needed. Do not add fields. Template: [paste] Fields: [paste]</code></pre>
+<h2 id="automation-rules">Automation rules</h2>
+<ul>
+<li>Service messages may be sent automatically from the order record,
+after the template has been tested.</li>
+<li>Promotional messages may be sent only to customers with a current
+consent record.</li>
+<li>Every automated message has a log with the customer reference,
+template and date.</li>
+<li>Any message that mentions a price, date or outcome is checked
+against its source before automation is switched on.</li>
+</ul>
+<h2 id="hypothetical-example-8">Hypothetical example</h2>
+<p><em>A hypothetical wine shop (“Cellar Door”, a fictional name)
+automated order dispatch messages, tested with ten orders including one
+with a split delivery. A promotional email was not automated; instead,
+the shop built a consent record from its checkout form, which recorded
+consent separately, before any promotional message was
+scheduled.</em></p>
+<h2 id="checklist-8">Checklist</h2>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Message types are mapped as service,
+relationship or promotional.</label></li>
+<li><label><input type="checkbox"></input>Each promotional recipient has a
+consent record and a working opt-out.</label></li>
+<li><label><input type="checkbox"></input>Templates use only needed
+fields.</label></li>
+<li><label><input type="checkbox"></input>Automated messages are
+logged.</label></li>
+</ul>
+<h2 id="common-mistakes-8">Common mistakes</h2>
+<ul>
+<li><strong>Promotional messages to customers without
+consent.</strong></li>
+<li><strong>Opt-outs that are not applied in the
+automation.</strong></li>
+<li><strong>Templates with more customer data than the message
+needs.</strong></li>
+</ul>
+<h1 id="chapter-10-governance-and-the-90-day-rollout">Chapter 10:
+Governance and the 90-Day Rollout</h1>
+<p>Automation in a shop changes what happens to stock, prices and
+customers. It needs the same discipline as any other change: written
+rules, tests, owners, logs and a way to switch it off. This final
+chapter sets out the governance layer and a 90-day rollout. Add one
+automation at a time, and keep the previous manual process available
+until the new one has passed its checks.</p>
+<h2 id="the-automation-register">The automation register</h2>
+<p>Keep one register with a line for each automation:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Automation</th>
+<th>Purpose</th>
+<th>Owner</th>
+<th>Approval point</th>
+<th>Test record</th>
+<th>Log location</th>
+<th>Switch-off step</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<p>Each automation is added to the register only after its tests are
+recorded (see the method in EB001, Chapter 12, and EB003, Chapter
+9).</p>
+<h2 id="testing-before-use">Testing before use</h2>
+<p>Test each automation with:</p>
+<ul>
+<li>a normal case;</li>
+<li>a missing or wrong field;</li>
+<li>a duplicate;</li>
+<li>a case that must go to a person;</li>
+<li>a forced failure, to check the alert and the switch-off.</li>
+</ul>
+<p>Record the expected and actual results. Do not switch on an
+automation with a failed test.</p>
+<h2 id="switching-off">Switching off</h2>
+<p>Every automation has a written switch-off step that a named person
+can carry out in minutes. Test it once. A switch-off that has never been
+tested is not a switch-off.</p>
+<h2 id="the-90-day-rollout">The 90-day rollout</h2>
+<ul>
+<li><strong>Days 1–30:</strong> map routines (Chapter 1), fix product
+data (Chapter 2), set up the worksheet (Chapter 3), and write the
+approval gates (Chapter 4). No automation switched on yet.</li>
+<li><strong>Days 31–60:</strong> switch on one low-risk automation (for
+example, service messages or the stock-mismatch routine). Run it
+alongside the manual process and compare results.</li>
+<li><strong>Days 61–90:</strong> review the measures, switch the
+automation to sole use if it passed, and choose the next one from the
+map.</li>
+</ul>
+<p>The measures to track are: time per routine cycle, count of errors
+reaching customers, stock variance value, oversell incidents, and the
+number of approvals returned for correction.</p>
+<h4 id="prompt-untested-in-this-environment-10">Prompt (untested in this
+environment)</h4>
+<pre><code>From this log of the first 60 days (automation name, runs, failures, errors reaching customers, approvals returned), produce a summary table with each measure, its value, and the arithmetic for any rate. Do not state causes or recommend a decision. Log: [paste]</code></pre>
+<h2 id="hypothetical-example-9">Hypothetical example</h2>
+<p><em>A hypothetical toy shop (“Playhouse Market”, a fictional name)
+ran its stock-mismatch routine alongside the manual count for four
+weeks. The automation found all the variances the manual count found,
+plus one the manual count had missed. The owner then made the automation
+the primary routine, kept the manual count for the high-value items, and
+recorded the switch-off steps in the register.</em></p>
+<h2 id="closing-note">Closing note</h2>
+<p>Retail automation works when the shop knows its routines, its data is
+clean, every money or customer decision has an owner, and every
+automation can be checked and stopped. The tools change quickly; this
+discipline does not.</p>
+<h1 id="references">References</h1>
+<p>Accessed 28 November 2026. This book contains no market statistics.
+Competitor listings are recorded in research/COMPETITOR_SCAN.md as
+search-snippet observations only. Pricing, product-safety, labelling,
+consumer-protection, marketing-consent and data-protection rules differ
+by country and platform. Check them for your market before automating
+any price or customer communication.</p>
+<h1 id="glossary">Glossary</h1>
+<p><strong>Buffer (channel).</strong> Stock held back from an online or
+marketplace channel to avoid overselling while updates run.</p>
+<p><strong>Cycle count.</strong> A count of a small group of items on a
+rotating schedule, instead of one full stocktake.</p>
+<p><strong>Mismatch.</strong> A difference between the stock count on
+one channel and the single stock source.</p>
+<p><strong>Reorder point.</strong> The stock level at which an order
+should be placed: lead-time demand plus safety stock.</p>
+<p><strong>Safety stock.</strong> Extra units held to cover variation in
+demand or delivery, set by the owner.</p>
+<p><strong>Shrinkage.</strong> Stock lost through damage, theft, error
+or unrecorded movement, measured as the value of variances.</p>
+<p><strong>Single stock source.</strong> The one record in which all
+stock movements are first recorded.</p>
+</body>
+</html>

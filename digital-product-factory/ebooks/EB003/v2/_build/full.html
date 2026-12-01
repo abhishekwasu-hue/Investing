@@ -1,0 +1,2538 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>100 Practical AI Workflows for Business</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{
+--navy:#1B2A4A; --royal:#2F5DBA; --emerald:#1E8E5A; --purple:#6B3FA0;
+--orange:#E8772E; --gold:#D9A400; --red:#B3261E; --grey:#F2F4F7; --grey-ink:#4A5366; --ink:#1E2433;
+}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+html,body{background:#fff}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.2pt;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:21pt;margin:18pt 0 10pt;padding:10pt 0 8pt;border-bottom:4px solid var(--royal);page-break-before:auto;break-before:auto}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:12.5pt;margin:16pt 0 5pt;padding-left:7pt;border-left:4px solid var(--royal);page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--royal);font-size:10.8pt;margin:11pt 0 3pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--purple);font-size:9.4pt;margin:9pt 0 3pt;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 6pt}
+a{color:var(--royal);text-decoration:none}
+strong{color:var(--navy)}
+pre{background:#F6F2FB;border:1px solid #D8C9EC;border-left:4px solid var(--purple);padding:7pt 9pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.2pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:4px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;background:var(--grey);padding:0 2px;border-radius:2px;white-space:normal;overflow-wrap:anywhere}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:6pt 0 9pt;font-size:8.6pt}
+th{background:var(--navy);color:#fff;text-align:left;padding:4pt 5pt;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600}
+td{border-bottom:1px solid #D9DEE7;padding:3.5pt 5pt;vertical-align:top}
+tr:nth-child(even) td{background:#FAFBFD}
+tr{page-break-inside:avoid}
+ul,ol{margin:0 0 7pt 16pt;padding:0}li{margin-bottom:2.5pt}
+figure{margin:8pt 0 10pt;page-break-inside:avoid;text-align:center}
+img{max-width:100%;height:auto}
+figcaption{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;color:var(--grey-ink);margin-top:3pt}
+.objectives{border-left:5px solid var(--gold);background:#FFF9E6;padding:7pt 10pt;margin:6pt 0 10pt;page-break-inside:avoid}
+.takeaway{border-left:5px solid var(--emerald);background:#EAF7F0;padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.example{border-left:5px solid var(--emerald);background:#F3FBF7;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.prompt{border-left:5px solid var(--purple);background:#F7F3FC;padding:6pt 10pt 4pt;margin:8pt 0;page-break-inside:avoid}
+.tip{border-left:5px solid var(--orange);background:#FFF4EC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.warning{border-left:5px solid var(--red);background:#FDEEEC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.checklist{border:1px solid #C9D2E0;background:var(--grey);padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.assignment{border:2px dashed var(--royal);padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.box-title{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:8.3pt;letter-spacing:.4px;text-transform:uppercase;margin:0 0 3pt}
+.objectives .box-title{color:#8A6500}.takeaway .box-title{color:var(--emerald)}.example .box-title{color:var(--emerald)}
+.prompt .box-title{color:var(--purple)}.tip .box-title{color:#B85214}.warning .box-title{color:var(--red)}
+.checklist .box-title{color:var(--navy)}.assignment .box-title{color:var(--royal)}
+.chapter-tag{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;font-weight:700;letter-spacing:.6px;color:#fff;padding:2pt 7pt;border-radius:3px;display:inline-block;margin-bottom:6pt}
+.part-royal .chapter-tag{background:var(--royal)} .part-emerald .chapter-tag{background:var(--emerald)}
+.part-orange .chapter-tag{background:#C8561A} .part-navy .chapter-tag{background:var(--navy)}
+nav#TOC ul{list-style:none;margin:0;padding:0}
+nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.4pt;border-bottom:1px dotted #D0D6E2;padding-bottom:2pt}
+nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
+
+p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">100 Practical AI Workflows for Business</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#about-this-edition" id="toc-about-this-edition">About this
+edition</a></li>
+<li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
+<li><a href="#chapter-1-admin-and-office-workflows" id="toc-chapter-1-admin-and-office-workflows">Chapter 1: Admin and
+Office Workflows</a></li>
+<li><a href="#chapter-2-sales-workflows" id="toc-chapter-2-sales-workflows">Chapter 2: Sales Workflows</a></li>
+<li><a href="#chapter-3-marketing-workflows" id="toc-chapter-3-marketing-workflows">Chapter 3: Marketing
+Workflows</a></li>
+<li><a href="#chapter-4-customer-service-workflows" id="toc-chapter-4-customer-service-workflows">Chapter 4: Customer
+Service Workflows</a></li>
+<li><a href="#chapter-5-finance-workflows" id="toc-chapter-5-finance-workflows">Chapter 5: Finance
+Workflows</a></li>
+<li><a href="#chapter-6-operations-and-inventory-workflows" id="toc-chapter-6-operations-and-inventory-workflows">Chapter 6:
+Operations and Inventory Workflows</a></li>
+<li><a href="#chapter-7-team-and-hr-workflows" id="toc-chapter-7-team-and-hr-workflows">Chapter 7: Team and HR
+Workflows</a></li>
+<li><a href="#chapter-8-data-and-reporting-workflows" id="toc-chapter-8-data-and-reporting-workflows">Chapter 8: Data and
+Reporting Workflows</a></li>
+<li><a href="#chapter-9-automation-and-integration-workflows" id="toc-chapter-9-automation-and-integration-workflows">Chapter 9:
+Automation and Integration Workflows</a></li>
+<li><a href="#chapter-10-strategy-and-planning-workflows" id="toc-chapter-10-strategy-and-planning-workflows">Chapter 10: Strategy
+and Planning Workflows</a></li>
+<li><a href="#appendix-visual-guides" id="toc-appendix-visual-guides">Appendix: Visual Guides</a></li>
+<li><a href="#appendix-a-practical-tutorial" id="toc-appendix-a-practical-tutorial">Appendix A: Practical
+Tutorial</a></li>
+<li><a href="#appendix-b-case-studies-hypothetical" id="toc-appendix-b-case-studies-hypothetical">Appendix B: Case Studies
+(Hypothetical)</a></li>
+<li><a href="#references" id="toc-references">References</a></li>
+<li><a href="#glossary" id="toc-glossary">Glossary</a></li>
+</ul>
+</nav>
+<h1 id="about-this-edition">About this edition</h1>
+<p>This book is a catalogue of 100 business workflows. Each workflow is
+a short, repeatable recipe: when to use it, the steps, the human check,
+one measure, and a prompt you can adapt.</p>
+<p>It is organised by business function so you can go straight to the
+area that matters. It does not repeat the general method of EB001 (how
+to choose and use AI in a small business); it assumes you have that
+basis, or that you can judge the examples for yourself.</p>
+<p><strong>How to use it.</strong> Pick one workflow from the chapter
+that matches your work. Run it on three real examples, check every
+output, record the time taken, and only then add it to your routine. Do
+not run several workflows at the same time.</p>
+<h2 id="how-to-read-the-colour-system">How to read the colour
+system</h2>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<p>Gold: what you will be able to do by the end of the chapter.</p>
+</div>
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<p>Green: the points to keep, and practical examples.</p>
+</div>
+<div class="prompt">
+<div class="box-title">
+<p>Prompt</p>
+</div>
+<p>Purple: copy-ready AI prompts. Each is marked untested unless a test
+record is given.</p>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning</p>
+</div>
+<p>Red: risks, warnings and common mistakes.</p>
+</div>
+<h2 id="testing-status-of-this-edition">Testing status of this
+edition</h2>
+<p>Prompts in this edition have <strong>not</strong> been run against
+live AI services. Each is marked untested. Record your own results on
+the test-tracking sheet supplied with the book.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>This book provides general educational guidance. Workflows touching
+money, employment, customer data or legal documents require the human
+review and professional advice described in each workflow.</p>
+<p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
+decision.</em></p>
+<section id="chapter-1-admin-and-office-workflows" class="part-royal">
+<h1>Chapter 1: Admin and Office Workflows</h1>
+<div class="chapter-tag">
+<p>PART I · CHAPTER 1</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Run ten admin workflows with a named human check.</li>
+<li>Use the policy text as the only source for replies.</li>
+<li>Measure minutes saved against a baseline.</li>
+</ul>
+</div>
+<p>Administrative work is repetitive, easy to delay and easy to get
+slightly wrong. The workflows in this chapter reduce the effort of inbox
+handling, filing, scheduling and document preparation. Every one ends
+with a human check, because administrative errors often reach a client,
+a supplier or a tax file before anyone notices.</p>
+<h2 id="inbox-triage-into-five-folders">1. Inbox triage into five
+folders</h2>
+<p><strong>When:</strong> the inbox holds more than fifty unsorted
+messages at the start of the day.</p>
+<p><strong>Steps:</strong> 1) Paste the subject lines and first two
+lines of each message (remove personal details). 2) Assign each message
+to one of five folders: Action today, Reply this week, Waiting on
+others, Reference, Ignore. 3) Review the Action today folder yourself
+before opening anything else.</p>
+<p><strong>Check:</strong> no message from a customer or supplier is
+placed in Ignore without you reading it.</p>
+<p><strong>Measure:</strong> minutes from opening the inbox to the first
+completed action.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Sort these email subject lines and first lines into five folders: Action today, Reply this week, Waiting on others, Reference, Ignore. Return a table with columns: Item number, Folder, Reason in under 10 words. If unsure, choose Action today and say why. Items: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="policy-based-reply-from-a-source-note">2. Policy-based reply
+from a source note</h2>
+<p><strong>When:</strong> a customer asks a question that a written
+policy answers.</p>
+<p><strong>Steps:</strong> 1) Paste the policy paragraph only. 2) Ask
+for a reply that uses only that paragraph. 3) Send after confirming the
+policy is current.</p>
+<p><strong>Check:</strong> every fact in the reply appears in the pasted
+policy; the policy date is checked.</p>
+<p><strong>Measure:</strong> minutes per reply, and the number of
+follow-up questions from the same customer.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Use only the policy text below. Write a reply to the customer question in under 100 words. If the policy does not answer the question, reply with &quot;NOT COVERED: [question]&quot; instead. Policy: [paste] Question: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="week-calendar-summary">3. Week calendar summary</h2>
+<p><strong>When:</strong> every Monday before the first meeting.</p>
+<p><strong>Steps:</strong> 1) Export the calendar events for the week as
+plain text (title, start, end, location). 2) Ask for a day-by-day
+summary and a list of clashes. 3) Confirm each clash manually before
+moving anything.</p>
+<p><strong>Check:</strong> the total meeting hours match the export.</p>
+<p><strong>Measure:</strong> minutes spent on weekly planning, before
+and after.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here are my calendar events for the week (plain text below). List: 1) day-by-day summary, 2) overlapping events, 3) total hours in meetings per day. Show arithmetic for totals. Events: [paste]</code></pre>
+</div>
+<h2 id="meeting-agenda-from-an-open-issues-list">4. Meeting agenda from
+an open-issues list</h2>
+<p><strong>When:</strong> a recurring meeting needs a fixed agenda.</p>
+<p><strong>Steps:</strong> 1) Paste the open issues with owner and age.
+2) Ask for an agenda with time boxes that sum to the meeting length. 3)
+Edit the order yourself based on priority.</p>
+<p><strong>Check:</strong> time boxes sum to the meeting length; every
+open issue is on the agenda or marked deferred.</p>
+<p><strong>Measure:</strong> number of open issues older than 30
+days.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Create a 45-minute meeting agenda from these open issues (owner and age given). Time boxes must total 45 minutes. Include every issue, either on the agenda or in a &quot;Deferred&quot; list with a reason. Issues: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="receipt-list-to-reimbursement-table">5. Receipt list to
+reimbursement table</h2>
+<p><strong>When:</strong> an employee or owner has a folder of receipts
+to submit.</p>
+<p><strong>Steps:</strong> 1) Type each receipt’s date, supplier, amount
+and purpose from the image. 2) Ask for a table with totals. 3) Check
+each total against the receipts.</p>
+<p><strong>Check:</strong> the sum equals the total you calculate
+yourself; any receipt without a purpose is flagged. This workflow does
+not decide whether an expense is deductible.</p>
+<p><strong>Measure:</strong> minutes per month spent on
+reimbursements.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From the receipt list below, create a table: Date, Supplier, Amount, Purpose, Missing info. Add a total row with the arithmetic shown. Do not judge whether any expense is allowed. Receipts: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="contract-clause-finder-with-a-legal-flag">6. Contract clause
+finder with a legal flag</h2>
+<p><strong>When:</strong> you need to locate clauses on payment,
+termination or liability in a contract you have been given.</p>
+<p><strong>Steps:</strong> 1) Paste the contract text. 2) Ask for the
+clause numbers and short quotes for each topic. 3) Pass every located
+clause to a qualified professional before relying on it.</p>
+<p><strong>Check:</strong> every quote appears word-for-word in the
+contract. Output is a finding list, not advice.</p>
+<p><strong>Measure:</strong> minutes to locate clauses before a lawyer
+review.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+In the contract text below, find clauses about: payment terms, termination, liability limits, and governing law. For each: clause number, a verbatim quote of up to 40 words, and the words &quot;FOR PROFESSIONAL REVIEW&quot;. Do not interpret or advise. Contract: [paste]</code></pre>
+</div>
+<h2 id="job-description-from-a-role-brief">7. Job description from a
+role brief</h2>
+<p><strong>When:</strong> you are recruiting for a defined role.</p>
+<p><strong>Steps:</strong> 1) Write the role brief in five bullets:
+purpose, main tasks, required skills, location and hours, and pay range
+(if set). 2) Ask for a draft description with those facts only. 3)
+Remove any requirement you cannot justify from the work.</p>
+<p><strong>Check:</strong> no requirement is added that is not in the
+brief; the pay range matches your approved figure.</p>
+<p><strong>Measure:</strong> days from brief to published advert.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write a job description from this brief only: [paste five bullets]. Sections: Purpose, Responsibilities, Essential skills, Desirable skills, Working arrangement. Do not add requirements not in the brief. Use inclusive language and plain English.</code></pre>
+</div>
+<h2 id="file-naming-check">8. File naming check</h2>
+<p><strong>When:</strong> a shared folder has inconsistent file
+names.</p>
+<p><strong>Steps:</strong> 1) Paste the file names. 2) Ask for a list of
+files that break your convention, with a suggested name. 3) Rename files
+yourself after checking the suggestions.</p>
+<p><strong>Check:</strong> no file is renamed without checking its
+content; duplicates are listed, not deleted.</p>
+<p><strong>Measure:</strong> number of files that do not match the
+convention per month.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Our convention: YYYY-MM-DD_Client_Document-type_vN. Check each file name below. Return only the names that break the convention, with a suggested corrected name, and a note on any duplicate. Do not change anything. Names: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.</code></pre>
+</div>
+<h2 id="recurring-checklist-generator">9. Recurring checklist
+generator</h2>
+<p><strong>When:</strong> a task repeats monthly and is often
+forgotten.</p>
+<p><strong>Steps:</strong> 1) Describe the task in your own words. 2)
+Ask for a checklist with an owner and a due day. 3) Keep the checklist
+in the place where you already work.</p>
+<p><strong>Check:</strong> every step is one you actually perform; the
+list matches your real process, not a generic one.</p>
+<p><strong>Measure:</strong> number of late monthly tasks per
+quarter.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Create a monthly checklist for this task: [describe]. Each line: step, owner, due day of the month. Keep to the steps I described; list anything unclear under &quot;To confirm&quot;.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="weekly-admin-digest">10. Weekly admin digest</h2>
+<p><strong>When:</strong> you receive many forwarded updates and need
+one summary.</p>
+<p><strong>Steps:</strong> 1) Paste the forwarded items (remove personal
+data). 2) Ask for a digest of decisions needed, deadlines and
+information only. 3) Act on each decision item yourself.</p>
+<p><strong>Check:</strong> each digest line quotes or references its
+source item.</p>
+<p><strong>Measure:</strong> minutes spent reading forwarded items per
+week.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From the items below, produce a digest with three sections: Decisions needed, Deadlines (with dates as written), For information. Each line must reference the item number. Items: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Every admin workflow ends with a check by a named person.</li>
+<li>A reply may quote only the policy text supplied.</li>
+<li>Contracts and tax questions are passed to a professional, never
+answered by a tool.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Choose three admin workflows, run each on synthetic input, and record
+the time and the errors found by the check step.</p>
+</div>
+</div>
+</section>
+<section id="chapter-2-sales-workflows" class="part-royal">
+<h1>Chapter 2: Sales Workflows</h1>
+<div class="chapter-tag">
+<p>PART I · CHAPTER 2</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Apply sales workflows that keep the seller in the decision.</li>
+<li>Quote evidence for every qualifying score.</li>
+<li>Keep every promise to the approved terms.</li>
+</ul>
+</div>
+<p>Sales work combines routine tasks (summaries, follow-ups, quotes)
+with judgement (which lead to pursue, what to offer). These workflows
+handle the routine parts and keep the judgement with the seller. None of
+them guarantees a result; each is measured against your own conversion
+and response times.</p>
+<h2 id="lead-scoring-from-a-fixed-rubric">11. Lead scoring from a fixed
+rubric</h2>
+<p><strong>When:</strong> enquiries arrive faster than you can qualify
+them.</p>
+<p><strong>Steps:</strong> 1) Write a rubric with four criteria, each
+scored 0–2 (for example: budget stated, deadline stated, need matches
+your offer, decision-maker identified). 2) Paste the enquiry text. 3)
+Review every lead scored 5 or more yourself before replying.</p>
+<p><strong>Check:</strong> each score cites the words in the enquiry
+that justify it; missing information scores 0, not an estimate.</p>
+<p><strong>Measure:</strong> share of scored leads that become quotes,
+compared with the previous month.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Score this enquiry on four criteria from the rubric below (0, 1 or 2 each). For each score, quote the words from the enquiry that justify it. If there is no evidence, score 0 and write &quot;no evidence&quot;. Rubric: [paste]. Enquiry: [paste]</code></pre>
+</div>
+<h2 id="proposal-first-draft-from-a-scope-template">12. Proposal first
+draft from a scope template</h2>
+<p><strong>When:</strong> a quote is requested for a service you deliver
+regularly.</p>
+<p><strong>Steps:</strong> 1) Fill the scope template with the client’s
+inputs. 2) Ask for a first-draft proposal using only the template and
+the inputs. 3) Check price, dates and exclusions against your standard
+terms.</p>
+<p><strong>Check:</strong> the price and dates are copied from your
+approved figures, not generated.</p>
+<p><strong>Measure:</strong> minutes from enquiry to sent proposal.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write a proposal from the scope template and client inputs below. Use only these. Keep the headings: Background, Scope, Exclusions, Timeline, Price (as given), Next step. If a field is missing, write &quot;TO CONFIRM&quot;. Template: [paste] Inputs: [paste]</code></pre>
+</div>
+<h2 id="objection-notes-from-call-notes">13. Objection notes from call
+notes</h2>
+<p><strong>When:</strong> you have notes from several sales calls and
+want to see recurring objections.</p>
+<p><strong>Steps:</strong> 1) Paste the notes with the call date and
+outcome. 2) Ask for objections grouped by theme, each with the number of
+calls that raised it. 3) Count two calls yourself to confirm the
+method.</p>
+<p><strong>Check:</strong> every count matches the notes; themes raised
+once are not presented as patterns.</p>
+<p><strong>Measure:</strong> number of calls where the top objection was
+answered in the proposal.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From the call notes below, group objections by theme. For each theme: the number of calls that raised it, and one short verbatim phrase. Do not create themes from single mentions unless marked &quot;single mention&quot;. Notes: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="call-summary-and-next-steps">14. Call summary and next
+steps</h2>
+<p><strong>When:</strong> immediately after a sales call.</p>
+<p><strong>Steps:</strong> 1) Paste your rough notes. 2) Ask for a
+summary with agreed next steps and dates. 3) Correct any detail before
+saving to the customer record.</p>
+<p><strong>Check:</strong> every next step is one that was actually
+agreed; dates are as spoken.</p>
+<p><strong>Measure:</strong> share of calls with a recorded next step
+within 24 hours.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Summarise this call in five lines: context, customer need, agreed points, open questions, next steps with owners and dates. Only include what is in my notes. Notes: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="quote-variant-comparison">15. Quote variant comparison</h2>
+<p><strong>When:</strong> you want to show two or three options at
+different scope levels.</p>
+<p><strong>Steps:</strong> 1) Enter each option’s scope items and price
+in a table. 2) Ask for a comparison table in plain language. 3) Check
+that the differences in the table match your price list.</p>
+<p><strong>Check:</strong> prices and differences are computed from your
+table; the total of each option is shown with arithmetic.</p>
+<p><strong>Measure:</strong> share of quotes accepted by option.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Compare these three quote options. Table: option name, included items, excluded items, total price (show the sum of items). Do not recommend an option. Options: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.</code></pre>
+</div>
+<h2 id="win-and-loss-reason-coding">16. Win and loss reason coding</h2>
+<p><strong>When:</strong> you have closed deals and want to know why you
+win or lose.</p>
+<p><strong>Steps:</strong> 1) Paste closing notes for each deal. 2) Ask
+for a single primary reason from a fixed list you define. 3) Review the
+coding of every lost deal yourself.</p>
+<p><strong>Check:</strong> each code is supported by a quote from the
+notes; “unknown” is allowed.</p>
+<p><strong>Measure:</strong> share of losses coded to your most common
+reason, month by month.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Code each deal&#39;s outcome reason using only this list: price, timing, fit, competitor, no response, other, unknown. For each, quote the note text that supports the code. Deals: [paste]</code></pre>
+</div>
+<h2 id="re-engagement-message-for-dormant-leads">17. Re-engagement
+message for dormant leads</h2>
+<p><strong>When:</strong> leads have not replied for ninety days.</p>
+<p><strong>Steps:</strong> 1) Select leads by a fixed rule. 2) Ask for a
+short message that refers to their original enquiry. 3) Send only after
+checking that the lead has not opted out.</p>
+<p><strong>Check:</strong> no message references a detail that is not in
+the original enquiry; opt-outs are excluded.</p>
+<p><strong>Measure:</strong> reply rate from the re-engagement list.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write a re-engagement message under 70 words for this lead. Refer only to the original enquiry text below. Do not offer a discount or any term not listed. Enquiry: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="pitch-in-three-lengths">18. Pitch in three lengths</h2>
+<p><strong>When:</strong> you need a short, medium and long version of
+the same offer.</p>
+<p><strong>Steps:</strong> 1) Paste your approved offer facts. 2) Ask
+for a 15-second, 60-second and 3-minute version. 3) Say each version
+aloud once and remove anything you would not say.</p>
+<p><strong>Check:</strong> every claim matches the approved facts; no
+unverified result appears.</p>
+<p><strong>Measure:</strong> number of follow-up questions that ask for
+information already in the pitch.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Using only the approved facts below, write three pitches: 15 seconds, 60 seconds, 3 minutes. No claims beyond these facts. Facts: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="lead-list-tidy-up">19. Lead list tidy-up</h2>
+<p><strong>When:</strong> your contact list has duplicates and mixed
+formats.</p>
+<p><strong>Steps:</strong> 1) Export the list. 2) Ask for duplicate
+pairs and a standard format for names, phones and emails. 3) Merge
+records yourself.</p>
+<p><strong>Check:</strong> no record is deleted by the tool; all changes
+are listed for review.</p>
+<p><strong>Measure:</strong> number of duplicate records per 100
+contacts.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Review this contact list (CSV). List possible duplicates as pairs of row numbers with the reason. Propose standard formats for names, phone numbers and emails. Change nothing. List: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="case-study-outline-from-a-project-record">20. Case-study outline
+from a project record</h2>
+<p><strong>When:</strong> you want to write a case study from a
+completed project.</p>
+<p><strong>Steps:</strong> 1) Paste the project record with the client’s
+approval noted. 2) Ask for an outline with placeholders where results
+are missing. 3) Fill results only from measured data and written client
+approval.</p>
+<p><strong>Check:</strong> no result or quote appears without a source
+in the record; missing results stay as placeholders.</p>
+<p><strong>Measure:</strong> number of case studies published with
+client approval on file.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Create a case-study outline from this project record: Challenge, Approach, Work done, Results, Client quote. For Results and Client quote, write &quot;PLACEHOLDER: [what is needed]&quot; unless the record contains the figure or quote. Record: [paste]
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Qualification scores need quoted evidence; missing evidence scores
+zero.</li>
+<li>Proposals take prices and dates only from the approved sheet.</li>
+<li>Win and loss coding needs a quote from the notes.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Run the lead-scoring workflow on ten synthetic enquiries and check
+every score against its quoted evidence.</p>
+</div>
+</div>
+</section>
+<section id="chapter-3-marketing-workflows" class="part-emerald">
+<h1>Chapter 3: Marketing Workflows</h1>
+<div class="chapter-tag">
+<p>PART II · CHAPTER 3</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Produce marketing drafts from supplied facts only.</li>
+<li>Flag any claim that is not in the facts.</li>
+<li>Review every draft before publication.</li>
+</ul>
+</div>
+<p>Marketing workflows create many drafts from few facts. The risk is
+volume without accuracy: claims drift, statistics appear that no one
+verified, and tone becomes generic. Each workflow below uses only the
+facts you supply and ends with a review that checks claims against those
+facts. Strategy and channel planning are covered in EB004.</p>
+<h2 id="blog-outline-from-a-keyword-brief">21. Blog outline from a
+keyword brief</h2>
+<p><strong>When:</strong> you have a keyword list and need a structure
+for an article.</p>
+<p><strong>Steps:</strong> 1) Paste the keyword list and your three key
+points. 2) Ask for an outline with headings and the points under each.
+3) Remove any heading that does not answer a question your customers
+ask.</p>
+<p><strong>Check:</strong> every heading maps to one of your supplied
+points or a question you have collected from customers.</p>
+<p><strong>Measure:</strong> hours from brief to a published draft.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Create an article outline using these keywords and key points only: Keywords: [paste]. Key points: [paste]. Give 5–7 headings with two sub-points each. Do not add facts. Mark any heading that has no supplied point as &quot;NEEDS POINT&quot;.</code></pre>
+</div>
+<h2 id="product-description-from-a-specification-sheet">22. Product
+description from a specification sheet</h2>
+<p><strong>When:</strong> you add a product and the description is
+missing or copied.</p>
+<p><strong>Steps:</strong> 1) Paste the specification sheet. 2) Ask for
+a description of 60–90 words in plain language. 3) Check each number
+against the sheet.</p>
+<p><strong>Check:</strong> every number and material name appears in the
+sheet exactly.</p>
+<p><strong>Measure:</strong> number of product pages with a complete
+description.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write a product description of 60–90 words from this specification sheet only. Use plain language. Every number must appear exactly as in the sheet. No superlatives. Sheet: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="social-posts-from-one-update">23. Social posts from one
+update</h2>
+<p><strong>When:</strong> you have one news item and need posts for
+three channels.</p>
+<p><strong>Steps:</strong> 1) Paste the update. 2) Ask for one post per
+channel with the length limit. 3) Choose one post and edit it for your
+voice.</p>
+<p><strong>Check:</strong> all facts match the update; no date or offer
+is added.</p>
+<p><strong>Measure:</strong> posts published per week and the time per
+post.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From this update, write three posts: a 280-character post, a 120-word post, and a single-sentence caption. Use only facts in the update. Update: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="newsletter-draft-from-an-update-list">24. Newsletter draft from
+an update list</h2>
+<p><strong>When:</strong> you send a monthly newsletter from a list of
+updates.</p>
+<p><strong>Steps:</strong> 1) Paste the updates with dates. 2) Ask for a
+draft with sections in the order you choose. 3) Check every date against
+your calendar.</p>
+<p><strong>Check:</strong> every item in the draft appears in the list;
+dates are copied exactly.</p>
+<p><strong>Measure:</strong> newsletter open rate and click rate, from
+your email tool, against the previous three issues.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Draft a newsletter with these sections in order: Opening (2 sentences), Updates (one paragraph per item), Next date. Use only the items below with their dates. Items: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="ad-copy-variants-within-limits">25. Ad copy variants within
+limits</h2>
+<p><strong>When:</strong> you test ad headlines and descriptions.</p>
+<p><strong>Steps:</strong> 1) Give the character limits and the offer
+facts. 2) Ask for five headline and five description variants. 3) Check
+each variant’s length with a counter before use.</p>
+<p><strong>Check:</strong> no variant makes a claim outside the offer
+facts; length limits are met.</p>
+<p><strong>Measure:</strong> click-through rate per variant, once the
+platform has enough impressions.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write 5 headlines (max 30 characters each) and 5 descriptions (max 90 characters each) for this offer. Use only these facts: [paste]. Count the characters for each line and show the count.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="keyword-relevance-check">26. Keyword relevance check</h2>
+<p><strong>When:</strong> you have a keyword list from a tool and need
+to remove irrelevant terms.</p>
+<p><strong>Steps:</strong> 1) Paste the keywords and a short description
+of what you sell. 2) Ask for each keyword marked relevant, unclear or
+irrelevant, with a reason. 3) Decide yourself on the unclear ones.</p>
+<p><strong>Check:</strong> no search volume or cost figure is added by
+the tool unless it came from your export.</p>
+<p><strong>Measure:</strong> share of keywords kept after review.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+I sell: [one-sentence description]. For each keyword below, mark RELEVANT, UNCLEAR or IRRELEVANT, with a one-line reason. Do not add search volumes or costs. Keywords: [paste]</code></pre>
+</div>
+<h2 id="image-alt-text">27. Image alt text</h2>
+<p><strong>When:</strong> you publish images that need descriptive
+alternative text.</p>
+<p><strong>Steps:</strong> 1) Describe each image in one line yourself.
+2) Ask for alt text of up to 125 characters based on that description.
+3) Confirm the alt text against the image.</p>
+<p><strong>Check:</strong> alt text describes what is visible in the
+image and does not add content.</p>
+<p><strong>Measure:</strong> share of images with alt text, checked in
+your content list.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write alt text of up to 125 characters for each image description below. Describe only what the description states. Do not add interpretation. Descriptions: [paste]
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="landing-page-section-rewrite">28. Landing page section
+rewrite</h2>
+<p><strong>When:</strong> a page section is unclear or too long.</p>
+<p><strong>Steps:</strong> 1) Paste the section. 2) Ask for a version
+half the length with the same facts. 3) Compare the two and keep the
+facts in both.</p>
+<p><strong>Check:</strong> the list of facts in the original matches the
+list in the rewrite.</p>
+<p><strong>Measure:</strong> bounce rate on the page before and after,
+over the same period.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Rewrite this section to half its length. List the facts in the original first, then write the rewrite using every listed fact and no new facts. Section: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="review-response-drafts">29. Review response drafts</h2>
+<p><strong>When:</strong> customers leave reviews that need a reply.</p>
+<p><strong>Steps:</strong> 1) Paste the review. 2) Ask for a reply under
+80 words that thanks, addresses any concern with a stated policy, and
+offers an offline channel for complaints. 3) Post after your check.</p>
+<p><strong>Check:</strong> no reply admits fault or offers compensation
+unless your policy states it; complaints are escalated (see EB001,
+Chapter 8).</p>
+<p><strong>Measure:</strong> response time to reviews and the number of
+repeat complaints.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write a reply to this review in under 80 words. Thank the reviewer. If a concern is raised, refer to this policy only: [paste policy or NONE]. Do not admit fault or offer compensation unless the policy says so. Review: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="campaign-results-summary">30. Campaign results summary</h2>
+<p><strong>When:</strong> a campaign ends and you need a one-page
+summary.</p>
+<p><strong>Steps:</strong> 1) Paste the campaign figures exported from
+the platform (spend, impressions, clicks, enquiries). 2) Ask for a
+summary with the arithmetic shown for each rate. 3) Check each rate
+yourself.</p>
+<p><strong>Check:</strong> all rates are recalculated from the supplied
+numbers; any missing figure is marked missing.</p>
+<p><strong>Measure:</strong> cost per enquiry, calculated from your
+figures.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From these campaign figures, produce: cost per click, click-through rate, cost per enquiry (show arithmetic). If a figure is missing, write &quot;MISSING&quot;. Do not compare with any benchmark. Figures: [paste]
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Drafts use only the facts supplied; anything else is marked
+MISSING.</li>
+<li>Campaign rates are recalculated from supplied figures.</li>
+<li>Alt text describes only what is visible.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Create three drafts from one synthetic fact sheet, then list every
+claim and mark its source.</p>
+</div>
+</div>
+</section>
+<section id="chapter-4-customer-service-workflows" class="part-emerald">
+<h1>Chapter 4: Customer Service Workflows</h1>
+<div class="chapter-tag">
+<p>PART II · CHAPTER 4</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Answer routine customer questions from approved answers.</li>
+<li>Escalate anything outside the approved answers.</li>
+<li>Summarise cases for managers with quoted facts.</li>
+</ul>
+</div>
+<p>Customer service workflows deal directly with people who are often
+waiting or unhappy. Accuracy and tone matter more here than speed alone.
+Each workflow uses fixed policy facts, and sends anything outside those
+facts to a person. The broader service model is in EB001, Chapter 8; the
+workflows here are specific tasks.</p>
+<h2 id="faq-from-ticket-themes">31. FAQ from ticket themes</h2>
+<p><strong>When:</strong> a month’s tickets show repeated questions.</p>
+<p><strong>Steps:</strong> 1) Paste the anonymised ticket summaries. 2)
+Ask for the top questions grouped by theme with counts. 3) Write
+approved answers yourself before publishing.</p>
+<p><strong>Check:</strong> counts are recounted by you for two themes;
+no answer is published without owner approval.</p>
+<p><strong>Measure:</strong> tickets per month on the top three themes
+after the FAQ is published.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From these anonymised ticket summaries, group the questions by theme and give the count for each. Count only what is listed. Do not write answers. Tickets: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="order-status-reply-from-tracking-facts">32. Order status reply
+from tracking facts</h2>
+<p><strong>When:</strong> a customer asks where their order is.</p>
+<p><strong>Steps:</strong> 1) Paste the order status fields (status,
+carrier, last update, expected date as recorded). 2) Ask for a reply
+that states only those fields. 3) Send.</p>
+<p><strong>Check:</strong> the expected date is quoted as recorded, not
+estimated; if no date is recorded, the reply says so.</p>
+<p><strong>Measure:</strong> share of status enquiries answered without
+a human handoff.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write a reply under 80 words using only these order fields: [paste]. If expected date is blank, say it is not yet confirmed. Do not estimate any date.</code></pre>
+</div>
+<h2 id="return-request-triage">33. Return request triage</h2>
+<p><strong>When:</strong> return requests arrive with varying
+detail.</p>
+<p><strong>Steps:</strong> 1) Paste the request and the return policy.
+2) Ask for a category: eligible, not eligible, or needs review, with the
+policy line used. 3) Process “needs review” yourself.</p>
+<p><strong>Check:</strong> every category cites a policy line; no
+eligibility decision is made without the policy text.</p>
+<p><strong>Measure:</strong> share of requests resolved on first
+contact.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Policy: [paste]. Request: [paste]. Classify as ELIGIBLE, NOT ELIGIBLE or NEEDS REVIEW. Cite the policy line you used. If the policy does not cover the case, choose NEEDS REVIEW.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="complaint-acknowledgement">34. Complaint acknowledgement</h2>
+<p><strong>When:</strong> a complaint arrives and you need a same-day
+acknowledgement.</p>
+<p><strong>Steps:</strong> 1) Paste the complaint. 2) Ask for an
+acknowledgement under 70 words that confirms receipt and gives a
+response time. 3) Send, then handle the complaint personally.</p>
+<p><strong>Check:</strong> the response time matches your published
+standard; no outcome is promised.</p>
+<p><strong>Measure:</strong> share of complaints acknowledged within
+your standard time.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Write a complaint acknowledgement under 70 words. Confirm receipt, name our response standard of [time], and say a team member will contact them. Do not promise any outcome. Complaint: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="chat-handoff-summary">35. Chat handoff summary</h2>
+<p><strong>When:</strong> a chat moves from an automated answer to a
+human agent.</p>
+<p><strong>Steps:</strong> 1) Paste the chat transcript. 2) Ask for a
+handoff note: issue, what the customer has tried, what they want,
+anything they were promised. 3) Agent reads the note before
+replying.</p>
+<p><strong>Check:</strong> the note contains no fact that is not in the
+transcript; quotes are used for promises.</p>
+<p><strong>Measure:</strong> number of times the customer repeats
+information after handoff.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Create a handoff note from this transcript with four lines: Issue, Tried so far, Customer wants, Promises made (quote the exact words). Add nothing not in the transcript. Transcript: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.</code></pre>
+</div>
+<h2 id="survey-comment-coding">36. Survey comment coding</h2>
+<p><strong>When:</strong> you collect free-text feedback after
+service.</p>
+<p><strong>Steps:</strong> 1) Paste the comments (anonymised). 2) Ask
+for a code from your fixed list for each comment, with a quote. 3)
+Recount the top code yourself.</p>
+<p><strong>Check:</strong> each code has a supporting quote; comments
+with no code are marked “uncoded”.</p>
+<p><strong>Measure:</strong> share of negative comments coded to the top
+theme, month by month.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Code each comment with one code from this list only: delivery, product, price, staff, website, other, uncoded. Give the comment number and the phrase that supports the code. Comments: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="refund-policy-explainer">37. Refund policy explainer</h2>
+<p><strong>When:</strong> customers ask how refunds work and the policy
+is long.</p>
+<p><strong>Steps:</strong> 1) Paste the refund policy. 2) Ask for a
+plain-language explanation with the conditions listed as bullets. 3)
+Check the explanation against the policy clause by clause.</p>
+<p><strong>Check:</strong> every condition in the explanation appears in
+the policy; no added exceptions.</p>
+<p><strong>Measure:</strong> refund-related contacts per month.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Explain this refund policy in plain English in under 150 words. List each condition as a bullet. Add no conditions that are not written in the policy. Policy: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="appointment-rescheduling-message">38. Appointment rescheduling
+message</h2>
+<p><strong>When:</strong> an appointment must move.</p>
+<p><strong>Steps:</strong> 1) Paste the original and proposed times from
+your calendar. 2) Ask for a message that gives both times and asks the
+customer to confirm. 3) Send and update the calendar only after
+confirmation.</p>
+<p><strong>Check:</strong> times and time zone are copied exactly from
+the calendar.</p>
+<p><strong>Measure:</strong> share of reschedules confirmed within 24
+hours.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Write a rescheduling message under 60 words. Original time: [paste exactly]. Proposed time: [paste exactly, with time zone]. Ask the customer to reply to confirm. Do not confirm the change yourself.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="escalation-summary-for-a-manager">39. Escalation summary for a
+manager</h2>
+<p><strong>When:</strong> a case must go to a manager.</p>
+<p><strong>Steps:</strong> 1) Paste the case thread. 2) Ask for a
+five-line summary: what happened, what was asked, what was offered, the
+risk level, the next step. 3) Manager reads the thread for any quote
+they rely on.</p>
+<p><strong>Check:</strong> dates and amounts are copied from the thread;
+risk level is labelled as a suggestion.</p>
+<p><strong>Measure:</strong> time from escalation to manager
+response.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Summarise this case in five lines: what happened (dates and facts only), what the customer asked for, what we offered, a suggested risk level (low, medium, high) with one reason, and the next step. Thread: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="post-purchase-guide">40. Post-purchase guide</h2>
+<p><strong>When:</strong> customers often ask how to use a product after
+buying.</p>
+<p><strong>Steps:</strong> 1) Paste the product manual sections you
+have. 2) Ask for a one-page guide with numbered steps. 3) Test each step
+yourself with the product.</p>
+<p><strong>Check:</strong> every step is tested with the actual product;
+safety warnings from the manual appear unchanged.</p>
+<p><strong>Measure:</strong> support contacts on the top three usage
+questions after the guide is published.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Create a one-page setup guide with numbered steps from these manual sections only. Keep every safety warning exactly as written. Mark any step that is missing from the manual as &quot;NOT IN MANUAL&quot;. Sections: [paste]</code></pre>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>No approved answer means escalation, not invention.</li>
+<li>Refund and eligibility decisions follow the written policy and go to
+a person.</li>
+<li>Quote the customer’s own words for any claim about them.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write five approved answers from a synthetic policy. Test ten
+synthetic messages and record which ones escalated and why.</p>
+</div>
+</div>
+</section>
+<section id="chapter-5-finance-workflows" class="part-emerald">
+<h1>Chapter 5: Finance Workflows</h1>
+<div class="chapter-tag">
+<p>PART II · CHAPTER 5</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Match invoices to purchase orders line by line.</li>
+<li>Recalculate every total and difference.</li>
+<li>Keep payment approvals with a person.</li>
+</ul>
+</div>
+<p>These workflows support money work: matching documents, drafting
+reminders, explaining movements and checking arithmetic. They do not
+decide tax treatment, payroll, credit or investment. Every output that
+affects a payment or a filing goes to a person, and anything that needs
+professional judgement is marked for review. EB006 covers bookkeeping in
+depth; EB001 Chapter 9 covers general finance.</p>
+<h2 id="invoice-to-purchase-order-match">41. Invoice-to-purchase-order
+match</h2>
+<p><strong>When:</strong> supplier invoices must be checked against
+purchase orders before payment.</p>
+<p><strong>Steps:</strong> 1) Paste the invoice lines and the matching
+purchase order lines (supplier name and bank details removed). 2) Ask
+for a table of matched, quantity-differs and price-differs lines. 3)
+Resolve every difference with the supplier before payment.</p>
+<p><strong>Check:</strong> each difference is recalculated from the two
+sets of figures; no line is marked matched unless item, quantity and
+price agree.</p>
+<p><strong>Measure:</strong> number of invoices paid with an unresolved
+difference per quarter (target: zero).</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Compare these invoice lines with the purchase order lines. For each item: MATCHED, QUANTITY DIFFERS or PRICE DIFFERS, with both values and the difference (show arithmetic). Invoice: [paste] Purchase order: [paste]</code></pre>
+</div>
+<h2 id="payment-reminder-schedule">42. Payment reminder schedule</h2>
+<p><strong>When:</strong> invoices go overdue and you need a consistent
+reminder pattern.</p>
+<p><strong>Steps:</strong> 1) Set your reminder days (for example, 1, 7
+and 14 days after due). 2) Ask for a reminder text for each stage, with
+the amount, invoice number and due date filled from the record. 3) Send
+manually in the first cycle to check results.</p>
+<p><strong>Check:</strong> amounts and dates come from your invoice
+record; no late fee is included unless your terms state one.</p>
+<p><strong>Measure:</strong> days from due date to payment, before and
+after the schedule.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write three payment reminders for invoice [number], amount [amount and currency], due [date]. Stage 1 friendly (after 1 day), Stage 2 firm (after 7 days), Stage 3 final notice (after 14 days). Under 80 words each. Do not add late fees or interest unless these terms say so: [paste or NONE].</code></pre>
+</div>
+<h2 id="expense-category-suggestions-for-a-bookkeeper">43. Expense
+category suggestions for a bookkeeper</h2>
+<p><strong>When:</strong> a bookkeeper needs a first pass on new
+supplier names.</p>
+<p><strong>Steps:</strong> 1) Paste the supplier names and short
+descriptions. 2) Ask for a suggested category from your chart of
+accounts, with confidence. 3) The bookkeeper decides every category.</p>
+<p><strong>Check:</strong> only chart-of-accounts names are used; Low
+confidence items are reviewed.</p>
+<p><strong>Measure:</strong> number of category corrections made by the
+bookkeeper per month.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Chart of accounts: [paste list]. For each supplier below, suggest one account from the list with High, Medium or Low confidence and a 10-word reason. Do not decide tax treatment. Suppliers: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="monthly-variance-explanation">44. Monthly variance
+explanation</h2>
+<p><strong>When:</strong> actual spending differs from budget and you
+need a plain-language explanation.</p>
+<p><strong>Steps:</strong> 1) Paste budget and actual figures by line.
+2) Ask for the three largest variances with arithmetic. 3) Add the cause
+from your own knowledge; the tool does not know why.</p>
+<p><strong>Check:</strong> variances are recalculated; causes are marked
+“OWNER TO CONFIRM” unless supplied.</p>
+<p><strong>Measure:</strong> number of lines over budget by more than
+your set threshold, month by month.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Budget and actual by line (table below). List the three largest variances (actual minus budget) with the arithmetic. For each, write &quot;CAUSE: OWNER TO CONFIRM&quot;. Do not speculate about causes. Table: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="cash-flow-scenario-table">45. Cash-flow scenario table</h2>
+<p><strong>When:</strong> you want to see the effect of a delayed
+payment or a larger cost.</p>
+<p><strong>Steps:</strong> 1) Enter current cash and expected flows. 2)
+Define two scenarios by changing one assumption each. 3) Check the
+closing cash in each scenario yourself.</p>
+<p><strong>Check:</strong> closing cash equals opening plus in minus out
+in every row.</p>
+<p><strong>Measure:</strong> lowest month-end cash in each scenario.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Here is my monthly cash table (below). Create two scenarios: (A) one customer pays 30 days late, (B) a cost rises by 10%. For each scenario, give closing cash for each month with arithmetic. Table: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="quote-margin-check">46. Quote margin check</h2>
+<p><strong>When:</strong> you prepare a quote and need to confirm the
+margin.</p>
+<p><strong>Steps:</strong> 1) Enter the quoted price and the direct
+costs. 2) Ask for the margin in amount and percentage. 3) Compare with
+your floor margin.</p>
+<p><strong>Check:</strong> the calculation is repeated by you; if the
+margin is below your floor, the quote goes to you for decision.</p>
+<p><strong>Measure:</strong> share of quotes below the floor margin.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Quoted price: [amount]. Direct costs: [list with amounts]. Calculate total direct cost, gross margin amount, and gross margin percentage (show arithmetic). State BELOW FLOOR if the margin is under [your floor]%. Do not suggest a price.</code></pre>
+</div>
+<h2 id="payment-run-checklist">47. Payment run checklist</h2>
+<p><strong>When:</strong> you pay several suppliers in one batch.</p>
+<p><strong>Steps:</strong> 1) Paste the payment list (supplier, invoice,
+amount). 2) Ask for a checklist of verification steps. 3) Two people
+verify the list against approved invoices before release.</p>
+<p><strong>Check:</strong> the checklist is completed by a person; the
+tool does not release payments or change bank details.</p>
+<p><strong>Measure:</strong> payment errors per batch.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>From this payment list, produce a verification checklist: each invoice matched to an approved record, each amount confirmed, each bank detail confirmed by a separate channel, and a total with arithmetic. Do not approve any payment. List: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="receipt-data-to-table">48. Receipt data to table</h2>
+<p><strong>When:</strong> you have receipts as text and need a table for
+records.</p>
+<p><strong>Steps:</strong> 1) Paste the receipt text (personal and card
+details removed). 2) Ask for date, supplier, net amount, tax amount and
+total in columns. 3) Check that net plus tax equals total for every
+row.</p>
+<p><strong>Check:</strong> net plus tax equals total; any row that does
+not match is flagged.</p>
+<p><strong>Measure:</strong> rows needing correction per 100
+receipts.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Extract from each receipt: date, supplier name, net amount, tax amount, total. If a field is missing, write &quot;?&quot;. Add a column &quot;Check&quot; showing YES if net + tax = total, otherwise NO. Receipts: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="budget-template-variance">49. Budget template variance</h2>
+<p><strong>When:</strong> you maintain a monthly budget sheet.</p>
+<p><strong>Steps:</strong> 1) Enter budget and actuals in the template
+(see the worksheet in this book’s package). 2) Use the formulas to
+calculate variance. 3) Ask for a summary only after checking the sheet
+totals.</p>
+<p><strong>Check:</strong> totals on the sheet match your bank statement
+for the period.</p>
+<p><strong>Measure:</strong> days taken to close the month’s budget
+sheet.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>From this budget sheet data, state the total budget, total actual and total variance, with arithmetic shown. Name any line where actual exceeds budget by more than 10%. Data: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="subscription-audit-list">50. Subscription audit list</h2>
+<p><strong>When:</strong> you suspect unused subscriptions are being
+charged.</p>
+<p><strong>Steps:</strong> 1) Paste the list of recurring charges from
+your statement. 2) Ask for each subscription’s annual cost and a column
+for “still used? yes/no”. 3) Answer the column yourself and cancel in
+the vendor’s own account settings.</p>
+<p><strong>Check:</strong> annual cost equals monthly cost times twelve,
+shown with arithmetic; cancellations are confirmed in the vendor
+account.</p>
+<p><strong>Measure:</strong> total annual recurring cost before and
+after the audit.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From these recurring charges, list each with monthly amount, annual amount (monthly times 12), and a blank column &quot;Still used?&quot;. Add a total of annual amounts with arithmetic. Charges: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>A line matches only when item, quantity and price agree.</li>
+<li>Payment runs are checked by a person; the tool releases
+nothing.</li>
+<li>Subscriptions are costed annually with arithmetic shown.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Run the three-way match on ten synthetic invoice lines and
+recalculate every difference by hand.</p>
+</div>
+</div>
+</section>
+<section id="chapter-6-operations-and-inventory-workflows" class="part-orange">
+<h1>Chapter 6: Operations and Inventory Workflows</h1>
+<div class="chapter-tag">
+<p>PART III · CHAPTER 6</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Calculate reorder points from documented lead times.</li>
+<li>Reconcile stock counts to the system.</li>
+<li>Track supplier performance from counts.</li>
+</ul>
+</div>
+<p>Operations workflows keep physical or scheduled work moving: stock
+counts, orders, deliveries, production plans and supplier performance.
+Errors here become shortages, delays and refunds. Each workflow uses
+records you supply, and every stock or order figure is recalculated
+before action. The general operations method is in EB001, Chapter
+10.</p>
+<h2 id="reorder-point-check">51. Reorder point check</h2>
+<p><strong>When:</strong> you review stock levels weekly.</p>
+<p><strong>Steps:</strong> 1) Paste item, on-hand quantity, average
+weekly use and supplier lead time in weeks. 2) Ask for reorder points
+calculated as average weekly use times lead time, plus a safety stock
+you set. 3) Place orders yourself.</p>
+<p><strong>Check:</strong> every reorder point is recalculated from the
+given values; items with missing values are listed, not estimated.</p>
+<p><strong>Measure:</strong> number of stock-outs per month.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+For each item, calculate reorder point = (average weekly use × lead time in weeks) + safety stock (given). Show arithmetic. Flag items where on-hand is at or below the reorder point. Items: [paste]. Mark missing values as MISSING.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="supplier-comparison-table">52. Supplier comparison table</h2>
+<p><strong>When:</strong> you compare two or three quotes for the same
+goods.</p>
+<p><strong>Steps:</strong> 1) Enter each supplier’s unit price, minimum
+order, delivery time and terms. 2) Ask for a table with total cost for
+your typical order. 3) Decide on quality, reliability and relationship
+yourself.</p>
+<p><strong>Check:</strong> totals are calculated from unit price times
+quantity; differences are shown with arithmetic.</p>
+<p><strong>Measure:</strong> total purchase cost per quarter by
+supplier.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Compare these supplier quotes for an order of [quantity] units. For each: unit price, order total (unit price × quantity), delivery days, minimum order met (yes/no). Show arithmetic. Do not rank on quality. Quotes: [paste]
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="stocktake-discrepancy-report">53. Stocktake discrepancy
+report</h2>
+<p><strong>When:</strong> a physical count differs from the system
+count.</p>
+<p><strong>Steps:</strong> 1) Paste system and counted quantities. 2)
+Ask for the difference per item and total value at unit cost. 3) Recount
+any item with a difference above your threshold before adjusting.</p>
+<p><strong>Check:</strong> differences are recalculated; no adjustment
+is made by the tool.</p>
+<p><strong>Measure:</strong> total stock value discrepancy per
+count.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+For each item: system quantity, counted quantity, difference (counted minus system), unit cost, value of difference (difference × unit cost). Show arithmetic and total. Flag differences above [threshold]. Data: [paste]
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="production-schedule-from-orders">54. Production schedule from
+orders</h2>
+<p><strong>When:</strong> orders arrive and must be sequenced for a
+production line.</p>
+<p><strong>Steps:</strong> 1) Paste orders with quantity, product and
+due date. 2) Ask for a schedule that meets due dates, with the line
+capacity you give. 3) Confirm capacity with the production lead before
+committing.</p>
+<p><strong>Check:</strong> the schedule totals per day do not exceed the
+stated capacity.</p>
+<p><strong>Measure:</strong> share of orders delivered on time.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Schedule these orders on a line with capacity [units per day]. Keep each day within capacity. Meet each due date where possible; list any order that cannot be met with the reason. Orders: [paste]</code></pre>
+</div>
+<h2 id="delivery-exceptions-log">55. Delivery exceptions log</h2>
+<p><strong>When:</strong> deliveries fail or arrive damaged, and the
+records are scattered.</p>
+<p><strong>Steps:</strong> 1) Paste the exception notes. 2) Ask for a
+log with date, order, exception type, and action taken. 3) Assign one
+owner to each open exception.</p>
+<p><strong>Check:</strong> every entry matches a source note; no cause
+is assigned that the note does not state.</p>
+<p><strong>Measure:</strong> exceptions per 100 deliveries, by
+month.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Convert these delivery exception notes into a log with columns: Date, Order, Exception type (damaged, missing, late, wrong item, other), Action taken, Open or closed. Do not infer causes. Notes: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="work-instruction-with-photo-list">56. Work instruction with
+photo list</h2>
+<p><strong>When:</strong> a process needs a visual work instruction.</p>
+<p><strong>Steps:</strong> 1) Write the steps yourself from observation.
+2) Ask for the instruction in numbered form with a “photo needed” note
+at each step. 3) Take the photos and check each step against the real
+process.</p>
+<p><strong>Check:</strong> steps match the observed process; photos are
+taken for every step flagged.</p>
+<p><strong>Measure:</strong> number of process errors traced to unclear
+instructions.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Turn these observed steps into a numbered work instruction. After each step, add &quot;PHOTO: [what the photo should show]&quot;. Do not add steps. Observed steps: [paste]
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="quality-check-sheet">57. Quality check sheet</h2>
+<p><strong>When:</strong> a finished product needs inspection before
+dispatch.</p>
+<p><strong>Steps:</strong> 1) List the inspection points from your
+standard. 2) Ask for a sheet with pass/fail columns and a notes column.
+3) Inspectors complete the sheet by hand.</p>
+<p><strong>Check:</strong> every inspection point in the standard
+appears on the sheet.</p>
+<p><strong>Measure:</strong> share of batches passing first
+inspection.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Create a quality check sheet from these inspection points: [paste]. Columns: Point, Standard, Pass (tick), Fail (tick), Notes. Do not add points that are not in the list.</code></pre>
+</div>
+<h2 id="shipping-address-validation">58. Shipping address
+validation</h2>
+<p><strong>When:</strong> addresses are entered by hand and some are
+incomplete.</p>
+<p><strong>Steps:</strong> 1) Paste the addresses. 2) Ask for a list of
+missing fields and formatting issues. 3) Confirm each flagged address
+with the customer before shipping.</p>
+<p><strong>Check:</strong> the tool does not correct addresses; it lists
+issues only.</p>
+<p><strong>Measure:</strong> returns due to address errors per
+month.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Check these shipping addresses for missing fields (street, city, postal code, country) and format issues. List each problem by row number. Do not correct or complete any address. Addresses: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.</code></pre>
+</div>
+<h2 id="returned-items-routing">59. Returned items routing</h2>
+<p><strong>When:</strong> returned items must be sorted into resale,
+repair or disposal.</p>
+<p><strong>Steps:</strong> 1) Paste item condition notes. 2) Ask for a
+routing suggestion from your three categories with the reason. 3) Staff
+confirm each routing after inspection.</p>
+<p><strong>Check:</strong> routing is based only on the condition note;
+“unclear” is allowed.</p>
+<p><strong>Measure:</strong> share of returned items resold at full
+price.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Route each returned item to RESALE, REPAIR or DISPOSE using only the condition note. Give the reason in under 12 words. If the note is unclear, write UNCLEAR. Notes: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="supplier-scorecard">60. Supplier scorecard</h2>
+<p><strong>When:</strong> you review supplier performance each
+quarter.</p>
+<p><strong>Steps:</strong> 1) Enter on-time deliveries and defects from
+your records. 2) Ask for the rates with arithmetic. 3) Discuss results
+with each supplier using the figures.</p>
+<p><strong>Check:</strong> rates are recalculated from the counts;
+suppliers with fewer than 10 deliveries are marked “small sample”.</p>
+<p><strong>Measure:</strong> on-time rate and defect rate by supplier,
+quarter by quarter.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+For each supplier: on-time rate (on-time deliveries divided by total deliveries) and defect rate (defective units divided by total units), with arithmetic. Mark &quot;small sample&quot; when total deliveries are under 10. Data: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Reorder points are recalculated, and missing values are listed, not
+estimated.</li>
+<li>Count differences are valued at unit cost before any
+adjustment.</li>
+<li>Small-sample supplier rates are marked as such.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Calculate reorder points for five synthetic items and reconcile one
+synthetic count, showing the arithmetic.</p>
+</div>
+</div>
+</section>
+<section id="chapter-7-team-and-hr-workflows" class="part-orange">
+<h1>Chapter 7: Team and HR Workflows</h1>
+<div class="chapter-tag">
+<p>PART III · CHAPTER 7</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Support onboarding and handovers with written checklists.</li>
+<li>Keep leave and policy answers tied to the handbook.</li>
+<li>Keep people decisions with managers.</li>
+</ul>
+</div>
+<p>Team workflows support onboarding, training, handovers and
+communication. They concern people, so they are drafted for review,
+never automated into decisions about pay, performance or employment
+status. Local employment rules differ widely; take professional advice
+before any step that affects an employee’s contract, leave or pay.</p>
+<h2 id="onboarding-checklist">61. Onboarding checklist</h2>
+<p><strong>When:</strong> a new team member starts.</p>
+<p><strong>Steps:</strong> 1) List your onboarding steps and owners. 2)
+Ask for a checklist with a day for each step. 3) Owner signs off each
+completed step.</p>
+<p><strong>Check:</strong> only steps from your list appear; legal or
+payroll forms are listed as “PROFESSIONAL REVIEW” if not provided.</p>
+<p><strong>Measure:</strong> days from start date to full access and
+completed training.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Create an onboarding checklist for a new team member. Use only these steps: [paste]. Columns: Day, Step, Owner, Done (tick). Mark any legal or payroll step as &quot;PROFESSIONAL REVIEW&quot;.</code></pre>
+</div>
+<h2 id="interview-question-bank">62. Interview question bank</h2>
+<p><strong>When:</strong> you recruit for a role with a defined job
+description.</p>
+<p><strong>Steps:</strong> 1) Paste the job description. 2) Ask for
+questions linked to each responsibility. 3) Remove any question about
+personal characteristics, age, family, health or religion.</p>
+<p><strong>Check:</strong> every question relates to a listed
+responsibility; no protected characteristic is asked about.</p>
+<p><strong>Measure:</strong> interview scores consistency between
+interviewers (agreement on the same candidate).</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write six interview questions for this job description. Each question must link to one listed responsibility. Do not ask about personal characteristics, family, health, age or religion. Job description: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="shift-handover-note">63. Shift handover note</h2>
+<p><strong>When:</strong> one person hands work to another at a shift
+change.</p>
+<p><strong>Steps:</strong> 1) Paste the shift log. 2) Ask for a handover
+note: open items, what was done, what needs attention first. 3) The
+outgoing person checks the note before leaving.</p>
+<p><strong>Check:</strong> every open item comes from the log; no item
+is removed without a status.</p>
+<p><strong>Measure:</strong> number of issues reported late after
+handover.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From this shift log, write a handover note with three sections: Done, Open (with owner and time), Attention first. Do not omit any open item. Log: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="training-quiz-from-an-sop">64. Training quiz from an SOP</h2>
+<p><strong>When:</strong> staff must check understanding of a
+procedure.</p>
+<p><strong>Steps:</strong> 1) Paste the SOP. 2) Ask for ten questions
+with answers, each based on a sentence in the SOP. 3) Test two questions
+with a staff member before use.</p>
+<p><strong>Check:</strong> each answer quotes the SOP sentence it relies
+on.</p>
+<p><strong>Measure:</strong> average quiz score and the most-missed
+question each month.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write ten multiple-choice questions from this SOP. For each: question, four options, correct answer, and the SOP sentence (quoted) that supports it. SOP: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="goal-drafting-for-a-development-plan">65. Goal drafting for a
+development plan</h2>
+<p><strong>When:</strong> a team member wants clear goals for the next
+quarter.</p>
+<p><strong>Steps:</strong> 1) Paste the agreed priorities for the role.
+2) Ask for three goals in a measurable format, each with a measure and a
+date. 3) The manager and the team member agree the final wording.</p>
+<p><strong>Check:</strong> each goal links to an agreed priority; no
+performance rating is drafted.</p>
+<p><strong>Measure:</strong> share of goals completed by the due
+date.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Draft three development goals for the next quarter from these priorities: [paste]. Each goal: statement, measure, due date. Do not write any performance rating or judgement about the person.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="leave-request-tracker">66. Leave request tracker</h2>
+<p><strong>When:</strong> leave requests are scattered across
+messages.</p>
+<p><strong>Steps:</strong> 1) Paste the requests (names and dates only).
+2) Ask for a table of dates and a clash check against team coverage
+rules you provide. 3) Manager approves each request.</p>
+<p><strong>Check:</strong> clashes are listed for the manager; no leave
+is approved by the tool.</p>
+<p><strong>Measure:</strong> number of requests resolved within your
+standard time.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Create a table of these leave requests: name, start, end, working days (count Monday to Friday only). List any date where more than [number] people are absent. Do not approve any request. Requests: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="policy-question-answering-with-citation">67. Policy question
+answering with citation</h2>
+<p><strong>When:</strong> team members ask questions the handbook
+answers.</p>
+<p><strong>Steps:</strong> 1) Paste the handbook section. 2) Ask for an
+answer that quotes the section. 3) If the section does not answer, the
+answer says so and the question goes to the owner.</p>
+<p><strong>Check:</strong> every answer quotes the handbook; “NOT
+COVERED” is allowed.</p>
+<p><strong>Measure:</strong> repeated questions on the same policy per
+quarter.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Answer this question using only the handbook section below. Quote the sentence you rely on. If the section does not answer it, write &quot;NOT COVERED&quot;. Question: [paste]. Section: [paste]
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="internal-announcement">68. Internal announcement</h2>
+<p><strong>When:</strong> you need to tell the team about a change.</p>
+<p><strong>Steps:</strong> 1) Paste the change facts and the effective
+date. 2) Ask for an announcement under 150 words with what changes, why,
+and what staff must do. 3) Send after the manager’s check.</p>
+<p><strong>Check:</strong> the date and any action are copied exactly
+from the facts.</p>
+<p><strong>Measure:</strong> number of follow-up questions on the change
+within a week.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write an internal announcement under 150 words. Sections: What changes, Why, Effective date, What you need to do. Use only these facts: [paste].
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="recognition-message">69. Recognition message</h2>
+<p><strong>When:</strong> a team member achieves a result you want to
+recognise.</p>
+<p><strong>Steps:</strong> 1) Paste the result as you observed it. 2)
+Ask for a short message that names the action and the result. 3) Add one
+personal sentence yourself.</p>
+<p><strong>Check:</strong> the result matches the record; no praise for
+something not in the record.</p>
+<p><strong>Measure:</strong> number of recognition messages sent per
+month (a measure of practice, not of performance).</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Write a recognition message under 60 words for this result. Name the action and the result exactly as recorded. Do not add any praise not supported by the record. Record: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.</code></pre>
+</div>
+<h2 id="skills-matrix">70. Skills matrix</h2>
+<p><strong>When:</strong> you need to see who can cover which task.</p>
+<p><strong>Steps:</strong> 1) List tasks and team members. 2) Ask for a
+matrix with a level (trained, can do alone, can teach) for each cell,
+from your input. 3) Use the matrix to plan cover.</p>
+<p><strong>Check:</strong> cells come from your input only; blanks stay
+blank.</p>
+<p><strong>Measure:</strong> number of tasks with only one trained
+person (target: none for critical tasks).</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Build a skills matrix from this input: tasks in rows, people in columns, levels given as TRAINED, ALONE, TEACH, or blank. Count how many tasks have only one person at ALONE or TEACH. Input: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Onboarding and handover checklists come from your own steps
+only.</li>
+<li>Policy answers quote the handbook or say NOT COVERED.</li>
+<li>Tools never draft performance judgements or pay decisions.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write an onboarding checklist for one role and test a handover note
+using a synthetic shift log.</p>
+</div>
+</div>
+</section>
+<section id="chapter-8-data-and-reporting-workflows" class="part-orange">
+<h1>Chapter 8: Data and Reporting Workflows</h1>
+<div class="chapter-tag">
+<p>PART III · CHAPTER 8</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Recalculate every total the tool reports.</li>
+<li>Use a locked formula structure for shared sheets.</li>
+<li>Describe data and metrics with owners and definitions.</li>
+</ul>
+</div>
+<p>Data work is where small errors compound: a wrong formula, a
+duplicated row or a mislabelled column changes every total. These
+workflows help you explain, clean and report data, but the numbers come
+from your source, and every total is recalculated before it leaves your
+desk.</p>
+<h2 id="explain-a-spreadsheet-formula">71. Explain a spreadsheet
+formula</h2>
+<p><strong>When:</strong> a colleague sends a formula you do not
+understand.</p>
+<p><strong>Steps:</strong> 1) Paste the formula and the names of the
+cells or columns. 2) Ask for a plain-language explanation with a worked
+example using the values you supply. 3) Test the formula on a small
+sample.</p>
+<p><strong>Check:</strong> the worked example is recalculated in the
+spreadsheet by you.</p>
+<p><strong>Measure:</strong> formula errors found in monthly
+reports.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Explain this spreadsheet formula in plain English, step by step. Then show it working on this example row: [paste values]. Show the result and the arithmetic. Formula: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="pivot-summary-request-with-checks">72. Pivot summary request
+with checks</h2>
+<p><strong>When:</strong> you need a summary table from a large data
+set.</p>
+<p><strong>Steps:</strong> 1) Paste the column headers and a sample of
+ten rows. 2) Ask for the pivot layout you need, plus a check formula
+that compares the grand total with the sum of the raw column. 3) Build
+the pivot yourself and confirm the check.</p>
+<p><strong>Check:</strong> the grand total equals the raw sum; any
+difference is investigated before use.</p>
+<p><strong>Measure:</strong> number of reports that needed correction
+after release.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Describe a pivot table with rows [field], columns [field], values [sum of field]. Add a check formula that compares the grand total with the raw column total and shows the difference. Headers and sample rows: [paste]</code></pre>
+</div>
+<h2 id="dashboard-narrative">73. Dashboard narrative</h2>
+<p><strong>When:</strong> a dashboard needs a short written summary for
+a meeting.</p>
+<p><strong>Steps:</strong> 1) Paste the metrics with their current and
+previous values. 2) Ask for three sentences: the largest change, the
+most concerning metric, and one question for the team. 3) Check each
+sentence against the numbers.</p>
+<p><strong>Check:</strong> every percentage change is recalculated; no
+cause is claimed.</p>
+<p><strong>Measure:</strong> minutes spent preparing the meeting
+summary.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From these metrics (current and previous), write three sentences: the largest percentage change (show arithmetic), the metric that most needs attention, and one question for the team. Do not state causes. Metrics: [paste]
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="data-cleaning-rules">74. Data cleaning rules</h2>
+<p><strong>When:</strong> an exported data set has duplicates and
+inconsistent formats.</p>
+<p><strong>Steps:</strong> 1) Paste a sample of 20 rows and the target
+format for each column. 2) Ask for the cleaning rules as a numbered
+list. 3) Apply the rules to a copy of the data and review the changed
+rows.</p>
+<p><strong>Check:</strong> rules are applied to a copy; the original is
+kept.</p>
+<p><strong>Measure:</strong> rows changed per cleaning run and rows
+later found wrong.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From this sample and the target formats below, write numbered cleaning rules (for example: trim spaces, convert dates to YYYY-MM-DD, treat duplicate rows by rule). Do not apply the rules. Sample: [paste]. Targets: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="survey-result-summary">75. Survey result summary</h2>
+<p><strong>When:</strong> a survey has closed and you need counts and
+percentages.</p>
+<p><strong>Steps:</strong> 1) Paste the response counts per option. 2)
+Ask for percentages with arithmetic, rounded to one decimal place. 3)
+State the response count in the same sentence.</p>
+<p><strong>Check:</strong> percentages sum to the total, allowing for
+rounding; the base (number of responses) is always stated.</p>
+<p><strong>Measure:</strong> time from survey close to published
+summary.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From these response counts (per option, with total responses), calculate each percentage to one decimal place and show the arithmetic. State the base in each sentence. Counts: [paste]
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="kpi-definition-sheet">76. KPI definition sheet</h2>
+<p><strong>When:</strong> team members use the same metric name for
+different things.</p>
+<p><strong>Steps:</strong> 1) List the KPIs you report. 2) Ask for a
+definition sheet: name, formula, data source, owner, update frequency.
+3) Owners approve their definitions.</p>
+<p><strong>Check:</strong> each formula uses only fields that exist in
+the named data source.</p>
+<p><strong>Measure:</strong> number of metric disputes raised in
+meetings.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>For each KPI below, write a definition sheet entry: name, formula in words, data source, owner (write OWNER TO CONFIRM), update frequency (write TO CONFIRM). KPIs: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="data-dictionary-draft">77. Data dictionary draft</h2>
+<p><strong>When:</strong> a data set has no documentation.</p>
+<p><strong>Steps:</strong> 1) Paste the column names and a sample of
+values. 2) Ask for a draft dictionary: column, meaning (as inferred),
+type, example. 3) Mark each meaning as CONFIRMED or INFERRED after
+checking with the data owner.</p>
+<p><strong>Check:</strong> inferred meanings are labelled; no meaning is
+presented as confirmed.</p>
+<p><strong>Measure:</strong> number of columns with confirmed
+definitions.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Draft a data dictionary from these column names and sample values. For each column: name, likely meaning labelled INFERRED, data type, one example value. Do not present any meaning as confirmed. Columns and sample: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="anomaly-listing-for-review">78. Anomaly listing for review</h2>
+<p><strong>When:</strong> you want to find unusual values before a
+report goes out.</p>
+<p><strong>Steps:</strong> 1) Paste the values with their dates. 2) Ask
+for a list of values more than your threshold from the average of the
+list, with arithmetic. 3) Review each listed value against its
+source.</p>
+<p><strong>Check:</strong> the average and threshold are calculated from
+the list you gave; the tool flags but does not remove values.</p>
+<p><strong>Measure:</strong> anomalies found before release versus found
+by readers after release.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Calculate the average of these values. List each value that differs from the average by more than [threshold] percent, with the date and the arithmetic. Do not remove or correct any value. Values: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="one-page-management-report">79. One-page management report</h2>
+<p><strong>When:</strong> a monthly report must fit on one page.</p>
+<p><strong>Steps:</strong> 1) Paste the approved figures with their
+definitions. 2) Ask for a report with headline figures, changes against
+last month (arithmetic shown), and three points for discussion. 3) Check
+every figure against the source.</p>
+<p><strong>Check:</strong> all figures come from the input; the report
+states the period.</p>
+<p><strong>Measure:</strong> time to produce the monthly report.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Create a one-page monthly report from these approved figures. Sections: Headline figures, Change against last month (with arithmetic), Three points for discussion. Use only these figures. Figures: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="formula-review">80. Formula review</h2>
+<p><strong>When:</strong> a sheet is about to be shared and you want a
+second check.</p>
+<p><strong>Steps:</strong> 1) Paste the key formulas and the cell
+labels. 2) Ask for a review listing any formula that references an empty
+cell, a hard-coded number or an inconsistent range. 3) Fix issues in the
+original yourself.</p>
+<p><strong>Check:</strong> each issue is verified in the sheet by
+you.</p>
+<p><strong>Measure:</strong> formula issues found in review per
+sheet.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Review these spreadsheet formulas. List any that: reference a blank cell, contain a typed-in number, or use a range that differs from neighbouring formulas. For each, give the cell and the reason. Formulas: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Recalculate every total; tools misadd.</li>
+<li>Blank cells are checked before a formula is trusted.</li>
+<li>A KPI without a definition and an owner is not a KPI.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Review a synthetic sheet’s formulas, list each issue found, and fix
+one with a recalculated check.</p>
+</div>
+</div>
+</section>
+<section id="chapter-9-automation-and-integration-workflows" class="part-navy">
+<h1>Chapter 9: Automation and Integration Workflows</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 9</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Map each automation to trigger, check, action and log.</li>
+<li>Mark every human approval point.</li>
+<li>Test each automation with the standard cases.</li>
+</ul>
+</div>
+<p>Automation workflows connect a trigger, a step and a result, often
+across apps. The main risk is not the first run but the silent failure
+and the wrong recipient. Each workflow here is written as a design card:
+trigger, check, human approval point and log. Test each one with a
+normal case, a missing field, a duplicate and a case that must go to a
+human before switching it on (see EB001, Chapter 12).</p>
+<h2 id="form-to-spreadsheet-intake-with-validation">81.
+Form-to-spreadsheet intake with validation</h2>
+<p><strong>When:</strong> customers or staff submit information through
+a form.</p>
+<p><strong>Steps:</strong> 1) Trigger: new form submission. 2) Check:
+required fields present and values in allowed lists. 3) Action: add a
+row to the spreadsheet. 4) Log: a failure record when a check fails,
+with the form ID.</p>
+<p><strong>Check:</strong> a failed check never writes to the main
+sheet; it goes to an “exceptions” sheet.</p>
+<p><strong>Measure:</strong> share of submissions landing in the main
+sheet without manual correction.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Design an automation card for a form-to-spreadsheet intake. Fields: [list]. Required fields: [list]. Allowed values: [list]. Output sections: Trigger, Check, Action, Exception route, Log. Flag any step that writes customer data.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.</code></pre>
+</div>
+<h2 id="message-routing-by-category-with-approval">82. Message routing
+by category with approval</h2>
+<p><strong>When:</strong> incoming messages must reach the right
+person.</p>
+<p><strong>Steps:</strong> 1) Trigger: new message. 2) Classify into
+your fixed categories. 3) Action: draft a routing note, not a reply. 4)
+Human approval: owner confirms the route before it is sent.</p>
+<p><strong>Check:</strong> categories are limited to your list; any
+uncertain message goes to a “human triage” route.</p>
+<p><strong>Measure:</strong> share of messages routed correctly, from a
+monthly sample you check.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Classify this message into one category from: [list]. If unsure, choose TRIAGE. Give the one-line reason. Do not write a reply. Message: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="scheduled-reminders">83. Scheduled reminders</h2>
+<p><strong>When:</strong> deadlines must be remembered by a team.</p>
+<p><strong>Steps:</strong> 1) Trigger: a date from the deadline list, a
+set number of days before. 2) Action: send a reminder to the named
+owner. 3) Log: each reminder sent and whether it was acknowledged.</p>
+<p><strong>Check:</strong> the reminder text includes the deadline
+exactly as recorded.</p>
+<p><strong>Measure:</strong> share of deadlines met after reminders
+begin.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Write a reminder message under 40 words for this deadline. Use only these facts: item [name], owner [name], due date [date exactly as recorded]. Do not add urgency wording beyond the facts.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.</code></pre>
+</div>
+<h2 id="document-generation-from-a-template">84. Document generation
+from a template</h2>
+<p><strong>When:</strong> the same document is produced for many
+customers.</p>
+<p><strong>Steps:</strong> 1) Trigger: a completed record. 2) Action:
+fill template fields from the record. 3) Human approval: a sample of
+documents is reviewed before a batch is sent.</p>
+<p><strong>Check:</strong> every placeholder is filled; unfilled
+placeholders stop the batch.</p>
+<p><strong>Measure:</strong> documents with a field error found after
+sending.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+List the placeholders in this template and the record field each should use. Flag any placeholder with no matching field as MISSING. Do not fill any value. Template: [paste] Fields: [list]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="webhook-notification-triage">85. Webhook notification
+triage</h2>
+<p><strong>When:</strong> many system alerts arrive and most are
+noise.</p>
+<p><strong>Steps:</strong> 1) Trigger: an incoming alert. 2) Classify:
+critical, review or ignore, using your rules. 3) Action: critical alerts
+notify a person at once. 4) Log: every alert and its class.</p>
+<p><strong>Check:</strong> critical rules are written and tested;
+ignored alerts are sampled weekly.</p>
+<p><strong>Measure:</strong> number of critical alerts that a person
+acted on within your response time.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Classify each alert as CRITICAL, REVIEW or IGNORE using only these rules: [paste]. For each, give the rule number used. If no rule applies, choose REVIEW. Alerts: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="approval-chain-design">86. Approval chain design</h2>
+<p><strong>When:</strong> an action needs sign-off from more than one
+person.</p>
+<p><strong>Steps:</strong> 1) List the steps and the approver for each.
+2) Define the time limit for each approval. 3) Define the escalation
+when the limit passes.</p>
+<p><strong>Check:</strong> no step can be approved by the person who
+requested it.</p>
+<p><strong>Measure:</strong> average approval time per step.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Design an approval chain for this action: [describe]. For each step: approver role, time limit, escalation if time passes. Rule: the requester cannot approve their own request. Do not name individuals.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="error-alert-design">87. Error alert design</h2>
+<p><strong>When:</strong> automations fail without anyone knowing.</p>
+<p><strong>Steps:</strong> 1) Define what counts as a failure. 2) Define
+who is alerted and how. 3) Define the first action the alerted person
+takes.</p>
+<p><strong>Check:</strong> every automation in use has a failure alert
+that has been tested by forcing a failure.</p>
+<p><strong>Measure:</strong> time from failure to person aware of
+it.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write an error alert design for this automation: [describe]. Include: failure conditions, alert recipient role, alert message template under 40 words, first action for the recipient. Do not invent failure conditions not described.</code></pre>
+</div>
+<h2 id="backup-checklist">88. Backup checklist</h2>
+<p><strong>When:</strong> important records live in tools that could be
+lost or locked.</p>
+<p><strong>Steps:</strong> 1) List each system and its key data. 2) Ask
+for a backup checklist with frequency and a restore test date. 3) Run
+one restore test and record the result.</p>
+<p><strong>Check:</strong> a restore test has been completed, not only
+the backup.</p>
+<p><strong>Measure:</strong> days since last successful restore
+test.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+For these systems and data: [list], create a backup checklist: system, data to back up, frequency, where stored (TO CONFIRM), restore test date. Do not include any credential. List anything unclear under TO CONFIRM.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="test-cases-for-a-workflow">89. Test cases for a workflow</h2>
+<p><strong>When:</strong> you have built an automation and need a test
+plan.</p>
+<p><strong>Steps:</strong> 1) Describe the trigger and actions. 2) Ask
+for test cases: normal, missing field, duplicate, human route. 3) Run
+each test and record the actual result.</p>
+<p><strong>Check:</strong> the expected result for each case is written
+before the test runs.</p>
+<p><strong>Measure:</strong> number of defects found in tests versus in
+use.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+For this workflow: [describe trigger and actions], write test cases in a table: case, input, expected result. Include a normal case, a missing field, a duplicate, and a case that must go to a human. Do not run anything.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="workflow-documentation-card">90. Workflow documentation
+card</h2>
+<p><strong>When:</strong> an automation must be understood by someone
+else.</p>
+<p><strong>Steps:</strong> 1) Describe the workflow in your words. 2)
+Ask for a one-page card: purpose, owner, trigger, steps, approval
+points, data used, log location, how to switch off. 3) Store the card
+with the workflow.</p>
+<p><strong>Check:</strong> the card lists every data field used; the
+switch-off steps are tested.</p>
+<p><strong>Measure:</strong> number of questions from new staff about
+the workflow.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Create a one-page workflow card from this description: [paste]. Headings: Purpose, Owner, Trigger, Steps, Approval points, Data used, Log location, How to switch off. Mark any unknown item as TO CONFIRM.</code></pre>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>An automation without a log and a switch-off step is not
+finished.</li>
+<li>AI steps in automations always have a validation rule and a review
+queue.</li>
+<li>Tests cover normal, missing, duplicate and human-route cases.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write a workflow card for one synthetic automation and list its test
+cases before any build.</p>
+</div>
+</div>
+</section>
+<section id="chapter-10-strategy-and-planning-workflows" class="part-navy">
+<h1>Chapter 10: Strategy and Planning Workflows</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 10</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Compare options only from pages you have read.</li>
+<li>Keep decision memos with sourced facts.</li>
+<li>Plan a quarter with objectives that have measurable key
+results.</li>
+</ul>
+</div>
+<p>Strategy workflows structure thinking: comparing options, testing
+ideas, planning a quarter and recording decisions. They do not replace
+your judgement or your market knowledge. Every output lists its inputs,
+and any claim about a competitor or market must be traced to a page you
+have read. This chapter ends the workflow set.</p>
+<h2 id="competitor-comparison-from-pages-you-have-read">91. Competitor
+comparison from pages you have read</h2>
+<p><strong>When:</strong> you want to compare three competitors on
+defined features.</p>
+<p><strong>Steps:</strong> 1) Read each competitor’s public page and
+copy the relevant lines with the URL and access date. 2) Ask for a table
+comparing only the copied lines. 3) Mark any feature not on the page as
+“not stated”.</p>
+<p><strong>Check:</strong> every cell traces to a copied line; no
+competitor claim is added from memory.</p>
+<p><strong>Measure:</strong> number of competitor claims that were later
+found wrong.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Using only the copied lines below (with URLs and dates), build a comparison table: competitor, feature, what the page states. Mark anything not stated as NOT STATED. Do not add any information from memory. Copied lines: [paste]</code></pre>
+</div>
+<h2 id="swot-from-owner-notes">92. SWOT from owner notes</h2>
+<p><strong>When:</strong> you want a structured view of the business
+before a planning session.</p>
+<p><strong>Steps:</strong> 1) Paste your notes. 2) Ask for a SWOT with
+each point tagged to a line in your notes. 3) Remove any point that has
+no tag.</p>
+<p><strong>Check:</strong> every point is traceable to your notes;
+opinions you did not write are removed.</p>
+<p><strong>Measure:</strong> number of planning actions that come from
+SWOT points, reviewed a quarter later.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From these notes, build a SWOT. Each point must include the line number of the note it comes from. Do not add points without a note. Notes: [paste]</code></pre>
+</div>
+<h2 id="pricing-experiment-plan">93. Pricing experiment plan</h2>
+<p><strong>When:</strong> you want to test a price change.</p>
+<p><strong>Steps:</strong> 1) Define the hypothesis, the price options
+and the sample rule. 2) Ask for a plan with the measures and the stop
+rule. 3) Run the test with the sample, and read results against the stop
+rule.</p>
+<p><strong>Check:</strong> the stop rule is written before the test
+starts.</p>
+<p><strong>Measure:</strong> conversion rate at each price over the test
+period.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Design a pricing test: current price [amount], test price [amount], sample rule [describe]. Output: hypothesis, measures, duration, stop rule written before start, and what is not measured. Do not predict the result.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="quarterly-objectives-draft">94. Quarterly objectives draft</h2>
+<p><strong>When:</strong> you set objectives each quarter.</p>
+<p><strong>Steps:</strong> 1) Paste the priorities and last quarter’s
+results. 2) Ask for three objectives, each with two measurable key
+results. 3) Agree the final list with yourself or your team in
+writing.</p>
+<p><strong>Check:</strong> each objective links to a priority; key
+results include a number and a date.</p>
+<p><strong>Measure:</strong> share of key results met at quarter
+end.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Draft three objectives from these priorities: [paste]. For each, two key results with a number, a unit and a due date. Use last quarter&#39;s results only as given: [paste]. Do not invent targets; mark any target not supported as TO CONFIRM.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="risk-register">95. Risk register</h2>
+<p><strong>When:</strong> you want to record and track business
+risks.</p>
+<p><strong>Steps:</strong> 1) Paste the risks you have noticed. 2) Ask
+for a register with likelihood (low, medium, high), impact (low, medium,
+high), owner and mitigation. 3) Owners confirm their rows.</p>
+<p><strong>Check:</strong> ratings come from your input; the tool does
+not rate risks unless you ask for a suggestion marked as such.</p>
+<p><strong>Measure:</strong> number of risks with a mitigation and an
+owner.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From these risks, create a register: risk, cause (from the description), likelihood, impact, owner (TO CONFIRM), mitigation (TO CONFIRM). Mark any rating you suggest as SUGGESTED. Risks: [paste]
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="customer-interview-guide">96. Customer interview guide</h2>
+<p><strong>When:</strong> you want to learn from customers before a
+decision.</p>
+<p><strong>Steps:</strong> 1) State the decision you need to inform. 2)
+Ask for an interview guide of eight open questions. 3) Test the guide on
+one colleague before use.</p>
+<p><strong>Check:</strong> questions do not lead to a preferred answer;
+no question asks for personal or sensitive data.</p>
+<p><strong>Measure:</strong> number of decisions changed or confirmed
+after interviews.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write an interview guide of eight open questions to inform this decision: [describe]. Avoid leading questions. Do not ask for personal, health or financial data. Add a note on what each question tests.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<h2 id="decision-memo">97. Decision memo</h2>
+<p><strong>When:</strong> a significant decision needs a written
+record.</p>
+<p><strong>Steps:</strong> 1) Paste the options and the facts. 2) Ask
+for a memo: decision needed, options, facts for each, risks,
+recommendation labelled as yours, date. 3) Sign and file the final
+memo.</p>
+<p><strong>Check:</strong> the recommendation is marked as the owner’s
+decision; facts are cited to their sources.</p>
+<p><strong>Measure:</strong> share of decisions with a memo filed within
+a week.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write a decision memo with headings: Decision needed, Options, Facts (each with its source), Risks, Recommendation (marked OWNER TO DECIDE), Date. Use only these facts: [paste].
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="roadmap-from-a-backlog">98. Roadmap from a backlog</h2>
+<p><strong>When:</strong> a backlog of ideas needs ordering into a
+plan.</p>
+<p><strong>Steps:</strong> 1) Paste the backlog with estimated effort
+and value you have assigned. 2) Ask for an ordering that respects the
+stated effort limit per quarter. 3) Review the ordering with your
+priorities.</p>
+<p><strong>Check:</strong> the sum of effort per quarter does not exceed
+the limit; items without an estimate are not scheduled.</p>
+<p><strong>Measure:</strong> share of planned items completed in the
+quarter.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Order this backlog into quarters with an effort limit of [number] per quarter. Show the effort total per quarter. Do not schedule items without an estimate; list them as NO ESTIMATE. Backlog: [paste]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="market-entry-checklist">99. Market-entry checklist</h2>
+<p><strong>When:</strong> you consider selling in a new market.</p>
+<p><strong>Steps:</strong> 1) Ask for a checklist covering the questions
+to answer before entry: legal, tax, payments, language, delivery,
+support. 2) Assign each item to a researcher. 3) Record the source for
+each answer.</p>
+<p><strong>Check:</strong> the checklist is a list of questions, not
+answers; no legal or tax answer is taken from the tool.</p>
+<p><strong>Measure:</strong> number of checklist items with a sourced
+answer before entry.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Create a market-entry checklist for a small business selling to [market]. List the questions to answer in these areas: legal, tax, payments, language, delivery, support. Give answers only as TO RESEARCH. Do not state any legal or tax position.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="annual-review-questions">100. Annual review questions</h2>
+<p><strong>When:</strong> once a year.</p>
+<p><strong>Steps:</strong> 1) Paste the year’s key measures and
+decisions. 2) Ask for twelve review questions based on them. 3) Answer
+each question in writing before the review meeting.</p>
+<p><strong>Check:</strong> each question refers to a measure or decision
+from the input.</p>
+<p><strong>Measure:</strong> number of questions answered in writing
+before the review.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>From these key measures and decisions for the year, write twelve review questions. Each question must refer to one input item by name. Do not write answers. Inputs: [paste]
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.
+Return the answer as short labelled sections, in plain text.</code></pre>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Every competitor claim traces to a copied line with a date.</li>
+<li>Recommendations are labelled as the owner’s decision.</li>
+<li>Targets not supported by data are marked TO CONFIRM.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write a one-page decision memo using three synthetic facts, each with
+a source, and mark the recommendation as the owner’s decision.</p>
+</div>
+</div>
+</section>
+<h1 id="appendix-visual-guides">Appendix: Visual Guides</h1>
+<p>Original diagrams for this edition. They show process logic only and
+contain no data.</p>
+<figure>
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MDggNDc4IiB3aWR0aD0iNzA4IiBoZWlnaHQ9IjQ3OCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJIb3cgdG8gcnVuIGFueSB3b3JrZmxvdyBpbiB0aGlzIGJvb2siPjxkZWZzPjxtYXJrZXIgaWQ9ImFyIiBtYXJrZXJXaWR0aD0iMTAiIG1hcmtlckhlaWdodD0iMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAsMCBMMTAsNSBMMCwxMCB6IiBmaWxsPSIjNEE1MzY2Ii8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSI3MDgiIGhlaWdodD0iNDc4IiBmaWxsPSIjRkZGRkZGIi8+PHRleHQgeD0iMjQiIHk9IjM0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxQjJBNEEiPkhvdyB0byBydW4gYW55IHdvcmtmbG93IGluIHRoaXMgYm9vazwvdGV4dD48dGV4dCB4PSIyNCIgeT0iNTYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzRBNTM2NiI+T25lIGF0IGEgdGltZSwgbWVhc3VyZWQsIHRoZW4ga2VwdCBvciBkcm9wcGVkPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI4MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0U4RUZGQiIgc3Ryb2tlPSIjMkY1REJBIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMiIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMyRjVEQkEiPjEuIENob29zZSBvbmU8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5PbmUgd29ya2Zsb3cgZnJvbSB0aGU8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjE0MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5jaGFwdGVyIHRoYXQgbWF0Y2hlcyB5b3VyPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxNTgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+d29yay48L3RleHQ+PHJlY3QgeD0iMjU0IiB5PSI4MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0YxRUJGQSIgc3Ryb2tlPSIjNkIzRkEwIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyNjYiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNkIzRkEwIj4yLiBUZXN0IG9uIGV4YW1wbGVzPC90ZXh0Pjx0ZXh0IHg9IjI2NiIgeT0iMTI2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPlJ1biBpdCBvbiB0aHJlZSBzeW50aGV0aWM8L3RleHQ+PHRleHQgeD0iMjY2IiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+ZXhhbXBsZXMgZmlyc3QuPC90ZXh0PjxyZWN0IHg9IjQ4OCIgeT0iODAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMTE4IiByeD0iMTAiIGZpbGw9IiNGREYwRTYiIHN0cm9rZT0iI0U4NzcyRSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNTAwIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI0U4NzcyRSI+My4gSHVtYW4gY2hlY2s8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+QSBuYW1lZCBwZXJzb24gY2hlY2tzIHRoZTwvdGV4dD48dGV4dCB4PSI1MDAiIHk9IjE0MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5vdXRwdXQgYmVmb3JlIHVzZS48L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjI0NCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0U3RjVFRSIgc3Ryb2tlPSIjMUU4RTVBIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMiIgeT0iMjY4IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxRThFNUEiPjQuIE1lYXN1cmU8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjI5MCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5SZWNvcmQgdGltZSBhbmQgZXJyb3JzPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIzMDYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+YWdhaW5zdCBhIGJhc2VsaW5lLjwvdGV4dD48cmVjdCB4PSIyNTQiIHk9IjI0NCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0U2RUFGMiIgc3Ryb2tlPSIjMUIyQTRBIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyNjYiIHk9IjI2OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMUIyQTRBIj41LiBEZWNpZGU8L3RleHQ+PHRleHQgeD0iMjY2IiB5PSIyOTAiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+S2VlcCwgY2hhbmdlIG9yIHN0b3AuPC90ZXh0Pjx0ZXh0IHg9IjI2NiIgeT0iMzA2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPldyaXRlIHRoZSByZWFzb24uPC90ZXh0PjxsaW5lIHgxPSIyMjIiIHkxPSIxMzkuMCIgeDI9IjI1MiIgeTI9IjEzOS4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48bGluZSB4MT0iNDU2IiB5MT0iMTM5LjAiIHgyPSI0ODYiIHkyPSIxMzkuMCIgc3Ryb2tlPSIjNEE1MzY2IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXIpIi8+PGxpbmUgeDE9IjU4OC4wIiB5MT0iMjAwIiB4Mj0iMTIwLjAiIHkyPSIyNDIiIHN0cm9rZT0iIzRBNTM2NiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FyKSIvPjxsaW5lIHgxPSIyMjIiIHkxPSIzMDMuMCIgeDI9IjI1MiIgeTI9IjMwMy4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48L3N2Zz4K" alt="How to run any workflow in this book" />
+<figcaption aria-hidden="true">How to run any workflow in this
+book</figcaption>
+</figure>
+<figure>
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDIgMzE0IiB3aWR0aD0iODAyIiBoZWlnaHQ9IjMxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJUaGUgaHVtYW4gY2hlY2siPjxkZWZzPjxtYXJrZXIgaWQ9ImFyIiBtYXJrZXJXaWR0aD0iMTAiIG1hcmtlckhlaWdodD0iMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAsMCBMMTAsNSBMMCwxMCB6IiBmaWxsPSIjNEE1MzY2Ii8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSI4MDIiIGhlaWdodD0iMzE0IiBmaWxsPSIjRkZGRkZGIi8+PHRleHQgeD0iMjQiIHk9IjM0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxQjJBNEEiPlRoZSBodW1hbiBjaGVjazwvdGV4dD48dGV4dCB4PSIyNCIgeT0iNTYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzRBNTM2NiI+VGhlIHN0ZXAgdGhhdCBjYXRjaGVzIHRoZSBlcnJvcnMgKGFsbCBjaGFwdGVycyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRThFRkZCIiBzdHJva2U9IiMyRjVEQkEiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzJGNURCQSI+MS4gUmVhZCB0aGUgb3V0cHV0PC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+UmVhZCBldmVyeSBsaW5lLCBub3QgYTwvdGV4dD48dGV4dCB4PSIzMiIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPnN1bW1hcnkgb2YgaXQuPC90ZXh0PjxyZWN0IHg9IjIxOSIgeT0iODAiIHdpZHRoPSIxNjUiIGhlaWdodD0iMTE4IiByeD0iMTAiIGZpbGw9IiNGREYwRTYiIHN0cm9rZT0iI0U4NzcyRSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMjMxIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI0U4NzcyRSI+Mi4gVmVyaWZ5IGZhY3RzPC90ZXh0Pjx0ZXh0IHg9IjIzMSIgeT0iMTI2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPk1hdGNoIGVhY2ggZmFjdCB0byB0aGU8L3RleHQ+PHRleHQgeD0iMjMxIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+c291cmNlIHlvdSBzdXBwbGllZC48L3RleHQ+PHJlY3QgeD0iNDE4IiB5PSI4MCIgd2lkdGg9IjE2NSIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0U3RjVFRSIgc3Ryb2tlPSIjMUU4RTVBIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI0MzAiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMUU4RTVBIj4zLiBSZWNhbGN1bGF0ZTwvdGV4dD48dGV4dCB4PSI0MzAiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5SZWNvbXB1dGUgZXZlcnkgdG90YWw8L3RleHQ+PHRleHQgeD0iNDMwIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+YW5kIGRpZmZlcmVuY2U8L3RleHQ+PHRleHQgeD0iNDMwIiB5PSIxNTgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+eW91cnNlbGYuPC90ZXh0PjxyZWN0IHg9IjYxNyIgeT0iODAiIHdpZHRoPSIxNjUiIGhlaWdodD0iMTE4IiByeD0iMTAiIGZpbGw9IiNFNkVBRjIiIHN0cm9rZT0iIzFCMkE0QSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNjI5IiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFCMkE0QSI+NC4gQXBwcm92ZSBvciByZXR1cm48L3RleHQ+PHRleHQgeD0iNjI5IiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+QXBwcm92ZSwgb3Igc2VuZCBiYWNrPC90ZXh0Pjx0ZXh0IHg9IjYyOSIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPndpdGggdGhlIHJlYXNvbi48L3RleHQ+PGxpbmUgeDE9IjE4NyIgeTE9IjEzOS4wIiB4Mj0iMjE3IiB5Mj0iMTM5LjAiIHN0cm9rZT0iIzRBNTM2NiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FyKSIvPjxsaW5lIHgxPSIzODYiIHkxPSIxMzkuMCIgeDI9IjQxNiIgeTI9IjEzOS4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48bGluZSB4MT0iNTg1IiB5MT0iMTM5LjAiIHgyPSI2MTUiIHkyPSIxMzkuMCIgc3Ryb2tlPSIjNEE1MzY2IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXIpIi8+PC9zdmc+Cg==" alt="The human check" />
+<figcaption aria-hidden="true">The human check</figcaption>
+</figure>
+<figure>
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDIgMzE0IiB3aWR0aD0iODAyIiBoZWlnaHQ9IjMxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJUaGUgd29ya2Zsb3cgY2FyZCI+PGRlZnM+PG1hcmtlciBpZD0iYXIiIG1hcmtlcldpZHRoPSIxMCIgbWFya2VySGVpZ2h0PSIxMCIgcmVmWD0iOCIgcmVmWT0iNSIgb3JpZW50PSJhdXRvIj48cGF0aCBkPSJNMCwwIEwxMCw1IEwwLDEwIHoiIGZpbGw9IiM0QTUzNjYiLz48L21hcmtlcj48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMiIgaGVpZ2h0PSIzMTQiIGZpbGw9IiNGRkZGRkYiLz48dGV4dCB4PSIyNCIgeT0iMzQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFCMkE0QSI+VGhlIHdvcmtmbG93IGNhcmQ8L3RleHQ+PHRleHQgeD0iMjQiIHk9IjU2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM0QTUzNjYiPkV2ZXJ5IHdvcmtmbG93IHVzZXMgdGhlIHNhbWUgZml2ZSBmaWVsZHM8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRThFRkZCIiBzdHJva2U9IiMyRjVEQkEiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzJGNURCQSI+MS4gV2hlbjwvdGV4dD48dGV4dCB4PSIzMiIgeT0iMTI2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPlRoZSBzaXR1YXRpb24gdGhhdDwvdGV4dD48dGV4dCB4PSIzMiIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPmNhbGxzIGZvciB0aGlzPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxNTgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+d29ya2Zsb3cuPC90ZXh0PjxyZWN0IHg9IjIxOSIgeT0iODAiIHdpZHRoPSIxNjUiIGhlaWdodD0iMTE4IiByeD0iMTAiIGZpbGw9IiNGMUVCRkEiIHN0cm9rZT0iIzZCM0ZBMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMjMxIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzZCM0ZBMCI+Mi4gU3RlcHM8L3RleHQ+PHRleHQgeD0iMjMxIiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+TnVtYmVyZWQgYWN0aW9ucywgb25lPC90ZXh0Pjx0ZXh0IHg9IjIzMSIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPnBlciBsaW5lLjwvdGV4dD48cmVjdCB4PSI0MTgiIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRkRGMEU2IiBzdHJva2U9IiNFODc3MkUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjQzMCIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNFODc3MkUiPjMuIENoZWNrPC90ZXh0Pjx0ZXh0IHg9IjQzMCIgeT0iMTI2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPlRoZSBuYW1lZCBodW1hbiBjaGVjazwvdGV4dD48dGV4dCB4PSI0MzAiIHk9IjE0MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5hbmQgd2hhdCBpdCBjb25maXJtcy48L3RleHQ+PHJlY3QgeD0iNjE3IiB5PSI4MCIgd2lkdGg9IjE2NSIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0U3RjVFRSIgc3Ryb2tlPSIjMUU4RTVBIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2MjkiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMUU4RTVBIj40LiBNZWFzdXJlPC90ZXh0Pjx0ZXh0IHg9IjYyOSIgeT0iMTI2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPk9uZSBudW1iZXIgd2l0aCBpdHM8L3RleHQ+PHRleHQgeD0iNjI5IiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+YmFzZWxpbmUuPC90ZXh0PjxsaW5lIHgxPSIxODciIHkxPSIxMzkuMCIgeDI9IjIxNyIgeTI9IjEzOS4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48bGluZSB4MT0iMzg2IiB5MT0iMTM5LjAiIHgyPSI0MTYiIHkyPSIxMzkuMCIgc3Ryb2tlPSIjNEE1MzY2IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXIpIi8+PGxpbmUgeDE9IjU4NSIgeTE9IjEzOS4wIiB4Mj0iNjE1IiB5Mj0iMTM5LjAiIHN0cm9rZT0iIzRBNTM2NiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FyKSIvPjwvc3ZnPgo=" alt="The workflow card" />
+<figcaption aria-hidden="true">The workflow card</figcaption>
+</figure>
+<h1 id="appendix-a-practical-tutorial">Appendix A: Practical
+Tutorial</h1>
+<p><strong>Tool:</strong> A chat assistant of your choice; data setting
+checked first. No spreadsheet is used in this tutorial.</p>
+<p><strong>Functions used and their verification:</strong> Not
+applicable. This tutorial tests the wording of a reply against a policy
+paragraph.</p>
+<p><strong>1. Business objective.</strong> Draft a reply to a client
+enquiry using only one policy paragraph, list every fact the reply uses,
+and escalate questions the policy does not answer.</p>
+<p><strong>2. Required tools.</strong> The tool above only. This
+tutorial needs no spreadsheet.</p>
+<p><strong>3. Synthetic input preparation.</strong> Synthetic policy
+paragraph (invented): ‘A client may move an appointment up to 24 hours
+before its start time at no charge. Later changes are charged 50% of the
+session fee. Refunds are not given for no-shows.’ Synthetic enquiry
+(invented): ‘Can I move my session to tomorrow? I am asking 3 hours
+before it starts.’ Second synthetic enquiry for the escalation test:
+‘Can I get a refund for a no-show?’ Use synthetic values first. Do not
+enter real personal, client or confidential data until you have checked
+your tool’s data settings.</p>
+<p><strong>4. Step-by-step instructions.</strong></p>
+<ol type="1">
+<li>Data setting: OpenAI’s ChatGPT Business overview
+(help.openai.com/en/articles/8792828-chatgpt-business-overview, read 29
+Nov 2026) says: “OpenAI won’t train on your workspace’s data.” The page
+names no data setting. Check your own workspace settings and record what
+you see, with the date.</li>
+<li>Use only the synthetic text above for the first tests. Do not paste
+real client data until step 1 is recorded.</li>
+<li>Paste the policy paragraph and the first enquiry into the prompt
+below.</li>
+<li>Check every fact in the reply against the policy sentence it comes
+from (see the checklist format in the prompt).</li>
+<li>Missing-policy test: delete BOTH rescheduling sentences from the
+policy (the 24-hour sentence and the 50% late-change sentence), so the
+policy no longer answers the first enquiry. Run the prompt again. The
+reply must begin with ESCALATE: and must not guess a fee or time
+limit.</li>
+<li>Policy-answered test: paste the second enquiry. The policy answers
+it (refunds are not given for no-shows), so the reply must decline the
+refund, cite the policy sentence, and must not escalate. Confirm that
+the reply does not offer a refund.</li>
+</ol>
+<p><strong>5. Copy-ready prompt.</strong></p>
+<pre><code>Using only the policy paragraph below, draft a reply to the enquiry.
+Rules:
+- Use only facts that appear in the policy.
+- If the policy does not answer the question, begin the reply with ESCALATE: and state the question.
+- Do not state any fee, time limit or refund that is not in the policy.
+After the reply, output a checklist: one line per fact used, giving the fact and the exact policy sentence it comes from.
+Policy: [paste policy]
+Enquiry: [paste enquiry]</code></pre>
+<p><strong>6. Expected output.</strong> Test 1 (first enquiry): the
+reply uses the 24-hour and 50% facts, and the checklist cites both
+sentences. Test 2 (both rescheduling sentences removed): the reply
+starts with ESCALATE:. Test 3 (no-show refund): the reply declines the
+refund, cites the policy sentence, and does not escalate. (Expected
+values are calculated by hand or independently; they are not measured
+output.)</p>
+<p><strong>7. Actual tested output.</strong> NOT RUN. No model was
+accessed in this environment and no credential was requested. The
+expected results above are the checks to perform. This is a static
+specification, not a tested output.</p>
+<p><strong>8. Common errors and edge cases.</strong> The model may add a
+fact from general knowledge. The checklist exists to catch this: any
+fact without a matching policy sentence is a failure. Vague policies
+such as ‘usually’ produce vague replies: rewrite the policy with a
+specific rule.</p>
+<p><strong>9. Business implementation guidance.</strong> Keep a fixed
+policy paragraph under version control. Re-run the three tests after
+each policy change. A named person checks each reply before it is
+sent.</p>
+<p><strong>10. Limitations and unverified points.</strong> Not tested
+with any live model. Model behaviour changes between versions.
+Specialist review of client-facing policy wording has not been done.</p>
+<h1 id="appendix-b-case-studies-hypothetical">Appendix B: Case Studies
+(Hypothetical)</h1>
+<p>All case studies are hypothetical. Names, businesses and figures are
+invented to illustrate the method and do not describe real results.</p>
+<h2 id="b1.-a-clinic-reuses-one-reply-workflow-across-three-desks">B1. A
+clinic reuses one reply workflow across three desks</h2>
+<p><strong>Original problem and existing process.</strong> A
+hypothetical clinic used the admin reply workflow with the policy
+paragraph for each desk. Each desk recorded the time and the number of
+replies corrected. The example is hypothetical.</p>
+<p><strong>Result (hypothetical, in the example’s own record).</strong>
+Replies corrected per week fell in the owner’s own log; the policy
+paragraph was reviewed monthly.</p>
+<p><strong>Risks and limitations.</strong> Policy changes must reach the
+paragraph before the workflow is used again.</p>
+<p><strong>Human verification.</strong> A named person checks each
+output against its source before use.</p>
+<h2 id="b2.-a-logistics-office-runs-the-three-way-match-on-supplier-invoices">B2.
+A logistics office runs the three-way match on supplier invoices</h2>
+<p><strong>Original problem and existing process.</strong> A
+hypothetical office matched purchase orders, confirmations and invoices
+for ten suppliers. Differences were queried before payment. The example
+is hypothetical.</p>
+<p><strong>Result (hypothetical, in the example’s own record).</strong>
+Payments with an unresolved difference fell to zero in the office record
+for one quarter.</p>
+<p><strong>Risks and limitations.</strong> The match depends on
+confirmations being recorded; missing ones stop the process.</p>
+<p><strong>Human verification.</strong> A named person checks each
+output against its source before use.</p>
+<h1 id="references">References</h1>
+<p>Accessed 28 November 2026. This book contains no market statistics.
+Prices of competing books are in research/COMPETITOR_SCAN.md as
+search-snippet observations only. Tool features mentioned in workflows
+are generic; check the vendor’s current documentation before relying on
+a feature.</p>
+<h1 id="glossary">Glossary</h1>
+<p><strong>Human check.</strong> The named step where a person reviews
+an output before it is used.</p>
+<p><strong>Measure.</strong> One number that shows whether a workflow
+saved time or reduced errors, recorded against a baseline.</p>
+<p><strong>Workflow card.</strong> The standard layout used for every
+workflow: when, steps, check, measure, prompt.</p>
+<p><strong>Untested prompt.</strong> A prompt drafted for this book and
+not yet run on a live tool with a recorded result.</p>
+</body>
+</html>

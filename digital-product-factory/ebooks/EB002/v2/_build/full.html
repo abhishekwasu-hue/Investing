@@ -1,0 +1,2044 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang xml:lang>
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>The One-Person AI Company</title>
+  <style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+
+ul.task-list[class]{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+font-size: inherit;
+width: 0.8em;
+margin: 0 0.8em 0.2em -1.6em;
+vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+  <style type="text/css">
+:root{
+--navy:#1B2A4A; --royal:#2F5DBA; --emerald:#1E8E5A; --purple:#6B3FA0;
+--orange:#E8772E; --gold:#D9A400; --red:#B3261E; --grey:#F2F4F7; --grey-ink:#4A5366; --ink:#1E2433;
+}
+@page{size:A5;margin:18mm 16mm 20mm 16mm}
+*{box-sizing:border-box}
+html,body{background:#fff}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.55;font-size:10.2pt;margin:0}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:21pt;margin:18pt 0 10pt;padding:10pt 0 8pt;border-bottom:4px solid var(--royal);page-break-before:auto;break-before:auto}
+h2{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--navy);font-size:12.5pt;margin:16pt 0 5pt;padding-left:7pt;border-left:4px solid var(--royal);page-break-after:avoid;break-after:avoid}
+h3{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--royal);font-size:10.8pt;margin:11pt 0 3pt;page-break-after:avoid;break-after:avoid}
+h4{font-family:"Helvetica Neue",Arial,sans-serif;color:var(--purple);font-size:9.4pt;margin:9pt 0 3pt;page-break-after:avoid;break-after:avoid}
+p{margin:0 0 6pt}
+a{color:var(--royal);text-decoration:none}
+strong{color:var(--navy)}
+pre{background:#F6F2FB;border:1px solid #D8C9EC;border-left:4px solid var(--purple);padding:7pt 9pt;font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.2pt;white-space:pre-wrap;word-wrap:break-word;page-break-inside:avoid;border-radius:4px}
+code{font-family:Menlo,Consolas,"Courier New",monospace;font-size:8.6pt;background:var(--grey);padding:0 2px;border-radius:2px;white-space:normal;overflow-wrap:anywhere}
+pre code{background:none;padding:0}
+table{border-collapse:collapse;width:100%;margin:6pt 0 9pt;font-size:8.6pt}
+th{background:var(--navy);color:#fff;text-align:left;padding:4pt 5pt;font-family:"Helvetica Neue",Arial,sans-serif;font-weight:600}
+td{border-bottom:1px solid #D9DEE7;padding:3.5pt 5pt;vertical-align:top}
+tr:nth-child(even) td{background:#FAFBFD}
+tr{page-break-inside:avoid}
+ul,ol{margin:0 0 7pt 16pt;padding:0}li{margin-bottom:2.5pt}
+figure{margin:8pt 0 10pt;page-break-inside:avoid;text-align:center}
+img{max-width:100%;height:auto}
+figcaption{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;color:var(--grey-ink);margin-top:3pt}
+.objectives{border-left:5px solid var(--gold);background:#FFF9E6;padding:7pt 10pt;margin:6pt 0 10pt;page-break-inside:avoid}
+.takeaway{border-left:5px solid var(--emerald);background:#EAF7F0;padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.example{border-left:5px solid var(--emerald);background:#F3FBF7;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.prompt{border-left:5px solid var(--purple);background:#F7F3FC;padding:6pt 10pt 4pt;margin:8pt 0;page-break-inside:avoid}
+.tip{border-left:5px solid var(--orange);background:#FFF4EC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.warning{border-left:5px solid var(--red);background:#FDEEEC;padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.checklist{border:1px solid #C9D2E0;background:var(--grey);padding:7pt 10pt;margin:8pt 0;page-break-inside:avoid}
+.assignment{border:2px dashed var(--royal);padding:7pt 10pt;margin:10pt 0;page-break-inside:avoid}
+.box-title{font-family:"Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:8.3pt;letter-spacing:.4px;text-transform:uppercase;margin:0 0 3pt}
+.objectives .box-title{color:#8A6500}.takeaway .box-title{color:var(--emerald)}.example .box-title{color:var(--emerald)}
+.prompt .box-title{color:var(--purple)}.tip .box-title{color:#B85214}.warning .box-title{color:var(--red)}
+.checklist .box-title{color:var(--navy)}.assignment .box-title{color:var(--royal)}
+.chapter-tag{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;font-weight:700;letter-spacing:.6px;color:#fff;padding:2pt 7pt;border-radius:3px;display:inline-block;margin-bottom:6pt}
+.part-royal .chapter-tag{background:var(--royal)} .part-emerald .chapter-tag{background:var(--emerald)}
+.part-orange .chapter-tag{background:#C8561A} .part-navy .chapter-tag{background:var(--navy)}
+nav#TOC ul{list-style:none;margin:0;padding:0}
+nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.4pt;border-bottom:1px dotted #D0D6E2;padding-bottom:2pt}
+nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
+
+p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">The One-Person AI Company</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#about-this-edition" id="toc-about-this-edition">About this
+edition</a></li>
+<li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
+<li><a href="#chapter-1-the-one-person-company" id="toc-chapter-1-the-one-person-company">Chapter 1: The One-Person
+Company</a></li>
+<li><a href="#chapter-2-choosing-a-business-model-you-can-run-alone" id="toc-chapter-2-choosing-a-business-model-you-can-run-alone">Chapter
+2: Choosing a Business Model You Can Run Alone</a></li>
+<li><a href="#chapter-3-designing-your-ai-team" id="toc-chapter-3-designing-your-ai-team">Chapter 3: Designing Your AI
+Team</a></li>
+<li><a href="#chapter-4-the-weekly-operating-routine" id="toc-chapter-4-the-weekly-operating-routine">Chapter 4: The Weekly
+Operating Routine</a></li>
+<li><a href="#chapter-5-offer-and-delivery-systems" id="toc-chapter-5-offer-and-delivery-systems">Chapter 5: Offer and
+Delivery Systems</a></li>
+<li><a href="#chapter-6-quality-control-for-solo-work" id="toc-chapter-6-quality-control-for-solo-work">Chapter 6: Quality
+Control for Solo Work</a></li>
+<li><a href="#chapter-7-money-for-a-solo-operator" id="toc-chapter-7-money-for-a-solo-operator">Chapter 7: Money for a Solo
+Operator</a></li>
+<li><a href="#chapter-8-client-communication-at-scale" id="toc-chapter-8-client-communication-at-scale">Chapter 8: Client
+Communication at Scale</a></li>
+<li><a href="#chapter-9-boundaries-workload-and-burnout" id="toc-chapter-9-boundaries-workload-and-burnout">Chapter 9:
+Boundaries, Workload and Burnout</a></li>
+<li><a href="#chapter-10-admin-records-and-continuity" id="toc-chapter-10-admin-records-and-continuity">Chapter 10: Admin,
+Records and Continuity</a></li>
+<li><a href="#chapter-11-when-to-add-people-or-tools" id="toc-chapter-11-when-to-add-people-or-tools">Chapter 11: When to Add
+People or Tools</a></li>
+<li><a href="#chapter-12-the-twelve-month-review" id="toc-chapter-12-the-twelve-month-review">Chapter 12: The Twelve-Month
+Review</a></li>
+<li><a href="#appendix-visual-guides" id="toc-appendix-visual-guides">Appendix: Visual Guides</a></li>
+<li><a href="#appendix-a-practical-tutorial" id="toc-appendix-a-practical-tutorial">Appendix A: Practical
+Tutorial</a></li>
+<li><a href="#appendix-b-case-studies-hypothetical" id="toc-appendix-b-case-studies-hypothetical">Appendix B: Case Studies
+(Hypothetical)</a></li>
+<li><a href="#references" id="toc-references">References</a></li>
+<li><a href="#glossary" id="toc-glossary">Glossary</a></li>
+</ul>
+</nav>
+<h1 id="about-this-edition">About this edition</h1>
+<p>This guide is for a person who runs, or is starting, a business with
+no employees and uses AI tools in place of a team for research,
+drafting, checking and administration. It is written for an
+international readership.</p>
+<p>It is not a list of functions. EB001 covers how AI supports
+marketing, sales, service, finance and operations in a small business.
+This book covers how one person designs and runs the whole business: the
+model, the roles, the weekly routine, the quality checks, the money
+boundaries and the decisions about when to add people or tools.</p>
+<p><strong>How to use it.</strong> Read Chapters 1–3 first. Then build
+your own weekly routine using Chapter 4, and return to the other
+chapters when you reach each problem.</p>
+<h2 id="how-to-read-the-colour-system">How to read the colour
+system</h2>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<p>Gold: what you will be able to do by the end of the chapter.</p>
+</div>
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<p>Green: the points to keep, and practical examples.</p>
+</div>
+<div class="prompt">
+<div class="box-title">
+<p>Prompt</p>
+</div>
+<p>Purple: copy-ready AI prompts. Each is marked untested unless a test
+record is given.</p>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning</p>
+</div>
+<p>Red: risks, warnings and common mistakes.</p>
+</div>
+<h2 id="testing-status-of-this-edition">Testing status of this
+edition</h2>
+<p>Prompts in this edition have <strong>not</strong> been run against
+live AI services. Each is marked untested. Record your own results on
+the test-tracking sheet supplied with the book.</p>
+<h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
+<p>Copyright © 2026. All rights reserved. No part of this publication
+may be reproduced for resale. Personal use of the templates in this book
+is permitted.</p>
+<p>This book provides general educational guidance. It is not legal,
+tax, accounting, insurance, financial or investment advice. For tax
+registration, invoicing, contracts, insurance and employment matters,
+consult a qualified professional in your jurisdiction.</p>
+<p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
+decision.</em></p>
+<section id="chapter-1-the-one-person-company" class="part-royal">
+<h1>Chapter 1: The One-Person Company</h1>
+<div class="chapter-tag">
+<p>PART I · CHAPTER 1</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Define the one-person company and the owner’s three roles.</li>
+<li>Separate what AI changes from what it cannot change.</li>
+<li>Measure your real billable hours before planning anything.</li>
+</ul>
+</div>
+<p>A one-person company is a business where the owner does the selling,
+delivering, administering and deciding, and uses tools to extend their
+capacity. AI tools have made this model more practical for many people,
+but they have not removed the constraint that matters most: there is
+only one person’s attention, judgement and working time.</p>
+<p>This chapter defines the model, sets out what AI changes and what it
+does not, and establishes the owner’s role. Everything in later chapters
+depends on that role being clear.</p>
+<h2 id="what-the-model-is">What the model is</h2>
+<p>A one-person company has no employees. The owner may use contractors
+for specific tasks, and may outsource accounting or legal work to
+professionals, but the core operation runs through one person. That
+person is responsible for:</p>
+<ul>
+<li><strong>Direction:</strong> choosing what the business sells, to
+whom, and at what standard.</li>
+<li><strong>Quality:</strong> checking every output that reaches a
+customer.</li>
+<li><strong>Money:</strong> pricing, cash, tax registration and records,
+with professional help where needed.</li>
+<li><strong>Continuity:</strong> keeping the business running when the
+owner is ill, travelling or busy.</li>
+</ul>
+<h2 id="what-ai-changes">What AI changes</h2>
+<p>AI tools can absorb work that used to require a second person: first
+drafts, summaries, research notes, reformatting, checklists, routine
+replies and data cleaning. For a one-person business, this changes the
+economics of small tasks. A task that used to take an hour of
+administration may take fifteen minutes plus checking.</p>
+<h2 id="what-ai-does-not-change">What AI does not change</h2>
+<ul>
+<li><strong>Hours in a day.</strong> Tools reduce the time per task;
+they do not add to your available hours.</li>
+<li><strong>Responsibility.</strong> A customer holds you responsible
+for an error, even one an AI tool produced.</li>
+<li><strong>Judgement on the hard questions.</strong> Price, scope,
+refunds, contracts, hiring and strategy still need a person who
+understands the context.</li>
+<li><strong>Demand.</strong> A tool can help you produce more; it cannot
+create customers who want what you offer.</li>
+</ul>
+<h2 id="the-owners-three-roles">The owner’s three roles</h2>
+<p>Write these three roles on one page and keep them visible:</p>
+<ol type="1">
+<li><strong>Decision-maker.</strong> You decide what to offer, what to
+decline and what to change. No tool decides on your behalf.</li>
+<li><strong>Quality gate.</strong> Nothing reaches a customer, supplier
+or bank without your check, or a documented check by a rule you
+wrote.</li>
+<li><strong>Operator of the routine.</strong> You protect the time for
+planning, delivery and review (see Chapter 4).</li>
+</ol>
+<h2 id="a-hypothetical-example">A hypothetical example</h2>
+<p><em>A hypothetical freelance bookkeeper, “Marta Lin” (a fictional
+name), wanted to take on more clients. She first measured her working
+week for a month: 32 billable hours, 9 hours on client emails, 4 hours
+on invoices, and 6 hours of unplanned fixes. Using AI drafting cut the
+email and invoice time, but the unplanned fixes rose because a draft had
+carried a wrong account code into a client report. She added a check
+step, and the net gain was real only after the check time was
+counted.</em></p>
+<p>The numbers in this example are illustrative and are not a
+benchmark.</p>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I have no employees, and any helpers
+are defined contractors for named tasks.</label></li>
+<li><label><input type="checkbox"></input>I can state my three roles in one
+sentence each.</label></li>
+<li><label><input type="checkbox"></input>I know which outputs reach customers
+and who checks them.</label></li>
+<li><label><input type="checkbox"></input>I have counted my real billable
+hours for the last month.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Treating AI as a second person.</strong> Tools have no
+accountability; you do.</li>
+<li><strong>Measuring output instead of hours.</strong> More drafts do
+not mean more work completed.</li>
+<li><strong>Skipping the quality gate because the tool seems
+reliable.</strong> Errors come from confident outputs too.</li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Tools extend capacity; they do not add hours or accept
+responsibility.</li>
+<li>The owner is decision-maker, quality gate and operator of the
+routine.</li>
+<li>Count real billable hours for a month before making any plan.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write the three roles in one sentence each. Then count last month’s
+billable hours from your records and compare the total with the hours
+you thought you worked.</p>
+</div>
+</div>
+</section>
+<section id="chapter-2-choosing-a-business-model-you-can-run-alone" class="part-royal">
+<h1>Chapter 2: Choosing a Business Model You Can Run Alone</h1>
+<div class="chapter-tag">
+<p>PART I · CHAPTER 2</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Choose one business model for the next twelve months.</li>
+<li>Calculate billable capacity and the required rate per hour.</li>
+<li>Write a scope with inputs, deliverables and exclusions.</li>
+</ul>
+</div>
+<p>Not every business model suits one person. Some depend on volume that
+a single operator cannot deliver; others rely on relationships that
+cannot be scaled through tools. This chapter helps you choose a model
+that fits your hours, skills and tolerance for variability, before you
+invest in tools or branding.</p>
+<h2 id="the-four-common-models">The four common models</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>How money is made</th>
+<th>Typical constraint</th>
+<th>Where AI helps most</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Time-based service</strong> (consulting, bookkeeping,
+design)</td>
+<td>Hours or fixed fee per engagement</td>
+<td>Your hours</td>
+<td>Drafting, research, admin</td>
+</tr>
+<tr class="even">
+<td><strong>Productised service</strong> (fixed-scope package)</td>
+<td>One price per defined deliverable</td>
+<td>Scope discipline</td>
+<td>Templates, checklists, delivery steps</td>
+</tr>
+<tr class="odd">
+<td><strong>Digital product</strong> (guide, template, course)</td>
+<td>One sale, many buyers</td>
+<td>Demand and marketing</td>
+<td>Drafting, editing, variants</td>
+</tr>
+<tr class="even">
+<td><strong>Hybrid</strong> (service plus a product)</td>
+<td>Both</td>
+<td>Two sets of work</td>
+<td>Shared assets</td>
+</tr>
+</tbody>
+</table>
+<p>No model is better in general. Choose the one that matches your
+capacity and the constraints you can accept.</p>
+<h2 id="capacity-math">Capacity math</h2>
+<p>Use this calculation before choosing a model.</p>
+<ol type="1">
+<li>Working weeks per year: weeks you can realistically work, after
+holidays and illness allowance.</li>
+<li>Hours per week you can sell: total working hours minus admin and
+planning time (usually 30–40%).</li>
+<li>Billable capacity per year = working weeks × sellable hours per
+week.</li>
+<li>Target annual revenue ÷ billable capacity = required average rate
+per hour.</li>
+</ol>
+<p><strong>Worked example (hypothetical):</strong> 46 working weeks × 22
+sellable hours = 1,012 billable hours a year. A target of 40,000 in your
+currency requires an average of about 39.5 per billable hour. If that
+rate is not realistic in your market, the model or the target must
+change.</p>
+<p>Use your own currency and your own numbers. The formula does not
+depend on any particular price.</p>
+<h2 id="test-the-model-on-paper-first">Test the model on paper
+first</h2>
+<p>Before building anything, write a one-page model description:</p>
+<ul>
+<li>Who pays you, and what they buy</li>
+<li>What you deliver, and in what form</li>
+<li>The unit of sale (hour, package, download, subscription)</li>
+<li>The main bottleneck and how you would handle a 50% increase in
+demand</li>
+<li>The part of the work you would least like to do every week</li>
+</ul>
+<p>If the bottleneck is you, and you cannot remove it through templates
+or a clear scope, a time-based model will reach its ceiling. A
+productised or digital model may suit you better.</p>
+<h2 id="scope-discipline">Scope discipline</h2>
+<p>A productised service is only productised if the scope is written.
+Write each package as:</p>
+<ul>
+<li>Inputs the client must provide</li>
+<li>Deliverables, with a count (for example, “up to three rounds of
+revisions”)</li>
+<li>Exclusions, stated plainly</li>
+<li>Delivery time from the date inputs are complete</li>
+</ul>
+<p>Scope creep is the most common reason a one-person business loses
+margin. AI drafting makes it easier to accept requests that were
+previously declined, so the written scope matters more, not less.</p>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I have chosen one primary model for
+the next 12 months.</label></li>
+<li><label><input type="checkbox"></input>I have calculated billable capacity
+and the required rate per hour.</label></li>
+<li><label><input type="checkbox"></input>My package or product has written
+inputs, deliverables and exclusions.</label></li>
+<li><label><input type="checkbox"></input>I know my bottleneck and my response
+to a demand spike.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Choosing a model for the income figure alone.</strong> Check
+it against capacity.</li>
+<li><strong>Writing no exclusions.</strong> Every unwritten exclusion
+becomes a negotiation.</li>
+<li><strong>Running two unrelated models at once.</strong> Each one
+costs the other attention.</li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Capacity math decides the model before branding does.</li>
+<li>A productised scope protects margin when AI makes saying yes
+easy.</li>
+<li>If the bottleneck is you, a time-based model has a ceiling.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Complete the capacity calculation for your business with your own
+working weeks and sellable hours. Write one package with its
+exclusions.</p>
+</div>
+</div>
+</section>
+<section id="chapter-3-designing-your-ai-team" class="part-royal">
+<h1>Chapter 3: Designing Your AI Team</h1>
+<div class="chapter-tag">
+<p>PART I · CHAPTER 3</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Define roles with a human owner for each.</li>
+<li>Write job cards with inputs, outputs, rules and escalation.</li>
+<li>Separate drafting from checking in your process.</li>
+</ul>
+</div>
+<p>People who run one-person companies often describe their tools as “my
+team”. That description is useful only if it is precise. A team has
+roles, each role has an owner, and the owner is accountable for the
+result. This chapter shows how to define AI-supported roles so that
+every task has a clear performer, a checker and a standard.</p>
+<h2 id="roles-not-tools">Roles, not tools</h2>
+<p>Start with functions, not products. A one-person company usually
+needs these roles:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Role</th>
+<th>Purpose</th>
+<th>Typical AI support</th>
+<th>Human owner</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Researcher</strong></td>
+<td>Gather and organise information</td>
+<td>Summarising sources you supply</td>
+<td>You</td>
+</tr>
+<tr class="even">
+<td><strong>Drafter</strong></td>
+<td>Produce first versions</td>
+<td>Writing, rewriting, formatting</td>
+<td>You (approve)</td>
+</tr>
+<tr class="odd">
+<td><strong>Checker</strong></td>
+<td>Test outputs against rules</td>
+<td>Comparing to a checklist, flagging gaps</td>
+<td>You (decide)</td>
+</tr>
+<tr class="even">
+<td><strong>Administrator</strong></td>
+<td>Records, reminders, filing</td>
+<td>Templating, summarising logs</td>
+<td>You</td>
+</tr>
+<tr class="odd">
+<td><strong>Specialist</strong></td>
+<td>Domain tasks such as tax or legal</td>
+<td>None for final decisions</td>
+<td>Qualified professional</td>
+</tr>
+</tbody>
+</table>
+<p>Notice that the owner is named for every role. The owner is not
+replaced by any tool.</p>
+<h2 id="assigning-a-job-card-to-each-role">Assigning a job card to each
+role</h2>
+<p>For each role, write a job card:</p>
+<ul>
+<li><strong>Purpose:</strong> one sentence.</li>
+<li><strong>Inputs allowed:</strong> the documents and data the tool may
+see.</li>
+<li><strong>Output format:</strong> the fields it must produce.</li>
+<li><strong>Rules:</strong> what it must not do (for example, “do not
+invent figures”).</li>
+<li><strong>Escalation:</strong> what it must flag for you.</li>
+</ul>
+<p>A job card becomes the prompt template for the role (see Chapter 4
+for prompt structure). Keeping job cards in one document means you can
+change a rule once and every task inherits it.</p>
+<h2 id="separate-the-drafter-from-the-checker">Separate the drafter from
+the checker</h2>
+<p>Use different prompts, and ideally different tools or sessions, for
+drafting and checking. A checker that receives the same context as the
+drafter tends to repeat its errors. Give the checker the source
+documents and the checklist, not the draft’s reasoning.</p>
+<h2 id="logging-who-did-what">Logging who did what</h2>
+<p>Keep a short log for every customer-facing output: date, task,
+drafter tool and version (if known), checker, changes made, and final
+approver. You do not need a complex system; a spreadsheet with these
+columns is enough. The log is your evidence when a client asks what
+happened.</p>
+<h2 id="a-hypothetical-example-1">A hypothetical example</h2>
+<p><em>A hypothetical independent UX researcher (“Daniel Okafor”, a
+fictional name) set up three roles. The researcher role summarised
+interview transcripts he supplied; the drafter role produced findings
+slides; the checker role compared each finding against the transcript
+quotes and listed any claim without a quote. In his first month, the
+checker flagged eleven unsupported claims in drafts, which he removed
+before delivery.</em></p>
+<p>The eleven figure belongs to this hypothetical example only.</p>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I have defined at least three roles
+with a named owner (me).</label></li>
+<li><label><input type="checkbox"></input>Each role has a job card with
+inputs, outputs, rules and escalation.</label></li>
+<li><label><input type="checkbox"></input>Drafting and checking use separate
+steps.</label></li>
+<li><label><input type="checkbox"></input>I keep a log for customer-facing
+outputs.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>One prompt that does everything.</strong> It is hard to
+check and hard to fix.</li>
+<li><strong>Letting the drafter check itself.</strong> Errors will look
+correct to the same model.</li>
+<li><strong>No record of approvals.</strong> You will not remember which
+version went out.</li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Every AI role has an accountable human owner.</li>
+<li>A checker should not see the drafter’s reasoning, only the
+sources.</li>
+<li>A log of approvals is your evidence when a client asks what
+happened.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write job cards for two roles you use. Run one drafting task and one
+separate checking pass, and record what the checker found.</p>
+</div>
+</div>
+</section>
+<section id="chapter-4-the-weekly-operating-routine" class="part-royal">
+<h1>Chapter 4: The Weekly Operating Routine</h1>
+<div class="chapter-tag">
+<p>PART I · CHAPTER 4</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Plan the week in four blocks with protected delivery time.</li>
+<li>Hold a reserve of unplanned hours.</li>
+<li>Review plan against actual hours each week.</li>
+</ul>
+</div>
+<p>A one-person company fails more often from disorganisation than from
+lack of skill. Work arrives in bursts, admin accumulates, and the owner
+spends the best hours on whatever is most urgent. A fixed weekly routine
+protects planning, delivery and review time, and gives every task a
+place.</p>
+<h2 id="the-four-blocks">The four blocks</h2>
+<p>Build your week around four blocks. The exact times depend on your
+life; the order matters more.</p>
+<ol type="1">
+<li><strong>Plan (30–45 minutes, start of week).</strong> Review the
+pipeline, deadlines and capacity. Confirm the week’s three
+priorities.</li>
+<li><strong>Deliver (the main working blocks).</strong> Protected time
+for client or product work. Keep this free of admin.</li>
+<li><strong>Administer (one fixed session, two or three times a
+week).</strong> Invoices, replies, filing, supplier orders.</li>
+<li><strong>Review (30 minutes, end of week).</strong> Compare the plan
+with what happened. Record the reason for every missed priority.</li>
+</ol>
+<h2 id="the-unplanned-reserve">The unplanned reserve</h2>
+<p>Plan only about 70% of your sellable hours. Keep the rest as a
+reserve for urgent requests, rework and errors. A reserve that is never
+used is still worth keeping; the alternative is a week that collapses at
+the first surprise.</p>
+<h2 id="weekly-planning-prompt">Weekly planning prompt</h2>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+My sellable hours this week: [number]. Reserve to keep: 30%.
+Open items (paste list with deadline, estimated hours, and value):
+[paste]
+1. Rank items by deadline and value. Show the ranking.
+2. Select items that fit within the sellable hours after the reserve.
+3. List items that do not fit and suggest a new date for each, based only on the deadlines given.
+Do not estimate hours that are not in the list; write &quot;NO ESTIMATE&quot; instead.</code></pre>
+</div>
+<p>Check the arithmetic yourself. Planning tools can misadd hours.</p>
+<h2 id="review-questions">Review questions</h2>
+<p>At the end of each week, answer these in writing:</p>
+<ul>
+<li>Which planned priority did not finish, and why?</li>
+<li>How many hours went to unplanned work, and what caused it?</li>
+<li>Which check step caught an error this week?</li>
+<li>What will I change next week, in one sentence?</li>
+</ul>
+<h2 id="measuring-the-routine">Measuring the routine</h2>
+<p>Track four numbers each week: planned hours, actual billable hours,
+reserve used, and priorities completed. After six to eight weeks, you
+will see whether the routine is realistic. If you never reach the
+planned billable hours, reduce the plan, not your standard of work.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical copywriter (“Ana Ruiz”, a fictional name) planned
+26 billable hours a week. For the first month she met the plan in only
+two of four weeks. The review notes showed that client revisions
+consumed most of the reserve. She changed her scope to include two
+revision rounds, which cut the unplanned work and made the plan
+achievable.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I have a fixed weekly plan session
+and review session.</label></li>
+<li><label><input type="checkbox"></input>I plan no more than 70% of sellable
+hours.</label></li>
+<li><label><input type="checkbox"></input>Admin happens in fixed sessions, not
+whenever it arrives.</label></li>
+<li><label><input type="checkbox"></input>I review the plan against actual
+hours each week.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Planning 100% of your hours.</strong> Any surprise breaks
+the week.</li>
+<li><strong>Mixing admin into delivery blocks.</strong> Both
+suffer.</li>
+<li><strong>No written review.</strong> The same problem returns each
+week.</li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Plan about 70% of sellable hours and keep the rest as reserve.</li>
+<li>Keep admin in fixed sessions, not whenever it arrives.</li>
+<li>A missed plan is information: find the cause in writing.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Run four weeks with a written plan and review. Record planned against
+actual billable hours and the cause of each gap.</p>
+</div>
+</div>
+</section>
+<section id="chapter-5-offer-and-delivery-systems" class="part-emerald">
+<h1>Chapter 5: Offer and Delivery Systems</h1>
+<div class="chapter-tag">
+<p>PART II · CHAPTER 5</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Build an offer from measured delivery time.</li>
+<li>Use three offer levels only when recurring demand shows the
+need.</li>
+<li>Write delivery templates and an acceptance checklist.</li>
+</ul>
+</div>
+<p>A one-person business earns or loses margin in the delivery step. The
+offer defines what the customer buys; the delivery system defines how
+you produce it each time without reinventing the work. This chapter
+shows how to design an offer with a repeatable delivery path, and how AI
+tools fit into that path without taking over the decisions.</p>
+<h2 id="build-the-offer-from-the-delivery">Build the offer from the
+delivery</h2>
+<p>Start from the end. Write the deliverable as a list of parts, then
+estimate the time for each part once you have done it at least three
+times. Do not estimate from memory before you have a record.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Deliverable part</th>
+<th>Hours (from record)</th>
+<th>Can a template handle it?</th>
+<th>Can AI draft it?</th>
+<th>Owner check</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Intake questionnaire</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Research summary</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>First draft</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Revision round</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Final file and handover</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Parts with high hours, high repetition and low judgement are the
+first candidates for a template or an AI-assisted step.</p>
+<h2 id="the-three-offer-levels">The three offer levels</h2>
+<p>Most service owners can work with three levels of offer:</p>
+<ul>
+<li><strong>Entry:</strong> a narrow, fixed deliverable with one
+revision round.</li>
+<li><strong>Core:</strong> the standard offer, with defined revisions
+and a delivery date.</li>
+<li><strong>Extended:</strong> a larger scope with an explicit schedule
+and a separate price.</li>
+</ul>
+<p>Do not add levels to meet a request. Add a level only when a
+recurring request shows the need.</p>
+<h2 id="delivery-templates">Delivery templates</h2>
+<p>Each recurring deliverable needs a template with:</p>
+<ul>
+<li>The client intake form, with required fields marked</li>
+<li>The structure of the deliverable, with headings fixed</li>
+<li>An acceptance checklist the client signs off against</li>
+<li>A handover note explaining what was delivered and what is
+excluded</li>
+</ul>
+<p>Templates let an AI tool draft inside a known structure, which makes
+checking faster.</p>
+<h2 id="prompt-draft-within-a-delivery-template">Prompt: Draft within a
+delivery template</h2>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Template structure (use these headings in this order): [paste headings].
+Client intake answers (use only these): [paste].
+Write the draft for each heading in under the word limit shown. Where an intake answer is missing for a heading, write &quot;INPUT NEEDED: [what is missing]&quot; instead of inventing content.
+Do not add services, prices or dates that are not in the intake.</code></pre>
+</div>
+<h2 id="acceptance-checklist">Acceptance checklist</h2>
+<p>Before any delivery:</p>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The intake is complete and the
+client has confirmed it.</label></li>
+<li><label><input type="checkbox"></input>Every heading in the template has
+content or an explicit exclusion.</label></li>
+<li><label><input type="checkbox"></input>The draft contains no claim without
+a source or a confirmed input.</label></li>
+<li><label><input type="checkbox"></input>The number of revision rounds used
+is recorded.</label></li>
+<li><label><input type="checkbox"></input>The handover note names what is
+excluded.</label></li>
+</ul>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical grant-writing consultant (“Tomasz Wrona”, a
+fictional name) found that his intake call took 90 minutes and the
+resulting notes were incomplete. He replaced the call with a written
+intake form of twelve required fields. The following month, intake time
+fell to 35 minutes in his record of four clients, and the number of
+follow-up questions after delivery dropped from an average of five to
+two.</em></p>
+<p>These figures are from the hypothetical example only.</p>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Designing the offer before measuring delivery
+time.</strong></li>
+<li><strong>Open-ended revisions.</strong> Set a number and write it
+down.</li>
+<li><strong>Templates that nobody updates.</strong> Review each template
+after every five deliveries.</li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Measure delivery time over at least three deliveries before
+estimating.</li>
+<li>Set a number for revision rounds and write it down.</li>
+<li>Templates let AI draft inside a known structure.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Measure the time of your last three deliveries by part. Write one
+template with an acceptance checklist and test it on a synthetic
+brief.</p>
+</div>
+</div>
+</section>
+<section id="chapter-6-quality-control-for-solo-work" class="part-emerald">
+<h1>Chapter 6: Quality Control for Solo Work</h1>
+<div class="chapter-tag">
+<p>PART II · CHAPTER 6</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Run three levels of checks: automatic, structured review and
+sampling.</li>
+<li>Keep an error log with root causes.</li>
+<li>Set a stop rule for failing processes.</li>
+</ul>
+</div>
+<p>When one person produces everything, quality control cannot depend on
+a colleague reading the work. It has to be built into the process as
+checks that you can run quickly, and as a point at which you stop a
+process that is failing. This chapter shows how to set a quality gate,
+sample outputs, and decide when a process needs changing.</p>
+<h2 id="three-levels-of-checking">Three levels of checking</h2>
+<ol type="1">
+<li><strong>Automatic checks:</strong> rules a tool or a spreadsheet can
+apply, such as required fields, word limits, and totals that must
+reconcile.</li>
+<li><strong>Structured review:</strong> you read the output against a
+written checklist, every time, for the first several uses.</li>
+<li><strong>Sampling:</strong> once a process is stable, you check a
+fixed share of outputs, and increase checking again after any
+error.</li>
+</ol>
+<p>Each level costs less time than the one above. Use the cheapest level
+that catches your error types.</p>
+<h2 id="build-a-checklist-per-deliverable">Build a checklist per
+deliverable</h2>
+<p>A checklist is a list of yes-or-no questions drawn from your past
+errors. Begin with the errors you have actually made. For example:</p>
+<ul>
+<li>Are all names and dates matched to the intake?</li>
+<li>Do all figures reconcile to the source?</li>
+<li>Is every claim supported by a source or a confirmed input?</li>
+<li>Is the tone right for this client?</li>
+<li>Does the file open and print correctly?</li>
+</ul>
+<p>Add a question each time an error reaches a client. Remove a question
+only after it has caught nothing for twenty deliveries.</p>
+<h2 id="error-log-and-root-cause">Error log and root cause</h2>
+<p>Record each error: date, deliverable, what went wrong, where it was
+caught, and the root cause (tool error, input error, process gap, or
+your own slip). Review the log monthly. Most errors repeat in a small
+number of root causes; fixing those is worth more than checking
+harder.</p>
+<h2 id="when-to-stop-a-process">When to stop a process</h2>
+<p>Stop using a tool or process for a task when:</p>
+<ul>
+<li>two errors reach a client in one month from the same root cause,
+or</li>
+<li>the checking time exceeds the time saved over a four-week period,
+or</li>
+<li>you cannot explain the error.</li>
+</ul>
+<p>A stop is not a failure. It is the quality gate working.</p>
+<h2 id="prompt-check-a-draft-against-a-checklist">Prompt: Check a draft
+against a checklist</h2>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Checklist (answer each item YES, NO or UNKNOWN, with the line or section that supports your answer):
+[paste checklist]
+Source documents: [paste]
+Draft: [paste]
+Rules: Do not correct the draft. Do not mark YES unless you can quote supporting text from the source documents. Use UNKNOWN when the source does not answer the question.</code></pre>
+</div>
+<p>Use this as a second pass only. The owner decides what to change.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical translator for small businesses (“Priyanka Sen”, a
+fictional name) kept an error log for two months. Of nine errors
+reaching clients, six came from a single root cause: a glossary of
+product names that had not been updated. She added a glossary check to
+her checklist and updated the glossary; no glossary-related errors
+reached clients in the following month.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every deliverable type has a written
+checklist.</label></li>
+<li><label><input type="checkbox"></input>Errors are logged with a root
+cause.</label></li>
+<li><label><input type="checkbox"></input>The checklist changes when an error
+reaches a client.</label></li>
+<li><label><input type="checkbox"></input>I have a stop rule for each
+process.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Checking everything equally.</strong> Focus on the error
+types that have occurred.</li>
+<li><strong>Trusting automated checks alone.</strong> They cannot judge
+meaning.</li>
+<li><strong>No record of errors.</strong> You will repeat them.</li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Check what has failed before, then check harder there.</li>
+<li>Trust automated checks only for rules a machine can apply.</li>
+<li>Two client-facing errors from one cause mean stop and fix the
+cause.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Start an error log for one deliverable type. After ten deliveries,
+group the errors by root cause and add one check for the most frequent
+cause.</p>
+</div>
+</div>
+</section>
+<section id="chapter-7-money-for-a-solo-operator" class="part-emerald">
+<h1>Chapter 7: Money for a Solo Operator</h1>
+<div class="chapter-tag">
+<p>PART II · CHAPTER 7</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Hold operating, obligation and buffer money in separate places.</li>
+<li>Price above your required hourly rate.</li>
+<li>Read cash received, not invoices issued.</li>
+</ul>
+</div>
+<p>This chapter is general educational guidance on managing money in a
+one-person business. It does not give tax, accounting, legal or
+investment advice. Registration, invoicing rules, tax treatment,
+insurance and any retirement or investment decisions depend on your
+jurisdiction and your situation. Consult a qualified professional before
+acting on these matters. EB001 Chapter 9 and EB006 cover bookkeeping in
+more depth.</p>
+<h2 id="three-money-accounts-even-if-one-bank">Three money accounts,
+even if one bank</h2>
+<p>Keep three logical pools of money, even if they sit in one bank
+account:</p>
+<ol type="1">
+<li><strong>Operating:</strong> money for running costs in the next 30
+days.</li>
+<li><strong>Tax and obligations:</strong> money set aside for amounts
+you may owe, to be confirmed by your professional adviser.</li>
+<li><strong>Buffer:</strong> money for a slow month or a gap between
+invoices.</li>
+</ol>
+<p>Moving money into the pools on the day you are paid makes the
+position visible.</p>
+<h2 id="pricing-logic">Pricing logic</h2>
+<p>Price from your cost and your capacity, not from a competitor’s
+figure alone:</p>
+<ul>
+<li>Cost of delivery per unit = direct time × your required hourly rate
++ direct costs (software, materials).</li>
+<li>Price must cover delivery cost, unbillable time (admin, planning,
+reserve) and a margin you choose.</li>
+<li>Check the result against the market, without copying a competitor’s
+price without knowing their model.</li>
+</ul>
+<p>The required hourly rate from Chapter 2 is your floor. A price below
+it is a decision to accept lower income, and should be a conscious
+one.</p>
+<h2 id="cash-flow-check">Cash-flow check</h2>
+<p>Use this simple monthly view:</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Month</th>
+<th>Opening cash</th>
+<th>Cash in (paid invoices)</th>
+<th>Cash out (costs)</th>
+<th>Closing cash</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>6,000</td>
+<td>4,200</td>
+<td>3,100</td>
+<td>7,100</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>7,100</td>
+<td>2,800</td>
+<td>3,300</td>
+<td>6,600</td>
+</tr>
+</tbody>
+</table>
+<p><em>Hypothetical figures in no currency. Closing = opening + in −
+out.</em> Use cash received, not invoices issued, so the view reflects
+actual money.</p>
+<h2 id="prompt-explain-a-cash-flow-movement">Prompt: Explain a cash-flow
+movement</h2>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here is my cash-flow table for two months (below). For each month, explain in plain language the three largest movements, using only the figures given. Do not recalculate tax. Do not recommend any financial product.
+[paste table]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<p>Check the explanation against the table yourself.</p>
+<h2 id="when-to-get-professional-help">When to get professional
+help</h2>
+<ul>
+<li>Registration for tax or sales tax, and what you must charge and
+report</li>
+<li>Contracts that transfer intellectual property or carry
+liability</li>
+<li>Insurance cover for professional liability and equipment</li>
+<li>Any decision involving debt, investment or retirement savings</li>
+</ul>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I hold operating, obligations and
+buffer money in separate, labelled places.</label></li>
+<li><label><input type="checkbox"></input>My price is above my required hourly
+rate.</label></li>
+<li><label><input type="checkbox"></input>I review cash received, not
+invoices, each month.</label></li>
+<li><label><input type="checkbox"></input>I have named a qualified adviser for
+tax and contract questions.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Pricing from competitor rates without knowing their
+costs.</strong></li>
+<li><strong>Treating invoiced revenue as cash.</strong></li>
+<li><strong>Using one account for everything with no
+separation.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Cash is not profit: track money that actually moved.</li>
+<li>A price below your required rate is a decision to accept lower
+income.</li>
+<li>Tax, registration and contract questions go to a qualified
+adviser.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Build a three-month cash table with cash received and paid.
+Recalculate each closing balance and list the three largest
+movements.</p>
+</div>
+</div>
+</section>
+<section id="chapter-8-client-communication-at-scale" class="part-emerald">
+<h1>Chapter 8: Client Communication at Scale</h1>
+<div class="chapter-tag">
+<p>PART II · CHAPTER 8</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Set three response standards you can keep in your worst week.</li>
+<li>Keep a status note for every client.</li>
+<li>Apply escalation rules for disputes and payment questions.</li>
+</ul>
+</div>
+<p>Communication takes a larger share of a one-person company’s hours
+than most owners expect. Replies, updates, scheduling and handovers
+accumulate across every client. The goal is not to answer faster at any
+cost, but to set response standards you can keep, and to hand off the
+right items to yourself at the right time. EB005 covers sales and
+service workflows for teams; this chapter covers the standards that let
+one person sustain them.</p>
+<h2 id="set-response-standards">Set response standards</h2>
+<p>Write three standards and publish them to clients:</p>
+<ul>
+<li><strong>Acknowledgement:</strong> how quickly you confirm receipt
+(for example, within one working day).</li>
+<li><strong>Substantive reply:</strong> when a full answer will come,
+and what happens if it cannot.</li>
+<li><strong>Urgent items:</strong> how a client flags something urgent,
+and what counts as urgent.</li>
+</ul>
+<p>Keep standards you can meet on your worst week, not your best.</p>
+<h2 id="handoffs-and-status">Handoffs and status</h2>
+<p>Clients should always know the status of their work without asking.
+Use a short status note with four lines: what is done, what is in
+progress, what is waiting for the client, and the next date.</p>
+<h2 id="reply-templates-with-a-human-check">Reply templates with a human
+check</h2>
+<p>Routine replies can use templates. Each template should include a
+field that you must fill personally, such as the date or a specific
+detail, so that no reply goes out as a pure template.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Client name: [name]. Their message: [paste].
+Status note facts (use only these): [paste done / in progress / waiting / next date].
+Write a reply under 120 words. Include the status note as a short list. If the client asks for anything not in the status facts, write &quot;OWNER TO ANSWER: [question]&quot; instead.
+Use synthetic or redacted data only: remove names, contact details and account numbers first.
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<h2 id="escalation-rules">Escalation rules</h2>
+<p>Escalate to yourself, and pause the automated reply, when a
+message:</p>
+<ul>
+<li>mentions a dispute, a deadline you may miss, or a legal or payment
+problem;</li>
+<li>includes personal or health information;</li>
+<li>asks for a commitment outside your written scope.</li>
+</ul>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical web designer (“Ngozi Bello”, a fictional name)
+introduced a four-line status note in every weekly email. Client
+messages asking “where are we?” fell from about six a week to about one,
+in her own count over a month. She kept the escalation rules for
+disputes and payment questions, which she still answered
+personally.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>My three response standards are
+written and shared.</label></li>
+<li><label><input type="checkbox"></input>Every client has a current status
+note.</label></li>
+<li><label><input type="checkbox"></input>Reply templates include a personal
+field.</label></li>
+<li><label><input type="checkbox"></input>Escalation rules are written and I
+follow them.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Promising a reply time I cannot keep.</strong></li>
+<li><strong>Sending pure templates to upset clients.</strong></li>
+<li><strong>Letting status go stale.</strong> Clients fill silence with
+worry.</li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Promise only the response times you achieve most of the time.</li>
+<li>Status notes stop clients asking where things stand.</li>
+<li>Disputes and payment questions are answered personally.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write your three response standards from two weeks of data. Write a
+four-line status note for one client and test it on a synthetic
+case.</p>
+</div>
+</div>
+</section>
+<section id="chapter-9-boundaries-workload-and-burnout" class="part-orange">
+<h1>Chapter 9: Boundaries, Workload and Burnout</h1>
+<div class="chapter-tag">
+<p>PART III · CHAPTER 9</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Write capacity limits and a decline list.</li>
+<li>Recognise the warning signs of unsustainable workload.</li>
+<li>Choose the order of changes when workload is too high.</li>
+</ul>
+</div>
+<p>Running a business alone removes the colleague who would notice that
+you are exhausted. The warning signs appear in the quality of your work
+before they appear anywhere else. This chapter covers the boundaries
+that protect capacity, the decisions that cause the most fatigue, and
+the signs that the workload has become unsustainable. It is general
+wellbeing guidance, not medical advice; if you are struggling, speak to
+a qualified health professional.</p>
+<h2 id="capacity-limits-you-write-down">Capacity limits you write
+down</h2>
+<p>Set three limits and keep them where you see them every day:</p>
+<ul>
+<li><strong>Maximum active clients or projects</strong> at any time,
+based on your sellable hours.</li>
+<li><strong>Working-hours boundary</strong>, including the time you stop
+answering messages.</li>
+<li><strong>Decline list:</strong> types of work you will not accept,
+even when the money is attractive.</li>
+</ul>
+<p>Writing the limit is the first step. Enforcing it means telling a
+prospective client, in advance, that you are at capacity.</p>
+<h2 id="reduce-decision-fatigue">Reduce decision fatigue</h2>
+<p>Each small decision uses attention. Reduce them by:</p>
+<ul>
+<li>Standardising recurring choices, such as the file format you deliver
+and the reply template you use.</li>
+<li>Batching similar decisions into one session per week.</li>
+<li>Writing a default for every decision that can be answered by a
+rule.</li>
+</ul>
+<p>AI drafting can increase decisions, because it produces options. Set
+a rule to choose one option by a fixed standard, and move on.</p>
+<h2 id="warning-signs">Warning signs</h2>
+<p>Review these each week:</p>
+<ul>
+<li>Your checking time has grown while your output has stayed the
+same.</li>
+<li>You are working on your weekly review more often than on
+delivery.</li>
+<li>Small errors are reaching clients more often.</li>
+<li>You are avoiding a particular client or task for several days.</li>
+<li>Your reserve hours are gone by midweek.</li>
+</ul>
+<p>Two or more signs for three weeks in a row means the workload needs a
+change, not more effort.</p>
+<h2 id="what-to-change-first">What to change first</h2>
+<p>In order of effect: reduce accepted work, shorten a deliverable’s
+scope, raise prices for new work, then add a tool or contractor. Adding
+help is the last option, not the first, because it adds coordination
+work.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical illustrator (“Kofi Mensah”, a fictional name)
+noticed that his revision rounds had risen from one to three per project
+over two months. His review showed that he had stopped writing revision
+limits into proposals. He added a two-round limit and an extra-round
+price. Within a month his weekly reserve hours were no longer used up by
+midweek.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I have written my capacity limits
+and decline list.</label></li>
+<li><label><input type="checkbox"></input>Recurring decisions have
+defaults.</label></li>
+<li><label><input type="checkbox"></input>I review warning signs each
+week.</label></li>
+<li><label><input type="checkbox"></input>I know the order in which I will
+make changes.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Treating tiredness as a discipline problem.</strong> Check
+the workload first.</li>
+<li><strong>Accepting work to avoid saying no.</strong></li>
+<li><strong>Adding a tool to fix a scope problem.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Write capacity limits before you need them.</li>
+<li>Change the scope first, then prices, and add help last.</li>
+<li>Two or more warning signs for three weeks means change the
+workload.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write your capacity limits and decline list. Track the five warning
+signs for three weeks and record one change.</p>
+</div>
+</div>
+</section>
+<section id="chapter-10-admin-records-and-continuity" class="part-orange">
+<h1>Chapter 10: Admin, Records and Continuity</h1>
+<div class="chapter-tag">
+<p>PART III · CHAPTER 10</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Write an operating manual with a review date.</li>
+<li>Keep credentials out of documents.</li>
+<li>Test a continuity plan with a trusted contact.</li>
+</ul>
+</div>
+<p>A one-person company depends on one person’s knowledge. If that
+person is ill, travelling or unavailable, the business stops unless the
+knowledge is written down. Continuity is the discipline of recording how
+the business works so that a trusted person, or you after a break, can
+keep it running. This chapter shows how to build a practical operating
+manual and a continuity plan.</p>
+<h2 id="the-operating-manual">The operating manual</h2>
+<p>Keep one document, dated and versioned, with these sections:</p>
+<ol type="1">
+<li><strong>Services and packages:</strong> what you sell, with inputs,
+deliverables and exclusions.</li>
+<li><strong>Routines:</strong> your weekly plan and review, and the
+admin sessions.</li>
+<li><strong>Tools:</strong> each tool you use, its purpose, the account
+owner, and where the login is stored (never in the document itself; use
+a password manager).</li>
+<li><strong>Client records:</strong> where each client’s files and
+status notes are kept.</li>
+<li><strong>Checklists:</strong> links to every deliverable checklist
+from Chapter 6.</li>
+<li><strong>Decisions log:</strong> each significant decision, date and
+reason.</li>
+</ol>
+<p>Review the manual every quarter. An outdated manual is worse than
+none because it misleads.</p>
+<h2 id="records-you-must-keep">Records you must keep</h2>
+<p>Confirm with a qualified adviser which records your jurisdiction
+requires you to keep, and for how long. At minimum, most owners keep:
+invoices issued, payments received, contracts, client correspondence for
+each engagement, and a log of significant decisions. Store them in one
+place with a consistent naming pattern.</p>
+<h2 id="the-continuity-plan">The continuity plan</h2>
+<p>Write a one-page continuity plan:</p>
+<ul>
+<li><strong>Trusted contact:</strong> a named person who knows where the
+manual is and who can act for urgent client messages.</li>
+<li><strong>Client message:</strong> a pre-agreed notice for planned
+absences and what clients should expect.</li>
+<li><strong>Critical deadlines:</strong> a list of dates that cannot
+slip, with the person who will handle each.</li>
+<li><strong>Access:</strong> how the trusted contact can reach key
+accounts, using an approved method.</li>
+</ul>
+<p>Test the plan once a year by asking your trusted contact to handle
+one routine task from the manual.</p>
+<h2 id="prompt-turn-notes-into-a-manual-section">Prompt: Turn notes into
+a manual section</h2>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Rough notes on how I do [task]: [paste].
+Write a manual section with headings: Purpose, Steps (numbered), Checks, Common problems, Who to contact.
+Do not add steps not in my notes. Put anything unclear in a list titled &quot;To confirm&quot;.
+Do not include any password, account number or personal identifier; replace each with [REMOVED].
+Use synthetic or redacted data only: remove names, contact details and account numbers first.</code></pre>
+</div>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical virtual assistant (“Lerato Dube”, a fictional
+name) wrote her manual over a month, one section at a time. When she was
+ill for a week, her trusted contact handled four client messages from
+the manual’s client message section and the critical deadline list. Two
+items were missing from the list; she added them afterwards.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The operating manual exists, is
+dated, and is reviewed quarterly.</label></li>
+<li><label><input type="checkbox"></input>Credentials are stored in a password
+manager, not in the manual.</label></li>
+<li><label><input type="checkbox"></input>I know which records to keep,
+confirmed with an adviser.</label></li>
+<li><label><input type="checkbox"></input>A trusted contact and a continuity
+plan are in place and tested yearly.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Storing passwords in documents shared with
+others.</strong></li>
+<li><strong>Writing a manual nobody can find.</strong></li>
+<li><strong>Never testing the continuity plan.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>An outdated manual misleads; review it quarterly.</li>
+<li>Store passwords in a password manager, never in the manual.</li>
+<li>A continuity plan that has never been tested is not a plan.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write two manual sections for routine tasks. Ask a trusted contact to
+handle one task from the manual and record what was missing.</p>
+</div>
+</div>
+</section>
+<section id="chapter-11-when-to-add-people-or-tools" class="part-orange">
+<h1>Chapter 11: When to Add People or Tools</h1>
+<div class="chapter-tag">
+<p>PART III · CHAPTER 11</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Test demand, separability and unit economics before adding
+capacity.</li>
+<li>Compare options with the arithmetic shown.</li>
+<li>Write a contractor brief with confidentiality terms.</li>
+</ul>
+</div>
+<p>Growth in a one-person company raises a question every few months:
+should I hire, subcontract, buy another tool, or simply decline more
+work? Each option adds cost and coordination. This chapter gives
+decision rules you can apply before any commitment, so that the choice
+is made on evidence rather than on pressure.</p>
+<h2 id="the-decision-rule">The decision rule</h2>
+<p>Add capacity only when all three are true:</p>
+<ol type="1">
+<li><strong>Demand is recurring.</strong> The same type of work has
+arrived at least three times in a quarter, or you have signed
+commitments.</li>
+<li><strong>The work is separable.</strong> It can be defined with
+inputs, outputs and a checklist, so someone else can do it without your
+constant input.</li>
+<li><strong>The unit economics work.</strong> After paying for the help
+or tool, your margin on that work remains above your target, counting
+coordination and checking time.</li>
+</ol>
+<p>If one of the three is not true, the answer is to improve the
+process, raise prices, or decline.</p>
+<h2 id="options-compared">Options compared</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Option</th>
+<th>Best when</th>
+<th>Main cost</th>
+<th>Main risk</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Contractor for a defined task</td>
+<td>Separable, occasional work</td>
+<td>Their fee plus briefing and checking</td>
+<td>Quality and confidentiality</td>
+</tr>
+<tr class="even">
+<td>Second tool</td>
+<td>A bottleneck in one process</td>
+<td>Subscription and setup</td>
+<td>Fragmentation of records</td>
+</tr>
+<tr class="odd">
+<td>Subcontract a whole service</td>
+<td>Work outside your skills</td>
+<td>Margin share</td>
+<td>Client relationship</td>
+</tr>
+<tr class="even">
+<td>Hire an employee</td>
+<td>Recurring, large, stable workload</td>
+<td>Payroll obligations and admin</td>
+<td>Commitment you may not sustain</td>
+</tr>
+<tr class="odd">
+<td>Decline or reprice</td>
+<td>Work that is not separable or not profitable</td>
+<td>Lost revenue</td>
+<td>Client loss</td>
+</tr>
+</tbody>
+</table>
+<p>Employment has legal and tax obligations that differ by country. Take
+advice before hiring anyone.</p>
+<h2 id="briefing-a-contractor">Briefing a contractor</h2>
+<p>A contractor needs the same job card you wrote in Chapter 3: purpose,
+inputs, outputs, rules and escalation. Give them the checklist from
+Chapter 6, and agree how you will check their work. Confidentiality and
+data-handling terms must be in writing.</p>
+<h2 id="adding-a-tool">Adding a tool</h2>
+<p>Before you buy a second tool, check whether the first one already
+offers the feature. Test the new tool on five real tasks, and measure
+time and errors against your baseline. Keep the record in the decisions
+log.</p>
+<h2 id="prompt-compare-options-for-a-bottleneck">Prompt: Compare options
+for a bottleneck</h2>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+My bottleneck: [describe]. Work volume per month: [number]. Average hours per unit: [number]. My hourly floor: [amount].
+Options: [list options with cost per month and expected hours saved per month].
+For each option, calculate: net hours saved, cost per hour saved, and whether it meets my floor after checking time. Show the arithmetic. Do not assume any saving that I have not given.</code></pre>
+</div>
+<p>Recalculate the result yourself before deciding.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical transcription service owner (“Samuel Adeyemi”, a
+fictional name) considered hiring a part-time editor. His records showed
+the editing work was not recurring: it arrived in bursts of two or three
+weeks. He used a contractor on a per-project basis, with a checklist,
+and kept his own review step. This avoided payroll obligations and
+matched the uneven demand.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The three decision conditions are
+checked in writing before any commitment.</label></li>
+<li><label><input type="checkbox"></input>I have compared options with the
+arithmetic shown.</label></li>
+<li><label><input type="checkbox"></input>Contractor terms cover
+confidentiality and data handling.</label></li>
+<li><label><input type="checkbox"></input>An adviser has reviewed any
+employment decision.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Hiring for a peak that will not repeat.</strong></li>
+<li><strong>Buying tools before a process is defined.</strong></li>
+<li><strong>Forgetting checking time in the cost.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Add capacity only when demand recurs, the work is separable, and the
+margin holds after coordination costs.</li>
+<li>Include checking time in every cost.</li>
+<li>Employment decisions need advice on local obligations.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Apply the three conditions to one capacity decision you are
+considering. Record the arithmetic and the decision.</p>
+</div>
+</div>
+</section>
+<section id="chapter-12-the-twelve-month-review" class="part-orange">
+<h1>Chapter 12: The Twelve-Month Review</h1>
+<div class="chapter-tag">
+<p>PART III · CHAPTER 12</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Review each measure quarterly with fixed definitions.</li>
+<li>Choose continue, change or stop for each product or service.</li>
+<li>Write three changes with owners and dates.</li>
+</ul>
+</div>
+<p>A one-person company improves only when the owner looks at it as a
+whole, on a regular schedule, against written measures. This chapter
+sets up an annual review built on the routines from earlier chapters,
+and gives a decision framework for continue, change, or stop. It closes
+the book’s operating model.</p>
+<h2 id="measures-to-review">Measures to review</h2>
+<p>Use the same definitions each year, so that trends mean
+something:</p>
+<ul>
+<li><strong>Billable hours</strong> achieved against capacity (Chapter
+2)</li>
+<li><strong>Effective rate:</strong> revenue divided by billable
+hours</li>
+<li><strong>Reserve used</strong> and the causes of unplanned work
+(Chapter 4)</li>
+<li><strong>Error rate:</strong> errors reaching clients per
+deliverable, from the log (Chapter 6)</li>
+<li><strong>Cash position:</strong> closing cash and buffer at year end
+(Chapter 7)</li>
+<li><strong>Client response performance</strong> against your standards
+(Chapter 8)</li>
+<li><strong>Workload signals:</strong> count of weeks with two or more
+warning signs (Chapter 9)</li>
+<li><strong>Continuity test result</strong> (Chapter 10)</li>
+</ul>
+<p>Record each measure for every quarter of the year, not just the
+year-end figure.</p>
+<h2 id="decision-framework">Decision framework</h2>
+<p>For each product or service, choose one outcome:</p>
+<ul>
+<li><strong>Continue</strong> when effective rate is at or above your
+floor, the error rate is stable, and workload signals are within
+limits.</li>
+<li><strong>Change</strong> when one measure is weak and you can name a
+specific fix you will test within three months.</li>
+<li><strong>Stop</strong> when effective rate stays below your floor
+after two changes, or when the work cannot be made sustainable with your
+hours.</li>
+</ul>
+<p>A stop decision should include a plan for existing clients, and the
+date of the last new commitment.</p>
+<h2 id="the-review-session">The review session</h2>
+<p>Hold the review in a fixed block of three to four hours, away from
+delivery work. Use this agenda:</p>
+<ol type="1">
+<li>Review the measures for each quarter.</li>
+<li>Review the decisions log for the year.</li>
+<li>Choose one outcome per product or service.</li>
+<li>Write three changes for the next year, each with an owner, a date
+and a measure.</li>
+<li>Update the operating manual (Chapter 10).</li>
+</ol>
+<h2 id="prompt-summarise-the-years-measures">Prompt: Summarise the
+year’s measures</h2>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here are my quarterly measures for the year (table below). For each measure, state the trend in one sentence, using only the numbers given. Then list which measures fell below the thresholds I have set: [paste thresholds]. Do not recommend a decision; list the facts for my review.
+[paste table]
+Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
+</div>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical marketing consultant (“Elena Vasquez”, a fictional
+name) reviewed her year. Her effective rate was above her floor for two
+of three product lines. The third, a monthly reporting package, fell
+below the floor in three quarters because scope had grown without a
+price change. She chose “change” for that package, with a revised scope
+and price for the next quarter, and a stop date if the rate did not
+recover within three months.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Measures are recorded quarterly,
+using fixed definitions.</label></li>
+<li><label><input type="checkbox"></input>Each product or service has one
+outcome: continue, change or stop.</label></li>
+<li><label><input type="checkbox"></input>Three changes for the next year are
+written with owners and dates.</label></li>
+<li><label><input type="checkbox"></input>The operating manual has been
+updated after the review.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Reviewing only revenue.</strong> Revenue can rise while the
+business becomes unsustainable.</li>
+<li><strong>Making changes without a measure.</strong> You will not know
+whether they worked.</li>
+<li><strong>Skipping the review in a busy year.</strong> That is when it
+matters most.</li>
+</ul>
+</div>
+<h2 id="closing-note">Closing note</h2>
+<p>The one-person company works when the owner’s role is clear, the
+routine protects the work, the quality gate is real, and the business is
+reviewed against its own measures. Tools change quickly; these
+disciplines change slowly and carry over.</p>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Review revenue together with sustainability and error rate.</li>
+<li>Each change needs a measure to show whether it worked.</li>
+<li>Skip the review in a busy year only at real cost: that is when it
+matters most.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Run the review for last year using the measures in the chapter. Write
+one outcome per product and three changes with owners and dates.</p>
+</div>
+</div>
+</section>
+<h1 id="appendix-visual-guides">Appendix: Visual Guides</h1>
+<p>Original diagrams for this edition. They show process logic only and
+contain no data.</p>
+<figure>
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDIgMzE0IiB3aWR0aD0iODAyIiBoZWlnaHQ9IjMxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJDYXBhY2l0eSBjaGVjayBiZWZvcmUgYW55IHBsYW4iPjxkZWZzPjxtYXJrZXIgaWQ9ImFyIiBtYXJrZXJXaWR0aD0iMTAiIG1hcmtlckhlaWdodD0iMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAsMCBMMTAsNSBMMCwxMCB6IiBmaWxsPSIjNEE1MzY2Ii8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSI4MDIiIGhlaWdodD0iMzE0IiBmaWxsPSIjRkZGRkZGIi8+PHRleHQgeD0iMjQiIHk9IjM0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxQjJBNEEiPkNhcGFjaXR5IGNoZWNrIGJlZm9yZSBhbnkgcGxhbjwvdGV4dD48dGV4dCB4PSIyNCIgeT0iNTYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzRBNTM2NiI+Rm91ciBudW1iZXJzIGRlY2lkZSB0aGUgbW9kZWwgKENoYXB0ZXIgMik8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRThFRkZCIiBzdHJva2U9IiMyRjVEQkEiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzJGNURCQSI+MS4gV29ya2luZyB3ZWVrczwvdGV4dD48dGV4dCB4PSIzMiIgeT0iMTI2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPldlZWtzIHlvdSBjYW4gcmVhbGx5PC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+d29yaywgYWZ0ZXIgaG9saWRheXM8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjE1OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5hbmQgaWxsbmVzcyBhbGxvd2FuY2UuPC90ZXh0PjxyZWN0IHg9IjIxOSIgeT0iODAiIHdpZHRoPSIxNjUiIGhlaWdodD0iMTE4IiByeD0iMTAiIGZpbGw9IiNFOEVGRkIiIHN0cm9rZT0iIzJGNURCQSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMjMxIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzJGNURCQSI+Mi4gU2VsbGFibGUgaG91cnM8L3RleHQ+PHRleHQgeD0iMjMxIiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+V29ya2luZyBob3VycyBsZWZ0PC90ZXh0Pjx0ZXh0IHg9IjIzMSIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPmFmdGVyIGFkbWluIGFuZDwvdGV4dD48dGV4dCB4PSIyMzEiIHk9IjE1OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5wbGFubmluZy48L3RleHQ+PHJlY3QgeD0iNDE4IiB5PSI4MCIgd2lkdGg9IjE2NSIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0U3RjVFRSIgc3Ryb2tlPSIjMUU4RTVBIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI0MzAiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMUU4RTVBIj4zLiBCaWxsYWJsZSBjYXBhY2l0eTwvdGV4dD48dGV4dCB4PSI0MzAiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5Xb3JraW5nIHdlZWtzPC90ZXh0Pjx0ZXh0IHg9IjQzMCIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPm11bHRpcGxpZWQgYnkgc2VsbGFibGU8L3RleHQ+PHRleHQgeD0iNDMwIiB5PSIxNTgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+aG91cnMuPC90ZXh0PjxyZWN0IHg9IjYxNyIgeT0iODAiIHdpZHRoPSIxNjUiIGhlaWdodD0iMTE4IiByeD0iMTAiIGZpbGw9IiNGREYwRTYiIHN0cm9rZT0iI0U4NzcyRSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNjI5IiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI0U4NzcyRSI+NC4gUmVxdWlyZWQgcmF0ZTwvdGV4dD48dGV4dCB4PSI2MjkiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5UYXJnZXQgcmV2ZW51ZSBkaXZpZGVkPC90ZXh0Pjx0ZXh0IHg9IjYyOSIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPmJ5IGJpbGxhYmxlIGNhcGFjaXR5LjwvdGV4dD48bGluZSB4MT0iMTg3IiB5MT0iMTM5LjAiIHgyPSIyMTciIHkyPSIxMzkuMCIgc3Ryb2tlPSIjNEE1MzY2IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXIpIi8+PGxpbmUgeDE9IjM4NiIgeTE9IjEzOS4wIiB4Mj0iNDE2IiB5Mj0iMTM5LjAiIHN0cm9rZT0iIzRBNTM2NiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FyKSIvPjxsaW5lIHgxPSI1ODUiIHkxPSIxMzkuMCIgeDI9IjYxNSIgeTI9IjEzOS4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48dGV4dCB4PSIyNCIgeT0iMzAwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTEiIGZvbnQtc3R5bGU9Iml0YWxpYyIgZmlsbD0iIzRBNTM2NiI+Q29uY2VwdHVhbCBkaWFncmFtLiBVc2UgeW91ciBvd24gbnVtYmVycy48L3RleHQ+PC9zdmc+Cg==" alt="Capacity check before any plan" />
+<figcaption aria-hidden="true">Capacity check before any
+plan</figcaption>
+</figure>
+<figure>
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDIgMzE0IiB3aWR0aD0iODAyIiBoZWlnaHQ9IjMxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJUaGUgd2Vla2x5IG9wZXJhdGluZyByb3V0aW5lIj48ZGVmcz48bWFya2VyIGlkPSJhciIgbWFya2VyV2lkdGg9IjEwIiBtYXJrZXJIZWlnaHQ9IjEwIiByZWZYPSI4IiByZWZZPSI1IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wLDAgTDEwLDUgTDAsMTAgeiIgZmlsbD0iIzRBNTM2NiIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB3aWR0aD0iODAyIiBoZWlnaHQ9IjMxNCIgZmlsbD0iI0ZGRkZGRiIvPjx0ZXh0IHg9IjI0IiB5PSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMUIyQTRBIj5UaGUgd2Vla2x5IG9wZXJhdGluZyByb3V0aW5lPC90ZXh0Pjx0ZXh0IHg9IjI0IiB5PSI1NiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNEE1MzY2Ij5Gb3VyIGJsb2NrczsgcmVzZXJ2ZSBrZXB0IHVucGxhbm5lZCAoQ2hhcHRlciA0KTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iODAiIHdpZHRoPSIxNjUiIGhlaWdodD0iMTE4IiByeD0iMTAiIGZpbGw9IiNFNkVBRjIiIHN0cm9rZT0iIzFCMkE0QSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzIiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMUIyQTRBIj4xLiBQbGFuPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+MzDigJM0NSBtaW51dGVzIGF0IHRoZTwvdGV4dD48dGV4dCB4PSIzMiIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPnN0YXJ0IG9mIHRoZSB3ZWVrLiBTZXQ8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjE1OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj50aHJlZSBwcmlvcml0aWVzLjwvdGV4dD48cmVjdCB4PSIyMTkiIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRTdGNUVFIiBzdHJva2U9IiMxRThFNUEiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjIzMSIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxRThFNUEiPjIuIERlbGl2ZXI8L3RleHQ+PHRleHQgeD0iMjMxIiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+UHJvdGVjdGVkIGJsb2NrcyBmb3I8L3RleHQ+PHRleHQgeD0iMjMxIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+Y2xpZW50IG9yIHByb2R1Y3Q8L3RleHQ+PHRleHQgeD0iMjMxIiB5PSIxNTgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+d29yay4gTm8gYWRtaW4gaW5zaWRlPC90ZXh0Pjx0ZXh0IHg9IjIzMSIgeT0iMTc0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPnRoZW0uPC90ZXh0PjxyZWN0IHg9IjQxOCIgeT0iODAiIHdpZHRoPSIxNjUiIGhlaWdodD0iMTE4IiByeD0iMTAiIGZpbGw9IiNFOEVGRkIiIHN0cm9rZT0iIzJGNURCQSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNDMwIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzJGNURCQSI+My4gQWRtaW5pc3RlcjwvdGV4dD48dGV4dCB4PSI0MzAiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5Ud28gb3IgdGhyZWUgZml4ZWQ8L3RleHQ+PHRleHQgeD0iNDMwIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+YWRtaW4gc2Vzc2lvbnMgYSB3ZWVrLjwvdGV4dD48cmVjdCB4PSI2MTciIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRjFFQkZBIiBzdHJva2U9IiM2QjNGQTAiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYyOSIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM2QjNGQTAiPjQuIFJldmlldzwvdGV4dD48dGV4dCB4PSI2MjkiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj4zMCBtaW51dGVzIGF0IHdlZWs8L3RleHQ+PHRleHQgeD0iNjI5IiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+ZW5kLiBDb21wYXJlIHBsYW4gd2l0aDwvdGV4dD48dGV4dCB4PSI2MjkiIHk9IjE1OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5hY3R1YWwgaG91cnMuPC90ZXh0PjxsaW5lIHgxPSIxODciIHkxPSIxMzkuMCIgeDI9IjIxNyIgeTI9IjEzOS4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48bGluZSB4MT0iMzg2IiB5MT0iMTM5LjAiIHgyPSI0MTYiIHkyPSIxMzkuMCIgc3Ryb2tlPSIjNEE1MzY2IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXIpIi8+PGxpbmUgeDE9IjU4NSIgeTE9IjEzOS4wIiB4Mj0iNjE1IiB5Mj0iMTM5LjAiIHN0cm9rZT0iIzRBNTM2NiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FyKSIvPjwvc3ZnPgo=" alt="The weekly operating routine" />
+<figcaption aria-hidden="true">The weekly operating routine</figcaption>
+</figure>
+<figure>
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDIgMzE0IiB3aWR0aD0iODAyIiBoZWlnaHQ9IjMxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJRdWFsaXR5IGdhdGUgZm9yIHNvbG8gd29yayI+PGRlZnM+PG1hcmtlciBpZD0iYXIiIG1hcmtlcldpZHRoPSIxMCIgbWFya2VySGVpZ2h0PSIxMCIgcmVmWD0iOCIgcmVmWT0iNSIgb3JpZW50PSJhdXRvIj48cGF0aCBkPSJNMCwwIEwxMCw1IEwwLDEwIHoiIGZpbGw9IiM0QTUzNjYiLz48L21hcmtlcj48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMiIgaGVpZ2h0PSIzMTQiIGZpbGw9IiNGRkZGRkYiLz48dGV4dCB4PSIyNCIgeT0iMzQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFCMkE0QSI+UXVhbGl0eSBnYXRlIGZvciBzb2xvIHdvcms8L3RleHQ+PHRleHQgeD0iMjQiIHk9IjU2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM0QTUzNjYiPk5vdGhpbmcgcmVhY2hlcyBhIGNsaWVudCB3aXRob3V0IGEgcmVjb3JkZWQgY2hlY2sgKENoYXB0ZXIgNik8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRThFRkZCIiBzdHJva2U9IiMyRjVEQkEiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzJGNURCQSI+MS4gRHJhZnQ8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5BIHRvb2wgb3IgeW91IHdyaXRlczwvdGV4dD48dGV4dCB4PSIzMiIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPnRoZSBmaXJzdCB2ZXJzaW9uIGZyb208L3RleHQ+PHRleHQgeD0iMzIiIHk9IjE1OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5hIHRlbXBsYXRlLjwvdGV4dD48cmVjdCB4PSIyMTkiIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRkRGMEU2IiBzdHJva2U9IiNFODc3MkUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjIzMSIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNFODc3MkUiPjIuIENoZWNrPC90ZXh0Pjx0ZXh0IHg9IjIzMSIgeT0iMTI2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPkNvbXBhcmUgYWdhaW5zdCB0aGU8L3RleHQ+PHRleHQgeD0iMjMxIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+d3JpdHRlbiBjaGVja2xpc3QgYW5kPC90ZXh0Pjx0ZXh0IHg9IjIzMSIgeT0iMTU4IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPnRoZSBzb3VyY2VzLjwvdGV4dD48cmVjdCB4PSI0MTgiIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRTdGNUVFIiBzdHJva2U9IiMxRThFNUEiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjQzMCIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxRThFNUEiPjMuIEFwcHJvdmU8L3RleHQ+PHRleHQgeD0iNDMwIiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+VGhlIG93bmVyIHNpZ25zIG9mZjwvdGV4dD48dGV4dCB4PSI0MzAiIHk9IjE0MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5hbmQgcmVjb3JkcyB0aGU8L3RleHQ+PHRleHQgeD0iNDMwIiB5PSIxNTgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+YXBwcm92YWwuPC90ZXh0PjxyZWN0IHg9IjYxNyIgeT0iODAiIHdpZHRoPSIxNjUiIGhlaWdodD0iMTE4IiByeD0iMTAiIGZpbGw9IiNGMUVCRkEiIHN0cm9rZT0iIzZCM0ZBMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNjI5IiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzZCM0ZBMCI+NC4gTG9nPC90ZXh0Pjx0ZXh0IHg9IjYyOSIgeT0iMTI2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPlJlY29yZCBlcnJvcnMgd2l0aDwvdGV4dD48dGV4dCB4PSI2MjkiIHk9IjE0MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5yb290IGNhdXNlLiBTdG9wIGE8L3RleHQ+PHRleHQgeD0iNjI5IiB5PSIxNTgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+cHJvY2VzcyBhZnRlciByZXBlYXRzLjwvdGV4dD48bGluZSB4MT0iMTg3IiB5MT0iMTM5LjAiIHgyPSIyMTciIHkyPSIxMzkuMCIgc3Ryb2tlPSIjNEE1MzY2IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXIpIi8+PGxpbmUgeDE9IjM4NiIgeTE9IjEzOS4wIiB4Mj0iNDE2IiB5Mj0iMTM5LjAiIHN0cm9rZT0iIzRBNTM2NiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FyKSIvPjxsaW5lIHgxPSI1ODUiIHkxPSIxMzkuMCIgeDI9IjYxNSIgeTI9IjEzOS4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48L3N2Zz4K" alt="Quality gate for solo work" />
+<figcaption aria-hidden="true">Quality gate for solo work</figcaption>
+</figure>
+<h1 id="appendix-a-practical-tutorial">Appendix A: Practical
+Tutorial</h1>
+<p><strong>Tool:</strong> Excel or Google Sheets, file
+templates/EB002_worksheets.xlsx, sheet Capacity</p>
+<p><strong>Functions used and their verification:</strong>
+Multiplication, division, subtraction, IF (IF is confirmed on Google’s
+function list)</p>
+<p><strong>1. Business objective.</strong> Turn a yearly income target
+into the average rate you must earn per billable hour, and see how many
+hours you can plan each week.</p>
+<p><strong>2. Required tools.</strong> The tool above, and the worksheet
+in the package’s worksheets folder.</p>
+<p><strong>3. Synthetic input preparation.</strong> Synthetic: B2 = 46
+working weeks; B3 = 22 sellable hours per week; B5 = 40000 target; B7 =
+0.3 reserve share. Use synthetic values first. Do not enter real
+personal, client or confidential data until you have checked your tool’s
+data settings.</p>
+<p><strong>4. Step-by-step instructions.</strong></p>
+<ol type="1">
+<li>Type the four synthetic inputs in B2, B3, B5 and B7 of the Capacity
+sheet.</li>
+<li>B4 (billable hours per year): <code>=B2*B3</code>.</li>
+<li>B6 (required rate per billable hour):
+<code>=IF(B4=0,&quot;&quot;,B5/B4)</code>. The cell stays blank when billable
+hours are zero.</li>
+<li>B8 (plannable hours per week): <code>=B3*(1-B7)</code>.</li>
+<li>Two rates are shown on purpose. B6 uses sellable hours (the reserve
+is already removed from billable hours only in B8). B11
+<code>=IF(B2*B8=0,&quot;&quot;,B5/(B2*B8))</code> gives the rate if the reserve
+earns nothing. Use B11 if your reserve time is not billable.</li>
+<li>Enter your own floor rate in B12, leave it blank until you have one.
+B13 compares the sellable-hours rate (B6) with the floor: “Enter floor
+rate”, “Meets floor” (at or above) or “Below floor”. B14 repeats the
+check on the plannable-hours rate (B11). The two can disagree: with a
+floor of 45, B13 says Below floor and B14 says Meets floor. Decide which
+rate your floor applies to and use that row.</li>
+</ol>
+<p><strong>5. Copy-ready prompt.</strong> Not applicable. This tutorial
+uses no AI step.</p>
+<p><strong>6. Expected output.</strong> B4 = 1,012 hours; B6 = 39.53 per
+hour (sellable-hours basis) (40000 / 1012 = 39.5257); B8 = 15.4 hours
+per week; B11 = 56.47 per hour if the reserve is not billable (40000 /
+708.4 = 56.4653). (Expected values are calculated by hand or
+independently; they are not measured output.)</p>
+<p><strong>7. Actual tested output.</strong> Actual local test:
+LibreOffice headless recalculation of the packaged template, 29 Nov
+2026. Normal case: B4 = 1012, B6 = 39.5257, B8 = 15.4, B11 = 56.4653
+(pass). Floor 30 entered: B13 = Meets floor (pass). No floor entered:
+B13 = Enter floor rate (pass). Zero working weeks: B4 = 0, B6 and B11
+blank with no error (pass). Results:
+ebooks/business_workbook_fixture_results_2026-11-29.md.</p>
+<p><strong>8. Common errors and edge cases.</strong> Working weeks of
+zero: B6 is blank by design, so no #DIV/0! error appears. Entering hours
+as text (for example ‘22 hrs’) makes B4 fail: enter numbers only. A
+floor comparison written with &gt; instead of &gt;= reports an equal
+rate as below floor (the workbook uses &gt;=).</p>
+<p><strong>9. Business implementation guidance.</strong> Keep one master
+copy. Change the inputs only when your own figures change, and record
+the date of each change.</p>
+<p><strong>10. Limitations and unverified points.</strong> Excel and
+Google Sheets were not tested directly; only LibreOffice recalculation
+was run. The figures are synthetic. The floor comparison is a static
+check.</p>
+<h1 id="appendix-b-case-studies-hypothetical">Appendix B: Case Studies
+(Hypothetical)</h1>
+<p>All case studies are hypothetical. Names, businesses and figures are
+invented to illustrate the method and do not describe real results.</p>
+<h2 id="b1.-a-consultant-moves-from-hours-to-a-productised-package">B1.
+A consultant moves from hours to a productised package</h2>
+<p><strong>Original problem and existing process.</strong> A bookkeeper
+billed by the hour and kept 30% of time in reserve. The owner wrote a
+three-part package with a fixed revision count and exclusions, and
+checked the margin of each package against the required hourly rate. The
+example is hypothetical; figures are illustrative.</p>
+<p><strong>Result (hypothetical, in the example’s own record).</strong>
+Scope discipline and a rate check; the package was kept only where the
+margin held.</p>
+<p><strong>Risks and limitations.</strong> Clients who need more
+revisions would be declined or repriced; a counted measure of margin per
+package would show whether it held.</p>
+<p><strong>Human verification.</strong> A named person checks each
+output against its source before use.</p>
+<h2 id="b2.-a-designer-uses-an-approval-gate-for-every-client-file">B2.
+A designer uses an approval gate for every client file</h2>
+<p><strong>Original problem and existing process.</strong> A design
+studio sent drafts that had not been checked against the brief. The
+owner added a checklist step and a named checker, and logged every
+correction for two months. The example is hypothetical.</p>
+<p><strong>Result (hypothetical, in the example’s own record).</strong>
+Fewer corrections after sending; the log showed which check caught each
+error.</p>
+<p><strong>Risks and limitations.</strong> The checker’s time is a cost
+that must be counted against the saving.</p>
+<p><strong>Human verification.</strong> A named person checks each
+output against its source before use.</p>
+<h1 id="references">References</h1>
+<p>Accessed 28 November 2026 unless stated. This edition’s statistical
+content has been limited to what could be read at primary level. No
+adoption statistics are used for solo businesses because no primary
+source for them could be verified in this production run.</p>
+<ol type="1">
+<li>Competitor and listing data for this book are recorded in the
+project’s research folder (ebooks/EB002/research/SOURCE_REGISTER.md).
+Survey figures from vendor-commissioned research were reviewed and
+excluded.</li>
+<li>Pricing and feature statements, where used, are from vendor pages
+and must be re-checked before publication.</li>
+</ol>
+<h1 id="glossary">Glossary</h1>
+<p><strong>Billable capacity.</strong> The number of hours you can sell
+in a year: working weeks multiplied by sellable hours per week.</p>
+<p><strong>Checker.</strong> The role that tests an output against a
+written standard, separate from the person or tool that produced it.</p>
+<p><strong>Job card.</strong> A written description of a role: purpose,
+inputs, outputs, rules and escalation.</p>
+<p><strong>Productised service.</strong> A service sold as a fixed
+package with written inputs, deliverables and exclusions.</p>
+<p><strong>Reserve.</strong> Planned hours kept unassigned for urgent
+work and rework.</p>
+<p><strong>Sellable hours.</strong> Working hours left after admin,
+planning and other non-billable time.</p>
+<p><strong>Scope creep.</strong> Gradual expansion of a request beyond
+what was agreed, usually without extra payment.</p>
+</body>
+</html>

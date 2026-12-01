@@ -1,0 +1,144 @@
+{
+ "part": {
+  "1": "I",
+  "2": "I",
+  "3": "I",
+  "4": "II",
+  "5": "II",
+  "6": "II",
+  "7": "III",
+  "8": "III",
+  "9": "III",
+  "10": "IV"
+ },
+ "1": {
+  "objectives": [
+   "Name the four failure patterns in personal systems.",
+   "Apply the four triage outcomes.",
+   "Use one capture inbox."
+  ],
+  "takeaways": [
+   "Adding tools to a day without structure adds places to look.",
+   "Every item ends as do now, schedule, delegate, or drop or file.",
+   "'Maybe later' is not an outcome."
+  ],
+  "assignment": "List every place tasks currently arrive and move them to one inbox for a week, applying the four outcomes."
+ },
+ "2": {
+  "objectives": [
+   "Run a one-week time audit with fixed categories.",
+   "Calculate shares of logged time.",
+   "Check logged hours against the hours you worked."
+  ],
+  "takeaways": [
+   "Measure before you change anything.",
+   "Categories are fixed before the week starts.",
+   "Repeat the audit quarterly and compare shares."
+  ],
+  "assignment": "Run a one-week audit with five categories and calculate each category's share with the worksheet."
+ },
+ "3": {
+  "objectives": [
+   "Set up one capture inbox.",
+   "Write each captured item as a single line.",
+   "Use AI on a copy of the list only."
+  ],
+  "takeaways": [
+   "Capture each item once, where you notice it.",
+   "Email is a source, not the inbox.",
+   "Never let a tool rewrite the original list."
+  ],
+  "assignment": "Capture a week's items in one notebook, one line each, and group a copy with a prompt, checking every group."
+ },
+ "4": {
+  "objectives": [
+   "Run a fixed daily triage session.",
+   "Pick no more than three must-finish items.",
+   "Apply the three priority rules in order."
+  ],
+  "takeaways": [
+   "Triage at a fixed time for a fixed length.",
+   "Deadlines first, then value, then effort.",
+   "Delegation needs a brief and a check date."
+  ],
+  "assignment": "Run triage for five working days and record how many items reached each outcome."
+ },
+ "5": {
+  "objectives": [
+   "Protect one focus block a day.",
+   "Plan hard work for your higher-energy hours.",
+   "Write interruption rules and share them."
+  ],
+  "takeaways": [
+   "One focus block a day is a start.",
+   "Batch AI questions instead of asking constantly.",
+   "A rule nobody knows is not a rule."
+  ],
+  "assignment": "Run one focus block a day for a week and record how many blocks you completed without interruption."
+ },
+ "6": {
+  "objectives": [
+   "Write a delegation card for a recurring task.",
+   "Match verification effort to risk.",
+   "Check every fact against a source you can open."
+  ],
+  "takeaways": [
+   "The owner keeps responsibility for every delegated result.",
+   "A source the tool names but you did not open is not a source.",
+   "Use numbered fact lists to speed checking."
+  ],
+  "assignment": "Write a delegation card and run one synthetic task through the verification routine, recording each error found."
+ },
+ "7": {
+  "objectives": [
+   "Sort references into notes, sources and decisions.",
+   "Keep a link and a date for each saved source.",
+   "Keep a decision log with review dates."
+  ],
+  "takeaways": [
+   "Every saved source needs its link, date and summary.",
+   "AI searches use your own notes and quote them.",
+   "The decision log records your reasoning."
+  ],
+  "assignment": "Start a decision log with three entries, each with options, reason and review date."
+ },
+ "8": {
+  "objectives": [
+   "Use tools at the drafting and checking stages.",
+   "Keep the thinking, claim and example decisions yourself.",
+   "Run the five-step writing routine."
+  ],
+  "takeaways": [
+   "Write three sentences of thinking before any tool.",
+   "Tools suggest; you decide.",
+   "Check every claim before publication."
+  ],
+  "assignment": "Write a three-sentence summary of one piece, then run the writing routine and record each change you made."
+ },
+ "9": {
+  "objectives": [
+   "Choose one skill with an observable goal.",
+   "Protect learning blocks.",
+   "Check tutor explanations against official sources."
+  ],
+  "takeaways": [
+   "One skill at a time.",
+   "Measure learning by performance, not intention.",
+   "Record the official source you checked."
+  ],
+  "assignment": "Set one 30-day skill goal written as an observable action, then test yourself at the end."
+ },
+ "10": {
+  "objectives": [
+   "Run the monthly review in 60 minutes.",
+   "Compare time audits across quarters.",
+   "Run the 90-day rollout with an exit check."
+  ],
+  "takeaways": [
+   "Keep the review short; a long review means too many parts.",
+   "Make one change per month.",
+   "The exit check decides whether the system is working."
+  ],
+  "assignment": "Complete your first monthly review and the 90-day exit check, and choose one change for next month."
+ }
+}

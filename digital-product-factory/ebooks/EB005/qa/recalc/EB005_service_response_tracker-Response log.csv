@@ -1,0 +1,15 @@
+Case ID,Tier,Hours to acknowledge,Hours to answer,Standard hours to answer,Within standard? (YES/NO)
+C01,Standard,2,20,72,YES
+C02,Priority,1,6,24,YES
+C03,Standard,4,60,72,YES
+C04,Priority,0.5,10,24,YES
+C05,Standard,3,30,72,YES
+C06,Priority,2,30,24,NO
+C07,Standard,1,15,72,YES
+C08,Priority,1,22,24,YES
+,,,,,
+Median hours to answer (all),,,21,,
+Share within standard,,,87.5%,,
+"Median hours to answer, Priority",,,16,,
+,,,,,
+"Note: hypothetical cases. Replace with your record. Use median, not average, for response times.",,,,,

@@ -1,0 +1,8 @@
+Item,Before,After,Notes
+Hours per week on task,5,3,Timed log (replace with your data)
+Checking time per week (hours),0,0.5,Include review time
+Net hours saved per week,1.5,,Before - (after + checking)
+Hourly value (your figure),20,,Your own basis
+Weekly value of time saved,30,,Net hours x hourly value
+Monthly tool cost,40,,Include tax if applicable
+Monthly net benefit,89.9,,Weekly value x 4.33 minus monthly cost

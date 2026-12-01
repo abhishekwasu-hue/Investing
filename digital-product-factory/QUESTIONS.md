@@ -91,3 +91,8 @@ Evidence and implementation instructions: reviews/2026-11-29_CHECKPOINT4_EVIDENC
 | Q36 | Keeping chapter openings together leaves white space at the end of the previous chapter on some pages (e.g. EB002 pages 10, 21, 33). Accept as the trade-off against stranded headings, or reduce box spacing? | Accepted for now | OPEN (reviewer decision) |
 | Q37 | Readable-size review of every page (not only short pages) is not complete for any book. | Short pages adjudicated; full review pending | OPEN |
 
+
+## Reviewer decisions — 2 Dec 2026 (4f96c936)
+| Q36 | Keep coherent chapter opening blocks; accept natural whitespace only after readable-page review. No padding or smaller type. | REVIEWER_DECIDED | reviews/2026-12-02_CORRECTION_REVIEW_4f96c936.md |
+| Q37 | Full readable-page review remains mandatory and open. | OPEN | same review |
+| Q33 | Report confirmed and provisional counts separately; fail closed below 100 confirmed. | REVIEWER_DECIDED | same review |

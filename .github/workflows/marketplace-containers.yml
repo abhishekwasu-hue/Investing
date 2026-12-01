@@ -183,7 +183,7 @@ jobs:
       - name: Sandbox purchase smoke inside the staging api container (publish, buy, download, refund)
         run: |
           docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging cp ../scripts/staging_smoke.py api:/tmp/staging_smoke.py
-          docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging exec -T api sh -c "cd /srv && python /tmp/staging_smoke.py"
+          docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging exec -T api sh -c "cd /srv && PYTHONPATH=/srv python /tmp/staging_smoke.py"
       - name: Isolation (own database, own volumes) and measured resources
         run: |
           docker volume ls --format '{{.Name}}' | grep '^amw-staging_' 

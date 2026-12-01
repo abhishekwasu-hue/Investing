@@ -130,3 +130,10 @@ Older entries in this file are a dated history. Where they conflict with this se
 - Set of 10 books: list ₹2,000; ₹499 after discount (INR). Author: Sharayu Gaigole, printed as author attribution in all ten front matters. Imprint not given. USD price not given. Recorded in ebooks/COMMERCIAL_TERMS_2026-12-01.md and QUESTIONS.md (Q2, Q4, Q11, Q14).
 - These decisions do NOT authorise publication or sale. All ten books remain NOT READY pending external approvals (EB006 finance, EB010 legal/tax), fact-check verification, page-by-page visual review, and owner publication authorisation.
 - Rebuilt all ten; EPUBCheck 0/0; manifests pass.
+
+## 1 Dec 2026 checkpoint: 100-page audit and model check
+- Substantive page audit: ebooks/PAGE_AUDIT_2026-12-01.md. The 100-page minimum is NOT met for any book (EB001 90; EB003 92; others 32–47 substantive pages).
+- Opus model check: a subagent with the opus option reported claude-opus-5-5. Self-reported; not verified. Recorded as Q30.
+- Owner decisions preserved: author Sharayu Gaigole; list ₹2,000; discounted ₹499 for the ten-book set; publication not authorised.
+- Not done: new substantive content for the 100-page minimum, title research, claim-level verification, page-by-page visual review.
+

@@ -1,4 +1,4 @@
-# Status — 2026-12-01 (v0.2.0) · main = 1429b3b (PRs #1, #2 merged) · working branch ccr-01cd93fc-zwura6
+# Status — 2026-12-01 (v0.2.0) · main = see git log (PRs #1, #2, #3 merged) · working branch ccr-01cd93fc-zwura6
 | Area | State |
 |---|---|
 | Auth, MFA (TOTP), RBAC, CSRF, rate limit (Redis-shared when `AMW_REDIS_URL` set, else per-process) | Done, tested |

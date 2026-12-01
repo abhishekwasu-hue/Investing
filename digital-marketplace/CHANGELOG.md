@@ -19,3 +19,6 @@ Factory adapter + real ebook set drafts, publication blockers, Razorpay Checkout
 
 ## 0.6.0 (Phase 8)
 Hardening, malware-scan quarantine, email framework, S3 readiness, business configuration + tax engine, UX improvements, performance fixes (eager loading, pool config), staging package, Razorpay verification script, legal review pack, launch gates. Migration 0006.
+
+## 0.7.0 (Phase 9)
+Runtime images rebuilt (multi-stage, no pip/npm), patched third-party images, CI security gate + SBOM, ClamAV in staging/production compose with ConcurrentDatabaseReload=no, archive policy and signature freshness in the scanner, nginx auth-limit fix, staging validation + fail-closed scripts, VPS read-only assessment, owner checklist, factory merge-readiness report.

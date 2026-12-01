@@ -30,3 +30,26 @@ Backend `pytest`: 116 passed, 11 skipped (need real clamd / S3 / SMTP / factory 
 
 ## Phase 8 CI results (PR #7)
 First CI run on the PR failed in four places that local tests could not see (all fixed, all root causes): (1) container job still asserted migration 0005; (2) production/staging jobs set insecure cookies, which the new hardening guard correctly refused; (3) staging `htpasswd` was mode 600 so the nginx worker could not read it (every request 500); (4) clamd refused to start with `LogFile /dev/stdout`; (5) the private-storage Docker volume was root-owned so the non-root API could not save uploads (503 in a production-mode container); (6) web container could not write the Next.js data cache; (7) real-clamd EICAR assertion assumed substring matching. After fixes: backend, frontend, containers, production-package, staging-package (sandbox purchase→download→refund smoke inside the staging stack, basic auth 401, noindex, encrypted backup/restore) and clamav (real daemon) all green. Resource figures: docs/FINAL_SECURITY_AUDIT.md (ClamAV) and the staging job (api ≈104 MiB, web ≈75 MiB, nginx ≈5 MiB at idle). Final green run recorded in the PR.
+
+## Phase 9 results (2026-12-01)
+**Backend, every service attached (local): 142 passed, 0 skipped** (PostgreSQL 16 *Alpine* — the image now used in all stacks — plus moto S3 server, real ClamAV 1.5.5 container, Mailpit container, factory branch files). Frontend unit 8 passed (unchanged code). The default `backend` CI job runs without the optional services, so it reports skips; the services run in other CI jobs (below).
+### The 11 skipped tests, classified (none removed, none edited to pass)
+| Tests | Class | Why skipped by default | Now |
+|---|---|---|---|
+| `test_clamd_real.py` ×3 (now 5 tests incl. archive attacks and freshness) | external service (free) | needs a ClamAV daemon (~1 GiB RAM) | **run**: local container + CI job `clamav` |
+| `test_email.py::test_smtp_delivery_to_mailpit` | external service (free) | needs an SMTP sink | **run**: local Mailpit; CI job `containers` |
+| `test_s3_integration.py` ×3, `test_s3_storage.py` ×1 | external service (free) | needs an S3-compatible endpoint | **run**: moto server locally; CI job `containers` |
+| `test_real_books.py` ×3 | missing fixture | the real EB001–EB010 files live on the unmerged factory branch | **run** against the branch head extracted to a temp dir (52 files, hashes equal); in CI only after the factory merge decision (then set `FACTORY_EBOOKS_DIR=digital-product-factory/ebooks`) |
+No test was credential-dependent, none exposed an implementation defect, none is "legitimately optional" beyond needing its service. Paid services and production credentials were not used.
+### New tests this phase
+`test_scan_hardening.py` (10: clean archives, ratio bomb, declared limits/entries/nesting, forged headers and CRC, total deadline, stale signatures fail closed, signature date parsing, 8 concurrent uploads, bulk-upload limits, encrypted ZIP), `test_vps_script.py` (3: script has no mutating commands, never prints secrets/env, port detection correct), extended `test_clamd_real.py`.
+### Real-container validation (not unit tests)
+`scripts/staging_validate.sh` on the staging stack built from the final images: all checks PASS (password wall, noindex, `/api/auth/me` never throttled, login flood → 429, deploy checklist, ClamAV rejects ZIP-wrapped EICAR, admin MFA required, Secure+HttpOnly cookies, sandbox purchase → hash-verified download → refund → ledger balanced, scanner stopped → fail closed, memory limits on all six containers, loopback-only publishing). 6 storefront pages render in Chromium against the containerised web image; browser console shows only the expected logged-out 401s and a missing `favicon.ico` (cosmetic).
+### Image security (Trivy 0.58.1 + SBOM, fresh `--no-cache --pull` builds)
+Zero fixable HIGH/CRITICAL in api, web, nginx, postgres, redis, clamav; the CI job `image-security` enforces it and passed on GitHub Actions. Details and the classified no-fix items: docs/CONTAINER_VULNERABILITY_REPORT.md.
+### Bugs found only by running real containers (fixed)
+htpasswd unreadable by nginx; private-file volume read-only for the non-root API; Next.js cache directory not writable; clamd `LogFile /dev/stdout`; no scanner service in staging/production compose; nginx throttling `/api/auth/me`; ZIP bombs scored "clean" by real clamd.
+
+### CI evidence for the final commit (GitHub Actions, all green)
+backend, frontend, containers, image-security, clamav, production-package, staging-package. `image-security`: fresh `--no-cache --pull` builds, zero fixable HIGH/CRITICAL in api, web, nginx, postgres, redis, clamav; api image 426 MB, web image 869 MB. `clamav` job: real clamd 1.5.5 — 150 MB scan 5.8 s (≈26 MB/s), 300 MB zero-bomb: raw clamd says *clean* after 25 s, application policy rejects it in 0.00 s. `staging-package`: `staging_validate.sh` passed (all PASS lines), ClamAV memory peak since container start 1,666,244,608 B (limit 3 GiB), idle container memory api 105 MiB, web 49 MiB, db 37 MiB, redis 4 MiB, nginx 5 MiB.
+Two CI-only failures on the way (fixed, not masked): ClamAV limit of 1.5 GiB too small for the signature update test; the vendor healthcheck uses `localhost` which resolved to IPv6 on the runner.

@@ -9,7 +9,8 @@ x-logging: &logging
   options: { max-size: "10m", max-file: "5" }
 services:
   db:
-    image: postgres:16
+    build: ./images/postgres
+    image: amw-staging-postgres:${AMW_IMAGE_TAG:-current}
     restart: unless-stopped
     environment: { POSTGRES_USER: amw, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}", POSTGRES_DB: amw }
     volumes: [pgdata:/var/lib/postgresql/data]
@@ -18,12 +19,23 @@ services:
     logging: *logging
   redis:
     security_opt: ["no-new-privileges:true"]   # (no cap_drop: the official image starts as root and drops to the redis user itself)
-    image: redis:7
+    build: ./images/redis
+    image: amw-staging-redis:${AMW_IMAGE_TAG:-current}
     restart: unless-stopped
     command: ["redis-server", "--appendonly", "yes", "--maxmemory", "128mb", "--maxmemory-policy", "allkeys-lru"]
     volumes: [redisdata:/data]
     healthcheck: { test: ["CMD", "redis-cli", "ping"], interval: 10s, timeout: 3s, retries: 10 }
     mem_limit: 192m
+    logging: *logging
+  clamav:   # antivirus daemon (ClamAV). Steady state ~1.06 GiB; the daily signature update (freshclam test + reload) peaks higher — limit follows the vendor minimum of 3 GiB
+    build: ./images/clamav
+    image: amw-staging-clamav:${AMW_IMAGE_TAG:-current}
+    restart: unless-stopped
+    security_opt: ["no-new-privileges:true"]
+    volumes: ["./clamav/clamd.conf:/etc/clamav/clamd.conf:ro", "clamdb:/var/lib/clamav"]
+    healthcheck: { test: ["CMD-SHELL", "echo PING | nc -w 5 127.0.0.1 3310 | grep -q PONG"], interval: 30s, timeout: 10s, retries: 5, start_period: 120s }   # explicit IPv4 (the image script uses localhost, which can resolve to ::1 while clamd listens on IPv4 only)
+    mem_limit: 3g          # freshclam loads the new signatures once more to test them: steady state ~1.06 GiB, update peak ~2+ GiB (see docs/FINAL_SECURITY_AUDIT.md)
+    memswap_limit: 3g
     logging: *logging
   api:
     security_opt: ["no-new-privileges:true"]
@@ -38,7 +50,7 @@ services:
       AMW_STORAGE_ROOT: /data/private_storage
     volumes: [files:/data/private_storage]
     depends_on: { db: { condition: service_healthy }, redis: { condition: service_healthy } }
-    healthcheck: { test: ["CMD", "curl", "-fs", "http://localhost:8000/healthz"], interval: 15s, timeout: 5s, retries: 5, start_period: 40s }
+    healthcheck: { test: ["CMD", "python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=4)"], interval: 15s, timeout: 5s, retries: 5, start_period: 40s }
     mem_limit: 768m
     logging: *logging
   web:
@@ -53,11 +65,12 @@ services:
     logging: *logging
   nginx:
     security_opt: ["no-new-privileges:true"]
-    image: nginx:1.27
+    build: ./images/nginx
+    image: amw-staging-nginx:${AMW_IMAGE_TAG:-current}
     restart: unless-stopped
     volumes: ["./nginx.staging.conf:/etc/nginx/conf.d/default.conf:ro", "./staging/htpasswd:/etc/nginx/htpasswd:ro"]   # htpasswd created by ../scripts/staging_make_htpasswd.sh (never committed)
     ports: ["127.0.0.1:${AMW_HTTP_PORT:-18081}:80"]   # loopback only; the host proxy forwards the staging hostname here
     depends_on: [web, api]
     mem_limit: 64m
     logging: *logging
-volumes: { pgdata: {}, redisdata: {}, files: {} }
+volumes: { pgdata: {}, redisdata: {}, files: {}, clamdb: {} }

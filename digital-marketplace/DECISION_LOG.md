@@ -29,3 +29,10 @@
 - Features without owner approval are locked in the business-config registry and cannot be enabled from the dashboard.
 - Factory branch inspected but not merged (owner decision).
 - Guest checkout not built (owner decision, QUESTIONS 27).
+
+## Phase 9
+- Fixed Trivy findings by removing the tools that vendor vulnerable libraries (pip, npm) rather than pinning around them; no ignore file.
+- Third-party images are rebuilt as thin derivatives (`apk upgrade`); PostgreSQL moved to the Alpine variant (full test suite passes) and runs as the `postgres` user so the vulnerable `gosu` helper can be deleted.
+- Mandatory scanning stays on (`AMW_REQUIRE_CLEAN_SCAN=true`); the stack carries its own ClamAV with `ConcurrentDatabaseReload no` (measured: avoids a 2 GiB reload peak).
+- Decompression-bomb protection is enforced by the application before the scanner because real clamd returned "clean" for an oversized member.
+- Factory branch: inspected and reported only; not merged.

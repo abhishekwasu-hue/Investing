@@ -26,3 +26,5 @@ Next exact action: owner decisions QUESTIONS 14–20 and Razorpay test keys.
 12. [x] Phase 8 items 1-9, 11, 13 implemented and tested locally (see STATUS.md)
 13. [~] Phase 8 CI: jobs clamav / staging-package / Trivy first run pending; fill placeholders in FINAL_SECURITY_AUDIT.md
 14. [B] Owner items 21-27 in QUESTIONS.md; Razorpay test keys; staging deployment approval
+15. [x] Phase 9: container vulnerability closure + gate, ClamAV validation + bomb policy, skipped tests executed, factory merge-readiness, staging validated in real containers, VPS assessment script, owner checklist
+16. [B] Run scripts/vps_readonly_assessment.sh (needs owner authorisation) → staging deploy approval → owner review of the private staging site (next milestone; no automatic new phase)

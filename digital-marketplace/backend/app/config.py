@@ -25,7 +25,15 @@ class Settings(BaseSettings):
     allow_unscanned_in_production: bool = False  # explicit risk acknowledgement; files would be distributed without antivirus scanning
     clamd_host: str = ""  # e.g. "clamav" (docker service) ; empty = no scanner (EICAR-only built-in check, files stay `unscanned`)
     clamd_port: int = 3310
-    clamd_timeout_seconds: int = 120
+    clamd_timeout_seconds: int = 120  # TOTAL time budget for one scan (connect + send + clamd processing), not per socket operation
+    clamd_max_signature_age_days: int = 7  # with require_clean_scan, a signature database older than this makes scans fail closed (quarantine)
+    # archive policy applied BEFORE the scanner (real clamd was observed returning 'clean' for oversized single-member zip bombs)
+    archive_max_entries: int = 5000
+    archive_max_total_bytes: int = 400 * 1024 * 1024  # declared uncompressed total; below clamd MaxScanSize (420M)
+    archive_max_member_bytes: int = 200 * 1024 * 1024  # below clamd MaxFileSize (210M)
+    archive_max_ratio: int = 200  # uncompressed/compressed for members above archive_ratio_min_bytes
+    archive_ratio_min_bytes: int = 20 * 1024 * 1024
+    archive_max_depth: int = 3
     clamd_stream_max_bytes: int = 200 * 1024 * 1024  # must not exceed clamd StreamMaxLength; larger files are quarantined with an error
     payment_provider: str = "sandbox"  # sandbox | razorpay
     sandbox_webhook_secret: str = "sandbox-webhook-secret"

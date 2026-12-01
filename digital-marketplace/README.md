@@ -11,3 +11,6 @@ cd ../frontend && npm ci && BACKEND_URL=http://localhost:8000 npm run build && B
 ```
 Tests: `cd backend && python -m pytest -q` (needs PostgreSQL db `amw_test`); `cd frontend && npx vitest run`; E2E: `python scripts/e2e_prepare.py` then `npx playwright test`.
 Docker: `cd deploy && cp .env.example .env && docker compose up --build` (untested). Payments are sandbox-only; see docs/PAYMENT_LEGAL_GATES.md.
+
+## Useful settings (env prefix `AMW_`)
+`DATABASE_URL`, `SECRET_KEY`, `REDIS_URL` (shared rate limits), `PAYMENT_PROVIDER` (sandbox|razorpay), `LIVE_PAYMENTS_ENABLED`/`LIVE_SETTLEMENTS_ENABLED` (keep false), `REQUIRE_CLEAN_SCAN`, `AI_PROVIDER` (none|anthropic|openai_compatible) + `AI_API_KEY`, `AI_MODEL`, `AI_*_MICRO_USD_PER_MTOK`, `AI_DAILY_BUDGET_MICRO_USD`, `LOGIN_RATE_LIMIT_PER_MINUTE`. Factory contract: docs/FACTORY_CONTRACT.md. Task queue: TASK_QUEUE.md. Perf smoke: `python scripts/perf_smoke.py 5000`.

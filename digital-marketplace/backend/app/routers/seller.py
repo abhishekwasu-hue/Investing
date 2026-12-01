@@ -239,3 +239,93 @@ def campaign_stop(cid: int, shop: m.Shop = Depends(active_shop), db: Session = D
     c.is_active = False
     db.commit()
     return {"ok": True}
+
+
+# ---------------- shop branding ----------------
+async def _brand(db: Session, shop: m.Shop, file: UploadFile, field: str):
+    from ..storage import UploadError, get_storage, scan_bytes, validate_upload
+    data = await file.read()
+    try:
+        _, mime = validate_upload(file.filename or "", data)
+    except UploadError as e:
+        raise HTTPException(422, str(e))
+    if not mime.startswith("image/") or len(data) > 5 * 1024 * 1024 or scan_bytes(data) == "infected":
+        raise HTTPException(422, "Image required (max 5 MB)")
+    old = getattr(shop, field)
+    setattr(shop, field, get_storage().put(data))
+    if old:
+        get_storage().delete(old)
+    db.commit()
+    return {"ok": True}
+
+
+@router.post("/shop/logo")
+async def shop_logo(file: UploadFile = File(...), shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
+    return await _brand(db, shop, file, "logo_key")
+
+
+@router.post("/shop/banner")
+async def shop_banner(file: UploadFile = File(...), shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
+    return await _brand(db, shop, file, "banner_key")
+
+
+# ---------------- bulk upload (zip with manifest.csv) ----------------
+MAX_BULK_ENTRIES, MAX_BULK_ROWS = 200, 50
+
+
+@router.post("/products/bulk")
+async def bulk_upload(file: UploadFile = File(...), version: str = Form("1.0"), shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
+    """ZIP containing manifest.csv (title,description,category_slug,price_inr,price_usd,filename) plus the referenced files.
+    Every row becomes a DRAFT product; rows are independent and reported individually."""
+    import csv
+    import io
+    import zipfile
+
+    from ..config import settings
+    raw = await file.read()
+    try:
+        zf = zipfile.ZipFile(io.BytesIO(raw))
+    except zipfile.BadZipFile:
+        raise HTTPException(422, "Not a valid ZIP file")
+    infos = zf.infolist()
+    if len(infos) > MAX_BULK_ENTRIES or sum(i.file_size for i in infos) > settings.max_upload_bytes * 2:
+        raise HTTPException(422, "ZIP too large or too many entries")  # zip-bomb guard (declared sizes) + entry cap
+    names = {i.filename for i in infos if not i.is_dir()}
+    if any(n.startswith("/") or ".." in n.split("/") or "\\" in n for n in names):
+        raise HTTPException(422, "Unsafe path in ZIP")
+    if "manifest.csv" not in names:
+        raise HTTPException(422, "manifest.csv missing")
+    rows = list(csv.DictReader(io.StringIO(zf.read("manifest.csv").decode("utf-8-sig"))))
+    if not rows or len(rows) > MAX_BULK_ROWS:
+        raise HTTPException(422, f"manifest must have 1-{MAX_BULK_ROWS} rows")
+    results = []
+    for n, row in enumerate(rows, start=2):
+        try:
+            cat = db.query(m.Category).filter_by(slug=(row.get("category_slug") or "").strip()).first()
+            if not cat:
+                raise HTTPException(422, "unknown category_slug")
+            prices = []
+            for cur, col in (("INR", "price_inr"), ("USD", "price_usd")):
+                if (row.get(col) or "").strip():
+                    from decimal import Decimal, InvalidOperation
+                    try:
+                        prices.append(ps.PriceIn(currency=cur, amount_minor=int(Decimal(row[col].strip()) * 100)))
+                    except (InvalidOperation, ValueError):
+                        raise HTTPException(422, f"bad {col}")
+            fname = (row.get("filename") or "").strip()
+            if fname not in names:
+                raise HTTPException(422, f"file '{fname}' not in ZIP")
+            with db.begin_nested():
+                p = ps.create_product(db, ps.ProductIn(title=(row.get("title") or "").strip(), description=row.get("description") or "",
+                                                       category_id=cat.id, prices=prices), shop.id, "seller")
+                data = zf.read(fname)
+                if len(data) > settings.max_upload_bytes:
+                    raise HTTPException(422, "file too large")
+                ps.add_file(db, p, fname.rsplit("/", 1)[-1], data, version)
+            results.append({"row": n, "product_id": p.id, "status": "created"})
+        except HTTPException as e:
+            results.append({"row": n, "status": "error", "error": e.detail if isinstance(e.detail, str) else str(e.detail)})
+        except Exception as e:  # pydantic validation etc.
+            results.append({"row": n, "status": "error", "error": type(e).__name__})
+    db.commit()
+    return {"results": results, "created": sum(r["status"] == "created" for r in results)}

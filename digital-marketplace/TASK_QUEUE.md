@@ -9,8 +9,8 @@ Legend: [x] done · [~] partial · [ ] pending · [B] blocked (see QUESTIONS.md)
 4. [ ] Homepage CMS (admin-set hero/featured collections) + featured toggle UI
 5. [x] UI i18n hi/mr storefront (needs native review)
 6. [x] LLM adapters + reviewable jobs (mock-tested; live provider [B] needs key)
-7. [ ] Bulk product upload (CSV + zip) for sellers
-8. [ ] Subscriptions: plan approval gating + sandbox subscribe flow
-9. [ ] Seller shop logo/banner upload; review management UI; download analytics per product
-10. [ ] Security pass: dependency audit (pip-audit/npm audit), security headers/CSP, performance smoke test
+7. [x] Bulk product upload (ZIP+CSV, API; no UI yet)
+8. [~] Subscriptions: approval gating + free-plan activation done; paid recurring billing [B] needs provider/legal approval
+9. [~] Shop logo/banner upload done (API); review-management UI + per-product download analytics pending
+10. [~] Security: pip-audit + npm audit clean, CSP, abuse-case tests done; performance smoke test pending
 11. [B] Razorpay test-mode verification (needs test keys) · [B] ClamAV/S3 (paid/infra) · [B] legal/tax gates · [B] real factory ebooks · [B] password reset/email (needs email service)

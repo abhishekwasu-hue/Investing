@@ -283,3 +283,24 @@ def complaint(body: ComplaintIn, request: Request, db: Session = Depends(get_db)
     db.add(m.CopyrightComplaint(product_id=p.id, complainant_name=body.name, complainant_email=body.email, details=body.details))
     db.commit()
     return {"ok": True}
+
+
+@router.get("/subscription-plans")
+def plans(db: Session = Depends(get_db)):
+    return [{"code": p.code, "audience": p.audience, "prices": p.prices} for p in db.query(m.SubscriptionPlan).filter_by(approved=True, is_active=True)]
+
+
+@router.post("/subscriptions", status_code=201)
+def subscribe(body: dict, user: m.User = Depends(current_user), db: Session = Depends(get_db)):
+    """Only owner-approved plans can be subscribed. Paid recurring billing is not enabled until a provider and
+    legal terms are approved (docs/PAYMENT_LEGAL_GATES.md); until then only zero-price plans activate."""
+    p = db.get(m.SubscriptionPlan, str(body.get("plan_code", "")))
+    if not p or not (p.approved and p.is_active):
+        raise HTTPException(404, "Plan not available")
+    if any(v > 0 for v in p.prices.values()):
+        raise HTTPException(409, "Paid subscription billing is not enabled")
+    if db.query(m.Subscription).filter_by(user_id=user.id, plan_code=p.code, status="active").first():
+        raise HTTPException(409, "Already subscribed")
+    db.add(m.Subscription(user_id=user.id, plan_code=p.code))
+    db.commit()
+    return {"ok": True}

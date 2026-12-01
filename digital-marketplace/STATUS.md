@@ -15,5 +15,6 @@
 | Subscriptions, affiliate, featured-listing fees | Tables only (plans need owner approval); no logic |
 | Regional pricing by country,  | Product translations column + category names only; UI is English |
 | Celery, shadcn/ui, watermarking, license-key API, password reset/email verify, homepage CMS UI, category-management UI, bulk upload, discount campaigns | NOT done |
+| Seller extras: bulk ZIP+CSV upload, shop logo/banner (API), subscription plan approval gate | Done API, tested; no UI |
 | Docker/CI/nginx/backup scripts | Written; backup/restore executed; Docker/CI not executed |
 Next: owner decisions in QUESTIONS.md; wire Razorpay test mode; Redis rate limit + Celery; admin category/CMS UI; LLM provider; then production hardening.

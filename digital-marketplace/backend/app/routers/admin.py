@@ -458,3 +458,26 @@ def campaign_create(body: CampaignIn, user: m.User = Depends(require_perm("coupo
     audit(db, user.id, "campaign.create", "campaign", None, percent_bps=body.percent_bps)
     db.commit()
     return {"id": c.id}
+
+
+@router.post("/subscription-plans", status_code=201)
+def plan_create(body: dict, user: m.User = Depends(require_perm("commission.manage")), db: Session = Depends(get_db)):
+    code = str(body.get("code", "")).strip().lower()
+    if not code or db.get(m.SubscriptionPlan, code) or body.get("audience") not in ("seller", "customer"):
+        raise HTTPException(400, "code (unique) and audience seller|customer required")
+    prices = {k: int(v) for k, v in (body.get("prices") or {}).items() if int(v) >= 0}
+    db.add(m.SubscriptionPlan(code=code, audience=body["audience"], prices=prices, approved=False, is_active=False))
+    audit(db, user.id, "plan.propose", "plan", code)
+    db.commit()
+    return {"code": code, "approved": False}
+
+
+@router.post("/subscription-plans/{code}/approve")
+def plan_approve(code: str, user: m.User = Depends(require_perm("settings.manage")), db: Session = Depends(get_db)):
+    p = db.get(m.SubscriptionPlan, code)
+    if not p:
+        raise HTTPException(404)
+    p.approved = p.is_active = True
+    audit(db, user.id, "plan.approve", "plan", code)
+    db.commit()
+    return {"approved": True}

@@ -123,3 +123,12 @@ def recommendations(slug: str, db: Session = Depends(get_db)):
         items = db.query(m.Product).filter(m.Product.status == "published", m.Product.category_id == p.category_id, m.Product.id != p.id).limit(6).all()
         basis = "same_category"
     return {"basis": basis, "items": [product_out(db, x) for x in items]}
+
+
+@router.get("/shops/{slug}/{asset}")
+def shop_asset(slug: str, asset: str, db: Session = Depends(get_db)):
+    s = db.query(m.Shop).filter_by(slug=slug).first()
+    key = {"logo": s.logo_key if s else None, "banner": s.banner_key if s else None}.get(asset)
+    if not s or s.seller.status != "active" or not key:
+        raise HTTPException(404)
+    return FileResponse(get_storage().open_path(key), headers={"X-Content-Type-Options": "nosniff", "Cache-Control": "public, max-age=300"})

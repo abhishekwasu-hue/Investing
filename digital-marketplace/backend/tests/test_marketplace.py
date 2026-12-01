@@ -299,3 +299,55 @@ def test_anthropic_adapter_request_shape_and_cost(monkeypatch):
     text, cost = AnthropicProvider(httpx.Client(transport=httpx.MockTransport(handler))).complete("p", 50, "sys")
     assert text == "hi" and cost == 3000 + 3000  # (1000*3 + 200*15) micro-USD
     assert seen["h"]["x-api-key"] == "test-key" and seen["h"]["anthropic-version"] == "2023-06-01" and b"claude-sonnet-5-5" in seen["b"]
+
+
+def _zip(files: dict) -> bytes:
+    import io, zipfile
+    b = io.BytesIO()
+    with zipfile.ZipFile(b, "w") as z:
+        for n, d in files.items():
+            z.writestr(n, d)
+    return b.getvalue()
+
+
+def test_bulk_upload_creates_drafts_and_reports_row_errors(client, db, ah, category):
+    u, h = make_seller(client, db, ah, "bulk@example.com", "Bulk Shop")
+    csv_ = ("title,description,category_slug,price_inr,price_usd,filename\n"
+            "Bulk Planner One,Nice planner,digital-planners,199.50,2.99,a.pdf\n"
+            "Bad Category,x,nope,10,,a.pdf\n"
+            "Missing File,x,ebooks,10,,zzz.pdf\n"
+            "Bulk Ebook Two,Another,ebooks,299,,b.pdf\n")
+    z = _zip({"manifest.csv": csv_, "a.pdf": PDF, "b.pdf": PDF + b"b"})
+    r = client.post("/api/seller/products/bulk", headers=h, files={"file": ("bulk.zip", z)}).json()
+    assert r["created"] == 2 and [x["status"] for x in r["results"]] == ["created", "error", "error", "created"]
+    prods = client.get("/api/seller/products", headers=h).json()
+    assert {p["status"] for p in prods} == {"draft"} and len(prods) == 2  # drafts only; failed rows left nothing behind
+    assert {pr["amount_minor"] for p in prods for pr in p["prices"]} >= {19950, 29900}
+    # unsafe / malformed archives
+    assert client.post("/api/seller/products/bulk", headers=h, files={"file": ("x.zip", _zip({"../evil": "x", "manifest.csv": "title\n"}))}).status_code == 422
+    assert client.post("/api/seller/products/bulk", headers=h, files={"file": ("x.zip", b"not a zip")}).status_code == 422
+    assert client.post("/api/seller/products/bulk", headers=h, files={"file": ("x.zip", _zip({"a.pdf": PDF}))}).status_code == 422  # no manifest
+
+
+def test_shop_branding_upload_and_public_serving(client, db, ah):
+    u, h = make_seller(client, db, ah, "brand@example.com", "Brand Shop")
+    png = b"\x89PNG\r\n\x1a\n" + b"1" * 40
+    assert client.post("/api/seller/shop/logo", headers=h, files={"file": ("l.png", png)}).status_code == 200
+    assert client.post("/api/seller/shop/banner", headers=h, files={"file": ("b.pdf", PDF)}).status_code == 422  # not an image
+    slug = client.get("/api/seller/me", headers=h).json()["shop"]["slug"]
+    assert client.get(f"/api/shops/{slug}/logo").content == png
+    assert client.get(f"/api/shops/{slug}/banner").status_code == 404
+
+
+def test_subscription_plans_need_owner_approval_and_paid_billing_blocked(client, db, ah, ch):
+    from conftest import mk_user
+    assert client.post("/api/admin/subscription-plans", headers=ah, json={"code": "pro", "audience": "seller", "prices": {"INR": 0}}).status_code == 201
+    assert client.get("/api/subscription-plans").json() == []  # proposed plans invisible
+    assert client.post("/api/subscriptions", headers=ch, json={"plan_code": "pro"}).status_code == 404
+    fin = mk_user(db, "fin2@example.com", "finance")
+    assert client.post("/api/admin/subscription-plans/pro/approve", headers=auth(fin)).status_code == 403
+    assert client.post("/api/admin/subscription-plans/pro/approve", headers=ah).status_code == 200
+    assert client.post("/api/subscriptions", headers=ch, json={"plan_code": "pro"}).status_code == 201  # free plan activates
+    client.post("/api/admin/subscription-plans", headers=ah, json={"code": "gold", "audience": "customer", "prices": {"INR": 99900}})
+    client.post("/api/admin/subscription-plans/gold/approve", headers=ah)
+    assert client.post("/api/subscriptions", headers=ch, json={"plan_code": "gold"}).status_code == 409  # paid billing disabled

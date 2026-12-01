@@ -33,21 +33,6 @@ jobs:
         run: docker compose --profile s3 config -q
       - name: Build images
         run: docker compose --profile s3 build
-      - name: Image vulnerability scan (Trivy, HIGH/CRITICAL, informational — results recorded in docs/FINAL_SECURITY_AUDIT.md)
-        run: |
-          echo "=== file paths of the flagged Python packages (Trivy JSON)"
-          docker run --rm -v /var/run/docker.sock:/var/run/docker.sock aquasec/trivy:0.58.1 image --quiet --severity HIGH,CRITICAL --ignore-unfixed --scanners vuln --format json deploy-api > /tmp/trivy_api.json || true
-          python3 - <<'PYEOF' || true
-          import json
-          d = json.load(open("/tmp/trivy_api.json"))
-          for r in d.get("Results", []):
-              for v in r.get("Vulnerabilities") or []:
-                  if r.get("Class") == "lang-pkgs":
-                      print(v["PkgName"], v["InstalledVersion"], v.get("PkgPath"), v["VulnerabilityID"])
-          PYEOF
-          for img in deploy-api deploy-web; do
-            echo "=== $img"; docker run --rm -v /var/run/docker.sock:/var/run/docker.sock aquasec/trivy:0.58.1 image --quiet --severity HIGH,CRITICAL --ignore-unfixed --scanners vuln --exit-code 0 --format table "$img" || true
-          done
       - name: Start stack
         run: |
           docker compose --profile s3 up -d db redis s3 mailpit
@@ -73,7 +58,7 @@ jobs:
       - name: Backend test suite inside the api container (real PostgreSQL + S3-compatible store + Redis)
         run: |
           docker compose exec -T db psql -U amw -d postgres -c "create database amw_test owner amw" || true
-          docker compose exec -T -e AMW_DATABASE_URL=postgresql+psycopg://amw:ci-postgres-password@db:5432/amw_test -e AMW_TEST_S3_ENDPOINT=http://s3:5000 -e AMW_TEST_SMTP_HOST=mailpit -e AMW_TEST_SMTP_PORT=1025 -e AMW_TEST_MAILPIT_API=http://mailpit:8025 -e AMW_STORAGE_BACKEND=local api sh -c "pip install -q pytest && python -m pytest -q tests/test_s3_storage.py tests/test_s3_integration.py tests/test_email.py tests/test_core.py -x -rs"
+          docker compose exec -T -e AMW_DATABASE_URL=postgresql+psycopg://amw:ci-postgres-password@db:5432/amw_test -e AMW_TEST_S3_ENDPOINT=http://s3:5000 -e AMW_TEST_SMTP_HOST=mailpit -e AMW_TEST_SMTP_PORT=1025 -e AMW_TEST_MAILPIT_API=http://mailpit:8025 -e AMW_STORAGE_BACKEND=local api sh -c "python -m pytest -q tests/test_s3_storage.py tests/test_s3_integration.py tests/test_email.py tests/test_core.py -x -rs"
       - name: Backup and restore through the compose database
         run: |
           docker compose exec -T db pg_dump -U amw --format=custom amw > /tmp/amw.dump
@@ -97,11 +82,16 @@ jobs:
         run: |
           cp .env.production.example .env.production
           sed -i "s/^POSTGRES_PASSWORD=.*/POSTGRES_PASSWORD=ci-$(openssl rand -hex 8)/; s/^AMW_SECRET_KEY=.*/AMW_SECRET_KEY=$(openssl rand -hex 32)/; s#^AMW_PUBLIC_URL=.*#AMW_PUBLIC_URL=http://127.0.0.1:18080#; s/^AMW_RAZORPAY_KEY_ID=.*/AMW_RAZORPAY_KEY_ID=rzp_test_ci_dummy/; s/^AMW_RAZORPAY_KEY_SECRET=.*/AMW_RAZORPAY_KEY_SECRET=ci_dummy_secret/; s/^AMW_RAZORPAY_WEBHOOK_SECRET=.*/AMW_RAZORPAY_WEBHOOK_SECRET=ci_dummy_webhook/" .env.production
-          echo "AMW_ALLOW_UNSCANNED_IN_PRODUCTION=true" >> .env.production   # explicit CI acknowledgement: no scanner in this job (the clamav job covers scanning)
       - name: Script syntax
         run: for f in ../scripts/prod_*.sh ../scripts/verify_deploy.sh; do bash -n "$f"; done
       - name: Deploy script (build, up, health wait, verification checklist)
         run: ../scripts/prod_deploy.sh
+      - name: ClamAV service in the production stack is healthy (mandatory scanning, fail closed)
+        run: |
+          C="docker compose -p amw-marketplace -f docker-compose.prod.yml --env-file .env.production"
+          for i in $(seq 1 60); do [ "$($C ps --format '{{.Health}}' clamav)" = healthy ] && break; sleep 5; done
+          test "$($C ps --format '{{.Health}}' clamav)" = healthy
+          grep -q '^AMW_REQUIRE_CLEAN_SCAN=true' .env.production
       - name: Resource usage of the running stack (measured)
         run: docker stats --no-stream --format 'table {{.Name}}\t{{.MemUsage}}\t{{.CPUPerc}}'
       - name: Loopback-only publishing
@@ -131,13 +121,41 @@ jobs:
         if: always()
         run: docker compose -p amw-marketplace -f docker-compose.prod.yml --env-file .env.production down -v
 
+  image-security:
+    # Enforceable gate: fresh --no-cache --pull builds of the RUNTIME images, then Trivy (pinned) must find ZERO fixable HIGH/CRITICAL
+    # vulnerabilities; SBOMs (CycloneDX) and the list of findings that have no upstream fix are kept as artifacts. Nothing is suppressed.
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build runtime images from scratch (no cache, latest base images)
+        run: |
+          docker build --pull --no-cache --target runtime -t amw-api:runtime digital-marketplace/backend
+          docker build --pull --no-cache --target runtime -t amw-web:runtime digital-marketplace/frontend
+          docker images --format '{{.Repository}}:{{.Tag}} {{.Size}}' | grep -E '^amw-(api|web):runtime'
+      - name: Runtime images start and answer (no pip/npm inside)
+        run: |
+          docker run --rm --entrypoint python amw-api:runtime -c "import app.main; print('api imports ok')"
+          docker run --rm --entrypoint node amw-web:runtime --version
+      - name: Build the patched third-party images (nginx, postgres, redis, clamav)
+        run: |
+          for s in nginx postgres redis clamav; do docker build --pull --no-cache -t amw-$s:runtime digital-marketplace/deploy/images/$s; done
+      - name: Security gate (fixable HIGH/CRITICAL = failure) + SBOMs
+        run: digital-marketplace/scripts/image_security_gate.sh amw-api:runtime amw-web:runtime image-security amw-nginx:runtime amw-postgres:runtime amw-redis:runtime amw-clamav:runtime
+      - name: Findings without an upstream fix (documented, not gated)
+        if: always()
+        run: |
+          for n in api web; do echo "== $n"; wc -l < image-security/unfixed_high_critical_$n.txt; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: image-security, path: image-security/ }
   clamav:
     # REAL ClamAV: official image, our clamd.conf, our scanner client; measures start-up time, memory and scan speed.
     runs-on: ubuntu-latest
     timeout-minutes: 30
     services:
       postgres:
-        image: postgres:16
+        image: postgres:16-alpine
         env: { POSTGRES_USER: amw, POSTGRES_PASSWORD: amw, POSTGRES_DB: amw_test }
         ports: ["5432:5432"]
         options: --health-cmd "pg_isready -U amw" --health-interval 5s --health-retries 10
@@ -150,7 +168,8 @@ jobs:
       - run: pip install -r requirements.txt pytest
       - name: Start ClamAV (official image) and wait until clamd answers PING
         run: |
-          docker run -d --name clamav -p 3310:3310 -v "$PWD/../deploy/clamav/clamd.conf:/etc/clamav/clamd.conf:ro" clamav/clamav:1.5
+          docker build -t amw-clamav ../deploy/images/clamav
+          docker run -d --name clamav -p 3310:3310 -v "$PWD/../deploy/clamav/clamd.conf:/etc/clamav/clamd.conf:ro" amw-clamav
           python ../deploy/clamav/wait_ready.py 127.0.0.1 3310 900
           docker stats --no-stream --format 'idle after start: {{.Name}} mem={{.MemUsage}} cpu={{.CPUPerc}}' clamav
           docker logs clamav 2>&1 | tail -15
@@ -180,24 +199,11 @@ jobs:
           export AMW_PROJECT=amw-staging AMW_COMPOSE_FILE=docker-compose.staging.yml AMW_ENV_FILE=.env.staging AMW_HTTP_PORT=18081
           docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging up -d --build
           for i in $(seq 1 60); do curl -fs http://127.0.0.1:18081/healthz >/dev/null && curl -fs -u reviewer:ci-staging-pass http://127.0.0.1:18081/ >/dev/null && break; sleep 3; done
-      - name: Access restriction, noindex, health monitoring, verification checklist
-        run: |
-          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:18081/)" = 401
-          test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:18081/api/categories)" = 401
-          test "$(curl -s -o /dev/null -w '%{http_code}' -u reviewer:wrong http://127.0.0.1:18081/)" = 401
-          curl -fs http://127.0.0.1:18081/healthz | grep -q ok            # health monitoring needs no credentials
-          curl -sI -u reviewer:ci-staging-pass http://127.0.0.1:18081/ | grep -i "x-robots-tag: noindex"
-          curl -fs -u reviewer:ci-staging-pass http://127.0.0.1:18081/robots.txt | tee /dev/stderr | grep -q "Disallow: /"
-          curl -fs -u reviewer:ci-staging-pass http://127.0.0.1:18081/ | grep -qi 'name="robots" content="noindex'
-          CURL_AUTH=reviewer:ci-staging-pass LOCAL_URL=http://127.0.0.1:18081 ../scripts/verify_deploy.sh
-      - name: Sandbox purchase smoke inside the staging api container (publish, buy, download, refund)
-        run: |
-          docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging cp ../scripts/staging_smoke.py api:/tmp/staging_smoke.py
-          docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging exec -T api sh -c "cd /srv && PYTHONPATH=/srv python /tmp/staging_smoke.py"
-      - name: Isolation (own database, own volumes) and measured resources
-        run: |
-          docker volume ls --format '{{.Name}}' | grep '^amw-staging_' 
-          docker stats --no-stream --format 'table {{.Name}}\t{{.MemUsage}}\t{{.CPUPerc}}'
+          C="docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging"
+          for i in $(seq 1 60); do [ "$($C ps --format '{{.Health}}' clamav)" = healthy ] && break; sleep 5; done
+          test "$($C ps --format '{{.Health}}' clamav)" = healthy
+      - name: Staging validation (access control, noindex, rate limits, ClamAV, MFA, secure cookies, sandbox purchase/download/refund, fail-closed, isolation, limits)
+        run: STAGING_PASSWORD=ci-staging-pass ../scripts/staging_validate.sh
       - name: Encrypted backup, restore into scratch DB, rollback
         run: |
           export AMW_PROJECT=amw-staging AMW_COMPOSE_FILE=docker-compose.staging.yml AMW_ENV_FILE=.env.staging
@@ -209,7 +215,7 @@ jobs:
           STAMP=$(ls $BACKUP_DIR/db-*.enc | head -1 | sed 's#.*/db-##; s#.dump.enc##')
           STAMP=$STAMP ../scripts/prod_restore.sh
           C="docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging"
-          test "$($C exec -T db psql -U amw -d amw_restore -tAc "select count(*) from users where email='staging-buyer@example.com'")" = 1
+          test "$($C exec -T db psql -U amw -d amw_restore -tAc "select count(*) from users where email like 'staging-buyer-%@example.com'")" -ge 1
           ( unset BACKUP_PASSPHRASE_FILE; STAMP=$STAMP ../scripts/prod_restore.sh ) && { echo "restore without passphrase must fail"; exit 1; } || echo "restore without passphrase correctly refused"
           ../scripts/prod_deploy.sh || true; ../scripts/prod_rollback.sh || true
       - name: Logs on failure

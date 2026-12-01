@@ -287,6 +287,7 @@ async def bulk_upload(file: UploadFile = File(...), version: str = Form("1.0"), 
     import csv
     import io
     import zipfile
+    import zlib
 
     from ..config import settings
     raw = await file.read()
@@ -297,7 +298,12 @@ async def bulk_upload(file: UploadFile = File(...), version: str = Form("1.0"), 
     infos = zf.infolist()
     if len(infos) > MAX_BULK_ENTRIES or sum(i.file_size for i in infos) > settings.max_upload_bytes * 2:
         raise HTTPException(422, "ZIP too large or too many entries")  # zip-bomb guard (declared sizes) + entry cap
-    names = {i.filename for i in infos if not i.is_dir()}
+    by_name = {i.filename: i for i in infos if not i.is_dir()}
+    if any(i.file_size > settings.max_upload_bytes for i in infos):
+        raise HTTPException(422, "A file in the ZIP exceeds the upload limit")
+    if "manifest.csv" in by_name and by_name["manifest.csv"].file_size > 1024 * 1024:
+        raise HTTPException(422, "manifest.csv is too large")
+    names = set(by_name)
     if any(n.startswith("/") or ".." in n.split("/") or "\\" in n for n in names):
         raise HTTPException(422, "Unsafe path in ZIP")
     if "manifest.csv" not in names:
@@ -325,9 +331,10 @@ async def bulk_upload(file: UploadFile = File(...), version: str = Form("1.0"), 
             with db.begin_nested():
                 p = ps.create_product(db, ps.ProductIn(title=(row.get("title") or "").strip(), description=row.get("description") or "",
                                                        category_id=cat.id, prices=prices), shop.id, "seller")
-                data = zf.read(fname)
-                if len(data) > settings.max_upload_bytes:
-                    raise HTTPException(422, "file too large")
+                try:
+                    data = zf.read(by_name[fname])  # size already bounded by the declared-size check above (CPython never reads past it)
+                except (zipfile.BadZipFile, zlib.error):
+                    raise HTTPException(422, "corrupt file in ZIP")
                 ps.add_file(db, p, fname.rsplit("/", 1)[-1], data, version)
             results.append({"row": n, "product_id": p.id, "status": "created"})
         except HTTPException as e:

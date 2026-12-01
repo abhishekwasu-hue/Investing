@@ -1,12 +1,14 @@
 # Local development / staging. Production adds TLS (see nginx.conf + docs/DEPLOYMENT.md).
 services:
   db:
-    image: postgres:16
+    build: ./images/postgres
+    image: amw-postgres:${AMW_IMAGE_TAG:-current}
     environment: { POSTGRES_USER: amw, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:-amw}", POSTGRES_DB: amw }
     volumes: [pgdata:/var/lib/postgresql/data]
     healthcheck: { test: ["CMD-SHELL", "pg_isready -U amw"], interval: 5s, retries: 10 }
   redis:
-    image: redis:7
+    build: ./images/redis
+    image: amw-redis:${AMW_IMAGE_TAG:-current}
     healthcheck: { test: ["CMD", "redis-cli", "ping"], interval: 5s, retries: 10 }
   s3:   # local/CI S3-compatible API (moto server; test-grade, in-memory). MinIO's public images were withdrawn. Production: managed S3-compatible service.
     image: motoserver/moto:latest
@@ -16,11 +18,12 @@ services:
     ports: ["127.0.0.1:8025:8025"]
     profiles: [dev, s3]
   clamav:    # antivirus daemon; needs >= 3 GiB RAM (official docs) — enable only where capacity was validated (docs/FINAL_SECURITY_AUDIT.md)
-    image: clamav/clamav:1.5
+    build: ./images/clamav
+    image: amw-clamav:${AMW_IMAGE_TAG:-current}
     volumes: ["./clamav/clamd.conf:/etc/clamav/clamd.conf:ro", "clamdb:/var/lib/clamav"]
     profiles: [scan]
   api:
-    build: ../backend
+    build: { context: ../backend, target: test }   # dev/CI image includes pytest; production uses the default (runtime) stage
     env_file: [.env]
     environment:
       AMW_DATABASE_URL: "postgresql+psycopg://amw:${POSTGRES_PASSWORD:-amw}@db:5432/amw"
@@ -31,7 +34,8 @@ services:
     build: ../frontend
     depends_on: [api]
   nginx:
-    image: nginx:1.27
+    build: ./images/nginx
+    image: amw-nginx:${AMW_IMAGE_TAG:-current}
     volumes: ["./nginx.conf:/etc/nginx/conf.d/default.conf:ro"]
     ports: ["8080:80"]
     depends_on: [web, api]

@@ -25,3 +25,6 @@ Runtime images rebuilt (multi-stage, no pip/npm), patched third-party images, CI
 
 ## 0.7.1
 Factory content merged (`digital-product-factory/`); guarded staging installer, host-proxy example for staging, VPS assessment attribution of named apps and port-80/443 ownership, staging validation now cleans up its test product and accounts, backend CI runs the real Factory files.
+
+## 0.7.2
+Visual review artefacts and scripts (seed, capture, build); no application code changed.

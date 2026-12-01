@@ -31,3 +31,4 @@ Next exact action: owner decisions QUESTIONS 14–20 and Razorpay test keys.
 
 17. [x] Verify Phase 9 main + CI; Factory PR #9 merged; integration tests on real Factory files (142 passed); credential exposure review (no repo/CI exposure); staging installer + exact configuration prepared and tested locally
 18. [B] VPS assessment output (owner runs one command) → owner approves configuration → run Block 1/2 → owner reviews the private staging site (next milestone)
+19. [x] Complete visual review delivered (docs/VISUAL_REVIEW.md). [ ] Owner decision: fix B1–B3 (library overflow, favicon, /admin shell for non-staff) before staging?

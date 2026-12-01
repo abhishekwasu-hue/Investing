@@ -97,6 +97,11 @@ treatment, tax filings, statutory accounts, payroll and financial
 decisions must be handled or reviewed by a qualified professional in
 your jurisdiction. The AI tools in this book are assistants; they do not
 replace an accountant or the owner’s judgement.</p>
+<p>Later chapters cover budgets and variance, margin and break-even,
+fraud red flags and controls, preparing the year-end with your
+accountant, choosing and moving accounting software, payroll records and
+controls, stock and cost records, and a twelve-month finance
+calendar.</p>
 <p><strong>How to use it.</strong> Read Chapters 1–2 first, then set up
 the close routine in Chapter 7. Check every number the tools produce
 against its source before it reaches a ledger or a report.</p>
@@ -209,6 +214,117 @@ reason, not by editing the original.</li>
 <li>Access to banking and accounting files is limited to people who need
 it.</li>
 </ol>
+<h2 id="a-starter-chart-of-accounts">A starter chart of accounts</h2>
+<p>The chart below is a simple, generic starting point for a small
+service business. It shows the structure only. Which accounts you need,
+their names, and how each item is treated for tax are decisions for you
+and your accountant; do not adopt this list without that
+conversation.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Group</th>
+<th>Example accounts</th>
+<th>What goes there</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Income</td>
+<td>Sales — services; Sales — products; Other income</td>
+<td>Money earned from customers, by type</td>
+</tr>
+<tr class="even">
+<td>Direct costs</td>
+<td>Materials; Subcontractors</td>
+<td>Costs that rise and fall with each sale</td>
+</tr>
+<tr class="odd">
+<td>Overheads</td>
+<td>Rent; Software subscriptions; Insurance; Phone and internet;
+Professional fees; Travel</td>
+<td>Running costs that do not depend on each sale</td>
+</tr>
+<tr class="even">
+<td>Assets</td>
+<td>Bank account; Cash; Money owed by customers; Equipment</td>
+<td>What the business owns or is owed</td>
+</tr>
+<tr class="odd">
+<td>Liabilities</td>
+<td>Money owed to suppliers; Loans; Amounts set aside for
+obligations</td>
+<td>What the business owes</td>
+</tr>
+<tr class="even">
+<td>Equity</td>
+<td>Owner’s capital; Owner’s drawings</td>
+<td>The owner’s stake in the business</td>
+</tr>
+</tbody>
+</table>
+<p><em>Generic structure for illustration.</em> Write a one-line
+definition for every account, with two or three examples of what belongs
+in it. The definitions are what make categorisation consistent, whether
+a person or a tool suggests the category.</p>
+<h2 id="one-document-behind-every-record">One document behind every
+record</h2>
+<p>The rule “every entry has a source document” becomes practical when
+you know which document each kind of entry needs.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Entry</th>
+<th>Source document</th>
+<th>Where it is kept</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sale</td>
+<td>Invoice issued (with a sequential number)</td>
+<td>Sales folder by month</td>
+</tr>
+<tr class="even">
+<td>Payment received</td>
+<td>Bank statement line, matched to the invoice</td>
+<td>Bank folder by month</td>
+</tr>
+<tr class="odd">
+<td>Purchase</td>
+<td>Supplier invoice or receipt</td>
+<td>Purchases folder by month</td>
+</tr>
+<tr class="even">
+<td>Payment made</td>
+<td>Bank statement line, matched to the supplier invoice</td>
+<td>Bank folder by month</td>
+</tr>
+<tr class="odd">
+<td>Expense claim</td>
+<td>Claim form with receipts attached</td>
+<td>Expenses folder by month</td>
+</tr>
+<tr class="even">
+<td>Adjustment</td>
+<td>A short written note explaining it, approved by the owner</td>
+<td>Adjustments folder</td>
+</tr>
+</tbody>
+</table>
+<p>An entry without a document is not a record; it is a guess. Mark it
+“document missing” and chase the document, rather than leaving it
+uncategorised.</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -340,6 +456,145 @@ Explain a difference (untested in this environment)</h2>
 <pre><code>Here are two totals from my records: bank statement total [amount] and ledger total [amount], for the period [dates]. Calculate the difference and show the arithmetic. List the types of item that commonly cause such a difference (for example, timing of payments, bank charges), without assuming which applies. Do not adjust any figure.
 Use synthetic or redacted data only: remove names, contact details and account numbers first.</code></pre>
 </div>
+<h2 id="reading-a-confidence-level-output">Reading a confidence-level
+output</h2>
+<p>The categorisation prompt in this chapter asks for a suggested
+account and a confidence level. The table below shows how a reviewer
+reads the output, using synthetic transactions.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Date</th>
+<th>Description (from the bank)</th>
+<th>Suggested account</th>
+<th>Confidence</th>
+<th>Reviewer action</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>03</td>
+<td>Monthly design software</td>
+<td>Software subscriptions</td>
+<td>High</td>
+<td>Spot-check against the invoice</td>
+</tr>
+<tr class="even">
+<td>05</td>
+<td>Card payment, hardware store</td>
+<td>Materials</td>
+<td>Medium</td>
+<td>Check the receipt: materials or equipment?</td>
+</tr>
+<tr class="odd">
+<td>08</td>
+<td>Transfer to owner</td>
+<td>Owner’s drawings</td>
+<td>High</td>
+<td>Confirm with the owner; never a business expense</td>
+</tr>
+<tr class="even">
+<td>11</td>
+<td>Payment, unknown name</td>
+<td>Not matched</td>
+<td>Low</td>
+<td>Find the document before categorising</td>
+</tr>
+<tr class="odd">
+<td>14</td>
+<td>Refund from supplier</td>
+<td>Materials (refund)</td>
+<td>Medium</td>
+<td>Match to the original purchase</td>
+</tr>
+</tbody>
+</table>
+<p><em>Synthetic transactions.</em> The reviewer decides every category.
+High-confidence suggestions still get spot-checks; low-confidence
+suggestions are not categorised until the document is found. Record the
+reviewer’s decision, not the tool’s suggestion, in the books.</p>
+<h2 id="evaluating-a-feature-a-filled-example">Evaluating a feature: a
+filled example</h2>
+<p>When an accounting system or tool offers an AI feature, test it on
+your own synthetic or historical data before relying on it. A
+hypothetical evaluation of an automatic categorisation feature:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>Finding (hypothetical)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>What exactly does the feature do?</td>
+<td>Suggests a category from past entries for the same supplier</td>
+</tr>
+<tr class="even">
+<td>What data does it use, and where is it processed?</td>
+<td>Checked on the vendor’s page and recorded with the date</td>
+</tr>
+<tr class="odd">
+<td>Can I see why it suggested a category?</td>
+<td>Shows the matching past entries</td>
+</tr>
+<tr class="even">
+<td>Can I review before it posts?</td>
+<td>Yes, if the review setting is on</td>
+</tr>
+<tr class="odd">
+<td>Test result on 50 past transactions</td>
+<td>Agreed with the bookkeeper’s category in most cases; disagreements
+were mainly new suppliers</td>
+</tr>
+<tr class="even">
+<td>Decision</td>
+<td>Use with review on; never auto-post; review new suppliers
+manually</td>
+</tr>
+</tbody>
+</table>
+<p>Record the test, the result and the decision, and repeat the test
+when the vendor changes the feature.</p>
+<h2 id="a-one-page-ai-use-policy-for-finance-work">A one-page AI-use
+policy for finance work</h2>
+<p>Write the rules for AI tools in your finance work on one page, agree
+them with everyone who keeps the books, and review them when tools or
+terms change. A hypothetical example:</p>
+<ol type="1">
+<li><strong>Approved tools.</strong> Only the tools listed here may be
+used for finance work, each with the account type and the data settings
+checked on the date shown.</li>
+<li><strong>Data allowed.</strong> Synthetic or redacted data only,
+unless a tool is approved in writing for real financial data. Never
+paste full bank details, card numbers, identity numbers or payroll
+records.</li>
+<li><strong>Tasks allowed.</strong> Suggest categories for review; draft
+explanations from provided notes; compare lists and flag differences;
+draft routine messages.</li>
+<li><strong>Tasks not allowed.</strong> Decide tax treatment; post
+entries without review; approve payments; change bank details; give
+advice to customers or staff on tax or legal matters.</li>
+<li><strong>Review.</strong> Every tool output is checked by a named
+person before it affects the books, a payment or a message.</li>
+<li><strong>Record.</strong> Where a tool suggested a category or
+drafted an explanation, the record shows the reviewer’s decision.</li>
+<li><strong>Incidents.</strong> If data is pasted in error or a wrong
+output reaches the books, stop, record it, correct it and tell the owner
+the same day.</li>
+</ol>
+<p>Sign and date the policy, and keep it with the operating records.</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>

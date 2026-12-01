@@ -40,6 +40,34 @@ Return the answer as short labelled sections, in plain text.
 - How much do we owe, and when is it due?
 - What must the owner decide before next month?
 
+
+## The cash view, worked from the workbook
+
+The cash-movement sheet in the workbook shows three synthetic months:
+
+| Month | Opening cash | Cash in | Cash out | Closing cash |
+|---|---|---|---|---|
+| 1 | 9,000 | 14,000 | 12,500 | 10,500 |
+| 2 | 10,500 | 11,000 | 13,200 | 8,300 |
+| 3 | 8,300 | 15,200 | 12,900 | 10,600 |
+
+*Synthetic data.* Closing cash = opening + in − out, and each month's closing becomes the next month's opening. Month 2 shows why the cash view matters: cash out exceeded cash in by 2,200, and the closing balance fell by more than a fifth. The question for the owner is whether that was timing (a large payment, slow receipts) or a trend.
+
+## A simple forward look
+
+Extend the same table forward: for each of the next three months, enter expected cash in from invoices already issued and regular customers, and expected cash out from known bills, payroll and regular costs. Mark every forecast figure as an estimate, with its basis. Update it monthly with actual figures. A forward look does not predict the future; it shows early where a gap may appear, while there is still time to act — by chasing receivables, delaying a purchase or talking to your adviser.
+
+
+## Commentary that answers the questions
+
+A short commentary turns figures into decisions. Compare two versions for the same synthetic month (month 2 of the cash view above):
+
+**Weak:** "Cash went down this month. Costs were higher."
+
+**Useful:** "Cash fell by 2,200, from 10,500 to 8,300, because cash out (13,200) exceeded cash in (11,000). Two causes: a quarterly insurance payment of [amount] fell in this month (timing), and receipts were lower because two large invoices are now over 30 days overdue (see aged receivables). Action: personal calls on both invoices this week; no change to spending."
+
+The useful version states the movement with its arithmetic, names causes that can be checked, separates timing from trend, and ends with an action and an owner. An AI tool can draft the first part from the figures; the causes and the action come from people who know the business.
+
 ## Hypothetical example
 
 *A hypothetical bakery ("Morning Crust", a fictional name) had a profit in three consecutive months but ran short of cash twice. Its cash view showed that large supplier payments fell due before a major customer paid. The owner moved one supplier to fortnightly payment terms agreed in writing, and added the cash view to the monthly pack.*

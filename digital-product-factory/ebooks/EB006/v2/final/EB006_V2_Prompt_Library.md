@@ -89,3 +89,21 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 Status: UNTESTED in this environment.
+
+## Prompt 10 (source: ch11-budgets-and-variance.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+For each budget line below whose variance is more than [threshold] percent, write one sentence explaining the variance using only the notes provided. If there is no note for a line, write NO EXPLANATION PROVIDED. Show the variance arithmetic. Do not suggest tax treatment. Lines: [paste] Notes: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 11 (source: ch13-fraud-red-flags-and-controls.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From the payment list below, list for human review: (1) payments to suppliers not in the approved supplier list, (2) pairs of payments to the same supplier with the same amount within 14 days, (3) payments outside the normal payment-run dates. Do not judge whether any payment is fraudulent. Payment list: [paste] Approved suppliers: [paste] Payment-run dates: [paste]
+```
+
+Status: UNTESTED in this environment.

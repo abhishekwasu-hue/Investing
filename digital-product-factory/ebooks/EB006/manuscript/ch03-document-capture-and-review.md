@@ -33,6 +33,44 @@ Return the answer as short labelled sections, in plain text.
 
 Every drafted entry is reviewed against its document for: date, supplier, amount, tax, currency, and category. The reviewer initials or ticks the capture log. Where the arithmetic check says NO, the entry goes to Query, not to posting.
 
+
+## A weekly intake routine
+
+Capture works best as a fixed routine rather than a pile that is dealt with at month end.
+
+| When | Task | Output |
+|---|---|---|
+| Daily (5 minutes) | Photograph or forward every receipt and invoice received | Documents in the intake folder |
+| Twice a week (20 minutes) | Draft entries from new documents; mark missing fields | Draft entries with flags |
+| Weekly (30 minutes) | Review every draft against its document; check for duplicates; chase missing documents | Reviewed entries; a chase list |
+| Month end | Confirm the intake folder is empty or every item is explained | Ready for reconciliation (Chapter 4) |
+
+## Duplicate rules, written down
+
+Duplicates arrive when the same invoice is emailed and posted, or when a receipt and an invoice describe the same purchase. Write rules that anyone can apply:
+
+1. Same supplier, same invoice number: a duplicate. Keep one; note the other.
+2. Same supplier, same amount, dates within a few days of each other, no invoice number on one: a possible duplicate. Check the documents before entering.
+3. A receipt and an invoice for the same purchase: enter the invoice; attach the receipt as supporting evidence.
+
+*Worked example (synthetic):* two documents from the same stationery supplier for the same amount, one dated the 4th with invoice number 1182 and one dated the 6th with no number. Rule 2 applies. The reviewer opens both: the second is a delivery note for invoice 1182. Only one entry is made, and the delivery note is attached.
+
+
+## Reviewing an extracted invoice, field by field
+
+When a tool extracts fields from a document, the reviewer compares each field with the document itself, not with the tool's summary. A synthetic example:
+
+| Field | Extracted | On the document | Reviewer's note |
+|---|---|---|---|
+| Supplier | Northline Packaging | Northline Packaging Ltd | Match (name format only) |
+| Invoice number | 4471 | 4417 | **Mismatch: digits swapped** |
+| Date | 12th | 12th | Match |
+| Net amount | 380.00 | 380.00 | Match |
+| Tax amount | 76.00 | 76.00 | Match; treatment confirmed by bookkeeper, not by the tool |
+| Total | 456.00 | 456.00 | Match; net + tax = total checked |
+
+*Synthetic document.* The swapped invoice number would have defeated the duplicate check (rule 1 above) if the same invoice arrived again. The reviewer corrects the field and records the correction, so that the error rate of the tool can be tracked over time.
+
 ## Hypothetical example
 
 *A hypothetical cafe ("Two Spoons", a fictional name) collected receipts in a shoebox. After introducing a weekly collection, a naming pattern and the capture log, the owner found three duplicate supplier bills in the first month. The duplicates were caught at capture, not after posting. The first month's receipts took about an hour to capture, against several hours of catch-up work the previous quarter, in the owner's own estimate.*

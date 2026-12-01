@@ -9,7 +9,15 @@
   "7": "III",
   "8": "III",
   "9": "III",
-  "10": "IV"
+  "10": "IV",
+  "11": "IV",
+  "12": "IV",
+  "13": "IV",
+  "14": "IV",
+  "15": "IV",
+  "16": "IV",
+  "17": "IV",
+  "18": "IV"
  },
  "1": {
   "objectives": [
@@ -140,5 +148,109 @@
    "Redaction happens before any document reaches a tool."
   ],
   "assignment": "Write the control set for your business, with evidence for each control, and redact one synthetic document before any AI use."
+ },
+ "11": {
+  "objectives": [
+   "Build a budget from records with a reason for every change.",
+   "Read variances as amounts and percentages against a set threshold.",
+   "Explain variances only from evidence."
+  ],
+  "takeaways": [
+   "Keep the original budget; update a separate forecast.",
+   "Correct errors in the books, not in the explanation.",
+   "AI drafts use only the notes provided."
+  ],
+  "assignment": "Build a three-month budget for five lines from your records and explain any variance above 10% with evidence."
+ },
+ "12": {
+  "objectives": [
+   "Calculate gross margin and operating profit from your records.",
+   "Calculate break-even sales.",
+   "Recognise the limits of these management figures."
+  ],
+  "takeaways": [
+   "Separate direct costs from overheads first.",
+   "Profit is not cash.",
+   "These are management figures, not tax or statutory figures."
+  ],
+  "assignment": "Calculate gross margin, operating profit and break-even sales for last quarter using your own records, and note any classification question for your accountant."
+ },
+ "13": {
+  "objectives": [
+   "Recognise the common fraud schemes against small businesses.",
+   "Apply controls for bank-detail changes and payment runs.",
+   "Run a monthly anomaly review."
+  ],
+  "takeaways": [
+   "Verify every bank-detail change by phone on a known number.",
+   "A message that sounds genuine is not verification.",
+   "Speed matters if a fraudulent payment is suspected."
+  ],
+  "assignment": "Write your bank-detail change procedure and run a first anomaly review on last month's payments."
+ },
+ "14": {
+  "objectives": [
+   "Agree the year-end checklist and dates with your accountant in advance.",
+   "Prepare reconciliations and lists at the year-end date.",
+   "Record lessons to improve next year's routines."
+  ],
+  "takeaways": [
+   "Start preparing before the year ends.",
+   "Make cut-off facts easy to see; let the accountant decide treatment.",
+   "Roll forward only the accountant's final figures."
+  ],
+  "assignment": "Ask your accountant for their year-end list and dates, and build your year-end checklist from it."
+ },
+ "15": {
+  "objectives": [
+   "Write system requirements from your own routines.",
+   "Test candidates with synthetic data, not demonstrations.",
+   "Plan a move with a parallel month and line-by-line checks."
+  ],
+  "takeaways": [
+   "Any failed essential removes a candidate.",
+   "Switch over after a completed close.",
+   "Keep old records exported and readable."
+  ],
+  "assignment": "Write your requirements table and score one candidate system on a trial with synthetic data."
+ },
+ "16": {
+  "objectives": [
+   "Divide payroll work clearly with a qualified provider.",
+   "Check payroll input against approved records before sending.",
+   "Check payroll output before releasing payment."
+  ],
+  "takeaways": [
+   "Most payroll errors start with the input.",
+   "Never accept an employee bank-detail change by email alone.",
+   "Payroll rules belong with a qualified provider or accountant."
+  ],
+  "assignment": "Write your payroll division-of-work table and the output checks you will run before releasing the next payroll."
+ },
+ "17": {
+  "objectives": [
+   "Keep the stock records a product business needs.",
+   "Count stock blind and investigate differences before adjusting.",
+   "Understand cost of goods sold in principle."
+  ],
+  "takeaways": [
+   "Every stock movement needs a document.",
+   "Adjust records only with an approved note.",
+   "Stock valuation follows your accountant's advice."
+  ],
+  "assignment": "Run a blind count of ten items, compare it with your records, and investigate any difference above your threshold."
+ },
+ "18": {
+  "objectives": [
+   "Place every finance routine on a twelve-month calendar.",
+   "Give each routine an owner and an early reminder.",
+   "Measure whether the calendar is working."
+  ],
+  "takeaways": [
+   "Slow routines are forgotten without a calendar.",
+   "Add your accountant's filing deadlines to the calendar.",
+   "Review the calendar after each year-end."
+  ],
+  "assignment": "Build your own twelve-month finance calendar with owners and reminders, starting from your financial year-end."
  }
 }

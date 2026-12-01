@@ -46,6 +46,44 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Common causes include timing differences (a payment recorded on one day, cleared on another), bank charges not yet recorded, and transcription errors where digits are transposed. Find the cause from the document, not from the size of the difference. A difference that is an exact multiple of nine often indicates a transposition, but confirm it against the document before adjusting.
 
+
+## The worksheet, worked through
+
+The reconciliation workbook supplied with this book uses these synthetic figures:
+
+| Line | Amount |
+|---|---|
+| Bank statement closing balance | 12,400 |
+| Add: deposits in transit | 800 |
+| Less: outstanding payments | 1,150 |
+| Adjusted bank balance | 12,050 |
+| Ledger closing balance | 12,050 |
+| Difference | 0 |
+
+The adjusted bank balance is 12,400 + 800 − 1,150 = 12,050, which agrees with the ledger, so the status cell reads "Reconciled". If any of the four input cells is blank, the status reads "INCOMPLETE INPUT" instead; a blank never counts as zero.
+
+## When the difference is not zero: a worked investigation
+
+Suppose the outstanding payments were actually 1,235, so the adjusted bank balance is 11,965 and the difference against the ledger is 85. Work through the possible causes in a fixed order:
+
+1. **Timing items.** Is a payment or deposit missing from the in-transit or outstanding lists? Compare the lists with the ledger entries made near the period end.
+2. **Bank-only items.** Bank charges, interest or direct debits that appear on the statement but not in the ledger.
+3. **Ledger-only items.** Entries in the ledger with no bank line: a payment recorded but never made, or recorded twice.
+4. **Errors in amounts.** Two digits swapped (for example 58 entered as 85) produce a difference divisible by 9; it is a useful clue, not a proof.
+
+*Synthetic example:* the reviewer finds an 85 bank charge on the statement that was never entered in the ledger. After the entry is made (with the statement as its document), the ledger and the adjusted bank balance agree. The reconciliation records the item, the document and the date it was found.
+
+
+## Cash and card accounts
+
+Reconciliation applies to every account that holds or moves money, not only the main bank account.
+
+- **Business card accounts.** Reconcile the card statement to the ledger each month in the same way: statement balance, adjusted for transactions not yet on the statement, compared with the ledger. Every card transaction needs a receipt; chase missing receipts before the close.
+- **Cash on hand.** Count cash at a fixed time, record the count signed by the counter, and compare it with the cash records. Investigate any difference above a small threshold you set, and record the outcome.
+- **Payment platforms.** Money held by a payment platform before it reaches the bank is an account too. Reconcile the platform's statement of payouts and fees to the ledger, and the payouts to the bank.
+
+List every account on one page with its owner and reconciliation day, so that none is forgotten at the close.
+
 ## Hypothetical example
 
 *A hypothetical landscaping business ("Green Row", a fictional name) reconciled its account and found a difference of 90. The owner checked the supplier invoice and found the amount was recorded as 1,890 in the ledger and 1,980 on the bank line. The ledger entry was corrected with a dated adjustment and the document reference added.*

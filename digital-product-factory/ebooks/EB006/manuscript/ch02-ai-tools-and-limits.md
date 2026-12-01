@@ -48,6 +48,51 @@ Here are two totals from my records: bank statement total [amount] and ledger to
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
+
+## Reading a confidence-level output
+
+The categorisation prompt in this chapter asks for a suggested account and a confidence level. The table below shows how a reviewer reads the output, using synthetic transactions.
+
+| Date | Description (from the bank) | Suggested account | Confidence | Reviewer action |
+|---|---|---|---|---|
+| 03 | Monthly design software | Software subscriptions | High | Spot-check against the invoice |
+| 05 | Card payment, hardware store | Materials | Medium | Check the receipt: materials or equipment? |
+| 08 | Transfer to owner | Owner's drawings | High | Confirm with the owner; never a business expense |
+| 11 | Payment, unknown name | Not matched | Low | Find the document before categorising |
+| 14 | Refund from supplier | Materials (refund) | Medium | Match to the original purchase |
+
+*Synthetic transactions.* The reviewer decides every category. High-confidence suggestions still get spot-checks; low-confidence suggestions are not categorised until the document is found. Record the reviewer's decision, not the tool's suggestion, in the books.
+
+## Evaluating a feature: a filled example
+
+When an accounting system or tool offers an AI feature, test it on your own synthetic or historical data before relying on it. A hypothetical evaluation of an automatic categorisation feature:
+
+| Question | Finding (hypothetical) |
+|---|---|
+| What exactly does the feature do? | Suggests a category from past entries for the same supplier |
+| What data does it use, and where is it processed? | Checked on the vendor's page and recorded with the date |
+| Can I see why it suggested a category? | Shows the matching past entries |
+| Can I review before it posts? | Yes, if the review setting is on |
+| Test result on 50 past transactions | Agreed with the bookkeeper's category in most cases; disagreements were mainly new suppliers |
+| Decision | Use with review on; never auto-post; review new suppliers manually |
+
+Record the test, the result and the decision, and repeat the test when the vendor changes the feature.
+
+
+## A one-page AI-use policy for finance work
+
+Write the rules for AI tools in your finance work on one page, agree them with everyone who keeps the books, and review them when tools or terms change. A hypothetical example:
+
+1. **Approved tools.** Only the tools listed here may be used for finance work, each with the account type and the data settings checked on the date shown.
+2. **Data allowed.** Synthetic or redacted data only, unless a tool is approved in writing for real financial data. Never paste full bank details, card numbers, identity numbers or payroll records.
+3. **Tasks allowed.** Suggest categories for review; draft explanations from provided notes; compare lists and flag differences; draft routine messages.
+4. **Tasks not allowed.** Decide tax treatment; post entries without review; approve payments; change bank details; give advice to customers or staff on tax or legal matters.
+5. **Review.** Every tool output is checked by a named person before it affects the books, a payment or a message.
+6. **Record.** Where a tool suggested a category or drafted an explanation, the record shows the reviewer's decision.
+7. **Incidents.** If data is pasted in error or a wrong output reaches the books, stop, record it, correct it and tell the owner the same day.
+
+Sign and date the policy, and keep it with the operating records.
+
 ## Hypothetical example
 
 *A hypothetical plumbing business tested its accounting software's categorisation on 50 transactions it had already categorised. Thirty-four matched, nine were wrong but flagged as Low confidence, and seven were wrong with High confidence. The owner decided to review every line below High confidence, and to correct the seven confident errors by adding a rule for the supplier involved. The test was repeated after the rule was added.*

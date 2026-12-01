@@ -157,3 +157,8 @@ Older entries in this file are a dated history. Where they conflict with this se
 - EB005: chapters 1–10 deepened with worked tools; seven chapters added; Appendix B rewritten. 105 rendered pages; 100 substantive (strict 99). Arithmetic 17/17. EPUBCheck 0/0; ZIP clean.
 - Gate status: EB001–EB005 PASS; EB006–EB010 FAIL.
 
+## 1 Dec 2026 milestone: EB006 passes the 100-page gate
+- EB006: chapters 1–10 deepened; eight chapters added (budgets; margin and break-even; fraud red flags; year-end; software; payroll records; stock and cost records; finance calendar); Appendix B rewritten. 106 rendered pages; 100 substantive (strict 92). Arithmetic 21/21. EPUBCheck 0/0; ZIP clean.
+- The finance specialist package now lists the new passages and calculations for qualified review. The external gate remains open.
+- Gate status: EB001–EB006 PASS; EB007–EB010 FAIL.
+

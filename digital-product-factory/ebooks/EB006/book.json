@@ -7,6 +7,7 @@
   "about": [
     "This guide shows how a small business can use AI tools to support its bookkeeping: capturing documents, drafting categories for review, checking arithmetic, preparing reconciliations, and setting up a month-end routine with controls and an audit trail.",
     "**What this book does not do.** It gives no tax advice, no accounting standard interpretation, and no legal advice. Tax treatment, tax filings, statutory accounts, payroll and financial decisions must be handled or reviewed by a qualified professional in your jurisdiction. The AI tools in this book are assistants; they do not replace an accountant or the owner's judgement.",
+    "Later chapters cover budgets and variance, margin and break-even, fraud red flags and controls, preparing the year-end with your accountant, choosing and moving accounting software, payroll records and controls, stock and cost records, and a twelve-month finance calendar.",
     "**How to use it.** Read Chapters 1–2 first, then set up the close routine in Chapter 7. Check every number the tools produce against its source before it reaches a ledger or a report."
   ],
   "cover_bullets": [

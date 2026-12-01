@@ -4,6 +4,8 @@ This guide shows how a small business can use AI tools to support its bookkeepin
 
 **What this book does not do.** It gives no tax advice, no accounting standard interpretation, and no legal advice. Tax treatment, tax filings, statutory accounts, payroll and financial decisions must be handled or reviewed by a qualified professional in your jurisdiction. The AI tools in this book are assistants; they do not replace an accountant or the owner's judgement.
 
+Later chapters cover budgets and variance, margin and break-even, fraud red flags and controls, preparing the year-end with your accountant, choosing and moving accounting software, payroll records and controls, stock and cost records, and a twelve-month finance calendar.
+
 **How to use it.** Read Chapters 1–2 first, then set up the close routine in Chapter 7. Check every number the tools produce against its source before it reaches a ledger or a report.
 
 ## How to read the colour system
@@ -101,6 +103,37 @@ Write the chart in one table with a short definition of each category. The defin
 3. Unknown items are placed in an "Unknown" category, reviewed weekly, and never left at month-end.
 4. Changes to a closed period are recorded as adjustments with a reason, not by editing the original.
 5. Access to banking and accounting files is limited to people who need it.
+
+
+## A starter chart of accounts
+
+The chart below is a simple, generic starting point for a small service business. It shows the structure only. Which accounts you need, their names, and how each item is treated for tax are decisions for you and your accountant; do not adopt this list without that conversation.
+
+| Group | Example accounts | What goes there |
+|---|---|---|
+| Income | Sales — services; Sales — products; Other income | Money earned from customers, by type |
+| Direct costs | Materials; Subcontractors | Costs that rise and fall with each sale |
+| Overheads | Rent; Software subscriptions; Insurance; Phone and internet; Professional fees; Travel | Running costs that do not depend on each sale |
+| Assets | Bank account; Cash; Money owed by customers; Equipment | What the business owns or is owed |
+| Liabilities | Money owed to suppliers; Loans; Amounts set aside for obligations | What the business owes |
+| Equity | Owner's capital; Owner's drawings | The owner's stake in the business |
+
+*Generic structure for illustration.* Write a one-line definition for every account, with two or three examples of what belongs in it. The definitions are what make categorisation consistent, whether a person or a tool suggests the category.
+
+## One document behind every record
+
+The rule "every entry has a source document" becomes practical when you know which document each kind of entry needs.
+
+| Entry | Source document | Where it is kept |
+|---|---|---|
+| Sale | Invoice issued (with a sequential number) | Sales folder by month |
+| Payment received | Bank statement line, matched to the invoice | Bank folder by month |
+| Purchase | Supplier invoice or receipt | Purchases folder by month |
+| Payment made | Bank statement line, matched to the supplier invoice | Bank folder by month |
+| Expense claim | Claim form with receipts attached | Expenses folder by month |
+| Adjustment | A short written note explaining it, approved by the owner | Adjustments folder |
+
+An entry without a document is not a record; it is a guess. Mark it "document missing" and chase the document, rather than leaving it uncategorised.
 
 
 ::: {.example}
@@ -241,6 +274,51 @@ Use synthetic or redacted data only: remove names, contact details and account n
 ```
 :::
 
+
+
+## Reading a confidence-level output
+
+The categorisation prompt in this chapter asks for a suggested account and a confidence level. The table below shows how a reviewer reads the output, using synthetic transactions.
+
+| Date | Description (from the bank) | Suggested account | Confidence | Reviewer action |
+|---|---|---|---|---|
+| 03 | Monthly design software | Software subscriptions | High | Spot-check against the invoice |
+| 05 | Card payment, hardware store | Materials | Medium | Check the receipt: materials or equipment? |
+| 08 | Transfer to owner | Owner's drawings | High | Confirm with the owner; never a business expense |
+| 11 | Payment, unknown name | Not matched | Low | Find the document before categorising |
+| 14 | Refund from supplier | Materials (refund) | Medium | Match to the original purchase |
+
+*Synthetic transactions.* The reviewer decides every category. High-confidence suggestions still get spot-checks; low-confidence suggestions are not categorised until the document is found. Record the reviewer's decision, not the tool's suggestion, in the books.
+
+## Evaluating a feature: a filled example
+
+When an accounting system or tool offers an AI feature, test it on your own synthetic or historical data before relying on it. A hypothetical evaluation of an automatic categorisation feature:
+
+| Question | Finding (hypothetical) |
+|---|---|
+| What exactly does the feature do? | Suggests a category from past entries for the same supplier |
+| What data does it use, and where is it processed? | Checked on the vendor's page and recorded with the date |
+| Can I see why it suggested a category? | Shows the matching past entries |
+| Can I review before it posts? | Yes, if the review setting is on |
+| Test result on 50 past transactions | Agreed with the bookkeeper's category in most cases; disagreements were mainly new suppliers |
+| Decision | Use with review on; never auto-post; review new suppliers manually |
+
+Record the test, the result and the decision, and repeat the test when the vendor changes the feature.
+
+
+## A one-page AI-use policy for finance work
+
+Write the rules for AI tools in your finance work on one page, agree them with everyone who keeps the books, and review them when tools or terms change. A hypothetical example:
+
+1. **Approved tools.** Only the tools listed here may be used for finance work, each with the account type and the data settings checked on the date shown.
+2. **Data allowed.** Synthetic or redacted data only, unless a tool is approved in writing for real financial data. Never paste full bank details, card numbers, identity numbers or payroll records.
+3. **Tasks allowed.** Suggest categories for review; draft explanations from provided notes; compare lists and flag differences; draft routine messages.
+4. **Tasks not allowed.** Decide tax treatment; post entries without review; approve payments; change bank details; give advice to customers or staff on tax or legal matters.
+5. **Review.** Every tool output is checked by a named person before it affects the books, a payment or a message.
+6. **Record.** Where a tool suggested a category or drafted an explanation, the record shows the reviewer's decision.
+7. **Incidents.** If data is pasted in error or a wrong output reaches the books, stop, record it, correct it and tell the owner the same day.
+
+Sign and date the policy, and keep it with the operating records.
 
 
 ::: {.example}

@@ -24,3 +24,21 @@
 
 ## Result
 Reviewer name: [pending] · Qualification: [pending] · Date: [pending] · Outcome: [pending]
+
+## Additions for review (1 Dec 2026 expansion)
+These passages were added to reach the 100-page minimum. They need the same qualified review. AI review is not professional approval.
+8. Chapter 11 (budgets and variance): the variance method, the 10% threshold example, and the instruction to correct errors in the books rather than in explanations.
+9. Chapter 12 (margin and break-even): gross margin, operating profit and break-even formulas, presented as a management view and not as tax or statutory figures. Confirm the wording of the limits section.
+10. Chapter 13 (fraud red flags and controls): bank-detail change control, payment-run exceptions, and the steps if a fraudulent payment is suspected.
+11. Chapter 14 (year-end with your accountant): the preparation list and the cut-off section. Confirm nothing implies a particular treatment.
+12. Chapter 15 (choosing and moving software): migration steps, opening balances and the parallel month.
+13. Chapter 16 (payroll records and controls): division of work with a payroll provider, input and output checks, privacy. Confirm it gives no payroll or employment advice.
+14. Chapter 17 (stock and cost records): the cost-of-goods principle (opening + purchases − closing) and the statement that valuation follows accounting rules applied by the accountant.
+15. Chapter 6 and Chapter 2 additions: expense-claim policy outline; AI-use policy for finance work.
+
+### Calculations to verify by hand
+- Chapter 12: 50,000 − 30,000 = 20,000; 20,000 ÷ 50,000 = 40%; 20,000 − 12,000 = 8,000; 12,000 ÷ 0.40 = 30,000.
+- Chapter 17: 4,000 + 9,000 − 3,500 = 9,500.
+- Chapter 4: 12,400 + 800 − 1,235 = 11,965; difference 85.
+All recomputed in ebooks/EB006/qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md (arithmetic only).
+

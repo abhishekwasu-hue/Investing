@@ -35,6 +35,46 @@ Write a reminder for invoice [number], amount [amount and currency], due [date],
 
 A debt may be written off only when the decision is made by the owner, recorded with the reason, and treated as your accountant advises. The tool may list candidates by age, but the decision is not automated.
 
+
+## Reading the aging report
+
+The receivables sheet in the workbook ages five synthetic invoices against an as-of date. Totalled by bucket:
+
+| Bucket | Amount | Share of total |
+|---|---|---|
+| Current (not yet due) | 450 | 13.8% |
+| 1–30 days overdue | 500 | 15.4% |
+| 31–60 days overdue | 1,200 | 36.9% |
+| Over 60 days overdue | 1,100 | 33.8% |
+| **Total** | **3,250** | **100%** |
+
+*Synthetic data from the workbook.* More than a third of the money owed is over 60 days late. The owner's first action is not a general reminder to everyone, but a personal call about the two oldest invoices, recorded in the collection log.
+
+## A collection routine with stages
+
+| Days after due date | Action | Who |
+|---|---|---|
+| 1 | Friendly reminder with the invoice attached | Bookkeeper, from a template |
+| 7 | Firm reminder; ask whether there is a problem with the invoice | Bookkeeper |
+| 14 | Phone call; agree a payment date and record it | Owner or bookkeeper |
+| 30 | Final written notice, stating the next step your terms allow | Owner |
+| After 30 | Decide the next step with your adviser; stop further work if your terms allow | Owner |
+
+*Hypothetical routine.* The stages, wording and any late-payment charges must follow your contract terms and the law where you trade. Check both before using them.
+
+
+## An invoice that gets paid
+
+Many late payments begin with an invoice that is hard to process. Check each invoice before sending against a short list; your local rules may require additional information, which your accountant can confirm.
+
+- **Who and what:** the customer's correct legal or trading name and the name of the person who approves payment, if known; a clear description of what was delivered, matching the order or contract.
+- **Numbers:** a unique, sequential invoice number; the customer's order or reference number if they use one; quantities, prices and totals that match the agreed quote.
+- **Dates and terms:** the invoice date, the due date (not only "30 days"), and the payment terms agreed in the contract.
+- **How to pay:** your payment details, with a note that they never change by email (Chapter 13).
+- **Delivery:** sent to the address or inbox the customer specified for invoices.
+
+Send invoices on the day the work or milestone is accepted. Each day an invoice waits to be sent is a day added to the time you wait for payment.
+
 ## Hypothetical example
 
 *A hypothetical marketing agency ("Northstar Creative", a fictional name) found that a quarter of its receivables were over 60 days overdue. After introducing the collection routine, the agency's own aging report showed fewer invoices in the oldest bucket after three months. The owner also found that two invoices had been sent with the wrong customer name; the corrections were made as credit notes and reissued, following the process her accountant gave her.*

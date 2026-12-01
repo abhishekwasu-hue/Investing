@@ -11,8 +11,8 @@ Status: build complete from the validated business template; NOT approved for sa
 ## Measured results
 | Check | Result |
 |---|---|
-| PDF pages | 49 |
-| Words (PDF text) | 7985 |
+| PDF pages | 106 |
+| Words (PDF text) | 19248 |
 | 'undefined' text in PDF | False |
 | Orphaned labels (rule-based, end of page) | 0 |
 | Stray ':::' artefacts in PDF text | 0 |

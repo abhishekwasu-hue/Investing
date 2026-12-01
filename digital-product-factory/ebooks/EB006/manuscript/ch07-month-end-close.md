@@ -42,6 +42,40 @@ Return the answer as short labelled sections, in plain text.
 
 Check every total yourself against the source reports.
 
+
+## A five-day close calendar
+
+The close calendar fixes what happens on each working day after month end. A hypothetical example for a small business with an owner and a part-time bookkeeper:
+
+| Working day | Tasks | Owner |
+|---|---|---|
+| 1 | Intake folder cleared; all documents for the month captured | Bookkeeper |
+| 2 | Bank accounts reconciled; differences listed | Bookkeeper |
+| 3 | Receivables aged; payables matched; queries sent | Bookkeeper |
+| 4 | Adjustments drafted with notes; management summary drafted | Bookkeeper |
+| 5 | Owner reviews the summary, adjustments and open queries; signs off | Owner |
+
+*Hypothetical calendar.* If a day's tasks slip, the later tasks wait; the summary is never drafted from unreconciled figures.
+
+## Writing the management summary
+
+The summary is one page with four parts: cash at month end and the movement in the month; income and costs compared with the previous month (and the budget, if you have one — Chapter 11); money owed to and by the business, with anything overdue; and open questions for the accountant. An AI tool can draft the commentary from the figures; the owner checks every number against the reports and approves the summary.
+
+
+## The owner's fifteen-minute sign-off
+
+The owner does not need to redo the bookkeeper's work, but does need a fixed review before signing the close. Fifteen minutes is enough if the pack is complete.
+
+1. **Reconciliations:** every account shows a difference of zero, or each difference is explained with a document.
+2. **Cash:** the closing cash agrees with the bank, and the movement is explained in the summary.
+3. **Receivables:** look at the two oldest unpaid invoices and confirm the next action and date.
+4. **Payables:** confirm nothing on the hold list has been waiting more than a month without a query.
+5. **Adjustments:** read every adjustment note; approve or ask.
+6. **Bank-detail changes:** confirm each change in the month has a phone confirmation record (Chapter 13).
+7. **Open questions:** decide which go to the accountant this month.
+
+Sign and date the summary. If any item cannot be confirmed, the close stays open until it can; a signed close with an open problem gives false comfort.
+
 ## Hypothetical example
 
 *A hypothetical dental laboratory ("Crown Works", a fictional name) took nine working days to close each month. The close checklist and calendar cut this to three days in its own record over four months. The biggest time saving came from clearing the Unknown category weekly instead of at month-end.*

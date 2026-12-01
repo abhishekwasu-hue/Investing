@@ -51,6 +51,41 @@ Check the redaction yourself, because automated scanning can miss items.
 
 Every quarter, check each control against its evidence. A control that has no evidence for a quarter has not operated; record that and fix it.
 
+
+## Separating duties in a very small team
+
+Full separation of duties needs more people than most small businesses have. The table shows a practical split for an owner and one bookkeeper; where one person must do two roles, a review by the other compensates.
+
+| Activity | Bookkeeper | Owner | Compensating review |
+|---|---|---|---|
+| Set up or change supplier bank details | Prepares | Approves after phone confirmation | Owner checks the change log monthly |
+| Prepare payment run | Prepares | Approves | Owner sees the hold list |
+| Make payments | — | Releases in the bank | Bookkeeper reconciles against the approved list |
+| Record sales and receipts | Records | — | Owner reviews the aged receivables monthly |
+| Make adjustments | Drafts with notes | Approves | Accountant sees the adjustment list |
+| Reconcile the bank | Prepares | Reviews and signs | — |
+
+*Hypothetical allocation.*
+
+## The audit trail, field by field
+
+For every entry, the record should show: the date entered; who entered it; the source document reference; whether a tool suggested the category and what the reviewer decided; any later change, with who changed it, when and why. Most accounting systems record some of this automatically; check what yours records, and keep the rest in a simple log.
+
+
+## Data minimisation for finance records
+
+Finance work handles personal and sensitive data. For each type, decide what you need, who may see it, and where it is kept.
+
+| Data | Keep only what you need | Who may see it | Never |
+|---|---|---|---|
+| Customer contact and billing details | Name, billing address, invoice contact | Bookkeeper, owner | Paste into unapproved tools |
+| Customer bank or card details | Ideally none; let the payment provider hold them | Payment provider only | Store in spreadsheets or emails |
+| Supplier bank details | Current details with confirmation record | Bookkeeper, owner | Change without phone confirmation |
+| Employee pay and bank details | As required for payroll | Owner, payroll provider | Share beyond payroll purposes |
+| Identity numbers | Only where the law requires | As required | Keep longer than required |
+
+*Hypothetical allocation; confirm legal requirements with your adviser.* Review the table yearly with the records retention plan.
+
 ## Hypothetical example
 
 *A hypothetical wholesale florist ("Stem & Stock", a fictional name) found that a supplier's bank details had been changed by email. The control requiring confirmation through a separate channel stopped the payment; the owner phoned the supplier using the number from the original contract, and the change was found to be fraudulent. The example is hypothetical and illustrates the control, not a claim about any particular case.*

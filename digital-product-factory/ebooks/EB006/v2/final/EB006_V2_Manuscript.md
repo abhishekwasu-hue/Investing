@@ -4,6 +4,8 @@ This guide shows how a small business can use AI tools to support its bookkeepin
 
 **What this book does not do.** It gives no tax advice, no accounting standard interpretation, and no legal advice. Tax treatment, tax filings, statutory accounts, payroll and financial decisions must be handled or reviewed by a qualified professional in your jurisdiction. The AI tools in this book are assistants; they do not replace an accountant or the owner's judgement.
 
+Later chapters cover budgets and variance, margin and break-even, fraud red flags and controls, preparing the year-end with your accountant, choosing and moving accounting software, payroll records and controls, stock and cost records, and a twelve-month finance calendar.
+
 **How to use it.** Read Chapters 1–2 first, then set up the close routine in Chapter 7. Check every number the tools produce against its source before it reaches a ledger or a report.
 
 ## How to read the colour system
@@ -101,6 +103,37 @@ Write the chart in one table with a short definition of each category. The defin
 3. Unknown items are placed in an "Unknown" category, reviewed weekly, and never left at month-end.
 4. Changes to a closed period are recorded as adjustments with a reason, not by editing the original.
 5. Access to banking and accounting files is limited to people who need it.
+
+
+## A starter chart of accounts
+
+The chart below is a simple, generic starting point for a small service business. It shows the structure only. Which accounts you need, their names, and how each item is treated for tax are decisions for you and your accountant; do not adopt this list without that conversation.
+
+| Group | Example accounts | What goes there |
+|---|---|---|
+| Income | Sales — services; Sales — products; Other income | Money earned from customers, by type |
+| Direct costs | Materials; Subcontractors | Costs that rise and fall with each sale |
+| Overheads | Rent; Software subscriptions; Insurance; Phone and internet; Professional fees; Travel | Running costs that do not depend on each sale |
+| Assets | Bank account; Cash; Money owed by customers; Equipment | What the business owns or is owed |
+| Liabilities | Money owed to suppliers; Loans; Amounts set aside for obligations | What the business owes |
+| Equity | Owner's capital; Owner's drawings | The owner's stake in the business |
+
+*Generic structure for illustration.* Write a one-line definition for every account, with two or three examples of what belongs in it. The definitions are what make categorisation consistent, whether a person or a tool suggests the category.
+
+## One document behind every record
+
+The rule "every entry has a source document" becomes practical when you know which document each kind of entry needs.
+
+| Entry | Source document | Where it is kept |
+|---|---|---|
+| Sale | Invoice issued (with a sequential number) | Sales folder by month |
+| Payment received | Bank statement line, matched to the invoice | Bank folder by month |
+| Purchase | Supplier invoice or receipt | Purchases folder by month |
+| Payment made | Bank statement line, matched to the supplier invoice | Bank folder by month |
+| Expense claim | Claim form with receipts attached | Expenses folder by month |
+| Adjustment | A short written note explaining it, approved by the owner | Adjustments folder |
+
+An entry without a document is not a record; it is a guess. Mark it "document missing" and chase the document, rather than leaving it uncategorised.
 
 
 ::: {.example}
@@ -243,6 +276,51 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 
 
+## Reading a confidence-level output
+
+The categorisation prompt in this chapter asks for a suggested account and a confidence level. The table below shows how a reviewer reads the output, using synthetic transactions.
+
+| Date | Description (from the bank) | Suggested account | Confidence | Reviewer action |
+|---|---|---|---|---|
+| 03 | Monthly design software | Software subscriptions | High | Spot-check against the invoice |
+| 05 | Card payment, hardware store | Materials | Medium | Check the receipt: materials or equipment? |
+| 08 | Transfer to owner | Owner's drawings | High | Confirm with the owner; never a business expense |
+| 11 | Payment, unknown name | Not matched | Low | Find the document before categorising |
+| 14 | Refund from supplier | Materials (refund) | Medium | Match to the original purchase |
+
+*Synthetic transactions.* The reviewer decides every category. High-confidence suggestions still get spot-checks; low-confidence suggestions are not categorised until the document is found. Record the reviewer's decision, not the tool's suggestion, in the books.
+
+## Evaluating a feature: a filled example
+
+When an accounting system or tool offers an AI feature, test it on your own synthetic or historical data before relying on it. A hypothetical evaluation of an automatic categorisation feature:
+
+| Question | Finding (hypothetical) |
+|---|---|
+| What exactly does the feature do? | Suggests a category from past entries for the same supplier |
+| What data does it use, and where is it processed? | Checked on the vendor's page and recorded with the date |
+| Can I see why it suggested a category? | Shows the matching past entries |
+| Can I review before it posts? | Yes, if the review setting is on |
+| Test result on 50 past transactions | Agreed with the bookkeeper's category in most cases; disagreements were mainly new suppliers |
+| Decision | Use with review on; never auto-post; review new suppliers manually |
+
+Record the test, the result and the decision, and repeat the test when the vendor changes the feature.
+
+
+## A one-page AI-use policy for finance work
+
+Write the rules for AI tools in your finance work on one page, agree them with everyone who keeps the books, and review them when tools or terms change. A hypothetical example:
+
+1. **Approved tools.** Only the tools listed here may be used for finance work, each with the account type and the data settings checked on the date shown.
+2. **Data allowed.** Synthetic or redacted data only, unless a tool is approved in writing for real financial data. Never paste full bank details, card numbers, identity numbers or payroll records.
+3. **Tasks allowed.** Suggest categories for review; draft explanations from provided notes; compare lists and flag differences; draft routine messages.
+4. **Tasks not allowed.** Decide tax treatment; post entries without review; approve payments; change bank details; give advice to customers or staff on tax or legal matters.
+5. **Review.** Every tool output is checked by a named person before it affects the books, a payment or a message.
+6. **Record.** Where a tool suggested a category or drafted an explanation, the record shows the reviewer's decision.
+7. **Incidents.** If data is pasted in error or a wrong output reaches the books, stop, record it, correct it and tell the owner the same day.
+
+Sign and date the policy, and keep it with the operating records.
+
+
 ::: {.example}
 ::: {.box-title}
 Practical example (hypothetical)
@@ -359,6 +437,44 @@ Return the answer as short labelled sections, in plain text.
 ## The review rule
 
 Every drafted entry is reviewed against its document for: date, supplier, amount, tax, currency, and category. The reviewer initials or ticks the capture log. Where the arithmetic check says NO, the entry goes to Query, not to posting.
+
+
+## A weekly intake routine
+
+Capture works best as a fixed routine rather than a pile that is dealt with at month end.
+
+| When | Task | Output |
+|---|---|---|
+| Daily (5 minutes) | Photograph or forward every receipt and invoice received | Documents in the intake folder |
+| Twice a week (20 minutes) | Draft entries from new documents; mark missing fields | Draft entries with flags |
+| Weekly (30 minutes) | Review every draft against its document; check for duplicates; chase missing documents | Reviewed entries; a chase list |
+| Month end | Confirm the intake folder is empty or every item is explained | Ready for reconciliation (Chapter 4) |
+
+## Duplicate rules, written down
+
+Duplicates arrive when the same invoice is emailed and posted, or when a receipt and an invoice describe the same purchase. Write rules that anyone can apply:
+
+1. Same supplier, same invoice number: a duplicate. Keep one; note the other.
+2. Same supplier, same amount, dates within a few days of each other, no invoice number on one: a possible duplicate. Check the documents before entering.
+3. A receipt and an invoice for the same purchase: enter the invoice; attach the receipt as supporting evidence.
+
+*Worked example (synthetic):* two documents from the same stationery supplier for the same amount, one dated the 4th with invoice number 1182 and one dated the 6th with no number. Rule 2 applies. The reviewer opens both: the second is a delivery note for invoice 1182. Only one entry is made, and the delivery note is attached.
+
+
+## Reviewing an extracted invoice, field by field
+
+When a tool extracts fields from a document, the reviewer compares each field with the document itself, not with the tool's summary. A synthetic example:
+
+| Field | Extracted | On the document | Reviewer's note |
+|---|---|---|---|
+| Supplier | Northline Packaging | Northline Packaging Ltd | Match (name format only) |
+| Invoice number | 4471 | 4417 | **Mismatch: digits swapped** |
+| Date | 12th | 12th | Match |
+| Net amount | 380.00 | 380.00 | Match |
+| Tax amount | 76.00 | 76.00 | Match; treatment confirmed by bookkeeper, not by the tool |
+| Total | 456.00 | 456.00 | Match; net + tax = total checked |
+
+*Synthetic document.* The swapped invoice number would have defeated the duplicate check (rule 1 above) if the same invoice arrived again. The reviewer corrects the field and records the correction, so that the error rate of the tool can be tracked over time.
 
 
 ::: {.example}
@@ -492,6 +608,44 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Common causes include timing differences (a payment recorded on one day, cleared on another), bank charges not yet recorded, and transcription errors where digits are transposed. Find the cause from the document, not from the size of the difference. A difference that is an exact multiple of nine often indicates a transposition, but confirm it against the document before adjusting.
 
 
+## The worksheet, worked through
+
+The reconciliation workbook supplied with this book uses these synthetic figures:
+
+| Line | Amount |
+|---|---|
+| Bank statement closing balance | 12,400 |
+| Add: deposits in transit | 800 |
+| Less: outstanding payments | 1,150 |
+| Adjusted bank balance | 12,050 |
+| Ledger closing balance | 12,050 |
+| Difference | 0 |
+
+The adjusted bank balance is 12,400 + 800 − 1,150 = 12,050, which agrees with the ledger, so the status cell reads "Reconciled". If any of the four input cells is blank, the status reads "INCOMPLETE INPUT" instead; a blank never counts as zero.
+
+## When the difference is not zero: a worked investigation
+
+Suppose the outstanding payments were actually 1,235, so the adjusted bank balance is 11,965 and the difference against the ledger is 85. Work through the possible causes in a fixed order:
+
+1. **Timing items.** Is a payment or deposit missing from the in-transit or outstanding lists? Compare the lists with the ledger entries made near the period end.
+2. **Bank-only items.** Bank charges, interest or direct debits that appear on the statement but not in the ledger.
+3. **Ledger-only items.** Entries in the ledger with no bank line: a payment recorded but never made, or recorded twice.
+4. **Errors in amounts.** Two digits swapped (for example 58 entered as 85) produce a difference divisible by 9; it is a useful clue, not a proof.
+
+*Synthetic example:* the reviewer finds an 85 bank charge on the statement that was never entered in the ledger. After the entry is made (with the statement as its document), the ledger and the adjusted bank balance agree. The reconciliation records the item, the document and the date it was found.
+
+
+## Cash and card accounts
+
+Reconciliation applies to every account that holds or moves money, not only the main bank account.
+
+- **Business card accounts.** Reconcile the card statement to the ledger each month in the same way: statement balance, adjusted for transactions not yet on the statement, compared with the ledger. Every card transaction needs a receipt; chase missing receipts before the close.
+- **Cash on hand.** Count cash at a fixed time, record the count signed by the counter, and compare it with the cash records. Investigate any difference above a small threshold you set, and record the outcome.
+- **Payment platforms.** Money held by a payment platform before it reaches the bank is an account too. Reconcile the platform's statement of payouts and fees to the ledger, and the payouts to the bank.
+
+List every account on one page with its owner and reconciliation day, so that none is forgotten at the close.
+
+
 ::: {.example}
 ::: {.box-title}
 Practical example (hypothetical)
@@ -612,6 +766,46 @@ Write a reminder for invoice [number], amount [amount and currency], due [date],
 A debt may be written off only when the decision is made by the owner, recorded with the reason, and treated as your accountant advises. The tool may list candidates by age, but the decision is not automated.
 
 
+## Reading the aging report
+
+The receivables sheet in the workbook ages five synthetic invoices against an as-of date. Totalled by bucket:
+
+| Bucket | Amount | Share of total |
+|---|---|---|
+| Current (not yet due) | 450 | 13.8% |
+| 1–30 days overdue | 500 | 15.4% |
+| 31–60 days overdue | 1,200 | 36.9% |
+| Over 60 days overdue | 1,100 | 33.8% |
+| **Total** | **3,250** | **100%** |
+
+*Synthetic data from the workbook.* More than a third of the money owed is over 60 days late. The owner's first action is not a general reminder to everyone, but a personal call about the two oldest invoices, recorded in the collection log.
+
+## A collection routine with stages
+
+| Days after due date | Action | Who |
+|---|---|---|
+| 1 | Friendly reminder with the invoice attached | Bookkeeper, from a template |
+| 7 | Firm reminder; ask whether there is a problem with the invoice | Bookkeeper |
+| 14 | Phone call; agree a payment date and record it | Owner or bookkeeper |
+| 30 | Final written notice, stating the next step your terms allow | Owner |
+| After 30 | Decide the next step with your adviser; stop further work if your terms allow | Owner |
+
+*Hypothetical routine.* The stages, wording and any late-payment charges must follow your contract terms and the law where you trade. Check both before using them.
+
+
+## An invoice that gets paid
+
+Many late payments begin with an invoice that is hard to process. Check each invoice before sending against a short list; your local rules may require additional information, which your accountant can confirm.
+
+- **Who and what:** the customer's correct legal or trading name and the name of the person who approves payment, if known; a clear description of what was delivered, matching the order or contract.
+- **Numbers:** a unique, sequential invoice number; the customer's order or reference number if they use one; quantities, prices and totals that match the agreed quote.
+- **Dates and terms:** the invoice date, the due date (not only "30 days"), and the payment terms agreed in the contract.
+- **How to pay:** your payment details, with a note that they never change by email (Chapter 13).
+- **Delivery:** sent to the address or inbox the customer specified for invoices.
+
+Send invoices on the day the work or milestone is accepted. Each day an invoice waits to be sent is a day added to the time you wait for payment.
+
+
 ::: {.example}
 ::: {.box-title}
 Practical example (hypothetical)
@@ -730,6 +924,39 @@ An expense claim should state the date, the purpose, the amount, the payment met
 ## Duplicate payment check
 
 Check each invoice number against the payments already made, not only the supplier name and amount. Many duplicate payments come from the same invoice being sent twice.
+
+
+## A payment run, step by step
+
+Paying suppliers in a fixed run, rather than one at a time, makes control possible.
+
+1. **List.** The bookkeeper lists invoices due before the next run, each matched to its order and delivery (the three-way check).
+2. **Check.** Any invoice with a difference, a new supplier or a changed bank detail is moved to a "hold" list.
+3. **Approve.** The owner reviews the list and the hold list, and approves the run.
+4. **Pay.** Payments are made exactly as approved; nothing is added after approval.
+5. **Record.** The payment run list, the approval and the bank confirmation are filed together.
+
+## Changed bank details: the most important control
+
+Requests to change a supplier's bank details are a common route for fraud: an email that appears to come from a real supplier asks you to pay a new account. Never act on a bank-detail change received only by email or message. Confirm it by calling the supplier on a number you already hold (not one given in the request), record who confirmed it and when, and have a second person approve the change before the next payment. Chapter 13 covers this and other fraud risks in more detail.
+
+## A duplicate payment check
+
+Before each run, sort the list by supplier and amount and look for pairs. *Synthetic example:* two lines for the same cleaning supplier, same amount, invoice numbers 2045 and 2045A. On checking, 2045A is a copy re-sent with a corrected address. One is removed from the run, and the duplicate is recorded in the payables log.
+
+
+## A written expense-claim policy
+
+A short written policy makes claims consistent and easier to review. A hypothetical outline:
+
+1. **What can be claimed:** costs incurred for the business, in the categories listed, within any limits set by the owner.
+2. **Evidence:** an itemised receipt for every claim; a note of the business purpose and, for meals or events, who attended.
+3. **Approval:** claims approved by the owner (or by a second person for the owner's own claims).
+4. **Timing:** claims submitted within a set number of days after the month in which the cost was incurred.
+5. **Not claimable:** personal costs, fines, and anything without a receipt unless the owner approves an exception in writing.
+6. **Payment:** approved claims paid in the normal payment run, never in cash from the till.
+
+Whether a claimed cost is treated as a business expense for tax, and how, is a question for your accountant; the policy governs evidence and approval, not tax treatment.
 
 
 ::: {.example}
@@ -859,6 +1086,40 @@ Return the answer as short labelled sections, in plain text.
 Check every total yourself against the source reports.
 
 
+## A five-day close calendar
+
+The close calendar fixes what happens on each working day after month end. A hypothetical example for a small business with an owner and a part-time bookkeeper:
+
+| Working day | Tasks | Owner |
+|---|---|---|
+| 1 | Intake folder cleared; all documents for the month captured | Bookkeeper |
+| 2 | Bank accounts reconciled; differences listed | Bookkeeper |
+| 3 | Receivables aged; payables matched; queries sent | Bookkeeper |
+| 4 | Adjustments drafted with notes; management summary drafted | Bookkeeper |
+| 5 | Owner reviews the summary, adjustments and open queries; signs off | Owner |
+
+*Hypothetical calendar.* If a day's tasks slip, the later tasks wait; the summary is never drafted from unreconciled figures.
+
+## Writing the management summary
+
+The summary is one page with four parts: cash at month end and the movement in the month; income and costs compared with the previous month (and the budget, if you have one — Chapter 11); money owed to and by the business, with anything overdue; and open questions for the accountant. An AI tool can draft the commentary from the figures; the owner checks every number against the reports and approves the summary.
+
+
+## The owner's fifteen-minute sign-off
+
+The owner does not need to redo the bookkeeper's work, but does need a fixed review before signing the close. Fifteen minutes is enough if the pack is complete.
+
+1. **Reconciliations:** every account shows a difference of zero, or each difference is explained with a document.
+2. **Cash:** the closing cash agrees with the bank, and the movement is explained in the summary.
+3. **Receivables:** look at the two oldest unpaid invoices and confirm the next action and date.
+4. **Payables:** confirm nothing on the hold list has been waiting more than a month without a query.
+5. **Adjustments:** read every adjustment note; approve or ask.
+6. **Bank-detail changes:** confirm each change in the month has a phone confirmation record (Chapter 13).
+7. **Open questions:** decide which go to the accountant this month.
+
+Sign and date the summary. If any item cannot be confirmed, the close stays open until it can; a signed close with an open problem gives false comfort.
+
+
 ::: {.example}
 ::: {.box-title}
 Practical example (hypothetical)
@@ -984,6 +1245,34 @@ Return the answer as short labelled sections, in plain text.
 - What must the owner decide before next month?
 
 
+## The cash view, worked from the workbook
+
+The cash-movement sheet in the workbook shows three synthetic months:
+
+| Month | Opening cash | Cash in | Cash out | Closing cash |
+|---|---|---|---|---|
+| 1 | 9,000 | 14,000 | 12,500 | 10,500 |
+| 2 | 10,500 | 11,000 | 13,200 | 8,300 |
+| 3 | 8,300 | 15,200 | 12,900 | 10,600 |
+
+*Synthetic data.* Closing cash = opening + in − out, and each month's closing becomes the next month's opening. Month 2 shows why the cash view matters: cash out exceeded cash in by 2,200, and the closing balance fell by more than a fifth. The question for the owner is whether that was timing (a large payment, slow receipts) or a trend.
+
+## A simple forward look
+
+Extend the same table forward: for each of the next three months, enter expected cash in from invoices already issued and regular customers, and expected cash out from known bills, payroll and regular costs. Mark every forecast figure as an estimate, with its basis. Update it monthly with actual figures. A forward look does not predict the future; it shows early where a gap may appear, while there is still time to act — by chasing receivables, delaying a purchase or talking to your adviser.
+
+
+## Commentary that answers the questions
+
+A short commentary turns figures into decisions. Compare two versions for the same synthetic month (month 2 of the cash view above):
+
+**Weak:** "Cash went down this month. Costs were higher."
+
+**Useful:** "Cash fell by 2,200, from 10,500 to 8,300, because cash out (13,200) exceeded cash in (11,000). Two causes: a quarterly insurance payment of [amount] fell in this month (timing), and receipts were lower because two large invoices are now over 30 days overdue (see aged receivables). Action: personal calls on both invoices this week; no change to spending."
+
+The useful version states the movement with its arithmetic, names causes that can be checked, separates timing from trend, and ends with an action and an owner. An AI tool can draft the first part from the figures; the causes and the action come from people who know the business.
+
+
 ::: {.example}
 ::: {.box-title}
 Practical example (hypothetical)
@@ -1097,6 +1386,42 @@ Where a tool is used on confidential data, check its data-use terms on the vendo
 ## Disagreements between AI output and your accountant
 
 When an AI tool and your accountant disagree, the accountant's advice prevails for tax and accounting matters. Record the disagreement, the question, and the answer. If the tool was wrong, update your test records and your rules for that feature.
+
+
+## The monthly pack, item by item
+
+| Item | Why the accountant needs it |
+|---|---|
+| Bank reconciliations for every account, with differences explained | Confirms the books match the bank |
+| Aged receivables and payables | Shows what is owed and overdue |
+| List of adjustments with notes | Explains entries not backed by a single document |
+| Open questions, numbered | Lets the accountant answer in one reply |
+| Any new contracts, loans or large purchases | These may affect treatment or reporting |
+| The management summary | Gives the context for the figures |
+
+Send it in the same format each month, on a fixed day, through a channel your accountant has agreed.
+
+## Writing a question the accountant can answer
+
+A good question includes the facts, the document and the specific choice you are asking about. Compare:
+
+- **Weak:** "How do I put the new laptop in the books?"
+- **Strong:** "On the 12th we bought a laptop for 1,200 (invoice attached), used only for the business. Should it be recorded as equipment or as an expense, and is there anything else we need to record?"
+
+The strong question can be answered in one reply, and the answer can be kept as a rule for next time.
+
+
+## The annual planning meeting
+
+Once a year, after the year-end work is complete, hold a planning meeting with your accountant. A fixed agenda keeps it short and useful:
+
+1. **The year in review:** the main figures, and anything that surprised either of you.
+2. **Process issues:** the questions that took longest during the year-end, and what would prevent them (Chapter 14).
+3. **Changes ahead:** anything the business plans for the coming year — new staff, a large purchase, a new product, a change of structure — and what it means for the records.
+4. **Rules and deadlines:** any changes the accountant expects in the rules that affect you, and the deadlines for the coming year, added to your finance calendar (Chapter 18).
+5. **The monthly pack:** whether its content and format still suit both of you.
+
+Write the agreed actions with owners and dates, and send them to the accountant to confirm.
 
 
 ::: {.example}
@@ -1235,6 +1560,41 @@ Check the redaction yourself, because automated scanning can miss items.
 Every quarter, check each control against its evidence. A control that has no evidence for a quarter has not operated; record that and fix it.
 
 
+## Separating duties in a very small team
+
+Full separation of duties needs more people than most small businesses have. The table shows a practical split for an owner and one bookkeeper; where one person must do two roles, a review by the other compensates.
+
+| Activity | Bookkeeper | Owner | Compensating review |
+|---|---|---|---|
+| Set up or change supplier bank details | Prepares | Approves after phone confirmation | Owner checks the change log monthly |
+| Prepare payment run | Prepares | Approves | Owner sees the hold list |
+| Make payments | — | Releases in the bank | Bookkeeper reconciles against the approved list |
+| Record sales and receipts | Records | — | Owner reviews the aged receivables monthly |
+| Make adjustments | Drafts with notes | Approves | Accountant sees the adjustment list |
+| Reconcile the bank | Prepares | Reviews and signs | — |
+
+*Hypothetical allocation.*
+
+## The audit trail, field by field
+
+For every entry, the record should show: the date entered; who entered it; the source document reference; whether a tool suggested the category and what the reviewer decided; any later change, with who changed it, when and why. Most accounting systems record some of this automatically; check what yours records, and keep the rest in a simple log.
+
+
+## Data minimisation for finance records
+
+Finance work handles personal and sensitive data. For each type, decide what you need, who may see it, and where it is kept.
+
+| Data | Keep only what you need | Who may see it | Never |
+|---|---|---|---|
+| Customer contact and billing details | Name, billing address, invoice contact | Bookkeeper, owner | Paste into unapproved tools |
+| Customer bank or card details | Ideally none; let the payment provider hold them | Payment provider only | Store in spreadsheets or emails |
+| Supplier bank details | Current details with confirmation record | Bookkeeper, owner | Change without phone confirmation |
+| Employee pay and bank details | As required for payroll | Owner, payroll provider | Share beyond payroll purposes |
+| Identity numbers | Only where the law requires | As required | Keep longer than required |
+
+*Hypothetical allocation; confirm legal requirements with your adviser.* Review the table yearly with the records retention plan.
+
+
 ::: {.example}
 ::: {.box-title}
 Practical example (hypothetical)
@@ -1294,6 +1654,961 @@ Write the control set for your business, with evidence for each control, and red
 :::
 
 
+::: {.part-navy}
+# Chapter 11: Budgets and Variance
+
+::: {.chapter-tag}
+PART IV · CHAPTER 11
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Build a budget from records with a reason for every change.
+- Read variances as amounts and percentages against a set threshold.
+- Explain variances only from evidence.
+:::
+
+
+A budget is a written plan for income and costs over a period, usually a year split into months. For a small business it does two jobs: it makes the owner decide in advance what the year should look like, and it gives the monthly figures something to be compared with. The comparison, the variance, is where the budget earns its keep. This chapter shows how to build a simple budget from your own records, how to read variances, and how to use AI tools to draft explanations without letting them invent reasons.
+
+## Building the budget from records, not hopes
+
+Start from last year's actual figures, by account and by month, if you have them. For each line, decide what will be different this year, and write the reason beside it: a price change already agreed, a new subscription, a contract that ended. A budget line without a reason is a guess. Keep the budget at the same level of detail as your chart of accounts (Chapter 1), so that the monthly comparison is like with like.
+
+If you have no history, build the budget from known commitments (rent, subscriptions, insurance) and conservative estimates for income, and mark the estimates clearly. Replace them with actual figures as the months pass.
+
+## Reading a variance
+
+Variance = actual − budget. Express it both as an amount and as a percentage of the budget, because a large percentage on a small line may matter less than a small percentage on a large one.
+
+| Line | Budget | Actual | Variance | Variance % | Over the threshold? |
+|---|---|---|---|---|---|
+| Software subscriptions | 2,600 | 3,000 | +400 | +15.4% | Yes (above 10%) |
+| Travel | 2,000 | 1,800 | −200 | −10.0% | No (a saving, at the threshold) |
+
+*Synthetic figures for one quarter.* For costs, a positive variance means you spent more than planned. Decide a threshold in advance — for example, any line more than 10% over budget — and explain every line that crosses it. The budget-variance worksheet supplied with EB003 uses this layout, if you want a ready template.
+
+## Explaining variances honestly
+
+Every explanation should name a cause you can evidence: a document, a decision, a timing difference. Common causes are:
+
+- **Timing.** A cost budgeted for one month was paid in another. The variance reverses later.
+- **Volume.** More or less activity than planned (more customers served, more materials used).
+- **Price.** The same activity cost more or less per unit.
+- **A decision.** Something was bought or stopped that the budget did not include.
+- **An error.** A miscategorised entry. Correct the books, not the explanation.
+
+An AI tool can draft the explanation from your figures and notes, but it does not know the causes. Ask it to use only the notes you provide and to write "no explanation provided" where none exists. The owner confirms every explanation before it goes into the management summary (Chapter 7).
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+For each budget line below whose variance is more than [threshold] percent, write one sentence explaining the variance using only the notes provided. If there is no note for a line, write NO EXPLANATION PROVIDED. Show the variance arithmetic. Do not suggest tax treatment. Lines: [paste] Notes: [paste]
+```
+:::
+
+
+## Reforecasting during the year
+
+Keep the original budget unchanged for comparison, and add a forecast column that you update each quarter with what you now expect for the rest of the year. Comparing actual figures with both shows two things: how good the original plan was, and how the year is now likely to end. Write the reason for every forecast change.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A hypothetical design studio built its first budget from the previous year's records. In the first quarter, software subscriptions ran 15% over budget. The variance explanation, confirmed by the owner, was a decision: two new design tools had been added mid-quarter for a large project. The owner kept the original budget, updated the forecast for the rest of the year, and set a rule that any new subscription above a set amount needs a note in the budget file before purchase. The figures are invented for illustration.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] The budget is built from records, with a reason for every change from last year.
+- [ ] Variances are shown as amounts and percentages, with a threshold set in advance.
+- [ ] Every variance above the threshold has an evidenced explanation, confirmed by the owner.
+- [ ] AI-drafted explanations use only the notes provided.
+- [ ] The original budget is kept; a forecast column is updated quarterly.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Budgets built on hopes rather than records.**
+- **Explaining a variance that is really an error.** Correct the books first.
+- **Overwriting the budget with the forecast.** You lose the comparison.
+- **Accepting a plausible AI explanation without evidence.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Keep the original budget; update a separate forecast.
+- Correct errors in the books, not in the explanation.
+- AI drafts use only the notes provided.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Build a three-month budget for five lines from your records and explain any variance above 10% with evidence.
+:::
+:::
+:::
+
+
+::: {.part-navy}
+# Chapter 12: Margin and Break-Even
+
+::: {.chapter-tag}
+PART IV · CHAPTER 12
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Calculate gross margin and operating profit from your records.
+- Calculate break-even sales.
+- Recognise the limits of these management figures.
+:::
+
+
+The books record what happened. Two simple calculations turn those records into understanding: gross margin, which shows how much of each sale is left after direct costs, and break-even, which shows how much you must sell to cover your overheads. Neither needs advanced accounting, and both are easier to calculate correctly once the chart of accounts separates direct costs from overheads (Chapter 1). This chapter explains both, with worked examples, and the limits of what they can tell you.
+
+## Gross margin
+
+**Gross profit = sales − direct costs.**
+**Gross margin = gross profit ÷ sales.**
+
+*Worked example (synthetic):* in a year, a business has sales of 50,000 and direct costs (materials and subcontractors) of 30,000. Gross profit is 20,000 and the gross margin is 20,000 ÷ 50,000 = 40%.
+
+Gross margin tells you how much of each unit of sales is available to pay overheads and leave a profit. It is most useful compared over time, and between products or services: a falling margin may mean rising costs, more discounting, or a shift towards lower-margin work.
+
+## From gross profit to operating profit
+
+Overheads come next. Continuing the example, if overheads are 12,000:
+
+**Operating profit = gross profit − overheads = 20,000 − 12,000 = 8,000,** which is 16% of sales.
+
+This is a simplified management view. Statutory accounts, tax calculations and the treatment of items such as equipment, loans and owner's drawings follow rules that differ by country; your accountant prepares or reviews those. Use the management view to understand the business, not as a tax figure.
+
+## Break-even
+
+Break-even is the level of sales at which gross profit exactly covers overheads, so operating profit is zero.
+
+**Break-even sales = overheads ÷ gross margin.**
+
+In the example: 12,000 ÷ 0.40 = 30,000 of sales a year. Below that, the business makes a loss before any other items; above it, each additional unit of sales adds 40% of its value to profit.
+
+| Measure | Value | Calculation |
+|---|---|---|
+| Sales | 50,000 | From the books |
+| Direct costs | 30,000 | From the books |
+| Gross profit | 20,000 | 50,000 − 30,000 |
+| Gross margin | 40% | 20,000 ÷ 50,000 |
+| Overheads | 12,000 | From the books |
+| Operating profit | 8,000 | 20,000 − 12,000 |
+| Break-even sales | 30,000 | 12,000 ÷ 0.40 |
+
+*Synthetic figures.*
+
+## Margin by product or service
+
+The overall margin can hide differences. If your records allow, calculate gross margin for each main product or service, using the direct costs that belong to it. The results often surprise owners: the service that feels busiest may have the lowest margin. Use the results to question pricing (EB004 Chapter 12 shows how discounts affect margin) and to decide where to focus, not to drop a line without considering what it contributes to overheads and customer relationships.
+
+## Limits of these calculations
+
+- **They depend on the classification.** If some direct costs are recorded as overheads, the margin looks better than it is. Check definitions with your accountant.
+- **They are averages.** Real costs may not rise in a straight line with sales.
+- **They use past figures.** Use them for planning, but update them as prices and costs change.
+- **They are not cash.** A profitable month can still be short of cash if customers pay late (Chapter 8).
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A hypothetical catering business calculated its overall gross margin at about 40% and was surprised to find, when it split the figures, that weddings ran at a much lower margin than corporate lunches, mainly because of staff hours recorded as direct costs. The owner did not drop weddings, which brought referrals, but revised the wedding price list and the staffing plan, and recalculated the margin each quarter. The figures are invented for illustration.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] Direct costs and overheads are separated in the chart of accounts.
+- [ ] I calculate gross margin monthly and by main product or service where possible.
+- [ ] I know my break-even sales figure and recalculate it when overheads change.
+- [ ] I treat these figures as a management view, not as tax or statutory figures.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Mixing direct costs and overheads.** The margin becomes meaningless.
+- **Confusing profit with cash.**
+- **Dropping a low-margin line without considering its contribution.**
+- **Using last year's margin after prices and costs have changed.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Separate direct costs from overheads first.
+- Profit is not cash.
+- These are management figures, not tax or statutory figures.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Calculate gross margin, operating profit and break-even sales for last quarter using your own records, and note any classification question for your accountant.
+:::
+:::
+:::
+
+
+::: {.part-navy}
+# Chapter 13: Fraud Red Flags and Controls
+
+::: {.chapter-tag}
+PART IV · CHAPTER 13
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Recognise the common fraud schemes against small businesses.
+- Apply controls for bank-detail changes and payment runs.
+- Run a monthly anomaly review.
+:::
+
+
+Small businesses are attractive targets for fraud because they often rely on trust, have few people to check each other, and move money quickly. Most of the losses come from a handful of well-known schemes, and most of them can be stopped by simple controls applied consistently. This chapter describes the common schemes, the warning signs, and the controls that a small business can run without a finance department. It is general guidance; if you suspect fraud, contact your bank immediately and take advice.
+
+## The common schemes
+
+| Scheme | How it works | Main control |
+|---|---|---|
+| Changed bank details | A message that appears to come from a real supplier asks you to pay a new account | Confirm every change by phone on a number you already hold; second-person approval |
+| Fake invoice | An invoice for goods or services never ordered, often for a plausible amount | Three-way check: order, delivery, invoice (Chapter 6) |
+| Urgent payment request | A message appearing to come from the owner or a senior person demands an urgent, confidential payment | Payments only through the approved run; verify by speaking to the person directly |
+| Duplicate claim | The same receipt claimed twice, or a receipt and an invoice for the same purchase | Duplicate rules (Chapter 3); claims matched to receipts |
+| Payment diversion from customers | Customers receive a fake invoice with your branding and new bank details | Tell customers your bank details never change by email; ask them to confirm by phone |
+| Account takeover | Someone gains access to your email or banking | Strong unique passwords, two-step sign-in, limited access (Chapter 10) |
+
+## Red flags to train the whole team on
+
+- Any change to bank details, by any route.
+- Pressure for urgency or secrecy around a payment.
+- Small differences in an email address or domain name.
+- An invoice from a supplier you do not recognise, or for something nobody ordered.
+- A request to bypass the normal payment run "just this once".
+- Receipts that look edited, or the same receipt appearing twice.
+
+A red flag is a reason to stop and check, not proof of fraud. The rule for the team is simple: when in doubt, pause the payment and ask.
+
+## AI tools: help and new risks
+
+AI tools can help spot anomalies, for example by listing payments to new suppliers, duplicate amounts or unusual timing for a person to review. They also create new risks: convincing fake messages and voices are easier to produce than before, so a message that "sounds right" is no longer evidence that it is genuine. Never treat a written or voice message as verification of a payment change; verify through a separate channel you already trust.
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From the payment list below, list for human review: (1) payments to suppliers not in the approved supplier list, (2) pairs of payments to the same supplier with the same amount within 14 days, (3) payments outside the normal payment-run dates. Do not judge whether any payment is fraudulent. Payment list: [paste] Approved suppliers: [paste] Payment-run dates: [paste]
+```
+:::
+
+
+## A monthly anomaly review
+
+Once a month, spend twenty minutes reviewing: changes to supplier bank details in the month, and their confirmation records; payments outside the payment run; new suppliers; and expense claims above a set amount. Record that the review happened and anything followed up. The review is also a deterrent: people are less likely to attempt fraud where they know payments are checked.
+
+## If something goes wrong
+
+If you suspect a fraudulent payment, act at once: contact your bank immediately on its official number and ask whether the payment can be stopped or recalled; preserve all messages and documents; change passwords if an account may be compromised; and report it as your bank and local authorities advise. Then review which control failed and fix it. Speed matters: the chance of recovering money usually falls quickly.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A hypothetical building contractor received an email, apparently from a regular timber supplier, saying its bank had changed and asking for the next payment to go to a new account. The bookkeeper followed the rule, called the supplier on the number in the supplier file, and learned that no change had been made. The email had come from a look-alike address. The contractor told the supplier, reported the attempt to its bank, and used the case in a short team session on red flags. The details are invented for illustration.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] Every bank-detail change is confirmed by phone on a known number and approved by a second person.
+- [ ] Payments are made only through the approved payment run.
+- [ ] The team knows the red flags and the rule "when in doubt, pause and ask".
+- [ ] A monthly anomaly review is held and recorded.
+- [ ] Everyone knows the immediate steps if a fraudulent payment is suspected.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Trusting a message because it looks or sounds genuine.**
+- **Making an exception to the payment run under pressure.**
+- **No second person for bank-detail changes.**
+- **Delaying the call to the bank after a suspected fraud.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Verify every bank-detail change by phone on a known number.
+- A message that sounds genuine is not verification.
+- Speed matters if a fraudulent payment is suspected.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Write your bank-detail change procedure and run a first anomaly review on last month's payments.
+:::
+:::
+:::
+
+
+::: {.part-navy}
+# Chapter 14: Preparing the Year-End with Your Accountant
+
+::: {.chapter-tag}
+PART IV · CHAPTER 14
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Agree the year-end checklist and dates with your accountant in advance.
+- Prepare reconciliations and lists at the year-end date.
+- Record lessons to improve next year's routines.
+:::
+
+
+At the end of the financial year, the monthly routines in this book come together. Your accountant uses your records to prepare or review the year's accounts and any filings that apply to your business. Good preparation makes that work faster, cheaper and less stressful, and reduces the questions that arrive weeks later. This chapter covers what a small business can prepare itself. It does not cover what the year-end accounts or filings must contain, which depends on your country, your business structure and your accountant's advice.
+
+## Agree the plan early
+
+Several weeks before the year ends, ask your accountant three questions: what they need from you and in what format; the dates by which they need it; and anything specific to watch for this year (for example, a large purchase, a new loan or a change in the business). Write the answers into a year-end checklist with dates, and put the dates in the close calendar (Chapter 7).
+
+## What you can prepare yourself
+
+The list below is typical of what small businesses are asked for. Confirm the actual list with your accountant.
+
+| Item | What to prepare |
+|---|---|
+| Bank reconciliations | For every account, at the year-end date, with differences explained |
+| Receivables | Aged list at the year-end date, with notes on anything unlikely to be paid |
+| Payables | List of unpaid supplier invoices at the year-end date |
+| Stock or work in progress | A count or valuation at the year-end date, if relevant to your business, done as your accountant advises |
+| Equipment and larger purchases | A list of items bought in the year with invoices |
+| Loans and finance agreements | Statements showing the balance at the year-end date |
+| Owner's transactions | Money paid in and taken out by the owner, with notes |
+| Adjustments | The year's adjustment list with notes and approvals |
+| Open questions | A numbered list, as in Chapter 9 |
+
+## Cut-off: the year-end date matters
+
+Many year-end questions are about cut-off: whether a sale or a cost belongs to this year or next. Gather the documents for transactions close to the year-end date (the last and first few weeks), and note anything where the date of the invoice, the delivery and the payment fall on different sides of the year-end. Your accountant will advise on the treatment; your job is to make the facts easy to see.
+
+## Checking before you send
+
+Before sending the year-end pack, check: every bank account reconciles at the year-end date; the totals in your lists agree with the reports from your accounting system; every adjustment has a note and an approval; and nothing in the pack contains personal data that the accountant does not need. An AI tool can help compare totals between your lists and reports; a person confirms the result.
+
+## After the accounts are prepared
+
+When your accountant returns draft accounts or adjustments, review them with the same care as your own work. Ask about any adjustment you do not understand, and record the answer as a rule for next year where it applies. Update your opening balances for the new year only from the final figures your accountant confirms.
+
+## Making next year easier
+
+At the end of the process, write down the three questions that took longest to answer and what would have prevented them. Most of them point to a monthly routine that can be improved: a missing document, an unclear account definition, or an adjustment without a note.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A hypothetical florist's first year-end took several weeks of back-and-forth because equipment purchases and owner's transactions were mixed in with overheads. For the second year, the owner agreed a checklist with her accountant in advance, added an "equipment" account and an "owner's drawings" account with definitions, and kept a running list of larger purchases with invoices. The second year-end needed far fewer questions, by her records. The details are invented for illustration.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] The year-end checklist and dates are agreed with the accountant in advance.
+- [ ] Reconciliations, receivables and payables are prepared at the year-end date.
+- [ ] Transactions near the year-end date are gathered with their documents.
+- [ ] Totals are checked against system reports before sending.
+- [ ] Lessons are recorded to improve next year's monthly routines.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Starting preparation after the year has ended.**
+- **Sending raw exports with no reconciliations or notes.**
+- **Guessing the treatment of borderline items.** Ask, and record the answer.
+- **Rolling forward opening balances before the accountant's figures are final.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Start preparing before the year ends.
+- Make cut-off facts easy to see; let the accountant decide treatment.
+- Roll forward only the accountant's final figures.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Ask your accountant for their year-end list and dates, and build your year-end checklist from it.
+:::
+:::
+:::
+
+
+::: {.part-navy}
+# Chapter 15: Choosing and Moving Accounting Software
+
+::: {.chapter-tag}
+PART IV · CHAPTER 15
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Write system requirements from your own routines.
+- Test candidates with synthetic data, not demonstrations.
+- Plan a move with a parallel month and line-by-line checks.
+:::
+
+
+Most small businesses start with a spreadsheet and move to accounting software as transactions grow. Others change software because their needs change, a price rises or a feature they rely on disappears. The choice and the move both carry risk: the wrong system wastes time for years, and a careless migration can lose history or create errors that take months to find. This chapter gives a method for choosing and moving that protects your records. It names no products and makes no claims about any vendor's features or prices; check those on the vendor's own pages, with the date.
+
+## Write the requirements before looking at products
+
+List what the system must do, from your own routines in this book. Separate essentials from preferences.
+
+| Requirement | Essential or preferred | Why |
+|---|---|---|
+| Bank feeds or imports for every account | Essential | Reconciliation (Chapter 4) |
+| Invoicing in the format your local rules require | Essential | Confirm the format with your accountant |
+| Supplier bills and a payment run | Essential | Payables control (Chapter 6) |
+| User roles with different permissions | Essential | Separation of duties (Chapter 10) |
+| An audit trail of changes | Essential | Audit trail standard (Chapter 10) |
+| Access for your accountant | Essential | Monthly pack (Chapter 9) |
+| Budgets and variance reports | Preferred | Chapter 11 |
+| AI categorisation with review before posting | Preferred | Chapter 2, review on |
+| Data export in a standard format | Essential | So you can leave later |
+
+Ask your accountant which systems they work with; a system your accountant knows can save time for both of you.
+
+## Comparing candidates
+
+Score two or three candidates against your requirements using a free trial with synthetic data, not a sales demonstration. For each essential requirement, record pass or fail with a note; any fail on an essential removes the candidate. For preferred requirements, score 1 to 5. Record the data-handling terms and where data is stored, the price with the date you read it, and the notice period for leaving.
+
+## Planning the move
+
+A migration has five steps. Do not compress them.
+
+1. **Choose the switch-over date.** The start of a month, or better a quarter or year, after a completed close. Discuss it with your accountant.
+2. **Decide what history moves.** Usually opening balances at the switch-over date, open receivables and payables, and the chart of accounts. Detailed history often stays in the old system, kept readable for as long as your record-keeping rules require.
+3. **Map the chart of accounts.** Every old account maps to one new account. Write the map and have your accountant review it.
+4. **Load and check opening balances.** The new system's trial balance at the switch-over date must agree with the old system's closing figures, line by line.
+5. **Run in parallel for one month.** Record the first month in both systems and compare the results before relying on the new one alone.
+
+## Checks after the move
+
+After the parallel month, confirm: bank reconciliations agree in both systems; aged receivables and payables totals agree; user permissions are set as planned and old users removed; bank feeds are connected and the old ones closed; and your accountant has access. Keep the old system's records exported and readable, and note where they are in your records table.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A hypothetical cleaning company moving from spreadsheets to accounting software wrote its requirements first and found that one candidate could not give the bookkeeper and owner different permissions, which removed it. It chose a quarter start as the switch-over date, had its accountant review the chart-of-accounts map, and ran one month in parallel. The parallel month revealed one bank account whose feed had connected to the wrong account in the new system, which was corrected before the old spreadsheets were retired. The details are invented for illustration.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] Requirements are written, with essentials separated from preferences.
+- [ ] Candidates are tested with synthetic data; vendor claims are checked on their own pages with dates.
+- [ ] The switch-over date, history to move and chart-of-accounts map are agreed with the accountant.
+- [ ] Opening balances agree line by line; one month runs in parallel.
+- [ ] Old records are exported, readable and located in the records table.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Choosing from a demonstration instead of a trial with your own synthetic data.**
+- **Switching mid-month or before a close is complete.**
+- **No parallel month.** Errors appear later and are harder to trace.
+- **Losing access to the old records.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Any failed essential removes a candidate.
+- Switch over after a completed close.
+- Keep old records exported and readable.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Write your requirements table and score one candidate system on a trial with synthetic data.
+:::
+:::
+:::
+
+
+::: {.part-navy}
+# Chapter 16: Payroll Records and Controls
+
+::: {.chapter-tag}
+PART IV · CHAPTER 16
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Divide payroll work clearly with a qualified provider.
+- Check payroll input against approved records before sending.
+- Check payroll output before releasing payment.
+:::
+
+
+Paying people correctly is one of the most regulated activities in any business. Pay calculations, deductions, filings and payment dates are governed by employment and tax rules that vary by country and change often. This chapter does not explain those rules and gives no payroll, tax or employment advice. Most small businesses use a qualified payroll provider or accountant to run payroll. What the business itself must do well is keep accurate records, send correct information on time, and control the payments. That is what this chapter covers.
+
+## Who does what
+
+Write down the division of work with your payroll provider or accountant, and keep it with your records.
+
+| Task | Business | Payroll provider or accountant |
+|---|---|---|
+| Starter and leaver details | Collects and sends, with documents | Sets up and processes |
+| Hours, overtime and absences | Records and approves | Calculates pay |
+| Changes to pay rates | Decides and documents in writing | Applies |
+| Pay calculations, deductions, filings | — | Performs, under the applicable rules |
+| Payslips | Checks a sample each run | Produces |
+| Paying staff | Releases payment after approval | Provides the payment file or amounts |
+| Recording payroll in the books | Records from the provider's report | Advises on treatment |
+
+*Typical division; confirm yours in writing.*
+
+## The payroll input, checked before sending
+
+Most payroll errors start with the input: wrong hours, a missed starter, an old pay rate. Before each payroll run, the person sending the input checks it against the source records: timesheets or rosters approved by a manager; written records of any pay change; starter and leaver forms; and absence records. A second person reviews the input against the same records before it is sent. Record who prepared and who reviewed it.
+
+## Checking the payroll output
+
+When the provider returns the payroll report, check before payment is released:
+
+- **Headcount.** The number of people paid matches the current staff list; no leavers, no unknown names.
+- **Totals.** Total pay is close to last period's, and any large difference is explained by known changes (new starters, overtime, pay rises).
+- **Sample.** Two or three payslips are checked line by line against the input you sent.
+- **Bank details.** No change to any employee's bank details unless it was requested in writing and confirmed directly with the employee (Chapter 13 explains why).
+
+Only then is payment released, by the person with that authority, as part of a controlled run.
+
+## Privacy
+
+Payroll records contain some of the most sensitive personal data a business holds: pay, bank details, identity numbers, and sometimes health or family information related to absences. Restrict access to the people who need it, store records securely, send them only by channels agreed with your provider, and never paste them into AI tools that are not approved for that data. Retention periods for payroll records are set by law in many countries; confirm them with your adviser and record them in your records table.
+
+## Recording payroll in the books
+
+Post payroll to the books from the provider's report, using the accounts your accountant has advised. Reconcile the payroll bank payments with the report each run. Keep the report, the approval record and the bank confirmation together as the source documents for the entries.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A hypothetical restaurant with eight part-time staff used a payroll provider. One month, the payroll report showed nine people paid. The owner's headcount check found that a person who had left was still on the payroll because the leaver form had not been sent. The payment was held, the provider corrected the run, and the restaurant added "leaver form sent" to its leaving checklist with the date. The details are invented for illustration.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] The division of payroll work with the provider is written down.
+- [ ] Payroll input is prepared from approved records and reviewed by a second person.
+- [ ] Output is checked for headcount, totals, a sample of payslips and bank-detail changes before payment.
+- [ ] Payroll data is restricted, stored securely and never pasted into unapproved tools.
+- [ ] Payroll is recorded from the provider's report and reconciled each run.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Sending input from memory rather than approved records.**
+- **Releasing payment before checking the report.**
+- **Accepting a bank-detail change by email.**
+- **Treating payroll rules as something the business can work out alone.** Use a qualified provider or accountant.
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Most payroll errors start with the input.
+- Never accept an employee bank-detail change by email alone.
+- Payroll rules belong with a qualified provider or accountant.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Write your payroll division-of-work table and the output checks you will run before releasing the next payroll.
+:::
+:::
+:::
+
+
+::: {.part-navy}
+# Chapter 17: Stock and Cost Records for Product Businesses
+
+::: {.chapter-tag}
+PART IV · CHAPTER 17
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Keep the stock records a product business needs.
+- Count stock blind and investigate differences before adjusting.
+- Understand cost of goods sold in principle.
+:::
+
+
+The earlier chapters work for any business. A business that buys or makes goods to sell has an extra set of records to keep: what stock it holds, what that stock cost, and what happened to it. Without these records, the books cannot show the true cost of what was sold, and the margin (Chapter 12) is unreliable. This chapter covers the records and controls. How stock is valued and reported in your accounts follows rules your accountant applies; EB007 covers stock operations, such as reorder points, in depth.
+
+## The stock records you need
+
+| Record | What it holds | Why it matters |
+|---|---|---|
+| Item list | Each item with a code, description and unit | A consistent name for counting and costing |
+| Purchase records | Supplier invoices with quantities and unit costs | The cost of what came in |
+| Sales records | Quantities sold, by item | What went out |
+| Stock movements | Returns, write-offs, transfers, samples | Movements that are not sales |
+| Count records | Dated counts, signed by the counter | The physical check against the records |
+
+Each movement should have a document, just as each financial entry does (Chapter 1).
+
+## Counting stock
+
+A count compares what the records say you hold with what is physically there. Small businesses often count everything at year end and a rotating selection of items during the year.
+
+1. **Freeze movements** for the items being counted, or note any movement during the count.
+2. **Count blind:** the counter records what is there without seeing the expected figure.
+3. **Compare** the count with the records, item by item.
+4. **Investigate** differences above a value threshold before adjusting: a miscount, an unrecorded sale, a return not entered, or loss.
+5. **Adjust** the records only with an approved note, and keep the count sheet as the document.
+
+The count-variance sheet in the EB007 workbook uses this method with a value threshold.
+
+## Cost of goods sold, in principle
+
+The cost of the goods you sold in a period is, in simple terms:
+
+**Opening stock value + purchases − closing stock value.**
+
+*Worked example (synthetic):* opening stock valued at 4,000, purchases in the period of 9,000, closing stock valued at 3,500. Cost of goods sold = 4,000 + 9,000 − 3,500 = 9,500.
+
+This is the principle only. The method used to value stock, and what counts as part of its cost, follow accounting rules that your accountant applies. Your job is to give accurate quantities and purchase costs, so that the calculation rests on good records.
+
+## Controls that protect stock
+
+- **Receiving check:** goods received are checked against the order and the delivery note before the supplier invoice is approved (the three-way check, Chapter 6).
+- **Write-off approval:** damaged, expired or lost stock is written off only with an approved note.
+- **Access:** stock is stored where access is limited to the people who need it.
+- **Regular counts:** high-value or fast-moving items are counted more often.
+
+## Using AI tools carefully
+
+AI tools can help compare count sheets with records, list differences above a threshold, and draft notes for investigation. They must not decide adjustments or valuations. Use synthetic or redacted data when testing, and check every listed difference against the count sheet.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A hypothetical gift shop found that its gross margin seemed to fall each quarter. A full count showed that several items had been given away as samples at markets and never recorded as movements. The owner added a "samples" movement type with a simple record, and the next quarter's margin, based on corrected records, was more stable. The figures are invented for illustration.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] Every item has a code, and every movement has a document.
+- [ ] Counts are done blind, compared with records and investigated above a threshold.
+- [ ] Adjustments and write-offs need an approved note.
+- [ ] Stock valuation follows my accountant's advice; I supply accurate quantities and costs.
+- [ ] Receiving checks protect both stock and payables.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Adjusting records to match a count without investigating.**
+- **Unrecorded movements:** samples, staff use, damaged goods.
+- **Treating the cost-of-goods formula as a valuation method.** Valuation follows accounting rules.
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Every stock movement needs a document.
+- Adjust records only with an approved note.
+- Stock valuation follows your accountant's advice.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Run a blind count of ten items, compare it with your records, and investigate any difference above your threshold.
+:::
+:::
+:::
+
+
+::: {.part-navy}
+# Chapter 18: The Twelve-Month Finance Calendar
+
+::: {.chapter-tag}
+PART IV · CHAPTER 18
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Place every finance routine on a twelve-month calendar.
+- Give each routine an owner and an early reminder.
+- Measure whether the calendar is working.
+:::
+
+
+The routines in this book run at different speeds: some daily, some monthly, some once a year. Without a calendar, the slower ones are forgotten until they become urgent. This chapter puts them on one twelve-month calendar, so that the finance work of a small business is visible in advance and shared between the owner, the bookkeeper and the accountant.
+
+## The four rhythms
+
+| Rhythm | Routines | Chapters |
+|---|---|---|
+| Daily and weekly | Document capture; draft entries; payment runs; collection reminders | 3, 5, 6 |
+| Monthly | Close calendar; reconciliations; aging; management summary; monthly pack to the accountant; anomaly review | 4, 5, 7, 9, 13 |
+| Quarterly | Budget variance and forecast update; margin by product; control review; access review | 10, 11, 12 |
+| Annual | Budget for the next year; year-end preparation; software and supplier review; records retention review | 11, 14, 15 |
+
+## A sample calendar
+
+The calendar below is a hypothetical example for a business whose financial year matches the calendar year. Shift it to your own year-end, and add the deadlines your accountant gives you for your filings, which this book does not state.
+
+| Month | Monthly routines | Additional focus |
+|---|---|---|
+| January | Close December; monthly pack | Year-end pack to the accountant (Chapter 14) |
+| February | Close; pack | Review the accountant's questions and adjustments |
+| March | Close; pack | Quarterly review: variance, margin, controls |
+| April | Close; pack | Roll forward final opening balances when confirmed |
+| May | Close; pack | Supplier and bank-detail file review |
+| June | Close; pack | Quarterly review; mid-year forecast update |
+| July | Close; pack | Records retention review: delete what is due |
+| August | Close; pack | Software and subscriptions review |
+| September | Close; pack | Quarterly review |
+| October | Close; pack | Draft next year's budget from records |
+| November | Close; pack | Agree year-end checklist and dates with the accountant |
+| December | Close; pack | Quarterly review; final budget approval |
+
+*Hypothetical calendar.*
+
+## Owners and reminders
+
+Give every item on the calendar an owner and a reminder in a shared calendar. For each annual item, add a reminder two weeks before, so that preparation starts early. Review the calendar itself once a year, after the year-end, and add any routine that was forgotten.
+
+## Measuring the calendar
+
+Two simple measures show whether the calendar is working: the number of working days to complete the monthly close (Chapter 7), and the share of calendar items completed in the month they were due. If either slips for three months, look for the cause — too many routines for the hours available, an unclear owner, or a routine that is no longer needed — rather than simply working longer.
+
+## Closing note
+
+Good financial control in a small business is a set of steady habits: every entry has a document, every account is reconciled, every payment is approved, every question goes to a qualified professional, and AI tools draft while people decide. The calendar keeps those habits running when the business is busy, which is exactly when they matter most.
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Slow routines are forgotten without a calendar.
+- Add your accountant's filing deadlines to the calendar.
+- Review the calendar after each year-end.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Build your own twelve-month finance calendar with owners and reminders, starting from your financial year-end.
+:::
+:::
+:::
+
+
 # Appendix: Visual Guides
 
 Original diagrams for this edition. They show process logic only and contain no data.
@@ -1342,28 +2657,67 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix B: Case Studies (Hypothetical)
 
-All case studies are hypothetical. Names, businesses and figures are invented to illustrate the method and do not describe real results.
+All case studies are hypothetical. Names, businesses and figures are invented to illustrate the methods in this book and do not describe real results. None of them is tax, accounting or legal advice. Each case shows the problem, what the owner did, what the owner's own records showed, and the limits of what those records can prove.
 
 ## B1. A small café closes its month in three days
 
-**Original problem and existing process.** A hypothetical café reconciled each bank account in the first two days and cleared its unknown category weekly. The example is hypothetical.
+**Original problem and existing process.** A hypothetical café closed its books irregularly, often weeks after month end, so the owner rarely knew the month's results in time to act.
 
-**Result (hypothetical, in the example's own record).** Close took three days instead of nine in the owner's log over four months.
+**What the owner did.** The owner and the part-time bookkeeper agreed a five-day close calendar (Chapter 7), a weekly intake routine (Chapter 3) and a monthly pack for the accountant (Chapter 9).
 
-**Risks and limitations.** Tax questions still went to the accountant; the close does not replace advice.
+**Result (hypothetical, in the café's own record).** After three months, the close was completed within the calendar each month, and the management summary was ready by the fifth working day.
 
-**Human verification.** A named person checks each output against its source before use.
+**Risks and limitations.** Busy months and staff absence threatened the calendar; the owner added a named cover person for the reconciliation.
+
+**Human verification.** The owner signed off every summary; the accountant reviewed the adjustments quarterly.
 
 ## B2. A landscaping business queries each supplier mismatch
 
-**Original problem and existing process.** A hypothetical business matched invoices to orders and queried every mismatch before payment. The example is hypothetical.
+**Original problem and existing process.** A hypothetical landscaping business paid supplier invoices as they arrived, without matching them to orders and deliveries.
 
-**Result (hypothetical, in the example's own record).** Duplicate payments were stopped at the match step in the owner's record.
+**What the owner did.** The owner introduced the three-way check and a payment run with a hold list (Chapter 6). Every mismatch was queried before payment.
 
-**Risks and limitations.** A supplier who does not respond stops the match; a query log is needed.
+**Result (hypothetical, in the business's own record).** Several invoices in the first quarter were held for quantity differences; most were corrected by the suppliers before payment.
 
-**Human verification.** A named person checks each output against its source before use.
+**Risks and limitations.** The check depends on delivery notes being kept; the business added a step for drivers to photograph delivery notes on site.
 
+**Human verification.** The owner approved every payment run and the hold list.
+
+## B3. A contractor stops a fraudulent bank-detail change
+
+**Original problem and existing process.** A hypothetical building contractor accepted supplier bank-detail changes by email.
+
+**What the owner did.** After reading about common schemes (Chapter 13), the owner introduced a rule: every change confirmed by phone on a known number, and approved by a second person. Within weeks, an email asking for a change was checked by phone; the supplier had sent no such email.
+
+**Result (hypothetical, in the contractor's own record).** The payment went to the correct account, the attempt was reported to the bank, and the procedure was added to the team's induction.
+
+**Risks and limitations.** The control depends on people following it under time pressure; the monthly anomaly review checks that every change has a confirmation record.
+
+**Human verification.** The owner reviews the change log each month.
+
+## B4. A design studio learns from its first budget
+
+**Original problem and existing process.** A hypothetical design studio had no budget and judged each month by the bank balance.
+
+**What the owner did.** The owner built a budget from the previous year's records (Chapter 11), set a 10% variance threshold, and explained every line above it from evidence.
+
+**Result (hypothetical, in the studio's own record).** Software costs exceeded the budget in the first quarter because of tools added for one project. The owner added a rule requiring a budget note before any new subscription above a set amount.
+
+**Risks and limitations.** One year of history is a thin basis for a budget; the owner updated the forecast quarterly.
+
+**Human verification.** The owner confirmed every variance explanation before it entered the summary.
+
+## B5. A gift shop corrects its stock records
+
+**Original problem and existing process.** A hypothetical gift shop's margin appeared to fall every quarter, with no obvious reason.
+
+**What the owner did.** A blind count (Chapter 17) showed that items given away as samples at markets had never been recorded. The owner added a "samples" movement type and a write-off approval note.
+
+**Result (hypothetical, in the shop's own record).** The next quarter's margin, based on corrected records, was more stable.
+
+**Risks and limitations.** The earlier quarters' figures could not be fully reconstructed; the accountant advised on any correction needed.
+
+**Human verification.** The owner approved every adjustment, and the accountant reviewed the stock figures at year end.
 
 
 # References

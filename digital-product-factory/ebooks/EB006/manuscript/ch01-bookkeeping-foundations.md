@@ -31,6 +31,37 @@ Write the chart in one table with a short definition of each category. The defin
 4. Changes to a closed period are recorded as adjustments with a reason, not by editing the original.
 5. Access to banking and accounting files is limited to people who need it.
 
+
+## A starter chart of accounts
+
+The chart below is a simple, generic starting point for a small service business. It shows the structure only. Which accounts you need, their names, and how each item is treated for tax are decisions for you and your accountant; do not adopt this list without that conversation.
+
+| Group | Example accounts | What goes there |
+|---|---|---|
+| Income | Sales — services; Sales — products; Other income | Money earned from customers, by type |
+| Direct costs | Materials; Subcontractors | Costs that rise and fall with each sale |
+| Overheads | Rent; Software subscriptions; Insurance; Phone and internet; Professional fees; Travel | Running costs that do not depend on each sale |
+| Assets | Bank account; Cash; Money owed by customers; Equipment | What the business owns or is owed |
+| Liabilities | Money owed to suppliers; Loans; Amounts set aside for obligations | What the business owes |
+| Equity | Owner's capital; Owner's drawings | The owner's stake in the business |
+
+*Generic structure for illustration.* Write a one-line definition for every account, with two or three examples of what belongs in it. The definitions are what make categorisation consistent, whether a person or a tool suggests the category.
+
+## One document behind every record
+
+The rule "every entry has a source document" becomes practical when you know which document each kind of entry needs.
+
+| Entry | Source document | Where it is kept |
+|---|---|---|
+| Sale | Invoice issued (with a sequential number) | Sales folder by month |
+| Payment received | Bank statement line, matched to the invoice | Bank folder by month |
+| Purchase | Supplier invoice or receipt | Purchases folder by month |
+| Payment made | Bank statement line, matched to the supplier invoice | Bank folder by month |
+| Expense claim | Claim form with receipts attached | Expenses folder by month |
+| Adjustment | A short written note explaining it, approved by the owner | Adjustments folder |
+
+An entry without a document is not a record; it is a guess. Mark it "document missing" and chase the document, rather than leaving it uncategorised.
+
 ## Hypothetical example
 
 *A hypothetical design studio ("Pixel & Pine", a fictional name) had its costs spread across four categories in different spreadsheets. After defining the chart and writing the control rules, the owner found that software subscriptions had been recorded under three different names. The chart resolved the naming, and the first clean month took less time to close than the previous one.*

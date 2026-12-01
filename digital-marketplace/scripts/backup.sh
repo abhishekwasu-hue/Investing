@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Usage: DATABASE_URL=postgresql://user:pw@host/db STORAGE_ROOT=/path BACKUP_DIR=/path ./scripts/backup.sh
 set -euo pipefail
+# NOTE: pg_dump major version must equal the server's (a newer pg_dump emits SET commands older servers reject).
 : "${DATABASE_URL:?}" "${BACKUP_DIR:?}"
 ts=$(date -u +%Y%m%dT%H%M%SZ)
 mkdir -p "$BACKUP_DIR"

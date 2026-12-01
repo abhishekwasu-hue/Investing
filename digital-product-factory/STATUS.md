@@ -148,3 +148,8 @@ Older entries in this file are a dated history. Where they conflict with this se
 - Worked arithmetic recomputed: 26/26 PASS. EPUBCheck 0/0; ZIP clean; manifest refreshed; workbook fixtures 113/113.
 - Gate status: EB001, EB002, EB003 PASS; EB004–EB010 FAIL (short by 54–60).
 
+## 1 Dec 2026 milestone: EB004 passes the 100-page gate
+- EB004: chapters 1–10 deepened with worked tools; six chapters added (local and word of mouth; promotions and margin; budget and annual plan; website as a sales tool; retention; freelancers and agencies); Appendix B rewritten with five fuller hypothetical cases. 105 rendered pages; 100 substantive (strict 88).
+- Arithmetic 17/17 recomputed; one rounding error found and corrected before commit. EPUBCheck 0/0; ZIP clean; manifest refreshed.
+- Gate status: EB001–EB004 PASS; EB005–EB010 FAIL.
+

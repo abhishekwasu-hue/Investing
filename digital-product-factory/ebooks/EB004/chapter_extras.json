@@ -9,7 +9,13 @@
   "7": "III",
   "8": "III",
   "9": "III",
-  "10": "IV"
+  "10": "IV",
+  "11": "IV",
+  "12": "IV",
+  "13": "IV",
+  "14": "IV",
+  "15": "IV",
+  "16": "IV"
  },
  "1": {
   "objectives": [
@@ -140,5 +146,83 @@
    "Plan the next test before the cycle ends."
   ],
   "assignment": "Complete the 90-day summary sheet for your business, including the exit check and the next test."
+ },
+ "11": {
+  "objectives": [
+   "Ask for reviews consistently and within platform rules.",
+   "Reply to positive, mixed and negative reviews without disclosing details.",
+   "Track referrals, partnerships and event contacts."
+  ],
+  "takeaways": [
+   "Ask every customer the same way, at the same point.",
+   "Never reward, write or edit reviews.",
+   "Word-of-mouth measures change slowly; compare quarters."
+  ],
+  "assignment": "Write your review request message and three reply templates (positive, mixed, negative), then set up a referral-source column in your enquiry log."
+ },
+ "12": {
+  "objectives": [
+   "Calculate the extra sales a discount must produce.",
+   "Choose an offer type that protects margin.",
+   "Measure a promotion by gross profit and the weeks after."
+  ],
+  "takeaways": [
+   "A discount comes entirely out of margin.",
+   "Every promotion has one purpose, written terms and an end date.",
+   "Revenue alone does not show whether a promotion worked."
+  ],
+  "assignment": "Using your own gross margin, calculate the extra sales needed for a 10% and a 20% discount, and design one alternative offer with written terms."
+ },
+ "13": {
+  "objectives": [
+   "Estimate customer gross profit from your own records.",
+   "Set a ceiling on the cost of winning a new customer.",
+   "Plan the year's marketing around your business's seasons."
+  ],
+  "takeaways": [
+   "Compare each channel's cost per new customer with the ceiling.",
+   "Budget hours as carefully as money.",
+   "Move tests into proven work only after two quarters of evidence."
+  ],
+  "assignment": "Estimate customer gross profit with your own figures, set a ceiling, and fill a four-quarter marketing calendar for your business."
+ },
+ "14": {
+  "objectives": [
+   "Structure each page to answer 'Is this for me?' and 'What next?'",
+   "Design an enquiry form that asks only what you need.",
+   "Run a monthly website review and track the enquiry rate."
+  ],
+  "takeaways": [
+   "The enquiry form is the most important element on the site.",
+   "Check speed, readability and links on a phone yourself.",
+   "A page with many visits and few enquiries is the first to improve."
+  ],
+  "assignment": "Rewrite the first screen of your home page using your one-line offer and one call to action, and cut your enquiry form to the fields in the chapter's table."
+ },
+ "15": {
+  "objectives": [
+   "Define and calculate your repeat rate.",
+   "Group customers by recency and number of purchases.",
+   "Write a post-purchase sequence and a win-back message."
+  ],
+  "takeaways": [
+   "Small changes in repeat rate are worth calculating.",
+   "Lapsed regulars are often the most valuable group to contact.",
+   "Find out why customers left before offering a discount."
+  ],
+  "assignment": "Calculate your repeat rate from your records, divide customers into the four groups, and draft a win-back message for lapsed regulars."
+ },
+ "16": {
+  "objectives": [
+   "Write a brief that lets proposals be compared.",
+   "Recognise warning signs in marketing proposals.",
+   "Keep ownership of accounts, files and lists."
+  ],
+  "takeaways": [
+   "Start with a defined piece of work.",
+   "Nobody can guarantee rankings or results.",
+   "Suppliers get access, never ownership."
+  ],
+  "assignment": "Write a one-page brief for the part of your marketing you most want help with, using the sections in the chapter's table."
  }
 }

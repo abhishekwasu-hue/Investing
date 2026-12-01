@@ -39,6 +39,38 @@ The [FACT n] marks give the checker a direct route to each source.
 
 One well-made piece can become several formats. Repurpose by changing the format and the depth for each channel, not by reposting the same words. A checklist can become an email, a short video script and a social post, each answering a different part of the same question.
 
+
+## One month of content, planned
+
+The table shows a hypothetical month for the garden-design business from Chapter 1, with three pillars and one primary channel plus a monthly email. Each piece has a pillar, a format, a source and a check.
+
+| Week | Pillar | Piece | Source material | Check before publishing |
+|---|---|---|---|---|
+| 1 | Small-space ideas | Short post with one photo | Own project, client permission held | Plant names checked against the planting plan |
+| 2 | Low-maintenance plants | Carousel of four plants | Supplier labels and own notes | Care claims match the supplier label |
+| 3 | Before and after | Two photos and a short story | Project record | Client approval of the wording |
+| 4 | Small-space ideas | Answer to a common question | Enquiry log (anonymised) | Answer matches the current offer |
+| End of month | All | Email: the month's best piece plus one tip | Published pieces | Links and dates checked |
+
+Planning a month at a time keeps each week's work small. Write the month's plan in the first planning session, then produce pieces in batches during one production block (Chapter 4's production cycle).
+
+## The content brief
+
+Every piece starts from a short brief, whether you write it yourself or ask an AI tool to draft it.
+
+- **Pillar and purpose:** which pillar, and what the reader should do or know afterwards.
+- **Audience card line:** the problem or phrase from the card that this piece addresses.
+- **Source:** the material the piece is built from.
+- **Format and length:** the template and the word or character limit.
+- **Claims:** any claim, with its line in the claims register (Chapter 6).
+- **Call to action:** one next step for the reader.
+
+A brief takes five minutes and prevents the most common problem with AI-drafted content: a well-written piece that says nothing the business can stand behind.
+
+## One piece, repurposed properly
+
+Take one before-and-after story. The full version goes on the website with photos. A shorter version, with one photo and three sentences, goes to the social channel. A two-line summary with a link goes into the monthly email. Each version is written for its format, not copied, and each repeats only the facts in the original. If a fact changes, update the original first, then the versions.
+
 ## Hypothetical example
 
 *A hypothetical online spice merchant ("Saffron Lane", a fictional name) chose three pillars: storing spices, cooking with whole spices, and ordering in bulk. Each piece had a brief and a [FACT] list. The owner removed two drafts because their facts could not be traced to product data. The remaining pieces were logged with dates so that enquiries could be compared by pillar in the review.*

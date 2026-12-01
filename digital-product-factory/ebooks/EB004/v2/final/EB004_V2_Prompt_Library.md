@@ -78,3 +78,21 @@ Return the answer as short labelled sections, in plain text.
 ```
 
 Status: UNTESTED in this environment.
+
+## Prompt 9 (source: ch11-local-and-word-of-mouth-marketing.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Draft a reply to the review below in under 80 words, in the voice described. Acknowledge the specific point raised. Do not argue, do not mention any personal or job details, and do not promise a refund or compensation. Offer to continue the conversation directly. Voice: [paste voice card summary] Review: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 10 (source: ch15-retention-and-repeat-business.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Using only the facts below, draft a short follow-up message (under 90 words) for a customer [number] days after their first purchase. Include one practical tip from the tips list. Do not offer a discount unless the offers list includes one. Purchase: [paste product or service] Tips list: [paste] Offers list: [paste or NONE]
+```
+
+Status: UNTESTED in this environment.

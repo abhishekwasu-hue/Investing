@@ -65,6 +65,24 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
+
+## A filled ninety-day plan, with hours
+
+The phases above describe what to do. The plan below shows how it might look for a hypothetical two-person bakery with about four hours a week for marketing. Hours are planned, not promised; record the actual hours at each weekly review.
+
+| Weeks | Phase | Main tasks | Hours per week | Output at the end |
+|---|---|---|---|---|
+| 1–2 | Foundation | Audit (Chapter 1); audience card from enquiries and five conversations; offer statement in three lengths | 4 | One-page system, audience card, offer statement |
+| 3 | Foundation | Voice card; claims register with existing claims; measure definitions | 4 | Voice card, register, three written measures |
+| 4–6 | Production | Month's content plan; first batch of pieces; email welcome sequence | 4 | Four weeks of content scheduled; sequence live |
+| 7–10 | Publishing | Weekly publishing; weekly measure recording; monthly email | 3 | Eight weeks of measures recorded |
+| 11 | Test | One test card (subject line or offer wording), within the normal send | 4 | Test result against the pre-set rule |
+| 12–13 | Decide | Review the measures; keep, change or stop each channel; write next quarter's plan | 4 | Summary sheet and next quarter's one-page plan |
+
+*Hypothetical plan.* About 48 planned hours over thirteen weeks. If the bakery's busy season falls in the middle, move the test to a quieter week; keep the order of the phases.
+
+**What to do when the plan slips.** If production takes longer than planned, cut the number of pieces, not the approval step. If measures are missing for a week, record the gap and its reason rather than estimating the numbers afterwards.
+
 ## Hypothetical example
 
 *A hypothetical independent tutor ("Maya Chen", a fictional name) ran this cycle. Phase 2 reached 84% of the planned cadence, and her exit check passed. Her one test compared two booking-page headlines; the result was unclear at the planned volume. Her decision was to keep the primary channel and run a test on the enquiry reply instead, with a clear minimum volume set in advance.*
@@ -75,7 +93,3 @@ Return the answer as short labelled sections, in plain text.
 - [ ] The 90-day summary sheet is updated at the end of each phase.
 - [ ] Every decision is written with its reason.
 - [ ] The next cycle's single test is planned before this cycle ends.
-
-## Closing note
-
-A marketing system is a set of habits with records: a clear audience, an honest offer, a steady cadence, checked claims, measured results and written decisions. AI makes the habits faster to run; it does not replace them.

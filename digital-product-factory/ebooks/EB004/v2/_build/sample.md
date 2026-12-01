@@ -2,7 +2,7 @@
 
 This playbook is a system for small business marketing with AI support. It covers the whole cycle: who the audience is, what the offer says, how content is produced and distributed, how measurement is set up, and how claims and brand standards are governed.
 
-It goes beyond the function overview in EB001 (Chapter 6) and the workflow recipes in EB003. Where those show single tasks, this book shows how the tasks fit together into a repeatable marketing cycle with decisions and limits.
+It goes beyond the function overview in EB001 (Chapter 6) and the workflow recipes in EB003. Where those show single tasks, this book shows how the tasks fit together into a repeatable marketing cycle with decisions and limits. Later chapters cover local and word-of-mouth marketing, promotions that protect margin, the annual budget and plan, the website as a sales tool, retention and repeat business, and working with freelancers and agencies.
 
 **How to use it.** Read Chapters 1–3 before producing anything. Then run the 90-day plan in Chapter 10, one channel at a time, and make the keep, change or stop decision with the measures set up in Chapter 8.
 
@@ -98,6 +98,35 @@ Every factual claim in marketing material must trace to one of three sources:
 - a statement you have verified on a primary page, with its date.
 
 Anything else is removed or replaced with a question for the owner. AI tools generate plausible claims readily; this rule is what prevents them reaching customers. Chapter 6 gives the claims register.
+
+
+## Auditing your current marketing in thirty minutes
+
+Before building anything new, record what you already do. For each of the five parts of the system, answer three questions in a sentence each: what exists now, what is missing, and what one change would make the biggest difference.
+
+| Part | What exists now | What is missing | One change |
+|---|---|---|---|
+| Audience | | | |
+| Offer and positioning | | | |
+| Content | | | |
+| Channels | | | |
+| Measurement | | | |
+
+Most small businesses find that content and channels have had the most effort and measurement the least. That pattern explains a common complaint: "we post a lot and nothing happens". Without measurement there is no way to tell which effort works, so effort tends to grow while results stay unclear.
+
+## The system on one page
+
+Once the audit is done, write the system on one page. Keep it visible and update it each quarter.
+
+- **Audience:** the one primary audience card (Chapter 2).
+- **Offer:** the offer statement and the three proof points you may use (Chapter 3).
+- **Content:** the three to five pillars and the monthly production cycle (Chapter 4).
+- **Channel:** the one primary channel and its cadence, plus email as the owned channel (Chapter 5).
+- **Governance:** the claims register and the approval step (Chapter 6).
+- **Measures:** the three layers and their written definitions (Chapter 7).
+- **Tests:** the current test card and its spend cap (Chapter 8).
+
+**Filled example (hypothetical).** A two-person garden-design business writes: *Audience* — homeowners with a small back garden who want low maintenance; *Offer* — a fixed-price design with a planting plan they can install themselves; *Content* — three pillars: small-space ideas, low-maintenance plants, before-and-after projects with client permission; *Channel* — a local social group plus a monthly email; *Governance* — every plant claim checked against the supplier's label; *Measures* — enquiries per month, quote rate, acceptance rate; *Test* — two versions of the email subject line, capped at the normal monthly send.
 
 ## A hypothetical example
 
@@ -224,6 +253,39 @@ If you have several audiences, pick one for the 90-day cycle. Use these criteria
 - you already have evidence of their questions.
 
 Record the choice and the reason. Revisit it at the end of the cycle.
+
+
+## A filled audience card
+
+The card below is a hypothetical example for a mobile bicycle-repair business. Every line comes from the owner's own material: enquiry emails, call notes and reviews.
+
+| Field | Entry |
+|---|---|
+| Who they are | Commuters who cycle to work three or more days a week |
+| The problem in their words | "I can't be without my bike for three days while a shop fixes it" |
+| What they have tried | Local shops with long waits; fixing it themselves with video guides |
+| What makes them choose | Repair at home or work, on a date they choose |
+| What makes them hesitate | Price compared with a shop; whether parts are in stock |
+| Where they look for help | Local commuter groups, search for "bike repair near me" |
+| Words to use | "Back on the road the same day", "at your door" |
+| Words to avoid | Technical jargon about components |
+
+Notice that the card contains no invented statistics and no guesses about age or income. It describes a situation and a problem, because that is what the owner can evidence.
+
+## Talking to customers: a short interview guide
+
+Reading your own material is the start. Short conversations with five recent customers add depth. Ask permission, keep each conversation to about fifteen minutes, and take notes in their words.
+
+1. What were you trying to get done when you first looked for help?
+2. What else did you consider, including doing nothing?
+3. What nearly stopped you from going ahead?
+4. What made you choose us in the end?
+5. What happened afterwards — what changed?
+6. If you described us to a friend, what would you say?
+7. Was there anything confusing or annoying about the process?
+8. Is there anything you wish we offered?
+
+**Synthesising five conversations.** Put every answer into a table, one row per customer. Then look across the rows for the same idea in different words. A phrase that appears in three or more conversations is a strong candidate for the audience card. A phrase that appears once is interesting, but not yet evidence. An AI tool can group the answers (use the prompt above), but you decide which groups are real.
 
 
 ::: {.example}

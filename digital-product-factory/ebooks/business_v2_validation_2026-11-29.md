@@ -2,7 +2,7 @@
 |---|---|---|---|---|---|---|---|---|
 | EB002 | 104 | 19628 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
 | EB003 | 112 | 20706 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (14 entries) | OK (10 checked) |
-| EB004 | 50 | 8036 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+| EB004 | 105 | 19472 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
 | EB005 | 48 | 7978 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
 | EB006 | 49 | 7985 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
 | EB007 | 48 | 7984 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |

@@ -39,6 +39,25 @@ Hold a weekly ten-minute review of the measures and a monthly review of the deci
 - **Change** when response is healthy but outcome is weak; change the offer or the next step first, not the channel.
 - **Stop** when both response and outcome stay weak after two changes.
 
+
+## The one-page monthly marketing report
+
+Measures are useful only when they are read and acted on. Put them on one page each month, in the same layout, so that months can be compared at a glance.
+
+| Section | What to write |
+|---|---|
+| Headline | One sentence: the most important change this month and its likely cause, marked "observed" or "traced" |
+| Funnel | Visits, enquiries, quotes, accepted, with the rates and last month's figures beside them |
+| Channels | Enquiries by source (as reported or tracked), and hours spent on each channel |
+| Content | Pieces published, and the one that brought the most enquiries or replies |
+| Tests | Any test card that ended, its result against the pre-set rule, and the decision |
+| Claims and approvals | Any claim corrected or withdrawn, and any piece published without approval |
+| Decisions | Up to three: what to keep, change or stop next month, with an owner and a date |
+
+Keep each report in one folder with the month in the file name. After a quarter, read the three reports together before the quarterly review (Chapter 13); patterns that are invisible month to month often appear across three.
+
+An AI tool can draft the report from your measure sheet (use the prompt above), but you write the headline and the decisions. Those are judgements about your business, and they are the part of the report that matters most.
+
 ## Prompt: Summarise the weekly measures
 
 **Prompt (untested in this environment):**
@@ -49,6 +68,42 @@ Here are my measures for eight weeks (table below), with each measure's definiti
 ```
 
 Recalculate the averages yourself, using the worksheet in this package.
+
+
+## A worked funnel from the measurement workbook
+
+The measurement workbook supplied with this book (sheet Weekly measures) contains eight weeks of synthetic data. Adding the weeks together gives a simple funnel.
+
+| Stage | Eight-week total | Rate from the previous stage |
+|---|---|---|
+| Website visits | 3,390 | — |
+| Enquiries | 179 | 5.28% of visits |
+| Quotes sent | 72 | 40.2% of enquiries |
+| Quotes accepted | 30 | 41.7% of quotes |
+
+*Synthetic data from the workbook; rates calculated from the totals.* Overall, 30 of 3,390 visits became customers, or 0.88%.
+
+Reading the funnel this way shows where to work. In this example, fewer than half of enquiries receive a quote. Before spending more to attract visits, the owner should find out why: are the enquiries outside the offer, is the response slow, or is the quote process too heavy? Improving the weakest stage usually costs less than filling the top of the funnel.
+
+Note that rates calculated from eight-week totals can differ from the average of the weekly rates, because busy weeks carry more weight in the totals. Choose one method, write it on the measure definition, and use it every time.
+
+## Writing a measure definition
+
+Every measure needs a written definition, so that the number means the same thing each month. Use these fields.
+
+| Field | Example: enquiry rate |
+|---|---|
+| Name | Enquiry rate |
+| Definition | Enquiries received ÷ website visits, for the same week |
+| Source of each number | Enquiries: the enquiry log. Visits: the website analytics report, same date range |
+| Counting rules | Count an enquiry once, even if the person writes twice; exclude spam |
+| When recorded | Every Monday, for the previous Monday to Sunday |
+| Owner | The person who records it |
+| Known limits | Visits include people who were never potential customers |
+
+## Reading a change honestly
+
+When a measure moves, ask three questions before deciding it was caused by your marketing: Did anything else change in the same period (a price, a season, a competitor, a website problem)? Is the change larger than the normal week-to-week movement you have already seen? Has it lasted more than one or two weeks? If the answers are unclear, record the change as "observed" rather than "caused", and keep watching.
 
 ## Hypothetical example
 

@@ -11,7 +11,7 @@ Per-page detail: ebooks/EBxxx/qa/PAGE_LEDGER_2026-12-01.md.
 | EB001 | 126 | 116 | 97 | PASS |
 | EB002 | 104 | 100 | 93 | PASS |
 | EB003 | 112 | 108 | 106 | PASS |
-| EB004 | 50 | 46 | 41 | FAIL (short by 54) |
+| EB004 | 105 | 100 | 88 | PASS |
 | EB005 | 48 | 43 | 37 | FAIL (short by 57) |
 | EB006 | 49 | 44 | 40 | FAIL (short by 56) |
 | EB007 | 48 | 44 | 39 | FAIL (short by 56) |

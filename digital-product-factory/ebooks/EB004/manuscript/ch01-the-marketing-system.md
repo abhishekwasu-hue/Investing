@@ -28,6 +28,35 @@ Every factual claim in marketing material must trace to one of three sources:
 
 Anything else is removed or replaced with a question for the owner. AI tools generate plausible claims readily; this rule is what prevents them reaching customers. Chapter 6 gives the claims register.
 
+
+## Auditing your current marketing in thirty minutes
+
+Before building anything new, record what you already do. For each of the five parts of the system, answer three questions in a sentence each: what exists now, what is missing, and what one change would make the biggest difference.
+
+| Part | What exists now | What is missing | One change |
+|---|---|---|---|
+| Audience | | | |
+| Offer and positioning | | | |
+| Content | | | |
+| Channels | | | |
+| Measurement | | | |
+
+Most small businesses find that content and channels have had the most effort and measurement the least. That pattern explains a common complaint: "we post a lot and nothing happens". Without measurement there is no way to tell which effort works, so effort tends to grow while results stay unclear.
+
+## The system on one page
+
+Once the audit is done, write the system on one page. Keep it visible and update it each quarter.
+
+- **Audience:** the one primary audience card (Chapter 2).
+- **Offer:** the offer statement and the three proof points you may use (Chapter 3).
+- **Content:** the three to five pillars and the monthly production cycle (Chapter 4).
+- **Channel:** the one primary channel and its cadence, plus email as the owned channel (Chapter 5).
+- **Governance:** the claims register and the approval step (Chapter 6).
+- **Measures:** the three layers and their written definitions (Chapter 7).
+- **Tests:** the current test card and its spend cap (Chapter 8).
+
+**Filled example (hypothetical).** A two-person garden-design business writes: *Audience* — homeowners with a small back garden who want low maintenance; *Offer* — a fixed-price design with a planting plan they can install themselves; *Content* — three pillars: small-space ideas, low-maintenance plants, before-and-after projects with client permission; *Channel* — a local social group plus a monthly email; *Governance* — every plant claim checked against the supplier's label; *Measures* — enquiries per month, quote rate, acceptance rate; *Test* — two versions of the email subject line, capped at the normal monthly send.
+
 ## A hypothetical example
 
 *A hypothetical home-baking supplies shop ("Crumb & Tin", a fictional name) ran three promotions in a month with no common audience definition. The owner wrote one audience paragraph: home bakers who buy monthly, mostly through a phone, and who ask about delivery before buying. The next promotion used that paragraph in every prompt, and the offer was restated to answer the delivery question. Results are not reported here, because this example is hypothetical.*

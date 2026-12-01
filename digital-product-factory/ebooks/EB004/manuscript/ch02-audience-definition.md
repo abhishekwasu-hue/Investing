@@ -48,6 +48,39 @@ If you have several audiences, pick one for the 90-day cycle. Use these criteria
 
 Record the choice and the reason. Revisit it at the end of the cycle.
 
+
+## A filled audience card
+
+The card below is a hypothetical example for a mobile bicycle-repair business. Every line comes from the owner's own material: enquiry emails, call notes and reviews.
+
+| Field | Entry |
+|---|---|
+| Who they are | Commuters who cycle to work three or more days a week |
+| The problem in their words | "I can't be without my bike for three days while a shop fixes it" |
+| What they have tried | Local shops with long waits; fixing it themselves with video guides |
+| What makes them choose | Repair at home or work, on a date they choose |
+| What makes them hesitate | Price compared with a shop; whether parts are in stock |
+| Where they look for help | Local commuter groups, search for "bike repair near me" |
+| Words to use | "Back on the road the same day", "at your door" |
+| Words to avoid | Technical jargon about components |
+
+Notice that the card contains no invented statistics and no guesses about age or income. It describes a situation and a problem, because that is what the owner can evidence.
+
+## Talking to customers: a short interview guide
+
+Reading your own material is the start. Short conversations with five recent customers add depth. Ask permission, keep each conversation to about fifteen minutes, and take notes in their words.
+
+1. What were you trying to get done when you first looked for help?
+2. What else did you consider, including doing nothing?
+3. What nearly stopped you from going ahead?
+4. What made you choose us in the end?
+5. What happened afterwards — what changed?
+6. If you described us to a friend, what would you say?
+7. Was there anything confusing or annoying about the process?
+8. Is there anything you wish we offered?
+
+**Synthesising five conversations.** Put every answer into a table, one row per customer. Then look across the rows for the same idea in different words. A phrase that appears in three or more conversations is a strong candidate for the audience card. A phrase that appears once is interesting, but not yet evidence. An AI tool can group the answers (use the prompt above), but you decide which groups are real.
+
 ## Hypothetical example
 
 *A hypothetical independent bookbinder ("Ruth Adeyemi", a fictional name) had two audiences: gift buyers and writers who self-publish. She read 25 enquiries. Gift buyers asked about delivery dates and personalisation; writers asked about paper weights and cost per copy. She chose gift buyers for the first cycle because her delivery questions were answerable from her existing policy, while the paper questions needed a supplier conversation she had not yet had.*

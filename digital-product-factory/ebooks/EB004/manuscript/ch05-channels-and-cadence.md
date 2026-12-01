@@ -43,6 +43,37 @@ Search visibility grows slowly and rewards pages that answer specific questions 
 
 Paid promotion can test an offer quickly, but it is covered in Chapter 7 with spend caps, test design and stop rules. Do not start paid promotion before the offer statement and the measurement plan are complete.
 
+
+## Choosing the primary channel: a worked scoring
+
+Score each candidate channel from 1 to 5 on four criteria, using evidence where you have it. The weights below are an example; set your own before scoring.
+
+| Criterion | Weight | Local social group | Search listing | Video platform |
+|---|---|---|---|---|
+| Audience is there (from the audience card) | 0.40 | 5 | 4 | 2 |
+| Time to produce per week | 0.25 | 4 | 5 | 2 |
+| Evidence of enquiries so far | 0.20 | 3 | 4 | 1 |
+| Cost | 0.15 | 5 | 5 | 4 |
+| **Weighted score** | | **4.35** | **4.40** | **2.10** |
+
+*Hypothetical scores.* Weighted score = sum of weight × score. In this example the search listing and the local group are close, and both are far ahead of video. A close result is a reason to choose the one you can sustain, and review after a quarter.
+
+## The email welcome sequence
+
+Email is the channel you own. When someone joins your list, a short, planned sequence makes the first impression consistent. A five-message sequence for a service business might be:
+
+1. **On joining:** thank them, say what they will receive and how often, and deliver anything you promised.
+2. **Day 3:** the most useful piece of content for the audience's main problem.
+3. **Day 7:** how you work, in plain steps, with prices or a price range if you publish them.
+4. **Day 14:** a short case story with client permission.
+5. **Day 21:** an invitation to the next step (a call, a booking, a question), with no pressure.
+
+Check every message against the claims register before it goes live. Make sure your list practices meet the consent and unsubscribe rules that apply where your audience lives; these differ between countries.
+
+## Search listings without guesswork
+
+For many local businesses, a free business listing on a map or search service is the channel closest to the moment of need. Keep the listing accurate: name, address or service area, hours, phone, services and prices where shown. Check it every month, because hours and services change. Reply to reviews (Chapter 11) and add photos of real work. Do not create listings for locations you do not serve.
+
 ## Hypothetical example
 
 *A hypothetical tailor ("Anil Verma", a fictional name) scored channels and chose a mailing list as the primary channel and his Instagram posts as secondary. He committed to one email every second Thursday, and to two posts a week showing finished garments with the fabric source noted. In the first cycle he missed three emails; the log showed that he had been waiting for photos. He changed the process to take photos at fitting, not later.*

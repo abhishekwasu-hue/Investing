@@ -44,6 +44,35 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Check the minimum volume yourself; the tool does not know your conversion rate.
 
+
+## A test card, filled in
+
+The test card below is a hypothetical example for a monthly email to a list of about 1,200 subscribers.
+
+| Field | Entry |
+|---|---|
+| Question | Does a subject line that names the customer's problem get more replies than one that names the offer? |
+| Version A | "Spring booking now open" |
+| Version B | "Is your garden ready for spring?" |
+| What changes | Subject line only; body, sender, time and list are the same |
+| Primary measure | Replies and bookings per 100 recipients, counted for 7 days |
+| Minimum volume | Each version sent to at least 500 recipients |
+| Decision rule (set in advance) | Adopt B only if its bookings per 100 recipients are at least half a booking higher than A's, and replies point the same way; otherwise record "no clear difference" |
+| Spend cap | None beyond the normal send |
+| Dates | Send date, and the date the result is read |
+
+*Hypothetical test.* The decision rule is written before the test is sent, so that the result cannot be reinterpreted afterwards.
+
+## Why the decision rule matters more than the result
+
+Small tests often produce small differences. A difference of one or two responses can come from chance, from the day the message arrived, or from one person forwarding it. The decision rule protects you from adopting a change that is not real. If the result does not meet the rule, record "no clear difference" and keep the current version. That is a useful result: it tells you the change did not matter much, so you can stop thinking about it.
+
+For decisions with larger stakes, such as a change in price or a large spend, a simple rule may not be enough. Run the test longer, repeat it, or take advice from someone experienced in testing before committing.
+
+## Reading spend-capped results
+
+For a paid test, record four numbers at the end: spend, impressions or reach as reported by the platform, clicks, and enquiries you can trace to the test (by a link or the "where did you hear about us" question). Calculate cost per enquiry = spend ÷ traced enquiries. Compare it with what an enquiry is worth to you (Chapter 13 shows how to estimate this). If the test cannot be traced to enquiries at all, record that, and do not extend the spend on the strength of clicks alone.
+
 ## Hypothetical example
 
 *A hypothetical dog-grooming studio ("Paws & Brush", a fictional name) tested two headlines for a booking page with a fixed cap set in advance. The test ran for the planned period. Neither version reached the minimum number of bookings, so the owner recorded the result as unclear and kept the original headline, rather than declaring a winner from a small difference.*

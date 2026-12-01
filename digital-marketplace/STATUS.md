@@ -20,5 +20,6 @@
 | Password reset (signed single-use code by email; console mailer in dev, SMTP when configured — SMTP path untested) + UI | Done, tested with console mailer |
 | Personalised PDF watermark (attribute `watermark: true`; footer with buyer email + order no.) | Done, tested; deterrence only |
 | Licence-key verification endpoint (`POST /api/license/verify`; keys revoked on refund) | Done, tested; no per-machine activation limits |
+| Admin UI: product create (+file/cover upload), orders + refund, categories, homepage, moderation/publish | Done, browser-tested (create→review→publish→public) |
 | Docker/CI/nginx/backup scripts | Written; backup/restore executed; CI executed and green on GitHub Actions; Docker not executed (no daemon available) |
 Next: owner decisions in QUESTIONS.md; wire Razorpay test mode; Redis rate limit + Celery; admin category/CMS UI; LLM provider; then production hardening.

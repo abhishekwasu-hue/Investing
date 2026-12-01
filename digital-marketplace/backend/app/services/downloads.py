@@ -26,8 +26,8 @@ def watermark_pdf(src_path, text: str) -> bytes:
 
     from pypdf import PdfReader, PdfWriter
     from reportlab.pdfgen import canvas
-    rd, wr = PdfReader(str(src_path)), PdfWriter()
-    for page in rd.pages:
+    wr = PdfWriter(clone_from=str(src_path))  # pages belong to the writer before they are modified (required by pypdf >= 7)
+    for page in wr.pages:
         w, h = float(page.mediabox.width), float(page.mediabox.height)
         buf = io.BytesIO()
         c = canvas.Canvas(buf, pagesize=(w, h))
@@ -37,7 +37,6 @@ def watermark_pdf(src_path, text: str) -> bytes:
         c.save()
         buf.seek(0)
         page.merge_page(PdfReader(buf).pages[0])
-        wr.add_page(page)
     out = io.BytesIO()
     wr.write(out)
     return out.getvalue()

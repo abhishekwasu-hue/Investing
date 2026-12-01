@@ -100,3 +100,23 @@ test("admin: homepage CMS edits the storefront hero without code changes", async
   await page.goto("/admin"); await page.getByRole("tab", { name: "Homepage" }).click(); await page.getByLabel("en headline").fill(""); await page.getByRole("button", { name: "Save homepage" }).click(); // restore defaults
   await expect(page.getByText("Homepage saved")).toBeVisible();
 });
+
+test("admin: create product in UI → upload → review → publish → visible", async ({ page }, info) => {
+  const tag = info.project.name, title = `UI Created ${tag} ${Date.now()}`;
+  const pdf = Buffer.from("%PDF-1.4\n" + "x".repeat(200));
+  await page.goto("/login"); await page.getByLabel("Email").fill("admin@example.com"); await page.getByLabel("Password").fill("e2e-admin-password");
+  await page.getByRole("button", { name: "Log in" }).click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.getByRole("button", { name: "Log in" }).click(); await page.waitForURL("/");
+  await page.goto("/admin"); await page.getByRole("tab", { name: "Products", exact: true }).click();
+  await page.getByLabel("Product title").fill(title); await page.getByLabel("Product category").selectOption({ label: "E-books" });
+  await page.getByLabel("Price INR").fill("99"); await page.getByLabel("Description").fill("Created through the admin UI for an automated test. ".repeat(3));
+  await page.getByLabel("Product file").setInputFiles({ name: "ui.pdf", mimeType: "application/pdf", buffer: pdf });
+  await page.getByRole("button", { name: "Create draft" }).click(); await expect(page.getByText(/Draft created/)).toBeVisible();
+  await expect(page.getByText(title)).toBeVisible(); await noHScroll(page);
+  await page.goto("/search?q=" + encodeURIComponent(title.split(" ").slice(0, 3).join(" "))); await expect(page.getByText(title)).toHaveCount(0); // drafts are not public
+  await page.goto("/admin"); await page.getByRole("tab", { name: "Moderation" }).click();
+  const row = page.locator("li", { hasText: title }); await row.getByRole("button", { name: "Submit for review" }).click();
+  await row.getByRole("button", { name: "Approve" }).click(); page.once("dialog", (d) => d.accept()); await row.getByRole("button", { name: "Publish" }).click();
+  await expect(page.locator("li", { hasText: title })).toHaveCount(0); // leaves the queue once published
+  await page.goto("/search?q=" + encodeURIComponent(title.split(" ").slice(0, 3).join(" "))); await expect(page.getByRole("heading", { name: title })).toBeVisible();
+  await page.screenshot({ path: `${SHOTS}/${tag}-admin-created-product-live.png` });
+});

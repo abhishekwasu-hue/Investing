@@ -15,3 +15,4 @@
 | 2026-12-01 | FTS: GIN index on to_tsvector(simple) + prefix tsquery; price sort in SQL | Measured 4x speed-up at 5k products |
 | 2026-12-01 | Password reset token = itsdangerous signed {user, hash fragment}, 1 h TTL | Single-use without a token table; changes invalidate; no enumeration |
 | 2026-12-01 | Watermark via reportlab overlay + pypdf merge at download time | Per-buyer traceability; not DRM |
+| 2026-12-01 | Pin all backend requirements to the tested versions (celery dropped from requirements: unused) | CI pulled pypdf 7.x which removed an API we used; unpinned deps caused a real CI failure |

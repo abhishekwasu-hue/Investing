@@ -169,7 +169,7 @@ jobs:
         run: |
           export AMW_PROJECT=amw-staging AMW_COMPOSE_FILE=docker-compose.staging.yml AMW_ENV_FILE=.env.staging AMW_HTTP_PORT=18081
           docker compose -p amw-staging -f docker-compose.staging.yml --env-file .env.staging up -d --build
-          for i in $(seq 1 60); do curl -fs http://127.0.0.1:18081/healthz >/dev/null && break; sleep 3; done
+          for i in $(seq 1 60); do curl -fs http://127.0.0.1:18081/healthz >/dev/null && curl -fs -u reviewer:ci-staging-pass http://127.0.0.1:18081/ >/dev/null && break; sleep 3; done
       - name: Access restriction, noindex, health monitoring, verification checklist
         run: |
           test "$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:18081/)" = 401

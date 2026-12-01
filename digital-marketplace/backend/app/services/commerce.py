@@ -1,0 +1,267 @@
+"""Order creation, payment settlement of state, entitlements, ledger, refunds. All money in integer minor units."""
+import secrets
+import uuid
+from datetime import datetime, timezone
+
+from fastapi import HTTPException
+from sqlalchemy import func
+from sqlalchemy.orm import Session
+
+from .. import models as m
+from ..audit import audit
+from ..config import settings
+from ..money import apply_bps
+from ..payments import get_provider
+
+
+def utcnow():
+    return datetime.now(timezone.utc)
+
+
+class CommissionNotConfigured(Exception):
+    pass
+
+
+def commission_bps(db: Session, product: m.Product) -> int:
+    """First-party products: 0 (direct revenue). Seller products: most specific APPROVED rule
+    (shop > category > global); none -> checkout blocked (unapproved terms are never applied)."""
+    if product.shop_id is None:
+        return 0
+    q = db.query(m.CommissionRule).filter_by(approved=True)
+    for scope, col, val in (("shop", m.CommissionRule.shop_id, product.shop_id),
+                            ("category", m.CommissionRule.category_id, product.category_id)):
+        if val is not None:
+            r = q.filter(m.CommissionRule.scope == scope, col == val).order_by(m.CommissionRule.id.desc()).first()
+            if r:
+                return r.rate_bps
+    r = q.filter(m.CommissionRule.scope == "global").order_by(m.CommissionRule.id.desc()).first()
+    if r:
+        return r.rate_bps
+    raise CommissionNotConfigured(product.id)
+
+
+def price_of(product: m.Product, currency: str, license_kind: str) -> m.ProductPrice | None:
+    for p in product.prices:
+        if p.currency == currency and p.license_kind == license_kind:
+            return p
+    return None
+
+
+def validate_coupon(db: Session, code: str, currency: str) -> m.Coupon:
+    c = db.query(m.Coupon).filter(func.lower(m.Coupon.code) == code.lower()).first()
+    now = utcnow()
+    bad = (not c or not c.is_active or (c.max_uses is not None and c.used_count >= c.max_uses)
+           or (c.valid_from and c.valid_from > now) or (c.valid_to and c.valid_to < now)
+           or (c.kind == "fixed" and c.currency != currency))
+    if bad:
+        raise HTTPException(400, "Coupon is not valid")
+    return c
+
+
+def create_order(db: Session, user: m.User, currency: str, coupon_code: str | None, idem: str | None) -> tuple[m.Order, m.Payment | None, dict]:
+    if idem:
+        ex = db.query(m.Order).filter_by(user_id=user.id, idempotency_key=idem).first()
+        if ex:
+            pay = db.query(m.Payment).filter_by(order_id=ex.id).order_by(m.Payment.id.desc()).first()
+            return ex, pay, {}
+    if currency not in settings.supported_currencies.split(","):
+        raise HTTPException(400, "Unsupported currency")
+    cart = db.query(m.CartItem).filter_by(user_id=user.id).all()
+    if not cart:
+        raise HTTPException(400, "Cart is empty")
+    owned = {e.product_id for e in db.query(m.Entitlement).filter_by(user_id=user.id).filter(m.Entitlement.revoked_at.is_(None))}
+    lines = []
+    for ci in cart:
+        p = db.get(m.Product, ci.product_id)
+        if not p or p.status != "published":
+            raise HTTPException(400, f"Product {ci.product_id} is not available")
+        if p.id in owned:
+            raise HTTPException(400, f"'{p.title}' is already in your library")
+        pr = price_of(p, currency, ci.license_kind)
+        if not pr:
+            raise HTTPException(400, f"'{p.title}' has no {ci.license_kind} price in {currency}")
+        try:
+            bps = commission_bps(db, p)
+        except CommissionNotConfigured:
+            raise HTTPException(409, f"'{p.title}': marketplace commission terms are not approved yet")
+        lines.append((p, ci.license_kind, pr.amount_minor, bps))
+    subtotal = sum(x[2] for x in lines)
+    coupon, discounts = None, [0] * len(lines)
+    if coupon_code:
+        coupon = validate_coupon(db, coupon_code, currency)
+        elig = [i for i, x in enumerate(lines) if coupon.shop_id is None or x[0].shop_id == coupon.shop_id]
+        base = sum(lines[i][2] for i in elig)
+        if not elig:
+            raise HTTPException(400, "Coupon does not apply to these items")
+        total_disc = min(base, apply_bps(base, coupon.value) if coupon.kind == "percent" else coupon.value)
+        left = total_disc
+        for n, i in enumerate(elig):  # proportional allocation, remainder on the last eligible line
+            d = left if n == len(elig) - 1 else total_disc * lines[i][2] // base
+            discounts[i] = d
+            left -= d
+    disc_total = sum(discounts)
+    total = subtotal - disc_total  # tax: no approved tax configuration -> 0 (see PAYMENT_LEGAL_GATES)
+    order = m.Order(number=f"AMW-{uuid.uuid4().hex[:10].upper()}", user_id=user.id, currency=currency, subtotal_minor=subtotal,
+                    discount_minor=disc_total, tax_minor=0, total_minor=total, coupon_id=coupon.id if coupon else None,
+                    idempotency_key=idem)
+    for (p, lk, amt, bps), d in zip(lines, discounts):
+        net = amt - d
+        com = apply_bps(net, bps)
+        order.items.append(m.OrderItem(product_id=p.id, shop_id=p.shop_id, title_snapshot=p.title, version_snapshot=p.current_version,
+                                       license_kind=lk, list_price_minor=amt, discount_minor=d, net_minor=net,
+                                       commission_bps=bps, commission_minor=com, seller_net_minor=net - com if p.shop_id else 0))
+    db.add(order)
+    db.flush()
+    if total == 0:  # free items: no payment involved
+        pay = m.Payment(order_id=order.id, provider="free", provider_order_id=f"free_{order.number}", status="succeeded",
+                        amount_minor=0, currency=currency, is_sandbox=False)
+        db.add(pay)
+        db.flush()
+        fulfil_paid(db, order, pay)
+        return order, pay, {}
+    prov = get_provider()
+    res = prov.create_order(order_number=order.number, amount_minor=total, currency=currency)
+    pay = m.Payment(order_id=order.id, provider=prov.name, provider_order_id=res["provider_order_id"], amount_minor=total,
+                    currency=currency, is_sandbox=prov.is_sandbox)
+    db.add(pay)
+    db.flush()
+    return order, pay, res["client"]
+
+
+def _ledger(db, txn, etype, account, amount, order, item=None, shop=None):
+    if amount:
+        db.add(m.LedgerEntry(txn_id=txn, entry_type=etype, account=account, order_id=order.id, order_item_id=item.id if item else None,
+                             shop_id=shop, currency=order.currency, amount_minor=amount))
+
+
+def fulfil_paid(db: Session, order: m.Order, pay: m.Payment) -> None:
+    """Idempotent: only the first call on a pending order has effect."""
+    if order.status == "paid" or order.status in ("refunded", "partially_refunded"):
+        return
+    order.status, order.paid_at = "paid", utcnow()
+    for it in order.items:
+        txn = f"sale:{it.id}"
+        _ledger(db, txn, "sale", "gateway_clearing", it.net_minor, order, it, it.shop_id)
+        if it.shop_id is None:
+            _ledger(db, txn, "sale", "direct_revenue", -it.net_minor, order, it)
+        else:
+            _ledger(db, txn, "sale", "platform_commission", -it.commission_minor, order, it, it.shop_id)
+            _ledger(db, txn, "sale", "seller_payable", -it.seller_net_minor, order, it, it.shop_id)
+        prod = db.get(m.Product, it.product_id)
+        targets = [prod]
+        if prod.kind == "bundle":
+            targets += [db.get(m.Product, b.item_id) for b in db.query(m.BundleItem).filter_by(bundle_id=prod.id)]
+        for t in targets:
+            if not db.query(m.Entitlement).filter_by(order_item_id=it.id, product_id=t.id).first():
+                db.add(m.Entitlement(user_id=order.user_id, product_id=t.id, order_item_id=it.id, license_kind=it.license_kind,
+                                     max_downloads=settings.default_max_downloads,
+                                     license_key=("AMW-" + secrets.token_hex(8).upper()) if (t.attributes or {}).get("license_key") else None))
+        if it.shop_id:
+            shop = db.get(m.Shop, it.shop_id)
+            db.add(m.Notification(user_id=shop.seller.user_id, kind="sale", message=f"New sale: {it.title_snapshot}"))
+    if order.coupon_id:
+        db.get(m.Coupon, order.coupon_id).used_count += 1
+    db.query(m.CartItem).filter_by(user_id=order.user_id).delete()
+    if not db.query(m.Invoice).filter_by(order_id=order.id).first():
+        db.add(m.Invoice(order_id=order.id, number=order.number.replace("AMW-", "INV-"),
+                         data={"currency": order.currency, "subtotal_minor": order.subtotal_minor, "discount_minor": order.discount_minor,
+                               "tax_minor": order.tax_minor, "total_minor": order.total_minor,
+                               "lines": [{"title": i.title_snapshot, "net_minor": i.net_minor} for i in order.items]},
+                         legal_review_status="not_reviewed"))
+    audit(db, order.user_id, "order.paid", "order", order.id, payment_id=pay.id)
+
+
+def process_event(db: Session, provider, raw: bytes, headers: dict) -> str:
+    from sqlalchemy.exc import IntegrityError
+    ev = provider.verify_webhook(raw, headers)  # raises InvalidSignature
+    try:
+        with db.begin_nested():
+            db.add(m.WebhookEvent(provider=provider.name, event_id=ev.event_id, event_type=ev.type, payload=ev.raw or {}))
+            db.flush()
+    except IntegrityError:
+        return "duplicate"
+    pay = db.query(m.Payment).filter_by(provider=provider.name, provider_order_id=ev.provider_order_id).with_for_update().first()
+    if not pay:
+        return "unknown_order"
+    if ev.amount_minor != pay.amount_minor or ev.currency != pay.currency:
+        audit(db, None, "payment.amount_mismatch", "payment", pay.id, got=ev.amount_minor)
+        return "amount_mismatch"
+    order = db.get(m.Order, pay.order_id)
+    if ev.type == "payment.captured":
+        if pay.status != "succeeded":
+            pay.status, pay.provider_payment_id = "succeeded", ev.provider_payment_id
+            fulfil_paid(db, order, pay)
+        return "paid"
+    if ev.type == "payment.failed":
+        if pay.status == "created":
+            pay.status, pay.failure_reason = "failed", (ev.failure_reason or "")[:255]
+            if order.status == "pending":
+                order.status = "failed"
+        return "failed"
+    return "ignored"
+
+
+def refund_order(db: Session, order: m.Order, amount_minor: int | None, reason: str, actor: m.User) -> m.Refund:
+    """Refund up to the remaining paid amount; allocated across items in order; ledger is reversed proportionally."""
+    if order.status not in ("paid", "partially_refunded"):
+        raise HTTPException(409, "Order is not refundable")
+    pay = db.query(m.Payment).filter_by(order_id=order.id, status="succeeded").first()
+    remaining = order.total_minor - sum(i.refunded_minor for i in order.items)
+    amount = remaining if amount_minor is None else amount_minor
+    if amount <= 0 or amount > remaining:
+        raise HTTPException(400, "Invalid refund amount")
+    pid = f"refund:{uuid.uuid4().hex[:12]}"
+    left = amount
+    for it in order.items:
+        cap = it.net_minor - it.refunded_minor
+        r = min(cap, left)
+        if r <= 0:
+            continue
+        left -= r
+        com = apply_bps(r, it.commission_bps) if it.shop_id else 0
+        seller = r - com
+        it.refunded_minor += r
+        _ledger(db, pid, "refund", "gateway_clearing", -r, order, it, it.shop_id)
+        if it.shop_id is None:
+            _ledger(db, pid, "refund", "direct_revenue", r, order, it)
+        else:
+            _ledger(db, pid, "refund", "platform_commission", com, order, it, it.shop_id)
+            _ledger(db, pid, "refund", "seller_payable", seller, order, it, it.shop_id)
+        if it.refunded_minor == it.net_minor:
+            for e in db.query(m.Entitlement).filter_by(order_item_id=it.id):
+                e.revoked_at = utcnow()
+    prov_id = None
+    if pay.provider != "free" and amount:
+        prov_id = get_provider(pay.provider).refund(provider_payment_id=pay.provider_payment_id or pay.provider_order_id, amount_minor=amount)
+    rf = m.Refund(order_id=order.id, payment_id=pay.id, amount_minor=amount, reason=reason, provider_refund_id=prov_id, created_by=actor.id)
+    db.add(rf)
+    order.status = "refunded" if amount == remaining else "partially_refunded"
+    audit(db, actor.id, "order.refund", "order", order.id, amount=amount)
+    db.flush()
+    return rf
+
+
+def seller_balance(db: Session, shop_id: int, currency: str) -> int:
+    """Unsettled amount owed to the shop = -(sum of seller_payable entries not yet settled)."""
+    s = db.query(func.coalesce(func.sum(m.LedgerEntry.amount_minor), 0)).filter_by(
+        shop_id=shop_id, account="seller_payable", currency=currency).scalar()
+    return -int(s)
+
+
+def settle_shop(db: Session, shop_id: int, currency: str, actor: m.User) -> m.Settlement | None:
+    if settings.live_settlements_enabled is False:
+        sandbox = True
+    else:
+        raise HTTPException(409, "Live settlements are not implemented/approved")
+    bal = seller_balance(db, shop_id, currency)
+    if bal <= 0:
+        return None
+    st = m.Settlement(shop_id=shop_id, currency=currency, amount_minor=bal, status="sandbox_paid", is_sandbox=sandbox)
+    db.add(st)
+    db.flush()
+    txn = f"settle:{st.id}"
+    for acct, amt in (("seller_payable", bal), ("settlement_cash", -bal)):
+        db.add(m.LedgerEntry(txn_id=txn, entry_type="settlement", account=acct, shop_id=shop_id, currency=currency,
+                             amount_minor=amt, settlement_id=st.id))
+    audit(db, actor.id, "settlement.sandbox", "shop", shop_id, amount=bal)
+    return st

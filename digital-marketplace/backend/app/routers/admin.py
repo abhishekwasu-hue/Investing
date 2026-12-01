@@ -1,0 +1,432 @@
+from datetime import datetime, timezone
+
+from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, UploadFile
+from pydantic import BaseModel, Field
+from sqlalchemy import func
+from sqlalchemy.orm import Session
+
+from .. import models as m
+from ..audit import audit
+from ..db import get_db
+from ..deps import client_ip, require_perm
+from ..serializers import category_out, product_out
+from ..services import commerce, products as ps
+
+router = APIRouter(prefix="/api/admin", tags=["admin"])
+Cat = Depends(require_perm("catalog.manage"))
+
+
+# ---------- overview: every number derived from orders / ledger rows ----------
+@router.get("/overview")
+def overview(user: m.User = Depends(require_perm("finance.view")), db: Session = Depends(get_db)):
+    L, res = m.LedgerEntry, {}
+    for (cur,) in db.query(L.currency).distinct():
+        def s(acct, typ=None):
+            q = db.query(func.coalesce(func.sum(L.amount_minor), 0)).filter(L.currency == cur, L.account == acct)
+            if typ:
+                q = q.filter(L.entry_type == typ)
+            return int(q.scalar())
+        gmv = int(db.query(func.coalesce(func.sum(m.OrderItem.net_minor), 0)).join(m.Order).filter(
+            m.Order.currency == cur, m.Order.status.in_(["paid", "partially_refunded", "refunded"])).scalar())
+        res[cur] = {"gmv_minor": gmv, "platform_commission_minor": -s("platform_commission"), "direct_revenue_minor": -s("direct_revenue"),
+                    "refunds_minor": int(db.query(func.coalesce(func.sum(m.Refund.amount_minor), 0)).join(m.Order, m.Order.id == m.Refund.order_id)
+                                         .filter(m.Order.currency == cur).scalar()),
+                    "seller_payable_unsettled_minor": -s("seller_payable")}
+    counts = {st: n for st, n in db.query(m.Order.status, func.count(m.Order.id)).group_by(m.Order.status)}
+    return {"by_currency": res, "orders_by_status": counts, "customers": db.query(m.User).filter_by(role="customer").count(),
+            "sellers": db.query(m.Seller).count(), "products_by_status": {st: n for st, n in db.query(m.Product.status, func.count(m.Product.id)).group_by(m.Product.status)}}
+
+
+@router.get("/ledger/reconciliation")
+def reconcile(user: m.User = Depends(require_perm("finance.view")), db: Session = Depends(get_db)):
+    """Every ledger txn must net to zero; every paid order must equal the sum of its sale entries."""
+    unbalanced = [t for t, s in db.query(m.LedgerEntry.txn_id, func.sum(m.LedgerEntry.amount_minor)).group_by(m.LedgerEntry.txn_id) if s != 0]
+    mismatched = []
+    for o in db.query(m.Order).filter(m.Order.status.in_(["paid", "partially_refunded", "refunded"])):
+        net = int(db.query(func.coalesce(func.sum(m.LedgerEntry.amount_minor), 0)).filter_by(order_id=o.id, account="gateway_clearing").scalar())
+        refunded = sum(i.refunded_minor for i in o.items)
+        if net != o.total_minor - refunded:
+            mismatched.append(o.number)
+    return {"unbalanced_txns": unbalanced, "mismatched_orders": mismatched, "ok": not unbalanced and not mismatched}
+
+
+# ---------- categories (no code changes needed) ----------
+class CatIn(BaseModel):
+    slug: str
+    names: dict
+    parent_id: int | None = None
+    supported_formats: list[str] = []
+    sort_order: int = 0
+    is_active: bool = True
+    attributes: list[dict] = []
+
+
+@router.post("/categories", status_code=201)
+def cat_create(body: CatIn, user: m.User = Depends(require_perm("category.manage")), db: Session = Depends(get_db)):
+    if db.query(m.Category).filter_by(slug=body.slug).first():
+        raise HTTPException(409, "Slug exists")
+    c = m.Category(slug=body.slug, names=body.names, parent_id=body.parent_id, supported_formats=body.supported_formats,
+                   sort_order=body.sort_order, is_active=body.is_active)
+    c.attributes = [m.CategoryAttribute(**{k: v for k, v in a.items() if k in ("key", "labels", "type", "options", "required", "filterable")}) for a in body.attributes]
+    db.add(c)
+    audit(db, user.id, "category.create", "category", body.slug)
+    db.commit()
+    return category_out(c)
+
+
+@router.put("/categories/{cid}")
+def cat_update(cid: int, body: CatIn, user: m.User = Depends(require_perm("category.manage")), db: Session = Depends(get_db)):
+    c = db.get(m.Category, cid)
+    if not c:
+        raise HTTPException(404)
+    c.slug, c.names, c.parent_id, c.supported_formats, c.sort_order, c.is_active = body.slug, body.names, body.parent_id, body.supported_formats, body.sort_order, body.is_active
+    c.attributes = [m.CategoryAttribute(**{k: v for k, v in a.items() if k in ("key", "labels", "type", "options", "required", "filterable")}) for a in body.attributes]
+    audit(db, user.id, "category.update", "category", cid)
+    db.commit()
+    return category_out(c)
+
+
+# ---------- first-party products & moderation ----------
+@router.post("/products", status_code=201)
+def create_product(body: ps.ProductIn, user: m.User = Cat, db: Session = Depends(get_db)):
+    p = ps.create_product(db, body, None, "manual")
+    audit(db, user.id, "product.create", "product", p.id)
+    db.commit()
+    return product_out(db, p, detail=True)
+
+
+@router.patch("/products/{pid}")
+def patch_product(pid: int, body: ps.ProductPatch, user: m.User = Cat, db: Session = Depends(get_db)):
+    p = db.get(m.Product, pid)
+    if not p:
+        raise HTTPException(404)
+    ps.patch_product(db, p, body)
+    audit(db, user.id, "product.edit", "product", pid)
+    db.commit()
+    return product_out(db, p, detail=True)
+
+
+@router.post("/products/{pid}/files", status_code=201)
+async def upload(pid: int, version: str = Form("1.0"), changelog: str = Form(""), file: UploadFile = File(...),
+                 user: m.User = Cat, db: Session = Depends(get_db)):
+    p = db.get(m.Product, pid)
+    if not p:
+        raise HTTPException(404)
+    f = ps.add_file(db, p, file.filename or "", await file.read(), version, changelog)
+    audit(db, user.id, "product.file_upload", "product", pid, sha256=f.sha256)
+    db.commit()
+    return {"file_id": f.id, "sha256": f.sha256, "scan_status": f.scan_status}
+
+
+@router.post("/products/{pid}/cover")
+async def cover(pid: int, file: UploadFile = File(...), user: m.User = Cat, db: Session = Depends(get_db)):
+    p = db.get(m.Product, pid)
+    if not p:
+        raise HTTPException(404)
+    ps.set_cover(db, p, file.filename or "", await file.read())
+    db.commit()
+    return {"ok": True}
+
+
+@router.post("/products/{pid}/pdf-sample")
+def pdf_sample(pid: int, user: m.User = Cat, db: Session = Depends(get_db)):
+    p = db.get(m.Product, pid)
+    if not p:
+        raise HTTPException(404)
+    pv = ps.make_pdf_sample(db, p)
+    db.commit()
+    return {"preview_id": pv.id}
+
+
+@router.post("/products/{pid}/bundle-items")
+def bundle_items(pid: int, body: dict, user: m.User = Cat, db: Session = Depends(get_db)):
+    p = db.get(m.Product, pid)
+    if not p or p.kind != "bundle":
+        raise HTTPException(400, "Not a bundle")
+    ids = [int(i) for i in body.get("item_ids", [])]
+    if pid in ids or db.query(m.Product).filter(m.Product.id.in_(ids), m.Product.kind == "bundle").count():
+        raise HTTPException(400, "Invalid bundle contents")
+    db.query(m.BundleItem).filter_by(bundle_id=pid).delete()
+    for i in ids:
+        db.add(m.BundleItem(bundle_id=pid, item_id=i))
+    db.commit()
+    return {"ok": True}
+
+
+@router.get("/products")
+def list_products(status: str | None = None, user: m.User = Depends(require_perm("product.moderate")), db: Session = Depends(get_db)):
+    q = db.query(m.Product)
+    if status:
+        q = q.filter_by(status=status)
+    return [product_out(db, p) for p in q.order_by(m.Product.id.desc()).limit(200)]
+
+
+@router.get("/products/{pid}")
+def get_product(pid: int, user: m.User = Depends(require_perm("product.moderate")), db: Session = Depends(get_db)):
+    p = db.get(m.Product, pid)
+    if not p:
+        raise HTTPException(404)
+    d = product_out(db, p, detail=True)
+    d["versions"] = [{"version": v.version, "qa_report": v.qa_report, "files": [{"filename": f.filename, "sha256": f.sha256, "scan_status": f.scan_status} for f in v.files]} for v in p.versions]
+    return d
+
+
+@router.post("/products/{pid}/submit")
+def admin_submit(pid: int, user: m.User = Cat, db: Session = Depends(get_db)):
+    p = db.get(m.Product, pid)
+    if not p:
+        raise HTTPException(404)
+    ps.submit(db, p)
+    db.commit()
+    return {"status": p.status}
+
+
+class DecisionIn(BaseModel):
+    reason: str = ""
+
+
+@router.post("/products/{pid}/approve")
+def approve(pid: int, user: m.User = Depends(require_perm("product.moderate")), db: Session = Depends(get_db)):
+    p = db.get(m.Product, pid)
+    if not p:
+        raise HTTPException(404)
+    ps.transition(p, "approved")
+    audit(db, user.id, "product.approve", "product", pid)
+    db.commit()
+    return {"status": p.status}
+
+
+@router.post("/products/{pid}/reject")
+def reject(pid: int, body: DecisionIn, user: m.User = Depends(require_perm("product.moderate")), db: Session = Depends(get_db)):
+    p = db.get(m.Product, pid)
+    if not p:
+        raise HTTPException(404)
+    ps.transition(p, "rejected")
+    p.rejection_reason = body.reason
+    audit(db, user.id, "product.reject", "product", pid, reason=body.reason)
+    db.commit()
+    return {"status": p.status}
+
+
+@router.post("/products/{pid}/publish")
+def publish(pid: int, user: m.User = Depends(require_perm("product.publish")), db: Session = Depends(get_db)):
+    """Explicit publication approval. Only approved products can be published; nothing auto-publishes."""
+    p = db.get(m.Product, pid)
+    if not p:
+        raise HTTPException(404)
+    if p.status != "approved":
+        raise HTTPException(409, "Product must be approved before publication")
+    if p.shop_id:
+        sh = db.get(m.Shop, p.shop_id)
+        if sh.seller.status != "active":
+            raise HTTPException(409, "Seller is not active")
+    ps.transition(p, "published")
+    p.published_at = datetime.now(timezone.utc)
+    audit(db, user.id, "product.publish", "product", pid)
+    db.commit()
+    return {"status": p.status}
+
+
+@router.post("/products/{pid}/archive")
+def archive(pid: int, user: m.User = Depends(require_perm("product.moderate")), db: Session = Depends(get_db)):
+    p = db.get(m.Product, pid)
+    if not p:
+        raise HTTPException(404)
+    ps.transition(p, "archived")
+    audit(db, user.id, "product.archive", "product", pid)
+    db.commit()
+    return {"status": p.status}
+
+
+@router.post("/products/{pid}/featured")
+def feature(pid: int, body: dict, user: m.User = Cat, db: Session = Depends(get_db)):
+    p = db.get(m.Product, pid)
+    if not p:
+        raise HTTPException(404)
+    p.is_featured = bool(body.get("featured"))
+    db.commit()
+    return {"featured": p.is_featured}
+
+
+# ---------- sellers ----------
+@router.get("/sellers")
+def sellers(user: m.User = Depends(require_perm("seller.verify")), db: Session = Depends(get_db)):
+    return [{"id": s.id, "legal_name": s.legal_name, "status": s.status, "kyc_status": s.kyc_status, "kyc_data": s.kyc_data} for s in db.query(m.Seller)]
+
+
+@router.post("/sellers/{sid}/decision")
+def seller_decision(sid: int, body: dict, user: m.User = Depends(require_perm("seller.verify")), db: Session = Depends(get_db)):
+    s = db.get(m.Seller, sid)
+    if not s:
+        raise HTTPException(404)
+    d = body.get("decision")
+    if d == "approve":
+        if s.kyc_status != "submitted" and s.kyc_status != "verified":
+            raise HTTPException(409, "KYC not submitted")
+        s.kyc_status, s.status = "verified", "active"
+    elif d == "reject":
+        s.kyc_status, s.status = "rejected", "rejected"
+    elif d == "suspend":
+        s.status = "suspended"
+    else:
+        raise HTTPException(400, "decision must be approve|reject|suspend")
+    audit(db, user.id, f"seller.{d}", "seller", sid)
+    db.commit()
+    return {"status": s.status}
+
+
+# ---------- orders / refunds / settlements ----------
+@router.get("/orders")
+def orders(user: m.User = Depends(require_perm("finance.view")), db: Session = Depends(get_db)):
+    return [{"number": o.number, "user_id": o.user_id, "status": o.status, "currency": o.currency, "total_minor": o.total_minor} for o in db.query(m.Order).order_by(m.Order.id.desc()).limit(200)]
+
+
+@router.post("/orders/{number}/refund")
+def refund(number: str, body: dict, request: Request, user: m.User = Depends(require_perm("order.refund")), db: Session = Depends(get_db)):
+    o = db.query(m.Order).filter_by(number=number).with_for_update().first()
+    if not o:
+        raise HTTPException(404)
+    r = commerce.refund_order(db, o, body.get("amount_minor"), str(body.get("reason", "")), user)
+    db.commit()
+    return {"refund_id": r.id, "order_status": o.status, "amount_minor": r.amount_minor}
+
+
+@router.post("/settlements/run")
+def run_settlements(body: dict, user: m.User = Depends(require_perm("finance.settle")), db: Session = Depends(get_db)):
+    """SANDBOX ONLY. Live settlement is blocked by compliance gate (see docs/PAYMENT_LEGAL_GATES.md)."""
+    cur = body.get("currency", "INR")
+    out = []
+    for sh in db.query(m.Shop):
+        st = commerce.settle_shop(db, sh.id, cur, user)
+        if st:
+            out.append({"shop_id": sh.id, "amount_minor": st.amount_minor, "status": st.status})
+    db.commit()
+    return out
+
+
+# ---------- commission / coupons / plans / settings ----------
+class RuleIn(BaseModel):
+    scope: str
+    rate_bps: int = Field(ge=0, le=10000)
+    category_id: int | None = None
+    shop_id: int | None = None
+
+
+@router.post("/commission-rules", status_code=201)
+def rule_create(body: RuleIn, user: m.User = Depends(require_perm("commission.manage")), db: Session = Depends(get_db)):
+    if body.scope not in ("global", "category", "shop"):
+        raise HTTPException(400)
+    r = m.CommissionRule(scope=body.scope, rate_bps=body.rate_bps, category_id=body.category_id, shop_id=body.shop_id, approved=False)
+    db.add(r)
+    audit(db, user.id, "commission.propose", "rule", None, rate_bps=body.rate_bps)
+    db.commit()
+    return {"id": r.id, "approved": False}
+
+
+@router.post("/commission-rules/{rid}/approve")
+def rule_approve(rid: int, user: m.User = Depends(require_perm("settings.manage")), db: Session = Depends(get_db)):
+    """Only the owner-level role (settings.manage) can activate commercial terms."""
+    r = db.get(m.CommissionRule, rid)
+    if not r:
+        raise HTTPException(404)
+    r.approved, r.approved_by = True, user.id
+    audit(db, user.id, "commission.approve", "rule", rid, rate_bps=r.rate_bps)
+    db.commit()
+    return {"approved": True}
+
+
+@router.get("/commission-rules")
+def rules(user: m.User = Depends(require_perm("commission.manage")), db: Session = Depends(get_db)):
+    return [{"id": r.id, "scope": r.scope, "rate_bps": r.rate_bps, "approved": r.approved, "shop_id": r.shop_id, "category_id": r.category_id} for r in db.query(m.CommissionRule)]
+
+
+class CouponIn(BaseModel):
+    code: str
+    kind: str
+    value: int = Field(gt=0)
+    currency: str | None = None
+    max_uses: int | None = None
+
+
+@router.post("/coupons", status_code=201)
+def coupon(body: CouponIn, user: m.User = Depends(require_perm("coupon.manage")), db: Session = Depends(get_db)):
+    if body.kind not in ("percent", "fixed") or (body.kind == "percent" and body.value > 10000) or (body.kind == "fixed" and not body.currency):
+        raise HTTPException(400, "Invalid coupon")
+    c = m.Coupon(code=body.code.upper(), kind=body.kind, value=body.value, currency=body.currency, max_uses=body.max_uses)
+    db.add(c)
+    db.commit()
+    return {"id": c.id}
+
+
+@router.put("/settings/{key}")
+def set_setting(key: str, body: dict, user: m.User = Depends(require_perm("settings.manage")), db: Session = Depends(get_db)):
+    row = db.get(m.Setting, key) or m.Setting(key=key, value={})
+    row.value = body
+    db.add(row)
+    audit(db, user.id, "setting.update", "setting", key)
+    db.commit()
+    return {"ok": True}
+
+
+@router.get("/settings")
+def get_settings(user: m.User = Depends(require_perm("catalog.manage")), db: Session = Depends(get_db)):
+    return {s.key: s.value for s in db.query(m.Setting)}
+
+
+# ---------- complaints, tickets, audit, users, health ----------
+@router.get("/copyright-complaints")
+def complaints(user: m.User = Depends(require_perm("copyright.manage")), db: Session = Depends(get_db)):
+    return [{"id": c.id, "product_id": c.product_id, "name": c.complainant_name, "details": c.details, "status": c.status} for c in db.query(m.CopyrightComplaint)]
+
+
+@router.post("/copyright-complaints/{cid}/resolve")
+def resolve(cid: int, body: dict, user: m.User = Depends(require_perm("copyright.manage")), db: Session = Depends(get_db)):
+    c = db.get(m.CopyrightComplaint, cid)
+    if not c or body.get("outcome") not in ("upheld", "dismissed"):
+        raise HTTPException(400)
+    c.status, c.resolved_by = body["outcome"], user.id
+    if c.status == "upheld":
+        p = db.get(m.Product, c.product_id)
+        if p.status == "published":
+            p.status = "archived"
+    audit(db, user.id, "copyright.resolve", "complaint", cid, outcome=c.status)
+    db.commit()
+    return {"status": c.status}
+
+
+@router.get("/tickets")
+def tickets(user: m.User = Depends(require_perm("support.manage")), db: Session = Depends(get_db)):
+    return [{"id": t.id, "subject": t.subject, "kind": t.kind, "status": t.status, "email": t.email} for t in db.query(m.SupportTicket).order_by(m.SupportTicket.id.desc()).limit(200)]
+
+
+@router.get("/audit-logs")
+def audit_logs(action: str | None = None, user: m.User = Depends(require_perm("audit.view")), db: Session = Depends(get_db)):
+    q = db.query(m.AuditLog)
+    if action:
+        q = q.filter_by(action=action)
+    return [{"id": a.id, "actor_id": a.actor_id, "action": a.action, "target": f"{a.target_type}:{a.target_id}", "detail": a.detail, "created_at": a.created_at} for a in q.order_by(m.AuditLog.id.desc()).limit(300)]
+
+
+@router.get("/users")
+def users(user: m.User = Depends(require_perm("user.manage")), db: Session = Depends(get_db)):
+    return [{"id": u.id, "email": u.email, "role": u.role, "is_active": u.is_active, "mfa_enabled": u.mfa_enabled} for u in db.query(m.User).order_by(m.User.id).limit(500)]
+
+
+@router.post("/users/{uid}/role")
+def set_role(uid: int, body: dict, user: m.User = Depends(require_perm("user.manage")), db: Session = Depends(get_db)):
+    u = db.get(m.User, uid)
+    if not u or not db.get(m.Role, body.get("role", "")):
+        raise HTTPException(400)
+    u.role = body["role"]
+    u.token_version += 1
+    audit(db, user.id, "user.role_change", "user", uid, role=u.role)
+    db.commit()
+    return {"role": u.role}
+
+
+@router.get("/health")
+def health(user: m.User = Depends(require_perm("catalog.manage")), db: Session = Depends(get_db)):
+    db.execute(func.now().select()) if False else db.execute(__import__("sqlalchemy").text("select 1"))
+    stor = db.query(func.coalesce(func.sum(m.ProductFile.size_bytes), 0), func.count(m.ProductFile.id)).one()
+    return {"database": "ok", "storage_bytes": int(stor[0]), "storage_files": stor[1],
+            "unscanned_files": db.query(m.ProductFile).filter_by(scan_status="unscanned").count()}

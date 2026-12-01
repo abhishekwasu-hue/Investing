@@ -1,0 +1,173 @@
+"""Product authoring logic shared by admin (first-party) and seller (shop) endpoints."""
+import io
+
+from fastapi import HTTPException
+from pydantic import BaseModel, Field
+from sqlalchemy.orm import Session
+
+from .. import models as m
+from ..config import settings
+from ..storage import UploadError, get_storage, scan_bytes, sha256_hex, validate_upload
+from .catalog import unique_slug, validate_attributes
+
+TRANSITIONS = {
+    "draft": {"pending_review", "archived"},
+    "rejected": {"pending_review", "archived"},
+    "pending_review": {"approved", "rejected", "draft"},
+    "approved": {"published", "rejected", "draft"},
+    "published": {"archived", "rejected"},
+    "archived": {"draft"},
+}
+
+
+class PriceIn(BaseModel):
+    currency: str = Field(min_length=3, max_length=3)
+    amount_minor: int = Field(ge=0)
+    license_kind: str = "personal"
+    compare_at_minor: int | None = Field(default=None, ge=0)
+
+
+class ProductIn(BaseModel):
+    title: str = Field(min_length=2, max_length=255)
+    author: str = ""
+    description: str = ""
+    category_id: int | None = None
+    language: str = "en"
+    keywords: list[str] = []
+    attributes: dict = {}
+    translations: dict = {}
+    kind: str = "single"
+    ai_declaration: dict = {}
+    is_free_sample: bool = False
+    prices: list[PriceIn] = []
+
+
+class ProductPatch(BaseModel):
+    title: str | None = None
+    author: str | None = None
+    description: str | None = None
+    category_id: int | None = None
+    language: str | None = None
+    keywords: list[str] | None = None
+    attributes: dict | None = None
+    translations: dict | None = None
+    ai_declaration: dict | None = None
+    is_free_sample: bool | None = None
+    prices: list[PriceIn] | None = None
+
+
+def set_prices(db: Session, p: m.Product, prices: list[PriceIn]):
+    for pr in prices:
+        if pr.currency not in settings.supported_currencies.split(","):
+            raise HTTPException(400, f"Unsupported currency {pr.currency}")
+        if pr.license_kind not in ("personal", "commercial"):
+            raise HTTPException(400, "Unknown license kind")
+    p.prices = [m.ProductPrice(currency=x.currency, amount_minor=x.amount_minor, license_kind=x.license_kind,
+                               compare_at_minor=x.compare_at_minor) for x in prices]
+
+
+def create_product(db: Session, body: ProductIn, shop_id: int | None, source: str) -> m.Product:
+    if body.kind not in ("single", "bundle"):
+        raise HTTPException(400, "Invalid kind")
+    validate_attributes(db, body.category_id, body.attributes)
+    p = m.Product(shop_id=shop_id, category_id=body.category_id, kind=body.kind, slug=unique_slug(db, body.title), title=body.title,
+                  author=body.author, description=body.description, language=body.language, keywords=body.keywords,
+                  attributes=body.attributes, translations=body.translations, ai_declaration=body.ai_declaration,
+                  is_free_sample=body.is_free_sample, source=source, status="draft")
+    set_prices(db, p, body.prices)
+    db.add(p)
+    db.flush()
+    return p
+
+
+def patch_product(db: Session, p: m.Product, body: ProductPatch) -> m.Product:
+    if p.status in ("pending_review", "archived"):
+        raise HTTPException(409, f"Cannot edit a product in status {p.status}")
+    data = body.model_dump(exclude_unset=True)
+    prices = data.pop("prices", None)
+    if "attributes" in data or "category_id" in data:
+        validate_attributes(db, data.get("category_id", p.category_id), data.get("attributes", p.attributes))
+    for k, v in data.items():
+        setattr(p, k, v)
+    if prices is not None:
+        if p.price_locked:
+            raise HTTPException(409, "Prices are owner-approved and locked")
+        set_prices(db, p, body.prices)
+    if p.status in ("approved", "published"):  # material edits require re-review
+        p.status = "pending_review"
+    db.flush()
+    return p
+
+
+def add_file(db: Session, p: m.Product, filename: str, data: bytes, version: str, changelog: str = "", qa_report: dict | None = None) -> m.ProductFile:
+    try:
+        name, mime = validate_upload(filename, data)
+    except UploadError as e:
+        raise HTTPException(422, str(e))
+    ver = next((v for v in p.versions if v.version == version), None)
+    if not ver:
+        ver = m.ProductVersion(product_id=p.id, version=version, changelog=changelog, qa_report=qa_report)
+        p.versions.append(ver)
+        db.flush()
+    scan = scan_bytes(data)
+    if scan == "infected":
+        raise HTTPException(422, "Upload rejected: malware signature detected")
+    key = get_storage().put(data)
+    pages = None
+    if name.lower().endswith(".pdf"):
+        try:
+            from pypdf import PdfReader
+            pages = len(PdfReader(io.BytesIO(data)).pages)
+        except Exception:
+            pages = None
+    f = m.ProductFile(version_id=ver.id, storage_key=key, filename=name, mime=mime, size_bytes=len(data), sha256=sha256_hex(data),
+                      scan_status=scan, page_count=pages)
+    db.add(f)
+    p.current_version = version
+    db.flush()
+    return f
+
+
+def set_cover(db: Session, p: m.Product, filename: str, data: bytes):
+    name, mime = validate_upload(filename, data) if True else (None, None)
+    if not mime.startswith("image/"):
+        raise HTTPException(422, "Cover must be an image")
+    if scan_bytes(data) == "infected":
+        raise HTTPException(422, "Upload rejected")
+    p.cover_key = get_storage().put(data)
+
+
+def make_pdf_sample(db: Session, p: m.Product, pages: int = 3) -> m.ProductPreview:
+    """Secure PDF preview: re-writes the first N pages into a new PDF (original file is never exposed)."""
+    from pypdf import PdfReader, PdfWriter
+    cur = next((v for v in reversed(p.versions) if v.version == p.current_version), None)
+    pdf = next((f for f in (cur.files if cur else []) if f.filename.lower().endswith(".pdf")), None)
+    if not pdf:
+        raise HTTPException(409, "No PDF file to sample")
+    rd = PdfReader(str(get_storage().open_path(pdf.storage_key)))
+    w = PdfWriter()
+    for pg in rd.pages[:pages]:
+        w.add_page(pg)
+    buf = io.BytesIO()
+    w.write(buf)
+    pv = m.ProductPreview(product_id=p.id, storage_key=get_storage().put(buf.getvalue()), kind="pdf_sample")
+    db.add(pv)
+    db.flush()
+    return pv
+
+
+def submit(db: Session, p: m.Product):
+    from .catalog import ready_to_submit
+    if p.status not in ("draft", "rejected"):
+        raise HTTPException(409, f"Cannot submit from status {p.status}")
+    probs = ready_to_submit(p)
+    if probs:
+        raise HTTPException(422, {"not_ready": probs})
+    p.status = "pending_review"
+    p.rejection_reason = None
+
+
+def transition(p: m.Product, new: str):
+    if new not in TRANSITIONS.get(p.status, set()):
+        raise HTTPException(409, f"Illegal transition {p.status} -> {new}")
+    p.status = new

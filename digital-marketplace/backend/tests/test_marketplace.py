@@ -1,0 +1,191 @@
+import json
+
+from conftest import PDF, auth, buy, create_published, mk_user
+
+from app import models as m
+
+
+def make_seller(client, db, ah, email, shop_name, approve=True):
+    u = mk_user(db, email)
+    h = auth(u)
+    assert client.post("/api/seller/register", headers=h, json={"legal_name": shop_name + " LLP"}).status_code == 201
+    assert client.post("/api/seller/kyc", headers=h, json={"pan_last4": "1234"}).status_code == 200
+    if approve:
+        sid = client.get("/api/admin/sellers", headers=ah).json()[-1]["id"]
+        assert client.post(f"/api/admin/sellers/{sid}/decision", headers=ah, json={"decision": "approve"}).status_code == 200
+    assert client.post("/api/seller/shop", headers=h, json={"name": shop_name}).status_code == 201
+    return u, h
+
+
+def seller_product(client, h, category, title="Seller Planner Pack", inr=100000):
+    r = client.post("/api/seller/products", headers=h, json={"title": title, "description": "desc " * 20, "category_id": category.id,
+                    "prices": [{"currency": "INR", "amount_minor": inr}]})
+    assert r.status_code == 201, r.text
+    pid = r.json()["id"]
+    assert client.post(f"/api/seller/products/{pid}/files", headers=h, files={"file": ("p.pdf", PDF)}).status_code == 201
+    return pid
+
+
+def approve_commission(client, ah, bps=1000):
+    rid = client.post("/api/admin/commission-rules", headers=ah, json={"scope": "global", "rate_bps": bps}).json()["id"]
+    assert client.post(f"/api/admin/commission-rules/{rid}/approve", headers=ah).status_code == 200
+
+
+def publish_seller_product(client, h, ah, pid):
+    assert client.post(f"/api/seller/products/{pid}/submit", headers=h).status_code == 200
+    assert client.post(f"/api/admin/products/{pid}/approve", headers=ah).status_code == 200
+    assert client.post(f"/api/admin/products/{pid}/publish", headers=ah).status_code == 200
+
+
+def test_seller_submission_and_moderation(client, db, ah, category):
+    u, h = make_seller(client, db, ah, "s1@example.com", "Shop One")
+    pid = seller_product(client, h, category)
+    assert client.get("/api/products").json()["total"] == 0
+    assert client.post(f"/api/seller/products/{pid}/submit", headers=h).status_code == 200
+    # seller cannot approve/publish own product
+    assert client.post(f"/api/admin/products/{pid}/approve", headers=h).status_code == 403
+    assert client.post(f"/api/admin/products/{pid}/reject", headers=ah, json={"reason": "blurry cover"}).status_code == 200
+    p = client.get(f"/api/admin/products/{pid}", headers=ah).json()
+    assert p["status"] == "rejected"
+    assert client.post(f"/api/seller/products/{pid}/submit", headers=h).status_code == 200  # resubmit
+    assert client.post(f"/api/admin/products/{pid}/approve", headers=ah).status_code == 200
+    assert client.post(f"/api/admin/products/{pid}/publish", headers=ah).status_code == 200
+    assert client.get("/api/products").json()["total"] == 1
+
+
+def test_unapproved_seller_cannot_create_products(client, db, ah):
+    u, h = make_seller(client, db, ah, "s2@example.com", "Pending Shop", approve=False) if False else (None, None)
+    u = mk_user(db, "pend@example.com")
+    h = auth(u)
+    client.post("/api/seller/register", headers=h, json={"legal_name": "Pending LLP"})
+    client.post("/api/seller/shop", headers=h, json={"name": "Pending"})
+    assert client.post("/api/seller/products", headers=h, json={"title": "Nope nope"}).status_code == 403
+
+
+def test_seller_data_isolation(client, db, ah, category, ch):
+    approve_commission(client, ah)
+    u1, h1 = make_seller(client, db, ah, "a@example.com", "Shop A")
+    u2, h2 = make_seller(client, db, ah, "b@example.com", "Shop B")
+    pa = seller_product(client, h1, category, "A product here")
+    publish_seller_product(client, h1, ah, pa)
+    buy(client, ch, pa)
+    # B cannot see/edit/upload/submit A's product
+    assert client.patch(f"/api/seller/products/{pa}", headers=h2, json={"title": "stolen"}).status_code == 404
+    assert client.post(f"/api/seller/products/{pa}/files", headers=h2, files={"file": ("x.pdf", PDF)}).status_code == 404
+    assert client.post(f"/api/seller/products/{pa}/submit", headers=h2).status_code == 404
+    assert client.get("/api/seller/products", headers=h2).json() == []
+    assert client.get("/api/seller/orders", headers=h2).json() == []
+    assert client.get("/api/seller/analytics", headers=h2).json()["by_currency"] == {}
+    assert client.get("/api/seller/settlements", headers=h2).json() == []
+    # A sees own sale, with no buyer PII
+    orders = client.get("/api/seller/orders", headers=h1).json()
+    assert len(orders) == 1 and "email" not in json.dumps(orders) and "buyer" not in json.dumps(orders)
+    # customer / seller can't hit admin
+    assert client.get("/api/admin/orders", headers=h1).status_code == 403
+    # B cannot download A's file via B's own session either (no entitlement)
+    assert client.get("/api/library", headers=h2).json() == []
+
+
+def test_commission_calculation_and_ledger(client, db, ah, category, ch):
+    approve_commission(client, ah, 1000)  # 10.00% — test value only, not an approved business term
+    u, h = make_seller(client, db, ah, "c@example.com", "Shop C")
+    pid = seller_product(client, h, category, "Commission Test Book", 99999)
+    publish_seller_product(client, h, ah, pid)
+    buy(client, ch, pid)
+    it = db.query(m.OrderItem).one()
+    assert (it.net_minor, it.commission_minor, it.seller_net_minor) == (99999, 10000, 89999)  # 9999.9 -> 10000 banker's rounding on .9
+    an = client.get("/api/seller/analytics", headers=h).json()["by_currency"]["INR"]
+    assert an["gross_sales_minor"] == 99999 and an["platform_commission_minor"] == 10000 and an["net_earnings_minor"] == 89999
+    ov = client.get("/api/admin/overview", headers=ah).json()["by_currency"]["INR"]
+    assert ov["platform_commission_minor"] == 10000 and ov["gmv_minor"] == 99999 and ov["seller_payable_unsettled_minor"] == 89999
+    # partial refund reverses proportionally
+    oid = db.query(m.Order).one().number
+    client.post(f"/api/admin/orders/{oid}/refund", headers=ah, json={"amount_minor": 50000})
+    an = client.get("/api/seller/analytics", headers=h).json()["by_currency"]["INR"]
+    assert an["refunds_minor"] == 50000 and an["platform_commission_minor"] == 10000 - 5000
+    assert client.get("/api/admin/ledger/reconciliation", headers=ah).json()["ok"] is True
+
+
+def test_no_commission_terms_blocks_seller_checkout(client, db, ah, category, ch):
+    """Unapproved commercial terms must never be applied: checkout of seller products is blocked."""
+    u, h = make_seller(client, db, ah, "d@example.com", "Shop D")
+    pid = seller_product(client, h, category)
+    publish_seller_product(client, h, ah, pid)
+    client.post("/api/cart", headers=ch, json={"product_id": pid})
+    assert client.post("/api/checkout", headers=ch, json={}).status_code == 409
+    rid = client.post("/api/admin/commission-rules", headers=ah, json={"scope": "global", "rate_bps": 500}).json()["id"]
+    assert client.post("/api/admin/checkout", headers=ch).status_code in (404, 405)
+    assert client.post("/api/checkout", headers=ch, json={}).status_code == 409  # proposed but not approved
+    # the 'finance' role cannot approve terms (only settings.manage)
+    fin = mk_user(db, "fin@example.com", "finance")
+    assert client.post(f"/api/admin/commission-rules/{rid}/approve", headers=auth(fin)).status_code == 403
+
+
+def test_sandbox_settlement_flow(client, db, ah, category, ch):
+    approve_commission(client, ah, 1000)
+    u, h = make_seller(client, db, ah, "e@example.com", "Shop E")
+    pid = seller_product(client, h, category, "Settle Me Book", 100000)
+    publish_seller_product(client, h, ah, pid)
+    buy(client, ch, pid)
+    r = client.post("/api/admin/settlements/run", headers=ah, json={"currency": "INR"}).json()
+    assert r[0]["amount_minor"] == 90000 and r[0]["status"] == "sandbox_paid"
+    assert client.get("/api/admin/settlements/run", headers=ah).status_code == 405
+    assert client.post("/api/admin/settlements/run", headers=ah, json={"currency": "INR"}).json() == []  # nothing left
+    st = client.get("/api/seller/settlements", headers=h).json()
+    assert st[0]["sandbox"] is True
+    assert client.get("/api/seller/analytics", headers=h).json()["by_currency"]["INR"]["unsettled_minor"] == 0
+    assert client.get("/api/admin/ledger/reconciliation", headers=ah).json()["ok"] is True
+
+
+def test_seller_coupon_applies_only_to_own_shop(client, db, ah, category, ch):
+    approve_commission(client, ah, 1000)
+    u1, h1 = make_seller(client, db, ah, "f@example.com", "Shop F")
+    pf = seller_product(client, h1, category, "F product title", 100000)
+    publish_seller_product(client, h1, ah, pf)
+    client.post("/api/seller/coupons", headers=h1, json={"code": "f20", "kind": "percent", "value": 2000})
+    fp = create_published(client, ah, category, "First party title", 100000)
+    client.post("/api/cart", headers=ch, json={"product_id": pf})
+    client.post("/api/cart", headers=ch, json={"product_id": fp})
+    o = client.post("/api/checkout", headers=ch, json={"coupon_code": "F20"}).json()
+    assert o["discount_minor"] == 20000 and o["total_minor"] == 180000
+    items = {i["title"]: i["net_minor"] for i in o["items"]}
+    assert items == {"F product title": 80000, "First party title": 100000}
+
+
+def test_cannot_edit_published_without_rereview_and_review_reply(client, db, ah, category, ch):
+    approve_commission(client, ah)
+    u, h = make_seller(client, db, ah, "g@example.com", "Shop G")
+    pid = seller_product(client, h, category)
+    publish_seller_product(client, h, ah, pid)
+    r = client.patch(f"/api/seller/products/{pid}", headers=h, json={"description": "new text " * 10})
+    assert r.json()["status"] == "pending_review"  # edit pulls it back for moderation
+    assert client.get("/api/products").json()["total"] == 0
+
+
+def test_copyright_complaint_takedown(client, ah, category):
+    pid = create_published(client, ah, category)
+    slug = client.get("/api/products").json()["items"][0]["slug"]
+    assert client.post("/api/copyright-complaints", json={"product_slug": slug, "name": "X", "email": "x@example.com", "details": "mine"}).status_code == 201
+    cid = client.get("/api/admin/copyright-complaints", headers=ah).json()[0]["id"]
+    client.post(f"/api/admin/copyright-complaints/{cid}/resolve", headers=ah, json={"outcome": "upheld"})
+    assert client.get("/api/products").json()["total"] == 0
+    assert any(a["action"] == "copyright.resolve" for a in client.get("/api/admin/audit-logs", headers=ah).json())
+
+
+def test_ai_analysis_requires_review_and_flags(client, ah, category):
+    pid = create_published(client, ah, category, "Disney inspired planner")
+    r = client.post(f"/api/admin/ai/analyze/{pid}", headers=ah).json()
+    assert r["status"] == "needs_review" and r["output"]["copyright_risk_flags"]
+    jid = r["job_id"]
+    assert client.post(f"/api/admin/ai/jobs/{jid}/decision", headers=ah, json={"decision": "approved"}).status_code == 200
+    assert client.post(f"/api/admin/ai/jobs/{jid}/decision", headers=ah, json={"decision": "approved"}).status_code == 400
+
+
+def test_wishlist_support_recommendations(client, ah, ch, category):
+    a = create_published(client, ah, category, "Rec Book Alpha", 1000)
+    b = create_published(client, ah, category, "Rec Book Beta", 1000, files=[("b.pdf", PDF + b"b")])
+    assert client.put(f"/api/wishlist/{a}", headers=ch).status_code == 200
+    assert len(client.get("/api/wishlist", headers=ch).json()) == 1
+    assert client.post("/api/support", json={"email": "z@example.com", "subject": "help", "body": "please"}).status_code == 201
+    slug = client.get(f"/api/admin/products/{a}", headers=ah).json()["slug"]
+    assert client.get(f"/api/recommendations/{slug}").json()["basis"] == "same_category"

@@ -1,0 +1,35 @@
+from sqlalchemy import func
+from sqlalchemy.orm import Session
+
+from . import models as m
+
+
+def product_out(db: Session, p: m.Product, detail: bool = False) -> dict:
+    d = {
+        "id": p.id, "slug": p.slug, "title": p.title, "author": p.author, "language": p.language, "kind": p.kind,
+        "category": ({"slug": p.category.slug, "names": p.category.names} if p.category else None),
+        "shop": ({"slug": p.shop.slug, "name": p.shop.name} if p.shop else None),
+        "prices": [{"currency": x.currency, "license_kind": x.license_kind, "amount_minor": x.amount_minor,
+                    "compare_at_minor": x.compare_at_minor} for x in p.prices],
+        "is_featured": p.is_featured, "is_free_sample": p.is_free_sample, "has_cover": bool(p.cover_key),
+        "version": p.current_version, "status": p.status,
+    }
+    if detail:
+        cur = next((v for v in reversed(p.versions) if v.version == p.current_version), None)
+        rv = db.query(func.count(m.Review.id), func.avg(m.Review.rating)).filter_by(product_id=p.id, status="visible").one()
+        d.update({
+            "description": p.description, "keywords": p.keywords, "attributes": p.attributes, "translations": p.translations,
+            "ai_declaration": p.ai_declaration, "source": p.source,
+            "files": [{"filename": f.filename, "size_bytes": f.size_bytes, "mime": f.mime, "page_count": f.page_count}
+                      for f in (cur.files if cur else [])],
+            "previews": [{"id": x.id, "kind": x.kind} for x in p.previews],
+            "bundle_items": [{"id": b.item_id} for b in db.query(m.BundleItem).filter_by(bundle_id=p.id)] if p.kind == "bundle" else [],
+            "review_count": rv[0], "avg_rating": round(float(rv[1]), 2) if rv[1] is not None else None,
+        })
+    return d
+
+
+def category_out(c: m.Category) -> dict:
+    return {"id": c.id, "slug": c.slug, "parent_id": c.parent_id, "names": c.names, "supported_formats": c.supported_formats,
+            "is_active": c.is_active, "attributes": [{"key": a.key, "labels": a.labels, "type": a.type, "options": a.options,
+                                                      "required": a.required, "filterable": a.filterable} for a in c.attributes]}

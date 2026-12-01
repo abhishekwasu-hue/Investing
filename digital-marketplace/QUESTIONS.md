@@ -26,3 +26,6 @@
 25. Professional legal review of docs/LEGAL_REVIEW_PACK.md; grievance officer name [drafts only].
 26. Private staging host, hostname and reviewer credentials; approval to deploy staging on the VPS [package ready, not deployed].
 27. Guest checkout (competitor review shows it is common) [not built: account required; owner decision].
+
+## Phase 9 consolidation
+All open owner items are now in ONE document: docs/OWNER_CONFIGURATION_CHECKLIST.md (A staging · B first sale · C public launch · D optional). Needed next, only these: (28) permission to run the read-only VPS assessment and the VPS RAM result; (29) approval + hostname + reviewer password for private staging; (30) factory branch merge decision (docs/FACTORY_MERGE_READINESS.md — squash? LFS?). Items 21–27 above are not needed for staging.

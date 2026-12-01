@@ -119,3 +119,12 @@ def test_bulk_upload_size_limits(client, db, ah, category, monkeypatch):
     monkeypatch.setattr(settings, "max_upload_bytes", 1000)
     z = _zip({"manifest.csv": "title,description,category_slug,price_inr,price_usd,filename\nT,d,ebooks,10,,a.pdf\n", "a.pdf": b"%PDF" + b"0" * 5000})
     assert client.post("/api/seller/products/bulk", headers=h, files={"file": ("x.zip", z)}).status_code == 422  # member above the per-file limit, rejected before reading it
+
+
+def test_encrypted_zip_members_are_rejected(clamd):
+    """A password-protected ZIP cannot be inspected by any scanner, so it must not be accepted as 'clean'."""
+    d = bytearray(mkzip({"s.txt": b"secret" * 100}))
+    d[d.find(b"PK\x03\x04") + 6] |= 1   # general-purpose flag bit 0 = encrypted (local header)
+    d[d.rfind(b"PK\x01\x02") + 8] |= 1  # ... and central directory
+    r = scanner.scan_bytes(bytes(d))
+    assert r.status == "infected" and "encrypted" in r.detail and clamd.seen == []

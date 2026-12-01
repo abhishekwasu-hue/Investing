@@ -12,3 +12,6 @@ PR #6 (branch ccr-01cd93fc-zwura6): merge when `marketplace-ci` and `marketplace
 
 ## Phase 8 handover
 Start with docs/FINAL_LAUNCH_GATES.md, then STAGING_DEPLOYMENT.md, FINAL_SECURITY_AUDIT.md, BUSINESS_CONFIGURATION.md. Open owner decisions: QUESTIONS.md 14-27. Migrations: 0006 adds email verification, email_logs and scan columns (43 tables).
+
+## Phase 9 handover
+Read docs/OWNER_CONFIGURATION_CHECKLIST.md first, then CONTAINER_VULNERABILITY_REPORT.md, FINAL_SECURITY_AUDIT.md (Phase 9 sections), STAGING_DEPLOYMENT.md. To validate a staging stack: `cd deploy && STAGING_PASSWORD=… ../scripts/staging_validate.sh`. To check images: `scripts/image_security_gate.sh <api> <web> <outdir> [extra images]`. Local real-container work in the sandbox needs `dockerd` started manually, `--network host` builds with the proxy CA, and retries on Docker Hub 429. Do not add a `.trivyignore`; fix or document. The factory branch `ccr-0b0b0dcc-uue4vt` is untouched; a draft PR exists for review only.

@@ -400,3 +400,49 @@ def test_license_key_verification(client, ah, ch, category):
     assert client.post("/api/license/verify", json={"key": "AMW-NOPE"}).json() == {"valid": False}
     client.post(f"/api/admin/orders/{o['number']}/refund", headers=ah, json={})
     assert client.post("/api/license/verify", json={"key": key}).json()["valid"] is False  # revoked on refund
+
+
+def test_affiliate_commission_ledger_refund_and_guards(client, db, ah, category, ch, customer):
+    from conftest import mk_user
+    approve_commission(client, ah, 1000)
+    u, h = make_seller(client, db, ah, "aff@example.com", "Aff Shop")
+    pid = seller_product(client, h, category, "Affiliate Product Book", 100000)
+    publish_seller_product(client, h, ah, pid)
+    fp = create_published(client, ah, category, "First Party Aff Book", 50000)
+    promoter = mk_user(db, "promo@example.com")
+    ph = auth(promoter)
+    code = client.post("/api/affiliate", headers=ph).json()
+    assert code["rate_active"] is False  # no approved affiliate terms yet
+    # without approved terms, referral has no effect
+    client.post("/api/cart", headers=ch, json={"product_id": fp})
+    o = client.post("/api/checkout", headers=ch, json={"ref": code["code"]}).json()
+    assert db.query(m.OrderItem).filter_by(order_id=o["id"]).one().affiliate_minor == 0
+    client.delete(f"/api/cart/{fp}", headers=ch)
+    # propose + approve 5% affiliate rate (owner-level)
+    rid = client.post("/api/admin/commission-rules", headers=ah, json={"scope": "affiliate", "rate_bps": 500}).json()["id"]
+    client.post(f"/api/admin/commission-rules/{rid}/approve", headers=ah)
+    other = auth(mk_user(db, "buyer2@example.com"))
+    for p_ in (pid, fp):
+        client.post("/api/cart", headers=other, json={"product_id": p_})
+    o = client.post("/api/checkout", headers=other, json={"ref": code["code"]}).json()
+    client.post(f"/api/payments/sandbox/{o['payment']['provider_order_id']}/success", headers=other)
+    items = {i.title_snapshot: i for i in db.query(m.OrderItem).filter_by(order_id=o["id"])}
+    assert items["Affiliate Product Book"].affiliate_minor == 5000 and items["First Party Aff Book"].affiliate_minor == 2500  # 5% of net each
+    me = client.get("/api/affiliate/me", headers=ph).json()
+    assert me["earned_minor"]["INR"] == 7500 and me["payouts_enabled"] is False
+    # seller's economics are untouched by the affiliate (funded by the platform)
+    an = client.get("/api/seller/analytics", headers=h).json()["by_currency"]["INR"]
+    assert an["platform_commission_minor"] == 10000 and an["net_earnings_minor"] == 90000
+    ov = client.get("/api/admin/overview", headers=ah).json()["by_currency"]["INR"]
+    assert ov["platform_commission_minor"] == 10000 - 5000 and ov["direct_revenue_minor"] == 50000 - 2500  # net of affiliate cost
+    assert client.get("/api/admin/ledger/reconciliation", headers=ah).json()["ok"] is True
+    # full refund reverses the affiliate earning
+    client.post(f"/api/admin/orders/{o['number']}/refund", headers=ah, json={})
+    assert client.get("/api/affiliate/me", headers=ph).json()["earned_minor"].get("INR", 0) == 0
+    assert client.get("/api/admin/ledger/reconciliation", headers=ah).json()["ok"] is True
+    # self-referral earns nothing
+    mine = client.post("/api/affiliate", headers=ch).json()["code"]
+    pid3 = create_published(client, ah, category, "Self Referral Book", 10000, files=[("s.pdf", PDF + b"s")])
+    client.post("/api/cart", headers=ch, json={"product_id": pid3})
+    o3 = client.post("/api/checkout", headers=ch, json={"ref": mine}).json()
+    assert db.query(m.OrderItem).filter_by(order_id=o3["id"]).one().affiliate_minor == 0

@@ -319,7 +319,7 @@ class RuleIn(BaseModel):
 
 @router.post("/commission-rules", status_code=201)
 def rule_create(body: RuleIn, user: m.User = Depends(require_perm("commission.manage")), db: Session = Depends(get_db)):
-    if body.scope not in ("global", "category", "shop"):
+    if body.scope not in ("global", "category", "shop", "affiliate"):
         raise HTTPException(400)
     r = m.CommissionRule(scope=body.scope, rate_bps=body.rate_bps, category_id=body.category_id, shop_id=body.shop_id, approved=False)
     db.add(r)

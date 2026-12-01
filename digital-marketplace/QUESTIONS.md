@@ -10,3 +10,5 @@
 9. Native-speaker review of ALL non-English UI strings (hi, mr, es, fr, de, pt, ar, zh, ja in lib/i18n.ts, lib/i18n_world.ts) [machine-drafted by the assistant, live in the language switcher; `reviewed` flag in LANGS is false until a native speaker signs off].
 10. AI provider choice + API key and monthly budget (paid service) [adapters ready, provider "none"].
 11. Email provider (SMTP/SES) for password reset and notifications [console mailer in dev; production refuses to start mailing without SMTP]. Email verification at signup not implemented.
+12. Affiliate commission rate and payout terms [rule scope "affiliate" is inactive until the owner role approves a rate; payouts disabled].
+13. Featured-listing fees and customer subscription pricing [not built: need approved prices and billing provider].

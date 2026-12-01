@@ -88,6 +88,7 @@ def wish_del(product_id: int, user: m.User = Depends(current_user), db: Session 
 class CheckoutIn(BaseModel):
     currency: str = "INR"
     coupon_code: str | None = None
+    ref: str | None = Field(default=None, max_length=24)  # affiliate code
 
 
 def order_out(o: m.Order, pay: m.Payment | None = None) -> dict:
@@ -104,7 +105,7 @@ def order_out(o: m.Order, pay: m.Payment | None = None) -> dict:
 def checkout(body: CheckoutIn, request: Request, user: m.User = Depends(current_user), db: Session = Depends(get_db)):
     rate_limit(request, "checkout", 30)
     idem = request.headers.get("idempotency-key")
-    order, pay, client = commerce.create_order(db, user, body.currency, body.coupon_code, idem)
+    order, pay, client = commerce.create_order(db, user, body.currency, body.coupon_code, idem, body.ref)
     db.commit()
     out = order_out(order, pay)
     out["client"] = client
@@ -324,3 +325,29 @@ def verify_license(body: dict, request: Request, db: Session = Depends(get_db)):
         return {"valid": False}
     p = db.get(m.Product, e.product_id)
     return {"valid": e.revoked_at is None, "product": p.title, "license_kind": e.license_kind, "version": p.current_version}
+
+
+# ---------------- affiliates ----------------
+@router.post("/affiliate", status_code=201)
+def affiliate_join(user: m.User = Depends(current_user), db: Session = Depends(get_db)):
+    a = db.query(m.Affiliate).filter_by(user_id=user.id).first()
+    if not a:
+        import secrets
+        a = m.Affiliate(user_id=user.id, code=secrets.token_hex(4).upper())
+        db.add(a)
+        db.commit()
+    return {"code": a.code, "rate_active": commerce.affiliate_bps(db) > 0}
+
+
+@router.get("/affiliate/me")
+def affiliate_me(user: m.User = Depends(current_user), db: Session = Depends(get_db)):
+    """Earnings from the ledger (affiliate_payable). Payouts are not enabled until legal/provider gates close."""
+    from sqlalchemy import func
+    a = db.query(m.Affiliate).filter_by(user_id=user.id).first()
+    if not a:
+        raise HTTPException(404)
+    oids = [o for (o,) in db.query(m.Order.id).filter_by(affiliate_id=a.id)]
+    rows = db.query(m.LedgerEntry.currency, func.sum(m.LedgerEntry.amount_minor)).filter(
+        m.LedgerEntry.account == "affiliate_payable", m.LedgerEntry.order_id.in_(oids or [0])).group_by(m.LedgerEntry.currency).all()
+    return {"code": a.code, "rate_active": commerce.affiliate_bps(db) > 0, "orders": len(oids),
+            "earned_minor": {c: -int(s) for c, s in rows}, "payouts_enabled": False}

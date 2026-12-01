@@ -78,7 +78,13 @@ def validate_coupon(db: Session, code: str, currency: str) -> m.Coupon:
     return c
 
 
-def create_order(db: Session, user: m.User, currency: str, coupon_code: str | None, idem: str | None) -> tuple[m.Order, m.Payment | None, dict]:
+def affiliate_bps(db: Session) -> int:
+    """Approved affiliate rate (rule scope 'affiliate'); 0 when no approved terms exist."""
+    r = db.query(m.CommissionRule).filter_by(scope="affiliate", approved=True).order_by(m.CommissionRule.id.desc()).first()
+    return r.rate_bps if r else 0
+
+
+def create_order(db: Session, user: m.User, currency: str, coupon_code: str | None, idem: str | None, ref: str | None = None) -> tuple[m.Order, m.Payment | None, dict]:
     if idem:
         ex = db.query(m.Order).filter_by(user_id=user.id, idempotency_key=idem).first()
         if ex:
@@ -123,7 +129,11 @@ def create_order(db: Session, user: m.User, currency: str, coupon_code: str | No
     discounts = [d + c for d, c in zip(discounts, camp)]  # item discount = campaign + coupon share
     disc_total = sum(discounts)
     total = subtotal - disc_total  # tax: no approved tax configuration -> 0 (see PAYMENT_LEGAL_GATES)
-    order = m.Order(number=f"AMW-{uuid.uuid4().hex[:10].upper()}", user_id=user.id, currency=currency, subtotal_minor=subtotal,
+    aff = db.query(m.Affiliate).filter_by(code=ref.upper(), is_active=True).first() if ref else None
+    if aff and aff.user_id == user.id:
+        aff = None  # no self-referral
+    abps = affiliate_bps(db) if aff else 0
+    order = m.Order(affiliate_id=aff.id if aff and abps else None, number=f"AMW-{uuid.uuid4().hex[:10].upper()}", user_id=user.id, currency=currency, subtotal_minor=subtotal,
                     discount_minor=disc_total, tax_minor=0, total_minor=total, coupon_id=coupon.id if coupon else None,
                     idempotency_key=idem)
     for (p, lk, amt, bps), d in zip(lines, discounts):
@@ -131,7 +141,8 @@ def create_order(db: Session, user: m.User, currency: str, coupon_code: str | No
         com = apply_bps(net, bps)
         order.items.append(m.OrderItem(product_id=p.id, shop_id=p.shop_id, title_snapshot=p.title, version_snapshot=p.current_version,
                                        license_kind=lk, list_price_minor=amt, discount_minor=d, net_minor=net,
-                                       commission_bps=bps, commission_minor=com, seller_net_minor=net - com if p.shop_id else 0))
+                                       commission_bps=bps, commission_minor=com, seller_net_minor=net - com if p.shop_id else 0,
+                                       affiliate_minor=min(apply_bps(net, abps), com) if p.shop_id else apply_bps(net, abps)))
     db.add(order)
     db.flush()
     if total == 0:  # free items: no payment involved
@@ -169,6 +180,9 @@ def fulfil_paid(db: Session, order: m.Order, pay: m.Payment) -> None:
         else:
             _ledger(db, txn, "sale", "platform_commission", -it.commission_minor, order, it, it.shop_id)
             _ledger(db, txn, "sale", "seller_payable", -it.seller_net_minor, order, it, it.shop_id)
+        if it.affiliate_minor:  # platform-funded; reduces platform revenue, never the seller's share
+            _ledger(db, txn, "sale", "platform_commission" if it.shop_id else "direct_revenue", it.affiliate_minor, order, it, None)
+            _ledger(db, txn, "sale", "affiliate_payable", -it.affiliate_minor, order, it, None)
         prod = db.get(m.Product, it.product_id)
         targets = [prod]
         if prod.kind == "bundle":
@@ -242,13 +256,18 @@ def refund_order(db: Session, order: m.Order, amount_minor: int | None, reason: 
         left -= r
         com = apply_bps(r, it.commission_bps) if it.shop_id else 0
         seller = r - com
+        prior = it.refunded_minor
         it.refunded_minor += r
+        aff_rev = (it.affiliate_minor * it.refunded_minor // it.net_minor) - (it.affiliate_minor * prior // it.net_minor) if it.affiliate_minor else 0
         _ledger(db, pid, "refund", "gateway_clearing", -r, order, it, it.shop_id)
         if it.shop_id is None:
             _ledger(db, pid, "refund", "direct_revenue", r, order, it)
         else:
             _ledger(db, pid, "refund", "platform_commission", com, order, it, it.shop_id)
             _ledger(db, pid, "refund", "seller_payable", seller, order, it, it.shop_id)
+        if aff_rev:
+            _ledger(db, pid, "refund", "platform_commission" if it.shop_id else "direct_revenue", -aff_rev, order, it, None)
+            _ledger(db, pid, "refund", "affiliate_payable", aff_rev, order, it, None)
         if it.refunded_minor == it.net_minor:
             for e in db.query(m.Entitlement).filter_by(order_item_id=it.id):
                 e.revoked_at = utcnow()

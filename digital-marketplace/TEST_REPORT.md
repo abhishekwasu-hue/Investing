@@ -2,7 +2,7 @@
 Environment: PostgreSQL 16.15 (local), Python 3.13, Node 22, Chromium 1243 (Playwright 1.65.1), uvicorn + `next start` on localhost.
 | Suite | Passed | Failed | Skipped | Blocked |
 |---|---|---|---|---|
-| Backend pytest (`backend/tests`, 6 files incl. security abuse cases, LLM mock, bulk upload) | 66 | 0 | 0 | 0 |
+| Backend pytest (`backend/tests`, 6 files incl. security abuse cases, LLM mock, bulk upload) | 67 | 0 | 0 | 0 |
 | Vitest (api + i18n registry) | 8 | 0 | 0 | 0 |
 | Playwright desktop 1280×800 (customer purchase, admin MFA, seller onboarding, category UI, Marathi i18n, homepage CMS, admin product create→publish, wishlist+review gate, SEO, English-only dashboards, global languages/RTL) | 11 | 0 | 0 | 0 |
 | Playwright mobile (Pixel 7, same 11 flows) | 11 | 0 | 0 | 0 |
@@ -20,3 +20,5 @@ Dependency audits (2026-12-01): `pip-audit -r requirements.txt` → no known vul
 
 ## Performance smoke (in-process, local PostgreSQL 16, 5,000 synthetic published products — `scripts/perf_smoke.py`)
 Before GIN index / SQL sort: search p50 290 ms, price-sort p50 238 ms. After migration 0003 + SQL ordering: list p50 67 ms, search p50 68 ms (p95 83), category 56, price filter 80, price-sort 77, detail 32, home 49, categories 32. Single client, no network, no concurrency — NOT a load test; production capacity is unmeasured.
+
+Migration chain 0001→0005 verified on PostgreSQL 16 (upgrade, downgrade to base, upgrade, `alembic check` clean). `docker compose config` validates deploy/docker-compose.yml (syntax only; images not built).

@@ -6,3 +6,6 @@ Branch ccr-01cd93fc-zwura6 (main contains PR #1). Read TASK_QUEUE.md "Pending". 
 
 ## Launch-readiness resume point (2026-12-01)
 Open PR #5 on branch ccr-01cd93fc-zwura6 (merge when `marketplace-ci` AND `marketplace-containers` are green). Real factory files: `git archive origin/ccr-0b0b0dcc-uue4vt digital-product-factory/ebooks | tar -x -C <scratch>` then `python -m app.cli import-factory-set <scratch>/digital-product-factory/ebooks`. Audit e2e: `FACTORY_EBOOKS_DIR=<that folder> python scripts/e2e_prepare.py` (local DB only; it also publishes the set locally), start API/web, `npx playwright test e2e/launch_audit.spec.ts` (writes screenshots/audit/). Never publish the set on a shared system without the owner clearing blockers.
+
+## Phase 7 resume point
+PR #6 (branch ccr-01cd93fc-zwura6): merge when `marketplace-ci` and `marketplace-containers` (both jobs) are green. Real-book tests: `FACTORY_EBOOKS_DIR=<scratch>/digital-product-factory/ebooks python -m pytest tests/test_real_books.py`. Audit screenshots (desktop/tablet/mobile) regenerate with `e2e/launch_audit.spec.ts`. Production runbook: docs/PRODUCTION_DEPLOYMENT.md.

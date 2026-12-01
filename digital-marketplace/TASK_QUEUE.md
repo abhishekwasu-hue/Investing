@@ -5,6 +5,9 @@ Legend: [x] done · [~] partial · [ ] pending · [B] blocked (see QUESTIONS.md)
 ## Launch-readiness pass (2026-12-01) — see docs/FUNCTIONAL_AUDIT.md
 [x] repo verification · [x] functional audit + fixes · [x] browser/a11y/screenshot review · [x] real EB001–EB010 draft import · [x] E2E purchase edge cases · [x] Razorpay credential-free integration + guide · [x] container CI green · [x] gated features verified off · [x] launch docs
 Next exact action: owner supplies Razorpay test keys → run RAZORPAY_SETUP §4; owner decisions in QUESTIONS 14–19.
+## Phase 7 (2026-12-01)
+[x] state verification · [x] real-book integrity + versioning + isolation tests · [x] storefront polish + tablet + translations · [x] production package + CI job · [x] readiness levels documented
+Next exact action: owner decisions QUESTIONS 14–20 and Razorpay test keys.
 ## Pending
 (Also done: affiliates 0005, global languages, English-only dashboards.)
 (PR #2 merged to main 1429b3b. Added since: password reset, PDF watermark, country pricing 0004, licence verify, admin product/orders UI, wishlist + review UI.)

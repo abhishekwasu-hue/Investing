@@ -29,3 +29,11 @@ Product page shows ₹499 / ₹2,000 / 75% off, author, "What's included (10 tit
 4. Fact-check registers are marked INCOMPLETE in the factory.
 5. The factory branch merge (above). The set has no designed cover image of its own (page shows a collage of the 10 covers).
 6. Antivirus scanning of the 52 files (stored `unscanned` until ClamAV is configured).
+
+## Phase 7 re-verification (2026-12-01, same factory branch head `ffb4b1b`, unchanged)
+`backend/tests/test_real_books.py` (runs only when `FACTORY_EBOOKS_DIR` points at the real folder; skipped otherwise) against a throw-away PostgreSQL DB:
+- import → 10 drafts + 1 draft set; second import → 10× `duplicate`, 11 products total; all 52 stored files are owner-only (mode 0600) in private storage outside any web root.
+- version update: a new manifest version of EB002 imports as `new_version`; author/price untouched; set price still ₹499 / ₹2,000.
+- full buy of the set in sandbox (idempotent checkout key → one order; replayed payment event → no second fulfilment; total ₹499, discount 0, tax 0) → library with 11 entitlements → **all 52 real files downloaded and SHA-256 equal to both our stored hash and the factory `RELEASE_MANIFEST.sha256`** → other customer gets 404 on links and orders, garbage token 403, no login 401 → refund ₹499 → previously issued link refused (403), library empty, ledger balanced, revenue 0.
+- Defect found by this test and fixed: the download limit counted per purchase, so a 7-file book (EB001) could not be fully downloaded with a limit of 5; it is now **per file**.
+- Previews: each book's factory-made sample PDF (and back cover) are imported as previews; the marketplace can also generate its own sample from any PDF (`POST /api/admin/products/{id}/pdf-sample`, covered by `test_pdf_sample_preview`).

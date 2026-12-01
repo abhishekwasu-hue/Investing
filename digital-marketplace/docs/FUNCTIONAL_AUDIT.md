@@ -42,3 +42,13 @@ Legend: **FULL** implemented and exercised · **PARTIAL** works but a stated par
 
 ## What this means for selling company-owned products
 Core path (discover → cart → checkout → pay → library → download, refunds, invoices, audit, ledger) is complete and tested in sandbox. **Not ready for public sale until:** Razorpay test run with real test keys and then live approval; owner authorisation to publish; clearing publication blockers on the set; legal pages and tax/invoice format reviewed; antivirus configured; hosting chosen. See LAUNCH_CHECKLIST.md.
+
+## Phase 7 delta (2026-12-01)
+| Finding / change | Evidence |
+|---|---|
+| Download limit counted per purchase → multi-file books (EB001: 7 files) could not be fully downloaded. Now per file | `test_real_books.py` |
+| Home showed the same set three times and empty hero space; bundle cards showed a text placeholder | Hero with real covers, de-duplicated sections, 6-cover collage on cards (screenshots `*-01-home`, `*-04-product`) |
+| Storefront strings still English on product/auth pages | 21 keys × 10 languages; dashboards remain English-only (e2e) |
+| Tablet width never tested | `tablet` Playwright project (820×1180) incl. axe + no horizontal overflow |
+| Version row showed "—" for sets | hidden when empty |
+Classification changes: §20 Deployment → PARTIAL→**FULL as a package** (built + CI-exercised) but deployment itself remains EXT (owner approval).

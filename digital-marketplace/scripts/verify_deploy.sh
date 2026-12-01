@@ -2,6 +2,8 @@
 # Post-deploy verification. Usage: PUBLIC_URL=https://shop.example.com ../scripts/verify_deploy.sh   (or LOCAL_URL=http://127.0.0.1:18080)
 set -uo pipefail
 URL="${PUBLIC_URL:-${LOCAL_URL:-http://127.0.0.1:18080}}"; fail=0
+# wait (up to ~2 min) for the stack to answer before judging it — containers may have just been (re)started
+for i in $(seq 1 40); do curl -fs "$URL/healthz" >/dev/null 2>&1 && curl -fs -o /dev/null "$URL/" 2>&1 && break; sleep 3; done
 ok(){ echo "PASS  $1"; }; bad(){ echo "FAIL  $1"; fail=1; }
 chk(){ local n="$1"; shift; if "$@" >/dev/null 2>&1; then ok "$n"; else bad "$n"; fi; }
 chk "healthz returns ok"                       sh -c "curl -fs $URL/healthz | grep -q ok"

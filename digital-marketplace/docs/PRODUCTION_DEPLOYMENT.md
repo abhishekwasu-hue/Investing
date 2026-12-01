@@ -17,7 +17,7 @@ ls /etc/nginx/sites-enabled /etc/nginx/conf.d 2>/dev/null; crontab -l
 ```
 Record the output in the deployment ticket. Decide `AMW_HTTP_PORT` from a port that `ss` shows free. If Docker is not installed, install it from Docker's official instructions (owner approval: it changes the host) — do not use any other app's Docker setup.
 ## 1. Resource requirements
-Measured in CI on a 2-vCPU/7 GB runner with the stack idle after smoke tests: see "Measured resource usage" at the bottom. Configured ceilings (adjustable in the compose file): db 1 GB, api 768 MB, web 512 MB, redis 192 MB, nginx 64 MB ≈ 2.5 GB worst case. Disk: images ≈ 1.5–2 GB, PostgreSQL + files grow with the catalogue (the ten-book set is 9 MB) and backups. Treat < 4 GB RAM or < 20 GB free disk as too tight on a shared host; confirm free memory from step 0 first.
+Measured on a GitHub Actions runner (2 vCPU) with the production stack idle after the smoke tests (`docker stats`): web ≈ 75 MiB, api ≈ 79 MiB, PostgreSQL ≈ 33 MiB, redis ≈ 4 MiB, nginx ≈ 5 MiB — about **0.2 GB total at idle** (growth under real traffic, larger catalogues and file downloads is NOT measured). Configured ceilings (adjustable in the compose file): db 1 GB, api 768 MB, web 512 MB, redis 192 MB, nginx 64 MB ≈ 2.5 GB worst case. Disk: images ≈ 1.5–2 GB, PostgreSQL + files grow with the catalogue (the ten-book set is 9 MB) and backups. Treat < 4 GB RAM or < 20 GB free disk as too tight on a shared host; confirm free memory from step 0 first.
 ## 2. Prepare
 1. DNS: A record `shop.<your-domain>` → VPS IP.
 2. `git clone` the repo to `/opt/amw-marketplace` (own directory; do not reuse other projects' folders).

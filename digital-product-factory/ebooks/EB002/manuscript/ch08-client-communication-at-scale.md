@@ -38,6 +38,43 @@ Escalate to yourself, and pause the automated reply, when a message:
 - includes personal or health information;
 - asks for a commitment outside your written scope.
 
+
+## The first fourteen days with a new client
+
+Most misunderstandings start in the first two weeks. A fixed onboarding sequence sets expectations once, in writing, instead of repeatedly.
+
+| Day | Action | Message or document |
+|---|---|---|
+| 0 | Contract and invoice terms confirmed | Welcome message: what happens next, who to contact, your response standard |
+| 1 | Intake form sent | List of inputs and the date they are needed |
+| 3 | Inputs checked | Confirmation that inputs are complete, or a list of what is missing |
+| 5 | Work starts | Start message with the delivery date, counted from complete inputs |
+| 7 | Status update | Short update: done, next, anything needed from the client |
+| 14 | First delivery or milestone | Delivery note with what to check and the feedback date |
+
+Send the welcome and status messages from templates (below). The dates move if inputs are late; say so in the message, so that a late input does not become your late delivery.
+
+## Five templates for the situations that recur
+
+Write each template once, with placeholders, and check every filled version before sending.
+
+1. **Welcome.** Thank the client; confirm the offer and its scope in one sentence; list the next three steps; state your response standard (for example, replies within one working day).
+2. **Missing input.** Name the missing item; explain that the timeline starts when it arrives; give one date by which you need it.
+3. **Change request.** Restate the request; say whether it is inside the written scope; if outside, give the price or the time it adds and ask for written approval.
+4. **Delay on your side.** Say what is late, why in one plain sentence, and the new date; do not over-explain.
+5. **Close.** Confirm the deliverables are complete, how to request further work, and how long you keep their files.
+
+**Prompt (untested in this environment):**
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Using the template and the facts below, write a [template name] message under 120 words. Use only the facts given; leave [PLACEHOLDER] for anything missing. Do not promise dates, prices or scope not in the facts. Template: [paste] Facts: [paste]
+```
+
+## Measuring communication
+
+Record two numbers each month: the share of client messages answered within your standard, and the number of change requests that were handled with written approval. A falling first number usually means the week has too little administer time; a falling second means scope is slipping.
+
 ## Hypothetical example
 
 *A hypothetical web designer ("Ngozi Bello", a fictional name) introduced a four-line status note in every weekly email. Client messages asking "where are we?" fell from about six a week to about one, in her own count over a month. She kept the escalation rules for disputes and payment questions, which she still answered personally.*

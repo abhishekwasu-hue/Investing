@@ -45,6 +45,42 @@ At the end of each week, answer these in writing:
 
 Track four numbers each week: planned hours, actual billable hours, reserve used, and priorities completed. After six to eight weeks, you will see whether the routine is realistic. If you never reach the planned billable hours, reduce the plan, not your standard of work.
 
+
+## A sample week, hour by hour
+
+The four blocks become real only when they sit in a calendar. The example below assumes 22 sellable hours and about 15 planned hours (70%), with the remainder kept as reserve. Adjust the times to your own life; keep the sequence.
+
+| Day | Morning | Afternoon |
+|---|---|---|
+| Monday | Plan (45 min): pipeline, deadlines, three priorities. Deliver (2.5 h). | Deliver (2 h). Administer (45 min). |
+| Tuesday | Deliver (3 h). | Sales and follow-ups (1 h). Reserve (1.5 h). |
+| Wednesday | Deliver (3 h). | Administer (45 min). Reserve (1.5 h). |
+| Thursday | Deliver (3 h). | Product or improvement work (1.5 h). |
+| Friday | Deliver (1.5 h). Administer (45 min). | Review (30 min). Close the week (15 min). |
+
+*Hypothetical schedule.* Reserve time that is not needed by Thursday afternoon can be moved to improvement work or released as free time. Do not convert it into new client commitments, or next week starts without a reserve.
+
+## Daily start and close
+
+Two short routines keep each day inside the plan.
+
+**Start (10 minutes):** check today's three tasks against the weekly priorities; check the reply queue for anything urgent under your response standard (Chapter 8); confirm which block each task belongs to.
+
+**Close (10 minutes):** record what was done and the time it took; write the first action for tomorrow; move anything unfinished to a named day, not to "later".
+
+## The monthly and quarterly layers
+
+The weekly routine sits inside two slower cycles.
+
+- **Monthly (90 minutes):** invoices and cash received (Chapter 7); the error log and its root causes (Chapter 6); one improvement to a template or checklist; a check that the reserve was actually kept.
+- **Quarterly (half a day):** the canvas from Chapter 1; the required rate from Chapter 2, recalculated with the quarter's real hours; any decision about people or tools (Chapter 11).
+
+Put both cycles in the calendar now, with fixed dates. A review that waits for a quiet week does not happen.
+
+## When the week breaks
+
+Some weeks will collapse: a client emergency, an illness, a family event. Use a fixed recovery rule rather than working evenings to catch up. Keep the plan, deliver and review blocks; drop the improvement and product work first; move non-urgent admin to the next administer block; and tell any client whose deadline is affected, the same day, with a new date. Record the cause in the review. If the same cause breaks three weeks in a quarter, it is not an emergency; it is a capacity problem, and Chapter 11 applies.
+
 ## Hypothetical example
 
 *A hypothetical copywriter ("Ana Ruiz", a fictional name) planned 26 billable hours a week. For the first month she met the plan in only two of four weeks. The review notes showed that client revisions consumed most of the reserve. She changed her scope to include two revision rounds, which cut the unplanned work and made the plan achievable.*

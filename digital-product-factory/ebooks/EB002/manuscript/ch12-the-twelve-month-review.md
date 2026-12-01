@@ -48,6 +48,30 @@ Here are my quarterly measures for the year (table below). For each measure, sta
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
+
+## A worked annual review
+
+The table below shows how the measures look when collected for a review. The values are hypothetical.
+
+| Measure | Last year | This year | Direction | Note |
+|---|---|---|---|---|
+| Revenue received | 36,400 | 41,200 | Up | Two new retainer clients |
+| Sellable hours used (average per week) | 19.5 | 21.0 | Up | Reserve used more often in Q3 |
+| Effective hourly rate (revenue ÷ (average hours × 46 working weeks)) | 40.58 | 42.65 | Up | Still below the plannable-hours floor of 56.47 |
+| Errors reaching clients | 9 | 4 | Down | Intake confirmation added in Q2 |
+| Share of replies within standard | 82% | 91% | Up | Fixed administer blocks |
+| Weeks above planned capacity | 14 | 9 | Down | Stop-doing review in Q1 |
+
+*Hypothetical values in no currency; both years assume 46 working weeks.*
+
+The decisions follow from the table, not from how the year felt. In this example, quality and communication improved, but the effective rate is still below the floor, so the business is busy without being paid enough for its real hours.
+
+**Decisions recorded.** (1) Raise the standard package price at renewal, using the cost-based method in Chapter 7. (2) Keep the intake confirmation step; it removed most client-facing errors. (3) Stop one low-value service that used about 3 hours a week. (4) Re-run the capacity calculation with the year's real figures before setting next year's target.
+
+## The plan for the next year, on one page
+
+Close the review with a one-page plan: the model (unchanged or changed, Chapter 2); the target and the required rate it implies; the three measures you will track monthly; one improvement for each quarter; and the dates of the four quarterly reviews. Keep it with the canvas from Chapter 1, so that next year's review starts from what you decided, not from memory.
+
 ## Hypothetical example
 
 *A hypothetical marketing consultant ("Elena Vasquez", a fictional name) reviewed her year. Her effective rate was above her floor for two of three product lines. The third, a monthly reporting package, fell below the floor in three quarters because scope had grown without a price change. She chose "change" for that package, with a revised scope and price for the next quarter, and a stop date if the rate did not recover within three months.*
@@ -64,7 +88,3 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 - **Reviewing only revenue.** Revenue can rise while the business becomes unsustainable.
 - **Making changes without a measure.** You will not know whether they worked.
 - **Skipping the review in a busy year.** That is when it matters most.
-
-## Closing note
-
-The one-person company works when the owner's role is clear, the routine protects the work, the quality gate is real, and the business is reviewed against its own measures. Tools change quickly; these disciplines change slowly and carry over.

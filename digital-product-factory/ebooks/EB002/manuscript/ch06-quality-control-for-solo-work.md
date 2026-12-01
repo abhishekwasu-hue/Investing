@@ -51,6 +51,46 @@ Rules: Do not correct the draft. Do not mark YES unless you can quote supporting
 
 Use this as a second pass only. The owner decides what to change.
 
+
+## Reading an error log: a worked analysis
+
+A log is useful only when you read it for patterns. The example below shows ten errors recorded over one quarter by a hypothetical solo consultant, and how to analyse them.
+
+| # | Deliverable | What went wrong | Caught where | Root-cause category |
+|---|---|---|---|---|
+| 1 | Report | Client's revenue figure from last year used | Client | Input missing |
+| 2 | Proposal | Wrong delivery date | Checker | Checklist gap |
+| 3 | Report | Chart labels mismatched | Self, before sending | Checklist gap |
+| 4 | Email | Promised a call slot that was taken | Client | Input missing |
+| 5 | Report | Statistic with no source | Checker | AI invented a fact |
+| 6 | Proposal | Price for an old package | Client | Input missing |
+| 7 | Summary | Quoted a statement the client never made | Checker | AI invented a fact |
+| 8 | Report | Late change not carried to the summary | Self | Late change |
+| 9 | Proposal | Exclusions missing | Checker | Checklist gap |
+| 10 | Report | Client's new logo not used | Client | Input missing |
+
+*Hypothetical log.*
+
+**Step 1: count by category.** Input missing: 4. Checklist gap: 3. AI invented a fact: 2. Late change: 1.
+
+**Step 2: find the few causes behind most errors.** Two categories, input missing and checklist gap, account for 7 of the 10 errors (70%). Fixing these two first will remove most of the problems.
+
+**Step 3: look at where errors were caught.** Four reached the client. All four were "input missing" errors: the draft was correct for the inputs it was given, but the inputs were out of date. The checker cannot catch these, because the checker compares the draft with the same out-of-date sources.
+
+**Step 4: change the process, not the effort.** The consultant adds an intake step that asks the client to confirm current figures, prices and branding before work starts, and adds three lines to the proposal and report checklists: delivery date checked against the calendar, exclusions present, every chart label matched to its data. The two invented-fact errors were caught by the checker, which shows the drafter–checker separation is working.
+
+## Severity, and how fast to respond
+
+Not every error deserves the same response. Use three levels.
+
+| Level | Example | Response |
+|---|---|---|
+| Minor | Typo, formatting, a heading out of order | Fix in the next revision; note in the log. |
+| Significant | Wrong date, wrong name, missing exclusion | Correct the same day; tell the client if it was sent; add a checklist line. |
+| Serious | Wrong price or figure the client may rely on; confidential data sent to the wrong person | Stop that deliverable type until the cause is fixed; tell the client immediately; take advice if data or contracts are involved. |
+
+Record the level in the log. A rising number of significant or serious errors is a signal to reduce workload, not to work faster (Chapter 9).
+
 ## Hypothetical example
 
 *A hypothetical translator for small businesses ("Priyanka Sen", a fictional name) kept an error log for two months. Of nine errors reaching clients, six came from a single root cause: a glossary of product names that had not been updated. She added a glossary check to her checklist and updated the glossary; no glossary-related errors reached clients in the following month.*

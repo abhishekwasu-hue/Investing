@@ -65,7 +65,16 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Status: UNTESTED in this environment.
 
-## Prompt 6 (source: ch10-admin-records-and-continuity.md)
+## Prompt 6 (source: ch08-client-communication-at-scale.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Using the template and the facts below, write a [template name] message under 120 words. Use only the facts given; leave [PLACEHOLDER] for anything missing. Do not promise dates, prices or scope not in the facts. Template: [paste] Facts: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 7 (source: ch10-admin-records-and-continuity.md)
 
 ```
 Rough notes on how I do [task]: [paste].
@@ -77,7 +86,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 Status: UNTESTED in this environment.
 
-## Prompt 7 (source: ch11-when-to-add-people-or-tools.md)
+## Prompt 8 (source: ch11-when-to-add-people-or-tools.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -88,13 +97,31 @@ For each option, calculate: net hours saved, cost per hour saved, and whether it
 
 Status: UNTESTED in this environment.
 
-## Prompt 8 (source: ch12-the-twelve-month-review.md)
+## Prompt 9 (source: ch12-the-twelve-month-review.md)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Here are my quarterly measures for the year (table below). For each measure, state the trend in one sentence, using only the numbers given. Then list which measures fell below the thresholds I have set: [paste thresholds]. Do not recommend a decision; list the facts for my review.
 [paste table]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 10 (source: ch13-finding-and-keeping-clients.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here is my pipeline list (reference, source, stage, value, next action, date). List every entry whose next-action date has passed or is missing, then every entry in Proposal sent for more than 14 days. For each, suggest one next action in under 15 words. Do not change any value or stage. Pipeline: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 11 (source: ch15-building-assets-that-work-without-you.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Turn the redacted example below into a reusable template. Replace every client-specific detail with a [PLACEHOLDER] in capitals that names what goes there. Keep the structure and headings. List every placeholder at the end. Do not add new content. Example: [paste]
 ```
 
 Status: UNTESTED in this environment.

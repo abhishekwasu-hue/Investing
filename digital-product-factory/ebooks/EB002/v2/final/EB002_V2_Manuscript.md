@@ -2,7 +2,7 @@
 
 This guide is for a person who runs, or is starting, a business with no employees and uses AI tools in place of a team for research, drafting, checking and administration. It is written for an international readership.
 
-It is not a list of functions. EB001 covers how AI supports marketing, sales, service, finance and operations in a small business. This book covers how one person designs and runs the whole business: the model, the roles, the weekly routine, the quality checks, the money boundaries and the decisions about when to add people or tools.
+It is not a list of functions. EB001 covers how AI supports marketing, sales, service, finance and operations in a small business. This book covers how one person designs and runs the whole business: the model, the roles, the weekly routine, the quality checks, the money boundaries, the decisions about when to add people or tools, and how to find clients, protect the business and build reusable assets. A final chapter sequences everything into a ninety-day setup plan.
 
 **How to use it.** Read Chapters 1–3 first. Then build your own weekly routine using Chapter 4, and return to the other chapters when you reach each problem.
 
@@ -102,6 +102,43 @@ Write these three roles on one page and keep them visible:
 1. **Decision-maker.** You decide what to offer, what to decline and what to change. No tool decides on your behalf.
 2. **Quality gate.** Nothing reaches a customer, supplier or bank without your check, or a documented check by a rule you wrote.
 3. **Operator of the routine.** You protect the time for planning, delivery and review (see Chapter 4).
+
+
+## Is the one-person model right for you? A self-assessment
+
+Before you design anything, test the fit honestly. Score each statement from 1 (not true for me) to 3 (clearly true for me).
+
+| # | Statement | Score (1–3) |
+|---|---|---|
+| 1 | I can describe what I sell in one sentence that a customer would recognise. | |
+| 2 | I am willing to do the parts of the business I find dull, every week, without anyone to hand them to. | |
+| 3 | I can keep working on a plan for a month without outside deadlines. | |
+| 4 | I am comfortable saying no to work that does not fit, even when money is short. | |
+| 5 | I can check my own work against a written standard rather than by how it feels. | |
+| 6 | I have, or can build, three months of personal costs as a buffer before relying on the business. | |
+| 7 | I accept that an AI tool drafts and organises, and that I remain responsible for every result. | |
+| 8 | I have one place where all records, files and decisions are kept. | |
+
+**Reading the score.** A total of 20 or more suggests the model fits your habits; use the rest of this book to build the system. A total between 14 and 19 suggests the model can work, but your lowest-scoring statements are where the business will strain first: note them and address them in Chapters 4, 6 and 7. A total below 14 does not mean you cannot run a business alone, but it does mean that tools will not fix the gaps; start with the habits, not the software. These bands are a planning aid written for this book, not a validated test.
+
+## The one-person company canvas
+
+A canvas is a single page that describes the whole business, so that you can see the parts together and notice what is missing. Fill in each box in short phrases.
+
+| Box | Question to answer |
+|---|---|
+| Customer | Who pays you, and what problem makes them look for help? |
+| Offer | What exactly do they buy, and in what unit (hour, package, product)? |
+| Delivery | What are the steps you take to deliver it, in order? |
+| AI roles | Which steps use an AI tool, in which role (Chapter 3), and who checks? |
+| Capacity | How many sellable hours do you have, and what share do you keep in reserve? |
+| Money | What price, what required hourly rate, and how much buffer? |
+| Records | Where are clients, files, invoices and decisions kept? |
+| Risks | What would stop the business for two weeks, and what is the plan? |
+
+**Filled example (hypothetical).** A freelance bookkeeper writes: *Customer* — small shops that fall behind on records; *Offer* — monthly bookkeeping package with a fixed transaction limit; *Delivery* — collect statements, categorise, reconcile, send a summary; *AI roles* — drafting the summary and first-pass category suggestions, checked against the chart of accounts; *Capacity* — 22 sellable hours, 30% reserve; *Money* — price above the required rate, three months' buffer; *Records* — one client folder per business, one shared log; *Risks* — illness during month-end, covered by a written continuity plan (Chapter 10).
+
+Revisit the canvas every quarter. When a box changes, the chapters that depend on it usually need a small update too.
 
 ## A hypothetical example
 
@@ -226,6 +263,41 @@ A productised service is only productised if the scope is written. Write each pa
 Scope creep is the most common reason a one-person business loses margin. AI drafting makes it easier to accept requests that were previously declined, so the written scope matters more, not less.
 
 
+## How sensitive is your required rate?
+
+The worked example above uses one set of numbers. Real years vary: illness removes weeks, and admin takes more hours than planned. Run the same calculation for a few realistic variations before you commit to a model. The table below uses the same hypothetical target of 40,000 a year.
+
+| Working weeks | Sellable hours per week | Billable hours a year | Required rate per billable hour | Plannable hours a year (70% of sellable) | Required rate if the reserve earns nothing |
+|---|---|---|---|---|---|
+| 46 | 22 | 1,012 | 39.53 | 708.4 | 56.47 |
+| 44 | 22 | 968 | 41.32 | 677.6 | 59.03 |
+| 46 | 18 | 828 | 48.31 | 579.6 | 69.01 |
+| 44 | 18 | 792 | 50.51 | 554.4 | 72.15 |
+
+*Figures are hypothetical, in no currency, rounded to two decimals. Required rate = target ÷ hours.*
+
+Two lessons follow. First, losing four sellable hours a week raises the required rate more than losing two working weeks a year, so protect your sellable hours first. Second, if your reserve time does not earn anything, the rate you need is far higher than the simple calculation suggests. Decide which column applies to you, and use that rate as your floor. The EB002 worksheet calculates both (Appendix A).
+
+## Testing a productised package against your floor
+
+A productised service hides its hourly rate inside a fixed price. Calculate it before you publish the price:
+
+**Effective hourly rate = (package price − direct costs) ÷ delivery hours from your record.**
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A designer plans a brand-starter package priced at 1,200, with 60 of direct costs (fonts and stock images) and 18 hours of delivery measured over three past projects. The effective rate is (1,200 − 60) ÷ 18 = 63.33 per hour, which is above a floor of 56.47. If each client takes one extra revision round of 4 hours, delivery rises to 22 hours and the effective rate falls to (1,200 − 60) ÷ 22 = 51.82, which is below the floor. The designer keeps the price but writes "two revision rounds included; further rounds charged separately" into the scope. The numbers are invented for illustration.*
+
+This is why scope discipline and pricing are one decision, not two. The written exclusions protect the effective rate.
+
+:::
+
+
 ::: {.checklist}
 ::: {.box-title}
 Implementation checklist
@@ -327,6 +399,57 @@ Use different prompts, and ideally different tools or sessions, for drafting and
 ## Logging who did what
 
 Keep a short log for every customer-facing output: date, task, drafter tool and version (if known), checker, changes made, and final approver. You do not need a complex system; a spreadsheet with these columns is enough. The log is your evidence when a client asks what happened.
+
+
+## Five job cards, filled in
+
+The table above lists the roles. The cards below show how each role looks when written out in full. Adapt the wording to your business; keep the five fields.
+
+**Researcher**
+- *Purpose:* organise information from sources I provide, so that I can decide faster.
+- *Inputs allowed:* documents, web pages and notes I paste or attach; never client data that has not been redacted.
+- *Output format:* a table of findings, each with the source and the exact line it came from.
+- *Rules:* do not add facts that are not in the sources; mark gaps as NOT IN SOURCES.
+- *Escalation:* flag any two sources that contradict each other.
+
+**Drafter**
+- *Purpose:* produce a first version of a document within a delivery template.
+- *Inputs allowed:* the template, the brief, the facts sheet.
+- *Output format:* the template's own headings, filled.
+- *Rules:* do not invent figures, dates, names or commitments; leave a placeholder instead.
+- *Escalation:* list every placeholder left unfilled.
+
+
+**Checker**
+- *Purpose:* compare a draft with its sources and checklist, and report every difference.
+- *Inputs allowed:* the draft, the source documents, the deliverable checklist (Chapter 6) — not the drafter's notes or reasoning.
+- *Output format:* a list of issues, each with its location and the checklist item it fails.
+- *Rules:* report; do not rewrite.
+- *Escalation:* any issue involving money, dates, legal wording or personal data.
+
+**Administrator**
+- *Purpose:* keep records, reminders and filing up to date.
+- *Inputs allowed:* the log, the invoice list, the calendar export.
+- *Output format:* a weekly admin list with due dates.
+- *Rules:* never send, pay or delete; list actions for me to take.
+- *Escalation:* anything overdue.
+
+**Specialist (human only)**
+- *Purpose:* tax, legal, insurance and other regulated advice.
+- *Inputs allowed:* what the professional asks for.
+- *Output format:* their written advice.
+- *Rules:* AI drafts may help me prepare questions; they never replace the advice.
+- *Escalation:* not applicable; this role is the escalation point.
+
+## How each role fails, and the counter-measure
+
+| Role | Typical failure | Counter-measure |
+|---|---|---|
+| Researcher | Presents a plausible statement with no source. | Require the source line for every finding; delete anything unsourced. |
+| Drafter | Fills a gap with an invented figure or promise. | Placeholders, plus the Checker's list of unfilled items. |
+| Checker | Agrees with the draft because it shares its context. | Separate session; give only sources and checklist. |
+| Administrator | Marks a task done that was only drafted. | Actions are listed for you; the tool never completes them. |
+| Specialist | Replaced by a confident AI answer. | Written rule: regulated questions go to a qualified person. |
 
 ## A hypothetical example
 
@@ -452,6 +575,42 @@ At the end of each week, answer these in writing:
 ## Measuring the routine
 
 Track four numbers each week: planned hours, actual billable hours, reserve used, and priorities completed. After six to eight weeks, you will see whether the routine is realistic. If you never reach the planned billable hours, reduce the plan, not your standard of work.
+
+
+## A sample week, hour by hour
+
+The four blocks become real only when they sit in a calendar. The example below assumes 22 sellable hours and about 15 planned hours (70%), with the remainder kept as reserve. Adjust the times to your own life; keep the sequence.
+
+| Day | Morning | Afternoon |
+|---|---|---|
+| Monday | Plan (45 min): pipeline, deadlines, three priorities. Deliver (2.5 h). | Deliver (2 h). Administer (45 min). |
+| Tuesday | Deliver (3 h). | Sales and follow-ups (1 h). Reserve (1.5 h). |
+| Wednesday | Deliver (3 h). | Administer (45 min). Reserve (1.5 h). |
+| Thursday | Deliver (3 h). | Product or improvement work (1.5 h). |
+| Friday | Deliver (1.5 h). Administer (45 min). | Review (30 min). Close the week (15 min). |
+
+*Hypothetical schedule.* Reserve time that is not needed by Thursday afternoon can be moved to improvement work or released as free time. Do not convert it into new client commitments, or next week starts without a reserve.
+
+## Daily start and close
+
+Two short routines keep each day inside the plan.
+
+**Start (10 minutes):** check today's three tasks against the weekly priorities; check the reply queue for anything urgent under your response standard (Chapter 8); confirm which block each task belongs to.
+
+**Close (10 minutes):** record what was done and the time it took; write the first action for tomorrow; move anything unfinished to a named day, not to "later".
+
+## The monthly and quarterly layers
+
+The weekly routine sits inside two slower cycles.
+
+- **Monthly (90 minutes):** invoices and cash received (Chapter 7); the error log and its root causes (Chapter 6); one improvement to a template or checklist; a check that the reserve was actually kept.
+- **Quarterly (half a day):** the canvas from Chapter 1; the required rate from Chapter 2, recalculated with the quarter's real hours; any decision about people or tools (Chapter 11).
+
+Put both cycles in the calendar now, with fixed dates. A review that waits for a quiet week does not happen.
+
+## When the week breaks
+
+Some weeks will collapse: a client emergency, an illness, a family event. Use a fixed recovery rule rather than working evenings to catch up. Keep the plan, deliver and review blocks; drop the improvement and product work first; move non-urgent admin to the next administer block; and tell any client whose deadline is affected, the same day, with a new date. Record the cause in the review. If the same cause breaks three weeks in a quarter, it is not an emergency; it is a capacity problem, and Chapter 11 applies.
 
 
 ::: {.example}
@@ -598,6 +757,42 @@ Before any delivery:
 - [ ] The handover note names what is excluded.
 
 
+## A complete productised offer, written out
+
+The three offer levels describe the structure. The specification below shows one level written in full, in the form you would give a client. Every line removes a question that would otherwise become a negotiation.
+
+**Offer name:** Website copy refresh — Standard.
+
+**For:** small service businesses with an existing website of up to five pages.
+
+**Inputs the client provides (before the start date):** access to the current pages; a list of services with prices; three customer reviews they are happy to quote; answers to a ten-question intake form.
+
+**Deliverables:** rewritten copy for up to five pages, delivered in a shared document; one headline set with three options per page; one round of consolidated revisions.
+
+**Exclusions:** design and layout; uploading to the website; new pages; photography; search-engine guarantees of any kind; legal pages (privacy, terms).
+
+**Timeline:** draft within ten working days of complete inputs; revisions within five working days of consolidated feedback.
+
+**Acceptance:** the client confirms each page in writing; silence for ten working days after the final version counts as acceptance only if the contract says so.
+
+**Price and payment:** stated as a fixed price, with the payment terms in the contract.
+
+## The delivery procedure behind the offer
+
+Each offer needs a written procedure that you follow every time. For the offer above:
+
+1. **Intake check.** Confirm every input is present. If anything is missing, the timeline does not start; tell the client which item is missing.
+2. **Facts sheet.** Build a one-page facts sheet from the client's inputs: services, prices, locations, reviews. This becomes the only source for the drafts.
+3. **Draft.** Use the Drafter job card (Chapter 3) and the page template. Placeholders for anything not on the facts sheet.
+4. **Check.** Use the Checker job card and the deliverable checklist (Chapter 6). Every price, service and quoted review is compared with the facts sheet.
+5. **Send for review.** One document, one consolidated feedback request, a date for feedback.
+6. **Revise and close.** Apply the consolidated feedback once. Record actual hours against the estimate in the delivery table above.
+
+## Pricing the levels from your record
+
+Once you have delivered an offer three times, replace estimates with recorded hours and check each level's effective hourly rate against your floor (Chapter 2). A level whose effective rate is below the floor needs either a higher price, a smaller scope or a faster procedure. Do not keep a level below the floor because it sells well: it fills your capacity with work that cannot fund the business.
+
+
 ::: {.example}
 ::: {.box-title}
 Practical example (hypothetical)
@@ -720,6 +915,46 @@ Rules: Do not correct the draft. Do not mark YES unless you can quote supporting
 
 
 Use this as a second pass only. The owner decides what to change.
+
+
+## Reading an error log: a worked analysis
+
+A log is useful only when you read it for patterns. The example below shows ten errors recorded over one quarter by a hypothetical solo consultant, and how to analyse them.
+
+| # | Deliverable | What went wrong | Caught where | Root-cause category |
+|---|---|---|---|---|
+| 1 | Report | Client's revenue figure from last year used | Client | Input missing |
+| 2 | Proposal | Wrong delivery date | Checker | Checklist gap |
+| 3 | Report | Chart labels mismatched | Self, before sending | Checklist gap |
+| 4 | Email | Promised a call slot that was taken | Client | Input missing |
+| 5 | Report | Statistic with no source | Checker | AI invented a fact |
+| 6 | Proposal | Price for an old package | Client | Input missing |
+| 7 | Summary | Quoted a statement the client never made | Checker | AI invented a fact |
+| 8 | Report | Late change not carried to the summary | Self | Late change |
+| 9 | Proposal | Exclusions missing | Checker | Checklist gap |
+| 10 | Report | Client's new logo not used | Client | Input missing |
+
+*Hypothetical log.*
+
+**Step 1: count by category.** Input missing: 4. Checklist gap: 3. AI invented a fact: 2. Late change: 1.
+
+**Step 2: find the few causes behind most errors.** Two categories, input missing and checklist gap, account for 7 of the 10 errors (70%). Fixing these two first will remove most of the problems.
+
+**Step 3: look at where errors were caught.** Four reached the client. All four were "input missing" errors: the draft was correct for the inputs it was given, but the inputs were out of date. The checker cannot catch these, because the checker compares the draft with the same out-of-date sources.
+
+**Step 4: change the process, not the effort.** The consultant adds an intake step that asks the client to confirm current figures, prices and branding before work starts, and adds three lines to the proposal and report checklists: delivery date checked against the calendar, exclusions present, every chart label matched to its data. The two invented-fact errors were caught by the checker, which shows the drafter–checker separation is working.
+
+## Severity, and how fast to respond
+
+Not every error deserves the same response. Use three levels.
+
+| Level | Example | Response |
+|---|---|---|
+| Minor | Typo, formatting, a heading out of order | Fix in the next revision; note in the log. |
+| Significant | Wrong date, wrong name, missing exclusion | Correct the same day; tell the client if it was sent; add a checklist line. |
+| Serious | Wrong price or figure the client may rely on; confidential data sent to the wrong person | Stop that deliverable type until the cause is fixed; tell the client immediately; take advice if data or contracts are involved. |
+
+Record the level in the log. A rising number of significant or serious errors is a signal to reduce workload, not to work faster (Chapter 9).
 
 
 ::: {.example}
@@ -860,6 +1095,46 @@ Check the explanation against the table yourself.
 - Any decision involving debt, investment or retirement savings
 
 
+## Three ways to set a price, worked through
+
+There are three common ways to arrive at a price. Use the first as your floor and the other two as checks.
+
+1. **Cost-based.** Delivery hours × your required rate + direct costs, plus a margin you choose.
+2. **Rate-based.** The hours a client buys × a published hourly or daily rate.
+3. **Value-based.** What the result is worth to the client, judged from what they tell you about the problem. This is a ceiling you may approach; it is not a figure to invent.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A package takes 18 recorded hours with 60 of direct costs. Using the plannable-hours rate from Chapter 2 (56.47), the cost-based figure is 18 × 56.47 + 60 = 1,076.46. With a 15% margin chosen by the owner, the price becomes 1,076.46 × 1.15 = 1,237.93, which the owner rounds to 1,240. A competitor's similar package is listed at 990, but the owner does not know the competitor's hours or costs, so this is a prompt to check scope, not a reason to cut the price below the floor. The figures are invented and in no currency.*
+
+:::
+
+## Allocating each payment to the three pools
+
+Move money into the pools on the day a payment arrives, using percentages you decide with your adviser.
+
+| Pool | Share used in this example | From a payment of 2,400 |
+|---|---|---|
+| Tax and obligations | 25% (an arithmetic example only; your adviser sets your figure) | 600 |
+| Buffer | 10% | 240 |
+| Operating | the remainder | 1,560 |
+
+*Hypothetical figures.* The 25% is used only to show the arithmetic. It is not a tax rate and must not be copied; your obligations depend on your country, your registration and your income.
+
+## How long will the buffer take to build?
+
+Set the buffer target as a number of months of fixed costs. If fixed costs are 3,100 a month and you choose three months, the target is 9,300. If 10% of average monthly receipts of 3,500 goes to the buffer, that is 350 a month, and the target takes about 27 months to reach (9,300 ÷ 350 = 26.6). Seeing the number helps you decide whether to raise the share for a period, reduce fixed costs, or accept the timeline.
+
+## The monthly money review
+
+Once a month, spend 30 minutes on five checks: cash received against invoices issued; the three pool balances; invoices overdue and the reminder stage of each (EB003, workflow 42, if you use it); any price below your floor in the month's work; and next month's known costs. Write one decision from the review, even if the decision is "no change".
+
+
 ::: {.checklist}
 ::: {.box-title}
 Implementation checklist
@@ -970,6 +1245,50 @@ Escalate to yourself, and pause the automated reply, when a message:
 - mentions a dispute, a deadline you may miss, or a legal or payment problem;
 - includes personal or health information;
 - asks for a commitment outside your written scope.
+
+
+## The first fourteen days with a new client
+
+Most misunderstandings start in the first two weeks. A fixed onboarding sequence sets expectations once, in writing, instead of repeatedly.
+
+| Day | Action | Message or document |
+|---|---|---|
+| 0 | Contract and invoice terms confirmed | Welcome message: what happens next, who to contact, your response standard |
+| 1 | Intake form sent | List of inputs and the date they are needed |
+| 3 | Inputs checked | Confirmation that inputs are complete, or a list of what is missing |
+| 5 | Work starts | Start message with the delivery date, counted from complete inputs |
+| 7 | Status update | Short update: done, next, anything needed from the client |
+| 14 | First delivery or milestone | Delivery note with what to check and the feedback date |
+
+Send the welcome and status messages from templates (below). The dates move if inputs are late; say so in the message, so that a late input does not become your late delivery.
+
+## Five templates for the situations that recur
+
+Write each template once, with placeholders, and check every filled version before sending.
+
+1. **Welcome.** Thank the client; confirm the offer and its scope in one sentence; list the next three steps; state your response standard (for example, replies within one working day).
+2. **Missing input.** Name the missing item; explain that the timeline starts when it arrives; give one date by which you need it.
+3. **Change request.** Restate the request; say whether it is inside the written scope; if outside, give the price or the time it adds and ask for written approval.
+4. **Delay on your side.** Say what is late, why in one plain sentence, and the new date; do not over-explain.
+5. **Close.** Confirm the deliverables are complete, how to request further work, and how long you keep their files.
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Using the template and the facts below, write a [template name] message under 120 words. Use only the facts given; leave [PLACEHOLDER] for anything missing. Do not promise dates, prices or scope not in the facts. Template: [paste] Facts: [paste]
+```
+:::
+
+
+## Measuring communication
+
+Record two numbers each month: the share of client messages answered within your standard, and the number of change requests that were handled with written approval. A falling first number usually means the week has too little administer time; a falling second means scope is slipping.
 
 
 ::: {.example}
@@ -1086,6 +1405,41 @@ Two or more signs for three weeks in a row means the workload needs a change, no
 ## What to change first
 
 In order of effect: reduce accepted work, shorten a deliverable's scope, raise prices for new work, then add a tool or contractor. Adding help is the last option, not the first, because it adds coordination work.
+
+
+## A weekly workload check
+
+Compare commitments with capacity before you accept new work. Use the planned hours, not the sellable hours, so that the reserve stays protected.
+
+**Planned capacity = sellable hours × (1 − reserve share).** With 22 sellable hours and a 30% reserve, planned capacity is 15.4 hours.
+
+| Commitment this week | Estimated hours |
+|---|---|
+| Client A deliverable | 6 |
+| Client B deliverable | 5 |
+| Product work | 3 |
+| Sales and follow-ups | 2 |
+| **Total** | **16** |
+
+*Hypothetical week.* Load = 16 ÷ 15.4 = 104% of planned capacity. Anything above 100% means the reserve is already being spent before the week starts. Move or decline one item now, rather than discovering the shortfall on Thursday.
+
+Track the load figure every week. Three weeks in a row above 100% is a signal that capacity, price or scope needs to change, not that you should work longer evenings.
+
+## The stop-doing review
+
+Once a quarter, list every recurring task and mark each with one of four decisions: **keep**, **template** (make it faster), **delegate** (to a tool under a job card, or to a contractor — Chapter 11), or **stop**. Most solo operators find at least one task that nobody would notice if it stopped: a report nobody reads, a platform that brings no enquiries, a meeting with no decisions. Stopping it returns hours without any new tool.
+
+## Recovering after an overload period
+
+If you have been above capacity for several weeks, recover deliberately.
+
+1. **Freeze new commitments** for a defined period, with a date.
+2. **List every open item** and its real deadline.
+3. **Renegotiate dates** with clients now, in writing, rather than missing them later.
+4. **Protect the reserve** for the next four weeks, even if it is unused.
+5. **Review the cause** at the end of the period and change one thing: price, scope, capacity or the stop-doing list.
+
+This book does not give health advice. If workload is affecting your health, take advice from a qualified professional.
 
 
 ::: {.example}
@@ -1213,6 +1567,36 @@ Use synthetic or redacted data only: remove names, contact details and account n
 ```
 :::
 
+
+
+## Planning which records to keep
+
+Keep records in a few clear categories, and decide how long to keep each one. The periods depend on your country's rules and your contracts; confirm them with your accountant or lawyer. The table shows the planning fields, not the legal periods.
+
+| Record type | Examples | Where kept | Retention period | Who confirmed the period |
+|---|---|---|---|---|
+| Financial | Invoices, receipts, bank statements | | to confirm | |
+| Contracts | Signed agreements, scope documents, change approvals | | to confirm | |
+| Client files | Deliverables, briefs, feedback | | to confirm | |
+| Personal data | Contact details, intake answers | | to confirm, and keep only what you need | |
+| Operating manual | Procedures, templates, job cards | | while current, plus earlier versions | |
+
+Set a reminder to review the table once a year, and delete what you no longer need when its period ends.
+
+## The two-week continuity runbook
+
+Write down what should happen if you cannot work for two weeks at short notice. Keep it short enough that a trusted person can follow it.
+
+1. **Who acts.** One named person, and how they reach the runbook.
+2. **First day.** Send the prepared "temporary absence" message to active clients, with a return date or a date for an update.
+3. **Urgent deliveries.** A list of deliverables due in the next two weeks, with each client's contact and what to tell them.
+4. **Money.** Which invoices are due to be sent or paid, and who may approve payments (the person acting should not have unlimited access; agree limits in advance).
+5. **Tools.** How to pause automated messages or subscriptions that would cause harm if they ran unattended.
+6. **Return.** What the person records for you, so that you can pick up quickly.
+
+## Access without sharing secrets
+
+The runbook must not contain passwords. Use your tools' own features for delegated or emergency access where they exist, or a password manager's sharing feature, and record in the runbook only where access is arranged and who holds it. Review access whenever the trusted person or a tool changes.
 
 
 ::: {.example}
@@ -1343,6 +1727,42 @@ For each option, calculate: net hours saved, cost per hour saved, and whether it
 
 
 Recalculate the result yourself before deciding.
+
+
+## Is the help worth it? Working the numbers
+
+The third test in the decision rule is unit economics. The arithmetic is simple, but it must include your own briefing and checking time, and it depends on whether you can actually use the hours you free.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A solo marketer spends 5 hours a week on social-media scheduling. A contractor quotes 4 hours a week at 30 an hour, so 120 a week. Briefing and checking the contractor's work takes the marketer 1 hour a week, so the net time freed is 5 − 1 = 4 hours.*
+
+*If the marketer can sell those 4 hours at the plannable rate of 56.47, they are worth 225.88 a week, and the net gain is 225.88 − 120 = 105.88 a week. If the marketer cannot fill those hours with paid work, there is no gain in money: the contractor is a cost of 120 a week, justified only if the freed time is needed for something else, such as rest or product work. The figures are invented and in no currency.*
+
+:::
+
+## A weighted comparison for one bottleneck
+
+When you have more than one option, score them on the same criteria. Choose the weights before you look at the options, so that the weights are not adjusted to favour the option you already prefer.
+
+| Criterion | Weight | Contractor | Second tool | Decline or reprice |
+|---|---|---|---|---|
+| Fixes the bottleneck | 0.35 | 4 | 3 | 2 |
+| Net cost per month | 0.25 | 3 | 4 | 5 |
+| Quality risk | 0.20 | 3 | 3 | 5 |
+| Coordination time | 0.20 | 2 | 4 | 5 |
+| **Weighted score** | | **3.15** | **3.45** | **3.95** |
+
+*Scores 1–5, higher is better; hypothetical.* Weighted score = sum of weight × score. Here, declining or repricing scores highest, which is a common and useful result: the bottleneck may be work that should not be done at its current price.
+
+## A contractor brief in one page
+
+Give every contractor the same one-page brief: the job card (purpose, inputs, output format, rules, escalation); the checklist they will be checked against; the delivery date and the format; the confidentiality and data-handling terms (in the contract); how and when you will give feedback; and how payment is triggered. A contractor who receives this page needs far fewer messages, and you check against a standard both of you have seen.
 
 
 ::: {.example}
@@ -1478,6 +1898,30 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 
 
+## A worked annual review
+
+The table below shows how the measures look when collected for a review. The values are hypothetical.
+
+| Measure | Last year | This year | Direction | Note |
+|---|---|---|---|---|
+| Revenue received | 36,400 | 41,200 | Up | Two new retainer clients |
+| Sellable hours used (average per week) | 19.5 | 21.0 | Up | Reserve used more often in Q3 |
+| Effective hourly rate (revenue ÷ (average hours × 46 working weeks)) | 40.58 | 42.65 | Up | Still below the plannable-hours floor of 56.47 |
+| Errors reaching clients | 9 | 4 | Down | Intake confirmation added in Q2 |
+| Share of replies within standard | 82% | 91% | Up | Fixed administer blocks |
+| Weeks above planned capacity | 14 | 9 | Down | Stop-doing review in Q1 |
+
+*Hypothetical values in no currency; both years assume 46 working weeks.*
+
+The decisions follow from the table, not from how the year felt. In this example, quality and communication improved, but the effective rate is still below the floor, so the business is busy without being paid enough for its real hours.
+
+**Decisions recorded.** (1) Raise the standard package price at renewal, using the cost-based method in Chapter 7. (2) Keep the intake confirmation step; it removed most client-facing errors. (3) Stop one low-value service that used about 3 hours a week. (4) Re-run the capacity calculation with the year's real figures before setting next year's target.
+
+## The plan for the next year, on one page
+
+Close the review with a one-page plan: the model (unchanged or changed, Chapter 2); the target and the required rate it implies; the three measures you will track monthly; one improvement for each quarter; and the dates of the four quarterly reviews. Keep it with the canvas from Chapter 1, so that next year's review starts from what you decided, not from memory.
+
+
 ::: {.example}
 ::: {.box-title}
 Practical example (hypothetical)
@@ -1515,10 +1959,6 @@ Warning: common mistakes
 
 :::
 
-## Closing note
-
-The one-person company works when the owner's role is clear, the routine protects the work, the quality gate is real, and the business is reviewed against its own measures. Tools change quickly; these disciplines change slowly and carry over.
-
 ::: {.endmatter}
 ::: {.takeaway}
 ::: {.box-title}
@@ -1536,6 +1976,621 @@ Practical assignment
 :::
 
 Run the review for last year using the measures in the chapter. Write one outcome per product and three changes with owners and dates.
+:::
+:::
+:::
+
+
+::: {.part-navy}
+# Chapter 13: Finding and Keeping Clients Alone
+
+::: {.chapter-tag}
+PART IV · CHAPTER 13
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Run a client system inside a fixed weekly allowance.
+- Keep one pipeline list where every entry has a next action.
+- Qualify enquiries with the same four questions before proposing.
+:::
+
+
+A one-person company has no sales team, no marketing department and no account managers. The owner does all three, usually in the hours left over after delivery. This chapter sets out a client system that fits into a fixed weekly allowance of time, uses AI tools for the drafting and organising, and keeps every promise and price decision with the owner. EB001 Chapters 6 and 7 describe AI in marketing and sales for a small business in general; this chapter is about running them alone, within a capacity limit.
+
+## The client system on three hours a week
+
+Decide how many hours a week the client system gets, and protect them in the weekly routine (Chapter 4). Three hours is a reasonable starting allowance for a service business with some existing clients; adjust it once you have a quarter of records. Split the hours across four activities.
+
+| Activity | Share of the allowance | What it produces |
+|---|---|---|
+| Follow-up | About one third | Replies to enquiries, proposals chased, past clients contacted |
+| Visibility | About one third | One useful piece of content or one conversation in a place your clients gather |
+| Referrals and relationships | About one sixth | Thank-you notes, check-ins with past clients, introductions |
+| Pipeline review | About one sixth | An updated pipeline list and the next action for each entry |
+
+Follow-up comes first because it acts on interest that already exists. Many solo operators spend their client time on new visibility while enquiries and proposals go unanswered.
+
+## The pipeline, kept in one list
+
+Keep every potential piece of work in one list with six columns: name or reference, source (where they came from), stage, value if known, next action, and date of next action. Use five stages:
+
+1. **Enquiry** — someone has asked.
+2. **Qualified** — the need, budget range and timing fit your offer.
+3. **Proposal sent** — a written proposal with scope and price.
+4. **Won** or **Lost** — with the reason recorded in a few words.
+
+Every entry that is not Won or Lost must have a next action and a date. An entry with no next action is not in your pipeline; it is in your memory, and it will be lost.
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here is my pipeline list (reference, source, stage, value, next action, date). List every entry whose next-action date has passed or is missing, then every entry in Proposal sent for more than 14 days. For each, suggest one next action in under 15 words. Do not change any value or stage. Pipeline: [paste]
+```
+:::
+
+
+## Qualifying without a sales team
+
+A solo operator cannot afford long discovery work for enquiries that will never buy. Ask the same four questions of every enquiry, in writing or on a short call, before preparing a proposal:
+
+1. **Need.** What problem are you trying to solve, in your own words?
+2. **Fit.** Which of my offers is closest, and what would you change?
+3. **Timing.** When do you need the result, and what happens if it is later?
+4. **Budget and decision.** Do you have a range in mind, and who else decides?
+
+Write a short rule for what counts as qualified. For example: the need matches an offer, the timing is at least two weeks away, and the person asking can decide or names who can. Enquiries that do not meet the rule get a polite, templated reply with a useful pointer, not a proposal.
+
+## Proposals that do not create extra work
+
+A proposal is the start of the scope. Use the offer specification from Chapter 5 as the proposal's core, so that inputs, deliverables, exclusions, timeline and price come from a written standard rather than from memory. Add only three things for each client: their problem in their own words, any agreed changes to the standard scope (with the price effect), and a date by which the proposal stands.
+
+Follow up a sent proposal twice at most: once after about a week with a short question ("Is anything unclear in the scope?"), and once near the validity date. Then mark it Lost with the reason "no response" and move on. Your capacity is better spent on the next enquiry than on a third reminder.
+
+## Referrals, written as a routine
+
+Past clients who were well served are the cheapest source of new work for most service businesses, but referrals rarely happen by themselves. Build a small routine:
+
+- At the close of every project (Chapter 8, the close message), ask whether the client was satisfied and whether they know anyone with a similar need. Ask once; do not repeat.
+- Three months after a project, send a short check-in that offers something useful (a relevant update, a reminder of a maintenance step), with no sales request.
+- When a referral arrives, thank the person who referred, whether or not the work goes ahead.
+
+Record the source of every enquiry in the pipeline. After two quarters, the source column tells you where your time works best.
+
+## Visibility within a capacity limit
+
+Choose one channel where your clients already look for help: a professional network, a local association, an industry newsletter, a search listing. Commit to one useful piece of content or one genuine conversation each week in that channel, for a full quarter, before judging it. Use AI tools to draft from your own notes and case records; check every claim, and never publish a result or a testimonial you cannot evidence.
+
+A useful test for any piece of content: would a potential client learn something they could act on, even if they never hire you? Content that passes this test builds trust; content written only to appear active rarely does.
+
+## Measures for the client system
+
+Track four numbers each month:
+
+| Measure | How to calculate | What it tells you |
+|---|---|---|
+| Enquiries | Count of new pipeline entries | Whether visibility is reaching anyone |
+| Qualification rate | Qualified ÷ enquiries | Whether you attract the right people |
+| Win rate | Won ÷ (won + lost) in the month | Whether proposals fit and are priced to sell |
+| Time to decision | Days from proposal sent to won or lost | Whether follow-up is working |
+
+Read them together. Many enquiries with a low qualification rate mean the message is reaching the wrong people. A high qualification rate with a low win rate points at the proposal: scope, price, or timing.
+
+## Keeping clients: the quiet half of the system
+
+Keeping a client is usually cheaper than finding a new one. Three habits do most of the work: delivering what the scope promised, on the date promised; telling the client early when something changes; and closing every project with a clear summary of what was delivered and what you recommend next. None of these needs a tool, but an AI drafter can prepare the close summary from your delivery records, for you to check and send.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A hypothetical solo translator ("Ana", a fictional person) had plenty of enquiries but won few. Her pipeline showed 24 enquiries in a quarter, 15 qualified, 12 proposals sent and 3 won. She noticed that 7 of the 9 lost proposals had been followed up once or not at all, and that most enquiries came from a directory listing rather than her social posts. She moved her visibility hour to improving the directory listing, added the two-step follow-up, and stopped writing proposals for enquiries without a deadline. The next quarter's records showed fewer enquiries but more wins; she noted that one quarter is too short to be sure the change caused the result. The figures are invented for illustration.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] The client system has a fixed weekly allowance in my calendar.
+- [ ] Every open pipeline entry has a next action and a date.
+- [ ] I ask the same four qualifying questions before writing a proposal.
+- [ ] Proposals use my written offer specification and have a validity date.
+- [ ] I record the source of every enquiry and review the four measures monthly.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Spending client time on new content while enquiries wait.** Follow-up first.
+- **Writing a custom proposal for every enquiry.** Start from the offer specification.
+- **Chasing a proposal indefinitely.** Two follow-ups, then record it as lost.
+- **Publishing results you cannot evidence.** Trust lost this way is hard to recover.
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Follow up existing interest before creating new visibility.
+- Proposals start from the written offer specification.
+- Record the source of every enquiry and read the four measures together.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Build a pipeline list from ten synthetic enquiries, apply the qualifying rule, and record the next action and date for each open entry.
+:::
+:::
+:::
+
+
+::: {.part-navy}
+# Chapter 14: Contracts, Risk and Protecting the Business
+
+::: {.chapter-tag}
+PART IV · CHAPTER 14
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Explain the main clauses in a service agreement in plain words.
+- Check contracts and tool terms before using AI tools on client material.
+- Keep a risk register and review it each quarter.
+:::
+
+
+A one-person company carries every risk personally: a dispute, a lost file, a data mistake or a client who does not pay lands on the owner's desk and often on the owner's own money. This chapter explains the main areas of risk in plain terms and gives you the questions to take to a qualified lawyer, accountant or insurance adviser. It is general educational guidance, not legal, tax or insurance advice. Rules differ between countries and change over time; nothing here replaces advice about your own situation.
+
+## The contract as a working document
+
+For a solo operator, a contract is not paperwork filed after the sale. It is the written version of the offer specification (Chapter 5) and the rules of the relationship. Most disputes in small service work come from something that was never written down: what was included, when payment was due, or who owned the final files.
+
+Ask your lawyer to help you prepare a standard agreement for your main offer, then reuse it. A standard agreement reviewed once by a professional is usually better protection than a new document written in a hurry for each client.
+
+## Clauses to understand before you sign anything
+
+The table lists the areas most service agreements cover. The right-hand column gives questions to raise with your lawyer; it does not say what the answers should be.
+
+| Area | What it controls | Questions to ask your lawyer |
+|---|---|---|
+| Scope | What you deliver, and what you do not | Does the contract refer to my written offer specification, including exclusions? How are changes approved? |
+| Payment | Amounts, timing, deposits, late payment | Can I require a deposit? What can I do if payment is late, and what must the contract say for that to apply? |
+| Intellectual property | Who owns the work, and when | When does ownership pass to the client? Can I reuse my templates and general know-how? |
+| Confidentiality | What each side must keep private | What exactly is confidential, and for how long? |
+| Data protection | Personal data you receive or process | Am I processing personal data on the client's behalf, and what terms does that require where I work? |
+| Liability | How much either side can claim if something goes wrong | Is my liability limited, and is the limit enforceable where I work? |
+| Termination | How either side can end the agreement | What notice is required, and what is paid for work done so far? |
+| Use of AI tools | Whether and how you may use AI tools in the work | Should I disclose my use of AI tools, and what may I paste into them under this contract? |
+
+## AI tools and your client obligations
+
+AI tools add a specific risk for solo operators: client material pasted into a tool may be handled under the tool's terms, not yours. Before using any AI tool on client work, check three things.
+
+1. **The contract.** Does it restrict where client data may be processed, or require consent for third-party tools?
+2. **The tool's terms and settings.** What does the vendor say about training, retention and access for your plan? Record the date you checked (EB001 Chapter 13).
+3. **The data itself.** Can the task be done with redacted or synthetic text? If so, redact first.
+
+When the answer to the first question is unclear, ask the client in writing before using the tool on their material, and record the answer. Some clients will prefer that you do not use AI tools on their work; that is their decision.
+
+## Insurance: questions for an adviser
+
+Insurance needs depend on your country, your work and your contracts. Common categories that solo service businesses discuss with an adviser include cover for professional mistakes, for injury or damage to others, for equipment, and for cyber incidents. Ask an adviser:
+
+- Which of these do my contracts or clients require?
+- What does each policy exclude, especially for work involving AI tools or client data?
+- What limits match the size of the contracts I sign?
+
+Keep the policy documents and renewal dates with your records (Chapter 10).
+
+## Payment risk
+
+Late or missing payment is the most common financial risk for a solo operator, and the one most within your control. Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepted, not at month end; and follow a fixed reminder sequence (EB003 workflow 42, if you use it). Track the days from invoice to payment for every client. A client whose payments are consistently late is a risk to your cash flow, whatever the value of the work.
+
+## A simple risk register
+
+List the risks that could stop or seriously damage the business, and review them each quarter.
+
+| Risk | Likelihood (low/medium/high) | Impact (low/medium/high) | What I do to reduce it | Owner | Review date |
+|---|---|---|---|---|---|
+| A client does not pay a large invoice | | | Deposits; milestone invoicing; reminder sequence | Me | |
+| I cannot work for two weeks | | | Continuity runbook (Chapter 10) | Me and the named person | |
+| Client data shared in error | | | Redaction rule; data rules; incident steps | Me | |
+| Laptop lost or broken | | | Encrypted device; backups tested monthly | Me | |
+| Main AI tool changes its terms or price | | | Terms checked quarterly; alternative noted | Me | |
+| Dispute over scope | | | Written specification; change approvals in writing | Me | |
+
+*Example rows; fill in your own ratings and actions.* Address the risks with high impact first, whatever their likelihood, because a single event could end the business.
+
+## When something goes wrong
+
+If a dispute, a data mistake or a serious error occurs, act in this order: stop the work that caused it; record what happened, with dates and documents; tell the affected client plainly and promptly; take professional advice before admitting liability or agreeing to any payment; and change the process that allowed it (Chapter 6). Keep all correspondence. Do not use an AI tool to draft legal positions or responses to formal claims; use it, if at all, only to organise your own records for the adviser.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A hypothetical solo web developer ("Kofi", a fictional person) used the same short email agreement for every client. When a client asked for a full redesign under a "small update" job, there was no written scope to point to. Kofi asked a lawyer to review a standard agreement based on his offer specification, added a change-approval clause and a deposit, and recorded his insurance renewal dates. He also added a line on his use of AI tools for drafting code comments and documentation, with client consent. The details are invented for illustration and are not legal advice.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] My main offer uses a standard agreement reviewed by a qualified lawyer.
+- [ ] I understand the scope, payment, ownership, confidentiality, liability and termination terms I sign.
+- [ ] I check contracts and tool terms before using AI tools on client material.
+- [ ] Insurance needs have been discussed with an adviser, and renewal dates are recorded.
+- [ ] I keep a risk register and review it each quarter.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Treating the contract as a formality.** It is the written scope; unwritten terms become disputes.
+- **Pasting client material into a tool without checking the contract.** The obligation is yours.
+- **Using AI drafts for legal responses.** Take advice from a qualified person.
+- **Waiting for a dispute to read the liability clause.** Read it before you sign.
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- The contract is the written scope; unwritten terms become disputes.
+- Client obligations apply to the tools you choose.
+- Take professional advice; AI drafts are not legal responses.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Write the questions you will take to a lawyer for each clause in the table, and fill a risk register with six rows for your business.
+:::
+:::
+:::
+
+
+::: {.part-navy}
+# Chapter 15: Building Assets That Work Without You
+
+::: {.chapter-tag}
+PART IV · CHAPTER 15
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Distinguish operating assets, client-facing assets and products.
+- Harvest reusable assets from everyday delivery.
+- Test demand with commitments before building a product.
+:::
+
+
+A one-person company that sells only hours has a hard ceiling: the owner's time. The way past the ceiling is not to work longer, but to build assets — reusable things that keep producing value after they are made. This chapter covers the three kinds of asset a solo operator can build from everyday work: operating assets that make delivery faster, client-facing assets that clients can use without you, and products that sell without your time per sale.
+
+## Three kinds of asset
+
+| Kind | Examples | Who benefits | How it pays back |
+|---|---|---|---|
+| Operating asset | Templates, checklists, job cards, a facts sheet, a procedure library | You | Less time per delivery; fewer errors |
+| Client-facing asset | A setup guide, a maintenance checklist, a short video walkthrough, an FAQ | Clients | Fewer repeat questions; better results; stronger referrals |
+| Product | A paid template pack, a guide, a short course, a toolkit | Buyers you may never speak to | Income without delivery hours per sale |
+
+Most solo operators should build in that order. Operating assets pay back at once and are needed anyway; client-facing assets reduce support load; products need demand and marketing, and are the riskiest to build first.
+
+## Harvesting assets from delivery
+
+You do not need to set aside time to invent assets. You need a habit of capturing them during delivery.
+
+1. **Notice repetition.** When you do the same task, answer the same question or explain the same idea for the third time, mark it in your log.
+2. **Capture the best version.** Save the best example of the deliverable, email or explanation you produced, with client details removed.
+3. **Generalise.** Turn it into a template or guide with placeholders. An AI drafter can help with this step from your redacted example; you check that nothing client-specific remains.
+4. **Test on the next job.** Use the asset on the next relevant piece of work and record the time it saved or the questions it prevented.
+5. **File it.** Store it in your operating manual (Chapter 10) with a date and a version number.
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Turn the redacted example below into a reusable template. Replace every client-specific detail with a [PLACEHOLDER] in capitals that names what goes there. Keep the structure and headings. List every placeholder at the end. Do not add new content. Example: [paste]
+```
+:::
+
+
+## Measuring whether an asset pays back
+
+An asset is worth keeping only if it saves more time than it costs to maintain. Record two numbers for each operating or client-facing asset: the time it took to build and maintain over a quarter, and the time it saved (or questions it prevented) over the same quarter. An asset that has not been used for two quarters is a candidate for deletion; an unused template still costs attention when you search for the right one.
+
+## From asset to product: a careful path
+
+Some assets are valuable enough that people outside your client base would pay for them. Before you build a product, test the demand cheaply.
+
+1. **Describe the product in one paragraph:** who it is for, the problem it solves, what is included, and the format.
+2. **Ask before you build.** Share the description with existing clients or your audience and ask whether they would buy it at a stated price. Count only clear commitments, such as pre-orders or written requests, not general enthusiasm.
+3. **Build the smallest useful version** from your existing operating assets.
+4. **Sell to a small first group,** collect their questions, and improve the product before wider release.
+5. **Decide with your measures:** sales, refund requests, questions per buyer, and the time you spend on support.
+
+Products bring new obligations: consumer-protection rules for digital goods, tax on digital sales, platform terms and refund policies all vary by country. Take advice before selling to the public, especially across borders.
+
+## Protecting what you build
+
+Assets built from client work need care. Remove all client-confidential material before an asset is reused or sold, and check that your contracts allow you to reuse your general methods and templates (Chapter 14). Keep the dated original of every asset you create, as evidence of when you made it. Where AI tools helped draft an asset, review the final version yourself: you are responsible for its accuracy and originality, whoever drafted it.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A hypothetical solo HR consultant ("Priya", a fictional person) noticed she explained the same onboarding steps to almost every small-business client. She captured her best onboarding checklist, removed client details, and turned it into a template with placeholders. On the next three projects it saved her about two hours each, by her own records. Later she turned it into a client-facing guide, which reduced follow-up questions. Before building a paid version, she described it to her newsletter readers with a price and received a small number of pre-orders; she built the first version only for those buyers and improved it from their questions. The details and figures are invented for illustration.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] I record repeated tasks and questions in my log.
+- [ ] Each asset is generalised, checked for client details and filed with a version number.
+- [ ] I measure each asset's time saved against its maintenance time.
+- [ ] I test demand with clear commitments before building a product.
+- [ ] I have taken advice on the rules for selling digital products where my buyers are.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Building a product first.** Operating assets pay back sooner and are needed anyway.
+- **Reusing client material without removing confidential details.**
+- **Counting enthusiasm as demand.** Count commitments.
+- **Keeping every template forever.** Delete what is not used.
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Build operating assets first; they pay back at once.
+- Measure time saved against maintenance time for every asset.
+- Remove client-confidential material before any reuse.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Take one deliverable you have produced three times, turn a redacted version into a template with placeholders, and record the time it saves on the next job.
+:::
+:::
+:::
+
+
+::: {.part-navy}
+# Chapter 16: Setting Up in Ninety Days
+
+::: {.chapter-tag}
+PART IV · CHAPTER 16
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Sequence the book's tools into a ninety-day setup plan.
+- Use an exit check to close each phase before the next.
+- End the setup with a written plan for the next quarter.
+:::
+
+
+The earlier chapters each describe one part of the one-person company. This chapter puts them in order. It is a setup plan for the first ninety days, whether you are starting a new business or rebuilding an existing one around clear roles and routines. Each phase ends with an exit check: a short test that the phase is complete before the next one starts. Moving on before the exit check is met usually means returning to the same problem later, at a worse moment.
+
+The plan assumes a few hours a week for setup, alongside normal work. If you have less time, stretch the phases; do not skip them.
+
+## Phase 1, days 1–15: Decide the model
+
+**Purpose:** know what you sell, to whom, at what rate, and with what capacity.
+
+**Tasks:**
+- Complete the self-assessment and the canvas (Chapter 1).
+- Choose one primary model and calculate billable capacity, the required rate and the plannable-hours rate (Chapter 2). Run the sensitivity table with your own numbers.
+- Write the offer specification for your main offer, including exclusions (Chapter 5).
+- Open the three money pools and agree the obligations share with your adviser (Chapter 7).
+
+**Exit check:** you can state your main offer in one sentence, your floor rate as a number, and your three pool balances, without looking anything up.
+
+## Phase 2, days 16–35: Build the operating system
+
+**Purpose:** make delivery repeatable and checkable.
+
+**Tasks:**
+- Write job cards for the roles you will use (Chapter 3), and set up the drafter–checker separation.
+- Build the delivery procedure and the deliverable checklist for your main offer (Chapters 5 and 6).
+- Start the error log and the AI-use log, even if they are empty.
+- Put the weekly routine and the monthly and quarterly reviews in your calendar (Chapter 4).
+- Prepare a standard agreement with a lawyer, based on the offer specification (Chapter 14).
+
+**Exit check:** one real or realistic job has been delivered using the procedure, checked against the checklist, and recorded in both logs, with actual hours noted.
+
+## Phase 3, days 36–60: Run the client system
+
+**Purpose:** create a steady flow of work that fits your capacity.
+
+**Tasks:**
+- Set the weekly allowance for the client system and create the pipeline list (Chapter 13).
+- Write the four qualifying questions and your qualifying rule.
+- Set up the five message templates and the fourteen-day onboarding sequence (Chapter 8).
+- Choose one visibility channel and commit to one useful contribution each week.
+- Check the weekly workload figure before accepting each new commitment (Chapter 9).
+
+**Exit check:** every open pipeline entry has a next action and a date; you have used the onboarding sequence with at least one client; your load has stayed at or below planned capacity for three of the last four weeks.
+
+## Phase 4, days 61–80: Protect the business
+
+**Purpose:** reduce the risks that could stop the business.
+
+**Tasks:**
+- Fill the records table and confirm retention periods with your adviser (Chapter 10).
+- Write the two-week continuity runbook and agree it with the named person.
+- Complete the risk register and discuss insurance with an adviser (Chapter 14).
+- Check the terms and settings of every AI tool you use on client work, and record the date.
+
+**Exit check:** the named person has read the runbook and can say what they would do on the first day; the risk register has an action for every high-impact risk.
+
+## Phase 5, days 81–90: Review and set the next quarter
+
+**Purpose:** decide what to keep, change or stop, using records rather than memory.
+
+**Tasks:**
+- Review the measures you have collected: hours, effective rate, errors, replies within standard, client-system measures.
+- Run the stop-doing review (Chapter 9).
+- Identify the first operating asset to harvest from delivery (Chapter 15).
+- Recalculate the required rate with the real hours from the last ninety days.
+- Write the one-page plan for the next quarter (Chapter 12).
+
+**Exit check:** a written plan for the next quarter with three measures, one improvement and a review date.
+
+## Tracking progress
+
+Keep a simple tracker so that the plan stays visible.
+
+| Phase | Start date | Exit check met (date) | Main lesson | Carried forward |
+|---|---|---|---|---|
+| 1. Decide the model | | | | |
+| 2. Build the operating system | | | | |
+| 3. Run the client system | | | | |
+| 4. Protect the business | | | | |
+| 5. Review and set the next quarter | | | | |
+
+If a phase overruns by more than two weeks, record why. A phase that overruns because of client work is a sign that capacity is the constraint; a phase that overruns because a task is unclear is a sign that the task needs to be broken down further.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A hypothetical solo accountant's assistant ("Mei", a fictional person) used the plan when she left employment to work for several small businesses. Phase 1 showed that her intended price was below her plannable-hours rate, so she raised it before her first client. Phase 2 took three weeks longer than planned because she had underestimated how long the delivery procedure would take to write; she recorded this and allowed more time in Phase 3. By day 90 she had four regular clients, a continuity runbook agreed with a former colleague, and a plan for the next quarter that included turning her month-end checklist into a client-facing guide. The details are invented for illustration.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] Each phase has a start date and an exit check.
+- [ ] I do not start a phase until the previous exit check is met.
+- [ ] The tracker records the date each exit check was met and the main lesson.
+- [ ] The day-90 review produces a written plan for the next quarter.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Starting with the client system before the offer and delivery are defined.** New clients then expose an unfinished system.
+- **Skipping Phase 4 because nothing has gone wrong yet.** Protection is cheapest before it is needed.
+- **Treating the plan as a deadline rather than a sequence.** Stretch the timing; keep the order.
+
+:::
+
+## Closing note
+
+The one-person company works when the owner's role is clear, the routine protects the work, the quality gate is real, and the business is reviewed against its own measures. Clients are found and kept through a steady system, the business is protected by written terms and honest risk review, and the owner's best work is captured as assets that outlast a single project. Tools change quickly; these disciplines change slowly and carry over.
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Keep the order of the phases; stretch the timing if needed.
+- An overrun phase tells you whether capacity or clarity is the constraint.
+- The day-90 review turns records into decisions.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Fill the tracker with your own start dates and write the exit check for Phase 1 in your own words.
 :::
 :::
 :::

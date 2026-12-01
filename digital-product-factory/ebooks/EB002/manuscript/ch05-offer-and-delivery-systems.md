@@ -59,6 +59,42 @@ Before any delivery:
 - [ ] The number of revision rounds used is recorded.
 - [ ] The handover note names what is excluded.
 
+
+## A complete productised offer, written out
+
+The three offer levels describe the structure. The specification below shows one level written in full, in the form you would give a client. Every line removes a question that would otherwise become a negotiation.
+
+**Offer name:** Website copy refresh — Standard.
+
+**For:** small service businesses with an existing website of up to five pages.
+
+**Inputs the client provides (before the start date):** access to the current pages; a list of services with prices; three customer reviews they are happy to quote; answers to a ten-question intake form.
+
+**Deliverables:** rewritten copy for up to five pages, delivered in a shared document; one headline set with three options per page; one round of consolidated revisions.
+
+**Exclusions:** design and layout; uploading to the website; new pages; photography; search-engine guarantees of any kind; legal pages (privacy, terms).
+
+**Timeline:** draft within ten working days of complete inputs; revisions within five working days of consolidated feedback.
+
+**Acceptance:** the client confirms each page in writing; silence for ten working days after the final version counts as acceptance only if the contract says so.
+
+**Price and payment:** stated as a fixed price, with the payment terms in the contract.
+
+## The delivery procedure behind the offer
+
+Each offer needs a written procedure that you follow every time. For the offer above:
+
+1. **Intake check.** Confirm every input is present. If anything is missing, the timeline does not start; tell the client which item is missing.
+2. **Facts sheet.** Build a one-page facts sheet from the client's inputs: services, prices, locations, reviews. This becomes the only source for the drafts.
+3. **Draft.** Use the Drafter job card (Chapter 3) and the page template. Placeholders for anything not on the facts sheet.
+4. **Check.** Use the Checker job card and the deliverable checklist (Chapter 6). Every price, service and quoted review is compared with the facts sheet.
+5. **Send for review.** One document, one consolidated feedback request, a date for feedback.
+6. **Revise and close.** Apply the consolidated feedback once. Record actual hours against the estimate in the delivery table above.
+
+## Pricing the levels from your record
+
+Once you have delivered an offer three times, replace estimates with recorded hours and check each level's effective hourly rate against your floor (Chapter 2). A level whose effective rate is below the floor needs either a higher price, a smaller scope or a faster procedure. Do not keep a level below the floor because it sells well: it fills your capacity with work that cannot fund the business.
+
 ## Hypothetical example
 
 *A hypothetical grant-writing consultant ("Tomasz Wrona", a fictional name) found that his intake call took 90 minutes and the resulting notes were incomplete. He replaced the call with a written intake form of twelve required fields. The following month, intake time fell to 35 minutes in his record of four clients, and the number of follow-up questions after delivery dropped from an average of five to two.*

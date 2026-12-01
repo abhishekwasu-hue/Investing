@@ -1,6 +1,6 @@
 # Business workbook fixture tests (LibreOffice recalculation)
 
-Run: 29 Nov 2026. Actual local recalculation of copies of the packaged templates with synthetic inputs. Expected values are computed independently in Python. Not a test of any live service.
+Run: 01 Dec 2026. Actual local recalculation of copies of the packaged templates with synthetic inputs. Expected values are computed independently in Python. Not a test of any live service.
 
 Result: 113/113 checks passed.
 

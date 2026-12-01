@@ -9,7 +9,7 @@ Per-page detail: ebooks/EBxxx/qa/PAGE_LEDGER_2026-12-01.md.
 | Book | Rendered pages | Substantive (owner definition) | Strict (≥120 words) | Gate (≥100) |
 |---|---|---|---|---|
 | EB001 | 126 | 116 | 97 | PASS |
-| EB002 | 56 | 50 | 47 | FAIL (short by 50) |
+| EB002 | 104 | 100 | 93 | PASS |
 | EB003 | 112 | 108 | 106 | PASS |
 | EB004 | 50 | 46 | 41 | FAIL (short by 54) |
 | EB005 | 48 | 43 | 37 | FAIL (short by 57) |

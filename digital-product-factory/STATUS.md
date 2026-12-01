@@ -143,3 +143,8 @@ Older entries in this file are a dated history. Where they conflict with this se
 - EPUBCheck 0/0 for both; ZIPs test clean; manifests refreshed. Page audit: tools/page_audit.py.
 - Remaining: EB002 and EB004–EB010 need roughly 50–62 more substantive pages each.
 
+## 1 Dec 2026 milestone: EB002 passes the 100-page gate
+- EB002: twelve chapters deepened and four chapters added (13 Finding and keeping clients alone; 14 Contracts, risk and protection — questions for a lawyer, not legal advice; 15 Building assets; 16 Setting up in ninety days). 104 rendered pages; 100 substantive (strict 93). Gate met with no margin.
+- Worked arithmetic recomputed: 26/26 PASS. EPUBCheck 0/0; ZIP clean; manifest refreshed; workbook fixtures 113/113.
+- Gate status: EB001, EB002, EB003 PASS; EB004–EB010 FAIL (short by 54–60).
+

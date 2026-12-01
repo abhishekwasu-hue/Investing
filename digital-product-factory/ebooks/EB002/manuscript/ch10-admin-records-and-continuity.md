@@ -42,6 +42,36 @@ Do not include any password, account number or personal identifier; replace each
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
+
+## Planning which records to keep
+
+Keep records in a few clear categories, and decide how long to keep each one. The periods depend on your country's rules and your contracts; confirm them with your accountant or lawyer. The table shows the planning fields, not the legal periods.
+
+| Record type | Examples | Where kept | Retention period | Who confirmed the period |
+|---|---|---|---|---|
+| Financial | Invoices, receipts, bank statements | | to confirm | |
+| Contracts | Signed agreements, scope documents, change approvals | | to confirm | |
+| Client files | Deliverables, briefs, feedback | | to confirm | |
+| Personal data | Contact details, intake answers | | to confirm, and keep only what you need | |
+| Operating manual | Procedures, templates, job cards | | while current, plus earlier versions | |
+
+Set a reminder to review the table once a year, and delete what you no longer need when its period ends.
+
+## The two-week continuity runbook
+
+Write down what should happen if you cannot work for two weeks at short notice. Keep it short enough that a trusted person can follow it.
+
+1. **Who acts.** One named person, and how they reach the runbook.
+2. **First day.** Send the prepared "temporary absence" message to active clients, with a return date or a date for an update.
+3. **Urgent deliveries.** A list of deliverables due in the next two weeks, with each client's contact and what to tell them.
+4. **Money.** Which invoices are due to be sent or paid, and who may approve payments (the person acting should not have unlimited access; agree limits in advance).
+5. **Tools.** How to pause automated messages or subscriptions that would cause harm if they ran unattended.
+6. **Return.** What the person records for you, so that you can pick up quickly.
+
+## Access without sharing secrets
+
+The runbook must not contain passwords. Use your tools' own features for delegated or emergency access where they exist, or a password manager's sharing feature, and record in the runbook only where access is arranged and who holds it. Review access whenever the trusted person or a tool changes.
+
 ## Hypothetical example
 
 *A hypothetical virtual assistant ("Lerato Dube", a fictional name) wrote her manual over a month, one section at a time. When she was ill for a week, her trusted contact handled four client messages from the manual's client message section and the critical deadline list. Two items were missing from the list; she added them afterwards.*

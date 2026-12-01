@@ -46,9 +46,26 @@ Not run: dynamic scanners (OWASP ZAP/Burp), fuzzing, SAST beyond Bandit, third-p
 ## Malware scanning (ClamAV)
 Sources: `research/CLAMAV_VERIFICATION.md` (official docs; V/S/U marks). Design: upload → scan before storage (INSTREAM) → **clean** stored/deliverable; **infected** rejected, never stored, audit-logged; **scanner error/limit/timeout** → file stored in **quarantine** (`pending`), not deliverable and blocks submission/publication when clean scans are required; `unscanned` only when no scanner exists (never allowed in production). Admin → System shows scanner reachability/version (signature DB), the quarantine list, rescan, owner-only manual release with mandatory reason (never for infected) and purge of infected files; every scan is an audit-log entry; `python -m app.cli scan-pending` re-scans after outages or signature updates. Signature updates are performed by the official container's freshclam (daily by default; rate-limits per official docs — use a persistent signature volume, never many fresh containers). Covers/previews/shop images are scanned too.
 **Resource requirement (official docs):** minimum 3 GiB RAM, 4 GiB preferred; signature load ≈ 1.2 GiB and a reload peaks ≈ 2.4 GiB. The CI `clamav` job measures start-up time, memory and scan speed on a 7 GB runner — the measured values are recorded below after the first green run. **Do not enable ClamAV on the shared VPS unless the host has this memory free** (audit `free -m` first, PRODUCTION_DEPLOYMENT.md §0); alternatives: a separate small VM/container host for clamd, or a managed scanning service (not researched).
-ClamAV real-daemon measurements: pending the first run of CI job `clamav` (not measured on this sandbox host; no figures claimed).
+**Real ClamAV (job `clamav`, GitHub-hosted Linux runner with 15.6 GiB RAM; image `clamav/clamav:1.5`, ClamAV 1.5.5, signature DB 28196 — measured, not estimated):**
+| Measurement | Result |
+|---|---|
+| clamd memory, idle after start (signatures loaded) | **≈955 MiB** (954.8 / 955.7 MiB before / after the scan tests) |
+| clamd CPU at idle | ≈2.5 % |
+| Scan of a tiny file | 4 ms |
+| Scan throughput (random data, one stream) | 10 MB 0.77 s (13 MB/s) · 50 MB 2.45 s (20 MB/s) · 150 MB 7.12 s (21 MB/s) |
+| 4 concurrent 20 MB scans | 1.79 s total |
+| Exact EICAR test file | detected as infected |
+| EICAR inside a ZIP | detected as infected |
+| EICAR embedded after a text prefix | **not detected** — ClamAV's EICAR signature is whole-file; this is ClamAV behaviour, not an AMW rule. Real malware signatures are not limited this way, but it shows why only the exact test file is used in tests |
+Notes: the first CI attempt exposed that `LogFile /dev/stdout` makes clamd refuse to start in the official image (fixed: no LogFile). The earlier planning figure "≥ 3 GiB" in this repo is the vendor's recommendation; measured idle use is ≈1 GiB, with additional peak memory during signature reload. **Not measured:** peak memory during `freshclam` reload on a small VPS, behaviour on the Hostinger VPS (capacity audit still required), 200 MB+ archives with deep nesting.
 ## Container security (Trivy)
-Trivy image scan: pending the first run of CI job `containers` (no results claimed).
+**Trivy image scan (job `containers`, trivy 0.58.1, HIGH/CRITICAL, fixable only; reporting, not a gate) — first run:**
+| Image | Findings | Where |
+|---|---|---|
+| api (Debian 13.8 + Python) | 1 OS (libzstd1) + 5 Python (msgpack ×2, setuptools, urllib3 ×2) | OS lib: base-image refresh; Python: **fixed in this PR** by pinning `urllib3==2.8.0` and upgrading setuptools/msgpack in the image — re-verify in the next CI run |
+| web (Debian 12.15 + Node 22) | 6 OS (libpam ×4, libzstd1, zlib1g) | base-image refresh needed (rebuild picks up Debian fixes when published) |
+| web — Node packages (11: 10 HIGH, 1 CRITICAL: cross-spawn, brace-expansion, ip-address, pacote, picomatch, sigstore) | none of these except picomatch appear in the app's `package-lock.json`; they are the copy of npm bundled inside the `node:22-slim` base image (npm CLI internals, not application code, and not executed by `npm start`) | not an application dependency; mitigated by rebuilding on a newer base image; the application's own dependencies pass `npm audit` |
+Gate decision: the scan stays informational until the owner chooses a policy; a rebuild before launch and a re-scan are required (FINAL_LAUNCH_GATES).
 ## Residual risks and limits (honest list)
 - No independent penetration test; no dynamic scanner run. Recommend one before public launch.
 - Sessions are bearer/JWT with 60-minute lifetime and no refresh rotation; there is no device/session list UI.

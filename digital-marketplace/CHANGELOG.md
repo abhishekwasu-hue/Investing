@@ -13,3 +13,6 @@ Password reset, PDF watermark, country pricing (0004), licence verification, adm
 
 ## 0.4.0
 Global UI languages (es, fr, de, pt, ar RTL, zh, ja), English-only dashboards, extensible i18n registry, affiliate programme (0005).
+
+## 0.5.0
+Factory adapter + real ebook set drafts, publication blockers, Razorpay Checkout flow, account/order/category/shop pages, admin support/coupons/system, accessibility fixes, container CI, launch docs.

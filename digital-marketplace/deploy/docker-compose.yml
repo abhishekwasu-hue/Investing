@@ -8,10 +8,8 @@ services:
   redis:
     image: redis:7
     healthcheck: { test: ["CMD", "redis-cli", "ping"], interval: 5s, retries: 10 }
-  s3:   # local/CI S3-compatible store (test-grade). MinIO's public images were withdrawn; production should use a managed S3-compatible service (AWS S3, R2, B2, Wasabi).
-    image: adobe/s3mock:latest
-    environment: { initialBuckets: amw-files, COM_ADOBE_TESTING_S3MOCK_STORE_ROOT: /data }
-    volumes: [s3data:/data]
+  s3:   # local/CI S3-compatible API (moto server; test-grade, in-memory). MinIO's public images were withdrawn. Production: managed S3-compatible service.
+    image: motoserver/moto:latest
     profiles: [s3]
   api:
     build: ../backend
@@ -29,4 +27,4 @@ services:
     volumes: ["./nginx.conf:/etc/nginx/conf.d/default.conf:ro"]
     ports: ["8080:80"]
     depends_on: [web, api]
-volumes: { pgdata: {}, files: {}, s3data: {} }
+volumes: { pgdata: {}, files: {} }

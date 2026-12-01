@@ -3,12 +3,12 @@ Legend: [x] done · [~] partial · [ ] pending · [B] blocked (see QUESTIONS.md)
 ## Done
 [x] Backend core, schema+migration 0001, payments sandbox, ledger, downloads, seller/admin, factory import, AI helpers, Redis rate limit, storefront/seller/admin UI, E2E, backup/restore, docs
 ## Pending
-1. [ ] Open PR; get GitHub Actions CI green (never executed yet); merge when green
-2. [ ] Docker: build images + compose smoke test (if daemon available)
-3. [ ] Discount campaigns (time-boxed % off per product/shop) + migration 0002
+1. [~] PR #1 open; CI green on 0cf5470 — merge after final checks
+2. [B] Docker build/compose smoke test — no Docker daemon in this environment
+3. [x] Discount campaigns + migration 0002
 4. [ ] Homepage CMS (admin-set hero/featured collections) + featured toggle UI
-5. [ ] UI i18n hi/mr (separate from product content translations), localized number/date
-6. [ ] LLM provider interface (Anthropic) with cost tracking, daily limits, retries, mock-tested; listing generation/translation as reviewable AI jobs
+5. [x] UI i18n hi/mr storefront (needs native review)
+6. [x] LLM adapters + reviewable jobs (mock-tested; live provider [B] needs key)
 7. [ ] Bulk product upload (CSV + zip) for sellers
 8. [ ] Subscriptions: plan approval gating + sandbox subscribe flow
 9. [ ] Seller shop logo/banner upload; review management UI; download analytics per product

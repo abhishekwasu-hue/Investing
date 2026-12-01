@@ -7,12 +7,13 @@
 | Storefront (home, search/filter/sort, product, cart, checkout, library, help, legal drafts) | Done; browser-tested |
 | Payments: provider abstraction, sandbox, signed idempotent webhooks, refunds, invoices (unreviewed), ledger, reconciliation | Done, tested. Razorpay adapter written, NOT verified against live/test API |
 | Downloads: entitlements, signed expiring links, limits, scan gate | Done, tested |
+| Discount campaigns (platform + seller, migration 0002) | Done, tested |
 | Seller: register, KYC submit, shop, products, files, coupons, orders, analytics, settlements (sandbox), reviews | Done; browser-tested (register/KYC/shop/draft product); upload/analytics/orders UI present |
 | Admin: overview from ledger, moderation, sellers, commission (owner-approval gate), settlements(sandbox), refunds, categories, complaints, audit, health, AI jobs | Done API; UI tabs: overview, moderation, sellers, commission, categories (new), ledger, audit |
 | Factory import API/CLI (idempotent, staged versions, draft only) | Done, tested with synthetic fixture |
 | AI: deterministic keyword/category/duplicate/copyright-flag/quality + human-approval jobs | Done. LLM provider (Claude/OpenAI) interface only — NOT wired; no translation/semantic search/support assistant |
 | Subscriptions, affiliate, featured-listing fees | Tables only (plans need owner approval); no logic |
-| Regional pricing by country, hi/mr UI translation | Product translations column + category names only; UI is English |
+| Regional pricing by country,  | Product translations column + category names only; UI is English |
 | Celery, shadcn/ui, watermarking, license-key API, password reset/email verify, homepage CMS UI, category-management UI, bulk upload, discount campaigns | NOT done |
 | Docker/CI/nginx/backup scripts | Written; backup/restore executed; Docker/CI not executed |
 Next: owner decisions in QUESTIONS.md; wire Razorpay test mode; Redis rate limit + Celery; admin category/CMS UI; LLM provider; then production hardening.

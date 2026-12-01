@@ -7,3 +7,5 @@
 6. VPS audit access for deployment [not touched].
 7. Default download limit per purchase [5] and link lifetime [5 min].
 8. Hosted ClamAV / object storage (paid services) [local disk, unscanned].
+9. Native-speaker review of Hindi/Marathi UI strings (lib/i18n.ts) [machine-drafted, in use].
+10. AI provider choice + API key and monthly budget (paid service) [adapters ready, provider "none"].

@@ -1,4 +1,6 @@
+"use client";
 import Link from "next/link";
+import { useLang } from "./LangProvider";
 import { Product, discountPct, money, priceOf } from "@/lib/api";
 
 export function Cover({ p, className = "" }: { p: Product; className?: string }) {
@@ -8,6 +10,7 @@ export function Cover({ p, className = "" }: { p: Product; className?: string })
 }
 
 export default function ProductCard({ p, currency = "INR" }: { p: Product; currency?: string }) {
+  const { t, locale } = useLang();
   const pr = priceOf(p, currency);
   const d = discountPct(pr);
   return (
@@ -18,8 +21,8 @@ export default function ProductCard({ p, currency = "INR" }: { p: Product; curre
         <h3 className="font-semibold leading-snug line-clamp-2">{p.title}</h3>
         <span className="text-sm text-ink/70">{p.shop?.name ?? p.author}</span>
         <div className="mt-1 flex items-baseline gap-2">
-          {pr ? <><span className="font-bold">{pr.amount_minor === 0 ? "Free" : money(pr.amount_minor, currency)}</span>
-            {d && <><s className="text-sm text-ink/50">{money(pr.compare_at_minor!, currency)}</s><span className="text-xs font-semibold text-ok">{d}% off</span></>}</>
+          {pr ? <><span className="font-bold">{pr.amount_minor === 0 ? t("free") : money(pr.amount_minor, currency, locale)}</span>
+            {d && <><s className="text-sm text-ink/50">{money(pr.compare_at_minor!, currency, locale)}</s><span className="text-xs font-semibold text-ok">{d}% {t("off")}</span></>}</>
             : <span className="text-sm text-ink/60">Not sold in {currency}</span>}
         </div>
       </div>

@@ -1,0 +1,47 @@
+// UI strings only. Product content translations live in the product record (separate concern).
+// NOTE: hi/mr strings were machine-drafted and need native-speaker review before launch (see QUESTIONS.md).
+export type Lang = "en" | "hi" | "mr";
+export const LANGS: { code: Lang; label: string; tag: string }[] = [
+  { code: "en", label: "English", tag: "en-IN" }, { code: "hi", label: "हिन्दी", tag: "hi-IN" }, { code: "mr", label: "मराठी", tag: "mr-IN" },
+];
+const en = {
+  browse: "Browse", login: "Log in", signup: "Sign up", logout: "Log out", cart: "Cart", library: "Library", sell: "Sell", admin: "Admin",
+  search_ph: "Search ebooks, templates, planners…", hero_kicker: "Digital products, delivered instantly",
+  hero_title: "Ebooks, templates and tools — made to use today.", hero_sub: "Buy once, download securely from your library. Personal and commercial licences, clearly stated on every product.",
+  browse_all: "Browse all products", become_seller: "Become a seller", by_category: "Shop by category", featured: "Featured", new_releases: "New releases", bundles: "Bundles",
+  add_to_cart: "Add to cart", free: "Free", filters_category: "Category", sort: "Sort", newest: "Newest", price_asc: "Price: low to high", price_desc: "Price: high to low",
+  bestsellers: "Best sellers", trending: "Trending", currency: "Currency", language: "Language", format: "File format", free_samples: "Free samples only",
+  all_categories: "All categories", any: "Any", no_match: "No products match these filters.", your_cart: "Your cart", checkout: "Checkout", empty_cart: "Your cart is empty.",
+  coupon: "Coupon code", subtotal: "Subtotal", remove: "Remove", my_library: "My library", purchase_history: "Purchase history", download: "Download",
+  no_purchases: "You have no purchased products yet.", help: "Help centre & contact", refunds: "Refund policy", terms: "Terms of service", privacy: "Privacy policy",
+  licences: "Licences", copyright: "Copyright complaints", footer_tag: "Digital products only. Instant, secure downloads after purchase.", skip: "Skip to content", help_h: "Help", legal_h: "Legal", off: "off",
+};
+export type Key = keyof typeof en;
+const hi: Record<Key, string> = {
+  browse: "ब्राउज़ करें", login: "लॉग इन", signup: "साइन अप", logout: "लॉग आउट", cart: "कार्ट", library: "लाइब्रेरी", sell: "बेचें", admin: "एडमिन",
+  search_ph: "ई-बुक्स, टेम्पलेट, प्लानर खोजें…", hero_kicker: "डिजिटल उत्पाद, तुरंत डिलीवरी",
+  hero_title: "ई-बुक्स, टेम्पलेट और टूल्स — आज ही इस्तेमाल के लिए।", hero_sub: "एक बार खरीदें, अपनी लाइब्रेरी से सुरक्षित डाउनलोड करें। हर उत्पाद पर व्यक्तिगत और व्यावसायिक लाइसेंस स्पष्ट रूप से लिखे हैं।",
+  browse_all: "सभी उत्पाद देखें", become_seller: "विक्रेता बनें", by_category: "श्रेणी के अनुसार खरीदें", featured: "विशेष", new_releases: "नए उत्पाद", bundles: "बंडल",
+  add_to_cart: "कार्ट में जोड़ें", free: "मुफ़्त", filters_category: "श्रेणी", sort: "क्रम", newest: "नवीनतम", price_asc: "कीमत: कम से ज़्यादा", price_desc: "कीमत: ज़्यादा से कम",
+  bestsellers: "सर्वाधिक बिकने वाले", trending: "ट्रेंडिंग", currency: "मुद्रा", language: "भाषा", format: "फ़ाइल फ़ॉर्मेट", free_samples: "केवल मुफ़्त नमूने",
+  all_categories: "सभी श्रेणियाँ", any: "कोई भी", no_match: "इन फ़िल्टर से कोई उत्पाद नहीं मिला।", your_cart: "आपका कार्ट", checkout: "चेकआउट", empty_cart: "आपका कार्ट खाली है।",
+  coupon: "कूपन कोड", subtotal: "उप-योग", remove: "हटाएँ", my_library: "मेरी लाइब्रेरी", purchase_history: "खरीद का इतिहास", download: "डाउनलोड",
+  no_purchases: "आपने अभी तक कोई उत्पाद नहीं खरीदा है।", help: "सहायता केंद्र और संपर्क", refunds: "रिफ़ंड नीति", terms: "सेवा की शर्तें", privacy: "गोपनीयता नीति",
+  licences: "लाइसेंस", copyright: "कॉपीराइट शिकायतें", footer_tag: "केवल डिजिटल उत्पाद। खरीद के बाद तुरंत, सुरक्षित डाउनलोड।", skip: "मुख्य सामग्री पर जाएँ", help_h: "सहायता", legal_h: "कानूनी", off: "की छूट",
+};
+const mr: Record<Key, string> = {
+  browse: "ब्राउझ करा", login: "लॉग इन", signup: "साइन अप", logout: "लॉग आउट", cart: "कार्ट", library: "लायब्ररी", sell: "विक्री करा", admin: "अ‍ॅडमिन",
+  search_ph: "ई-पुस्तके, टेम्पलेट, प्लॅनर शोधा…", hero_kicker: "डिजिटल उत्पादने, तात्काळ डिलिव्हरी",
+  hero_title: "ई-पुस्तके, टेम्पलेट आणि टूल्स — आजच वापरण्यासाठी.", hero_sub: "एकदा खरेदी करा, तुमच्या लायब्ररीतून सुरक्षित डाउनलोड करा. प्रत्येक उत्पादनावर वैयक्तिक आणि व्यावसायिक परवाने स्पष्टपणे दिले आहेत.",
+  browse_all: "सर्व उत्पादने पहा", become_seller: "विक्रेता व्हा", by_category: "श्रेणीनुसार खरेदी", featured: "निवडक", new_releases: "नवीन उत्पादने", bundles: "बंडल",
+  add_to_cart: "कार्टमध्ये टाका", free: "मोफत", filters_category: "श्रेणी", sort: "क्रम", newest: "सर्वात नवीन", price_asc: "किंमत: कमी ते जास्त", price_desc: "किंमत: जास्त ते कमी",
+  bestsellers: "सर्वाधिक विकली जाणारी", trending: "ट्रेंडिंग", currency: "चलन", language: "भाषा", format: "फाइल फॉरमॅट", free_samples: "फक्त मोफत नमुने",
+  all_categories: "सर्व श्रेणी", any: "कोणतेही", no_match: "या फिल्टरसाठी कोणतेही उत्पादन सापडले नाही.", your_cart: "तुमची कार्ट", checkout: "चेकआउट", empty_cart: "तुमची कार्ट रिकामी आहे.",
+  coupon: "कूपन कोड", subtotal: "उप-एकूण", remove: "काढा", my_library: "माझी लायब्ररी", purchase_history: "खरेदीचा इतिहास", download: "डाउनलोड",
+  no_purchases: "तुम्ही अजून कोणतेही उत्पादन खरेदी केलेले नाही.", help: "मदत केंद्र आणि संपर्क", refunds: "परतावा धोरण", terms: "सेवा अटी", privacy: "गोपनीयता धोरण",
+  licences: "परवाने", copyright: "कॉपीराइट तक्रारी", footer_tag: "फक्त डिजिटल उत्पादने. खरेदीनंतर तात्काळ, सुरक्षित डाउनलोड.", skip: "मुख्य मजकुराकडे जा", help_h: "मदत", legal_h: "कायदेशीर", off: "सूट",
+};
+export const DICT: Record<Lang, Record<Key, string>> = { en, hi, mr };
+export const t = (lang: Lang, k: Key): string => DICT[lang][k] ?? en[k];
+export const localeTag = (lang: Lang) => LANGS.find((l) => l.code === lang)!.tag;
+export const isLang = (v: unknown): v is Lang => v === "en" || v === "hi" || v === "mr";

@@ -76,3 +76,16 @@ test("admin: category management UI", async ({ page }, info) => {
   await expect(page.locator("li", { hasText: `E2E Cat ${tag}` })).toBeVisible(); await noHScroll(page); await page.screenshot({ path: `${SHOTS}/${tag}-admin-categories.png` });
   await page.goto("/"); await expect(page.getByRole("link", { name: `E2E Cat ${tag}` })).toBeVisible(); // appears in storefront with no code change
 });
+
+test("i18n: Marathi UI switch persists, product content untouched, no overflow", async ({ page }, info) => {
+  const tag = info.project.name;
+  await page.goto("/");
+  await page.getByLabel("Language").selectOption("mr");
+  await expect(page.getByRole("heading", { name: /ई-पुस्तके, टेम्पलेट आणि टूल्स/ })).toBeVisible();
+  await expect(page.locator("html")).toHaveAttribute("lang", "mr");
+  await noHScroll(page); await page.screenshot({ path: `${SHOTS}/${tag}-home-marathi.png`, fullPage: true });
+  await page.goto("/search?q=fixture");
+  await expect(page.getByRole("heading", { name: /E2E Fixture Ebook/ })).toBeVisible(); // product text is content, not UI
+  await expect(page.getByText("क्रम")).toBeVisible(); await noHScroll(page);
+  await page.getByLabel("Language").selectOption("en"); await expect(page.locator("html")).toHaveAttribute("lang", "en");
+});

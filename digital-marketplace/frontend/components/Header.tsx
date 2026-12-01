@@ -3,11 +3,14 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { api } from "@/lib/api";
+import { LANGS, Lang } from "@/lib/i18n";
+import { useLang } from "./LangProvider";
 
 export default function Header() {
   const [user, setUser] = useState<{ email: string; role: string } | null>(null);
   const [q, setQ] = useState("");
   const router = useRouter();
+  const { t, lang, setLang } = useLang();
   useEffect(() => { api("/api/auth/me").then(setUser).catch(() => setUser(null)); }, []);
   const logout = async () => { await api("/api/auth/logout", { method: "POST" }); setUser(null); router.push("/"); router.refresh(); };
   const staff = user && !["customer", "seller"].includes(user.role);
@@ -16,17 +19,18 @@ export default function Header() {
       <div className="mx-auto max-w-6xl px-4 py-3 flex flex-wrap items-center gap-3">
         <Link href="/" className="font-extrabold text-xl text-brand">AMW<span className="text-ink"> Digital</span></Link>
         <form onSubmit={(e) => { e.preventDefault(); router.push(`/search?q=${encodeURIComponent(q)}`); }} className="order-3 sm:order-none flex-1 min-w-full sm:min-w-[240px]" role="search">
-          <input type="search" className="input" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search ebooks, templates, planners…" aria-label="Search products" />
+          <input type="search" className="input" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t("search_ph")} aria-label="Search products" />
         </form>
-        <nav className="flex items-center gap-4 text-sm font-medium ml-auto" aria-label="Main">
-          <Link href="/search">Browse</Link>
+        <nav className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-medium ml-auto [&_a]:whitespace-nowrap [&_button]:whitespace-nowrap" aria-label="Main">
+          <Link href="/search">{t("browse")}</Link>
           {user ? <>
-            <Link href="/library">Library</Link>
-            {user.role === "seller" || user.role === "customer" ? <Link href="/seller">Sell</Link> : null}
-            {staff && <Link href="/admin">Admin</Link>}
-            <button onClick={logout} className="underline">Log out</button>
-          </> : <><Link href="/login">Log in</Link><Link href="/register" className="btn">Sign up</Link></>}
-          <Link href="/cart" className="btn btn-ghost">Cart</Link>
+            <Link href="/library">{t("library")}</Link>
+            {user.role === "seller" || user.role === "customer" ? <Link href="/seller">{t("sell")}</Link> : null}
+            {staff && <Link href="/admin">{t("admin")}</Link>}
+            <button onClick={logout} className="underline">{t("logout")}</button>
+          </> : <><Link href="/login">{t("login")}</Link><Link href="/register" className="btn">{t("signup")}</Link></>}
+          <Link href="/cart" className="btn btn-ghost">{t("cart")}</Link>
+          <select aria-label="Language" className="input !min-h-[44px] !w-auto" value={lang} onChange={(e) => setLang(e.target.value as Lang)}>{LANGS.map((l) => <option key={l.code} value={l.code}>{l.label}</option>)}</select>
         </nav>
       </div>
     </header>

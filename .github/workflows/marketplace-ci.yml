@@ -1,7 +1,7 @@
 name: marketplace-ci
 on:
-  push: { paths: ["digital-marketplace/**"] }
-  pull_request: { paths: ["digital-marketplace/**"] }
+  push: { paths: ["digital-marketplace/**", "digital-product-factory/ebooks/**"] }   # a Factory change must not silently break the importer or the release hashes
+  pull_request: { paths: ["digital-marketplace/**", "digital-product-factory/ebooks/**"] }
 jobs:
   backend:
     runs-on: ubuntu-latest
@@ -25,7 +25,9 @@ jobs:
           echo /usr/lib/postgresql/16/bin >> "$GITHUB_PATH"
       - run: pip install -r requirements.txt pytest
       - run: alembic upgrade head && alembic check
-      - run: python -m pytest -q
+      - name: Backend tests incl. the real Factory ebook files on main (manifest hashes, drafts, blockers, author, set price)
+        run: python -m pytest -q -rs
+        env: { FACTORY_EBOOKS_DIR: "${{ github.workspace }}/digital-product-factory/ebooks" }
   frontend:
     runs-on: ubuntu-latest
     defaults: { run: { working-directory: digital-marketplace/frontend } }

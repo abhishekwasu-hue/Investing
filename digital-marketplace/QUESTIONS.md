@@ -29,3 +29,6 @@
 
 ## Phase 9 consolidation
 All open owner items are now in ONE document: docs/OWNER_CONFIGURATION_CHECKLIST.md (A staging · B first sale · C public launch · D optional). Needed next, only these: (28) permission to run the read-only VPS assessment and the VPS RAM result; (29) approval + hostname + reviewer password for private staging; (30) factory branch merge decision (docs/FACTORY_MERGE_READINESS.md — squash? LFS?). Items 21–27 above are not needed for staging.
+
+## After Phase 9 (private staging)
+Resolved: 16 (Factory merge — done, `3b22c14`), 30 (merge decision — done). Open and needed for staging only: (A) run the VPS assessment command (docs/VPS_ASSESSMENT.md) and send the output; (B) your staging domain/hostname (`staging.<your-domain>`) and DNS A record; (C) approve docs/PRIVATE_STAGING_CONFIGURATION.md (or state changes); (D) choose the reviewer password when the installer asks; (E) **rotate the exposed Anthropic key** (docs/CREDENTIAL_SECURITY.md) — not done by me.

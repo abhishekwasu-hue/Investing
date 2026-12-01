@@ -22,3 +22,6 @@ Hardening, malware-scan quarantine, email framework, S3 readiness, business conf
 
 ## 0.7.0 (Phase 9)
 Runtime images rebuilt (multi-stage, no pip/npm), patched third-party images, CI security gate + SBOM, ClamAV in staging/production compose with ConcurrentDatabaseReload=no, archive policy and signature freshness in the scanner, nginx auth-limit fix, staging validation + fail-closed scripts, VPS read-only assessment, owner checklist, factory merge-readiness report.
+
+## 0.7.1
+Factory content merged (`digital-product-factory/`); guarded staging installer, host-proxy example for staging, VPS assessment attribution of named apps and port-80/443 ownership, staging validation now cleans up its test product and accounts, backend CI runs the real Factory files.

@@ -1,5 +1,5 @@
 # Factory branch merge-readiness report (2026-12-01)
-Branch `ccr-0b0b0dcc-uue4vt` (Digital Product Factory — EB001–EB010) → `main`. **Recommendation: technically ready; NOT merged. Merging needs the owner's separate approval.** A draft pull request (marked "do not merge until owner approves") carries this report so the owner can review the diff in one place.
+Branch `ccr-0b0b0dcc-uue4vt` (Digital Product Factory — EB001–EB010) → `main`. **UPDATE: the owner authorised the merge; PR #9 was squash-merged as `3b22c14` after the checks listed in docs/FACTORY_MERGE_RESULT.md. This document is the pre-merge inspection (still accurate); the source branch `ccr-0b0b0dcc-uue4vt` is preserved.**
 ## What was inspected (read-only; the branch was not modified)
 | Check | Result | How |
 |---|---|---|

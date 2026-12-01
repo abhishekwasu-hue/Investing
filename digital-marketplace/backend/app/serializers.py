@@ -4,13 +4,26 @@ from sqlalchemy.orm import Session
 from . import models as m
 
 
+def _prices(db: Session, p: m.Product) -> list[dict]:
+    """Prices with any active campaign applied; the pre-campaign amount is exposed as compare_at_minor."""
+    from .money import apply_bps
+    from .services.commerce import campaign_bps
+    bps = campaign_bps(db, p)
+    out = []
+    for x in p.prices:
+        amt, cmp_ = x.amount_minor, x.compare_at_minor
+        if bps:
+            cmp_, amt = x.amount_minor, x.amount_minor - apply_bps(x.amount_minor, bps)
+        out.append({"currency": x.currency, "license_kind": x.license_kind, "amount_minor": amt, "compare_at_minor": cmp_})
+    return out
+
+
 def product_out(db: Session, p: m.Product, detail: bool = False) -> dict:
     d = {
         "id": p.id, "slug": p.slug, "title": p.title, "author": p.author, "language": p.language, "kind": p.kind,
         "category": ({"slug": p.category.slug, "names": p.category.names} if p.category else None),
         "shop": ({"slug": p.shop.slug, "name": p.shop.name} if p.shop else None),
-        "prices": [{"currency": x.currency, "license_kind": x.license_kind, "amount_minor": x.amount_minor,
-                    "compare_at_minor": x.compare_at_minor} for x in p.prices],
+        "prices": _prices(db, p),
         "is_featured": p.is_featured, "is_free_sample": p.is_free_sample, "has_cover": bool(p.cover_key),
         "version": p.current_version, "status": p.status,
     }

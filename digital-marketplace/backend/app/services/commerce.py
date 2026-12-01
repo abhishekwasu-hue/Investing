@@ -47,6 +47,21 @@ def price_of(product: m.Product, currency: str, license_kind: str) -> m.ProductP
     return None
 
 
+def campaign_bps(db: Session, product: m.Product, at=None) -> int:
+    """Highest active campaign percentage applying to this product (0 if none)."""
+    at = at or utcnow()
+    best = 0
+    q = db.query(m.Campaign).filter(m.Campaign.is_active.is_(True), m.Campaign.starts_at <= at, m.Campaign.ends_at >= at)
+    for c in q:
+        if c.items:
+            applies = any(i.product_id == product.id for i in c.items)
+        else:
+            applies = c.shop_id is not None and c.shop_id == product.shop_id
+        if applies:
+            best = max(best, c.percent_bps)
+    return best
+
+
 def validate_coupon(db: Session, code: str, currency: str) -> m.Coupon:
     c = db.query(m.Coupon).filter(func.lower(m.Coupon.code) == code.lower()).first()
     now = utcnow()
@@ -86,19 +101,21 @@ def create_order(db: Session, user: m.User, currency: str, coupon_code: str | No
             raise HTTPException(409, f"'{p.title}': marketplace commission terms are not approved yet")
         lines.append((p, ci.license_kind, pr.amount_minor, bps))
     subtotal = sum(x[2] for x in lines)
+    camp = [apply_bps(x[2], campaign_bps(db, x[0])) for x in lines]  # campaign discount per line
     coupon, discounts = None, [0] * len(lines)
     if coupon_code:
         coupon = validate_coupon(db, coupon_code, currency)
         elig = [i for i, x in enumerate(lines) if coupon.shop_id is None or x[0].shop_id == coupon.shop_id]
-        base = sum(lines[i][2] for i in elig)
+        base = sum(lines[i][2] - camp[i] for i in elig)
         if not elig:
             raise HTTPException(400, "Coupon does not apply to these items")
         total_disc = min(base, apply_bps(base, coupon.value) if coupon.kind == "percent" else coupon.value)
         left = total_disc
         for n, i in enumerate(elig):  # proportional allocation, remainder on the last eligible line
-            d = left if n == len(elig) - 1 else total_disc * lines[i][2] // base
+            d = left if n == len(elig) - 1 else total_disc * (lines[i][2] - camp[i]) // base
             discounts[i] = d
             left -= d
+    discounts = [d + c for d, c in zip(discounts, camp)]  # item discount = campaign + coupon share
     disc_total = sum(discounts)
     total = subtotal - disc_total  # tax: no approved tax configuration -> 0 (see PAYMENT_LEGAL_GATES)
     order = m.Order(number=f"AMW-{uuid.uuid4().hex[:10].upper()}", user_id=user.id, currency=currency, subtotal_minor=subtotal,

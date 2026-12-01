@@ -435,3 +435,26 @@ def health(user: m.User = Depends(require_perm("catalog.manage")), db: Session =
     stor = db.query(func.coalesce(func.sum(m.ProductFile.size_bytes), 0), func.count(m.ProductFile.id)).one()
     return {"database": "ok", "storage_bytes": int(stor[0]), "storage_files": stor[1],
             "unscanned_files": db.query(m.ProductFile).filter_by(scan_status="unscanned").count()}
+
+
+class CampaignIn(BaseModel):
+    name: str
+    percent_bps: int = Field(ge=1, le=9500)
+    starts_at: datetime
+    ends_at: datetime
+    product_ids: list[int] = []
+
+
+@router.post("/campaigns", status_code=201)
+def campaign_create(body: CampaignIn, user: m.User = Depends(require_perm("coupon.manage")), db: Session = Depends(get_db)):
+    """Platform-funded campaign. Seller campaigns: POST /api/seller/campaigns."""
+    if body.ends_at <= body.starts_at:
+        raise HTTPException(400, "ends_at must be after starts_at")
+    if not body.product_ids:
+        raise HTTPException(400, "Platform campaigns must list product_ids")
+    c = m.Campaign(name=body.name, percent_bps=body.percent_bps, starts_at=body.starts_at, ends_at=body.ends_at)
+    c.items = [m.CampaignProduct(product_id=i) for i in body.product_ids]
+    db.add(c)
+    audit(db, user.id, "campaign.create", "campaign", None, percent_bps=body.percent_bps)
+    db.commit()
+    return {"id": c.id}

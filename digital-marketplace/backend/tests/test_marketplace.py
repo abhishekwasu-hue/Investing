@@ -189,3 +189,36 @@ def test_wishlist_support_recommendations(client, ah, ch, category):
     assert client.post("/api/support", json={"email": "z@example.com", "subject": "help", "body": "please"}).status_code == 201
     slug = client.get(f"/api/admin/products/{a}", headers=ah).json()["slug"]
     assert client.get(f"/api/recommendations/{slug}").json()["basis"] == "same_category"
+
+
+def test_campaign_discount_flows_into_price_order_and_commission(client, db, ah, category, ch):
+    from datetime import datetime, timedelta, timezone
+    approve_commission(client, ah, 1000)
+    u, h = make_seller(client, db, ah, "camp@example.com", "Camp Shop")
+    pid = seller_product(client, h, category, "Campaign Product Book", 100000)
+    publish_seller_product(client, h, ah, pid)
+    now = datetime.now(timezone.utc)
+    body = {"name": "Launch", "percent_bps": 2000, "starts_at": (now - timedelta(hours=1)).isoformat(), "ends_at": (now + timedelta(days=1)).isoformat()}
+    assert client.post("/api/seller/campaigns", headers=h, json=body).status_code == 201
+    slug = client.get("/api/products").json()["items"][0]
+    pr = slug["prices"][0]
+    assert pr["amount_minor"] == 80000 and pr["compare_at_minor"] == 100000  # displayed sale price
+    o = buy(client, ch, pid, coupon=None)
+    assert o["total_minor"] == 80000 and o["discount_minor"] == 20000
+    it = db.query(m.OrderItem).one()
+    assert (it.net_minor, it.commission_minor, it.seller_net_minor) == (80000, 8000, 72000)  # commission on discounted net
+    assert client.get("/api/admin/ledger/reconciliation", headers=ah).json()["ok"] is True
+
+
+def test_expired_or_foreign_campaign_has_no_effect(client, db, ah, category):
+    from datetime import datetime, timedelta, timezone
+    approve_commission(client, ah, 1000)
+    u1, h1 = make_seller(client, db, ah, "x1@example.com", "X One")
+    u2, h2 = make_seller(client, db, ah, "x2@example.com", "X Two")
+    p1 = seller_product(client, h1, category, "X1 product book", 10000)
+    publish_seller_product(client, h1, ah, p1)
+    now = datetime.now(timezone.utc)
+    mk = lambda **k: {"name": "Old sale", "percent_bps": 5000, "starts_at": (now - timedelta(days=2)).isoformat(), "ends_at": (now - timedelta(days=1)).isoformat(), **k}  # noqa: E731
+    assert client.post("/api/seller/campaigns", headers=h1, json=mk()).status_code == 201  # expired
+    assert client.post("/api/seller/campaigns", headers=h2, json=mk(product_ids=[p1], ends_at=(now + timedelta(days=1)).isoformat())).status_code == 404  # not B's product
+    assert client.get("/api/products").json()["items"][0]["prices"][0]["amount_minor"] == 10000

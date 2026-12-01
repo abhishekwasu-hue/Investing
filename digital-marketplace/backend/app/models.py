@@ -493,3 +493,23 @@ class Setting(Base):
     __tablename__ = "settings"
     key: Mapped[str] = mapped_column(String(80), primary_key=True)
     value: Mapped[dict] = mapped_column(JSON)
+
+
+class Campaign(Base):
+    """Time-boxed percentage discount on specific products (or all of a shop's products when no items are listed)."""
+    __tablename__ = "campaigns"
+    __table_args__ = (CheckConstraint("percent_bps between 1 and 9500", name="ck_campaign_pct"),)
+    id: Mapped[int] = mapped_column(primary_key=True)
+    shop_id: Mapped[int | None] = mapped_column(ForeignKey("shops.id"), index=True)  # NULL = platform campaign
+    name: Mapped[str] = mapped_column(String(120))
+    percent_bps: Mapped[int] = mapped_column(Integer)
+    starts_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    ends_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    is_active: Mapped[bool] = mapped_column(Boolean, default=True)
+    items: Mapped[list["CampaignProduct"]] = relationship(cascade="all, delete-orphan")
+
+
+class CampaignProduct(Base):
+    __tablename__ = "campaign_products"
+    campaign_id: Mapped[int] = mapped_column(ForeignKey("campaigns.id", ondelete="CASCADE"), primary_key=True)
+    product_id: Mapped[int] = mapped_column(ForeignKey("products.id", ondelete="CASCADE"), primary_key=True)

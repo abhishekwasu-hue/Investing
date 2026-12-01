@@ -1,3 +1,5 @@
+from datetime import datetime
+
 from fastapi import APIRouter, Depends, File, Form, HTTPException, UploadFile
 from pydantic import BaseModel, Field
 from sqlalchemy import func
@@ -200,3 +202,40 @@ def notifications(user: m.User = Depends(current_user), db: Session = Depends(ge
 @router.get("/tickets")
 def tickets(shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
     return [{"id": t.id, "subject": t.subject, "kind": t.kind, "status": t.status} for t in db.query(m.SupportTicket).filter_by(shop_id=shop.id)]
+
+
+class CampaignIn(BaseModel):
+    name: str = Field(min_length=2, max_length=120)
+    percent_bps: int = Field(ge=1, le=9500)
+    starts_at: datetime
+    ends_at: datetime
+    product_ids: list[int] = []  # empty = all of this shop's products
+
+
+@router.post("/campaigns", status_code=201)
+def campaign(body: CampaignIn, shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
+    if body.ends_at <= body.starts_at:
+        raise HTTPException(400, "ends_at must be after starts_at")
+    for pid in body.product_ids:
+        _own(db, shop, pid)
+    c = m.Campaign(shop_id=shop.id, name=body.name, percent_bps=body.percent_bps, starts_at=body.starts_at, ends_at=body.ends_at)
+    c.items = [m.CampaignProduct(product_id=i) for i in body.product_ids]
+    db.add(c)
+    db.commit()
+    return {"id": c.id}
+
+
+@router.get("/campaigns")
+def campaigns(shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
+    return [{"id": c.id, "name": c.name, "percent_bps": c.percent_bps, "starts_at": c.starts_at, "ends_at": c.ends_at, "is_active": c.is_active}
+            for c in db.query(m.Campaign).filter_by(shop_id=shop.id)]
+
+
+@router.post("/campaigns/{cid}/stop")
+def campaign_stop(cid: int, shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
+    c = db.query(m.Campaign).filter_by(id=cid, shop_id=shop.id).first()
+    if not c:
+        raise HTTPException(404)
+    c.is_active = False
+    db.commit()
+    return {"ok": True}

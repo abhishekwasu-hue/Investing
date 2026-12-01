@@ -69,6 +69,11 @@ nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-si
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
 
 p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+
+h1{break-after:avoid;page-break-after:avoid}
+.chapter-tag{break-after:avoid;page-break-after:avoid}
+.objectives{break-before:avoid;page-break-before:avoid}
+.chapter-open{break-inside:avoid;page-break-inside:avoid}
 </style>
 </head>
 <body>
@@ -80,10 +85,6 @@ p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
 <li><a href="#about-this-edition" id="toc-about-this-edition">About this
 edition</a></li>
 <li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
-<li><a href="#chapter-1-bookkeeping-foundations" id="toc-chapter-1-bookkeeping-foundations">Chapter 1: Bookkeeping
-Foundations</a></li>
-<li><a href="#chapter-2-ai-tools-in-bookkeeping-and-their-limits" id="toc-chapter-2-ai-tools-in-bookkeeping-and-their-limits">Chapter 2:
-AI Tools in Bookkeeping, and Their Limits</a></li>
 </ul>
 </nav>
 <h1 id="about-this-edition">About this edition</h1>
@@ -148,7 +149,8 @@ accountant or tax adviser before filing, before preparing statutory
 accounts, and before any tax decision.</p>
 <p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
 decision.</em></p>
-<section id="chapter-1-bookkeeping-foundations" class="part-royal">
+<div class="part-royal">
+<section id="chapter-1-bookkeeping-foundations" class="chapter-open">
 <h1>Chapter 1: Bookkeeping Foundations</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 1</p>
@@ -163,6 +165,7 @@ decision.</em></p>
 <li>Apply five control rules.</li>
 </ul>
 </div>
+</section>
 <p>Bookkeeping is the discipline of recording every money movement in
 your business accurately, consistently and in a way you can later prove.
 It is not the same as tax preparation, and it is not the same as
@@ -380,8 +383,9 @@ review.</label></li>
 accountant before use.</p>
 </div>
 </div>
-</section>
-<section id="chapter-2-ai-tools-in-bookkeeping-and-their-limits" class="part-royal">
+</div>
+<div class="part-royal">
+<section id="chapter-2-ai-tools-in-bookkeeping-and-their-limits" class="chapter-open">
 <h1>Chapter 2: AI Tools in Bookkeeping, and Their Limits</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 2</p>
@@ -396,6 +400,7 @@ accountant before use.</p>
 <li>Read vendor data terms and record the date.</li>
 </ul>
 </div>
+</section>
 <p>Accounting software and AI assistants now include automated
 categorisation, document reading and reconciliation suggestions. These
 features can save real time. They also make confident errors, and in
@@ -653,7 +658,7 @@ treatment.</li>
 known categories and record correct, incorrect and unknown results.</p>
 </div>
 </div>
-</section>
+</div>
 <p><em>This is a sample. The full edition contains all chapters,
 references and the glossary.</em></p>
 </body>

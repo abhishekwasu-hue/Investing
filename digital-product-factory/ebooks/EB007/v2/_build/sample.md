@@ -54,6 +54,7 @@ General educational guidance. Consumer-protection, pricing, product-safety, labe
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 1: Mapping Your Retail Routines
 
 ::: {.chapter-tag}
@@ -70,6 +71,7 @@ Learning objectives
 - Keep approval gates on high-risk routines.
 :::
 
+:::
 
 Retail is a set of repeating routines: receiving stock, pricing, selling, counting, ordering, handling returns and answering customers. Most small shops run these routines from memory, which works until staff change or volume grows. Automation should start with a map of these routines, because the map shows which steps are repetitive enough to automate and which carry risk that needs a person.
 
@@ -192,6 +194,7 @@ Map eight routines in your shop with time and risk, and score each on the four c
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 2: Product Data Quality
 
 ::: {.chapter-tag}
@@ -208,6 +211,7 @@ Learning objectives
 - Log every change with old and new values.
 :::
 
+:::
 
 Every retail automation depends on product data: SKUs, names, sizes, colours, prices, costs, suppliers and stock locations. If the data is inconsistent, automated replenishment, listings and reports are inconsistent too. Data quality work is the first and least glamorous step, and AI tools are useful here, because they can find inconsistencies quickly, as long as a person approves every change.
 

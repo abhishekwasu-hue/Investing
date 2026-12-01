@@ -81,6 +81,20 @@ Put both cycles in the calendar now, with fixed dates. A review that waits for a
 
 Some weeks will collapse: a client emergency, an illness, a family event. Use a fixed recovery rule rather than working evenings to catch up. Keep the plan, deliver and review blocks; drop the improvement and product work first; move non-urgent admin to the next administer block; and tell any client whose deadline is affected, the same day, with a new date. Record the cause in the review. If the same cause breaks three weeks in a quarter, it is not an emergency; it is a capacity problem, and Chapter 11 applies.
 
+
+## Planning time off without stopping the business
+
+A one-person company has no one to cover a holiday, so time off must be planned like any other piece of work. Without a plan, the owner either never takes a break or returns to a backlog that undoes the rest.
+
+1. **Choose the dates early** and put them in the calendar before accepting work that would fall across them.
+2. **Tell clients in advance:** four to six weeks before for regular clients, with the dates, what will happen to their work, and who to contact in an emergency, if anyone.
+3. **Finish or pause, never half-finish.** Schedule deliveries to complete before you leave, or agree a pause point with a clear restart date.
+4. **Set the automatic reply** with the dates, the return date, and what the sender should do if the matter is urgent.
+5. **Pause what can run unattended,** such as scheduled posts or automated messages, if a problem while you are away could cause harm (Chapter 10).
+6. **Protect the first two days back** for clearing messages and planning, before any client delivery.
+
+Record what went wrong after each break and adjust the plan. A business that cannot survive a planned week away has a capacity or continuity problem worth solving before an unplanned one arrives.
+
 ## Hypothetical example
 
 *A hypothetical copywriter ("Ana Ruiz", a fictional name) planned 26 billable hours a week. For the first month she met the plan in only two of four weeks. The review notes showed that client revisions consumed most of the reserve. She changed her scope to include two revision rounds, which cut the unplanned work and made the plan achievable.*

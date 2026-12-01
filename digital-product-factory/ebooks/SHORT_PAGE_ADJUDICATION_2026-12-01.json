@@ -1,0 +1,135 @@
+{
+ "EB001": {
+  "pdf": "EB001_V2_Premium_Multicolour_Ebook.pdf",
+  "sha256": "c888d5e06254e24c90c7b7fffec753f147bc69705d9b8d92acc2eb6968a4eb57",
+  "reviewed": "2026-12-01",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [
+   111
+  ],
+  "confirmed": [
+   11,
+   22,
+   23,
+   36,
+   42,
+   44,
+   49,
+   52,
+   56,
+   63,
+   70,
+   71,
+   77,
+   83,
+   88,
+   105,
+   120
+  ],
+  "notes": "Page 111 holds only four short lines (end of Appendix B): too little to count. Chapter-end pages with takeaway, assignment and warning boxes count; their white space is a layout note (EB001 keeps chapters on new pages)."
+ },
+ "EB002": {
+  "pdf": "EB002_V2_Premium_Ebook.pdf",
+  "sha256": "f871fc93e6beee131e365af150a5d771dc8a1364e60ef0c497f7b2c8f1b70986",
+  "reviewed": "2026-12-01",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   10,
+   21,
+   33,
+   51,
+   56,
+   62,
+   68
+  ],
+  "notes": "All short pages carry boxes, tables or diagrams. Chapter-end white space remains where the next chapter opening is kept together (layout note)."
+ },
+ "EB003": {
+  "pdf": "EB003_V2_Premium_Ebook.pdf",
+  "sha256": "1748cd99e0bded91b1f05c28aaeb5b5495702b77c7768bf19aa7e4a408481558",
+  "reviewed": "2026-12-01",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   66,
+   105,
+   106
+  ],
+  "notes": "All short pages carry boxes, tables or diagrams. Chapter-end white space remains where the next chapter opening is kept together (layout note)."
+ },
+ "EB004": {
+  "pdf": "EB004_V2_Premium_Ebook.pdf",
+  "sha256": "806ca75f0680d26723370daa6d3aebcb0b2abe147738ea29a7efd5db168d2b65",
+  "reviewed": "2026-12-01",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   19,
+   24,
+   30,
+   37,
+   44,
+   50,
+   57,
+   59,
+   61,
+   67,
+   78,
+   84,
+   96,
+   97
+  ],
+  "notes": "All short pages carry boxes, tables or diagrams. Chapter-end white space remains where the next chapter opening is kept together (layout note)."
+ },
+ "EB005": {
+  "pdf": "EB005_V2_Premium_Ebook.pdf",
+  "sha256": "156748ad449b46e0090721b90fdff52970f746ba438897697b1147d9763a1120",
+  "reviewed": "2026-12-01",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   14,
+   27,
+   77
+  ],
+  "notes": "All short pages carry boxes, tables or diagrams. Chapter-end white space remains where the next chapter opening is kept together (layout note)."
+ },
+ "EB006": {
+  "pdf": "EB006_V2_Premium_Ebook.pdf",
+  "sha256": "c621650e231016c15847230deb2eda7503246d8cae04173d8e0da4ed2325d9ea",
+  "reviewed": "2026-12-01",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   22,
+   45,
+   50,
+   71,
+   85,
+   94,
+   99
+  ],
+  "notes": "All short pages carry boxes, tables or diagrams. Chapter-end white space remains where the next chapter opening is kept together (layout note)."
+ },
+ "EB007": {
+  "pdf": "EB007_V2_Premium_Ebook.pdf",
+  "sha256": "3d5a679743d865a107674c076d58fa921638c8d3359dea8694589cc3d60657a8",
+  "reviewed": "2026-12-01",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   9,
+   11,
+   15,
+   45,
+   50,
+   59,
+   72,
+   76,
+   85,
+   98
+  ],
+  "notes": "All short pages carry boxes, tables or diagrams. Chapter-end white space remains where the next chapter opening is kept together (layout note)."
+ }
+}

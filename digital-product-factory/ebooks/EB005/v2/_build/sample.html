@@ -69,6 +69,11 @@ nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-si
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
 
 p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+
+h1{break-after:avoid;page-break-after:avoid}
+.chapter-tag{break-after:avoid;page-break-after:avoid}
+.objectives{break-before:avoid;page-break-before:avoid}
+.chapter-open{break-inside:avoid;page-break-inside:avoid}
 </style>
 </head>
 <body>
@@ -80,9 +85,6 @@ p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
 <li><a href="#about-this-edition" id="toc-about-this-edition">About this
 edition</a></li>
 <li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
-<li><a href="#chapter-1-the-sales-and-service-operating-system" id="toc-chapter-1-the-sales-and-service-operating-system">Chapter 1: The
-Sales and Service Operating System</a></li>
-<li><a href="#chapter-2-lead-routing" id="toc-chapter-2-lead-routing">Chapter 2: Lead Routing</a></li>
 </ul>
 </nav>
 <h1 id="about-this-edition">About this edition</h1>
@@ -143,7 +145,8 @@ and change over time. Check the rules that apply to your market, and
 take professional advice on contracts, refunds and regulated sales.</p>
 <p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
 decision.</em></p>
-<section id="chapter-1-the-sales-and-service-operating-system" class="part-royal">
+<div class="part-royal">
+<section id="chapter-1-the-sales-and-service-operating-system" class="chapter-open">
 <h1>Chapter 1: The Sales and Service Operating System</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 1</p>
@@ -158,6 +161,7 @@ decision.</em></p>
 <li>Keep one shared record for every case.</li>
 </ul>
 </div>
+</section>
 <p>In a small business, sales and service are often run by whoever is
 free: a promise made on a call is not written down, a complaint sits in
 an inbox, and a lead goes cold because two people each thought the other
@@ -395,8 +399,9 @@ written by people.</li>
 customer case is currently recorded.</p>
 </div>
 </div>
-</section>
-<section id="chapter-2-lead-routing" class="part-royal">
+</div>
+<div class="part-royal">
+<section id="chapter-2-lead-routing" class="chapter-open">
 <h1>Chapter 2: Lead Routing</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 2</p>
@@ -412,6 +417,7 @@ limit.</li>
 <li>Check AI classification on the first twenty results.</li>
 </ul>
 </div>
+</section>
 <p>Routing decides who sees a lead first. Poor routing causes the common
 failures: a lead waits a day for an answer, two people reply to the same
 person, or an enquiry about a service you do not offer sits in a queue.
@@ -606,7 +612,7 @@ written.</label></li>
 twenty synthetic enquiries.</p>
 </div>
 </div>
-</section>
+</div>
 <p><em>This is a sample. The full edition contains all chapters,
 references and the glossary.</em></p>
 </body>

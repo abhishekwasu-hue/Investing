@@ -56,6 +56,7 @@ General educational guidance only. Not tax, accounting, legal or financial advic
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 1: Bookkeeping Foundations
 
 ::: {.chapter-tag}
@@ -72,6 +73,7 @@ Learning objectives
 - Apply five control rules.
 :::
 
+:::
 
 Bookkeeping is the discipline of recording every money movement in your business accurately, consistently and in a way you can later prove. It is not the same as tax preparation, and it is not the same as financial analysis. Good bookkeeping makes both possible: it gives an accountant reliable records, and it gives you a true picture of cash and profit.
 
@@ -196,6 +198,7 @@ Write your chart of accounts with definitions and check it with your accountant 
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 2: AI Tools in Bookkeeping, and Their Limits
 
 ::: {.chapter-tag}
@@ -212,6 +215,7 @@ Learning objectives
 - Read vendor data terms and record the date.
 :::
 
+:::
 
 Accounting software and AI assistants now include automated categorisation, document reading and reconciliation suggestions. These features can save real time. They also make confident errors, and in bookkeeping an error that is not caught can flow into reports, tax returns and decisions. This chapter explains what AI can responsibly do in bookkeeping, what it cannot do, and how to decide which tool features to use.
 
@@ -381,6 +385,7 @@ Test one categorisation feature on fifty synthetic transactions with known categ
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 3: Document Capture and Review
 
 ::: {.chapter-tag}
@@ -397,6 +402,7 @@ Learning objectives
 - Query missing evidence instead of guessing.
 :::
 
+:::
 
 Most bookkeeping errors start before anything reaches the ledger: a receipt is lost, an invoice is entered with the wrong date, or two copies of the same bill are recorded. A capture routine stops these errors at the source. This chapter sets out a simple intake process for documents, and a review step that uses AI for drafting and a person for approval.
 
@@ -537,6 +543,7 @@ Capture ten synthetic documents, draft the fields, and check each draft against 
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 4: Bank Reconciliation
 
 ::: {.chapter-tag}
@@ -553,6 +560,7 @@ Learning objectives
 - Explain every difference with a document.
 :::
 
+:::
 
 A bank reconciliation proves that your books and your bank agree, or explains exactly why they do not. It is the single most useful control in a small business's bookkeeping. This chapter shows the method step by step, the arithmetic you should always check yourself, and how AI can help match items without deciding what is correct.
 
@@ -706,6 +714,7 @@ Reconcile one synthetic statement with two timing items and one bank charge. Sho
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 5: Receivables and Collections
 
 ::: {.chapter-tag}
@@ -722,6 +731,7 @@ Learning objectives
 - Use credit notes instead of editing sent invoices.
 :::
 
+:::
 
 Money owed to you is only useful when it is collected. Receivables work covers invoicing accurately, tracking what is due, chasing late payments consistently and recording the result. AI can draft invoices and reminders from your data. It must not change amounts, dates or terms, and it must not decide to write off a debt. This chapter sets out a receivables routine and an aging report you can check by hand.
 
@@ -866,6 +876,7 @@ Build an aging report for ten synthetic invoices and check that the buckets add 
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 6: Payables and Expenses
 
 ::: {.chapter-tag}
@@ -882,6 +893,7 @@ Learning objectives
 - Check invoice numbers for duplicate payments.
 :::
 
+:::
 
 Payables are the bills you owe, and expenses are the costs you record. Payables work ensures you pay the right amount to the right supplier once, on time, after the goods or service have been confirmed. Expense work ensures staff and owners record spending with the evidence needed. AI can support both through matching and drafting. It must not approve payments or decide whether a business expense is allowed.
 
@@ -1019,6 +1031,7 @@ Run the three-way match on five synthetic invoices and check each payment record
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 7: The Month-End Close
 
 ::: {.chapter-tag}
@@ -1035,6 +1048,7 @@ Learning objectives
 - Apply controls for separation of duties and locked periods.
 :::
 
+:::
 
 The month-end close is the routine that turns a month's transactions into a reliable set of books. Without a close routine, errors accumulate, and each month's reports disagree with the last. This chapter sets out a close checklist that a small business can run in two to three working days, with clear owners, controls and a sign-off.
 
@@ -1180,6 +1194,7 @@ Run a close on a synthetic month using the checklist and record the day each tas
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 8: Reporting and the Cash View
 
 ::: {.chapter-tag}
@@ -1196,6 +1211,7 @@ Learning objectives
 - Write commentary that quotes its figures.
 :::
 
+:::
 
 Reports turn bookkeeping into decisions. A profit figure tells you whether the business earns more than it spends in a period; a cash view tells you whether it can pay its bills next month. Small businesses often watch one and miss the other. This chapter sets out a short reporting pack and the cash view, with AI used to draft commentary on figures you have already checked.
 
@@ -1333,6 +1349,7 @@ Build a four-page synthetic pack from two months of figures and write three sent
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 9: Working with Your Accountant
 
 ::: {.chapter-tag}
@@ -1349,6 +1366,7 @@ Learning objectives
 - Know which data must not go into AI tools.
 :::
 
+:::
 
 An accountant or tax adviser does what this book cannot: they interpret the rules that apply to your business, prepare filings, and advise on decisions with legal and financial consequences. The most effective owners use their accountant well, which means giving them clean records, asking clear questions, and not expecting AI tools to replace the advice. This chapter explains the handover, the questions to ask, and what to keep out of AI tools.
 
@@ -1484,6 +1502,7 @@ Write the monthly pack structure and five questions for your accountant, then re
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 10: Controls, Audit Trail and Privacy
 
 ::: {.chapter-tag}
@@ -1500,6 +1519,7 @@ Learning objectives
 - Redact documents before AI use.
 :::
 
+:::
 
 Controls are the checks that stop errors and fraud from going unnoticed. An audit trail is the record that lets someone else see who did what, when, and why. Privacy is the discipline of limiting who sees financial data and what leaves your business. Together they make your books credible. This chapter sets out a practical control set for a small business, an audit trail standard, and data-handling rules for AI use.
 
@@ -1655,6 +1675,7 @@ Write the control set for your business, with evidence for each control, and red
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 11: Budgets and Variance
 
 ::: {.chapter-tag}
@@ -1671,6 +1692,7 @@ Learning objectives
 - Explain variances only from evidence.
 :::
 
+:::
 
 A budget is a written plan for income and costs over a period, usually a year split into months. For a small business it does two jobs: it makes the owner decide in advance what the year should look like, and it gives the monthly figures something to be compared with. The comparison, the variance, is where the budget earns its keep. This chapter shows how to build a simple budget from your own records, how to read variances, and how to use AI tools to draft explanations without letting them invent reasons.
 
@@ -1784,6 +1806,7 @@ Build a three-month budget for five lines from your records and explain any vari
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 12: Margin and Break-Even
 
 ::: {.chapter-tag}
@@ -1800,6 +1823,7 @@ Learning objectives
 - Recognise the limits of these management figures.
 :::
 
+:::
 
 The books record what happened. Two simple calculations turn those records into understanding: gross margin, which shows how much of each sale is left after direct costs, and break-even, which shows how much you must sell to cover your overheads. Neither needs advanced accounting, and both are easier to calculate correctly once the chart of accounts separates direct costs from overheads (Chapter 1). This chapter explains both, with worked examples, and the limits of what they can tell you.
 
@@ -1822,11 +1846,12 @@ This is a simplified management view. Statutory accounts, tax calculations and t
 
 ## Break-even
 
-Break-even is the level of sales at which gross profit exactly covers overheads, so operating profit is zero.
+Break-even is the level of sales at which the money left from each sale after its variable costs exactly covers the fixed costs, so operating profit is zero. The standard calculation uses the contribution margin:
 
-**Break-even sales = overheads ÷ gross margin.**
+**Contribution margin = (sales − variable costs) ÷ sales.**
+**Break-even sales = fixed costs ÷ contribution margin.**
 
-In the example: 12,000 ÷ 0.40 = 30,000 of sales a year. Below that, the business makes a loss before any other items; above it, each additional unit of sales adds 40% of its value to profit.
+In this book's simple example, the direct costs (materials and subcontractors) are treated as fully variable and the overheads as fully fixed, so the contribution margin equals the gross margin of 40%, and break-even sales are 12,000 ÷ 0.40 = 30,000 a year. That equality holds only under those assumptions. In a real business some direct costs are partly fixed (a salaried production worker), some overheads rise with sales (card fees, delivery), and the mix of products changes the margin. Separate fixed and variable costs before calculating, ideally with your accountant, and recalculate when the mix changes. If the contribution margin is zero or negative, there is no break-even level of sales: each sale adds to the loss, and pricing or costs must change first.
 
 | Measure | Value | Calculation |
 |---|---|---|
@@ -1913,6 +1938,7 @@ Calculate gross margin, operating profit and break-even sales for last quarter u
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 13: Fraud Red Flags and Controls
 
 ::: {.chapter-tag}
@@ -1929,6 +1955,7 @@ Learning objectives
 - Run a monthly anomaly review.
 :::
 
+:::
 
 Small businesses are attractive targets for fraud because they often rely on trust, have few people to check each other, and move money quickly. Most of the losses come from a handful of well-known schemes, and most of them can be stopped by simple controls applied consistently. This chapter describes the common schemes, the warning signs, and the controls that a small business can run without a finance department. It is general guidance; if you suspect fraud, contact your bank immediately and take advice.
 
@@ -2043,6 +2070,7 @@ Write your bank-detail change procedure and run a first anomaly review on last m
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 14: Preparing the Year-End with Your Accountant
 
 ::: {.chapter-tag}
@@ -2059,6 +2087,7 @@ Learning objectives
 - Record lessons to improve next year's routines.
 :::
 
+:::
 
 At the end of the financial year, the monthly routines in this book come together. Your accountant uses your records to prepare or review the year's accounts and any filings that apply to your business. Good preparation makes that work faster, cheaper and less stressful, and reduces the questions that arrive weeks later. This chapter covers what a small business can prepare itself. It does not cover what the year-end accounts or filings must contain, which depends on your country, your business structure and your accountant's advice.
 
@@ -2161,6 +2190,7 @@ Ask your accountant for their year-end list and dates, and build your year-end c
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 15: Choosing and Moving Accounting Software
 
 ::: {.chapter-tag}
@@ -2177,6 +2207,7 @@ Learning objectives
 - Plan a move with a parallel month and line-by-line checks.
 :::
 
+:::
 
 Most small businesses start with a spreadsheet and move to accounting software as transactions grow. Others change software because their needs change, a price rises or a feature they rely on disappears. The choice and the move both carry risk: the wrong system wastes time for years, and a careless migration can lose history or create errors that take months to find. This chapter gives a method for choosing and moving that protects your records. It names no products and makes no claims about any vendor's features or prices; check those on the vendor's own pages, with the date.
 
@@ -2279,6 +2310,7 @@ Write your requirements table and score one candidate system on a trial with syn
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 16: Payroll Records and Controls
 
 ::: {.chapter-tag}
@@ -2295,6 +2327,7 @@ Learning objectives
 - Check payroll output before releasing payment.
 :::
 
+:::
 
 Paying people correctly is one of the most regulated activities in any business. Pay calculations, deductions, filings and payment dates are governed by employment and tax rules that vary by country and change often. This chapter does not explain those rules and gives no payroll, tax or employment advice. Most small businesses use a qualified payroll provider or accountant to run payroll. What the business itself must do well is keep accurate records, send correct information on time, and control the payments. That is what this chapter covers.
 
@@ -2400,6 +2433,7 @@ Write your payroll division-of-work table and the output checks you will run bef
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 17: Stock and Cost Records for Product Businesses
 
 ::: {.chapter-tag}
@@ -2416,6 +2450,7 @@ Learning objectives
 - Understand cost of goods sold in principle.
 :::
 
+:::
 
 The earlier chapters work for any business. A business that buys or makes goods to sell has an extra set of records to keep: what stock it holds, what that stock cost, and what happened to it. Without these records, the books cannot show the true cost of what was sold, and the margin (Chapter 12) is unreliable. This chapter covers the records and controls. How stock is valued and reported in your accounts follows rules your accountant applies; EB007 covers stock operations, such as reorder points, in depth.
 
@@ -2526,6 +2561,7 @@ Run a blind count of ten items, compare it with your records, and investigate an
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 18: The Twelve-Month Finance Calendar
 
 ::: {.chapter-tag}
@@ -2542,6 +2578,7 @@ Learning objectives
 - Measure whether the calendar is working.
 :::
 
+:::
 
 The routines in this book run at different speeds: some daily, some monthly, some once a year. Without a calendar, the slower ones are forgotten until they become urgent. This chapter puts them on one twelve-month calendar, so that the finance work of a small business is visible in advance and shared between the owner, the bookkeeper and the accountant.
 
@@ -2609,11 +2646,13 @@ Build your own twelve-month finance calendar with owners and reminders, starting
 :::
 
 
+::: {.chapter-open}
 # Appendix: Visual Guides
 
 Original diagrams for this edition. They show process logic only and contain no data.
 
 ![The month-end close](diagrams/eb006-month-end-close.svg)
+:::
 
 ![Three-way match before payment](diagrams/eb006-three-way-match.svg)
 

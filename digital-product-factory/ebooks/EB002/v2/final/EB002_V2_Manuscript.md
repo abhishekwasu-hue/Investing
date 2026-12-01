@@ -54,6 +54,7 @@ This book provides general educational guidance. It is not legal, tax, accountin
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 1: The One-Person Company
 
 ::: {.chapter-tag}
@@ -70,6 +71,7 @@ Learning objectives
 - Measure your real billable hours before planning anything.
 :::
 
+:::
 
 A one-person company is a business where the owner does the selling, delivering, administering and deciding, and uses tools to extend their capacity. AI tools have made this model more practical for many people, but they have not removed the constraint that matters most: there is only one person's attention, judgement and working time.
 
@@ -196,6 +198,7 @@ Write the three roles in one sentence each. Then count last month's billable hou
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 2: Choosing a Business Model You Can Run Alone
 
 ::: {.chapter-tag}
@@ -212,6 +215,7 @@ Learning objectives
 - Write a scope with inputs, deliverables and exclusions.
 :::
 
+:::
 
 Not every business model suits one person. Some depend on volume that a single operator cannot deliver; others rely on relationships that cannot be scaled through tools. This chapter helps you choose a model that fits your hours, skills and tolerance for variability, before you invest in tools or branding.
 
@@ -347,6 +351,7 @@ Complete the capacity calculation for your business with your own working weeks 
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 3: Designing Your AI Team
 
 ::: {.chapter-tag}
@@ -363,6 +368,7 @@ Learning objectives
 - Separate drafting from checking in your process.
 :::
 
+:::
 
 People who run one-person companies often describe their tools as "my team". That description is useful only if it is precise. A team has roles, each role has an owner, and the owner is accountable for the result. This chapter shows how to define AI-supported roles so that every task has a clear performer, a checker and a standard.
 
@@ -507,6 +513,7 @@ Write job cards for two roles you use. Run one drafting task and one separate ch
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 4: The Weekly Operating Routine
 
 ::: {.chapter-tag}
@@ -523,6 +530,7 @@ Learning objectives
 - Review plan against actual hours each week.
 :::
 
+:::
 
 A one-person company fails more often from disorganisation than from lack of skill. Work arrives in bursts, admin accumulates, and the owner spends the best hours on whatever is most urgent. A fixed weekly routine protects planning, delivery and review time, and gives every task a place.
 
@@ -613,6 +621,20 @@ Put both cycles in the calendar now, with fixed dates. A review that waits for a
 Some weeks will collapse: a client emergency, an illness, a family event. Use a fixed recovery rule rather than working evenings to catch up. Keep the plan, deliver and review blocks; drop the improvement and product work first; move non-urgent admin to the next administer block; and tell any client whose deadline is affected, the same day, with a new date. Record the cause in the review. If the same cause breaks three weeks in a quarter, it is not an emergency; it is a capacity problem, and Chapter 11 applies.
 
 
+## Planning time off without stopping the business
+
+A one-person company has no one to cover a holiday, so time off must be planned like any other piece of work. Without a plan, the owner either never takes a break or returns to a backlog that undoes the rest.
+
+1. **Choose the dates early** and put them in the calendar before accepting work that would fall across them.
+2. **Tell clients in advance:** four to six weeks before for regular clients, with the dates, what will happen to their work, and who to contact in an emergency, if anyone.
+3. **Finish or pause, never half-finish.** Schedule deliveries to complete before you leave, or agree a pause point with a clear restart date.
+4. **Set the automatic reply** with the dates, the return date, and what the sender should do if the matter is urgent.
+5. **Pause what can run unattended,** such as scheduled posts or automated messages, if a problem while you are away could cause harm (Chapter 10).
+6. **Protect the first two days back** for clearing messages and planning, before any client delivery.
+
+Record what went wrong after each break and adjust the plan. A business that cannot survive a planned week away has a capacity or continuity problem worth solving before an unplanned one arrives.
+
+
 ::: {.example}
 ::: {.box-title}
 Practical example (hypothetical)
@@ -673,6 +695,7 @@ Run four weeks with a written plan and review. Record planned against actual bil
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 5: Offer and Delivery Systems
 
 ::: {.chapter-tag}
@@ -689,6 +712,7 @@ Learning objectives
 - Write delivery templates and an acceptance checklist.
 :::
 
+:::
 
 A one-person business earns or loses margin in the delivery step. The offer defines what the customer buys; the delivery system defines how you produce it each time without reinventing the work. This chapter shows how to design an offer with a repeatable delivery path, and how AI tools fit into that path without taking over the decisions.
 
@@ -841,6 +865,7 @@ Measure the time of your last three deliveries by part. Write one template with 
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 6: Quality Control for Solo Work
 
 ::: {.chapter-tag}
@@ -857,6 +882,7 @@ Learning objectives
 - Set a stop rule for failing processes.
 :::
 
+:::
 
 When one person produces everything, quality control cannot depend on a colleague reading the work. It has to be built into the process as checks that you can run quickly, and as a point at which you stop a process that is failing. This chapter shows how to set a quality gate, sample outputs, and decide when a process needs changing.
 
@@ -1017,6 +1043,7 @@ Start an error log for one deliverable type. After ten deliveries, group the err
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 7: Money for a Solo Operator
 
 ::: {.chapter-tag}
@@ -1033,6 +1060,7 @@ Learning objectives
 - Read cash received, not invoices issued.
 :::
 
+:::
 
 This chapter is general educational guidance on managing money in a one-person business. It does not give tax, accounting, legal or investment advice. Registration, invoicing rules, tax treatment, insurance and any retirement or investment decisions depend on your jurisdiction and your situation. Consult a qualified professional before acting on these matters. EB001 Chapter 9 and EB006 cover bookkeeping in more depth.
 
@@ -1184,6 +1212,7 @@ Build a three-month cash table with cash received and paid. Recalculate each clo
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 8: Client Communication at Scale
 
 ::: {.chapter-tag}
@@ -1200,6 +1229,7 @@ Learning objectives
 - Apply escalation rules for disputes and payment questions.
 :::
 
+:::
 
 Communication takes a larger share of a one-person company's hours than most owners expect. Replies, updates, scheduling and handovers accumulate across every client. The goal is not to answer faster at any cost, but to set response standards you can keep, and to hand off the right items to yourself at the right time. EB005 covers sales and service workflows for teams; this chapter covers the standards that let one person sustain them.
 
@@ -1291,6 +1321,18 @@ Using the template and the facts below, write a [template name] message under 12
 Record two numbers each month: the share of client messages answered within your standard, and the number of change requests that were handled with written approval. A falling first number usually means the week has too little administer time; a falling second means scope is slipping.
 
 
+## Saying no without losing the relationship
+
+A solo operator must decline some requests: work outside scope, work that does not fit capacity, or clients who are not a good fit. Declining well protects the business and often keeps the door open.
+
+- **Reply promptly.** A quick, clear no is more respectful than a slow, vague one.
+- **Give a short reason** without over-explaining: "This is outside the services I offer" or "I don't have capacity to do this well before your deadline."
+- **Offer what you can:** a later start date, a smaller scope within your offer, or a referral to someone better suited, if you know one you can recommend.
+- **Use a template** for each common situation, checked before sending, so that declining takes minutes rather than an evening of worry.
+
+Record each decline and its reason in the pipeline (Chapter 13). If the same request keeps arriving, it may be a sign of demand worth considering as a new offer, after the checks in Chapter 11.
+
+
 ::: {.example}
 ::: {.box-title}
 Practical example (hypothetical)
@@ -1351,6 +1393,7 @@ Write your three response standards from two weeks of data. Write a four-line st
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 9: Boundaries, Workload and Burnout
 
 ::: {.chapter-tag}
@@ -1367,6 +1410,7 @@ Learning objectives
 - Choose the order of changes when workload is too high.
 :::
 
+:::
 
 Running a business alone removes the colleague who would notice that you are exhausted. The warning signs appear in the quality of your work before they appear anywhere else. This chapter covers the boundaries that protect capacity, the decisions that cause the most fatigue, and the signs that the workload has become unsustainable. It is general wellbeing guidance, not medical advice; if you are struggling, speak to a qualified health professional.
 
@@ -1502,6 +1546,7 @@ Write your capacity limits and decline list. Track the five warning signs for th
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 10: Admin, Records and Continuity
 
 ::: {.chapter-tag}
@@ -1518,6 +1563,7 @@ Learning objectives
 - Test a continuity plan with a trusted contact.
 :::
 
+:::
 
 A one-person company depends on one person's knowledge. If that person is ill, travelling or unavailable, the business stops unless the knowledge is written down. Continuity is the discipline of recording how the business works so that a trusted person, or you after a break, can keep it running. This chapter shows how to build a practical operating manual and a continuity plan.
 
@@ -1659,6 +1705,7 @@ Write two manual sections for routine tasks. Ask a trusted contact to handle one
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 11: When to Add People or Tools
 
 ::: {.chapter-tag}
@@ -1675,6 +1722,7 @@ Learning objectives
 - Write a contractor brief with confidentiality terms.
 :::
 
+:::
 
 Growth in a one-person company raises a question every few months: should I hire, subcontract, buy another tool, or simply decline more work? Each option adds cost and coordination. This chapter gives decision rules you can apply before any commitment, so that the choice is made on evidence rather than on pressure.
 
@@ -1825,6 +1873,7 @@ Apply the three conditions to one capacity decision you are considering. Record 
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 12: The Twelve-Month Review
 
 ::: {.chapter-tag}
@@ -1841,6 +1890,7 @@ Learning objectives
 - Write three changes with owners and dates.
 :::
 
+:::
 
 A one-person company improves only when the owner looks at it as a whole, on a regular schedule, against written measures. This chapter sets up an annual review built on the routines from earlier chapters, and gives a decision framework for continue, change, or stop. It closes the book's operating model.
 
@@ -1982,6 +2032,7 @@ Run the review for last year using the measures in the chapter. Write one outcom
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 13: Finding and Keeping Clients Alone
 
 ::: {.chapter-tag}
@@ -1998,6 +2049,7 @@ Learning objectives
 - Qualify enquiries with the same four questions before proposing.
 :::
 
+:::
 
 A one-person company has no sales team, no marketing department and no account managers. The owner does all three, usually in the hours left over after delivery. This chapter sets out a client system that fits into a fixed weekly allowance of time, uses AI tools for the drafting and organising, and keeps every promise and price decision with the owner. EB001 Chapters 6 and 7 describe AI in marketing and sales for a small business in general; this chapter is about running them alone, within a capacity limit.
 
@@ -2152,6 +2204,7 @@ Build a pipeline list from ten synthetic enquiries, apply the qualifying rule, a
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 14: Contracts, Risk and Protecting the Business
 
 ::: {.chapter-tag}
@@ -2168,12 +2221,13 @@ Learning objectives
 - Keep a risk register and review it each quarter.
 :::
 
+:::
 
-A one-person company carries every risk personally: a dispute, a lost file, a data mistake or a client who does not pay lands on the owner's desk and often on the owner's own money. This chapter explains the main areas of risk in plain terms and gives you the questions to take to a qualified lawyer, accountant or insurance adviser. It is general educational guidance, not legal, tax or insurance advice. Rules differ between countries and change over time; nothing here replaces advice about your own situation.
+In a one-person company the owner usually deals with every risk directly: a dispute, a lost file, a data mistake or a client who does not pay lands on the owner's desk. Whether it also lands on the owner's personal money depends on the legal form of the business and on what the owner has signed. A sole trader or sole proprietor is generally personally responsible for the business's debts; an incorporated company owned by one person may limit that responsibility, although personal guarantees, the owner's own conduct and local law can change the position. Ask your lawyer or accountant which applies to you. This chapter explains the main areas of risk in plain terms and gives you the questions to take to a qualified lawyer, accountant or insurance adviser. It is general educational guidance, not legal, tax or insurance advice. Rules differ between countries and change over time; nothing here replaces advice about your own situation.
 
 ## The contract as a working document
 
-For a solo operator, a contract is not paperwork filed after the sale. It is the written version of the offer specification (Chapter 5) and the rules of the relationship. Most disputes in small service work come from something that was never written down: what was included, when payment was due, or who owned the final files.
+For a solo operator, a contract is not paperwork filed after the sale. It is the written version of the offer specification (Chapter 5) and the rules of the relationship. Many disputes in small service work start with something that was never written down: what was included, when payment was due, or who owned the final files.
 
 Ask your lawyer to help you prepare a standard agreement for your main offer, then reuse it. A standard agreement reviewed once by a professional is usually better protection than a new document written in a hurry for each client.
 
@@ -2214,7 +2268,7 @@ Keep the policy documents and renewal dates with your records (Chapter 10).
 
 ## Payment risk
 
-Late or missing payment is the most common financial risk for a solo operator, and the one most within your control. Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepted, not at month end; and follow a fixed reminder sequence (EB003 workflow 42, if you use it). Track the days from invoice to payment for every client. A client whose payments are consistently late is a risk to your cash flow, whatever the value of the work.
+Late or missing payment is a frequent financial problem for solo operators, and one that is largely within your control. Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepted, not at month end; and follow a fixed reminder sequence (EB003 workflow 42, if you use it). Track the days from invoice to payment for every client. A client whose payments are consistently late is a risk to your cash flow, whatever the value of the work.
 
 ## A simple risk register
 
@@ -2298,6 +2352,7 @@ Write the questions you will take to a lawyer for each clause in the table, and 
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 15: Building Assets That Work Without You
 
 ::: {.chapter-tag}
@@ -2314,6 +2369,7 @@ Learning objectives
 - Test demand with commitments before building a product.
 :::
 
+:::
 
 A one-person company that sells only hours has a hard ceiling: the owner's time. The way past the ceiling is not to work longer, but to build assets — reusable things that keep producing value after they are made. This chapter covers the three kinds of asset a solo operator can build from everyday work: operating assets that make delivery faster, client-facing assets that clients can use without you, and products that sell without your time per sale.
 
@@ -2434,6 +2490,7 @@ Take one deliverable you have produced three times, turn a redacted version into
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 16: Setting Up in Ninety Days
 
 ::: {.chapter-tag}
@@ -2450,6 +2507,7 @@ Learning objectives
 - End the setup with a written plan for the next quarter.
 :::
 
+:::
 
 The earlier chapters each describe one part of the one-person company. This chapter puts them in order. It is a setup plan for the first ninety days, whether you are starting a new business or rebuilding an existing one around clear roles and routines. Each phase ends with an exit check: a short test that the phase is complete before the next one starts. Moving on before the exit check is met usually means returning to the same problem later, at a worse moment.
 
@@ -2596,11 +2654,13 @@ Fill the tracker with your own start dates and write the exit check for Phase 1 
 :::
 
 
+::: {.chapter-open}
 # Appendix: Visual Guides
 
 Original diagrams for this edition. They show process logic only and contain no data.
 
 ![Capacity check before any plan](diagrams/eb002-capacity-check.svg)
+:::
 
 ![The weekly operating routine](diagrams/eb002-weekly-routine.svg)
 

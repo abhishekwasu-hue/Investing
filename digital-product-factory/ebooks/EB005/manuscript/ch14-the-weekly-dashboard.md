@@ -9,7 +9,7 @@ Choose no more than eight measures, split between sales and service. Each needs 
 | Area | Measure | Definition |
 |---|---|---|
 | Sales | New qualified leads | Leads scoring 6 or more in the week (Chapter 3) |
-| Sales | Lead-to-call rate | Discovery calls held ÷ qualified leads, rolling four weeks |
+| Sales | Lead-to-call rate | Of the leads that became qualified in a four-week period, the share that had a discovery call (a cohort measure: it cannot exceed 100%; N/A when there are no qualified leads) |
 | Sales | Quote acceptance rate | Accepted ÷ decided quotes, rolling four weeks |
 | Sales | Stale pipeline items | Items past their next-action date at the review |
 | Service | Median hours to answer | Median across cases answered in the week (Chapter 6) |
@@ -17,7 +17,7 @@ Choose no more than eight measures, split between sales and service. Each needs 
 | Service | Knowledge-base gaps | Open items on the gap list (Chapter 7) |
 | Quality | Promise-safe score | Share of sampled conversations scoring YES on promise-safe (Chapter 9) |
 
-Rolling four-week figures smooth out the week-to-week noise in small numbers. Write down which measures are weekly and which are rolling.
+Rolling four-week figures smooth out the week-to-week noise in small numbers. Write down which measures are weekly and which are rolling. A rolling figure is calculated from the totals of the last four weeks; it is not the same as an average of four weekly rolling figures, so state which one you report. For ratios, define the group being measured (a cohort) so that numerator and denominator refer to the same leads or cases, and record N/A, not zero, when the denominator is zero.
 
 ## Laying out the page
 
@@ -26,14 +26,14 @@ Put each measure on one line with five columns: this week, last week, the four-w
 
 ## A filled dashboard
 
-The page below is a hypothetical example for one week. Only two lines are marked, because only two need a response.
+The page below is a hypothetical example for one week. Three lines are outside target; two are marked for action and one is recorded as an accepted exception with its reason.
 
 | Measure | This week | Last week | Four-week average | Target | Note |
 |---|---|---|---|---|---|
 | New qualified leads | 9 | 11 | 10 | — | Normal range |
 | Lead-to-call rate (rolling) | 48% | 55% | 54% | 60% | **Marked:** below target and falling |
 | Quote acceptance rate (rolling) | 38% | 40% | 39% | — | Stable |
-| Stale pipeline items | 4 | 3 | 3 | 0 | Two belong to one person on leave |
+| Stale pipeline items | 4 | 3 | 3 | 0 | Outside target. **Exception recorded:** two items belong to a colleague on leave; the other two are reassigned today |
 | Median hours to answer | 19 | 18 | 18 | 24 or less | Within target |
 | Share within standard | 91% | 93% | 92% | 85% | Within target |
 | Knowledge-base gaps | 7 | 4 | 4 | 5 or less | **Marked:** gap list growing after a price change |

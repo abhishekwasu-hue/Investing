@@ -20,6 +20,8 @@ To earn the same total gross profit after the discount, you must sell more. The 
 
 The table explains why deep discounts are dangerous for businesses with modest margins. At a 40% margin, a 20% discount requires you to double your sales just to stand still. At a 25% margin, even a 10% discount requires two-thirds more sales.
 
+**Assumptions and limits.** The formula assumes that the cost of each unit stays the same whatever the volume, and that the promotion has no extra costs. Add any promotion costs (advertising, extra packaging, staff time) before judging the result; they raise the sales needed further. If the discount is equal to or larger than the gross margin, each sale earns nothing or loses money, and no increase in volume can restore the original gross profit: do not run that promotion as a profit measure. The formula does not apply to items with a zero or negative margin.
+
 ## Before you run a promotion: four questions
 
 1. **What is the promotion for?** Name one purpose: bring in new customers, clear old stock, fill a quiet period, or encourage a second purchase. A promotion with several purposes usually achieves none of them.

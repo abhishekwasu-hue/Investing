@@ -54,6 +54,7 @@ This book provides general educational guidance. Consumer-protection, data-prote
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 1: The Sales and Service Operating System
 
 ::: {.chapter-tag}
@@ -70,6 +71,7 @@ Learning objectives
 - Keep one shared record for every case.
 :::
 
+:::
 
 In a small business, sales and service are often run by whoever is free: a promise made on a call is not written down, a complaint sits in an inbox, and a lead goes cold because two people each thought the other was following up. The problem is not effort. It is the lack of a shared operating system: clear owners, shared standards and records that everyone can read.
 
@@ -189,6 +191,7 @@ Write the five layers with owners and list every place where a customer case is 
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 2: Lead Routing
 
 ::: {.chapter-tag}
@@ -205,6 +208,7 @@ Learning objectives
 - Check AI classification on the first twenty results.
 :::
 
+:::
 
 Routing decides who sees a lead first. Poor routing causes the common failures: a lead waits a day for an answer, two people reply to the same person, or an enquiry about a service you do not offer sits in a queue. A routing rule is a short, written decision that anyone on the team can apply the same way.
 

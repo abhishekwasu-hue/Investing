@@ -46,3 +46,8 @@ nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-si
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
 /* Allow long unbreakable tokens (file paths, formulas) to wrap so Chromium does not shrink the page. */
 p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+/* Keep chapter headings with their opening content (review 0fd2782): no heading stranded at a page bottom. */
+h1{break-after:avoid;page-break-after:avoid}
+.chapter-tag{break-after:avoid;page-break-after:avoid}
+.objectives{break-before:avoid;page-break-before:avoid}
+.chapter-open{break-inside:avoid;page-break-inside:avoid}

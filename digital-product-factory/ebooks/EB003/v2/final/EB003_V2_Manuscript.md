@@ -54,6 +54,7 @@ This book provides general educational guidance. Workflows touching money, emplo
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 1: Admin and Office Workflows
 
 ::: {.chapter-tag}
@@ -70,6 +71,7 @@ Learning objectives
 - Measure minutes saved against a baseline.
 :::
 
+:::
 
 Administrative work is repetitive, easy to delay and easy to get slightly wrong. The workflows in this chapter reduce the effort of inbox handling, filing, scheduling and document preparation. Every one ends with a human check, because administrative errors often reach a client, a supplier or a tax file before anyone notices.
 
@@ -341,6 +343,7 @@ Choose three admin workflows, run each on synthetic input, and record the time a
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 2: Sales Workflows
 
 ::: {.chapter-tag}
@@ -357,6 +360,7 @@ Learning objectives
 - Keep every promise to the approved terms.
 :::
 
+:::
 
 Sales work combines routine tasks (summaries, follow-ups, quotes) with judgement (which lead to pursue, what to offer). These workflows handle the routine parts and keep the judgement with the seller. None of them guarantees a result; each is measured against your own conversion and response times.
 
@@ -630,6 +634,7 @@ Run the lead-scoring workflow on ten synthetic enquiries and check every score a
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 3: Marketing Workflows
 
 ::: {.chapter-tag}
@@ -646,6 +651,7 @@ Learning objectives
 - Review every draft before publication.
 :::
 
+:::
 
 Marketing workflows create many drafts from few facts. The risk is volume without accuracy: claims drift, statistics appear that no one verified, and tone becomes generic. Each workflow below uses only the facts you supply and ends with a review that checks claims against those facts. Strategy and channel planning are covered in EB004.
 
@@ -920,6 +926,7 @@ Create three drafts from one synthetic fact sheet, then list every claim and mar
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 4: Customer Service Workflows
 
 ::: {.chapter-tag}
@@ -936,6 +943,7 @@ Learning objectives
 - Summarise cases for managers with quoted facts.
 :::
 
+:::
 
 Customer service workflows deal directly with people who are often waiting or unhappy. Accuracy and tone matter more here than speed alone. Each workflow uses fixed policy facts, and sends anything outside those facts to a person. The broader service model is in EB001, Chapter 8; the workflows here are specific tasks.
 
@@ -1209,6 +1217,7 @@ Write five approved answers from a synthetic policy. Test ten synthetic messages
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 5: Finance Workflows
 
 ::: {.chapter-tag}
@@ -1225,6 +1234,7 @@ Learning objectives
 - Keep payment approvals with a person.
 :::
 
+:::
 
 These workflows support money work: matching documents, drafting reminders, explaining movements and checking arithmetic. They do not decide tax treatment, payroll, credit or investment. Every output that affects a payment or a filing goes to a person, and anything that needs professional judgement is marked for review. EB006 covers bookkeeping in depth; EB001 Chapter 9 covers general finance.
 
@@ -1497,6 +1507,7 @@ Run the three-way match on ten synthetic invoice lines and recalculate every dif
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 6: Operations and Inventory Workflows
 
 ::: {.chapter-tag}
@@ -1513,6 +1524,7 @@ Learning objectives
 - Track supplier performance from counts.
 :::
 
+:::
 
 Operations workflows keep physical or scheduled work moving: stock counts, orders, deliveries, production plans and supplier performance. Errors here become shortages, delays and refunds. Each workflow uses records you supply, and every stock or order figure is recalculated before action. The general operations method is in EB001, Chapter 10.
 
@@ -1785,6 +1797,7 @@ Calculate reorder points for five synthetic items and reconcile one synthetic co
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 7: Team and HR Workflows
 
 ::: {.chapter-tag}
@@ -1801,6 +1814,7 @@ Learning objectives
 - Keep people decisions with managers.
 :::
 
+:::
 
 Team workflows support onboarding, training, handovers and communication. They concern people, so they are drafted for review, never automated into decisions about pay, performance or employment status. Local employment rules differ widely; take professional advice before any step that affects an employee's contract, leave or pay.
 
@@ -2077,6 +2091,7 @@ Write an onboarding checklist for one role and test a handover note using a synt
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 8: Data and Reporting Workflows
 
 ::: {.chapter-tag}
@@ -2093,6 +2108,7 @@ Learning objectives
 - Describe data and metrics with owners and definitions.
 :::
 
+:::
 
 Data work is where small errors compound: a wrong formula, a duplicated row or a mislabelled column changes every total. These workflows help you explain, clean and report data, but the numbers come from your source, and every total is recalculated before it leaves your desk.
 
@@ -2369,6 +2385,7 @@ Review a synthetic sheet's formulas, list each issue found, and fix one with a r
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 9: Automation and Integration Workflows
 
 ::: {.chapter-tag}
@@ -2385,6 +2402,7 @@ Learning objectives
 - Test each automation with the standard cases.
 :::
 
+:::
 
 Automation workflows connect a trigger, a step and a result, often across apps. The main risk is not the first run but the silent failure and the wrong recipient. Each workflow here is written as a design card: trigger, check, human approval point and log. Test each one with a normal case, a missing field, a duplicate and a case that must go to a human before switching it on (see EB001, Chapter 12).
 
@@ -2657,6 +2675,7 @@ Write a workflow card for one synthetic automation and list its test cases befor
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 10: Strategy and Planning Workflows
 
 ::: {.chapter-tag}
@@ -2673,6 +2692,7 @@ Learning objectives
 - Plan a quarter with objectives that have measurable key results.
 :::
 
+:::
 
 Strategy workflows structure thinking: comparing options, testing ideas, planning a quarter and recording decisions. They do not replace your judgement or your market knowledge. Every output lists its inputs, and any claim about a competitor or market must be traced to a page you have read. This chapter ends the workflow set.
 
@@ -2947,6 +2967,7 @@ Write a one-page decision memo using three synthetic facts, each with a source, 
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 11: Workflow Chains
 
 ::: {.chapter-tag}
@@ -2963,6 +2984,7 @@ Learning objectives
 - Place human checkpoints before every irreversible step.
 :::
 
+:::
 
 The first ten chapters treat each workflow as a single recipe. In a real business, work rarely stops at one step. An enquiry becomes a call, the call becomes a proposal, the proposal becomes an invoice, and the invoice becomes a payment to chase. Each of those steps has a recipe in this book. This chapter shows how to join recipes into a chain, so that the output of one workflow becomes the input of the next, without losing control of the facts on the way.
 
@@ -3023,14 +3045,17 @@ Each chain below lists the recipes in order. The hand-offs and checkpoints are s
 
 ### Chain 2: Quote to cash
 
-**Purpose:** move from an accepted proposal to a paid invoice with the agreed price unchanged at every step.
+**Purpose:** move from a draft quote to a paid invoice, with the price checked before the quote is sent and unchanged after the customer accepts.
 
 
-**Steps:** 15 (Quote variant comparison), 46 (Quote margin check), 84 (Document generation from a template), 42 (Payment reminder schedule).
+**Steps before the customer accepts:** 15 (Quote variant comparison), 46 (Quote margin check); the quote is then sent and the customer accepts one version.
 
-**Hand-offs:** the accepted quote version and its line items; the margin result; the invoice number, amount, currency and due date; the invoice record for the reminder schedule.
 
-**Human checkpoints:** the margin check is approved before the quote is confirmed (step 46); the generated invoice is compared line by line with the accepted quote before it is sent (step 84); the first cycle of reminders is sent by hand (step 42).
+**Steps after acceptance:** 84 (Document generation from a template) for the invoice, 42 (Payment reminder schedule).
+
+**Hand-offs:** before acceptance, the quote variants and the margin result; at acceptance, the accepted quote version number and its line items; after acceptance, the invoice number, amount, currency and due date, and the invoice record for the reminder schedule.
+
+**Human checkpoints:** the margin check is approved before the quote is sent (step 46); the generated invoice is compared line by line with the accepted quote before it is sent (step 84); the first cycle of reminders is sent by hand (step 42).
 
 **End-to-end measure:** days from quote acceptance to payment received.
 
@@ -3245,11 +3270,13 @@ Write a chain card for one of the ten chains using synthetic records. List the h
 :::
 
 
+::: {.chapter-open}
 # Appendix: Visual Guides
 
 Original diagrams for this edition. They show process logic only and contain no data.
 
 ![How to run any workflow in this book](diagrams/eb003-run-a-workflow.svg)
+:::
 
 ![The human check](diagrams/eb003-human-check.svg)
 

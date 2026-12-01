@@ -75,6 +75,18 @@ Using the template and the facts below, write a [template name] message under 12
 
 Record two numbers each month: the share of client messages answered within your standard, and the number of change requests that were handled with written approval. A falling first number usually means the week has too little administer time; a falling second means scope is slipping.
 
+
+## Saying no without losing the relationship
+
+A solo operator must decline some requests: work outside scope, work that does not fit capacity, or clients who are not a good fit. Declining well protects the business and often keeps the door open.
+
+- **Reply promptly.** A quick, clear no is more respectful than a slow, vague one.
+- **Give a short reason** without over-explaining: "This is outside the services I offer" or "I don't have capacity to do this well before your deadline."
+- **Offer what you can:** a later start date, a smaller scope within your offer, or a referral to someone better suited, if you know one you can recommend.
+- **Use a template** for each common situation, checked before sending, so that declining takes minutes rather than an evening of worry.
+
+Record each decline and its reason in the pipeline (Chapter 13). If the same request keeps arriving, it may be a sign of demand worth considering as a new offer, after the checks in Chapter 11.
+
 ## Hypothetical example
 
 *A hypothetical web designer ("Ngozi Bello", a fictional name) introduced a four-line status note in every weekly email. Client messages asking "where are we?" fell from about six a week to about one, in her own count over a month. She kept the escalation rules for disputes and payment questions, which she still answered personally.*

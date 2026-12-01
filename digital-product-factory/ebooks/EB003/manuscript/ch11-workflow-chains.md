@@ -58,13 +58,15 @@ Each chain below lists the recipes in order. The hand-offs and checkpoints are s
 
 ### Chain 2: Quote to cash
 
-**Purpose:** move from an accepted proposal to a paid invoice with the agreed price unchanged at every step.
+**Purpose:** move from a draft quote to a paid invoice, with the price checked before the quote is sent and unchanged after the customer accepts.
 
-**Steps:** 15 (Quote variant comparison), 46 (Quote margin check), 84 (Document generation from a template), 42 (Payment reminder schedule).
+**Steps before the customer accepts:** 15 (Quote variant comparison), 46 (Quote margin check); the quote is then sent and the customer accepts one version.
 
-**Hand-offs:** the accepted quote version and its line items; the margin result; the invoice number, amount, currency and due date; the invoice record for the reminder schedule.
+**Steps after acceptance:** 84 (Document generation from a template) for the invoice, 42 (Payment reminder schedule).
 
-**Human checkpoints:** the margin check is approved before the quote is confirmed (step 46); the generated invoice is compared line by line with the accepted quote before it is sent (step 84); the first cycle of reminders is sent by hand (step 42).
+**Hand-offs:** before acceptance, the quote variants and the margin result; at acceptance, the accepted quote version number and its line items; after acceptance, the invoice number, amount, currency and due date, and the invoice record for the reminder schedule.
+
+**Human checkpoints:** the margin check is approved before the quote is sent (step 46); the generated invoice is compared line by line with the accepted quote before it is sent (step 84); the first cycle of reminders is sent by hand (step 42).
 
 **End-to-end measure:** days from quote acceptance to payment received.
 

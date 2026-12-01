@@ -54,6 +54,7 @@ This book provides general educational guidance. Workflows touching money, emplo
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 1: Admin and Office Workflows
 
 ::: {.chapter-tag}
@@ -70,6 +71,7 @@ Learning objectives
 - Measure minutes saved against a baseline.
 :::
 
+:::
 
 Administrative work is repetitive, easy to delay and easy to get slightly wrong. The workflows in this chapter reduce the effort of inbox handling, filing, scheduling and document preparation. Every one ends with a human check, because administrative errors often reach a client, a supplier or a tax file before anyone notices.
 
@@ -341,6 +343,7 @@ Choose three admin workflows, run each on synthetic input, and record the time a
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 2: Sales Workflows
 
 ::: {.chapter-tag}
@@ -357,6 +360,7 @@ Learning objectives
 - Keep every promise to the approved terms.
 :::
 
+:::
 
 Sales work combines routine tasks (summaries, follow-ups, quotes) with judgement (which lead to pursue, what to offer). These workflows handle the routine parts and keep the judgement with the seller. None of them guarantees a result; each is measured against your own conversion and response times.
 

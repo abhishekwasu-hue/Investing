@@ -1,10 +1,10 @@
 # Chapter 14: Contracts, Risk and Protecting the Business
 
-A one-person company carries every risk personally: a dispute, a lost file, a data mistake or a client who does not pay lands on the owner's desk and often on the owner's own money. This chapter explains the main areas of risk in plain terms and gives you the questions to take to a qualified lawyer, accountant or insurance adviser. It is general educational guidance, not legal, tax or insurance advice. Rules differ between countries and change over time; nothing here replaces advice about your own situation.
+In a one-person company the owner usually deals with every risk directly: a dispute, a lost file, a data mistake or a client who does not pay lands on the owner's desk. Whether it also lands on the owner's personal money depends on the legal form of the business and on what the owner has signed. A sole trader or sole proprietor is generally personally responsible for the business's debts; an incorporated company owned by one person may limit that responsibility, although personal guarantees, the owner's own conduct and local law can change the position. Ask your lawyer or accountant which applies to you. This chapter explains the main areas of risk in plain terms and gives you the questions to take to a qualified lawyer, accountant or insurance adviser. It is general educational guidance, not legal, tax or insurance advice. Rules differ between countries and change over time; nothing here replaces advice about your own situation.
 
 ## The contract as a working document
 
-For a solo operator, a contract is not paperwork filed after the sale. It is the written version of the offer specification (Chapter 5) and the rules of the relationship. Most disputes in small service work come from something that was never written down: what was included, when payment was due, or who owned the final files.
+For a solo operator, a contract is not paperwork filed after the sale. It is the written version of the offer specification (Chapter 5) and the rules of the relationship. Many disputes in small service work start with something that was never written down: what was included, when payment was due, or who owned the final files.
 
 Ask your lawyer to help you prepare a standard agreement for your main offer, then reuse it. A standard agreement reviewed once by a professional is usually better protection than a new document written in a hurry for each client.
 
@@ -45,7 +45,7 @@ Keep the policy documents and renewal dates with your records (Chapter 10).
 
 ## Payment risk
 
-Late or missing payment is the most common financial risk for a solo operator, and the one most within your control. Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepted, not at month end; and follow a fixed reminder sequence (EB003 workflow 42, if you use it). Track the days from invoice to payment for every client. A client whose payments are consistently late is a risk to your cash flow, whatever the value of the work.
+Late or missing payment is a frequent financial problem for solo operators, and one that is largely within your control. Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepted, not at month end; and follow a fixed reminder sequence (EB003 workflow 42, if you use it). Track the days from invoice to payment for every client. A client whose payments are consistently late is a risk to your cash flow, whatever the value of the work.
 
 ## A simple risk register
 

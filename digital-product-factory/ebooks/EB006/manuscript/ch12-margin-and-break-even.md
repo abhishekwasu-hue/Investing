@@ -21,11 +21,12 @@ This is a simplified management view. Statutory accounts, tax calculations and t
 
 ## Break-even
 
-Break-even is the level of sales at which gross profit exactly covers overheads, so operating profit is zero.
+Break-even is the level of sales at which the money left from each sale after its variable costs exactly covers the fixed costs, so operating profit is zero. The standard calculation uses the contribution margin:
 
-**Break-even sales = overheads ÷ gross margin.**
+**Contribution margin = (sales − variable costs) ÷ sales.**
+**Break-even sales = fixed costs ÷ contribution margin.**
 
-In the example: 12,000 ÷ 0.40 = 30,000 of sales a year. Below that, the business makes a loss before any other items; above it, each additional unit of sales adds 40% of its value to profit.
+In this book's simple example, the direct costs (materials and subcontractors) are treated as fully variable and the overheads as fully fixed, so the contribution margin equals the gross margin of 40%, and break-even sales are 12,000 ÷ 0.40 = 30,000 a year. That equality holds only under those assumptions. In a real business some direct costs are partly fixed (a salaried production worker), some overheads rise with sales (card fees, delivery), and the mix of products changes the margin. Separate fixed and variable costs before calculating, ideally with your accountant, and recalculate when the mix changes. If the contribution margin is zero or negative, there is no break-even level of sales: each sale adds to the loss, and pricing or costs must change first.
 
 | Measure | Value | Calculation |
 |---|---|---|

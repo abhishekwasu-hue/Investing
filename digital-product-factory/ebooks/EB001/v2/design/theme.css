@@ -42,7 +42,7 @@ figcaption{font-family:"Helvetica Neue",Arial,sans-serif;font-size:8pt;color:var
 .part-royal .chapter-tag{background:var(--royal)} .part-emerald .chapter-tag{background:var(--emerald)}
 .part-orange .chapter-tag{background:#C8561A} .part-navy .chapter-tag{background:var(--navy)}
 nav#TOC ul{list-style:none;margin:0;padding:0}
-nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.4pt;border-bottom:1px dotted #D0D6E2;padding-bottom:2pt}
+nav#TOC>ul>li{margin:2pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-size:9.4pt;border-bottom:1px dotted #D0D6E2;padding-bottom:1.5pt}
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
 
 .endmatter{page-break-inside:avoid;break-inside:avoid}

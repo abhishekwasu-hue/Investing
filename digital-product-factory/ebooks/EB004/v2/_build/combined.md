@@ -54,6 +54,7 @@ This book provides general educational guidance on marketing. Advertising rules,
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 1: The Marketing System
 
 ::: {.chapter-tag}
@@ -70,6 +71,7 @@ Learning objectives
 - Trace every claim to a source.
 :::
 
+:::
 
 Most small businesses do marketing in bursts. A post goes out, a promotion runs for a week, a few enquiries arrive, and then nothing is done for a month. The burst feels productive, but no one can say what it produced. AI makes the bursts faster, which makes the problem worse: more content in less time, with no system behind it.
 
@@ -182,6 +184,7 @@ Write the five parts for your business in one line each and name the person who 
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 2: Defining the Audience
 
 ::: {.chapter-tag}
@@ -198,6 +201,7 @@ Learning objectives
 - Choose one primary audience with a written reason.
 :::
 
+:::
 
 An audience definition is useful when it changes what you write, where you publish and what you measure. Demographic labels alone rarely do that. This chapter builds a working audience definition from behaviour, questions and objections, which AI can help organise but cannot invent.
 
@@ -348,6 +352,7 @@ Collect twenty real questions, group them by hand, and complete the audience car
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 3: Offer and Positioning
 
 ::: {.chapter-tag}
@@ -364,6 +369,7 @@ Learning objectives
 - Rank proof by how it can be traced.
 :::
 
+:::
 
 Marketing cannot fix an unclear offer. If a prospect cannot say in one sentence what they get, when, and what to do next, no amount of content will make them buy. This chapter sets out how to write an offer statement that every piece of marketing can reuse, and how to position it against alternatives without making claims you cannot support.
 
@@ -512,6 +518,7 @@ Write your offer statement and an alternatives table with three rows. Test the s
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 4: The Content Engine
 
 ::: {.chapter-tag}
@@ -528,6 +535,7 @@ Learning objectives
 - Mark every factual sentence for checking.
 :::
 
+:::
 
 A content engine is a small, repeatable production system: a fixed set of formats, a source of facts, a drafting step, a review step and a publishing schedule. AI can make drafting fast. It cannot decide what is worth saying, and it cannot check facts on its own. The engine is designed so that people do the deciding and checking, and the tool does the drafting inside a known structure.
 
@@ -668,6 +676,7 @@ Write one brief from a synthetic fact list and produce a draft with [FACT n] mar
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 5: Channels and Cadence
 
 ::: {.chapter-tag}
@@ -684,6 +693,7 @@ Learning objectives
 - Check consent before building an email list.
 :::
 
+:::
 
 A channel is a place where your audience sees your content. The right channel is the one where your audience already looks, and where you can keep a schedule. This chapter explains how to choose a primary channel and a supporting one, how to set a cadence you can sustain, and how to decide when to add another channel.
 
@@ -820,6 +830,7 @@ Score three channels, choose one primary and one secondary, and write the cadenc
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 6: Claims and Governance
 
 ::: {.chapter-tag}
@@ -836,6 +847,7 @@ Learning objectives
 - Set brand standards and image licence records.
 :::
 
+:::
 
 Governance is the part of marketing most small businesses skip, and the part that causes the most damage when it fails. A wrong claim in an advertisement, a testimonial used without permission, or a statistic that cannot be traced can lead to complaints, platform rejections or legal action. This chapter sets up the claims register, the approval step, and the brand standards that keep AI-assisted output consistent and accountable.
 
@@ -996,6 +1008,7 @@ Audit one published post against your claims register. Remove or source every un
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 7: Measurement
 
 ::: {.chapter-tag}
@@ -1012,6 +1025,7 @@ Learning objectives
 - Set a keep, change or stop rule before the cycle.
 :::
 
+:::
 
 Measurement tells you whether the system works. Without it, a busy month and a good month look the same, and every decision is an opinion. This chapter sets up a small measurement plan: a few measures tied to the offer, defined before the cycle begins, recorded in the same way each week, and reviewed against a decision rule.
 
@@ -1186,6 +1200,7 @@ Define three measures with formulas and sources, and write the keep, change or s
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 8: Spend-Capped Tests
 
 ::: {.chapter-tag}
@@ -1202,6 +1217,7 @@ Learning objectives
 - Record unclear results as unclear.
 :::
 
+:::
 
 A test is a deliberate comparison: one change, one measure, one period, one stop rule. Paid promotion can make a test faster, but it can also spend money on noise. This chapter sets out how to design a small paid test with a spend cap, how to avoid reading noise as signal, and how to stop when the rule says stop.
 
@@ -1344,6 +1360,7 @@ Write a test card for one idea with a cap, a single change, a measure and a mini
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 9: Brand Voice and Review
 
 ::: {.chapter-tag}
@@ -1360,6 +1377,7 @@ Learning objectives
 - Review drift monthly.
 :::
 
+:::
 
 Brand voice is the way a business sounds across every piece of content. When AI drafts are published with little editing, voice drifts toward generic phrasing that many businesses share. This chapter gives a practical method to keep a recognisable voice: a voice card, an editing pass, and a review of drift over time.
 
@@ -1497,6 +1515,7 @@ Write a voice card and edit one AI draft with the four questions, recording ever
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 10: The 90-Day Playbook
 
 ::: {.chapter-tag}
@@ -1513,6 +1532,7 @@ Learning objectives
 - Plan the next cycle's single test.
 :::
 
+:::
 
 This final chapter puts the system together into a 90-day cycle. Each phase has a purpose, a set of outputs and an exit check. Do not skip an exit check to move faster; the checks are what make the next phase informed.
 
@@ -1652,6 +1672,7 @@ Complete the 90-day summary sheet for your business, including the exit check an
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 11: Local and Word-of-Mouth Marketing
 
 ::: {.chapter-tag}
@@ -1668,6 +1689,7 @@ Learning objectives
 - Track referrals, partnerships and event contacts.
 :::
 
+:::
 
 Many small businesses win most of their customers close to home: through recommendations, reviews, local listings and the reputation that builds up in a neighbourhood or a trade. This kind of marketing is slower to set up than an advertisement, but it compounds: each satisfied customer makes the next one easier to win. AI tools help with the drafting and organising; the relationships remain human.
 
@@ -1802,6 +1824,7 @@ Write your review request message and three reply templates (positive, mixed, ne
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 12: Promotions Without Eroding Margin
 
 ::: {.chapter-tag}
@@ -1818,6 +1841,7 @@ Learning objectives
 - Measure a promotion by gross profit and the weeks after.
 :::
 
+:::
 
 A discount is the easiest marketing action to take and one of the hardest to undo. It can bring in customers quickly, but it can also train customers to wait for the next offer, attract buyers who never return, and quietly remove the profit from the work you do. This chapter shows how to calculate what a promotion must achieve before you run it, and how to design promotions that serve the business rather than empty it.
 
@@ -1838,6 +1862,8 @@ To earn the same total gross profit after the discount, you must sell more. The 
 *Worked from the formula above; the margins and discounts are examples, not recommendations.*
 
 The table explains why deep discounts are dangerous for businesses with modest margins. At a 40% margin, a 20% discount requires you to double your sales just to stand still. At a 25% margin, even a 10% discount requires two-thirds more sales.
+
+**Assumptions and limits.** The formula assumes that the cost of each unit stays the same whatever the volume, and that the promotion has no extra costs. Add any promotion costs (advertising, extra packaging, staff time) before judging the result; they raise the sales needed further. If the discount is equal to or larger than the gross margin, each sale earns nothing or loses money, and no increase in volume can restore the original gross profit: do not run that promotion as a profit measure. The formula does not apply to items with a zero or negative margin.
 
 ## Before you run a promotion: four questions
 
@@ -1938,6 +1964,7 @@ Using your own gross margin, calculate the extra sales needed for a 10% and a 20
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 13: The Marketing Budget and Annual Plan
 
 ::: {.chapter-tag}
@@ -1954,6 +1981,7 @@ Learning objectives
 - Plan the year's marketing around your business's seasons.
 :::
 
+:::
 
 The ninety-day playbook in Chapter 10 builds the marketing system and runs it for one cycle. This chapter looks further ahead. It shows how to decide what a customer is worth, how much you can afford to spend to win one, how to divide a year's marketing budget between proven work and tests, and how to plan the year so that marketing follows the seasons of your business rather than the pressure of the moment.
 
@@ -2074,6 +2102,7 @@ Estimate customer gross profit with your own figures, set a ceiling, and fill a 
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 14: Your Website as a Sales Tool
 
 ::: {.chapter-tag}
@@ -2090,6 +2119,7 @@ Learning objectives
 - Run a monthly website review and track the enquiry rate.
 :::
 
+:::
 
 For most small businesses, the website is where marketing turns into enquiries. Every channel in this book sends people there: a search listing, a social post, an email, a referral. If the website is unclear, slow or hard to act on, the effort spent on those channels is partly wasted. This chapter treats the website as a sales tool with one job — helping the right visitors take the next step — and gives a page-by-page structure and a review routine you can run yourself.
 
@@ -2228,6 +2258,7 @@ Rewrite the first screen of your home page using your one-line offer and one cal
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 15: Retention and Repeat Business
 
 ::: {.chapter-tag}
@@ -2244,6 +2275,7 @@ Learning objectives
 - Write a post-purchase sequence and a win-back message.
 :::
 
+:::
 
 Most of this book is about winning customers. This chapter is about keeping them. For many small businesses, repeat customers and the recommendations they bring are the most reliable source of income, and the cheapest to earn: there is no need to explain who you are, and trust already exists. Retention is also where AI tools can help most safely, because the messages go to people who already know you and the facts come from your own records.
 
@@ -2371,6 +2403,7 @@ Calculate your repeat rate from your records, divide customers into the four gro
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 16: Working with Freelancers and Agencies
 
 ::: {.chapter-tag}
@@ -2387,6 +2420,7 @@ Learning objectives
 - Keep ownership of accounts, files and lists.
 :::
 
+:::
 
 At some point most small businesses consider paying someone else to do part of their marketing: a freelance writer, a designer, a social-media manager, an advertising specialist or a full agency. Outside help can bring skills and time you do not have. It can also cost money without results, leave you without access to your own accounts, and produce content you cannot stand behind. This chapter shows how to brief, choose, manage and, if needed, leave a marketing supplier while keeping control of your marketing system.
 
@@ -2521,11 +2555,13 @@ Write a one-page brief for the part of your marketing you most want help with, u
 :::
 
 
+::: {.chapter-open}
 # Appendix: Visual Guides
 
 Original diagrams for this edition. They show process logic only and contain no data.
 
 ![The marketing system](/home/user/Investing/digital-product-factory/ebooks/EB004/v2/diagrams/eb004-marketing-system.svg)
+:::
 
 ![Claims check before publication](/home/user/Investing/digital-product-factory/ebooks/EB004/v2/diagrams/eb004-claims-check.svg)
 

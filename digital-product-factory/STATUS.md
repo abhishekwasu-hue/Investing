@@ -166,3 +166,10 @@ Older entries in this file are a dated history. Where they conflict with this se
 - EB007: chapter 3 corrected to match the order-up-to policy used by the workbook and tutorial (a real inconsistency found during expansion). Chapters 1–10 deepened; ten chapters added; Appendix B rewritten. 106 rendered pages; 101 substantive (strict 91). Arithmetic 31/31; fixtures 113/113. EPUBCheck 0/0; ZIP clean.
 - Gate status: EB001–EB007 PASS; EB008–EB010 FAIL.
 
+## 1 Dec 2026 checkpoint: review 0fd2782 corrections, classifier and layout fixes
+- Reviewer corrections implemented in EB001 (Appendix C risk wording, contents spill, packaged QA, fact report), EB002 (legal forms; unsupported rankings removed), EB003 (quote-to-cash steps), EB004 (discount assumptions and guards), EB005 (cohort ratio, exception line), EB006 (contribution-margin break-even).
+- Page classifier corrected; it had counted glossary pages after a mid-page references heading. Short pages adjudicated visually and bound to PDF hashes.
+- Chapter openings kept together; no stranded headings in EB002–EB007.
+- Page gate (owner definition, after adjudication): EB001 114, EB002 101, EB003 108, EB004 101, EB005 100, EB006 101, EB007 102 — PASS. EB008 39, EB009 42, EB010 42 — FAIL.
+- Still open: full readable review of every page (Q37); claim verification; EB008–EB010 expansion; specialist and owner gates.
+

@@ -56,6 +56,7 @@ General educational guidance only. Not tax, accounting, legal or financial advic
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 1: Bookkeeping Foundations
 
 ::: {.chapter-tag}
@@ -72,6 +73,7 @@ Learning objectives
 - Apply five control rules.
 :::
 
+:::
 
 Bookkeeping is the discipline of recording every money movement in your business accurately, consistently and in a way you can later prove. It is not the same as tax preparation, and it is not the same as financial analysis. Good bookkeeping makes both possible: it gives an accountant reliable records, and it gives you a true picture of cash and profit.
 
@@ -196,6 +198,7 @@ Write your chart of accounts with definitions and check it with your accountant 
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 2: AI Tools in Bookkeeping, and Their Limits
 
 ::: {.chapter-tag}
@@ -212,6 +215,7 @@ Learning objectives
 - Read vendor data terms and record the date.
 :::
 
+:::
 
 Accounting software and AI assistants now include automated categorisation, document reading and reconciliation suggestions. These features can save real time. They also make confident errors, and in bookkeeping an error that is not caught can flow into reports, tax returns and decisions. This chapter explains what AI can responsibly do in bookkeeping, what it cannot do, and how to decide which tool features to use.
 

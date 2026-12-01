@@ -69,6 +69,11 @@ nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-si
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
 
 p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+
+h1{break-after:avoid;page-break-after:avoid}
+.chapter-tag{break-after:avoid;page-break-after:avoid}
+.objectives{break-before:avoid;page-break-before:avoid}
+.chapter-open{break-inside:avoid;page-break-inside:avoid}
 </style>
 </head>
 <body>
@@ -80,10 +85,6 @@ p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
 <li><a href="#about-this-edition" id="toc-about-this-edition">About this
 edition</a></li>
 <li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
-<li><a href="#chapter-1-mapping-your-retail-routines" id="toc-chapter-1-mapping-your-retail-routines">Chapter 1: Mapping Your
-Retail Routines</a></li>
-<li><a href="#chapter-2-product-data-quality" id="toc-chapter-2-product-data-quality">Chapter 2: Product Data
-Quality</a></li>
 </ul>
 </nav>
 <h1 id="about-this-edition">About this edition</h1>
@@ -147,7 +148,8 @@ to your products and market before automating any price or customer
 communication.</p>
 <p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
 decision.</em></p>
-<section id="chapter-1-mapping-your-retail-routines" class="part-royal">
+<div class="part-royal">
+<section id="chapter-1-mapping-your-retail-routines" class="chapter-open">
 <h1>Chapter 1: Mapping Your Retail Routines</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 1</p>
@@ -162,6 +164,7 @@ decision.</em></p>
 <li>Keep approval gates on high-risk routines.</li>
 </ul>
 </div>
+</section>
 <p>Retail is a set of repeating routines: receiving stock, pricing,
 selling, counting, ordering, handling returns and answering customers.
 Most small shops run these routines from memory, which works until staff
@@ -433,8 +436,9 @@ first.</li>
 the four criteria.</p>
 </div>
 </div>
-</section>
-<section id="chapter-2-product-data-quality" class="part-royal">
+</div>
+<div class="part-royal">
+<section id="chapter-2-product-data-quality" class="chapter-open">
 <h1>Chapter 2: Product Data Quality</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 2</p>
@@ -449,6 +453,7 @@ the four criteria.</p>
 <li>Log every change with old and new values.</li>
 </ul>
 </div>
+</section>
 <p>Every retail automation depends on product data: SKUs, names, sizes,
 colours, prices, costs, suppliers and stock locations. If the data is
 inconsistent, automated replenishment, listings and reports are
@@ -673,7 +678,7 @@ check.</strong></li>
 each breach by row and field.</p>
 </div>
 </div>
-</section>
+</div>
 <p><em>This is a sample. The full edition contains all chapters,
 references and the glossary.</em></p>
 </body>

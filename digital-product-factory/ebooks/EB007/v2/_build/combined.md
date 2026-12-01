@@ -54,6 +54,7 @@ General educational guidance. Consumer-protection, pricing, product-safety, labe
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 1: Mapping Your Retail Routines
 
 ::: {.chapter-tag}
@@ -70,6 +71,7 @@ Learning objectives
 - Keep approval gates on high-risk routines.
 :::
 
+:::
 
 Retail is a set of repeating routines: receiving stock, pricing, selling, counting, ordering, handling returns and answering customers. Most small shops run these routines from memory, which works until staff change or volume grows. Automation should start with a map of these routines, because the map shows which steps are repetitive enough to automate and which carry risk that needs a person.
 
@@ -192,6 +194,7 @@ Map eight routines in your shop with time and risk, and score each on the four c
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 2: Product Data Quality
 
 ::: {.chapter-tag}
@@ -208,6 +211,7 @@ Learning objectives
 - Log every change with old and new values.
 :::
 
+:::
 
 Every retail automation depends on product data: SKUs, names, sizes, colours, prices, costs, suppliers and stock locations. If the data is inconsistent, automated replenishment, listings and reports are inconsistent too. Data quality work is the first and least glamorous step, and AI tools are useful here, because they can find inconsistencies quickly, as long as a person approves every change.
 
@@ -346,6 +350,7 @@ Check twenty synthetic product records against the standard and list each breach
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 3: Demand and Replenishment Basics
 
 ::: {.chapter-tag}
@@ -362,6 +367,7 @@ Learning objectives
 - Recalculate one item by hand.
 :::
 
+:::
 
 Replenishment answers two questions: when to order, and how much. Small shops often answer by feel, which leads to stock-outs for popular items and overstock for slow ones. A basic calculation, using your own sales history, gives a defensible starting point. This chapter sets out the method, a worksheet you can check by hand, and the limits of simple forecasting.
 
@@ -480,6 +486,7 @@ Calculate the reorder point for three synthetic items and recalculate one by han
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 4: Purchase Orders and Approvals
 
 ::: {.chapter-tag}
@@ -496,6 +503,7 @@ Learning objectives
 - Set an approval rule with thresholds.
 :::
 
+:::
 
 A purchase order is a commitment of money. Automating its drafting saves time; automating its approval removes the control that stops over-ordering and fraud. This chapter sets out how to draft purchase orders from reorder flags, how to check them against supplier terms and budget, and where the approval gate sits.
 
@@ -634,6 +642,7 @@ Draft one synthetic order with cost dates and totals, then write the approval ru
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 5: Stock Counts and Shrinkage
 
 ::: {.chapter-tag}
@@ -650,6 +659,7 @@ Learning objectives
 - Set an investigation threshold.
 :::
 
+:::
 
 Stock counts show whether the stock you think you have is the stock you have. The difference, called shrinkage or variance, comes from damage, theft, counting error, unrecorded sales and supplier short deliveries. Counts are costly to do well, so automation should focus on finding the variances worth investigating and on keeping the count record reliable.
 
@@ -785,6 +795,7 @@ Calculate variances for a synthetic count of ten items and list every item above
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 6: Pricing Guardrails and Clearance
 
 ::: {.chapter-tag}
@@ -801,6 +812,7 @@ Learning objectives
 - Set clearance limits before the sale.
 :::
 
+:::
 
 Price is the most sensitive lever in a shop. A wrong price on a shelf label or online can lose money for days, create complaints, and in some markets breach pricing rules. This chapter does not recommend any pricing strategy. It sets out guardrails: what must never change without a person's decision, how to check price consistency, and how to plan clearance with explicit limits.
 
@@ -951,6 +963,7 @@ Compare the price list, till and online prices for ten synthetic SKUs and calcul
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 7: Omnichannel Stock
 
 ::: {.chapter-tag}
@@ -967,6 +980,7 @@ Learning objectives
 - Handle oversells through a decision.
 :::
 
+:::
 
 Omnichannel retail means the same product may be sold in the shop, on your website and on one or more marketplaces. Each channel that sells stock it cannot see creates a risk of overselling: a customer buys the last item online while it is being sold at the till. This chapter sets out a single stock source, sync rules, buffer rules for each channel, and a routine that catches mismatches.
 
@@ -1079,6 +1093,7 @@ Compare synthetic counts across three channels and write the buffer rule for one
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 8: Returns and Exchanges
 
 ::: {.chapter-tag}
@@ -1095,6 +1110,7 @@ Learning objectives
 - Keep unsaleable stock out of the sellable count.
 :::
 
+:::
 
 Returns are a routine that touches money, stock and customer trust at once. Each return must be checked against the return policy, the item must be inspected, the stock record must be updated correctly, and the customer must be told what happens. Automation can route returns and draft replies; the eligibility decision and the refund remain with a person.
 
@@ -1228,6 +1244,7 @@ Classify ten synthetic return requests against a written policy and grade one re
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 9: Customer Messages and Consent
 
 ::: {.chapter-tag}
@@ -1244,6 +1261,7 @@ Learning objectives
 - Limit template fields to what the message needs.
 :::
 
+:::
 
 Retail customers hear from shops through receipts, order updates, newsletters and promotions. Each type of message has different rules: order messages are part of the service, while promotions usually require consent and an easy way to opt out. Automating messages without a clear map of these rules is a common source of complaints and legal risk. This chapter sets out the message types, the consent record, and the rules for automation.
 
@@ -1375,6 +1393,7 @@ Map ten messages to their type and check each promotional recipient against a sy
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 10: Governance and the 90-Day Rollout
 
 ::: {.chapter-tag}
@@ -1391,6 +1410,7 @@ Learning objectives
 - Run the 90-day rollout.
 :::
 
+:::
 
 Automation in a shop changes what happens to stock, prices and customers. It needs the same discipline as any other change: written rules, tests, owners, logs and a way to switch it off. This final chapter sets out the governance layer and a 90-day rollout. Add one automation at a time, and keep the previous manual process available until the new one has passed its checks.
 
@@ -1494,6 +1514,7 @@ Write the register entry for one synthetic automation, including its tests and s
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 11: Suppliers and Lead Times
 
 ::: {.chapter-tag}
@@ -1510,6 +1531,7 @@ Learning objectives
 - Review suppliers quarterly with a scorecard.
 :::
 
+:::
 
 Every replenishment calculation in this book depends on one number the shop does not control: the supplier's lead time. If the lead time in the worksheet is wrong, the reorder point is wrong, and the shop either runs out or carries too much stock. This chapter shows how to record lead times from evidence, judge suppliers consistently, and use that information when setting safety stock and order cycles.
 
@@ -1614,6 +1636,7 @@ Record order and delivery dates for your last ten orders from one supplier and f
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 12: Seasonal and Promotional Demand
 
 ::: {.chapter-tag}
@@ -1630,6 +1653,7 @@ Learning objectives
 - Set a stop rule for every promotion.
 :::
 
+:::
 
 The replenishment method in Chapter 3 uses a four-week average. That works well when demand is steady. It works badly when demand changes for a known reason: a season, a holiday, a promotion, a local event. In those weeks, the recent average lags behind reality — too low as a season starts, too high as it ends. This chapter shows how to flag those periods, adjust planning sensibly, and avoid both empty shelves at the peak and heavy stock afterwards.
 
@@ -1724,6 +1748,7 @@ Flag last year's unusual weeks for three items and calculate a seasonal ratio fo
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 13: The Till and the Daily Close
 
 ::: {.chapter-tag}
@@ -1740,6 +1765,7 @@ Learning objectives
 - Correct sales-data errors before they reach stock.
 :::
 
+:::
 
 Every automation in this book depends on accurate sales data. In a shop, that data starts at the till: each sale, refund, discount and void becomes a line in the sales record that feeds stock, replenishment and reporting. If the till data is wrong, the errors spread into every later step. This chapter sets out a daily close routine that checks the till and the sales data at the end of each trading day, so that problems are found within hours rather than weeks.
 
@@ -1848,6 +1874,7 @@ Write your daily close checklist and run it for one week, recording every differ
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 14: ABC Analysis and Slow Movers
 
 ::: {.chapter-tag}
@@ -1864,6 +1891,7 @@ Learning objectives
 - Define and review slow movers monthly.
 :::
 
+:::
 
 A small shop may carry hundreds of items, but a few of them usually account for most of the sales. Treating every item the same — counting them as often, ordering them with the same care, giving them the same shelf space — wastes time on items that matter little and gives too little attention to those that matter most. ABC analysis is a simple way to rank items by their contribution to sales, so that effort follows importance. This chapter shows how to do it and how to manage the slow movers at the other end of the list.
 
@@ -1971,6 +1999,7 @@ Run an ABC analysis on last year's sales and decide one action for your five slo
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 15: Retail Measures That Matter
 
 ::: {.chapter-tag}
@@ -1987,6 +2016,7 @@ Learning objectives
 - Act on measures that move the wrong way for two months.
 :::
 
+:::
 
 The previous chapters each add a routine. This chapter adds the measures that show whether those routines are working. A small shop does not need dozens of indicators; it needs a few, defined precisely and read every month, that answer three questions: are customers finding what they want, is stock working for the business, and are the routines under control?
 
@@ -2079,6 +2109,7 @@ Build your monthly operations page with the five measures for the last three mon
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 16: Selling on Marketplaces
 
 ::: {.chapter-tag}
@@ -2095,6 +2126,7 @@ Learning objectives
 - Review each marketplace channel monthly.
 :::
 
+:::
 
 Many small shops sell through online marketplaces as well as their own shop and website. A marketplace brings customers the shop could not reach alone, but it also brings fees, its own rules, its own customer expectations and another place where stock can go wrong. This chapter covers the operational side: listing data, margin after fees, stock, returns and the marketplace's rules. It names no marketplace and quotes no fees; every platform's terms and charges must be read on its own pages, with the date.
 
@@ -2209,6 +2241,7 @@ Calculate margin after fees for five items on one platform using its current pub
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 17: Merchandising and Shelf Space
 
 ::: {.chapter-tag}
@@ -2225,6 +2258,7 @@ Learning objectives
 - Keep shelf labels consistent with the till.
 :::
 
+:::
 
 In a physical shop, where an item sits affects how well it sells. Shelf space, display position and price labelling are operational decisions as much as creative ones, and they connect directly to the data in this book: the ABC groups (Chapter 14), the stock levels, and the price change record (Chapter 6). This chapter shows how to use that data to plan space, keep displays accurate, and avoid the costly errors that come from price labels that disagree with the till.
 
@@ -2317,6 +2351,7 @@ Compare share of shelf space with share of sales for your main categories and ch
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 18: Shop Staff Routines
 
 ::: {.chapter-tag}
@@ -2333,6 +2368,7 @@ Learning objectives
 - Train new staff on the systems with practical checks.
 :::
 
+:::
 
 The routines in this book are carried out by people: the owner, assistants, part-time staff and sometimes family members covering a shift. In a small shop, those people change shifts during the day, work different days, and learn mostly on the job. Without written routines, each person does things slightly differently, and the automations that depend on consistent data start to fail. This chapter sets out the opening and closing routines, shift handovers and training that keep a small team working to the same standard.
 
@@ -2460,6 +2496,7 @@ Write your opening and closing checklists and a handover note template, and use 
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 19: Planning the Retail Year
 
 ::: {.chapter-tag}
@@ -2476,6 +2513,7 @@ Learning objectives
 - Place the year's larger operations tasks on a calendar.
 :::
 
+:::
 
 The replenishment worksheet decides what to order this week. It does not decide how much the shop should spend on stock across a season, or when the big operational tasks of the year should happen. This chapter adds the longer view: a simple budget for stock purchases, and an annual calendar that places counts, supplier reviews, range reviews and seasonal preparation in advance, so that they happen on time rather than in a rush.
 
@@ -2586,6 +2624,7 @@ Calculate next month's budget to buy from your own figures at cost and draft you
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 20: Range Reviews and New Products
 
 ::: {.chapter-tag}
@@ -2602,6 +2641,7 @@ Learning objectives
 - Trial new products with a decision rule set in advance.
 :::
 
+:::
 
 A shop's range — the set of items it sells — changes over time. New products arrive, old ones fade, suppliers change. Without a deliberate process, the range grows by addition: new items are added, but few are ever removed, and the shop fills with slow movers. This chapter sets out a regular range review and a simple way to trial new products, so that the range stays focused on what customers buy.
 
@@ -2696,11 +2736,13 @@ Run a range review for one category and write a trial plan for the next new prod
 :::
 
 
+::: {.chapter-open}
 # Appendix: Visual Guides
 
 Original diagrams for this edition. They show process logic only and contain no data.
 
 ![Replenishment logic](/home/user/Investing/digital-product-factory/ebooks/EB007/v2/diagrams/eb007-replenishment.svg)
+:::
 
 ![Purchase order approval gates](/home/user/Investing/digital-product-factory/ebooks/EB007/v2/diagrams/eb007-approval-gates.svg)
 

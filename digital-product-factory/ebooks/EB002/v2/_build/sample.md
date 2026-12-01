@@ -54,6 +54,7 @@ This book provides general educational guidance. It is not legal, tax, accountin
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 1: The One-Person Company
 
 ::: {.chapter-tag}
@@ -70,6 +71,7 @@ Learning objectives
 - Measure your real billable hours before planning anything.
 :::
 
+:::
 
 A one-person company is a business where the owner does the selling, delivering, administering and deciding, and uses tools to extend their capacity. AI tools have made this model more practical for many people, but they have not removed the constraint that matters most: there is only one person's attention, judgement and working time.
 
@@ -196,6 +198,7 @@ Write the three roles in one sentence each. Then count last month's billable hou
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 2: Choosing a Business Model You Can Run Alone
 
 ::: {.chapter-tag}
@@ -212,6 +215,7 @@ Learning objectives
 - Write a scope with inputs, deliverables and exclusions.
 :::
 
+:::
 
 Not every business model suits one person. Some depend on volume that a single operator cannot deliver; others rely on relationships that cannot be scaled through tools. This chapter helps you choose a model that fits your hours, skills and tolerance for variability, before you invest in tools or branding.
 

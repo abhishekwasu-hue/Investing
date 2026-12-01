@@ -69,6 +69,11 @@ nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-si
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
 
 p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+
+h1{break-after:avoid;page-break-after:avoid}
+.chapter-tag{break-after:avoid;page-break-after:avoid}
+.objectives{break-before:avoid;page-break-before:avoid}
+.chapter-open{break-inside:avoid;page-break-inside:avoid}
 </style>
 </head>
 <body>
@@ -80,46 +85,6 @@ p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
 <li><a href="#about-this-edition" id="toc-about-this-edition">About this
 edition</a></li>
 <li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
-<li><a href="#chapter-1-mapping-your-retail-routines" id="toc-chapter-1-mapping-your-retail-routines">Chapter 1: Mapping Your
-Retail Routines</a></li>
-<li><a href="#chapter-2-product-data-quality" id="toc-chapter-2-product-data-quality">Chapter 2: Product Data
-Quality</a></li>
-<li><a href="#chapter-3-demand-and-replenishment-basics" id="toc-chapter-3-demand-and-replenishment-basics">Chapter 3: Demand and
-Replenishment Basics</a></li>
-<li><a href="#chapter-4-purchase-orders-and-approvals" id="toc-chapter-4-purchase-orders-and-approvals">Chapter 4: Purchase
-Orders and Approvals</a></li>
-<li><a href="#chapter-5-stock-counts-and-shrinkage" id="toc-chapter-5-stock-counts-and-shrinkage">Chapter 5: Stock Counts
-and Shrinkage</a></li>
-<li><a href="#chapter-6-pricing-guardrails-and-clearance" id="toc-chapter-6-pricing-guardrails-and-clearance">Chapter 6: Pricing
-Guardrails and Clearance</a></li>
-<li><a href="#chapter-7-omnichannel-stock" id="toc-chapter-7-omnichannel-stock">Chapter 7: Omnichannel
-Stock</a></li>
-<li><a href="#chapter-8-returns-and-exchanges" id="toc-chapter-8-returns-and-exchanges">Chapter 8: Returns and
-Exchanges</a></li>
-<li><a href="#chapter-9-customer-messages-and-consent" id="toc-chapter-9-customer-messages-and-consent">Chapter 9: Customer
-Messages and Consent</a></li>
-<li><a href="#chapter-10-governance-and-the-90-day-rollout" id="toc-chapter-10-governance-and-the-90-day-rollout">Chapter 10:
-Governance and the 90-Day Rollout</a></li>
-<li><a href="#chapter-11-suppliers-and-lead-times" id="toc-chapter-11-suppliers-and-lead-times">Chapter 11: Suppliers and
-Lead Times</a></li>
-<li><a href="#chapter-12-seasonal-and-promotional-demand" id="toc-chapter-12-seasonal-and-promotional-demand">Chapter 12: Seasonal
-and Promotional Demand</a></li>
-<li><a href="#chapter-13-the-till-and-the-daily-close" id="toc-chapter-13-the-till-and-the-daily-close">Chapter 13: The Till
-and the Daily Close</a></li>
-<li><a href="#chapter-14-abc-analysis-and-slow-movers" id="toc-chapter-14-abc-analysis-and-slow-movers">Chapter 14: ABC
-Analysis and Slow Movers</a></li>
-<li><a href="#chapter-15-retail-measures-that-matter" id="toc-chapter-15-retail-measures-that-matter">Chapter 15: Retail
-Measures That Matter</a></li>
-<li><a href="#chapter-16-selling-on-marketplaces" id="toc-chapter-16-selling-on-marketplaces">Chapter 16: Selling on
-Marketplaces</a></li>
-<li><a href="#chapter-17-merchandising-and-shelf-space" id="toc-chapter-17-merchandising-and-shelf-space">Chapter 17:
-Merchandising and Shelf Space</a></li>
-<li><a href="#chapter-18-shop-staff-routines" id="toc-chapter-18-shop-staff-routines">Chapter 18: Shop Staff
-Routines</a></li>
-<li><a href="#chapter-19-planning-the-retail-year" id="toc-chapter-19-planning-the-retail-year">Chapter 19: Planning the
-Retail Year</a></li>
-<li><a href="#chapter-20-range-reviews-and-new-products" id="toc-chapter-20-range-reviews-and-new-products">Chapter 20: Range
-Reviews and New Products</a></li>
 <li><a href="#appendix-visual-guides" id="toc-appendix-visual-guides">Appendix: Visual Guides</a></li>
 <li><a href="#appendix-a-practical-tutorial" id="toc-appendix-a-practical-tutorial">Appendix A: Practical
 Tutorial</a></li>
@@ -190,7 +155,8 @@ to your products and market before automating any price or customer
 communication.</p>
 <p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
 decision.</em></p>
-<section id="chapter-1-mapping-your-retail-routines" class="part-royal">
+<div class="part-royal">
+<section id="chapter-1-mapping-your-retail-routines" class="chapter-open">
 <h1>Chapter 1: Mapping Your Retail Routines</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 1</p>
@@ -205,6 +171,7 @@ decision.</em></p>
 <li>Keep approval gates on high-risk routines.</li>
 </ul>
 </div>
+</section>
 <p>Retail is a set of repeating routines: receiving stock, pricing,
 selling, counting, ordering, handling returns and answering customers.
 Most small shops run these routines from memory, which works until staff
@@ -476,8 +443,9 @@ first.</li>
 the four criteria.</p>
 </div>
 </div>
-</section>
-<section id="chapter-2-product-data-quality" class="part-royal">
+</div>
+<div class="part-royal">
+<section id="chapter-2-product-data-quality" class="chapter-open">
 <h1>Chapter 2: Product Data Quality</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 2</p>
@@ -492,6 +460,7 @@ the four criteria.</p>
 <li>Log every change with old and new values.</li>
 </ul>
 </div>
+</section>
 <p>Every retail automation depends on product data: SKUs, names, sizes,
 colours, prices, costs, suppliers and stock locations. If the data is
 inconsistent, automated replenishment, listings and reports are
@@ -716,8 +685,9 @@ check.</strong></li>
 each breach by row and field.</p>
 </div>
 </div>
-</section>
-<section id="chapter-3-demand-and-replenishment-basics" class="part-royal">
+</div>
+<div class="part-royal">
+<section id="chapter-3-demand-and-replenishment-basics" class="chapter-open">
 <h1>Chapter 3: Demand and Replenishment Basics</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 3</p>
@@ -732,6 +702,7 @@ each breach by row and field.</p>
 <li>Recalculate one item by hand.</li>
 </ul>
 </div>
+</section>
 <p>Replenishment answers two questions: when to order, and how much.
 Small shops often answer by feel, which leads to stock-outs for popular
 items and overstock for slow ones. A basic calculation, using your own
@@ -881,8 +852,9 @@ overstock.</strong></li>
 one by hand, showing each step.</p>
 </div>
 </div>
-</section>
-<section id="chapter-4-purchase-orders-and-approvals" class="part-emerald">
+</div>
+<div class="part-emerald">
+<section id="chapter-4-purchase-orders-and-approvals" class="chapter-open">
 <h1>Chapter 4: Purchase Orders and Approvals</h1>
 <div class="chapter-tag">
 <p>PART II · CHAPTER 4</p>
@@ -897,6 +869,7 @@ one by hand, showing each step.</p>
 <li>Set an approval rule with thresholds.</li>
 </ul>
 </div>
+</section>
 <p>A purchase order is a commitment of money. Automating its drafting
 saves time; automating its approval removes the control that stops
 over-ordering and fraud. This chapter sets out how to draft purchase
@@ -1107,8 +1080,9 @@ approval.</strong></li>
 approval rule with its threshold.</p>
 </div>
 </div>
-</section>
-<section id="chapter-5-stock-counts-and-shrinkage" class="part-emerald">
+</div>
+<div class="part-emerald">
+<section id="chapter-5-stock-counts-and-shrinkage" class="chapter-open">
 <h1>Chapter 5: Stock Counts and Shrinkage</h1>
 <div class="chapter-tag">
 <p>PART II · CHAPTER 5</p>
@@ -1123,6 +1097,7 @@ approval rule with its threshold.</p>
 <li>Set an investigation threshold.</li>
 </ul>
 </div>
+</section>
 <p>Stock counts show whether the stock you think you have is the stock
 you have. The difference, called shrinkage or variance, comes from
 damage, theft, counting error, unrecorded sales and supplier short
@@ -1345,8 +1320,9 @@ counts.</strong></li>
 item above your threshold.</p>
 </div>
 </div>
-</section>
-<section id="chapter-6-pricing-guardrails-and-clearance" class="part-emerald">
+</div>
+<div class="part-emerald">
+<section id="chapter-6-pricing-guardrails-and-clearance" class="chapter-open">
 <h1>Chapter 6: Pricing Guardrails and Clearance</h1>
 <div class="chapter-tag">
 <p>PART II · CHAPTER 6</p>
@@ -1361,6 +1337,7 @@ item above your threshold.</p>
 <li>Set clearance limits before the sale.</li>
 </ul>
 </div>
+</section>
 <p>Price is the most sensitive lever in a shop. A wrong price on a shelf
 label or online can lose money for days, create complaints, and in some
 markets breach pricing rules. This chapter does not recommend any
@@ -1558,8 +1535,9 @@ by hand before approval.</label></li>
 and calculate the margin for a proposed clearance price.</p>
 </div>
 </div>
-</section>
-<section id="chapter-7-omnichannel-stock" class="part-orange">
+</div>
+<div class="part-orange">
+<section id="chapter-7-omnichannel-stock" class="chapter-open">
 <h1>Chapter 7: Omnichannel Stock</h1>
 <div class="chapter-tag">
 <p>PART III · CHAPTER 7</p>
@@ -1574,6 +1552,7 @@ and calculate the margin for a proposed clearance price.</p>
 <li>Handle oversells through a decision.</li>
 </ul>
 </div>
+</section>
 <p>Omnichannel retail means the same product may be sold in the shop, on
 your website and on one or more marketplaces. Each channel that sells
 stock it cannot see creates a risk of overselling: a customer buys the
@@ -1692,8 +1671,9 @@ automatically.</li>
 rule for one fast-moving item.</p>
 </div>
 </div>
-</section>
-<section id="chapter-8-returns-and-exchanges" class="part-orange">
+</div>
+<div class="part-orange">
+<section id="chapter-8-returns-and-exchanges" class="chapter-open">
 <h1>Chapter 8: Returns and Exchanges</h1>
 <div class="chapter-tag">
 <p>PART III · CHAPTER 8</p>
@@ -1708,6 +1688,7 @@ rule for one fast-moving item.</p>
 <li>Keep unsaleable stock out of the sellable count.</li>
 </ul>
 </div>
+</section>
 <p>Returns are a routine that touches money, stock and customer trust at
 once. Each return must be checked against the return policy, the item
 must be inspected, the stock record must be updated correctly, and the
@@ -1871,8 +1852,9 @@ person.</li>
 grade one returned item.</p>
 </div>
 </div>
-</section>
-<section id="chapter-9-customer-messages-and-consent" class="part-orange">
+</div>
+<div class="part-orange">
+<section id="chapter-9-customer-messages-and-consent" class="chapter-open">
 <h1>Chapter 9: Customer Messages and Consent</h1>
 <div class="chapter-tag">
 <p>PART III · CHAPTER 9</p>
@@ -1887,6 +1869,7 @@ grade one returned item.</p>
 <li>Limit template fields to what the message needs.</li>
 </ul>
 </div>
+</section>
 <p>Retail customers hear from shops through receipts, order updates,
 newsletters and promotions. Each type of message has different rules:
 order messages are part of the service, while promotions usually require
@@ -2062,8 +2045,9 @@ needs.</strong></li>
 against a synthetic consent record.</p>
 </div>
 </div>
-</section>
-<section id="chapter-10-governance-and-the-90-day-rollout" class="part-navy">
+</div>
+<div class="part-navy">
+<section id="chapter-10-governance-and-the-90-day-rollout" class="chapter-open">
 <h1>Chapter 10: Governance and the 90-Day Rollout</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 10</p>
@@ -2078,6 +2062,7 @@ against a synthetic consent record.</p>
 <li>Run the 90-day rollout.</li>
 </ul>
 </div>
+</section>
 <p>Automation in a shop changes what happens to stock, prices and
 customers. It needs the same discipline as any other change: written
 rules, tests, owners, logs and a way to switch it off. This final
@@ -2247,8 +2232,9 @@ cases.</li>
 tests and switch-off step.</p>
 </div>
 </div>
-</section>
-<section id="chapter-11-suppliers-and-lead-times" class="part-navy">
+</div>
+<div class="part-navy">
+<section id="chapter-11-suppliers-and-lead-times" class="chapter-open">
 <h1>Chapter 11: Suppliers and Lead Times</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 11</p>
@@ -2263,6 +2249,7 @@ tests and switch-off step.</p>
 <li>Review suppliers quarterly with a scorecard.</li>
 </ul>
 </div>
+</section>
 <p>Every replenishment calculation in this book depends on one number
 the shop does not control: the supplier’s lead time. If the lead time in
 the worksheet is wrong, the reorder point is wrong, and the shop either
@@ -2435,8 +2422,9 @@ supply.</strong></li>
 supplier and fill the scorecard.</p>
 </div>
 </div>
-</section>
-<section id="chapter-12-seasonal-and-promotional-demand" class="part-navy">
+</div>
+<div class="part-navy">
+<section id="chapter-12-seasonal-and-promotional-demand" class="chapter-open">
 <h1>Chapter 12: Seasonal and Promotional Demand</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 12</p>
@@ -2452,6 +2440,7 @@ stock-outs.</li>
 <li>Set a stop rule for every promotion.</li>
 </ul>
 </div>
+</section>
 <p>The replenishment method in Chapter 3 uses a four-week average. That
 works well when demand is steady. It works badly when demand changes for
 a known reason: a season, a holiday, a promotion, a local event. In
@@ -2575,8 +2564,9 @@ ends.</strong></li>
 seasonal ratio for one seasonal item.</p>
 </div>
 </div>
-</section>
-<section id="chapter-13-the-till-and-the-daily-close" class="part-navy">
+</div>
+<div class="part-navy">
+<section id="chapter-13-the-till-and-the-daily-close" class="chapter-open">
 <h1>Chapter 13: The Till and the Daily Close</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 13</p>
@@ -2592,6 +2582,7 @@ unusual sales.</li>
 <li>Correct sales-data errors before they reach stock.</li>
 </ul>
 </div>
+</section>
 <p>Every automation in this book depends on accurate sales data. In a
 shop, that data starts at the till: each sale, refund, discount and void
 becomes a line in the sales record that feeds stock, replenishment and
@@ -2742,8 +2733,9 @@ it.</strong></li>
 every difference and its cause.</p>
 </div>
 </div>
-</section>
-<section id="chapter-14-abc-analysis-and-slow-movers" class="part-navy">
+</div>
+<div class="part-navy">
+<section id="chapter-14-abc-analysis-and-slow-movers" class="chapter-open">
 <h1>Chapter 14: ABC Analysis and Slow Movers</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 14</p>
@@ -2758,6 +2750,7 @@ every difference and its cause.</p>
 <li>Define and review slow movers monthly.</li>
 </ul>
 </div>
+</section>
 <p>A small shop may carry hundreds of items, but a few of them usually
 account for most of the sales. Treating every item the same — counting
 them as often, ordering them with the same care, giving them the same
@@ -2982,8 +2975,9 @@ expensive to buy.</strong></li>
 your five slowest movers.</p>
 </div>
 </div>
-</section>
-<section id="chapter-15-retail-measures-that-matter" class="part-navy">
+</div>
+<div class="part-navy">
+<section id="chapter-15-retail-measures-that-matter" class="chapter-open">
 <h1>Chapter 15: Retail Measures That Matter</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 15</p>
@@ -2998,6 +2992,7 @@ your five slowest movers.</p>
 <li>Act on measures that move the wrong way for two months.</li>
 </ul>
 </div>
+</section>
 <p>The previous chapters each add a routine. This chapter adds the
 measures that show whether those routines are working. A small shop does
 not need dozens of indicators; it needs a few, defined precisely and
@@ -3134,8 +3129,9 @@ time.</strong></li>
 last three months.</p>
 </div>
 </div>
-</section>
-<section id="chapter-16-selling-on-marketplaces" class="part-navy">
+</div>
+<div class="part-navy">
+<section id="chapter-16-selling-on-marketplaces" class="chapter-open">
 <h1>Chapter 16: Selling on Marketplaces</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 16</p>
@@ -3150,6 +3146,7 @@ last three months.</p>
 <li>Review each marketplace channel monthly.</li>
 </ul>
 </div>
+</section>
 <p>Many small shops sell through online marketplaces as well as their
 own shop and website. A marketplace brings customers the shop could not
 reach alone, but it also brings fees, its own rules, its own customer
@@ -3364,8 +3361,9 @@ standard applies.</strong></li>
 current published terms, recorded with the date.</p>
 </div>
 </div>
-</section>
-<section id="chapter-17-merchandising-and-shelf-space" class="part-navy">
+</div>
+<div class="part-navy">
+<section id="chapter-17-merchandising-and-shelf-space" class="chapter-open">
 <h1>Chapter 17: Merchandising and Shelf Space</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 17</p>
@@ -3380,6 +3378,7 @@ current published terms, recorded with the date.</p>
 <li>Keep shelf labels consistent with the till.</li>
 </ul>
 </div>
+</section>
 <p>In a physical shop, where an item sits affects how well it sells.
 Shelf space, display position and price labelling are operational
 decisions as much as creative ones, and they connect directly to the
@@ -3495,8 +3494,9 @@ promotions.</strong></li>
 categories and check twenty labels against the till.</p>
 </div>
 </div>
-</section>
-<section id="chapter-18-shop-staff-routines" class="part-navy">
+</div>
+<div class="part-navy">
+<section id="chapter-18-shop-staff-routines" class="chapter-open">
 <h1>Chapter 18: Shop Staff Routines</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 18</p>
@@ -3511,6 +3511,7 @@ categories and check twenty labels against the till.</p>
 <li>Train new staff on the systems with practical checks.</li>
 </ul>
 </div>
+</section>
 <p>The routines in this book are carried out by people: the owner,
 assistants, part-time staff and sometimes family members covering a
 shift. In a small shop, those people change shifts during the day, work
@@ -3683,8 +3684,9 @@ keep data accurate.</strong></li>
 template, and use them for one week.</p>
 </div>
 </div>
-</section>
-<section id="chapter-19-planning-the-retail-year" class="part-navy">
+</div>
+<div class="part-navy">
+<section id="chapter-19-planning-the-retail-year" class="chapter-open">
 <h1>Chapter 19: Planning the Retail Year</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 19</p>
@@ -3699,6 +3701,7 @@ template, and use them for one week.</p>
 <li>Place the year’s larger operations tasks on a calendar.</li>
 </ul>
 </div>
+</section>
 <p>The replenishment worksheet decides what to order this week. It does
 not decide how much the shop should spend on stock across a season, or
 when the big operational tasks of the year should happen. This chapter
@@ -3895,8 +3898,9 @@ comparisons.</strong></li>
 and draft your annual operations calendar.</p>
 </div>
 </div>
-</section>
-<section id="chapter-20-range-reviews-and-new-products" class="part-navy">
+</div>
+<div class="part-navy">
+<section id="chapter-20-range-reviews-and-new-products" class="chapter-open">
 <h1>Chapter 20: Range Reviews and New Products</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 20</p>
@@ -3911,6 +3915,7 @@ and draft your annual operations calendar.</p>
 <li>Trial new products with a decision rule set in advance.</li>
 </ul>
 </div>
+</section>
 <p>A shop’s range — the set of items it sells — changes over time. New
 products arrive, old ones fade, suppliers change. Without a deliberate
 process, the range grows by addition: new items are added, but few are
@@ -4027,14 +4032,16 @@ discipline does not.</p>
 next new product you consider.</p>
 </div>
 </div>
-</section>
-<h1 id="appendix-visual-guides">Appendix: Visual Guides</h1>
+</div>
+<section id="appendix-visual-guides" class="chapter-open">
+<h1>Appendix: Visual Guides</h1>
 <p>Original diagrams for this edition. They show process logic only and
 contain no data.</p>
 <figure>
 <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDIgMzE0IiB3aWR0aD0iODAyIiBoZWlnaHQ9IjMxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJSZXBsZW5pc2htZW50IGxvZ2ljIj48ZGVmcz48bWFya2VyIGlkPSJhciIgbWFya2VyV2lkdGg9IjEwIiBtYXJrZXJIZWlnaHQ9IjEwIiByZWZYPSI4IiByZWZZPSI1IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wLDAgTDEwLDUgTDAsMTAgeiIgZmlsbD0iIzRBNTM2NiIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB3aWR0aD0iODAyIiBoZWlnaHQ9IjMxNCIgZmlsbD0iI0ZGRkZGRiIvPjx0ZXh0IHg9IjI0IiB5PSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMUIyQTRBIj5SZXBsZW5pc2htZW50IGxvZ2ljPC90ZXh0Pjx0ZXh0IHg9IjI0IiB5PSI1NiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNEE1MzY2Ij5Gcm9tIHNhbGVzIGhpc3RvcnkgdG8gYW4gb3JkZXIgZGVjaXNpb24gKENoYXB0ZXIgMyk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRThFRkZCIiBzdHJva2U9IiMyRjVEQkEiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzJGNURCQSI+MS4gU2FsZXMgaGlzdG9yeTwvdGV4dD48dGV4dCB4PSIzMiIgeT0iMTI2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPkxhc3QgZWlnaHQgd2Vla3MgcGVyPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+aXRlbTsgZmxhZyBwcm9tb3Rpb248L3RleHQ+PHRleHQgeD0iMzIiIHk9IjE1OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj53ZWVrcy48L3RleHQ+PHJlY3QgeD0iMjE5IiB5PSI4MCIgd2lkdGg9IjE2NSIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0YxRUJGQSIgc3Ryb2tlPSIjNkIzRkEwIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyMzEiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNkIzRkEwIj4yLiBGb3VyLXdlZWsgYXZlcmFnZTwvdGV4dD48dGV4dCB4PSIyMzEiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5BdmVyYWdlIG9mIHRoZSBsYXN0PC90ZXh0Pjx0ZXh0IHg9IjIzMSIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPmZvdXIgd2Vla3MuPC90ZXh0PjxyZWN0IHg9IjQxOCIgeT0iODAiIHdpZHRoPSIxNjUiIGhlaWdodD0iMTE4IiByeD0iMTAiIGZpbGw9IiNGREYwRTYiIHN0cm9rZT0iI0U4NzcyRSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNDMwIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI0U4NzcyRSI+My4gUmVvcmRlciBwb2ludDwvdGV4dD48dGV4dCB4PSI0MzAiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5MZWFkLXRpbWUgZGVtYW5kIHBsdXM8L3RleHQ+PHRleHQgeD0iNDMwIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+c2FmZXR5IHN0b2NrIChvd25lciYjeDI3O3M8L3RleHQ+PHRleHQgeD0iNDMwIiB5PSIxNTgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+Y2hvaWNlKS48L3RleHQ+PHJlY3QgeD0iNjE3IiB5PSI4MCIgd2lkdGg9IjE2NSIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0U3RjVFRSIgc3Ryb2tlPSIjMUU4RTVBIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2MjkiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMUU4RTVBIj40LiBQb3NpdGlvbiBjaGVjazwvdGV4dD48dGV4dCB4PSI2MjkiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5PbiBoYW5kIHBsdXMgb24gb3JkZXI8L3RleHQ+PHRleHQgeD0iNjI5IiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+YXQgb3IgYmVsb3cgdGhlIHBvaW50OjwvdGV4dD48dGV4dCB4PSI2MjkiIHk9IjE1OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5vcmRlci48L3RleHQ+PGxpbmUgeDE9IjE4NyIgeTE9IjEzOS4wIiB4Mj0iMjE3IiB5Mj0iMTM5LjAiIHN0cm9rZT0iIzRBNTM2NiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FyKSIvPjxsaW5lIHgxPSIzODYiIHkxPSIxMzkuMCIgeDI9IjQxNiIgeTI9IjEzOS4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48bGluZSB4MT0iNTg1IiB5MT0iMTM5LjAiIHgyPSI2MTUiIHkyPSIxMzkuMCIgc3Ryb2tlPSIjNEE1MzY2IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXIpIi8+PC9zdmc+Cg==" alt="Replenishment logic" />
 <figcaption aria-hidden="true">Replenishment logic</figcaption>
 </figure>
+</section>
 <figure>
 <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDIgMzE0IiB3aWR0aD0iODAyIiBoZWlnaHQ9IjMxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJQdXJjaGFzZSBvcmRlciBhcHByb3ZhbCBnYXRlcyI+PGRlZnM+PG1hcmtlciBpZD0iYXIiIG1hcmtlcldpZHRoPSIxMCIgbWFya2VySGVpZ2h0PSIxMCIgcmVmWD0iOCIgcmVmWT0iNSIgb3JpZW50PSJhdXRvIj48cGF0aCBkPSJNMCwwIEwxMCw1IEwwLDEwIHoiIGZpbGw9IiM0QTUzNjYiLz48L21hcmtlcj48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMiIgaGVpZ2h0PSIzMTQiIGZpbGw9IiNGRkZGRkYiLz48dGV4dCB4PSIyNCIgeT0iMzQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFCMkE0QSI+UHVyY2hhc2Ugb3JkZXIgYXBwcm92YWwgZ2F0ZXM8L3RleHQ+PHRleHQgeD0iMjQiIHk9IjU2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM0QTUzNjYiPkRyYWZ0cyBuZXZlciBzZW5kIHdpdGhvdXQgYXBwcm92YWwgKENoYXB0ZXIgNCk8L3RleHQ+PHJlY3QgeD0iMjAiIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRThFRkZCIiBzdHJva2U9IiMyRjVEQkEiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzJGNURCQSI+MS4gRHJhZnQgb3JkZXI8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5Hcm91cGVkIGJ5IHN1cHBsaWVyLDwvdGV4dD48dGV4dCB4PSIzMiIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPndpdGggY29zdCBkYXRlcy48L3RleHQ+PHJlY3QgeD0iMjE5IiB5PSI4MCIgd2lkdGg9IjE2NSIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0ZERjBFNiIgc3Ryb2tlPSIjRTg3NzJFIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyMzEiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjRTg3NzJFIj4yLiBDaGVjazwvdGV4dD48dGV4dCB4PSIyMzEiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5NaW5pbXVtIG9yZGVyLCBwYWNrPC90ZXh0Pjx0ZXh0IHg9IjIzMSIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPnNpemUsIHRvdGFsczwvdGV4dD48dGV4dCB4PSIyMzEiIHk9IjE1OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5yZWNhbGN1bGF0ZWQuPC90ZXh0PjxyZWN0IHg9IjQxOCIgeT0iODAiIHdpZHRoPSIxNjUiIGhlaWdodD0iMTE4IiByeD0iMTAiIGZpbGw9IiNGMUVCRkEiIHN0cm9rZT0iIzZCM0ZBMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNDMwIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzZCM0ZBMCI+My4gQXBwcm92ZTwvdGV4dD48dGV4dCB4PSI0MzAiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5TdG9jayBsZWFkIHVwIHRvIHRoZTwvdGV4dD48dGV4dCB4PSI0MzAiIHk9IjE0MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj50aHJlc2hvbGQ7IG93bmVyIGFib3ZlPC90ZXh0Pjx0ZXh0IHg9IjQzMCIgeT0iMTU4IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPml0LjwvdGV4dD48cmVjdCB4PSI2MTciIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRTdGNUVFIiBzdHJva2U9IiMxRThFNUEiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYyOSIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxRThFNUEiPjQuIFNlbmQgYW5kIGxvZzwvdGV4dD48dGV4dCB4PSI2MjkiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5Pbmx5IHdpdGggYW4gYXBwcm92YWw8L3RleHQ+PHRleHQgeD0iNjI5IiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+cmVjb3JkLjwvdGV4dD48bGluZSB4MT0iMTg3IiB5MT0iMTM5LjAiIHgyPSIyMTciIHkyPSIxMzkuMCIgc3Ryb2tlPSIjNEE1MzY2IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXIpIi8+PGxpbmUgeDE9IjM4NiIgeTE9IjEzOS4wIiB4Mj0iNDE2IiB5Mj0iMTM5LjAiIHN0cm9rZT0iIzRBNTM2NiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FyKSIvPjxsaW5lIHgxPSI1ODUiIHkxPSIxMzkuMCIgeDI9IjYxNSIgeTI9IjEzOS4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48L3N2Zz4K" alt="Purchase order approval gates" />
 <figcaption aria-hidden="true">Purchase order approval

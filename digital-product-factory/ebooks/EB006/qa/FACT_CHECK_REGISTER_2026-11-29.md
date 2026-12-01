@@ -7,10 +7,10 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 ## Counts
 
 - Claim-bearing sentences: 59
-- Hypothetical (labelled): 5
+- Hypothetical (labelled): 6
 - Calculation-tested (tutorial figures): 6
 - Vendor or legal statements, partly checked: 33
-- Unverified: 15
+- Unverified: 14
 
 ## Register
 
@@ -68,7 +68,7 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 50 | ch12-margin-and-break-even.md | **Operating profit = gross profit − overheads = 20,000 − 12,000 = 8,000,** which is 16% of sales. | UNVERIFIED |
 | 51 | ch12-margin-and-break-even.md | Statutory accounts, tax calculations and the treatment of items such as equipment, loans and owner's drawings follow rules that differ by country; your accounta... | VENDOR-PARTLY (see note) |
 | 52 | ch12-margin-and-break-even.md | Use the management view to understand the business, not as a tax figure. | VENDOR-PARTLY (see note) |
-| 53 | ch12-margin-and-break-even.md | Below that, the business makes a loss before any other items; above it, each additional unit of sales adds 40% of its value to profit. | UNVERIFIED |
+| 53 | ch12-margin-and-break-even.md | In this book's simple example, the direct costs (materials and subcontractors) are treated as fully variable and the overheads as fully fixed, so the contributi... | HYPOTHETICAL |
 | 54 | ch12-margin-and-break-even.md | *A hypothetical catering business calculated its overall gross margin at about 40% and was surprised to find, when it split the figures, that weddings ran at a ... | HYPOTHETICAL |
 | 55 | ch12-margin-and-break-even.md | - [ ] I treat these figures as a management view, not as tax or statutory figures. | VENDOR-PARTLY (see note) |
 | 56 | ch13-fraud-red-flags-and-controls.md | From the payment list below, list for human review: (1) payments to suppliers not in the approved supplier list, (2) pairs of payments to the same supplier with... | UNVERIFIED |

@@ -14,11 +14,11 @@ Even in a business of two people, separate three roles for every AI-assisted tas
 | Checker | Compares the draft with its source and approves, corrects or rejects it. | Check their own draft for anything that reaches a customer, a payment or a legal document. |
 | Owner of the task | Decides whether the task uses AI at all, sets the rules and reviews the results monthly. | Delegate the decision to keep or stop the task. |
 
-The rule that a person should not check their own draft matters most where an error is costly. In a one-person business it is not always possible; in that case, wait at least an hour between drafting and checking, and read the output against the source line by line rather than reading it as a whole.
+The rule that a person should not check their own draft matters most where an error is costly. In a one-person business it is not always possible. A delay between drafting and checking, and reading the output against the source line by line, is an optional practice for low-risk work only; it is not equivalent to an independent check. For anything that reaches a payment, a legal document, personal data or a significant customer commitment, either arrange a check by another person (a trusted colleague, your bookkeeper or adviser) or defer the step until such a check is possible.
 
 ## C2. Introducing AI to the team in five steps
 
-People resist tools that arrive without explanation, and they misuse tools that arrive without rules. A short, deliberate introduction avoids both.
+A tool introduced without explanation or rules is easy to misunderstand or misuse. A short, deliberate introduction reduces both risks.
 
 1. **Explain the purpose in one sentence.** Name the task and the reason. For example: "We will use an assistant to draft first replies to booking questions, so that replies go out the same morning." Avoid vague statements about transforming the business.
 2. **Show the working rule.** Draft, check, decide (Chapter 1). Show one example in which the draft was wrong and the check caught it. People trust a process more when they see it fail safely.

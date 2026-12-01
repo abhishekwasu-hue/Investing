@@ -54,6 +54,7 @@ This book provides general educational guidance on marketing. Advertising rules,
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 1: The Marketing System
 
 ::: {.chapter-tag}
@@ -70,6 +71,7 @@ Learning objectives
 - Trace every claim to a source.
 :::
 
+:::
 
 Most small businesses do marketing in bursts. A post goes out, a promotion runs for a week, a few enquiries arrive, and then nothing is done for a month. The burst feels productive, but no one can say what it produced. AI makes the bursts faster, which makes the problem worse: more content in less time, with no system behind it.
 
@@ -182,6 +184,7 @@ Write the five parts for your business in one line each and name the person who 
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 2: Defining the Audience
 
 ::: {.chapter-tag}
@@ -198,6 +201,7 @@ Learning objectives
 - Choose one primary audience with a written reason.
 :::
 
+:::
 
 An audience definition is useful when it changes what you write, where you publish and what you measure. Demographic labels alone rarely do that. This chapter builds a working audience definition from behaviour, questions and objections, which AI can help organise but cannot invent.
 

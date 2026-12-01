@@ -6,10 +6,10 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 
 ## Counts
 
-- Claim-bearing sentences: 53
+- Claim-bearing sentences: 55
 - Hypothetical (labelled): 4
 - Calculation-tested (tutorial figures): 3
-- Vendor or legal statements, partly checked: 22
+- Vendor or legal statements, partly checked: 24
 - Unverified: 24
 
 ## Register
@@ -60,12 +60,14 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 42 | ch11-when-to-add-people-or-tools.md | *If the marketer can sell those 4 hours at the plannable rate of 56.47, they are worth 225.88 a week, and the net gain is 225.88 − 120 = 105.88 a week. | UNVERIFIED |
 | 43 | ch12-the-twelve-month-review.md | (3) Stop one low-value service that used about 3 hours a week. | UNVERIFIED |
 | 44 | ch13-finding-and-keeping-clients.md | List every entry whose next-action date has passed or is missing, then every entry in Proposal sent for more than 14 days. | UNVERIFIED |
-| 45 | ch14-contracts-risk-and-protection.md | This chapter explains the main areas of risk in plain terms and gives you the questions to take to a qualified lawyer, accountant or insurance adviser. | VENDOR-PARTLY (see note) |
-| 46 | ch14-contracts-risk-and-protection.md | It is general educational guidance, not legal, tax or insurance advice. | VENDOR-PARTLY (see note) |
-| 47 | ch14-contracts-risk-and-protection.md | Ask your lawyer to help you prepare a standard agreement for your main offer, then reuse it. | VENDOR-PARTLY (see note) |
-| 48 | ch14-contracts-risk-and-protection.md | The right-hand column gives questions to raise with your lawyer; it does not say what the answers should be. | VENDOR-PARTLY (see note) |
-| 49 | ch14-contracts-risk-and-protection.md | Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepte... | VENDOR-PARTLY (see note) |
-| 50 | ch14-contracts-risk-and-protection.md | Kofi asked a lawyer to review a standard agreement based on his offer specification, added a change-approval clause and a deposit, and recorded his insurance re... | VENDOR-PARTLY (see note) |
-| 51 | ch14-contracts-risk-and-protection.md | - [ ] My main offer uses a standard agreement reviewed by a qualified lawyer. | VENDOR-PARTLY (see note) |
-| 52 | ch15-building-assets-that-work-without-you.md | Products bring new obligations: consumer-protection rules for digital goods, tax on digital sales, platform terms and refund policies all vary by country. | VENDOR-PARTLY (see note) |
-| 53 | ch16-setting-up-in-ninety-days.md | - Prepare a standard agreement with a lawyer, based on the offer specification (Chapter 14). | VENDOR-PARTLY (see note) |
+| 45 | ch14-contracts-risk-and-protection.md | A sole trader or sole proprietor is generally personally responsible for the business's debts; an incorporated company owned by one person may limit that respon... | VENDOR-PARTLY (see note) |
+| 46 | ch14-contracts-risk-and-protection.md | Ask your lawyer or accountant which applies to you. | VENDOR-PARTLY (see note) |
+| 47 | ch14-contracts-risk-and-protection.md | This chapter explains the main areas of risk in plain terms and gives you the questions to take to a qualified lawyer, accountant or insurance adviser. | VENDOR-PARTLY (see note) |
+| 48 | ch14-contracts-risk-and-protection.md | It is general educational guidance, not legal, tax or insurance advice. | VENDOR-PARTLY (see note) |
+| 49 | ch14-contracts-risk-and-protection.md | Ask your lawyer to help you prepare a standard agreement for your main offer, then reuse it. | VENDOR-PARTLY (see note) |
+| 50 | ch14-contracts-risk-and-protection.md | The right-hand column gives questions to raise with your lawyer; it does not say what the answers should be. | VENDOR-PARTLY (see note) |
+| 51 | ch14-contracts-risk-and-protection.md | Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepte... | VENDOR-PARTLY (see note) |
+| 52 | ch14-contracts-risk-and-protection.md | Kofi asked a lawyer to review a standard agreement based on his offer specification, added a change-approval clause and a deposit, and recorded his insurance re... | VENDOR-PARTLY (see note) |
+| 53 | ch14-contracts-risk-and-protection.md | - [ ] My main offer uses a standard agreement reviewed by a qualified lawyer. | VENDOR-PARTLY (see note) |
+| 54 | ch15-building-assets-that-work-without-you.md | Products bring new obligations: consumer-protection rules for digital goods, tax on digital sales, platform terms and refund policies all vary by country. | VENDOR-PARTLY (see note) |
+| 55 | ch16-setting-up-in-ninety-days.md | - Prepare a standard agreement with a lawyer, based on the offer specification (Chapter 14). | VENDOR-PARTLY (see note) |

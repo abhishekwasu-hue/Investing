@@ -60,7 +60,7 @@ def enrich(num, text):
     ex = EXTRAS[str(num)]; part = part_of(num)
     lines = text.split("\n"); h1 = next(k for k, l in enumerate(lines) if l.startswith("# "))
     obj = box("objectives", "Learning objectives", "\n".join(f"- {o}" for o in ex["objectives"]))
-    head = [f"::: {{.{PART_CLASS[part]}}}", lines[h1], "", f"::: {{.chapter-tag}}\nPART {part} · CHAPTER {num}\n:::", "", obj]
+    head = [f"::: {{.{PART_CLASS[part]}}}", "::: {.chapter-open}", lines[h1], "", f"::: {{.chapter-tag}}\nPART {part} · CHAPTER {num}\n:::", "", obj, ":::"]
     body = convert_sections("\n".join(lines[h1 + 1:]))
     for key in ("figure", "figure2"):
         if key in ex:

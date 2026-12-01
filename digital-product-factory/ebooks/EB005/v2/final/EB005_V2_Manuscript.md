@@ -54,6 +54,7 @@ This book provides general educational guidance. Consumer-protection, data-prote
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 1: The Sales and Service Operating System
 
 ::: {.chapter-tag}
@@ -70,6 +71,7 @@ Learning objectives
 - Keep one shared record for every case.
 :::
 
+:::
 
 In a small business, sales and service are often run by whoever is free: a promise made on a call is not written down, a complaint sits in an inbox, and a lead goes cold because two people each thought the other was following up. The problem is not effort. It is the lack of a shared operating system: clear owners, shared standards and records that everyone can read.
 
@@ -189,6 +191,7 @@ Write the five layers with owners and list every place where a customer case is 
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 2: Lead Routing
 
 ::: {.chapter-tag}
@@ -205,6 +208,7 @@ Learning objectives
 - Check AI classification on the first twenty results.
 :::
 
+:::
 
 Routing decides who sees a lead first. Poor routing causes the common failures: a lead waits a day for an answer, two people reply to the same person, or an enquiry about a service you do not offer sits in a queue. A routing rule is a short, written decision that anyone on the team can apply the same way.
 
@@ -332,6 +336,7 @@ Write six routing rules for your enquiry channels and test them on twenty synthe
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 3: The Qualification Standard
 
 ::: {.chapter-tag}
@@ -348,6 +353,7 @@ Learning objectives
 - Review the standard quarterly against outcomes.
 :::
 
+:::
 
 A qualification standard is the written test a lead must pass before the team spends significant time on it. Without one, sellers pursue every enquiry equally, and the time goes to leads that will never buy. A good standard is short, applied the same way by everyone, and reviewed against outcomes.
 
@@ -513,6 +519,7 @@ Score ten synthetic leads on the four criteria, with a quote for every score, an
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 4: Discovery and Proposals
 
 ::: {.chapter-tag}
@@ -529,6 +536,7 @@ Learning objectives
 - Use the six-part proposal structure.
 :::
 
+:::
 
 Discovery is the conversation in which the seller learns what the lead needs, and the proposal is the written version of what the business will do. Most lost sales in small businesses are not lost on price. They are lost because the proposal answers a question the lead did not ask, or because the discovery did not find the real decision. This chapter gives a discovery guide and a proposal structure, and shows how AI can help prepare both without deciding what is promised.
 
@@ -690,6 +698,7 @@ Draft a six-part proposal from synthetic discovery notes. Mark every missing inp
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 5: Handoffs and Pipeline Discipline
 
 ::: {.chapter-tag}
@@ -706,6 +715,7 @@ Learning objectives
 - Run the weekly pipeline review.
 :::
 
+:::
 
 A handoff is the moment work or a customer passes from one person or stage to another: from enquiry to seller, from seller to service, from marketing to sales. Most lost information is lost at handoffs. The pipeline is the record of where every opportunity stands. Pipeline discipline means keeping that record accurate enough to act on, without spending the week updating it.
 
@@ -841,6 +851,7 @@ Write exit criteria for your pipeline stages and a handoff note for one syntheti
 
 
 ::: {.part-emerald}
+::: {.chapter-open}
 # Chapter 6: Service Tiers and Response Standards
 
 ::: {.chapter-tag}
@@ -857,6 +868,7 @@ Learning objectives
 - Write an acknowledgement that names the tier.
 :::
 
+:::
 
 Customers judge service by two things: how long they wait and whether the answer is right. A written service standard makes both explicit. Service tiers set different standards for different kinds of customer or request, so a small team does not promise the same thing to everyone and then fail to keep it.
 
@@ -1005,6 +1017,7 @@ Measure two weeks of response times, set a standard you achieved 80% of the time
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 7: Knowledge Base and Escalation
 
 ::: {.chapter-tag}
@@ -1021,6 +1034,7 @@ Learning objectives
 - Limit AI use to approved answers.
 :::
 
+:::
 
 A knowledge base is the set of approved answers your team and any AI assistant may use. Escalation is the route a case takes when the knowledge base does not answer it, or when the case carries risk. Together they decide whether customers get consistent answers, and whether the team knows when to stop and ask. Both need an owner and a review date.
 
@@ -1164,6 +1178,7 @@ Write five approved answers with sources and dates, and a one-page escalation ma
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 8: AI Assistants and Disclosure
 
 ::: {.chapter-tag}
@@ -1180,6 +1195,7 @@ Learning objectives
 - Apply data minimisation.
 :::
 
+:::
 
 An AI assistant that talks to customers is a service channel with its own rules. It must know its limits, it must hand over cleanly, and in many markets it must tell customers that they are dealing with an automated system. This chapter sets the boundaries for an assistant in sales or service, and the disclosure and data rules that apply. It is not legal advice: the rules on automated contact, consent and disclosure differ by country.
 
@@ -1327,6 +1343,7 @@ Write the job statement and the boundaries for an assistant, and test it with te
 
 
 ::: {.part-orange}
+::: {.chapter-open}
 # Chapter 9: Conversation Quality Control
 
 ::: {.chapter-tag}
@@ -1343,6 +1360,7 @@ Learning objectives
 - Test any AI checker against human scores first.
 :::
 
+:::
 
 Quality control is how the team knows whether the standards are being kept in practice. It is not punishment. It is a regular, small sample of conversations checked against a written scorecard, with the results used to change the process, the knowledge base or the training. The same method applies to human replies and to AI-assisted replies.
 
@@ -1494,6 +1512,7 @@ Score twenty synthetic conversations on the five items, then test an AI checker 
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 10: The 60-Day Rollout
 
 ::: {.chapter-tag}
@@ -1510,6 +1529,7 @@ Learning objectives
 - Decide keep, change or stop for each layer.
 :::
 
+:::
 
 This chapter turns the operating system into a sequence of steps for a small team. It assumes the team has read the earlier chapters and agreed the roles. Each phase ends with an exit check. If a check is not met, extend the phase rather than moving on.
 
@@ -1622,6 +1642,7 @@ Write a 60-day plan for your sales or service process with an exit check for eac
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 11: Quotes and Pricing Conversations
 
 ::: {.chapter-tag}
@@ -1638,6 +1659,7 @@ Learning objectives
 - Handle price conversations with scope options before discounts.
 :::
 
+:::
 
 In a small team, prices are often decided case by case: the person writing the quote adjusts it to the customer, the moment and their own confidence. The result is inconsistent prices, quiet discounts that nobody approved, and margins that shrink without anyone deciding they should. This chapter sets out a quoting system that keeps prices consistent, gives each person clear authority, and handles price conversations without reflexive discounting.
 
@@ -1746,6 +1768,7 @@ Write an authority table for your team and record the margin effect of the last 
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 12: Complaints and Recovery
 
 ::: {.chapter-tag}
@@ -1762,6 +1785,7 @@ Learning objectives
 - Categorise root causes and act on the largest.
 :::
 
+:::
 
 A complaint is a customer telling you, at some cost to their time, that something went wrong. Handled well, it can keep a customer who would otherwise have left quietly, and it shows the team where the system is failing. Handled badly, it turns a single mistake into a lost customer, a public review and sometimes a dispute. This chapter sets out a complaint process for a small team, with clear stages, decision authority and a record that turns complaints into improvements.
 
@@ -1885,6 +1909,7 @@ Set up a complaint log with the fields in the chapter and categorise your last t
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 13: Onboarding and Account Care
 
 ::: {.chapter-tag}
@@ -1901,6 +1926,7 @@ Learning objectives
 - Watch for signals that a customer may leave.
 :::
 
+:::
 
 The handoff note (Chapter 5) passes a new customer from sales to service. What happens in the following weeks decides whether that customer stays, buys again and recommends you. This chapter covers onboarding — the first weeks after the sale — and account care, the routine attention that keeps an existing customer relationship healthy without needing a dedicated account manager.
 
@@ -2017,6 +2043,7 @@ Write the onboarding checklist for your main offer and a care calendar for your 
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 14: The Weekly Dashboard
 
 ::: {.chapter-tag}
@@ -2033,6 +2060,7 @@ Learning objectives
 - Read measures together and agree a response for each marked one.
 :::
 
+:::
 
 Each chapter of this book introduces one or two measures. Scattered across documents, they are easy to collect and hard to use. This chapter brings them together into one weekly dashboard for sales and service: a single page that a small team reads in ten minutes and acts on. It covers which measures to include, how to define each one, how to read them together, and how to keep the dashboard honest.
 
@@ -2043,7 +2071,7 @@ Choose no more than eight measures, split between sales and service. Each needs 
 | Area | Measure | Definition |
 |---|---|---|
 | Sales | New qualified leads | Leads scoring 6 or more in the week (Chapter 3) |
-| Sales | Lead-to-call rate | Discovery calls held ÷ qualified leads, rolling four weeks |
+| Sales | Lead-to-call rate | Of the leads that became qualified in a four-week period, the share that had a discovery call (a cohort measure: it cannot exceed 100%; N/A when there are no qualified leads) |
 | Sales | Quote acceptance rate | Accepted ÷ decided quotes, rolling four weeks |
 | Sales | Stale pipeline items | Items past their next-action date at the review |
 | Service | Median hours to answer | Median across cases answered in the week (Chapter 6) |
@@ -2051,7 +2079,7 @@ Choose no more than eight measures, split between sales and service. Each needs 
 | Service | Knowledge-base gaps | Open items on the gap list (Chapter 7) |
 | Quality | Promise-safe score | Share of sampled conversations scoring YES on promise-safe (Chapter 9) |
 
-Rolling four-week figures smooth out the week-to-week noise in small numbers. Write down which measures are weekly and which are rolling.
+Rolling four-week figures smooth out the week-to-week noise in small numbers. Write down which measures are weekly and which are rolling. A rolling figure is calculated from the totals of the last four weeks; it is not the same as an average of four weekly rolling figures, so state which one you report. For ratios, define the group being measured (a cohort) so that numerator and denominator refer to the same leads or cases, and record N/A, not zero, when the denominator is zero.
 
 ## Laying out the page
 
@@ -2060,14 +2088,14 @@ Put each measure on one line with five columns: this week, last week, the four-w
 
 ## A filled dashboard
 
-The page below is a hypothetical example for one week. Only two lines are marked, because only two need a response.
+The page below is a hypothetical example for one week. Three lines are outside target; two are marked for action and one is recorded as an accepted exception with its reason.
 
 | Measure | This week | Last week | Four-week average | Target | Note |
 |---|---|---|---|---|---|
 | New qualified leads | 9 | 11 | 10 | — | Normal range |
 | Lead-to-call rate (rolling) | 48% | 55% | 54% | 60% | **Marked:** below target and falling |
 | Quote acceptance rate (rolling) | 38% | 40% | 39% | — | Stable |
-| Stale pipeline items | 4 | 3 | 3 | 0 | Two belong to one person on leave |
+| Stale pipeline items | 4 | 3 | 3 | 0 | Outside target. **Exception recorded:** two items belong to a colleague on leave; the other two are reassigned today |
 | Median hours to answer | 19 | 18 | 18 | 24 or less | Within target |
 | Share within standard | 91% | 93% | 92% | 85% | Within target |
 | Knowledge-base gaps | 7 | 4 | 4 | 5 or less | **Marked:** gap list growing after a price change |
@@ -2163,6 +2191,7 @@ Build your one-page dashboard with up to eight defined measures and use it at yo
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 15: Training the Team
 
 ::: {.chapter-tag}
@@ -2179,6 +2208,7 @@ Learning objectives
 - Use quality samples for private, specific coaching.
 :::
 
+:::
 
 The operating system in this book only works if every person on the team uses it the same way. In a small business there is rarely a training department; new people learn by watching, and habits drift as the business grows. This chapter shows how to train new and existing team members in the routing rules, qualification standard, service tiers, knowledge base and quality checks, using short, practical sessions and synthetic examples.
 
@@ -2287,6 +2317,7 @@ Write the guide for your most common conversation type and run the readiness che
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 16: Phone, Email and Messaging
 
 ::: {.chapter-tag}
@@ -2303,6 +2334,7 @@ Learning objectives
 - Handle one customer consistently across channels.
 :::
 
+:::
 
 Customers contact small businesses through several channels at once: phone calls, email, website forms, and messaging apps. The routing rules (Chapter 2) send each enquiry to the right person, but each channel also has its own habits, risks and record-keeping problems. This chapter sets practical standards for the three most common channels, so that a conversation is handled with the same care whichever way it arrives, and so that it always ends up in the shared record.
 
@@ -2409,6 +2441,7 @@ For each channel you use, write how its conversations reach the shared record, a
 
 
 ::: {.part-navy}
+::: {.chapter-open}
 # Chapter 17: Selling More to Existing Customers, Responsibly
 
 ::: {.chapter-tag}
@@ -2425,6 +2458,7 @@ Learning objectives
 - Keep AI tools to identifying and drafting, never recommending.
 :::
 
+:::
 
 Existing customers already trust you, and they are often the people most likely to buy again or buy something additional. That makes them valuable, and it also makes it easy to misuse their trust: recommending things they do not need, pressing at the wrong moment, or using service conversations as sales opportunities. This chapter sets out a responsible approach to additional sales: offer only what fits the customer's recorded goal, at a sensible moment, with clear information and no pressure.
 
@@ -2541,11 +2575,13 @@ Review ten account notes, record any fit reason for an additional product, and m
 :::
 
 
+::: {.chapter-open}
 # Appendix: Visual Guides
 
 Original diagrams for this edition. They show process logic only and contain no data.
 
 ![From enquiry to close](diagrams/eb005-enquiry-to-close.svg)
+:::
 
 ![Customer service: three lanes](diagrams/eb005-service-lanes.svg)
 

@@ -5,7 +5,7 @@ Status: **build complete; NOT approved for publication or sale.** Human editoria
 ## Measured results (rerun after the V2.1 changes)
 | Check | Result |
 |---|---|
-| Premium PDF pages | 116 |
+| Premium PDF pages | 125 (V2.1 with Appendix C; contents spacing fixed, 1 Dec 2026) |
 | Premium PDF contains 'undefined' | False |
 | Premium PDF orphaned labels | 0 |
 | Assignment boxes isolated at page top | none |
@@ -32,7 +32,7 @@ Status: **build complete; NOT approved for publication or sale.** Human editoria
 - Assignment boxes: takeaways and assignments travel together; no isolated boxes were found in the rendered PDF.
 - Chapter 5 table: narrowed to five columns.
 - Toolkit planner progress cell: a self-reference was corrected in V2.0 and re-checked.
-- Front matter: states two appendices; the prompt library, workbook, planner and toolkit are companion files.
+- Front matter: states three appendices (A tutorials, B case studies, C team adoption and AI error handling); the prompt library, workbook, planner and toolkit are companion files.
 
 ## Not tested or not done (kept explicit)
 1. **Live AI prompt tests:** not run. No model endpoint is available; a credential was not requested. The static check is not a test of model output.
@@ -41,7 +41,7 @@ Status: **build complete; NOT approved for publication or sale.** Human editoria
 4. **Core prose of every chapter:** V2.1 targeted chapters 2, 8, 9, 10, 11 and 12, and fixed two unsupported statements in chapters 1 and 7. Other chapters were reviewed and kept.
 5. **Independent review of the binary outputs:** the independent review of 29 Nov noted that binary renderings were not independently checked by the reviewer. This report's rendering checks are the producer's.
 6. **Commercial-use rights:** all figures and diagrams were made in this production run, from data read from named sources. No third-party images or fonts are included.
-7. **Author name and publishing imprint:** not printed; recorded as owner decisions.
+7. **Author name and publishing imprint:** author printed as Sharayu Gaigole (owner decision, 1 Dec 2026); imprint not printed (owner decision pending).
 8. **Publication approval:** pending the owner.
 
 ## Update, 29 Nov 2026 (checkpoint 4)

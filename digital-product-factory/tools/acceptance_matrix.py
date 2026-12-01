@@ -20,7 +20,13 @@ def layout(b):
     return len(T), sparse, cnt.most_common(1)[0][0] if cnt else None
 L = {b: layout(b) for b in BOOKS}
 # recorded test results (dated; see files named in each)
+import subprocess
+PA = {}
+for line in subprocess.run(["python3","tools/page_audit.py"],capture_output=True,text=True).stdout.splitlines():
+    c=[x.strip() for x in line.strip("|").split("|")]
+    if c and c[0].startswith("EB"): PA[c[0]]=(int(c[2]),int(c[3]))
 REC = {
+ "100 substantive A5 pages (owner definition; strict count in brackets)": {b: (f"PASS ({PA[b][0]}; strict {PA[b][1]})" if PA[b][0]>=100 else f"FAIL ({PA[b][0]}; strict {PA[b][1]})") for b in BOOKS},
  "EPUBCheck 5.4.0 (0 errors / 0 warnings)": {b: "PASS" for b in BOOKS},
  "ZIP testzip and release-manifest SHA-256": {b: "PASS" for b in BOOKS},
  "Workbook fixture tests (formulas, boundaries)": {b: ("PASS" if b in ("EB002","EB003","EB004","EB005","EB006","EB007","EB008","EB009","EB010") else "PASS (EB001 toolkit recalc, V2.1 QA)") for b in BOOKS},

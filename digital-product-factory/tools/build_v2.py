@@ -86,7 +86,7 @@ def front_md():
 
 This is the Version 2.1 premium edition of *{TITLE}*. It is written for owners and managers of small businesses who want to use AI in everyday work: replies, drafts, sorting, summaries, bookkeeping support and simple automation.
 
-Version 2.1 adds learning objectives, takeaways and assignments to every chapter; visual learning diagrams; practical tutorials for common tools (Appendix A); and hypothetical case studies (Appendix B). The organised prompt library, the printable business workbook, the 90-day planner and the editable toolkit are companion files in the same package.
+Version 2.1 adds learning objectives, takeaways and assignments to every chapter; visual learning diagrams; practical tutorials for common tools (Appendix A); hypothetical case studies (Appendix B); and team adoption with AI error handling (Appendix C). The organised prompt library, the printable business workbook, the 90-day planner and the editable toolkit are companion files in the same package.
 
 ## How to read the colour system
 
@@ -250,7 +250,7 @@ def sample_pdf():
     parts = [front_md()]
     for c in chapter_files()[:2]:
         n = int(re.search(r"ch(\d\d)-", c).group(1)); parts.append(enrich_chapter(n, Path(c).read_text()))
-    parts.append("---\n\n*This is a sample of Version 2.1. The full edition contains all 15 chapters, two appendices and the references.*")
+    parts.append("---\n\n*This is a sample of Version 2.1. The full edition contains all 15 chapters, three appendices and the references.*")
     s = TMP / "sample.md"; s.write_text("\n\n".join(parts))
     html = pandoc_html(s, TMP / "sample.html", depth=1, title=TITLE + " — Sample")
     node_render("pdf", html, out("sample"), f"{TITLE} · Sample preview")

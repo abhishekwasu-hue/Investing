@@ -9,13 +9,13 @@ Status: build complete from the validated business template; NOT approved for sa
 ## Measured results
 | Check | Result |
 |---|---|
-| PDF pages | 99 |
-| Words (PDF text) | 17607 |
+| PDF pages | 112 |
+| Words (PDF text) | 20706 |
 | 'undefined' text in PDF | False |
 | Orphaned labels (rule-based, end of page) | 0 |
 | Stray ':::' artefacts in PDF text | 0 |
 | EPUBCheck 5.4.0 | 0 errors/0 warnings (fatal 0) |
-| ZIP integrity (testzip) | OK (13 entries) |
+| ZIP integrity (testzip) | OK (14 entries) |
 | Release manifest hashes | OK (10 checked) |
 | Static prompt check (rule-based, NOT live model tests) | Total prompts checked (static): 100; pass (static): 100; review: 0 |
 

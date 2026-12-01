@@ -6,11 +6,12 @@ Three separate questions. Passing one does not imply the next.
 
 | Criterion | EB001 | EB002 | EB003 | EB004 | EB005 | EB006 | EB007 | EB008 | EB009 | EB010 |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 100 substantive A5 pages (owner definition; strict count in brackets) | PASS (116; strict 97) | FAIL (50; strict 47) | PASS (107; strict 105) | FAIL (46; strict 41) | FAIL (43; strict 37) | FAIL (44; strict 40) | FAIL (44; strict 39) | FAIL (38; strict 32) | FAIL (43; strict 37) | FAIL (43; strict 40) |
 | EPUBCheck 5.4.0 (0 errors / 0 warnings) | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
 | ZIP testzip and release-manifest SHA-256 | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
 | Workbook fixture tests (formulas, boundaries) | PASS (EB001 toolkit recalc, V2.1 QA) | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
 | Body text 10.2 pt (no shrink-to-fit) | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
-| Sparse chapter-end pages (<45 words) | FAIL (pages 115) | FAIL (pages 55) | PASS | PASS | PASS | FAIL (pages 48) | PASS | PASS | PASS | PASS |
+| Sparse chapter-end pages (<45 words) | FAIL (pages 125) | FAIL (pages 55) | PASS | PASS | PASS | FAIL (pages 48) | PASS | PASS | PASS | PASS |
 | Page-by-page human visual review at readable size | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) | FAIL (not completed; contact sheets only) |
 | Claim-level fact-check (every claim verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) | FAIL (register generated; claims not verified) |
 | Calculations and formulas (tutorial and workbook) | PASS (V2.1 QA recalc) | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
@@ -22,7 +23,7 @@ Three separate questions. Passing one does not imply the next.
 | USD pricing evidence (working band) | FAIL (too few fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) | FAIL (too few fetched rows) | FAIL (too few fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) |
 | Research register (sources with access dates) | PASS | PASS | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | PASS |
 
-Page counts (PDF): EB001 116, EB002 56, EB003 99, EB004 50, EB005 48, EB006 49, EB007 48, EB008 44, EB009 47, EB010 48
+Page counts (PDF): EB001 126, EB002 56, EB003 112, EB004 50, EB005 48, EB006 49, EB007 48, EB008 44, EB009 47, EB010 48
 
 ## B. External specialist approval (separate gates)
 

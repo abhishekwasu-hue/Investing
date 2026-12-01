@@ -6,11 +6,11 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 
 ## Counts
 
-- Claim-bearing sentences: 28
+- Claim-bearing sentences: 30
 - Hypothetical (labelled): 1
 - Calculation-tested (tutorial figures): 6
 - Vendor or legal statements, partly checked: 15
-- Unverified: 6
+- Unverified: 8
 
 ## Register
 
@@ -44,3 +44,5 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 26 | ch10-strategy-and-planning.md | **Check:** the checklist is a list of questions, not answers; no legal or tax answer is taken from the tool. | VENDOR-PARTLY (see note) |
 | 27 | ch10-strategy-and-planning.md | List the questions to answer in these areas: legal, tax, payments, language, delivery, support. | VENDOR-PARTLY (see note) |
 | 28 | ch10-strategy-and-planning.md | Do not state any legal or tax position. | VENDOR-PARTLY (see note) |
+| 29 | ch11-workflow-chains.md | Before the chain, her own records for the last ten paid jobs showed a median of 31 days. | UNVERIFIED |
+| 30 | ch11-workflow-chains.md | After three months, her records for the next ten paid jobs showed a median of 22 days. | UNVERIFIED |

@@ -4,7 +4,7 @@ All ten titles initiated at research stage, not manuscript complete. User choose
 |---|---|---|---|
 | EB001 | AI for Small Business Owners | Everyday SME workflows and safe adoption | V2.0 Premium Multicolour build complete; human QA, prompt tests and device review pending; not approved for sale |
 | EB002 | The One-Person AI Company | Solo business operating model | V2 template build complete (56 pp); human QA and publication approval pending |
-| EB003 | 100 Practical AI Workflows for Business | Tested workflow recipes | V2 template build complete (99 pp; 100 workflows); human QA and publication approval pending |
+| EB003 | 100 Practical AI Workflows for Business | Tested workflow recipes | V2 template build complete (112 pp; 100 workflows); human QA and publication approval pending |
 | EB004 | AI Marketing Playbook | Marketing content and measurement | V2 template build complete (50 pp); human QA and publication approval pending |
 | EB005 | AI-Powered Sales & Customer Service | Sales follow-up and service workflows | V2 template build complete (48 pp); human QA and publication approval pending |
 | EB006 | AI for Accounting & Business Finance | Bookkeeping assistance and human review; no tax advice | V2 template build complete (49 pp); accountant review required; publication approval pending |

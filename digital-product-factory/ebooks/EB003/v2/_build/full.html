@@ -99,6 +99,7 @@ Reporting Workflows</a></li>
 Automation and Integration Workflows</a></li>
 <li><a href="#chapter-10-strategy-and-planning-workflows" id="toc-chapter-10-strategy-and-planning-workflows">Chapter 10: Strategy
 and Planning Workflows</a></li>
+<li><a href="#chapter-11-workflow-chains" id="toc-chapter-11-workflow-chains">Chapter 11: Workflow Chains</a></li>
 <li><a href="#appendix-visual-guides" id="toc-appendix-visual-guides">Appendix: Visual Guides</a></li>
 <li><a href="#appendix-a-practical-tutorial" id="toc-appendix-a-practical-tutorial">Appendix A: Practical
 Tutorial</a></li>
@@ -2394,6 +2395,446 @@ Return the answer as short labelled sections, in plain text.</code></pre>
 </div>
 <p>Write a one-page decision memo using three synthetic facts, each with
 a source, and mark the recommendation as the owner’s decision.</p>
+</div>
+</div>
+</section>
+<section id="chapter-11-workflow-chains" class="part-navy">
+<h1>Chapter 11: Workflow Chains</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 11</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Join single workflows into an end-to-end chain with one owner.</li>
+<li>Define the fields that pass at every hand-off.</li>
+<li>Place human checkpoints before every irreversible step.</li>
+</ul>
+</div>
+<p>The first ten chapters treat each workflow as a single recipe. In a
+real business, work rarely stops at one step. An enquiry becomes a call,
+the call becomes a proposal, the proposal becomes an invoice, and the
+invoice becomes a payment to chase. Each of those steps has a recipe in
+this book. This chapter shows how to join recipes into a chain, so that
+the output of one workflow becomes the input of the next, without losing
+control of the facts on the way.</p>
+<p>A chain is not an automation. It is a written sequence of recipes,
+with a named owner, a defined hand-off between each pair of steps, and a
+human checkpoint wherever an error would reach a customer, a payment or
+a record. You can run a chain entirely by hand, with an AI assistant
+drafting at each step, long before you connect any tools. Chapter 9
+covers automation; this chapter comes first in practice, because a chain
+that does not work by hand will not work when automated.</p>
+<h2 id="why-chains-fail-when-steps-are-joined-carelessly">Why chains
+fail when steps are joined carelessly</h2>
+<p>Each workflow in this book has its own check. When workflows are
+joined, three new risks appear that no single recipe covers.</p>
+<ol type="1">
+<li><strong>Drift.</strong> A small error in step one becomes a fact in
+step two. A wrong quantity in a call summary becomes a wrong line in a
+proposal, and then a wrong invoice. Each later step trusts the earlier
+output.</li>
+<li><strong>Gaps.</strong> Information that step one had is not passed
+to step two. The customer’s stated deadline is in the call notes but not
+in the proposal brief, so the proposal promises a date nobody
+agreed.</li>
+<li><strong>Ownership loss.</strong> When three people each run one
+step, nobody owns the whole result. A complaint can be acknowledged,
+escalated and explained, and still never be resolved.</li>
+</ol>
+<p>The rules in the next section exist to stop these three failures.</p>
+<h2 id="six-rules-for-joining-workflows">Six rules for joining
+workflows</h2>
+<ol type="1">
+<li><strong>One owner per chain.</strong> Write the name of the person
+responsible for the end result, not just for each step. That person
+reviews the chain’s measure every month.</li>
+<li><strong>Hand over records, not drafts.</strong> The input to each
+step is a checked record (a table, a confirmed note, an approved
+document), never an unchecked AI draft from the previous step.</li>
+<li><strong>Name the fields that pass.</strong> For every hand-off, list
+the exact fields that move forward: for example, customer reference,
+items, quantities, agreed price, deadline. Anything not listed does not
+travel.</li>
+<li><strong>Put the human checkpoint before the irreversible
+step.</strong> The check belongs before a message is sent, a payment is
+made, a stock record is changed or a document is signed. A check after
+the irreversible step is a correction, not a control.</li>
+<li><strong>Stop on a mismatch.</strong> If a check finds a difference,
+the chain stops at that step until a person resolves it. The chain never
+continues with a known error marked “to fix later”.</li>
+<li><strong>Measure the whole chain once.</strong> Each recipe has its
+own measure, but a chain needs one end-to-end measure that the owner
+reviews: time from first contact to paid invoice, for example, or the
+share of complaints closed within the standard.</li>
+</ol>
+<h2 id="the-chain-card">The chain card</h2>
+<p>Write every chain on one card before you run it. The card is the
+chain’s equivalent of the workflow card in Chapter 9, workflow 90.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>What to write</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chain name and purpose</td>
+<td>One sentence: what starts the chain and what result ends it.</td>
+</tr>
+<tr class="even">
+<td>Owner</td>
+<td>The person accountable for the end result.</td>
+</tr>
+<tr class="odd">
+<td>Steps</td>
+<td>The workflow numbers from this book, in order.</td>
+</tr>
+<tr class="even">
+<td>Hand-off fields</td>
+<td>For each step, the fields passed to the next step.</td>
+</tr>
+<tr class="odd">
+<td>Human checkpoints</td>
+<td>The step numbers where a person must approve before the chain
+continues.</td>
+</tr>
+<tr class="even">
+<td>Stop rule</td>
+<td>What happens when a check fails, and who is told.</td>
+</tr>
+<tr class="odd">
+<td>End-to-end measure</td>
+<td>One number, with its baseline and the date recorded.</td>
+</tr>
+<tr class="even">
+<td>Review date</td>
+<td>When the owner next reviews the chain.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="ten-chains-built-from-the-recipes">Ten chains built from the
+recipes</h2>
+<p>Each chain below lists the recipes in order. The hand-offs and
+checkpoints are suggestions: adapt the fields to your own records, but
+keep the rule that a checked record, not a draft, passes between
+steps.</p>
+<h3 id="chain-1-enquiry-to-proposal">Chain 1: Enquiry to proposal</h3>
+<p><strong>Purpose:</strong> turn a new enquiry into a proposal the
+customer can accept, without promising anything that was not agreed.</p>
+<p><strong>Steps:</strong> 1 (Inbox triage into five folders), 2
+(Policy-based reply from a source note), 11 (Lead scoring from a fixed
+rubric), 14 (Call summary and next steps), 12 (Proposal first draft from
+a scope template).</p>
+<p><strong>Hand-offs:</strong> from triage, the enquiry text and the
+folder; from the first reply, the questions you asked; from scoring, the
+score and the quoted evidence; from the call summary, the confirmed
+needs, deadline and budget range; to the proposal, only the fields the
+customer confirmed on the call.</p>
+<p><strong>Human checkpoints:</strong> before the first reply is sent
+(step 2); after the call summary, when the person who took the call
+confirms it is accurate (step 14); before the proposal is sent (step
+12).</p>
+<p><strong>End-to-end measure:</strong> days from enquiry to proposal
+sent, and the share of proposals that needed a correction after
+sending.</p>
+<p><strong>Where it breaks:</strong> the proposal uses an assumption
+from the AI draft of the call summary rather than the confirmed version.
+Pass only the confirmed summary.</p>
+<h3 id="chain-2-quote-to-cash">Chain 2: Quote to cash</h3>
+<p><strong>Purpose:</strong> move from an accepted proposal to a paid
+invoice with the agreed price unchanged at every step.</p>
+<p><strong>Steps:</strong> 15 (Quote variant comparison), 46 (Quote
+margin check), 84 (Document generation from a template), 42 (Payment
+reminder schedule).</p>
+<p><strong>Hand-offs:</strong> the accepted quote version and its line
+items; the margin result; the invoice number, amount, currency and due
+date; the invoice record for the reminder schedule.</p>
+<p><strong>Human checkpoints:</strong> the margin check is approved
+before the quote is confirmed (step 46); the generated invoice is
+compared line by line with the accepted quote before it is sent (step
+84); the first cycle of reminders is sent by hand (step 42).</p>
+<p><strong>End-to-end measure:</strong> days from quote acceptance to
+payment received.</p>
+<p><strong>Where it breaks:</strong> the invoice is generated from the
+first quote version rather than the accepted one. Record the accepted
+version number on the quote and carry it to the invoice.</p>
+<h3 id="chain-3-payables">Chain 3: Payables</h3>
+<p><strong>Purpose:</strong> pay suppliers only for what was ordered and
+received, and give the bookkeeper clean records.</p>
+<p><strong>Steps:</strong> 41 (Invoice-to-purchase-order match), 48
+(Receipt data to table), 43 (Expense category suggestions for a
+bookkeeper), 47 (Payment run checklist).</p>
+<p><strong>Hand-offs:</strong> matched invoice lines with any
+differences resolved; the receipt table for smaller purchases; the
+bookkeeper’s confirmed categories; the approved payment list.</p>
+<p><strong>Human checkpoints:</strong> every invoice difference is
+resolved before it enters the payment run (step 41); the bookkeeper
+decides every category (step 43); the payment run is approved by a
+second person (step 47).</p>
+<p><strong>End-to-end measure:</strong> invoices paid with an unresolved
+difference per quarter (target zero), and invoices paid after their due
+date.</p>
+<p><strong>Where it breaks:</strong> an invoice with a quantity
+difference is paid “for now”. Rule 5 applies: the chain stops until the
+supplier confirms.</p>
+<h3 id="chain-4-order-to-delivery">Chain 4: Order to delivery</h3>
+<p><strong>Purpose:</strong> get each order from the order form to the
+customer’s door with the right items, address and date.</p>
+<p><strong>Steps:</strong> 81 (Form-to-spreadsheet intake with
+validation), 58 (Shipping address validation), 54 (Production schedule
+from orders), 55 (Delivery exceptions log), 32 (Order status reply from
+tracking facts).</p>
+<p><strong>Hand-offs:</strong> the validated order row; the confirmed
+address; the scheduled date; the exception record; the tracking facts
+used in the reply.</p>
+<p><strong>Human checkpoints:</strong> addresses flagged as incomplete
+are confirmed with the customer before scheduling (step 58); the
+schedule is approved against real capacity (step 54); status replies
+quote only tracking facts (step 32).</p>
+<p><strong>End-to-end measure:</strong> share of orders delivered by the
+promised date.</p>
+<p><strong>Where it breaks:</strong> an address marked “probably fine”
+is shipped. The validation step must return a clear pass, query or fail
+for each order.</p>
+<h3 id="chain-5-complaint-to-resolution">Chain 5: Complaint to
+resolution</h3>
+<p><strong>Purpose:</strong> acknowledge every complaint quickly,
+resolve it within the standard, and learn from the pattern.</p>
+<p><strong>Steps:</strong> 34 (Complaint acknowledgement), 39
+(Escalation summary for a manager), 37 (Refund policy explainer), 36
+(Survey comment coding), 31 (FAQ from ticket themes).</p>
+<p><strong>Hand-offs:</strong> the complaint record and its reference;
+the escalation summary with the customer’s own words; the decision and
+the policy sentence it relies on; the coded themes; the approved FAQ
+answers.</p>
+<p><strong>Human checkpoints:</strong> a person decides every refund or
+exception (step 37); a person approves new FAQ answers before they are
+published (step 31).</p>
+<p><strong>End-to-end measure:</strong> share of complaints closed
+within your standard, and repeat complaints on the same theme each
+quarter.</p>
+<p><strong>Where it breaks:</strong> the acknowledgement promises an
+outcome the policy does not allow. Acknowledge receipt and the next step
+only; the decision comes later from a person.</p>
+<h3 id="chain-6-returns-and-stock">Chain 6: Returns and stock</h3>
+<p><strong>Purpose:</strong> route returned goods correctly and keep the
+stock record true.</p>
+<p><strong>Steps:</strong> 33 (Return request triage), 59 (Returned
+items routing), 53 (Stocktake discrepancy report), 51 (Reorder point
+check).</p>
+<p><strong>Hand-offs:</strong> the return reason and condition; the
+routing decision (restock, repair, write off); the corrected stock
+count; the reorder flag.</p>
+<p><strong>Human checkpoints:</strong> condition is confirmed by a
+person who has seen the item (step 59); stock adjustments above your
+threshold are approved (step 53).</p>
+<p><strong>End-to-end measure:</strong> stock count differences found at
+the next count, by value.</p>
+<p><strong>Where it breaks:</strong> returned items are restocked before
+inspection, so damaged items are sold again. Inspection comes before the
+stock record changes.</p>
+<h3 id="chain-7-content-production">Chain 7: Content production</h3>
+<p><strong>Purpose:</strong> publish content that is accurate,
+consistent across channels and measured.</p>
+<p><strong>Steps:</strong> 91 (Competitor comparison from pages you have
+read), 21 (Blog outline from a keyword brief), 23 (Social posts from one
+update), 24 (Newsletter draft from an update list), 30 (Campaign results
+summary).</p>
+<p><strong>Hand-offs:</strong> the dated competitor notes; the approved
+outline; the published article as the single source for the posts and
+the newsletter; the results figures.</p>
+<p><strong>Human checkpoints:</strong> every factual or comparative
+claim is checked against its source before publication (steps 21, 23,
+24).</p>
+<p><strong>End-to-end measure:</strong> enquiries attributed to the
+content over the campaign period, recorded the same way each time.</p>
+<p><strong>Where it breaks:</strong> the social posts are drafted from
+the outline instead of the published article and repeat a claim that was
+removed in editing. Use the published version as the only source.</p>
+<h3 id="chain-8-new-hire-to-working-independently">Chain 8: New hire to
+working independently</h3>
+<p><strong>Purpose:</strong> bring a new team member from job advert to
+working without supervision, with the same information every time.</p>
+<p><strong>Steps:</strong> 7 (Job description from a role brief), 62
+(Interview question bank), 61 (Onboarding checklist), 64 (Training quiz
+from an SOP), 63 (Shift handover note).</p>
+<p><strong>Hand-offs:</strong> the approved role brief; the questions
+mapped to the role’s requirements; the onboarding checklist; the quiz
+results; the handover format.</p>
+<p><strong>Human checkpoints:</strong> the job description and interview
+questions are checked for fairness and for the employment rules that
+apply to you (steps 7 and 62); hiring decisions are made by people,
+never by a score.</p>
+<p><strong>End-to-end measure:</strong> weeks from start date to the
+first unsupervised shift or task, and the onboarding items still open at
+week four.</p>
+<p><strong>Where it breaks:</strong> the quiz is written from an
+out-of-date procedure. Date every procedure and use only the current
+version.</p>
+<h3 id="chain-9-month-end-reporting">Chain 9: Month-end reporting</h3>
+<p><strong>Purpose:</strong> produce a one-page monthly report the owner
+can trust and act on.</p>
+<p><strong>Steps:</strong> 74 (Data cleaning rules), 72 (Pivot summary
+request with checks), 44 (Monthly variance explanation), 73 (Dashboard
+narrative), 79 (One-page management report).</p>
+<p><strong>Hand-offs:</strong> the cleaned data with the rules applied;
+the summary totals reconciled to the source; the variance list with
+explanations; the narrative; the final report.</p>
+<p><strong>Human checkpoints:</strong> totals in the summary are
+reconciled to the source system before any narrative is written (step
+72); explanations of variances are confirmed by the person responsible
+for each line (step 44).</p>
+<p><strong>End-to-end measure:</strong> corrections made to the report
+after it was circulated (target zero).</p>
+<p><strong>Where it breaks:</strong> the narrative explains a movement
+that is really a data error. Reconcile first; explain second.</p>
+<h3 id="chain-10-quarterly-planning">Chain 10: Quarterly planning</h3>
+<p><strong>Purpose:</strong> turn the owner’s notes into a quarter’s
+objectives, with risks and decisions recorded.</p>
+<p><strong>Steps:</strong> 92 (SWOT from owner notes), 95 (Risk
+register), 94 (Quarterly objectives draft), 98 (Roadmap from a backlog),
+97 (Decision memo).</p>
+<p><strong>Hand-offs:</strong> the SWOT points with their source notes;
+the risks with owners; the objectives with measures; the sequenced
+roadmap; the decision memo.</p>
+<p><strong>Human checkpoints:</strong> every objective and every
+decision is the owner’s; AI drafts are labelled as drafts until the
+owner signs them off (steps 94 and 97).</p>
+<p><strong>End-to-end measure:</strong> objectives met at quarter end,
+as a share of those set.</p>
+<p><strong>Where it breaks:</strong> targets with no basis in data
+appear in the objectives. Mark unsupported targets TO CONFIRM, as
+workflow 94 requires.</p>
+<figure>
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MDggNDc4IiB3aWR0aD0iNzA4IiBoZWlnaHQ9IjQ3OCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJIb3cgYSB3b3JrZmxvdyBjaGFpbiBydW5zIj48ZGVmcz48bWFya2VyIGlkPSJhciIgbWFya2VyV2lkdGg9IjEwIiBtYXJrZXJIZWlnaHQ9IjEwIiByZWZYPSI4IiByZWZZPSI1IiBvcmllbnQ9ImF1dG8iPjxwYXRoIGQ9Ik0wLDAgTDEwLDUgTDAsMTAgeiIgZmlsbD0iIzRBNTM2NiIvPjwvbWFya2VyPjwvZGVmcz48cmVjdCB3aWR0aD0iNzA4IiBoZWlnaHQ9IjQ3OCIgZmlsbD0iI0ZGRkZGRiIvPjx0ZXh0IHg9IjI0IiB5PSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMUIyQTRBIj5Ib3cgYSB3b3JrZmxvdyBjaGFpbiBydW5zPC90ZXh0Pjx0ZXh0IHg9IjI0IiB5PSI1NiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjNEE1MzY2Ij5DaGVja2VkIHJlY29yZHMgcGFzcyBmb3J3YXJkOyBhIHBlcnNvbiBhcHByb3ZlcyBiZWZvcmUgYW55dGhpbmcgaXJyZXZlcnNpYmxlPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI4MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0U4RUZGQiIgc3Ryb2tlPSIjMkY1REJBIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMiIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMyRjVEQkEiPjEuIENoZWNrZWQgcmVjb3JkIGluPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+QSBjb25maXJtZWQgbm90ZSwgdGFibGUgb3I8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjE0MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5hcHByb3ZlZCBkb2N1bWVudCBzdGFydHM8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjE1OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj50aGUgc3RlcC48L3RleHQ+PHJlY3QgeD0iMjU0IiB5PSI4MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0YxRUJGQSIgc3Ryb2tlPSIjNkIzRkEwIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyNjYiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNkIzRkEwIj4yLiBBSSBkcmFmdHM8L3RleHQ+PHRleHQgeD0iMjY2IiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+VGhlIHJlY2lwZSBkcmFmdHMgdGhlIG5leHQ8L3RleHQ+PHRleHQgeD0iMjY2IiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+b3V0cHV0IGZyb20gdGhlIHJlY29yZDwvdGV4dD48dGV4dCB4PSIyNjYiIHk9IjE1OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5vbmx5LjwvdGV4dD48cmVjdCB4PSI0ODgiIHk9IjgwIiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRkRGMEU2IiBzdHJva2U9IiNFODc3MkUiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjUwMCIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNFODc3MkUiPjMuIEh1bWFuIGNoZWNrcG9pbnQ8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+QSBwZXJzb24gY2hlY2tzIGJlZm9yZSBhbnk8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+c2VuZCwgcGF5bWVudCBvciByZWNvcmQ8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIxNTgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+Y2hhbmdlLjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjQ0IiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRTZFQUYyIiBzdHJva2U9IiMxQjJBNEEiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyIiB5PSIyNjgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFCMkE0QSI+NC4gSXJyZXZlcnNpYmxlIHN0ZXA8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjI5MCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5TZW5kLCBwYXksIHNpZ24gb3IgY2hhbmdlPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIzMDYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+c3RvY2sgb25seSBhZnRlciBhcHByb3ZhbC48L3RleHQ+PHJlY3QgeD0iMjU0IiB5PSIyNDQiIHdpZHRoPSIyMDAiIGhlaWdodD0iMTE4IiByeD0iMTAiIGZpbGw9IiNFN0Y1RUUiIHN0cm9rZT0iIzFFOEU1QSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMjY2IiB5PSIyNjgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFFOEU1QSI+NS4gUmVjb3JkIHBhc3NlcyBvbjwvdGV4dD48dGV4dCB4PSIyNjYiIHk9IjI5MCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5MaXN0ZWQgZmllbGRzIG1vdmUgdG8gdGhlPC90ZXh0Pjx0ZXh0IHg9IjI2NiIgeT0iMzA2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPm5leHQgc3RlcC4gQSBtaXNtYXRjaDwvdGV4dD48dGV4dCB4PSIyNjYiIHk9IjMyMiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5zdG9wcyB0aGUgY2hhaW4uPC90ZXh0PjxsaW5lIHgxPSIyMjIiIHkxPSIxMzkuMCIgeDI9IjI1MiIgeTI9IjEzOS4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48bGluZSB4MT0iNDU2IiB5MT0iMTM5LjAiIHgyPSI0ODYiIHkyPSIxMzkuMCIgc3Ryb2tlPSIjNEE1MzY2IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXIpIi8+PGxpbmUgeDE9IjU4OC4wIiB5MT0iMjAwIiB4Mj0iMTIwLjAiIHkyPSIyNDIiIHN0cm9rZT0iIzRBNTM2NiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FyKSIvPjxsaW5lIHgxPSIyMjIiIHkxPSIzMDMuMCIgeDI9IjI1MiIgeTI9IjMwMy4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48L3N2Zz4K" alt="Figure 11.1: How a workflow chain runs, with checkpoints before irreversible steps." />
+<figcaption aria-hidden="true">Figure 11.1: How a workflow chain runs,
+with checkpoints before irreversible steps.</figcaption>
+</figure>
+<h2 id="the-control-set-for-automated-chains">The control set for
+automated chains</h2>
+<p>When a chain has run by hand for at least one full review cycle and
+its measure is stable, you may automate parts of it (Chapter 9). Three
+recipes then become mandatory for every automated chain:</p>
+<ul>
+<li><strong>Workflow 89 (Test cases for a workflow):</strong> write test
+cases for the whole chain, not only for each step. Include a case where
+step one produces a mismatch, and confirm the chain stops.</li>
+<li><strong>Workflow 87 (Error alert design):</strong> every automated
+step that can fail sends a one-line alert to the chain owner, naming the
+chain, the step and the record.</li>
+<li><strong>Workflow 90 (Workflow documentation card):</strong> keep the
+chain card and each step’s card together, with the date of the last
+test.</li>
+</ul>
+<p>Automate the steps that move records between systems first. Keep the
+human checkpoints manual. An automated chain that skips a checkpoint is
+a different chain and needs a new card.</p>
+<h2 id="choosing-your-first-chain">Choosing your first chain</h2>
+<p>Do not start with the most impressive chain. Start with the one where
+errors are cheap to catch and the measure is easy to record.</p>
+<ol type="1">
+<li><strong>List the chains that touch your work.</strong> Most
+businesses will recognise three or four of the ten above.</li>
+<li><strong>Score each from 1 to 3 on three questions:</strong> how
+often does this process run each week; how much time does it take; how
+costly is an error that reaches a customer or a payment. Prefer a chain
+with a high frequency, a high time cost, and a low or medium error cost
+for your first attempt.</li>
+<li><strong>Check that every recipe in the chain is already working on
+its own.</strong> If one step is new to you, run it alone first, as the
+earlier chapters describe.</li>
+<li><strong>Run the chain by hand for a full cycle</strong> (a month for
+monthly chains, four weeks for weekly ones), recording the end-to-end
+measure.</li>
+<li><strong>Review with the owner.</strong> Keep, change or stop the
+chain, and write the reason on the card.</li>
+</ol>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical two-person interior-fitting business (“Linen &amp;
+Oak”, a fictional name) chose Chain 2, quote to cash, because invoices
+were often sent days after a job and occasionally at the wrong price.
+The owner wrote the chain card with herself as owner and set the
+end-to-end measure as days from quote acceptance to payment received.
+Before the chain, her own records for the last ten paid jobs showed a
+median of 31 days. The figures are invented for illustration.</em></p>
+<p><em>In the first month, the margin check (step 46) found one quote
+where materials had risen since the quote was drafted; she revised it
+before confirming. At step 84, the line-by-line comparison caught one
+invoice generated from an older quote version. She added the accepted
+version number to the quote template so that it travelled to the
+invoice. After three months, her records for the next ten paid jobs
+showed a median of 22 days. She noted that the improvement could not be
+credited to the chain alone, because two of the ten customers were
+repeat clients who always paid quickly. She kept the chain and added a
+review date.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each chain has a card with one named
+owner.</label></li>
+<li><label><input type="checkbox"></input>Only checked records pass between
+steps; drafts never do.</label></li>
+<li><label><input type="checkbox"></input>Hand-off fields are listed for every
+step.</label></li>
+<li><label><input type="checkbox"></input>Human checkpoints sit before every
+irreversible step.</label></li>
+<li><label><input type="checkbox"></input>A failed check stops the chain until
+a person resolves it.</label></li>
+<li><label><input type="checkbox"></input>One end-to-end measure has a
+recorded baseline and a review date.</label></li>
+<li><label><input type="checkbox"></input>Automated chains have test cases,
+error alerts and documentation cards.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Passing an AI draft forward as if it were a record.</strong>
+The next step treats it as fact.</li>
+<li><strong>A checkpoint after the payment, the message or the stock
+change.</strong> It catches errors too late.</li>
+<li><strong>Many owners and no owner.</strong> Each step has a name; the
+result has none.</li>
+<li><strong>Automating before the chain works by hand.</strong>
+Automation spreads an untested process faster.</li>
+<li><strong>Measuring each step but not the whole.</strong> Every step
+can improve while the customer waits longer.</li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Only checked records pass between steps; drafts never do.</li>
+<li>A failed check stops the chain until a person resolves it.</li>
+<li>Measure the whole chain once, not only each step.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write a chain card for one of the ten chains using synthetic records.
+List the hand-off fields, mark the checkpoints and record a baseline for
+the end-to-end measure.</p>
 </div>
 </div>
 </section>

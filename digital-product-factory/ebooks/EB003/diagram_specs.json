@@ -84,5 +84,37 @@
     "color": "emerald"
    }
   ]
+ },
+ {
+  "id": "eb003-chain-checkpoints",
+  "title": "How a workflow chain runs",
+  "subtitle": "Checked records pass forward; a person approves before anything irreversible",
+  "steps": [
+   {
+    "title": "Checked record in",
+    "text": "A confirmed note, table or approved document starts the step.",
+    "color": "royal"
+   },
+   {
+    "title": "AI drafts",
+    "text": "The recipe drafts the next output from the record only.",
+    "color": "purple"
+   },
+   {
+    "title": "Human checkpoint",
+    "text": "A person checks before any send, payment or record change.",
+    "color": "orange"
+   },
+   {
+    "title": "Irreversible step",
+    "text": "Send, pay, sign or change stock only after approval.",
+    "color": "navy"
+   },
+   {
+    "title": "Record passes on",
+    "text": "Listed fields move to the next step. A mismatch stops the chain.",
+    "color": "emerald"
+   }
+  ]
  }
 ]

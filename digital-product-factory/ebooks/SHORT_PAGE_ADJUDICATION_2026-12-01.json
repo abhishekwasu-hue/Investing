@@ -1,78 +1,13 @@
 {
- "EB002": {
-  "pdf": "EB002_V2_Premium_Ebook.pdf",
-  "sha256": "f871fc93e6beee131e365af150a5d771dc8a1364e60ef0c497f7b2c8f1b70986",
-  "reviewed": "2026-12-01",
-  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
-  "exclude": [],
-  "confirmed": [
-   10,
-   21,
-   33,
-   51,
-   56,
-   62,
-   68
-  ],
-  "notes": "All short pages carry boxes, tables or diagrams. Chapter-end white space remains where the next chapter opening is kept together (layout note)."
- },
- "EB003": {
-  "pdf": "EB003_V2_Premium_Ebook.pdf",
-  "sha256": "1748cd99e0bded91b1f05c28aaeb5b5495702b77c7768bf19aa7e4a408481558",
-  "reviewed": "2026-12-01",
-  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
-  "exclude": [],
-  "confirmed": [
-   66,
-   105,
-   106
-  ],
-  "notes": "All short pages carry boxes, tables or diagrams. Chapter-end white space remains where the next chapter opening is kept together (layout note)."
- },
- "EB004": {
-  "pdf": "EB004_V2_Premium_Ebook.pdf",
-  "sha256": "806ca75f0680d26723370daa6d3aebcb0b2abe147738ea29a7efd5db168d2b65",
-  "reviewed": "2026-12-01",
-  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
-  "exclude": [],
-  "confirmed": [
-   19,
-   24,
-   30,
-   37,
-   44,
-   50,
-   57,
-   59,
-   61,
-   67,
-   78,
-   84,
-   96,
-   97
-  ],
-  "notes": "All short pages carry boxes, tables or diagrams. Chapter-end white space remains where the next chapter opening is kept together (layout note)."
- },
- "EB005": {
-  "pdf": "EB005_V2_Premium_Ebook.pdf",
-  "sha256": "156748ad449b46e0090721b90fdff52970f746ba438897697b1147d9763a1120",
-  "reviewed": "2026-12-01",
-  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
-  "exclude": [],
-  "confirmed": [
-   14,
-   27,
-   77
-  ],
-  "notes": "All short pages carry boxes, tables or diagrams. Chapter-end white space remains where the next chapter opening is kept together (layout note)."
- },
  "EB001": {
   "pdf": "EB001_V2_Premium_Multicolour_Ebook.pdf",
-  "sha256": "bc65b1a20a698bf39be5ec6e7786f5c3c1f23208cae0f4d0510e7c72a8e4b789",
+  "sha256": "fff4748e24257639ee47760d9a4794e1d686bbbcd570a69a971567d3e71440a2",
   "reviewed": "2026-12-02",
   "method": "rendered contact sheets at 40-45 dpi, each page inspected",
   "exclude": [
-   111
+   106,
+   112,
+   122
   ],
   "confirmed": [
    11,
@@ -90,71 +25,81 @@
    77,
    83,
    88,
-   105
+   119
   ],
-  "notes": "Page 111 holds only four lines (end of Appendix B). Chapter-end box pages count; their white space is a layout note (EB001 keeps chapters on new pages)."
+  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings. Excluded 106 (one small sources table), 112 (two short paragraphs), 122 (three closing lines): too little content to count."
  },
- "EB007": {
-  "pdf": "EB007_V2_Premium_Ebook.pdf",
-  "sha256": "264c53e40447d83928ad1623796d251782feadb62a6d7176aefc7f4545c53a72",
+ "EB002": {
+  "pdf": "EB002_V2_Premium_Ebook.pdf",
+  "sha256": "0301ceab35a0a7f39dd81ef83dbf29b1cbc330bf157c64c217149f038eac4ed0",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   10,
+   34,
+   63,
+   69,
+   82,
+   95
+  ],
+  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
+ },
+ "EB003": {
+  "pdf": "EB003_V2_Premium_Ebook.pdf",
+  "sha256": "fe044c7306c47e4d2cb74ea00cd29adc1813f9f5465aa46004a7d178ff646cca",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   66,
+   105,
+   106
+  ],
+  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
+ },
+ "EB004": {
+  "pdf": "EB004_V2_Premium_Ebook.pdf",
+  "sha256": "72c70baab168858398bb89ef047a04561b7a2accd58c42d95a5a2a670f15fb34",
   "reviewed": "2026-12-02",
   "method": "rendered contact sheets at 40-45 dpi, each page inspected",
   "exclude": [],
   "confirmed": [
    9,
-   11,
-   15,
+   20,
+   25,
    31,
+   38,
    45,
-   50,
-   59,
-   72,
-   76,
-   99
-  ],
-  "notes": "All short pages carry checklists, warnings, takeaways, tables or the visual-guides diagram."
- },
- "EB008": {
-  "pdf": "EB008_V2_Premium_Ebook.pdf",
-  "sha256": "35aa07327feef319ea607781917e8f10acd3204c319dea31c7617a7e2f488498",
-  "reviewed": "2026-12-02",
-  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
-  "exclude": [],
-  "confirmed": [
-   8,
-   18,
-   31,
-   56,
+   51,
+   58,
    60,
-   65
+   62,
+   68,
+   79,
+   97,
+   98
   ],
-  "notes": "Rendered contact sheet at 50 dpi after the final rebuild, each short page inspected (8, 18, 31, 56, 60, 65): all are chapter-end pages carrying the implementation-checklist, common-mistakes, key-takeaways and practical-assignment boxes, consistent with the EB003 precedent. No stranded headings."
+  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
  },
- "EB009": {
-  "pdf": "EB009_V2_Premium_Ebook.pdf",
-  "sha256": "01579564c2c9bdf31a0b28cadda3ddebd0cdda8f67a7bfd350837b58be7bcbf0",
+ "EB005": {
+  "pdf": "EB005_V2_Premium_Ebook.pdf",
+  "sha256": "039a2f192ec7bf16f13c5ffbe8bca4153a5b55b9d828f27db8f275aa87dcae7e",
   "reviewed": "2026-12-02",
   "method": "rendered contact sheets at 40-45 dpi, each page inspected",
   "exclude": [],
   "confirmed": [
-   23,
-   34,
-   44,
-   57,
-   61,
-   65,
-   70,
-   82,
-   86,
-   102,
-   103,
-   104
+   28,
+   39,
+   79,
+   93,
+   98
   ],
-  "notes": "Rendered contact sheets at 45 dpi after the final rebuild, each short page inspected (23, 34, 44, 57, 61, 65, 70, 82, 86, 102, 103, 104): chapter-end pages carry the implementation-checklist, common-mistakes, key-takeaways and practical-assignment boxes; page 102 carries the closing note with boxes; pages 103-104 carry the visual-guide diagrams. Consistent with the EB003 precedent. No stranded headings."
+  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
  },
  "EB006": {
   "pdf": "EB006_V2_Premium_Ebook.pdf",
-  "sha256": "7ca0cc475d1ca185e1fca34b21f43a147a73e6babec3d13ba3b95003d2a4480d",
+  "sha256": "bccf5008e0015cd850b8f6919dc79bc04bf9e9a4b4fda78b6d5a39f4e71dde6a",
   "reviewed": "2026-12-02",
   "method": "rendered contact sheets at 40-45 dpi, each page inspected",
   "exclude": [],
@@ -167,24 +112,82 @@
    91,
    100
   ],
-  "notes": "After the AI finance review corrections and rebuild: rendered contact sheet at 45 dpi, each short page inspected (10, 29, 46, 72, 86, 91, 100): chapter-end pages carry the checklist, common-mistakes, key-takeaways and practical-assignment boxes; page 100 carries an assignment, the visual-guides opening and the month-end diagram. Consistent with the EB003 precedent. No stranded headings."
+  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
  },
- "EB010": {
-  "pdf": "EB010_V2_Premium_Ebook.pdf",
-  "sha256": "29c53e2ca980762fff5ceb8b4ee2507940640bd703a2a774df954c37fcaff940",
+ "EB007": {
+  "pdf": "EB007_V2_Premium_Ebook.pdf",
+  "sha256": "275dfc4fb2d31f439e9b9ae27162e1850bc7b28b80b96209d921370b4eefd20f",
   "reviewed": "2026-12-02",
   "method": "rendered contact sheets at 40-45 dpi, each page inspected",
   "exclude": [],
   "confirmed": [
-   8,
-   19,
-   29,
+   10,
+   12,
+   16,
+   32,
+   56,
    73,
-   78,
-   91,
-   96,
+   77,
    100
   ],
-  "notes": "After the AI tax and legal review corrections and rebuild: rendered contact sheet at 45 dpi, each short page inspected (8, 19, 29, 73, 78, 91, 96, 100): chapter-end pages carry the checklist, common-mistakes, key-takeaways and practical-assignment boxes; pages 78, 96 and 100 also carry the next chapter opening. Page 19's takeaway corrected to match TAX-03 before final rebuild. No stranded headings."
+  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
+ },
+ "EB008": {
+  "pdf": "EB008_V2_Premium_Ebook.pdf",
+  "sha256": "6de4aa3540f5b0e2a91d10ecd3287f65dd847e3c8f704ee3604b5b97041a1c16",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   9,
+   19,
+   32,
+   57,
+   61,
+   66
+  ],
+  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
+ },
+ "EB009": {
+  "pdf": "EB009_V2_Premium_Ebook.pdf",
+  "sha256": "3a9fdf8b896cec24646c29857f783e97136d72dfe048040eb0e49fa48f247c24",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   9,
+   24,
+   35,
+   45,
+   58,
+   62,
+   66,
+   71,
+   83,
+   87,
+   103,
+   104,
+   105
+  ],
+  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
+ },
+ "EB010": {
+  "pdf": "EB010_V2_Premium_Ebook.pdf",
+  "sha256": "6e1920399a2f58a3bd8d198e85f7d2592f0277011115b9ee22d25aabe3757cec",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   9,
+   20,
+   26,
+   31,
+   75,
+   80,
+   93,
+   98,
+   102
+  ],
+  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
  }
 }

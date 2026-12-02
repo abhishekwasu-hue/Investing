@@ -48,7 +48,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services in this production environment. Each prompt is marked untested in the book and in the prompt library. Record your own test results with the Prompt Testing Tracker in the toolkit.
+Prompts in this edition have **not** been run against live AI services by the author. Each prompt is marked untested in the book and in the prompt library. Record your own test results with the Prompt Testing Tracker in the toolkit.
 
 ## Hypothetical examples
 
@@ -60,7 +60,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 This book provides general educational guidance. It is not legal, tax, accounting, financial or investment advice. Prices and tool features are dated snapshots that must be checked on vendor websites. Trademarks belong to their owners; mention of a tool does not imply endorsement.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}
@@ -131,10 +131,10 @@ This example is hypothetical. Priya's figures are illustrative; measure your own
 ## What the research says about adoption, and what it does not say
 
 
-![Figure 1.2 — Share of 2,121 small business owners using AI by function. Bookipi 2026, self-reported, collected October 2025. Verified primary source.](diagrams/11-chart-function-use.svg)
+![Figure 1.2 — Share of 2,121 small businesses using AI by function. Bookipi 2026, self-reported, collected October 2025. Verified primary source.](diagrams/11-chart-function-use.svg)
 
 - The Federal Reserve Bank of San Francisco's 2026 brief on its 2024 Small Business Credit Survey reports that **nearly 40% of respondents** said they were using or planning to use AI. The brief describes this as a qualitative baseline from survey respondents, not a weighted estimate for all small businesses.
-- A 2026 survey by Bookipi of 2,121 small business owners in 17 industries, collected in October 2025, found the highest use in marketing (36.2%) and customer service (36.1%), and lower use in finance (16.4%), inventory (10.9%) and HR (6.4%). It is a self-reported survey, and the sample is not stated to be representative of all small businesses.
+- A 2026 survey by Bookipi of 2,121 small businesses in 17 industries, collected in October 2025, found the highest use in marketing (36.2%) and customer service (36.1%), and lower use in finance (16.4%), inventory (10.9%) and HR (6.4%). It is a self-reported survey, and the sample is not stated to be representative of all small businesses.
 
 Among the owners surveyed, use was concentrated in a few functions. These are self-reported survey results from respondents; they say nothing certain about your sector, and they do not show that AI will improve your profit. Chapter 14 explains how to measure that for yourself.
 

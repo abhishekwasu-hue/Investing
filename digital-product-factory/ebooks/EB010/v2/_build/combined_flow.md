@@ -3148,6 +3148,11 @@ Sources were accessed between 28 November and 2 December 2026. Published survey 
 7. Press Information Bureau, "Curbing Cyber Frauds in Digital India", 8 October 2025: national cybercrime helpline 1930 and portal cybercrime.gov.in.
 8. Central Goods and Services Tax Act, 2017 and CGST Rules, 2017 (CBIC consolidated copies): invoice particulars (rule 46), credit and debit notes (section 34), responsibility for returns (section 48), e-way bills and documents in transit (rules 138 and 138A).
 9. Google Sheets function list (support.google.com/docs/table/25273) and Microsoft's Excel functions (alphabetical) page (support.microsoft.com), accessed 2 December 2026: MAX, COUNT and IF are listed on both.
+10. Consumer Protection (E-Commerce) Rules, 2020 (India), Gazette text: duties of sellers on marketplaces, including on reviews.
+11. Central Consumer Protection Authority, Guidelines for Prevention of Misleading Advertisements and Endorsements for Misleading Advertisements, 2022 (consumeraffairs.nic.in).
+12. Advertising Standards Council of India, The ASCI Code (ascionline.in).
+13. WhatsApp Business Messaging Policy (business.whatsapp.com/policy), opt-in and opt-out requirements; read on the day you act.
+14. Reserve Bank of India, circular RBI/2024-25/18 on the Key Facts Statement for loans and advances (rbi.org.in).
 
 # Glossary
 

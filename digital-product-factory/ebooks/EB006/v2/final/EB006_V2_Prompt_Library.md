@@ -1,8 +1,8 @@
-# EB006 V2 Prompt Library (extracted from the book)
+# AI for Accounting & Business Finance: Prompt Library
 
-Every prompt was copied from the book. None has been run against a live AI service in this environment. Record your own test results. Before pasting any prompt, follow its input-safety line.
+Every prompt below is copied from the book, with the chapter it comes from. None was tested against a live AI service before publication, so record your own results as you use them. Before pasting any prompt, follow its input-safety line.
 
-## Prompt 1 (source: ch02-ai-tools-and-limits.md)
+## Prompt 1 (Chapter 2: AI Tools in Bookkeeping, and Their Limits)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -10,18 +10,18 @@ Chart of accounts (use only these categories): [paste list with definitions]. Fo
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 2 (source: ch02-ai-tools-and-limits.md)
+## Prompt 2 (Chapter 2: AI Tools in Bookkeeping, and Their Limits)
 
 ```
 Here are two totals from my records: bank statement total [amount] and ledger total [amount], for the period [dates]. Calculate the difference and show the arithmetic. List the types of item that commonly cause such a difference (for example, timing of payments, bank charges), without assuming which applies. Do not adjust any figure.
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 3 (source: ch03-document-capture-and-review.md)
+## Prompt 3 (Chapter 3: Document Capture and Review)
 
 ```
 From the document text below, extract: Date, Supplier name, Invoice number, Net amount, Tax amount, Total, Currency. If a field is not visible, write "NOT VISIBLE". Check that net plus tax equals total; write YES or NO. Do not decide the category. Document text: [paste]
@@ -29,9 +29,9 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 4 (source: ch04-bank-reconciliation.md)
+## Prompt 4 (Chapter 4: Bank Reconciliation)
 
 ```
 Match these bank lines to ledger lines. A match needs the same amount and a date within three days; the description may differ. For each bank line, give the matching ledger line ID, or write "NO MATCH" with the reason. Show the amounts for each proposed match. Do not adjust any balance. Bank lines: [paste]. Ledger lines: [paste]
@@ -39,18 +39,18 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 5 (source: ch05-receivables-and-collections.md)
+## Prompt 5 (Chapter 5: Receivables and Collections)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write a reminder for invoice [number], amount [amount and currency], due [date], [days] days overdue. Under 80 words. Use only these facts. Do not add late fees or interest unless these terms say so: [paste terms or NONE]. Use a polite, firm tone.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 6 (source: ch06-payables-and-expenses.md)
+## Prompt 6 (Chapter 6: Payables and Expenses)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -58,9 +58,9 @@ Compare these three documents. Purchase order: [paste lines]. Confirmation: [pas
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 7 (source: ch07-month-end-close.md)
+## Prompt 7 (Chapter 7: The Month-End Close)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -68,9 +68,9 @@ From these reconciled figures for [month], write a one-page management summary: 
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 8 (source: ch08-reporting-and-cash-view.md)
+## Prompt 8 (Chapter 8: Reporting and the Cash View)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -79,31 +79,31 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 9 (source: ch10-controls-audit-trail-and-privacy.md)
+## Prompt 9 (Chapter 10: Controls, Audit Trail and Privacy)
 
 ```
 Scan the text below for: bank account numbers, card numbers, national identification numbers, email addresses, phone numbers, and salary figures. For each, show the line number and the type of data, and replace the value with [REDACTED]. Return the redacted text. Text: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 10 (source: ch11-budgets-and-variance.md)
+## Prompt 10 (Chapter 11: Budgets and Variance)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 For each budget line below whose variance is more than [threshold] percent, write one sentence explaining the variance using only the notes provided. If there is no note for a line, write NO EXPLANATION PROVIDED. Show the variance arithmetic. Do not suggest tax treatment. Lines: [paste] Notes: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 11 (source: ch13-fraud-red-flags-and-controls.md)
+## Prompt 11 (Chapter 13: Fraud Red Flags and Controls)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From the payment list below, list for human review: (1) payments to suppliers not in the approved supplier list, (2) pairs of payments to the same supplier with the same amount within 14 days, (3) payments outside the normal payment-run dates. Do not judge whether any payment is fraudulent. Payment list: [paste] Approved suppliers: [paste] Payment-run dates: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.

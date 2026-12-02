@@ -2,7 +2,7 @@
 
 This book is a catalogue of 100 business workflows. Each workflow is a short, repeatable recipe: when to use it, the steps, the human check, one measure, and a prompt you can adapt.
 
-It is organised by business function so you can go straight to the area that matters. It does not repeat the general method of EB001 (how to choose and use AI in a small business); it assumes you have that basis, or that you can judge the examples for yourself.
+It is organised by business function so you can go straight to the area that matters. It does not repeat the general method of *AI for Small Business Owners* (how to choose and use AI in a small business); it assumes you have that basis, or that you can judge the examples for yourself.
 
 **How to use it.** Pick one workflow from the chapter that matches your work. Run it on three real examples, check every output, record the time taken, and only then add it to your routine. Do not run several workflows at the same time.
 
@@ -42,7 +42,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results as you test them: the prompt, the date, the tool, the result and any corrections are enough.
 
 # Copyright and disclaimer
 
@@ -50,7 +50,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 This book provides general educational guidance. Workflows touching money, employment, customer data or legal documents require the human review and professional advice described in each workflow.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}

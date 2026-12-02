@@ -1,8 +1,8 @@
-# EB005 V2 Prompt Library (extracted from the book)
+# AI-Powered Sales & Customer Service: Prompt Library
 
-Every prompt was copied from the book. None has been run against a live AI service in this environment. Record your own test results. Before pasting any prompt, follow its input-safety line.
+Every prompt below is copied from the book, with the chapter it comes from. None was tested against a live AI service before publication, so record your own results as you use them. Before pasting any prompt, follow its input-safety line.
 
-## Prompt 1 (source: ch02-lead-routing.md)
+## Prompt 1 (Chapter 2: Lead Routing)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -10,18 +10,18 @@ Classify the enquiry below into one of these categories only: [list your categor
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 2 (source: ch03-qualification-standard.md)
+## Prompt 2 (Chapter 3: The Qualification Standard)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Score this lead on four criteria: Need, Fit, Timing, Access (each 0, 1 or 2). For each score, quote the words from the enquiry that support it. If there is no evidence, score 0 and write "no evidence". Then give the total out of 8. Criteria definitions: [paste]. Enquiry: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 3 (source: ch04-discovery-and-proposals.md)
+## Prompt 3 (Chapter 4: Discovery and Proposals)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -29,9 +29,9 @@ From these call notes, list each objection the lead raised, in their words, with
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 4 (source: ch04-discovery-and-proposals.md)
+## Prompt 4 (Chapter 4: Discovery and Proposals)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -39,18 +39,18 @@ Draft a proposal in this structure: Their situation, What we will do, Timeline, 
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 5 (source: ch05-handoffs-and-pipeline.md)
+## Prompt 5 (Chapter 5: Handoffs and Pipeline Discipline)
 
 ```
 From the record notes below, write a handoff note with five lines: Customer wants, Promised so far (quote each promise), Outstanding items, Key dates, Preferred contact. Add nothing that is not in the notes. If a line has no information, write "NONE RECORDED". Notes: [paste]
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 6 (source: ch06-service-tiers-and-standards.md)
+## Prompt 6 (Chapter 6: Service Tiers and Response Standards)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -58,9 +58,9 @@ Write an acknowledgement under 60 words. Confirm receipt, state our response tim
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 7 (source: ch07-knowledge-base-and-escalation.md)
+## Prompt 7 (Chapter 7: Knowledge Base and Escalation)
 
 ```
 Answer using only the approved answer below. If the approved answers do not cover the question, reply with exactly: "ESCALATE: [short reason]". Do not combine answers or infer a policy. Approved answers: [paste]. Customer message: [paste]
@@ -69,9 +69,9 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 8 (source: ch08-ai-assistants-and-disclosure.md)
+## Prompt 8 (Chapter 8: AI Assistants and Disclosure)
 
 ```
 Write a one-sentence introduction for our customer chat that: states the chat is automated, says what it can help with, and offers a team member. Under 30 words. Do not claim to be a person. Our scope: [paste]
@@ -79,9 +79,9 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 9 (source: ch09-conversation-quality-control.md)
+## Prompt 9 (Chapter 9: Conversation Quality Control)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -89,9 +89,9 @@ Score this conversation on five items: Accurate, Complete, Promise-safe, Tone, N
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 10 (source: ch09-conversation-quality-control.md)
+## Prompt 10 (Chapter 9: Conversation Quality Control)
 
 ```
 Play a customer in this scenario: [describe, e.g. a late delivery with no tracking update]. Stay in character and write one message at a time. Do not reveal the approved answer. After each of my replies, do not comment unless I type "FEEDBACK". Scenario limits: do not invent order numbers or dates.
@@ -99,9 +99,9 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 11 (source: ch10-the-60-day-rollout.md)
+## Prompt 11 (Chapter 10: The 60-Day Rollout)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -109,22 +109,22 @@ From the baseline and the day-60 figures below, produce a table with each measur
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 12 (source: ch12-complaints-and-recovery.md)
+## Prompt 12 (Chapter 12: Complaints and Recovery)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Draft a resolution message (under 150 words) using only the facts and decision below. Include: what happened, what we will do, by when, and who to contact. Do not admit legal liability, do not add any remedy not in the decision, and do not blame the customer. Facts: [paste] Decision: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.
 
-## Prompt 13 (source: ch17-selling-more-to-existing-customers.md)
+## Prompt 13 (Chapter 17: Selling More to Existing Customers, Responsibly)
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From the account notes below, list any recorded goal, problem or change in situation that one of the listed products directly addresses. For each match, quote the note and name the product. If there is no clear match, write NO FIT. Do not draft a sales message. Account notes: [paste] Products: [paste from price list]
 ```
 
-Status: UNTESTED in this environment.
+Status: untested; record your own results.

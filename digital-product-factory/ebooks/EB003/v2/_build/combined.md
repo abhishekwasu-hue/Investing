@@ -2,7 +2,7 @@
 
 This book is a catalogue of 100 business workflows. Each workflow is a short, repeatable recipe: when to use it, the steps, the human check, one measure, and a prompt you can adapt.
 
-It is organised by business function so you can go straight to the area that matters. It does not repeat the general method of EB001 (how to choose and use AI in a small business); it assumes you have that basis, or that you can judge the examples for yourself.
+It is organised by business function so you can go straight to the area that matters. It does not repeat the general method of *AI for Small Business Owners* (how to choose and use AI in a small business); it assumes you have that basis, or that you can judge the examples for yourself.
 
 **How to use it.** Pick one workflow from the chapter that matches your work. Run it on three real examples, check every output, record the time taken, and only then add it to your routine. Do not run several workflows at the same time.
 
@@ -42,7 +42,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results as you test them: the prompt, the date, the tool, the result and any corrections are enough.
 
 # Copyright and disclaimer
 
@@ -50,7 +50,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 This book provides general educational guidance. Workflows touching money, employment, customer data or legal documents require the human review and professional advice described in each workflow.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}
@@ -653,7 +653,7 @@ Learning objectives
 
 :::
 
-Marketing workflows create many drafts from few facts. The risk is volume without accuracy: claims drift, statistics appear that no one verified, and tone becomes generic. Each workflow below uses only the facts you supply and ends with a review that checks claims against those facts. Strategy and channel planning are covered in EB004.
+Marketing workflows create many drafts from few facts. The risk is volume without accuracy: claims drift, statistics appear that no one verified, and tone becomes generic. Each workflow below uses only the facts you supply and ends with a review that checks claims against those facts. Strategy and channel planning are covered in *AI Marketing Playbook*.
 
 ## 21. Blog outline from a keyword brief
 
@@ -861,7 +861,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 **Steps:** 1) Paste the review. 2) Ask for a reply under 80 words that thanks, addresses any concern with a stated policy, and offers an offline channel for complaints. 3) Post after your check.
 
-**Check:** no reply admits fault or offers compensation unless your policy states it; complaints are escalated (see EB001, Chapter 8).
+**Check:** no reply admits fault or offers compensation unless your policy states it; complaints are escalated (see *AI for Small Business Owners*, Chapter 8).
 
 **Measure:** response time to reviews and the number of repeat complaints.
 
@@ -945,7 +945,7 @@ Learning objectives
 
 :::
 
-Customer service workflows deal directly with people who are often waiting or unhappy. Accuracy and tone matter more here than speed alone. Each workflow uses fixed policy facts, and sends anything outside those facts to a person. The broader service model is in EB001, Chapter 8; the workflows here are specific tasks.
+Customer service workflows deal directly with people who are often waiting or unhappy. Accuracy and tone matter more here than speed alone. Each workflow uses fixed policy facts, and sends anything outside those facts to a person. The broader service model is in *AI for Small Business Owners*, Chapter 8; the workflows here are specific tasks.
 
 ## 31. FAQ from ticket themes
 
@@ -1236,7 +1236,7 @@ Learning objectives
 
 :::
 
-These workflows support money work: matching documents, drafting reminders, explaining movements and checking arithmetic. They do not decide tax treatment, payroll, credit or investment. Every output that affects a payment or a filing goes to a person, and anything that needs professional judgement is marked for review by a qualified accountant or adviser. EB006 covers bookkeeping in depth; EB001 Chapter 9 covers general finance.
+These workflows support money work: matching documents, drafting reminders, explaining movements and checking arithmetic. They do not decide tax treatment, payroll, credit or investment. Every output that affects a payment or a filing goes to a person, and anything that needs professional judgement is marked for review by a qualified accountant or adviser. *AI for Accounting & Business Finance* covers bookkeeping in depth; *AI for Small Business Owners*, Chapter 9 covers general finance.
 
 ## 41. Invoice-to-purchase-order match
 
@@ -1526,7 +1526,7 @@ Learning objectives
 
 :::
 
-Operations workflows keep physical or scheduled work moving: stock counts, orders, deliveries, production plans and supplier performance. Errors here become shortages, delays and refunds. Each workflow uses records you supply, and every stock or order figure is recalculated before action. The general operations method is in EB001, Chapter 10.
+Operations workflows keep physical or scheduled work moving: stock counts, orders, deliveries, production plans and supplier performance. Errors here become shortages, delays and refunds. Each workflow uses records you supply, and every stock or order figure is recalculated before action. The general operations method is in *AI for Small Business Owners*, Chapter 10.
 
 ## 51. Reorder point check
 
@@ -2404,7 +2404,7 @@ Learning objectives
 
 :::
 
-Automation workflows connect a trigger, a step and a result, often across apps. The main risk is not the first run but the silent failure and the wrong recipient. Each workflow here is written as a design card: trigger, check, human approval point and log. Test each one with a normal case, a missing field, a duplicate and a case that must go to a human before switching it on (see EB001, Chapter 12).
+Automation workflows connect a trigger, a step and a result, often across apps. The main risk is not the first run but the silent failure and the wrong recipient. Each workflow here is written as a design card: trigger, check, human approval point and log. Test each one with a normal case, a missing field, a duplicate and a case that must go to a human before switching it on (see *AI for Small Business Owners*, Chapter 12).
 
 ## 81. Form-to-spreadsheet intake with validation
 

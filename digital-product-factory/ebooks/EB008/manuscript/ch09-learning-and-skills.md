@@ -26,6 +26,19 @@ Return the answer as short labelled sections, in plain text.
 
 At the end of the 30 days, test yourself on the goal. If you can perform the observable action without help, record the date and move to the next skill. If not, extend the goal or change the method.
 
+## A ninety-day learning plan
+
+*Hypothetical example:* an owner wants to learn to build simple spreadsheet models for pricing.
+
+| Weeks | Focus | Practice | Evidence of progress |
+|---|---|---|---|
+| 1–3 | Basic formulas and references | Rebuild the capacity sheet from EB002 from a blank file | Sheet matches the original's results |
+| 4–6 | Conditional formulas and checks | Add input checks that refuse blanks and negatives | Five test inputs behave as expected |
+| 7–9 | Scenarios | Build a price-sensitivity table | Results recalculated by hand for two rows |
+| 10–12 | Apply to own business | Model next year's pricing | Model reviewed with an adviser or peer |
+
+Two learning blocks of 45 minutes a week are enough for a plan like this. Use an AI tool to explain formulas and to generate practice questions, but check each explanation by testing it in the sheet.
+
 ## Hypothetical example
 
 *A hypothetical bakery-consultant ("Grace Mensah", a fictional name) set the goal of building a cash-flow forecast in her spreadsheet without help. She used two learning blocks a week and a tutoring prompt. After four weeks, she could build the forecast, and she recorded the date and the official spreadsheet help page she had checked for one function.*

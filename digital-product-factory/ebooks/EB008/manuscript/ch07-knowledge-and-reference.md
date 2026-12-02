@@ -28,6 +28,26 @@ Return the answer as short labelled sections, in plain text.
 
 A decision log is a dated list with four fields: the decision, the options considered, the reason, and the date to review it. Review each entry at the time it falls due, and mark it as confirmed, changed or reversed. This log is the most valuable reference you will keep, because it records your own reasoning.
 
+## A reference note, written properly
+
+A reference note is useful later only if it records where the information came from and when. A simple format:
+
+- **Title:** what the note is about, in words you will search for.
+- **Source:** the link, document or person, and the date you read it.
+- **Summary:** three to five lines in your own words.
+- **Quote:** the exact sentence that matters, if any, in quotation marks.
+- **Use:** why you saved it and where you might use it.
+
+AI summaries can draft the summary line, but the source, the date and any quotation must be copied from the original. A summary without a source is not reference material; it is a rumour you wrote down.
+
+## The decision log, filled in
+
+| Date | Decision | Options considered | Reason | Review date | Outcome at review |
+|---|---|---|---|---|---|
+| (date) | Raise the standard package price by 10% at renewal | Keep price; raise 10%; raise 20% | Costs rose; clients reported no price concerns | In three months | (filled at review) |
+
+Review entries on their review date (Chapter 10). Marking decisions as confirmed, changed or reversed turns the log into a record of what you have learned about your own judgement.
+
 ## Hypothetical example
 
 *A hypothetical editor ("Nadia Ferreira", a fictional name) had about 400 saved articles and no way to find them. She set up three folders, added link and date to each saved item, and kept a decision log. When a client asked why she recommended a particular format, she found the decision entry from six months earlier, with the reason and the source she had used.*

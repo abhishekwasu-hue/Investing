@@ -130,5 +130,21 @@
    99
   ],
   "notes": "All short pages carry checklists, warnings, takeaways, tables or the visual-guides diagram."
+ },
+ "EB008": {
+  "pdf": "EB008_V2_Premium_Ebook.pdf",
+  "sha256": "35aa07327feef319ea607781917e8f10acd3204c319dea31c7617a7e2f488498",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   8,
+   18,
+   31,
+   56,
+   60,
+   65
+  ],
+  "notes": "Rendered contact sheet at 50 dpi after the final rebuild, each short page inspected (8, 18, 31, 56, 60, 65): all are chapter-end pages carrying the implementation-checklist, common-mistakes, key-takeaways and practical-assignment boxes, consistent with the EB003 precedent. No stranded headings."
  }
 }

@@ -43,6 +43,22 @@ The numbered list makes the check fast: any "NOT IN FACTS" line must be removed 
 4. Edit the tone for the audience.
 5. Record in the card the date of the check and any error found.
 
+## A delegation card, filled in
+
+**Task:** draft the weekly client update email from my project notes.
+
+**Inputs allowed:** this week's project notes (client names replaced by project codes), the update template, last week's update for tone. Not allowed: client contact details, prices, contract terms.
+
+**Output format:** under 200 words; three headings (done this week, next week, decisions needed); plain language.
+
+**Checks:** every date and deliverable matches the project plan; no commitment is added that is not in my notes; client names restored only by me, at the end.
+
+**Owner:** me; last checked on the date shown.
+
+## Measuring whether delegation saves time
+
+*Hypothetical example:* writing the weekly update by hand took about 45 minutes. With the card, drafting takes 15 minutes (pasting notes and reading the draft) and checking takes 10 minutes, 25 minutes in total. The saving is 20 minutes a week, roughly 80 minutes over four weeks. Record the times for the first month. If checking regularly finds errors that take longer to fix than the saving, the card needs better inputs or the task should go back to manual.
+
 ## Hypothetical example
 
 *A hypothetical events planner ("Ayo Bankole", a fictional name) used a delegation card for proposal drafts. The checklist revealed that the tool had given a venue capacity figure that was not in her notes. She removed it, added the venue's published figure after checking the venue's page, and updated the card to require a fact list before drafting.*

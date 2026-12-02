@@ -109,3 +109,12 @@ Evidence and implementation instructions: reviews/2026-11-29_CHECKPOINT4_EVIDENC
 | Q33 | Audit reports confirmed and provisional pages separately and fails closed below 100 confirmed. tools/record_adjudication.py records adjudications against the current PDF hash. EB001 and EB007 re-adjudicated after rebuild. | IMPLEMENTED |
 | Q36 | Coherent chapter openings kept; whitespace accepted only after readable review (open under Q37). | IMPLEMENTED (pending Q37) |
 
+
+## Producer implementation — 2 Dec 2026, EB008 expansion (100-page gate)
+| ID | Implementation and evidence | Status |
+|---|---|---|
+| EB008-expand | Chapters 1–10 deepened with worked tools (diagnosis table and worked triage; workbook audit and audit comparison; capture routes; worked priority example; focus planning and interruption log; filled delegation card and time saving; reference note and decision log; writing session; 90-day learning plan; worked monthly review). Twelve chapters added (11 messages, 12 meetings, 13 weekly and quarterly planning, 14 decisions, 15 delegating to people, 16 tool stack and data hygiene, 17 sustainable pace, 18 admin and money routines, 19 projects, 20 protecting data with AI tools, 21 routines, 22 clients and scope). Appendix B rewritten with five fuller hypothetical cases. No vendor or product claims; health, legal, tax and data-protection points are directed to qualified advisers. | IMPLEMENTED |
+| EB008-arith | 41/41 worked figures recomputed (ebooks/EB008/qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md). One slip corrected before commit: chapter 5 said 20 planned blocks in one month at four a week; now five weeks. | IMPLEMENTED |
+| EB008-gate | 108 rendered pages; 103 confirmed substantive (strict 97); six short chapter-end box pages visually adjudicated against the current PDF hash; no stranded headings; EPUBCheck 0/0; ZIP and manifest OK; fixtures 118/118. | IMPLEMENTED |
+| Q37 | Readable-page review of EB008 still to be done with the other books. | OPEN |
+| Q-EB008-pronouns | Hypothetical cases use invented characters only; no real persons described. Proposed default: keep. | PROPOSED (reviewer may override) |

@@ -36,6 +36,18 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Keep a short list of phrases that are yours and phrases you never use, and check drafts against it. Generic phrasing is a sign that the thinking has been outsourced.
 
+## A writing session, step by step
+
+A sixty-minute session for a client article might run:
+
+1. **Ten minutes, no tools:** write the one-sentence point of the piece and three supporting points in your own words.
+2. **Ten minutes:** ask the tool for an outline from your points only, and for questions a reader might ask.
+3. **Twenty-five minutes:** draft each section yourself, using the outline; ask the tool to suggest clearer wording for any paragraph you find hard.
+4. **Ten minutes:** check every fact, figure and name against its source; remove anything you cannot source.
+5. **Five minutes:** read it aloud once; cut what you would not say.
+
+The order matters: thinking first, tool second. Starting with a full AI draft tends to produce a piece that sounds plausible but says little that is yours.
+
 ## Hypothetical example
 
 *A hypothetical consultant ("Diego Morales", a fictional name) wrote a three-sentence summary of each newsletter before using any tool. He noticed that drafts generated from a prompt alone tended to be broader than his three sentences. He kept the three-sentence step and used the tool only to check clarity, and the number of his newsletter drafts that needed a full rewrite fell in his own count.*

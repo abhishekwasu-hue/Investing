@@ -9,7 +9,19 @@
   "7": "III",
   "8": "III",
   "9": "III",
-  "10": "IV"
+  "10": "IV",
+  "11": "IV",
+  "12": "IV",
+  "13": "IV",
+  "14": "IV",
+  "15": "IV",
+  "16": "IV",
+  "17": "IV",
+  "18": "IV",
+  "19": "IV",
+  "20": "IV",
+  "21": "IV",
+  "22": "IV"
  },
  "1": {
   "objectives": [
@@ -140,5 +152,161 @@
    "The exit check decides whether the system is working."
   ],
   "assignment": "Complete your first monthly review and the 90-day exit check, and choose one change for next month."
+ },
+ "11": {
+  "objectives": [
+   "Process messages in fixed sessions.",
+   "Give every message one of four decisions.",
+   "Build checked templates for recurring replies."
+  ],
+  "takeaways": [
+   "A read but undecided message is the most expensive kind.",
+   "State a reply standard so contacts know what to expect.",
+   "Watch for message time moving into unlogged checking."
+  ],
+  "assignment": "Set two or three message sessions for next week, write templates for your three most common replies, and record message hours."
+ },
+ "12": {
+  "objectives": [
+   "Apply three questions before holding a meeting.",
+   "Run kept meetings with a purpose, agenda and recorded actions.",
+   "Use AI note-takers only with consent and checking."
+  ],
+  "takeaways": [
+   "Information sharing is usually faster in writing.",
+   "Every action needs one owner and a date.",
+   "Review recurring meetings monthly."
+  ],
+  "assignment": "List your recurring meetings and decide keep, shorten, reduce or stop for each."
+ },
+ "13": {
+  "objectives": [
+   "Link goals, projects, tasks and next actions.",
+   "Run a thirty-minute weekly plan.",
+   "Check project hours against capacity each quarter."
+  ],
+  "takeaways": [
+   "A plan that lists everything is not a plan.",
+   "Every active project needs a next action.",
+   "Write down what you are not doing this quarter."
+  ],
+  "assignment": "Hold your first weekly plan and complete a capacity check for the coming quarter."
+ },
+ "14": {
+  "objectives": [
+   "Sort decisions by how easily they can be reversed.",
+   "Use options, criteria and a pre-mortem for hard decisions.",
+   "Learn from the decision log."
+  ],
+  "takeaways": [
+   "Match deliberation to the stakes.",
+   "Compare at least three options.",
+   "Check every AI-stated fact against a source."
+  ],
+  "assignment": "Take one pending hard-to-reverse decision through the six-step process and record it in the decision log."
+ },
+ "15": {
+  "objectives": [
+   "Choose the right first tasks to delegate to a person.",
+   "Write a delegation brief with purpose, standard and limits.",
+   "Hand over in stages with checks."
+  ],
+  "takeaways": [
+   "Trust is built in steps.",
+   "Give personal, minimal access and remove it when work ends.",
+   "Write recurring corrections into the brief."
+  ],
+  "assignment": "Write a brief for one recurring task you could hand to a person and plan the four handover stages."
+ },
+ "16": {
+  "objectives": [
+   "Map each function of the system to one tool.",
+   "Trial tools against needs, data terms and export.",
+   "Keep files named, backed up and secure."
+  ],
+  "takeaways": [
+   "One place for each kind of information.",
+   "An untested backup is not a backup.",
+   "Review tools and costs quarterly."
+  ],
+  "assignment": "List every tool and subscription you use, map them to the six functions, and test one backup restore."
+ },
+ "17": {
+  "objectives": [
+   "Write working limits and protect slack.",
+   "Recognise early warning signs in your own records.",
+   "Reduce load deliberately when signs persist."
+  ],
+  "takeaways": [
+   "Do not fill every hour the system frees.",
+   "Several signs for several weeks mean the load is too high.",
+   "Plan time off each quarter."
+  ],
+  "assignment": "Write your working limits into your calendar and list the warning signs you will check at each monthly review."
+ },
+ "18": {
+  "objectives": [
+   "Gather routine admin into one weekly block.",
+   "Keep a one-page money view.",
+   "Use AI tools for admin drafting without delegating money decisions."
+  ],
+  "takeaways": [
+   "Invoice when work finishes, not at month end.",
+   "Plan with the cautious figure.",
+   "Never paste bank or identity details into a tool."
+  ],
+  "assignment": "Set your weekly admin block, build the one-page money view and send any overdue reminders."
+ },
+ "19": {
+  "objectives": [
+   "Write a one-page project brief.",
+   "Plan milestones with estimates and a margin.",
+   "Close projects on purpose with lessons recorded."
+  ],
+  "takeaways": [
+   "No brief, no start.",
+   "Review risks at every weekly plan.",
+   "Small requests after close-out are new work."
+  ],
+  "assignment": "Write a brief, milestone table and risk list for your next project."
+ },
+ "20": {
+  "objectives": [
+   "Sort information into four classes.",
+   "Redact before pasting and check tools' data terms.",
+   "Respond to a mistaken share calmly and quickly."
+  ],
+  "takeaways": [
+   "When unsure, use the stricter class.",
+   "Deleting a conversation may not remove every copy.",
+   "Re-check data terms each quarter."
+  ],
+  "assignment": "Classify the information you handle, write the rule for each class, and read and date the data terms of your main AI tool."
+ },
+ "21": {
+  "objectives": [
+   "Start routines small and attach them to fixed points.",
+   "Keep a one-mark-a-day record.",
+   "Recover after a miss and adjust failing routines."
+  ],
+  "takeaways": [
+   "A small routine that runs beats a large one that stops.",
+   "Never miss twice in a row.",
+   "Change a routine before dropping it."
+  ],
+  "assignment": "Write each of your routines as 'after X, I do Y' and start a one-mark-a-day record."
+ },
+ "22": {
+  "objectives": [
+   "Agree written working terms with each client.",
+   "Handle change requests openly with options.",
+   "Decline requests clearly and helpfully."
+  ],
+  "takeaways": [
+   "Terms agreed at the start are easier than limits added later.",
+   "Record every change decision in writing.",
+   "Review regular clients quarterly with records."
+  ],
+  "assignment": "Draft working terms for one current client and a template for declining a request."
  }
 }

@@ -36,6 +36,14 @@ Here are my questions for this batch (numbered). For each, give a short answer, 
 Return the answer as short labelled sections, in plain text.
 ```
 
+## Planning focus blocks for a week
+
+Decide how many focus blocks you need, then place them before the week fills. *Hypothetical example:* an owner needs about six hours of uninterrupted work a week for client reports and proposals. She plans four blocks of 90 minutes: Monday and Wednesday mornings, Tuesday and Thursday afternoons, the times her records show she is least interrupted. Messages are closed during blocks (the message routine is in Chapter 11). Over five weeks she records whether each planned block happened: 14 of the 20 planned blocks took place, a 70% hit rate. The six missed blocks were all lost to meetings booked into them, so the next step is to mark blocks as busy in the shared calendar.
+
+## Logging interruptions for a week
+
+Unlogged interruptions are often larger than they feel (the audit comparison in Chapter 2 is an example). For one week, keep a tally next to your desk: each interruption gets one mark, with a letter for its source (M for message, C for colleague, P for phone, S for self — checking something unprompted). At the end of the week, the largest letter tells you where to act first. Self-interruptions are common and are addressed by closing tools during blocks, not by willpower.
+
 ## Hypothetical example
 
 *A hypothetical copywriter ("Lena Park", a fictional name) started with one 60-minute focus block. Her time audit showed that messages were checked about 25 times a day. She moved to two fixed message checks and an urgent list of three clients. In the following week, her log showed fewer switches between tasks, in her own count, and her completed must-finish items rose from two to three on most days.*

@@ -177,3 +177,7 @@ Older entries in this file are a dated history. Where they conflict with this se
 - EB001 Appendix C consistency and restart rule; QA heading and hashes. EB007 price floor rounded up (19.24), absolute variance threshold with fixtures (harness 118/118), sell-through on units available, contribution relabelled with guards. QA reports regenerated for current metadata.
 - Page gate (confirmed only, fails closed): EB001 114, EB002 101, EB003 108, EB004 101, EB005 100, EB006 101, EB007 103 PASS; EB008 33, EB009 36, EB010 39 FAIL.
 
+
+## 2 Dec 2026 milestone: EB008 passes the 100-page gate
+- EB008: chapters 1–10 deepened; twelve chapters added (messages, meetings, planning, decisions, delegating to people, tool stack, sustainable pace, admin and money, projects, data protection with AI tools, routines, clients and scope); Appendix B rewritten with five cases. 108 rendered pages; 103 confirmed substantive (strict 97). Arithmetic 41/41. EPUBCheck 0/0; ZIP and manifest OK; fixtures 118/118.
+- Gate status (confirmed, fails closed): EB001–EB008 PASS; EB009 36, EB010 39 FAIL.

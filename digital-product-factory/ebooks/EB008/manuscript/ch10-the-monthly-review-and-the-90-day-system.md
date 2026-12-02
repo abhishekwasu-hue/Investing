@@ -35,10 +35,19 @@ From the two time audits below (categories and hours for each), produce a table:
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
+## A worked monthly review
+
+*Hypothetical example:* at the end of a month, an owner's review notes read:
+
+1. **Capture:** 22 items in the inbox at the start of the review, 0 at the end; 3 items older than two weeks, all given a decision.
+2. **Time:** messages and email fell from 21% to 12% of logged time, but unlogged interruptions rose (Chapter 2's comparison). Largest change noted.
+3. **Focus:** 14 of 20 planned focus blocks held; the three must-finish items completed on 15 of 20 working days.
+4. **Delegation:** one error found in the weekly update (a wrong date); the card now says "check every date against the project plan".
+5. **Decisions:** one decision due for review (price rise); marked confirmed.
+6. **Next month:** one change only — mark focus blocks as busy in the shared calendar.
+
+The review took about fifty minutes. Keeping notes in the same six-point form each month makes trends visible across a quarter.
+
 ## Hypothetical example
 
 *A hypothetical marketing freelancer ("Rafael Costa", a fictional name) completed the 90-day rollout. His second audit showed messages falling from 21 percent to 12 percent of logged time. His exit check passed on all four points, with triage recorded on 84 percent of working days. He chose the next change for the coming month: moving his admin to a fixed Friday block.*
-
-## Closing note
-
-A productive day is one in which the most important work was done, the time was measured, and the tools served the work rather than the other way round. The system in this book is small on purpose. It is meant to be kept, not admired.

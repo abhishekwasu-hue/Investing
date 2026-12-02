@@ -31,6 +31,25 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Brief: [describe the task in two sentences]. Facts you may use (only these): [paste]. Output: [format, length]. After the output, list any statement that needs checking before I use it, and the reason. Do not add facts not in the list.
 ```
 
+## Applying the priority rules: a worked example
+
+*Hypothetical example.* After triage, an owner has six items to schedule this week. Applying the three rules in order:
+
+| Item | Real external deadline? | Value to the business (one line) | Effort | Order |
+|---|---|---|---|---|
+| Client report | Friday | Paid work; client waiting | 4 h | 1 |
+| Tax documents to accountant | Thursday | Avoids a penalty risk | 1 h | 2 |
+| Proposal for a new client | No | Possible new income | 3 h | 3 |
+| Update website services page | No | Supports enquiries | 2 h | 4 |
+| Tidy the shared drive | No | Saves search time later | 2 h | 6 |
+| Draft a newsletter | No | Keeps past clients in touch | 1 h | 5 |
+
+Items with real deadlines come first, nearest deadline first (rule 1); then by written value (rule 2); and between the newsletter (1 h) and the drive tidy (2 h), which the owner judged of similar value, the newsletter goes first because it takes less time (rule 3). The one-line value statements make the order checkable later.
+
+## When everything feels urgent
+
+If more than three items claim to be urgent every day for a week, the problem is usually upstream: commitments made without checking capacity, or deadlines set by others without negotiation. Record each "urgent" item's source for a week. The pattern tells you which conversation to have, and with whom.
+
 ## Hypothetical example
 
 *A hypothetical consultant ("Samuel Dube", a fictional name) triaged his inbox each morning at 9:00 for two weeks. He noticed that items marked "do now" were often questions from clients that could have been scheduled, while items he delegated were often incomplete briefs. He added a rule: any "do now" item that takes more than five minutes becomes "schedule", and every delegated item needs a brief of three lines before it leaves the inbox.*

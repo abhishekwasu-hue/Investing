@@ -35,6 +35,25 @@ Here is my capture list (one item per line, unsorted). Group the items into: Cal
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
+## Choosing the inbox
+
+The capture inbox can be a notes app, a task app, a paper notebook or an email folder. The tool matters less than three properties: you can add to it in under ten seconds from wherever you are; everything ends up in one place, even if it arrives through several routes; and you can process it top to bottom in a single session. Test a candidate for a week before committing. If you find yourself writing tasks somewhere else "just this once", the inbox is too slow to reach.
+
+## Capture routes, mapped
+
+List every route by which work reaches you, and decide how each one feeds the inbox.
+
+| Route | How it reaches the inbox |
+|---|---|
+| Email | Flag or forward actionable messages to the inbox; file the rest |
+| Messaging apps | Copy actionable messages into the inbox the same day |
+| Meetings | Actions written straight into the inbox at the end of the meeting |
+| Phone calls | One line per call in the inbox immediately after |
+| Ideas while away from the desk | Voice note or quick text, moved to the inbox at the next triage |
+| Paper and post | Photographed or noted, then filed |
+
+The aim is not to remove routes, which other people choose, but to make sure each one ends in the same place.
+
 ## Hypothetical example
 
 *A hypothetical florist-supplies owner ("Mina Okoro", a fictional name) kept tasks in four apps and on paper. She moved every open item into one notebook over two days, writing each as a single line. The first list had 83 items; after triage, 31 remained as active. She kept the notebook as the only place for new items for the next month.*

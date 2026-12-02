@@ -29,6 +29,33 @@ Every item ends in one of four states:
 
 No item stays without one of these outcomes. "Maybe later" is not an outcome.
 
+## Diagnosing your own system in fifteen minutes
+
+Before building anything, check which of the four failure patterns applies to you. Answer each question with yes or no, honestly, for the last two weeks.
+
+| Question | If yes, the likely pattern |
+|---|---|
+| Did you find a task you had forgotten until someone chased it? | Capture is leaking: items live in memory, chats and paper |
+| Did you spend a day busy without finishing anything that mattered? | Priorities are not set before the day starts |
+| Did a single task take two or three times longer than expected because of interruptions? | Focus is not protected |
+| Did you redo work an AI tool drafted because it was wrong or off-brief? | Delegation lacks a brief and a check |
+
+Most people find two or three yes answers. Start with the earliest pattern in the list: there is little point in protecting focus for tasks that were never captured, or in delegating tasks whose priority is unclear.
+
+## A worked triage session
+
+*Hypothetical example.* At the end of a week, a consultant's capture inbox holds 40 items. She processes each one, top to bottom, and gives every item one outcome:
+
+| Outcome | Count | Examples |
+|---|---|---|
+| Do now | 9 | Confirm a meeting time; forward an invoice to the bookkeeper |
+| Schedule | 14 | Draft a proposal; prepare a workshop outline |
+| Delegate | 6 | First draft of a newsletter (tool, with a delegation card); data entry (assistant) |
+| Drop or file | 11 | Newsletters to read later (filed); an old idea no longer relevant (deleted) |
+| **Total** | **40** | |
+
+The session takes about forty minutes. Nothing remains as "maybe later". The nine "do now" items are finished in the same session or the next morning; the fourteen scheduled items go into focus blocks with dates (Chapter 5).
+
 ## A hypothetical example
 
 *A hypothetical independent translator ("Elif Demir", a fictional name) had her tasks in five places. In a week she counted 67 open items, many duplicated across places. She moved everything to one inbox and applied the four outcomes. Within the week, 22 items were dropped and 19 were scheduled; the remaining items were done or delegated.*

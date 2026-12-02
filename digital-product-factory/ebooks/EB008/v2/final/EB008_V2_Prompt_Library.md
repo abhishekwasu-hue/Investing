@@ -87,3 +87,30 @@ Use synthetic or redacted data only: remove names, contact details and account n
 ```
 
 Status: UNTESTED in this environment.
+
+## Prompt 10 (source: ch11-email-and-messages.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Using the template and the facts below, write a reply under 120 words to the message. Use only the facts given; leave [PLACEHOLDER] for anything missing. Do not add commitments, prices or dates not in the facts. Template: [paste] Facts: [paste] Message: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 11 (source: ch14-making-better-decisions.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+I am deciding the question below. List three options I have not mentioned, then list the five strongest reasons my preferred option could fail. Do not recommend a choice and do not state facts about laws, taxes or markets; mark any such point as TO VERIFY. Question: [paste] My preferred option: [paste] Options I already have: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 12 (source: ch18-admin-and-money-routines.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Draft a polite payment reminder under 100 words for the invoice details below. Use only the facts given. Do not threaten legal action or add fees not stated. Invoice number: [placeholder] Amount: [placeholder] Due date: [placeholder] Days overdue: [placeholder]
+```
+
+Status: UNTESTED in this environment.

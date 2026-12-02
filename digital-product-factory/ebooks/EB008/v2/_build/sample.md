@@ -4,7 +4,7 @@ This book is about the individual entrepreneur's own working day: capturing what
 
 It is not the business operating model (EB002) or the functions of a business (EB001). It is the personal layer that makes those possible, and it avoids the common trap of adding tools to a day that has no structure.
 
-**How to use it.** Start with the time audit in Chapter 2, then build the capture and triage system in Chapters 3–4. Use the focus and review chapters to keep it running.
+**How to use it.** Start with the time audit in Chapter 2, then build the capture and triage system in Chapters 3–4. Use the focus and review chapters to keep it running. Part IV (Chapters 11–22) extends the system to messages, meetings, weekly and quarterly planning, decisions, delegating to people, the tool stack, a sustainable pace, admin and money routines, projects, data protection, routines and client expectations.
 
 ## How to read the colour system
 
@@ -54,6 +54,7 @@ General educational guidance on personal productivity. This book is not medical,
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 1: Why Productivity Systems Fail
 
 ::: {.chapter-tag}
@@ -70,6 +71,7 @@ Learning objectives
 - Use one capture inbox.
 :::
 
+:::
 
 Most entrepreneurs who struggle with productivity do not lack tools. They have a calendar, a task app, a notes app, a chat assistant and several inboxes, and still feel that every day is reactive. Adding another tool usually adds another place to look. This chapter explains the common failure patterns, and sets the principle the rest of the book follows: a system works when it has one place to capture, one rule to decide, protected time to act, and a regular review.
 
@@ -99,6 +101,33 @@ Every item ends in one of four states:
 | Drop or file | Not needed, or reference only | Deleted or filed with a label |
 
 No item stays without one of these outcomes. "Maybe later" is not an outcome.
+
+## Diagnosing your own system in fifteen minutes
+
+Before building anything, check which of the four failure patterns applies to you. Answer each question with yes or no, honestly, for the last two weeks.
+
+| Question | If yes, the likely pattern |
+|---|---|
+| Did you find a task you had forgotten until someone chased it? | Capture is leaking: items live in memory, chats and paper |
+| Did you spend a day busy without finishing anything that mattered? | Priorities are not set before the day starts |
+| Did a single task take two or three times longer than expected because of interruptions? | Focus is not protected |
+| Did you redo work an AI tool drafted because it was wrong or off-brief? | Delegation lacks a brief and a check |
+
+Most people find two or three yes answers. Start with the earliest pattern in the list: there is little point in protecting focus for tasks that were never captured, or in delegating tasks whose priority is unclear.
+
+## A worked triage session
+
+*Hypothetical example.* At the end of a week, a consultant's capture inbox holds 40 items. She processes each one, top to bottom, and gives every item one outcome:
+
+| Outcome | Count | Examples |
+|---|---|---|
+| Do now | 9 | Confirm a meeting time; forward an invoice to the bookkeeper |
+| Schedule | 14 | Draft a proposal; prepare a workshop outline |
+| Delegate | 6 | First draft of a newsletter (tool, with a delegation card); data entry (assistant) |
+| Drop or file | 11 | Newsletters to read later (filed); an old idea no longer relevant (deleted) |
+| **Total** | **40** | |
+
+The session takes about forty minutes. Nothing remains as "maybe later". The nine "do now" items are finished in the same session or the next morning; the fourteen scheduled items go into focus blocks with dates (Chapter 5).
 
 ## A hypothetical example
 
@@ -156,6 +185,7 @@ List every place tasks currently arrive and move them to one inbox for a week, a
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 2: The Time Audit
 
 ::: {.chapter-tag}
@@ -172,6 +202,7 @@ Learning objectives
 - Check logged hours against the hours you worked.
 :::
 
+:::
 
 You cannot manage time you have not measured. A time audit records where your working hours actually go over a set period, usually one week. It usually surprises people: the time spent on email and messages is often larger than expected, and creative or strategic work is smaller. The audit gives you the baseline for every change in this book.
 
@@ -213,6 +244,38 @@ From this time log (date, start, end, category), calculate the total minutes per
 ```
 :::
 
+
+## Reading the audit from the workbook
+
+The time-audit workbook supplied with this book contains one synthetic week of 2,670 logged minutes (44.5 hours):
+
+| Category | Minutes | Hours | Share |
+|---|---|---|---|
+| Client work | 1,230 | 20.5 | 46.07% |
+| Business admin | 360 | 6.0 | 13.48% |
+| Sales and marketing | 420 | 7.0 | 15.73% |
+| Learning | 90 | 1.5 | 3.37% |
+| Messages and email | 510 | 8.5 | 19.10% |
+| Personal | 60 | 1.0 | 2.25% |
+| **Total** | **2,670** | **44.5** | **100%** |
+
+*Synthetic data from the workbook.* Two things stand out. Messages and email take almost a fifth of logged time, 8.5 hours, more than sales and marketing. And learning gets 1.5 hours, which may be less than the owner intends. Neither is wrong in itself; the audit shows the facts so that the owner can decide.
+
+## Comparing two audits
+
+The second sheet in the workbook compares a first audit with a second one, a quarter later, after changes to the message routine (Chapter 11):
+
+| Category | First audit | Second audit | Change (points) |
+|---|---|---|---|
+| Client work | 41% | 44% | +3.0 |
+| Business admin | 12% | 10% | −2.0 |
+| Sales and marketing | 14% | 13% | −1.0 |
+| Learning | 3% | 5% | +2.0 |
+| Messages and email | 21% | 12% | −9.0 |
+| Personal | 2% | 3% | +1.0 |
+| Interruptions (unlogged) | 7% | 13% | +6.0 |
+
+*Synthetic data.* Message time fell by nine points, which looks like success. But unlogged interruptions rose by six points. Some of the message time may simply have moved: fewer email sessions, but more short checks that were not logged. The comparison is useful precisely because it shows this; Chapter 5 deals with interruptions.
 
 
 ::: {.example}

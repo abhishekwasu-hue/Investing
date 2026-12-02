@@ -120,7 +120,7 @@ Each chain below lists the recipes in order. The hand-offs and checkpoints are s
 
 **Steps:** 33 (Return request triage), 59 (Returned items routing), 53 (Stocktake discrepancy report), 51 (Reorder point check).
 
-**Hand-offs:** the return reason and condition; the routing decision (restock, repair, write off); the corrected stock count; the reorder flag.
+**Hand-offs:** the return reason and condition; the routing decision (resale, repair, dispose); the corrected stock count; the reorder flag.
 
 **Human checkpoints:** condition is confirmed by a person who has seen the item (step 59); stock adjustments above your threshold are approved (step 53).
 

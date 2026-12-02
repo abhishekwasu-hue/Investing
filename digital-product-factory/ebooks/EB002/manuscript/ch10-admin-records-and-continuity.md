@@ -15,9 +15,9 @@ Keep one document, dated and versioned, with these sections:
 
 Review the manual every quarter. An outdated manual is worse than none because it misleads.
 
-## Records you must keep
+## Records to keep
 
-Confirm with a qualified adviser which records your jurisdiction requires you to keep, and for how long. At minimum, most owners keep: invoices issued, payments received, contracts, client correspondence for each engagement, and a log of significant decisions. Store them in one place with a consistent naming pattern.
+Confirm with a qualified adviser which records your jurisdiction requires you to keep, and for how long. A starting list to discuss with your adviser: invoices issued, payments received, contracts, client correspondence for each engagement, and a log of significant decisions. Store them in one place with a consistent naming pattern.
 
 ## The continuity plan
 

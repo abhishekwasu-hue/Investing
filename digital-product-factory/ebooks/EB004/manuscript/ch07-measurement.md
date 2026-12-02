@@ -56,7 +56,7 @@ Measures are useful only when they are read and acted on. Put them on one page e
 
 Keep each report in one folder with the month in the file name. After a quarter, read the three reports together before the quarterly review (Chapter 13); patterns that are invisible month to month often appear across three.
 
-An AI tool can draft the report from your measure sheet (use the prompt above), but you write the headline and the decisions. Those are judgements about your business, and they are the part of the report that matters most.
+An AI tool can draft the report from your measure sheet (use the prompt below), but you write the headline and the decisions. Those are judgements about your business, and they are the part of the report that matters most.
 
 ## Prompt: Summarise the weekly measures
 
@@ -67,7 +67,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Here are my measures for eight weeks (table below), with each measure's definition. For each measure: the value for each week, the average over the eight weeks (show the arithmetic), and the direction of change between the first four and last four weeks. Do not state causes. Table: [paste]
 ```
 
-Recalculate the averages yourself, using the worksheet in this package.
+Recalculate the averages yourself, using the measurement workbook supplied with this book.
 
 
 ## A worked funnel from the measurement workbook

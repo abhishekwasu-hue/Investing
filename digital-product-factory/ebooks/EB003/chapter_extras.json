@@ -75,7 +75,7 @@
    "Payment runs are checked by a person; the tool releases nothing.",
    "Subscriptions are costed annually with arithmetic shown."
   ],
-  "assignment": "Run the three-way match on ten synthetic invoice lines and recalculate every difference by hand."
+  "assignment": "Run the invoice-to-purchase-order match (workflow 41) on ten synthetic invoice lines and recalculate every difference by hand."
  },
  "6": {
   "objectives": [

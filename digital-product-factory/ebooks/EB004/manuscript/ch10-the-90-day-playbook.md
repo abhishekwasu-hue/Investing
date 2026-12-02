@@ -1,6 +1,6 @@
 # Chapter 10: The 90-Day Playbook
 
-This final chapter puts the system together into a 90-day cycle. Each phase has a purpose, a set of outputs and an exit check. Do not skip an exit check to move faster; the checks are what make the next phase informed.
+This chapter puts the system together into a 90-day cycle. Each phase has a purpose, a set of outputs and an exit check. Do not skip an exit check to move faster; the checks are what make the next phase informed.
 
 ## Phase 1: Days 1–14, Foundation
 
@@ -79,7 +79,7 @@ The phases above describe what to do. The plan below shows how it might look for
 | 11 | Test | One test card (subject line or offer wording), within the normal send | 4 | Test result against the pre-set rule |
 | 12–13 | Decide | Review the measures; keep, change or stop each channel; write next quarter's plan | 4 | Summary sheet and next quarter's one-page plan |
 
-*Hypothetical plan.* About 48 planned hours over thirteen weeks. If the bakery's busy season falls in the middle, move the test to a quieter week; keep the order of the phases.
+*Hypothetical plan.* About 48 planned hours over thirteen weeks. If the bakery's busy season falls in the middle, move the test to a quieter week; keep the order of the phases. The bakery fitted the four phases to its own weeks, so the week ranges in the table do not match the day ranges of the phases exactly; what matters is that each exit check is met before the next phase begins.
 
 **What to do when the plan slips.** If production takes longer than planned, cut the number of pieces, not the approval step. If measures are missing for a week, record the gap and its reason rather than estimating the numbers afterwards.
 

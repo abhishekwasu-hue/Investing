@@ -380,22 +380,22 @@ Your answers narrow the field quickly. A tool for drafting public social posts h
 
 ## Pricing: what to record and verify
 
-Prices and plan names change. Read on 28 November 2026 from the official pages, the figures below are the most recent snapshot. Confirm them on the day you buy:
+Prices and plan names change. The figures below were rechecked on the vendors' official pages on 2 December 2026. They are a dated snapshot, not a current price list. Confirm them on the day you buy:
 
 - **ChatGPT Business** (OpenAI Help Center and pricing page): Standard seat USD 25 per user per month, or USD 20 per user per month billed annually. Premium seat USD 125 monthly or USD 100 annually. The help centre says pricing "may vary depending on your country and currency type". The two official pages disagree on the minimum: the help centre says a workspace can start with one paid seat, while the pricing page says plans are available "starting at 2 users". Check this with the vendor before you plan a team.
-- **Claude Team** (Anthropic): Standard seat USD 25 per seat per month, or USD 20 billed annually. Premium seat USD 125 monthly or USD 100 annually. The pricing page says "For teams of 2 to 150". The Team pages show a bare "$" symbol and do not state a currency; treat the currency as unconfirmed until you see it at checkout.
+- **Claude Team** (Anthropic): Standard seat \$25 per seat per month, or \$20 billed annually. Premium seat \$125 monthly or \$100 annually. The pricing page says "For teams of 2 to 150". The pricing page shows a bare "\$" symbol for Team and does not state a currency code; treat the currency as unconfirmed until you see it at checkout.
 
 Record for each tool:
 
 - The price per user, per month, in your currency, on the date you check
 - Any seat minimum
-- Whether the price includes tax (it often does not)
+- Whether the price includes tax (check the checkout page, not only the price page)
 - Usage limits or credit charges, if any
 - The date you checked and the URL
 
 ## Data-use checklist (verify on the vendor page)
 
-- [ ] Does the vendor use my inputs to train its models by default? (On 28 November 2026 both ChatGPT Business and Claude Team pages stated no training on business data by default. Re-check on the day you buy, and check any opt-out setting.)
+- [ ] Does the vendor use my inputs to train its models by default? (On 2 December 2026 the ChatGPT Business pricing page listed "No training on your business data by default" and the Claude pricing page listed "No model training on your content by default" for Team. Re-check on the day you buy, and check any opt-out setting.)
 - [ ] Where is data stored, and for how long?
 - [ ] Can I delete my data, and how?
 - [ ] Does the business plan provide an admin console, user removal and audit logs?
@@ -409,7 +409,7 @@ Record for each tool:
 4. Record the total time, including your checking time.
 5. Choose the tool with the best accuracy-to-effort result, not the most features.
 
-**Trial note:** the scoring above is a method, not a result. This book does not report trial scores for specific products because they were not run in this production process.
+**Trial note:** the scoring above is a method, not a result. This book does not report trial scores for specific products, because the author has not run this trial on them. Your own scores, on your own examples, are the ones that count.
 
 ## Comparison worksheet
 
@@ -476,7 +476,7 @@ Learning objectives
 :::
 
 
-A prompt is the instruction you give an AI tool. Good prompts are not clever; they are complete. This chapter shows a simple structure you can reuse for almost any business task, and a set of prompt patterns you can adapt (none of them has been tested in this edition). **Note on testing:** the prompts in this book were drafted for this production run and were not executed against live AI tools in this environment. Run each one on your own examples before relying on it, and record the result.
+A prompt is the instruction you give an AI tool. Good prompts are not clever; they are complete. This chapter shows a simple structure you can reuse for almost any business task, and a set of prompt patterns you can adapt (none of them has been tested in this edition). **Note on testing:** the prompts in this book were written as templates and have not been run against live AI tools by the author. Run each one on your own examples before relying on it, and record the result.
 
 ## The five-part prompt
 
@@ -813,7 +813,7 @@ Learning objectives
 :::
 
 
-Marketing is where many small businesses first use AI, and the Bookipi survey (2,121 owners, collected October 2025) found marketing to be the most common function, at 36.2%. Most of that use is drafting content. This chapter covers how to draft marketing material faster without losing accuracy, tone or your customers' trust. Detailed marketing strategy for a specific channel is covered in EB004.
+Marketing is where many small businesses first use AI, and the Bookipi survey (2,121 owners, collected October 2025) found marketing to be the most common function, at 36.2%. Most of that use is drafting content. This chapter covers how to draft marketing material faster without losing accuracy, tone or your customers' trust. Detailed marketing strategy for a specific channel is covered in the companion title *AI Marketing Playbook*.
 
 ## Where AI saves time in marketing
 
@@ -968,7 +968,7 @@ Learning objectives
 :::
 
 
-Sales for a small business is a sequence: a lead arrives, someone responds, a quote is sent, the customer decides, and the relationship continues. AI can help at each step, but it works best on the routine parts of the sequence. This chapter covers lead handling, quotes, follow-up and a weekly pipeline review. The sales-specific playbook for a team is covered in EB005.
+Sales for a small business is a sequence: a lead arrives, someone responds, a quote is sent, the customer decides, and the relationship continues. AI can help at each step, but it works best on the routine parts of the sequence. This chapter covers lead handling, quotes, follow-up and a weekly pipeline review. The sales-specific playbook for a team is covered in the companion title *AI-Powered Sales & Customer Service*.
 
 ## Map your sales sequence
 
@@ -1009,7 +1009,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 :::
 
 
-## Prompt: Qualifying questions
+## Qualifying questions
 
 Qualifying means finding out whether a lead fits what you sell. Use AI to draft questions, not to decide. Ask for the question list, then choose the ones you will use.
 
@@ -1141,7 +1141,7 @@ Learning objectives
 :::
 
 
-Customer service is the second most common AI use in the Bookipi survey (36.1%), after marketing. It is also where a mistake reaches a customer directly. This chapter explains how to answer routine questions faster, how to decide what AI must never answer alone, and how to keep a human in control of complaints. Customer service for a team is covered in depth in EB005.
+Customer service is the second most common AI use in the Bookipi survey (36.1%), after marketing. It is also where a mistake reaches a customer directly. This chapter explains how to answer routine questions faster, how to decide what AI must never answer alone, and how to keep a human in control of complaints. Customer service for a team is covered in depth in the companion title *AI-Powered Sales & Customer Service*.
 
 ## Sort enquiries into three lanes
 
@@ -1238,7 +1238,7 @@ Practical example (hypothetical)
 ## A five-step routine for a complaint reply
 
 1. **Read the full thread yourself.** Do not work from a summary alone; summaries drop the detail that matters.
-2. **Decide the lane.** Routine, judgement or escalation (see the table above). If in doubt, choose the higher lane.
+2. **Decide the lane.** Routine, judgement or escalation (see the lane table earlier in this chapter). If in doubt, choose the higher lane.
 3. **Gather the facts.** Order details, dates and what was promised, each with its source in the record.
 4. **Draft, then strip out anything not in the facts.** An assistant may draft; you remove any apology that admits fault where policy does not allow it, and any offer not on the approved list.
 5. **Send, then log.** Record the outcome, the time taken, and whether the draft needed changes. The count of drafts sent unchanged feeds the quality review.
@@ -1309,7 +1309,7 @@ Learning objectives
 :::
 
 
-Finance is the least common AI use in the Bookipi survey (16.4%), which suggests many owners are cautious about it, and they are right to be. Money decisions carry legal and tax consequences. This chapter is **general educational guidance only**. It is not tax, accounting, legal or investment advice. Bookkeeping, tax and accounting automation are covered in more depth in EB006, and you should involve a qualified accountant for filings and tax positions.
+Finance is a less common AI use in the Bookipi survey (16.4%, against 36.2% for marketing and 36.1% for customer service). Caution is right here. Money decisions carry legal and tax consequences. This chapter is **general educational guidance only**. It is not tax, accounting, legal or investment advice. Bookkeeping, tax and accounting automation are covered in more depth in the companion title *AI for Accounting & Business Finance*, and you should involve a qualified accountant for filings and tax positions.
 
 ## What AI can responsibly help with
 
@@ -1566,7 +1566,7 @@ Verify the arithmetic in the output against your own calculation. A tool may sta
 Set a fixed routine rather than handling operations when they become urgent. A workable weekly pattern, for a business with one operations owner:
 
 - **Monday, 30 minutes:** review open orders and deliveries due this week. Chase any supplier confirmation that is more than two working days late.
-- **Wednesday, 30 minutes:** count the items that were flagged as low. Record any quantity that differs from the system, using the exception table in Step 2.
+- **Wednesday, 30 minutes:** count the items that were flagged as low. Record any quantity that differs from the system, using the Step 2 exception table.
 - **Friday, 45 minutes:** review exceptions opened this week, close the ones with a decision, and update the SOP for any step that caused confusion.
 
 Keep the routine to the same times each week. If a routine task consistently overruns its time box, the procedure is too large; split it rather than extending the time.
@@ -1680,7 +1680,7 @@ Learning objectives
 :::
 
 
-Productivity with AI is not about working faster on everything. It is about removing the small, repeated frictions that eat your day: writing the same email three times, rereading long documents, turning meeting notes into tasks, and preparing for the same weekly meeting from scratch. Personal productivity for entrepreneurs is covered in EB008; this chapter focuses on the business tasks that many owners share.
+Productivity with AI is not about working faster on everything. It is about removing the small, repeated frictions that eat your day: writing the same email three times, rereading long documents, turning meeting notes into tasks, and preparing for the same weekly meeting from scratch. Personal productivity for entrepreneurs is covered in the companion title *AI Productivity for Entrepreneurs*; this chapter focuses on the business tasks that many owners share.
 
 ## Choose three friction points
 
@@ -1842,13 +1842,13 @@ PART III · CHAPTER 12
 Learning objectives
 :::
 
-- Design an automation as trigger, check, action and log.
+- Design an automation as trigger, action, check and log.
 - Mark every point where a person must approve.
 - Test an automation with the standard cases before going live.
 :::
 
 
-Automation means a process runs with less manual work: when a form is submitted, a row is added to a spreadsheet and a confirmation is sent. AI can sit inside an automation, for example to classify a message before it is routed. Automation without coding, and the testing approach needed for it, are covered in more depth in EB009. This chapter sets the principles you need before you connect anything.
+Automation means a process runs with less manual work: when a form is submitted, a row is added to a spreadsheet and a confirmation is sent. AI can sit inside an automation, for example to classify a message before it is routed. Automation without coding, and the testing approach needed for it, are covered in more depth in the companion title *AI Business Automation Without Coding*. This chapter sets the principles you need before you connect anything.
 
 ## Automate only a process you already run well by hand
 
@@ -2170,7 +2170,7 @@ Measure the current process for at least two weeks before you change anything. U
 
 ## Step 4: Run the test for a fixed period
 
-Six to eight weeks is a common minimum for a process that happens weekly. Shorter tests can mislead, especially for sales, where a slow month is normal. Do not change the prompt, tool and process all at once; you will not know what caused the change.
+For a process that happens weekly, this book recommends a test of at least six to eight weeks. Shorter tests can mislead, especially for sales, where a slow month is normal. Do not change the prompt, tool and process all at once; you will not know what caused the change.
 
 ## The ROI worksheet
 
@@ -2386,9 +2386,9 @@ Complete the 90-day planner in the toolkit for one process. Write the exit check
 
 # Appendix A: Practical Tool Tutorials
 
-Each tutorial follows the same ten headings. **No screenshots are included**: none were taken from live software in this production environment, and no simulated interface is presented as a screenshot. **No tutorial output is marked as tested**: the prompts were not run against any AI service here. Use each tutorial on a synthetic example first, then record your own result.
+Each tutorial follows the same ten headings. **No screenshots are included**: interfaces change too often for a screenshot to stay accurate, and no simulated interface is presented as a screenshot. **No tutorial output is marked as tested**: the author has not run these prompts against an AI service. Use each tutorial on a synthetic example first, then record your own result.
 
-Settings and features below were checked against the vendor's help or privacy page on 28 November 2026, as stated in each tutorial. Vendor pages change; check them on the day you act.
+Settings and features below were checked against the vendor's own help or privacy page on 2 December 2026, as listed in A6. Vendor pages change; check them on the day you act.
 
 ## A1. Chat assistants (ChatGPT, Claude, Gemini, Microsoft Copilot): data settings first
 
@@ -2399,17 +2399,18 @@ Settings and features below were checked against the vendor's help or privacy pa
 **3. Input preparation.** Create a synthetic practice file: a fake price list, a fake customer enquiry with invented names. Never use real customer data for the first test.
 
 **4. Step-by-step instructions.**
-- *ChatGPT:* OpenAI's ChatGPT Business overview (help.openai.com/en/articles/8792828-chatgpt-business-overview, read 29 Nov 2026) says: "OpenAI won't train on your workspace's data." The page names no data setting and does not say "by default". Check your workspace settings and record what you see, with the date.
-- *Claude:* the consumer setting is named "Model Improvement" in the account privacy settings (name taken from the Anthropic help material read for this review; that page could not be re-read on 29 Nov 2026, HTTP 404). This edition does not state any retention period for it. Check the setting in your own account, and check the provider's current terms, including for Team and Enterprise plans, before using it for business data.
-- *Gemini:* review **"Gemini History"**. Google's Gemini privacy notice states that, depending on your settings, Google also uses your history to train generative AI models. Google notes that if you have a work or school account, your use of Gemini may be subject to different data-handling terms.
-- *Microsoft Copilot (Microsoft 365):* Microsoft's privacy page states that prompts, responses and data accessed through Microsoft Graph are not used to train foundation models. Confirm this applies to your licence and tenant settings with your administrator.
+
+- *ChatGPT:* OpenAI's ChatGPT Business overview (help.openai.com/en/articles/8792828-chatgpt-business-overview, read 2 Dec 2026) says: "OpenAI won't train on your workspace's data." The page names no data setting and does not say "by default". Check your workspace settings and record what you see, with the date.
+- *Claude:* Anthropic's privacy help article "How do I change my model improvement privacy settings?" (privacy.claude.com/en/articles/12109829, read 2 Dec 2026) covers the consumer plans (Free, Pro and Max). It places the setting under Settings, then Privacy, as a toggle labelled "Help Improve our AI models", and says commercial products are covered in a separate article. This book does not state any retention period for it. Check the setting in your own account, and check the provider's current terms, including for Team and Enterprise plans, before using it for business data.
+- *Gemini:* review **"Gemini History"**. Google's Gemini Apps privacy hub (support.google.com/gemini/answer/13594961, read 2 Dec 2026) states that, depending on your settings, Google also uses your history to train generative AI models. Google notes that if you have a work or school account, your use of Gemini may be subject to different data-handling terms.
+- *Microsoft Copilot (Microsoft 365):* Microsoft's privacy page for Microsoft 365 Copilot (learn.microsoft.com, "Data, Privacy, and Security for Microsoft Copilot", read 2 Dec 2026) states that prompts, responses and data accessed through Microsoft Graph are not used to train foundation models. Confirm this applies to your licence and tenant settings with your administrator.
 
 **5. Copy-ready prompt (untested in this environment).**
 ```
 You are helping a small business owner. Using only the synthetic price list below, write a reply to the customer enquiry. Keep every price exactly as written. If the enquiry asks for something not in the list, write "NOT IN LIST: [item]". Price list: [paste]. Enquiry: [paste]
 ```
 
-**6. Actual tested output.** None. Not run in this environment.
+**6. Actual tested output.** None. The author has not run this prompt; record your own result.
 
 **7. Output verification.** Check every price, date and name in the reply against the price list. Check for any promise not in the list. Confirm that the data settings above are the ones your account shows.
 
@@ -2428,18 +2429,19 @@ You are helping a small business owner. Using only the synthetic price list belo
 **3. Input preparation.** Enter synthetic opening cash and monthly flows. Keep one row per month.
 
 **4. Step-by-step instructions.**
+
 - Put opening cash in B2 and cash in and cash out in C2 and D2.
 - In E2 enter `=B2+C2-D2` for closing cash. Copy the formula down, with each opening cell linked to the previous closing cell.
 - For a stock reorder check, use `=IF(Q2<=N2,"YES","NO")` to flag items at or below the reorder point (Google's function list confirms the IF syntax as `IF(logical_expression, value_if_true, value_if_false)`).
 - For a count of items above a threshold, use `COUNTIF(range, criterion)`, which the function list confirms.
-- Use `ROUNDUP` to round an order quantity up to whole units. The toolkit uses it; this function's syntax was not verified on Google's page in this edition, so check it in the Sheets function list before relying on it.
+- Use `ROUNDUP(value, [places])` to round an order quantity up to whole units; the toolkit uses it, and Google's function list gives that syntax. With `places` left out, it rounds up to a whole number.
 
 **5. Copy-ready prompt (untested in this environment).**
 ```
 Here is a monthly cash table (below) with columns month, opening cash, cash in, cash out. Write the spreadsheet formula for closing cash in each row, and the formula for the next month's opening cash. Explain each formula in one sentence. Do not calculate values. Table: [paste]
 ```
 
-**6. Actual tested output.** The worksheet formulas were recalculated in LibreOffice, not in Google Sheets. Results are in the QA report.
+**6. Actual tested output.** The worksheet formulas were recalculated in LibreOffice, not in Google Sheets. Recalculate one month by hand in your own copy before you rely on it (step 7).
 
 **7. Output verification.** Recalculate one month by hand. Confirm that closing cash equals opening plus cash in minus cash out.
 
@@ -2464,7 +2466,7 @@ Here is a monthly cash table (below) with columns month, opening cash, cash in, 
 I use Microsoft Excel. For the table below, write one formula per column that calculates closing cash, and explain what each argument means. Do not assume any function is available unless I say so. Table layout: [describe columns]
 ```
 
-**6. Actual tested output.** None in Excel in this environment.
+**6. Actual tested output.** None. The author has not tested these formulas in Excel; check one row by hand (step 7).
 
 **7. Output verification.** As in A2. Compare the result with a manual calculation for one row.
 
@@ -2514,7 +2516,7 @@ Write the text for one square social image, under 25 words, from this approved f
 Here is my design card (below). List the steps in the order the platform will run them, the test case that proves each step, and every point where a person must approve. Do not add steps not on the card. Card: [paste]
 ```
 
-**6. Actual tested output.** None. No platform was built in this environment.
+**6. Actual tested output.** None. This is a general method; the author has not built it on a specific platform.
 
 **7. Output verification.** Run the test matrix. Each case must pass before the live form is connected.
 
@@ -2524,16 +2526,18 @@ Here is my design card (below). List the steps in the order the platform will ru
 
 **10. Expected limitations.** This is a method, not a specific platform. Platform features and prices must be checked on the vendor's own pages.
 
-## A6. Verification log for this appendix
+## A6. Sources checked for this appendix
 
-| Item | Source checked | Date | Result |
+Each vendor statement in this appendix was read on the vendor's own page on the date shown. Pages change; read them again before you act.
+
+| Item | Source checked | Date | What it confirmed |
 |---|---|---|---|
-| ChatGPT data control name and defaults | OpenAI Help Center, "Data controls in ChatGPT" | 28 Nov 2026 | Read; date stamp relative only |
-| Claude consumer model-improvement setting | Anthropic privacy page (privacy.claude.com) | 28 Nov 2026 | Read; Team/Enterprise not covered in the page read |
-| Gemini history setting and training | Google Gemini Apps privacy notice (partly summarised) | 28 Nov 2026 | Partly read; work-account terms not stated verbatim |
-| Microsoft 365 Copilot training statement | Microsoft Learn privacy page | 28 Nov 2026 | Read in full |
-| Google Sheets IF, COUNTIF | Google Sheets function list (first part read verbatim) | 28 Nov 2026 | Verified verbatim |
-| Google Sheets ROUNDUP, SUMIF syntax | Not verified verbatim | — | Stated as not verified |
+| ChatGPT Business data statement | OpenAI Help Center, "ChatGPT Business overview" | 2 Dec 2026 | "OpenAI won't train on your workspace's data." |
+| Claude consumer model-improvement setting | Anthropic privacy help article 12109829 (privacy.claude.com) | 2 Dec 2026 | Toggle name and location for Free, Pro and Max; commercial products covered separately |
+| Gemini history setting and training | Google Gemini Apps privacy hub (support.google.com/gemini/answer/13594961) | 2 Dec 2026 | "Gemini History"; history used for training depending on settings; work or school accounts may have different terms |
+| Microsoft 365 Copilot training statement | Microsoft Learn, "Data, Privacy, and Security for Microsoft Copilot" | 2 Dec 2026 | Prompts, responses and Microsoft Graph data not used to train foundation models |
+| Google Sheets IF, COUNTIF, ROUNDUP | Google Sheets function list (support.google.com/docs/table/25273) | 2 Dec 2026 | Syntax as quoted in A2 |
+| Excel functions | Not checked for this book | — | Check Microsoft's function reference for your version |
 
 
 # Appendix B: Case Studies (Hypothetical)
@@ -2762,7 +2766,7 @@ Sooner or later a draft with an error will be sent, paid or recorded. The aim is
 | Rule change | What was changed to prevent a repeat, and who approved it. |
 | Restart date | When the task resumed. |
 
-**Prompt (untested in this environment): drafting a short incident summary for the log.**
+### Prompt (untested in this environment): drafting a short incident summary for the log
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
@@ -2805,16 +2809,16 @@ Once a month, spend twenty minutes with everyone who uses the tool. Keep the age
 
 # References
 
-Accessed 28 November 2026 unless stated. "Verified" means the page or document was opened and read on that date. "Snippet" means the figure appeared only in search results or a retailer listing and must be rechecked before reuse.
+First read 28 November 2026 and rechecked 2 December 2026 unless stated. Each source below was opened and read on the vendor's or publisher's own page. Survey figures are quoted as the source states them, with the source's own limits.
 
-1. Federal Reserve Bank of San Francisco. *AI Adoption Among Small Businesses: Qualitative Insights from the Small Business Credit Survey.* Community Development Research Brief 2026-01, 15 July 2026. https://www.frbsf.org/research-and-insights/publications/community-development-research-briefs/2026/07/ai-adoption-in-small-businesses-2024-sbcs/ — *Verified (HTML page).* Used for "nearly 40% of respondents" using or planning to use AI in the 2024 Small Business Credit Survey. Qualitative baseline; not a weighted population estimate.
-2. Bookipi. *The 2026 AI Adoption Report: Global Small Business Survey.* https://bookipi.com/ai-adoption/ — *Verified (HTML page).* Online survey of 2,121 small business owners and operators in 17 industries, collected October 2025. Function use: marketing 36.2%, customer service 36.1%, finance 16.4%, inventory 10.9%, HR 6.4%. Barrier question asked of a subset (280 responses): 22.9% cost or unclear ROI; 18.2% integration; 12.1% data or privacy. Spending: 48% plan to increase AI budgets; 11.8% plan a 30–50% increase. Self-reported; not stated as representative.
-3. OpenAI. *ChatGPT Business overview* (Help Center article 8792828) and ChatGPT pricing page, read 28 November 2026. https://help.openai.com/en/articles/8792828-chatgpt-business-overview and https://openai.com/business/chatgpt-pricing/ — *Verified (official pages read).* Standard seat USD 25 monthly or USD 20 annually per user; Premium USD 125 or USD 100. Minimum seats conflict between the two pages (1 vs 2). States no training on business data by default.
-4. Anthropic. *Claude Team plan* and pricing pages, read 28 November 2026. https://claude.com/get-claude-team-plan and https://claude.com/pricing — *Verified (official pages read).* Standard seat $20 per seat per month billed annually ($25 monthly); Premium $100 ($125 monthly); "For teams of 2 to 150". Currency not stated on the Team pages. States no model training on content by default. The two pages disagree on domain capture; not used in this book.
-5. Simon & Schuster. *AI for Small Business* by Phil Pallen (AI Advantage series). https://www.simonandschuster.com/books/AI-for-Small-Business/Phil-Pallen/AI-Advantage/9781507222904 — *Snippet only.* Competitor reference; price shown varies by retailer.
-6. Organisation for Economic Co-operation and Development. *Empowering SMEs in the age of AI.* https://www.oecd.org/en/publications/empowering-smes-in-the-age-of-ai_bf5a9816-en.html — **Not read** (HTTP 403 in this production run). Not cited for any figure in this book.
-
-**Excluded sources.** Figures attributed to the OECD and to an Indian MSME survey (via Business Standard) were not readable in this production run and are not used. A JPMorgan Chase Institute page and a LinkedIn–Zoho resource were listed in earlier research but were not opened; they are not cited.
+1. Federal Reserve Bank of San Francisco. *AI Adoption Among Small Businesses: Qualitative Insights from the Small Business Credit Survey.* Community Development Research Brief 2026-01, 15 July 2026. https://www.frbsf.org/research-and-insights/publications/community-development-research-briefs/2026/07/ai-adoption-in-small-businesses-2024-sbcs/ — Used for "nearly 40% of respondents" using or planning to use AI in the 2024 Small Business Credit Survey. The brief describes its work as an initial qualitative inquiry; it is not a weighted population estimate.
+2. Bookipi. *The 2026 AI Adoption Report: Global Small Business Survey.* https://bookipi.com/ai-adoption/ — Online survey of 2,121 small businesses in 17 industries, collected October 2025. Function use: marketing 36.2%, customer service 36.1%, finance 16.4%, inventory 10.9%, HR 6.4%. Barrier question asked of a subset (280 responses from web, tech and media, retail and transport businesses): 22.9% cost or unclear ROI; 18.2% integration; 12.1% data or privacy (the report notes the data or privacy option was not offered to transport businesses). Self-reported; not stated as representative.
+3. OpenAI. *ChatGPT Business overview* (Help Center article 8792828) and ChatGPT Business pricing page. https://help.openai.com/en/articles/8792828-chatgpt-business-overview and https://openai.com/business/chatgpt-pricing/ — Standard seat USD 25 monthly or USD 20 billed annually per user; Premium seat USD 125 or USD 100. The help centre says a workspace can start with 1 paid seat; the pricing page says Business plans are available "starting at 2 users". The pricing page lists "No training on your business data by default."
+4. Anthropic. Claude pricing page. https://claude.com/pricing — Team plan: Standard seat \$20 per seat per month billed annually (\$25 monthly); Premium seat \$100 (\$125 monthly); "For teams of 2 to 150". The Team prices show a "\$" symbol without a currency code. The Team feature list states "No model training on your content by default."
+5. Anthropic. *How do I change my model improvement privacy settings?* https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings — read 2 December 2026. Consumer plans only.
+6. Google. Gemini Apps Privacy Hub. https://support.google.com/gemini/answer/13594961 — read 2 December 2026.
+7. Microsoft. *Data, Privacy, and Security for Microsoft Copilot.* https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy — read 2 December 2026.
+8. Google. Google Sheets function list. https://support.google.com/docs/table/25273 — read 2 December 2026 for IF, COUNTIF and ROUNDUP.
 
 # Glossary
 

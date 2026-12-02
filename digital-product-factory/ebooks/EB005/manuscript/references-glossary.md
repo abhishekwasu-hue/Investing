@@ -1,6 +1,12 @@
 # References
 
-Accessed 28 November 2026. This book contains no market statistics. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Automated-contact, data-protection and consumer-protection rules differ by country; check them for your market before deploying any assistant.
+This book contains no market statistics; the businesses and figures in its examples are hypothetical. Sources checked for the spreadsheet tutorial in Appendix A (accessed 2 December 2026):
+
+- Google Docs Editors Help, Google Sheets function list: support.google.com/docs/table/25273
+- Google Docs Editors Help, ARRAYFORMULA: support.google.com/docs/answer/3093275
+- Microsoft Support, Guidelines and examples of array formulas: support.microsoft.com/en-us/office/guidelines-and-examples-of-array-formulas-7d94a64e-3ff3-4686-9372-ecfd5caa57c7
+
+Automated-contact, data-protection and consumer-protection rules differ by country; check them for your market before deploying any assistant.
 
 # Glossary
 

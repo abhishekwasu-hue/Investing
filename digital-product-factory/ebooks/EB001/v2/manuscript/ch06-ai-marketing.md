@@ -1,6 +1,6 @@
 # Chapter 6: AI Marketing
 
-Marketing is where many small businesses first use AI, and the Bookipi survey (2,121 owners, collected October 2025) found marketing to be the most common function, at 36.2%. Most of that use is drafting content. This chapter covers how to draft marketing material faster without losing accuracy, tone or your customers' trust. Detailed marketing strategy for a specific channel is covered in EB004.
+Marketing is where many small businesses first use AI, and the Bookipi survey (2,121 owners, collected October 2025) found marketing to be the most common function, at 36.2%. Most of that use is drafting content. This chapter covers how to draft marketing material faster without losing accuracy, tone or your customers' trust. Detailed marketing strategy for a specific channel is covered in the companion title *AI Marketing Playbook*.
 
 ## Where AI saves time in marketing
 

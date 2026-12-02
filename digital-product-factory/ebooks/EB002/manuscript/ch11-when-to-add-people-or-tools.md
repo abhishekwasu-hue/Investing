@@ -8,7 +8,7 @@ Add capacity only when all three are true:
 
 1. **Demand is recurring.** The same type of work has arrived at least three times in a quarter, or you have signed commitments.
 2. **The work is separable.** It can be defined with inputs, outputs and a checklist, so someone else can do it without your constant input.
-3. **The unit economics work.** After paying for the help or tool, your margin on that work remains above your target, counting coordination and checking time.
+3. **The unit economics work.** After paying for the help or tool, your margin on that work stays above target, counting coordination and checking time.
 
 If one of the three is not true, the answer is to improve the process, raise prices, or decline.
 
@@ -68,7 +68,7 @@ When you have more than one option, score them on the same criteria. Choose the 
 | Coordination time | 0.20 | 2 | 4 | 5 |
 | **Weighted score** | | **3.15** | **3.45** | **3.95** |
 
-*Scores 1–5, higher is better; hypothetical.* Weighted score = sum of weight × score. Here, declining or repricing scores highest, which is a common and useful result: the bottleneck may be work that should not be done at its current price.
+*Scores 1–5, higher is better; hypothetical.* Weighted score = sum of weight × score. Here, declining or repricing scores highest, which can be a useful result: the bottleneck may be work that should not be done at its current price.
 
 ## A contractor brief in one page
 

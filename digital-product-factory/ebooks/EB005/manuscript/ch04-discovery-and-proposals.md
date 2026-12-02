@@ -54,22 +54,22 @@ Agree on a follow-up cadence in advance and record it. A common pattern is a che
 
 ## A thirty-minute discovery call
 
-The discovery guide becomes easier to follow as a timed agenda. The times below are a guide for a thirty-minute call; keep the order.
+The five-part discovery guide becomes easier to follow as a timed agenda. The agenda below keeps the five parts in order and adds a short fit check before the next step. The times are a guide for a thirty-minute call; keep the order.
 
 | Minutes | Section | Purpose |
 |---|---|---|
-| 0–3 | Opening | Confirm the time available and the purpose of the call |
-| 3–12 | Situation and problem | The customer describes their situation and the problem in their own words |
-| 12–18 | Impact and timing | What happens if nothing changes; any dates or triggers |
+| 0–3 | Opening (context) | Confirm the time available and the purpose of the call |
+| 3–12 | Need | The customer describes their situation and the problem in their own words |
+| 12–18 | Constraints and timing | What happens if nothing changes; any dates or triggers |
 | 18–23 | Decision | Who else is involved and how the decision is made |
-| 23–28 | Fit | A short description of how you would approach it, and any limits |
+| 23–28 | Fit (added) | A short description of how you would approach it, and any limits |
 | 28–30 | Next step | Agree one next step with a date, and confirm it in writing |
 
 Take notes in the customer's words during the call. Those words become the evidence for the qualification score and the opening of the proposal.
 
-## Objection answers, written once
+## An objection library, filled in
 
-Common objections recur. Write an approved answer for each, with its source, so that every person on the team answers the same way and nobody invents a promise.
+The table below applies the three-column method above to five common objections. Once each answer is approved, every person on the team answers the same way and nobody invents a promise.
 
 | Objection | Approved answer (summary) | Source |
 |---|---|---|
@@ -83,7 +83,7 @@ Common objections recur. Write an approved answer for each, with its source, so 
 
 ## A proposal outline, filled in
 
-A one-to-two page proposal for a small service sale might run: (1) the customer's situation and goal, in their words from the call; (2) the recommended scope, from your offer specification, with inclusions and exclusions; (3) how the work will run, in three to five steps with dates; (4) the price and payment terms; (5) what you need from the customer to start; (6) the validity date and the next step. Draft it from a template, check every fact against the call notes and the price list, and have the approver sign off any non-standard term before sending.
+A one-to-two page proposal for a small service sale follows the six-part structure: (1) their situation: the customer's situation and goal, in their words from the call; (2) what we will do: the recommended scope, from your offer specification, with inclusions and exclusions; (3) timeline: how the work will run, in three to five steps with dates, including what you need from the customer to start; (4) price: the amount as approved; (5) terms: payment, changes and cancellation; (6) next step: one action and its date, with the date until which the quote is valid. Draft it from a template, check every fact against the call notes and the price list, and have the approver sign off any non-standard term before sending.
 
 ## Hypothetical example
 

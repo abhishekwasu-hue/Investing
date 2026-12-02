@@ -1,6 +1,6 @@
 # Chapter 11: AI Productivity
 
-Productivity with AI is not about working faster on everything. It is about removing the small, repeated frictions that eat your day: writing the same email three times, rereading long documents, turning meeting notes into tasks, and preparing for the same weekly meeting from scratch. Personal productivity for entrepreneurs is covered in EB008; this chapter focuses on the business tasks that many owners share.
+Productivity with AI is not about working faster on everything. It is about removing the small, repeated frictions that eat your day: writing the same email three times, rereading long documents, turning meeting notes into tasks, and preparing for the same weekly meeting from scratch. Personal productivity for entrepreneurs is covered in the companion title *AI Productivity for Entrepreneurs*; this chapter focuses on the business tasks that many owners share.
 
 ## Choose three friction points
 

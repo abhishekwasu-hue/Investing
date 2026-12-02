@@ -28,7 +28,7 @@ Measure the current process for at least two weeks before you change anything. U
 
 ## Step 4: Run the test for a fixed period
 
-Six to eight weeks is a common minimum for a process that happens weekly. Shorter tests can mislead, especially for sales, where a slow month is normal. Do not change the prompt, tool and process all at once; you will not know what caused the change.
+For a process that happens weekly, this book recommends a test of at least six to eight weeks. Shorter tests can mislead, especially for sales, where a slow month is normal. Do not change the prompt, tool and process all at once; you will not know what caused the change.
 
 ## The ROI worksheet
 

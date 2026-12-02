@@ -1,6 +1,6 @@
 # Chapter 11: Local and Word-of-Mouth Marketing
 
-Many small businesses win most of their customers close to home: through recommendations, reviews, local listings and the reputation that builds up in a neighbourhood or a trade. This kind of marketing is slower to set up than an advertisement, but it compounds: each satisfied customer makes the next one easier to win. AI tools help with the drafting and organising; the relationships remain human.
+Many small businesses find their customers close to home: through recommendations, reviews, local listings and the reputation that builds up in a neighbourhood or a trade. This kind of marketing is slower to set up than an advertisement, but it compounds: each satisfied customer makes the next one easier to win. AI tools help with the drafting and organising; the relationships remain human.
 
 ## Why word of mouth needs a system
 
@@ -13,7 +13,7 @@ Reviews on a public platform are one of the few forms of proof a prospective cus
 1. **Ask after a good outcome,** not before the work is finished. The close of a job, or a few days after delivery, is usually right.
 2. **Ask every customer the same way,** not only those you expect to be happy. Selective asking distorts the picture and may breach platform rules.
 3. **Make it easy:** one sentence, one link, no pressure.
-4. **Never offer a reward for a positive review,** never write a review yourself or ask someone else to, and never edit a customer's words. Platform rules and consumer-protection rules in many countries prohibit these practices.
+4. **Never offer a reward for a review,** never write a review yourself or ask someone else to, and never edit a customer's words. Some review platforms ban any reward for a review. In the United States, for example, a consumer-protection rule bans fake reviews and rewards conditioned on a positive review; other countries have their own rules. Check the current rules of each platform you use and of your market.
 
 Keep a simple record: the date you asked and whether a review followed. It tells you whether the timing works.
 
@@ -70,7 +70,7 @@ Review these monthly alongside the measures in Chapter 7. Word-of-mouth measures
 ## Checklist
 
 - [ ] I ask every customer for a review at the same point, in the same way.
-- [ ] I never offer rewards for positive reviews or write reviews myself.
+- [ ] I never offer rewards for reviews or write reviews myself.
 - [ ] I reply to every review within a few days, without disclosing personal details.
 - [ ] Referral thank-yous have written terms and are applied consistently.
 - [ ] I record referral sources and review the local measures monthly.

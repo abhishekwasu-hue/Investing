@@ -29,7 +29,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 ## Hand-over quality
 
-When the assistant hands over, the person must not ask the customer to repeat anything. The handoff note from Chapter 5 applies, with the transcript attached.
+When the assistant hands over, the person must not ask the customer to repeat anything. The handoff note from Chapter 5 applies, with the transcript attached; the hand-over note section later in this chapter lists what it should contain.
 
 ## Data minimisation
 
@@ -41,11 +41,13 @@ Ask the assistant only for information needed to answer the question. If a custo
 The assistant's job statement and boundaries are short, specific and testable. Two hypothetical examples follow.
 
 **Example 1: first-reply assistant for a dental practice**
+
 - *Job statement:* "Answer questions about opening hours, location, booking steps and the published price list, using only the approved answers, and hand everything else to reception."
 - *Always hands over:* anything about symptoms, pain, treatment choices, complaints, payments and personal medical information.
 - *Never does:* book, cancel or change appointments; give clinical advice; discuss another patient.
 
 **Example 2: order-status assistant for an online shop**
+
 - *Job statement:* "Give order status from the tracking record for the order reference provided, and explain the returns process using the approved answer."
 - *Always hands over:* refunds, damaged items, missing parcels after the delivery date, and any complaint.
 - *Never does:* promise delivery dates beyond the tracking record; issue refunds; change addresses.

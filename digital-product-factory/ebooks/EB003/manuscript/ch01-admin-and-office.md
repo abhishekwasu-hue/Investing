@@ -1,6 +1,6 @@
 # Chapter 1: Admin and Office Workflows
 
-Administrative work is repetitive, easy to delay and easy to get slightly wrong. The workflows in this chapter reduce the effort of inbox handling, filing, scheduling and document preparation. Every one ends with a human check, because administrative errors often reach a client, a supplier or a tax file before anyone notices.
+Administrative work is repetitive, easy to delay and easy to get slightly wrong. The workflows in this chapter reduce the effort of inbox handling, filing, scheduling and document preparation. Every one ends with a human check, because an administrative error can reach a client, a supplier or a tax file before anyone notices it.
 
 ## 1. Inbox triage into five folders
 

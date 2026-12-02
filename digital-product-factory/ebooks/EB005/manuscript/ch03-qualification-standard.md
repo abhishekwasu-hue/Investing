@@ -28,7 +28,7 @@ Once a quarter, compare qualification scores with outcomes. If high-scoring lead
 
 ## Reviewing the standard against outcomes: a worked example
 
-The standard is only useful if higher scores really go with more sales. Once a quarter, compare each lead's score with what happened. The figures below are hypothetical, for twenty leads decided in one quarter.
+The standard is only useful if higher scores really go with more sales. The worked example below shows the quarterly comparison in practice: each lead's score set beside what happened. The figures are hypothetical, for twenty leads decided in one quarter.
 
 | Score band | Leads | Won | Win rate |
 |---|---|---|---|

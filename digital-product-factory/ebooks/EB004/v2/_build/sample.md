@@ -2,9 +2,9 @@
 
 This playbook is a system for small business marketing with AI support. It covers the whole cycle: who the audience is, what the offer says, how content is produced and distributed, how measurement is set up, and how claims and brand standards are governed.
 
-It goes beyond the function overview in EB001 (Chapter 6) and the workflow recipes in EB003. Where those show single tasks, this book shows how the tasks fit together into a repeatable marketing cycle with decisions and limits. Later chapters cover local and word-of-mouth marketing, promotions that protect margin, the annual budget and plan, the website as a sales tool, retention and repeat business, and working with freelancers and agencies.
+It goes beyond the function overview in *AI for Small Business Owners* (Chapter 6) and the workflow recipes in *100 Practical AI Workflows for Business*. Where those show single tasks, this book shows how the tasks fit together into a repeatable marketing cycle with decisions and limits. Later chapters cover local and word-of-mouth marketing, promotions that protect margin, the annual budget and plan, the website as a sales tool, retention and repeat business, and working with freelancers and agencies.
 
-**How to use it.** Read Chapters 1–3 before producing anything. Then run the 90-day plan in Chapter 10, one channel at a time, and make the keep, change or stop decision with the measures set up in Chapter 8.
+**How to use it.** Read Chapters 1–3 before producing anything. Then run the 90-day plan in Chapter 10, one channel at a time, and make the keep, change or stop decision with the measures set up in Chapter 7.
 
 ## How to read the colour system
 
@@ -42,7 +42,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results as you test them: the prompt, the date, the tool, the result and any corrections are enough.
 
 # Copyright and disclaimer
 
@@ -50,7 +50,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 This book provides general educational guidance on marketing. Advertising rules, data-protection and consumer-protection requirements, and platform policies differ by country and change over time. Check the current rules and platform documentation before running any campaign, and take professional advice where needed.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}

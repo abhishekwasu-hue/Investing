@@ -25,22 +25,22 @@ Your answers narrow the field quickly. A tool for drafting public social posts h
 
 ## Pricing: what to record and verify
 
-Prices and plan names change. Read on 28 November 2026 from the official pages, the figures below are the most recent snapshot. Confirm them on the day you buy:
+Prices and plan names change. The figures below were rechecked on the vendors' official pages on 2 December 2026. They are a dated snapshot, not a current price list. Confirm them on the day you buy:
 
 - **ChatGPT Business** (OpenAI Help Center and pricing page): Standard seat USD 25 per user per month, or USD 20 per user per month billed annually. Premium seat USD 125 monthly or USD 100 annually. The help centre says pricing "may vary depending on your country and currency type". The two official pages disagree on the minimum: the help centre says a workspace can start with one paid seat, while the pricing page says plans are available "starting at 2 users". Check this with the vendor before you plan a team.
-- **Claude Team** (Anthropic): Standard seat USD 25 per seat per month, or USD 20 billed annually. Premium seat USD 125 monthly or USD 100 annually. The pricing page says "For teams of 2 to 150". The Team pages show a bare "$" symbol and do not state a currency; treat the currency as unconfirmed until you see it at checkout.
+- **Claude Team** (Anthropic): Standard seat \$25 per seat per month, or \$20 billed annually. Premium seat \$125 monthly or \$100 annually. The pricing page says "For teams of 2 to 150". The pricing page shows a bare "\$" symbol for Team and does not state a currency code; treat the currency as unconfirmed until you see it at checkout.
 
 Record for each tool:
 
 - The price per user, per month, in your currency, on the date you check
 - Any seat minimum
-- Whether the price includes tax (it often does not)
+- Whether the price includes tax (check the checkout page, not only the price page)
 - Usage limits or credit charges, if any
 - The date you checked and the URL
 
 ## Data-use checklist (verify on the vendor page)
 
-- [ ] Does the vendor use my inputs to train its models by default? (On 28 November 2026 both ChatGPT Business and Claude Team pages stated no training on business data by default. Re-check on the day you buy, and check any opt-out setting.)
+- [ ] Does the vendor use my inputs to train its models by default? (On 2 December 2026 the ChatGPT Business pricing page listed "No training on your business data by default" and the Claude pricing page listed "No model training on your content by default" for Team. Re-check on the day you buy, and check any opt-out setting.)
 - [ ] Where is data stored, and for how long?
 - [ ] Can I delete my data, and how?
 - [ ] Does the business plan provide an admin console, user removal and audit logs?
@@ -54,7 +54,7 @@ Record for each tool:
 4. Record the total time, including your checking time.
 5. Choose the tool with the best accuracy-to-effort result, not the most features.
 
-**Trial note:** the scoring above is a method, not a result. This book does not report trial scores for specific products because they were not run in this production process.
+**Trial note:** the scoring above is a method, not a result. This book does not report trial scores for specific products, because the author has not run this trial on them. Your own scores, on your own examples, are the ones that count.
 
 ## Comparison worksheet
 

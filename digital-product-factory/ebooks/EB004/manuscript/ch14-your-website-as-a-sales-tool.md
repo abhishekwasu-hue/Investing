@@ -34,19 +34,19 @@ How to reach you, your service area or address, your hours, and what happens aft
 
 ## Designing the enquiry form
 
-The enquiry form is the most important element on the site. Every extra field reduces the number of people who finish it; every missing field creates a round of follow-up questions. Ask only what you need to give a useful first reply.
+The enquiry form is the most important element on the site. Each extra field is one more reason for a visitor to stop before sending; every missing field creates a round of follow-up questions. Ask only what you need to give a useful first reply.
 
 | Field | Keep it? | Why |
 |---|---|---|
 | Name | Yes | To address the reply |
 | Email or phone | Yes, at least one | To reply |
 | What do you need help with? | Yes | The core of the enquiry |
-| When do you need it? | Usually | Helps you qualify (Chapter 13 of EB002 covers qualifying) |
+| When do you need it? | Usually | Helps you qualify (Chapter 13 of *The One-Person AI Company* covers qualifying) |
 | Budget range | Optional | Useful for some services; off-putting for others |
 | Where did you hear about us? | Yes | Needed for attribution (Chapter 7) |
 | Full address, company size, many tick-boxes | Usually not at this stage | Ask later, when the customer is engaged |
 
-Tell the person what happens after they press send, and send an automatic acknowledgement that repeats it. Collect only the personal data you need, explain how you use it, and keep it secure; data-protection rules apply to enquiry forms in most countries.
+Tell the person what happens after they press send, and send an automatic acknowledgement that repeats it. Collect only the personal data you need, explain how you use it, and keep it secure; check the data-protection rules that apply where you and your customers are, and take advice if you are unsure.
 
 ## Speed, clarity and accessibility
 
@@ -54,7 +54,7 @@ You do not need technical expertise to catch the most common problems. Check the
 
 - Does the first screen of each page load quickly and show the offer and the call to action?
 - Can you read the text without zooming? Is the contrast between text and background strong?
-- Do images have short text descriptions for people using screen readers (EB003, workflow 27)?
+- Do images have short text descriptions for people using screen readers (*100 Practical AI Workflows for Business*, workflow 27)?
 - Do all links and buttons work, and do they lead where they say?
 - Is the phone number tappable on a phone?
 
@@ -89,6 +89,6 @@ The main measure is the enquiry rate: enquiries ÷ visits, for the same period (
 ## Common mistakes
 
 - **Opening pages with the business instead of the customer's problem.**
-- **Long enquiry forms.** Every extra field loses people.
+- **Long enquiry forms.** Each extra field is another reason to give up.
 - **Out-of-date prices or hours.** They break trust and may break advertising rules.
 - **Never testing the enquiry form.** A broken form loses every enquiry silently.

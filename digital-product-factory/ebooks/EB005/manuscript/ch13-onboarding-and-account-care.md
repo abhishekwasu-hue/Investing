@@ -17,7 +17,7 @@ Each step has an owner and a target date counted from the sale. Review onboardin
 
 ## The first check-in
 
-Two to four weeks after the start, contact the customer with three questions: Is everything working as you expected? Is there anything you are not sure how to do? Is there anything we said at the start that has not happened? Record the answers in the customer's account notes. Problems raised here are cheap to fix; the same problems raised months later often arrive as complaints.
+About two weeks after setup (step 5 of the checklist above), and no later than four weeks after the start, contact the customer with three questions: Is everything working as you expected? Is there anything you are not sure how to do? Is there anything we said at the start that has not happened? Record the answers in the customer's account notes. Problems raised here are cheap to fix; the same problems raised months later often arrive as complaints.
 
 ## Account notes that others can use
 
@@ -29,7 +29,7 @@ In a small team, any person may need to help any customer. Account notes make th
 - open issues and the next action;
 - a dated log of significant conversations.
 
-Never record opinions about the customer, and keep personal data to what is needed. Customers may be entitled to see what you hold about them.
+Never record opinions about the customer, and keep personal data to what is needed. Customers may be entitled to see what you hold about them; check the data-protection rules for your market, and take professional advice if you are unsure.
 
 ## A care calendar for existing customers
 
@@ -50,7 +50,7 @@ Watch for a small set of signals in the shared record: fewer requests or orders 
 
 ## Measuring onboarding and care
 
-Record each month: onboarding completed within the target time (share of new customers); first check-in held (share); customers retained over twelve months (the repeat or renewal rate, as defined in EB004 Chapter 15); and signals followed up within a week (share).
+Record each month: onboarding completed within the target time (share of new customers); first check-in held (share); customers retained over twelve months (the repeat or renewal rate, as defined in Chapter 15 of the companion book *AI Marketing Playbook*); and signals followed up within a week (share).
 
 ## Hypothetical example
 

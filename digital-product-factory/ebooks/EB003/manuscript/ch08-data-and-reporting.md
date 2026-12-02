@@ -59,7 +59,7 @@ Return the answer as short labelled sections, in plain text.
 
 **When:** a survey has closed and you need counts and percentages.
 **Steps:** 1) Paste the response counts per option. 2) Ask for percentages with arithmetic, rounded to one decimal place. 3) State the response count in the same sentence.
-**Check:** percentages sum to the total, allowing for rounding; the base (number of responses) is always stated.
+**Check:** percentages sum to 100%, allowing for rounding; the base (number of responses) is always stated.
 **Measure:** time from survey close to published summary.
 **Prompt (untested in this environment):**
 ```

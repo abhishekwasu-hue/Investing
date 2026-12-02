@@ -24,7 +24,7 @@ Add a question each time an error reaches a client. Remove a question only after
 
 ## Error log and root cause
 
-Record each error: date, deliverable, what went wrong, where it was caught, and the root cause (tool error, input error, process gap, or your own slip). Review the log monthly. Most errors repeat in a small number of root causes; fixing those is worth more than checking harder.
+Record each error: date, deliverable, what went wrong, where it was caught, and the root cause (tool error, input error, process gap, or your own slip). Review the log monthly. Look for root causes that repeat; fixing a repeated cause is worth more than checking harder.
 
 ## When to stop a process
 
@@ -57,7 +57,7 @@ Use this as a second pass only. The owner decides what to change.
 A log is useful only when you read it for patterns. The example below shows ten errors recorded over one quarter by a hypothetical solo consultant, and how to analyse them.
 
 | # | Deliverable | What went wrong | Caught where | Root-cause category |
-|---|---|---|---|---|
+|--|-----|------|-----|-----|
 | 1 | Report | Client's revenue figure from last year used | Client | Input missing |
 | 2 | Proposal | Wrong delivery date | Checker | Checklist gap |
 | 3 | Report | Chart labels mismatched | Self, before sending | Checklist gap |

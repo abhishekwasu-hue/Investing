@@ -1,6 +1,6 @@
 # References
 
-Accessed 28 November 2026. This book contains no market statistics. Prices of competing books are in research/COMPETITOR_SCAN.md as search-snippet observations only. Tool features mentioned in workflows are generic; check the vendor's current documentation before relying on a feature.
+Source quoted in this book: OpenAI, ChatGPT Business overview, help.openai.com/en/articles/8792828-chatgpt-business-overview (read 2 Dec 2026), quoted in Appendix A. This book contains no market statistics. Tool features mentioned in workflows are generic; check the vendor's current documentation before relying on a feature.
 
 # Glossary
 

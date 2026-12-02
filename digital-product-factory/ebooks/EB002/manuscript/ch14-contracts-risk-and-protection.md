@@ -4,7 +4,7 @@ In a one-person company the owner usually deals with every risk directly: a disp
 
 ## The contract as a working document
 
-For a solo operator, a contract is not paperwork filed after the sale. It is the written version of the offer specification (Chapter 5) and the rules of the relationship. Many disputes in small service work start with something that was never written down: what was included, when payment was due, or who owned the final files.
+For a solo operator, a contract is not paperwork filed after the sale. It is the written version of the offer specification (Chapter 5) and the rules of the relationship. A dispute is hard to settle when the point in question was never written down: what was included, when payment was due, or who owned the final files.
 
 Ask your lawyer to help you prepare a standard agreement for your main offer, then reuse it. A standard agreement reviewed once by a professional is usually better protection than a new document written in a hurry for each client.
 
@@ -45,14 +45,14 @@ Keep the policy documents and renewal dates with your records (Chapter 10).
 
 ## Payment risk
 
-Late or missing payment is a frequent financial problem for solo operators, and one that is largely within your control. Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepted, not at month end; and follow a fixed reminder sequence (EB003 workflow 42, if you use it). Track the days from invoice to payment for every client. A client whose payments are consistently late is a risk to your cash flow, whatever the value of the work.
+Late or missing payment hits a solo operator's cash directly, and much of the risk is within your control. Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepted, not at month end; and follow a fixed reminder sequence (EB003 workflow 42, if you use it). Track the days from invoice to payment for every client. A client whose payments are consistently late is a risk to your cash flow, whatever the value of the work.
 
 ## A simple risk register
 
 List the risks that could stop or seriously damage the business, and review them each quarter.
 
-| Risk | Likelihood (low/medium/high) | Impact (low/medium/high) | What I do to reduce it | Owner | Review date |
-|---|---|---|---|---|---|
+| Risk | Likelihood | Impact | What I do to reduce it | Owner | Review date |
+|----|----|---|-----|---|---|
 | A client does not pay a large invoice | | | Deposits; milestone invoicing; reminder sequence | Me | |
 | I cannot work for two weeks | | | Continuity runbook (Chapter 10) | Me and the named person | |
 | Client data shared in error | | | Redaction rule; data rules; incident steps | Me | |
@@ -60,7 +60,7 @@ List the risks that could stop or seriously damage the business, and review them
 | Main AI tool changes its terms or price | | | Terms checked quarterly; alternative noted | Me | |
 | Dispute over scope | | | Written specification; change approvals in writing | Me | |
 
-*Example rows; fill in your own ratings and actions.* Address the risks with high impact first, whatever their likelihood, because a single event could end the business.
+*Example rows; fill in your own ratings (low, medium or high) and actions.* Address the risks with high impact first, whatever their likelihood, because a single event could end the business.
 
 ## When something goes wrong
 
@@ -68,7 +68,7 @@ If a dispute, a data mistake or a serious error occurs, act in this order: stop 
 
 ## Hypothetical example
 
-*A hypothetical solo web developer ("Kofi", a fictional person) used the same short email agreement for every client. When a client asked for a full redesign under a "small update" job, there was no written scope to point to. Kofi asked a lawyer to review a standard agreement based on his offer specification, added a change-approval clause and a deposit, and recorded his insurance renewal dates. He also added a line on his use of AI tools for drafting code comments and documentation, with client consent. The details are invented for illustration and are not legal advice.*
+*A hypothetical solo web developer ("Tariq", a fictional person) used the same short email agreement for every client. When a client asked for a full redesign under a "small update" job, there was no written scope to point to. Tariq asked a lawyer to review a standard agreement based on his offer specification, added a change-approval clause and a deposit, and recorded his insurance renewal dates. He also added a line on his use of AI tools for drafting code comments and documentation, with client consent. The details are invented for illustration and are not legal advice.*
 
 ## Checklist
 

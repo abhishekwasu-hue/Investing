@@ -4,7 +4,7 @@ Customers contact small businesses through several channels at once: phone calls
 
 ## One record, whatever the channel
 
-The most important rule is that every conversation that matters ends up in the shared record (Chapter 1), with the date, the channel, the person who handled it, and what was agreed. A promise made on the phone, in a messaging app or in a personal inbox and never recorded is the most common cause of the "promise not kept" complaints in Chapter 12. Decide, for each channel, how its conversations reach the record: copied in, forwarded, or summarised.
+The most important rule is that every conversation that matters ends up in the shared record (Chapter 1), with the date, the channel, the person who handled it, and what was agreed. A promise made on the phone, in a messaging app or in a personal inbox and never recorded is exactly the kind of gap behind the "promise not kept" complaints described in Chapter 12. Decide, for each channel, how its conversations reach the record: copied in, forwarded, or summarised.
 
 ## Phone calls
 
@@ -26,7 +26,7 @@ Email is the channel with the best record, but it can still fragment.
 
 ## Messaging apps
 
-Many customers prefer messaging apps for quick questions. They bring specific risks: conversations on personal phones, informal promises, and personal data on devices the business does not control.
+Some customers prefer messaging apps for quick questions. They bring specific risks: conversations on personal phones, informal promises, and personal data on devices the business does not control.
 
 - **Business accounts only.** Use a business account on a device or service the business controls, never a personal number on a personal phone.
 - **Consent and opt-in.** Message customers only when they have contacted you first or agreed to receive messages. Check the platform's business policies and the marketing rules where your customers live.

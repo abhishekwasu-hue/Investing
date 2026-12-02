@@ -1,6 +1,6 @@
 # Chapter 15: Retention and Repeat Business
 
-Most of this book is about winning customers. This chapter is about keeping them. For many small businesses, repeat customers and the recommendations they bring are the most reliable source of income, and the cheapest to earn: there is no need to explain who you are, and trust already exists. Retention is also where AI tools can help most safely, because the messages go to people who already know you and the facts come from your own records.
+Most of this book is about winning customers. This chapter is about keeping them. For many small businesses, repeat customers and the recommendations they bring are a dependable source of income that takes less effort to win: there is no need to explain who you are, and trust already exists. Retention is also where AI tools can help most safely, because the messages go to people who already know you and the facts come from your own records.
 
 ## Measuring repeat business
 
@@ -54,7 +54,7 @@ Record the replies. A pattern in the reasons (for example, several customers men
 
 ## Listening to customers
 
-Retention improves fastest when you act on what customers tell you. Collect feedback in two ways: a short question after each purchase (for example, "How likely are you to recommend us, and why?"), and the replies to win-back messages. Read them monthly, group them into themes (EB003, workflow 36), and choose one theme to act on each quarter. Tell customers when you have changed something because of their feedback; it shows that feedback is worth giving.
+The most direct retention work is acting on what customers tell you. Collect feedback in two ways: a short question after each purchase (for example, "How likely are you to recommend us, and why?"), and the replies to win-back messages. Read them monthly, group them into themes (*100 Practical AI Workflows for Business*, workflow 36), and choose one theme to act on each quarter. Tell customers when you have changed something because of their feedback; it shows that feedback is worth giving.
 
 ## Hypothetical example
 

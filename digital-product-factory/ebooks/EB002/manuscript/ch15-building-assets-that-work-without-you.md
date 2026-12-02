@@ -10,7 +10,7 @@ A one-person company that sells only hours has a hard ceiling: the owner's time.
 | Client-facing asset | A setup guide, a maintenance checklist, a short video walkthrough, an FAQ | Clients | Fewer repeat questions; better results; stronger referrals |
 | Product | A paid template pack, a guide, a short course, a toolkit | Buyers you may never speak to | Income without delivery hours per sale |
 
-Most solo operators should build in that order. Operating assets pay back at once and are needed anyway; client-facing assets reduce support load; products need demand and marketing, and are the riskiest to build first.
+This book recommends building in that order. Operating assets pay back at once and are needed anyway; client-facing assets reduce support load; products need demand and marketing, and are the riskiest to build first.
 
 ## Harvesting assets from delivery
 
@@ -43,7 +43,7 @@ Some assets are valuable enough that people outside your client base would pay f
 4. **Sell to a small first group,** collect their questions, and improve the product before wider release.
 5. **Decide with your measures:** sales, refund requests, questions per buyer, and the time you spend on support.
 
-Products bring new obligations: consumer-protection rules for digital goods, tax on digital sales, platform terms and refund policies all vary by country. Take advice before selling to the public, especially across borders.
+Products bring new obligations: consumer-protection rules for digital goods, tax on digital sales, platform terms and refund policies. Which rules apply depends on where you and your buyers are; in the European Union, for example, VAT on many cross-border sales to consumers is due in the buyer's country. Take advice before selling to the public, especially across borders.
 
 ## Protecting what you build
 

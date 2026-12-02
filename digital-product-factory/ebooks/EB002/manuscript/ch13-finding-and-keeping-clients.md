@@ -13,7 +13,7 @@ Decide how many hours a week the client system gets, and protect them in the wee
 | Referrals and relationships | About one sixth | Thank-you notes, check-ins with past clients, introductions |
 | Pipeline review | About one sixth | An updated pipeline list and the next action for each entry |
 
-Follow-up comes first because it acts on interest that already exists. Many solo operators spend their client time on new visibility while enquiries and proposals go unanswered.
+Follow-up comes first because it acts on interest that already exists. Time spent on new visibility is wasted if enquiries and proposals go unanswered in the meantime.
 
 ## The pipeline, kept in one list
 
@@ -52,7 +52,7 @@ Follow up a sent proposal twice at most: once after about a week with a short qu
 
 ## Referrals, written as a routine
 
-Past clients who were well served are the cheapest source of new work for most service businesses, but referrals rarely happen by themselves. Build a small routine:
+Past clients who were well served already know your work and can vouch for it, but you cannot rely on referrals arriving by themselves. Build a small routine:
 
 - At the close of every project (Chapter 8, the close message), ask whether the client was satisfied and whether they know anyone with a similar need. Ask once; do not repeat.
 - Three months after a project, send a short check-in that offers something useful (a relevant update, a reminder of a maintenance step), with no sales request.
@@ -81,11 +81,11 @@ Read them together. Many enquiries with a low qualification rate mean the messag
 
 ## Keeping clients: the quiet half of the system
 
-Keeping a client is usually cheaper than finding a new one. Three habits do most of the work: delivering what the scope promised, on the date promised; telling the client early when something changes; and closing every project with a clear summary of what was delivered and what you recommend next. None of these needs a tool, but an AI drafter can prepare the close summary from your delivery records, for you to check and send.
+Keeping a client needs no qualifying, proposal or onboarding, so it usually costs you fewer hours than finding a new one. Three habits do most of the work: delivering what the scope promised, on the date promised; telling the client early when something changes; and closing every project with a clear summary of what was delivered and what you recommend next. None of these needs a tool, but an AI drafter can prepare the close summary from your delivery records, for you to check and send.
 
 ## Hypothetical example
 
-*A hypothetical solo translator ("Ana", a fictional person) had plenty of enquiries but won few. Her pipeline showed 24 enquiries in a quarter, 15 qualified, 12 proposals sent and 3 won. She noticed that 7 of the 9 lost proposals had been followed up once or not at all, and that most enquiries came from a directory listing rather than her social posts. She moved her visibility hour to improving the directory listing, added the two-step follow-up, and stopped writing proposals for enquiries without a deadline. The next quarter's records showed fewer enquiries but more wins; she noted that one quarter is too short to be sure the change caused the result. The figures are invented for illustration.*
+*A hypothetical solo translator ("Hana", a fictional person) had plenty of enquiries but won few. Her pipeline showed 24 enquiries in a quarter, 15 qualified, 12 proposals sent and 3 won. She noticed that 7 of the 9 lost proposals had been followed up once or not at all, and that most enquiries came from a directory listing rather than her social posts. She moved her visibility hour to improving the directory listing, added the two-step follow-up, and stopped writing proposals for enquiries without a deadline. The next quarter's records showed fewer enquiries but more wins; she noted that one quarter is too short to be sure the change caused the result. The figures are invented for illustration.*
 
 ## Checklist
 

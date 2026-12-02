@@ -2,7 +2,7 @@
 
 This book is for small teams, from two to ten people, and for owners who have one assistant. It treats sales and customer service as one operating system: how leads are routed and qualified, how the team hands over, how objections are answered, how service tiers and escalation work, and how conversations are checked for quality.
 
-EB001 introduces AI in sales and service, and EB003 gives single-task recipes. This book is about the structure around the tasks: who owns what, what the standards are, and how the team keeps them when AI drafts are part of the workflow. Later chapters cover quotes and pricing conversations, complaints and recovery, onboarding and account care, the weekly dashboard, training the team, running phone, email and messaging to one standard, and selling more to existing customers responsibly.
+*AI for Small Business Owners* introduces AI in sales and service; *100 Practical AI Workflows for Business* gives single-task recipes. This book is about the structure around the tasks: who owns what, what the standards are, and how the team keeps them when AI drafts are part of the workflow. Later chapters cover quotes and pricing conversations, complaints and recovery, onboarding and account care, the weekly dashboard, training the team, running phone, email and messaging to one standard, and selling more to existing customers responsibly.
 
 **How to use it.** Work through Chapters 1–3 as a team, then build the routing and standards in Chapters 4–7. Chapter 10 gives a 60-day implementation plan.
 
@@ -42,7 +42,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results as you test them: the prompt, the date, the tool, the result and any corrections are enough.
 
 # Copyright and disclaimer
 
@@ -50,7 +50,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 This book provides general educational guidance. Consumer-protection, data-protection, telemarketing and AI-disclosure rules differ by country and change over time. Check the rules that apply to your market, and take professional advice on contracts, refunds and regulated sales.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}
@@ -120,7 +120,7 @@ The five layers become real when every activity has one owner. The table below i
 | Qualification standard (Chapter 3) | Approves | Owns and scores | — | Records evidence |
 | Proposals (Chapter 4) | Approves prices and exceptions | Writes and sends | — | Prepares templates |
 | Handoff notes (Chapter 5) | — | Writes at sale | Receives and confirms | — |
-| Service tiers and standards (Chapter 6) | Approves | — | Owns and measures | Sends acknowledgements |
+| Service tiers and standards (Chapter 6) | Approves | — | Owns and measures | Sends receipt replies |
 | Knowledge base (Chapter 7) | Approves policy answers | Supplies sales answers | Owns and maintains | Flags missing answers |
 | AI assistant (Chapter 8) | Approves its job statement | — | Owns its boundaries | Reviews its hand-overs |
 | Quality control (Chapter 9) | Reviews monthly | Checks service replies | Checks sales replies | — |

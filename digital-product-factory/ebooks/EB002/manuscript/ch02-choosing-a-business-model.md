@@ -18,7 +18,7 @@ No model is better in general. Choose the one that matches your capacity and the
 Use this calculation before choosing a model.
 
 1. Working weeks per year: weeks you can realistically work, after holidays and illness allowance.
-2. Hours per week you can sell: total working hours minus admin and planning time (usually 30–40%).
+2. Hours per week you can sell: total working hours minus admin and planning time (measure your own share for a month rather than guessing).
 3. Billable capacity per year = working weeks × sellable hours per week.
 4. Target annual revenue ÷ billable capacity = required average rate per hour.
 
@@ -47,7 +47,7 @@ A productised service is only productised if the scope is written. Write each pa
 - Exclusions, stated plainly
 - Delivery time from the date inputs are complete
 
-Scope creep is the most common reason a one-person business loses margin. AI drafting makes it easier to accept requests that were previously declined, so the written scope matters more, not less.
+Scope creep is a direct way for a one-person business to lose margin: every unpriced extra hour lowers the effective rate. AI drafting makes it easier to accept requests that were previously declined, so the written scope matters more, not less.
 
 
 ## How sensitive is your required rate?
@@ -63,7 +63,7 @@ The worked example above uses one set of numbers. Real years vary: illness remov
 
 *Figures are hypothetical, in no currency, rounded to two decimals. Required rate = target ÷ hours.*
 
-Two lessons follow. First, losing four sellable hours a week raises the required rate more than losing two working weeks a year, so protect your sellable hours first. Second, if your reserve time does not earn anything, the rate you need is far higher than the simple calculation suggests. Decide which column applies to you, and use that rate as your floor. The EB002 worksheet calculates both (Appendix A).
+Two lessons follow. First, losing four sellable hours a week raises the required rate more than losing two working weeks a year, so protect your sellable hours first. Second, if your reserve time does not earn anything, the rate you need is far higher than the simple calculation suggests. Decide which column applies to you, and use that rate as your floor. The worksheet supplied with this book calculates both (Appendix A).
 
 ## Testing a productised package against your floor
 

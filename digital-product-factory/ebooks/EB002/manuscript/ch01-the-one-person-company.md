@@ -15,7 +15,7 @@ A one-person company has no employees. The owner may use contractors for specifi
 
 ## What AI changes
 
-AI tools can absorb work that used to require a second person: first drafts, summaries, research notes, reformatting, checklists, routine replies and data cleaning. For a one-person business, this changes the economics of small tasks. A task that used to take an hour of administration may take fifteen minutes plus checking.
+AI tools can absorb work that used to require a second person: first drafts, summaries, research notes, reformatting, checklists, routine replies and data cleaning. For a one-person business, this changes the economics of small tasks. A routine administrative task may take much less of your time, plus the time to check the result; your own time log shows how much less.
 
 ## What AI does not change
 
@@ -38,7 +38,7 @@ Write these three roles on one page and keep them visible:
 Before you design anything, test the fit honestly. Score each statement from 1 (not true for me) to 3 (clearly true for me).
 
 | # | Statement | Score (1–3) |
-|---|---|---|
+|--|----------------|------|
 | 1 | I can describe what I sell in one sentence that a customer would recognise. | |
 | 2 | I am willing to do the parts of the business I find dull, every week, without anyone to hand them to. | |
 | 3 | I can keep working on a plan for a month without outside deadlines. | |

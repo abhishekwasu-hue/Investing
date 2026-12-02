@@ -18,7 +18,7 @@ Parts with high hours, high repetition and low judgement are the first candidate
 
 ## The three offer levels
 
-Most service owners can work with three levels of offer:
+This book uses three levels of offer, which is enough for most of the decisions in this chapter:
 
 - **Entry:** a narrow, fixed deliverable with one revision round.
 - **Core:** the standard offer, with defined revisions and a delivery date.
@@ -64,7 +64,7 @@ Before any delivery:
 
 The three offer levels describe the structure. The specification below shows one level written in full, in the form you would give a client. Every line removes a question that would otherwise become a negotiation.
 
-**Offer name:** Website copy refresh — Standard.
+**Offer name:** Website copy refresh — Core.
 
 **For:** small service businesses with an existing website of up to five pages.
 

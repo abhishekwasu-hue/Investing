@@ -1,6 +1,6 @@
 # Chapter 17: Selling More to Existing Customers, Responsibly
 
-Existing customers already trust you, and they are often the people most likely to buy again or buy something additional. That makes them valuable, and it also makes it easy to misuse their trust: recommending things they do not need, pressing at the wrong moment, or using service conversations as sales opportunities. This chapter sets out a responsible approach to additional sales: offer only what fits the customer's recorded goal, at a sensible moment, with clear information and no pressure.
+Existing customers already know you and your work, so a recommendation that fits is easy for them to judge. That makes them valuable, and it also makes it easy to misuse their trust: recommending things they do not need, pressing at the wrong moment, or using service conversations as sales opportunities. This chapter sets out a responsible approach to additional sales: offer only what fits the customer's recorded goal, at a sensible moment, with clear information and no pressure.
 
 ## The fit rule
 
@@ -21,7 +21,7 @@ Moments that do not suit a recommendation include: the middle of a complaint, a 
 
 ## Clear information, no pressure
 
-When you recommend something, give the customer what they need to decide: what it is, what it costs, what it includes and does not include, and how to say no. Avoid pressure tactics such as false deadlines, exaggerated scarcity or implying that the customer's current purchase will not work without the addition. Many countries regulate unfair or aggressive selling practices; check the rules that apply to you, and keep your approved answers consistent with them.
+When you recommend something, give the customer what they need to decide: what it is, what it costs, what it includes and does not include, and how to say no. Avoid pressure tactics such as false deadlines, exaggerated scarcity or implying that the customer's current purchase will not work without the addition. Many countries regulate unfair or aggressive selling practices; check the rules that apply to you, take professional advice if you are unsure, and keep your approved answers consistent with them.
 
 ## Rules for AI assistants and templates
 
@@ -58,7 +58,7 @@ Track three numbers: recommendations made (with a recorded fit reason); acceptan
 
 - **Offering everything to everyone.** Fit matters more than volume.
 - **Selling during a complaint or service request.**
-- **Pressure tactics.** They cost more trust than they win in sales.
+- **Pressure tactics.** They damage the trust that account care builds.
 - **Letting an assistant introduce offers in service conversations.**
 
 ## Closing note

@@ -62,7 +62,7 @@ Verify the arithmetic in the output against your own calculation. A tool may sta
 Set a fixed routine rather than handling operations when they become urgent. A workable weekly pattern, for a business with one operations owner:
 
 - **Monday, 30 minutes:** review open orders and deliveries due this week. Chase any supplier confirmation that is more than two working days late.
-- **Wednesday, 30 minutes:** count the items that were flagged as low. Record any quantity that differs from the system, using the exception table in Step 2.
+- **Wednesday, 30 minutes:** count the items that were flagged as low. Record any quantity that differs from the system, using the Step 2 exception table.
 - **Friday, 45 minutes:** review exceptions opened this week, close the ones with a decision, and update the SOP for any step that caused confusion.
 
 Keep the routine to the same times each week. If a routine task consistently overruns its time box, the procedure is too large; split it rather than extending the time.

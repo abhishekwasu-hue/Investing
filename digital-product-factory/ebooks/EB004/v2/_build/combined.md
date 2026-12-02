@@ -2,9 +2,9 @@
 
 This playbook is a system for small business marketing with AI support. It covers the whole cycle: who the audience is, what the offer says, how content is produced and distributed, how measurement is set up, and how claims and brand standards are governed.
 
-It goes beyond the function overview in EB001 (Chapter 6) and the workflow recipes in EB003. Where those show single tasks, this book shows how the tasks fit together into a repeatable marketing cycle with decisions and limits. Later chapters cover local and word-of-mouth marketing, promotions that protect margin, the annual budget and plan, the website as a sales tool, retention and repeat business, and working with freelancers and agencies.
+It goes beyond the function overview in *AI for Small Business Owners* (Chapter 6) and the workflow recipes in *100 Practical AI Workflows for Business*. Where those show single tasks, this book shows how the tasks fit together into a repeatable marketing cycle with decisions and limits. Later chapters cover local and word-of-mouth marketing, promotions that protect margin, the annual budget and plan, the website as a sales tool, retention and repeat business, and working with freelancers and agencies.
 
-**How to use it.** Read Chapters 1–3 before producing anything. Then run the 90-day plan in Chapter 10, one channel at a time, and make the keep, change or stop decision with the measures set up in Chapter 8.
+**How to use it.** Read Chapters 1–3 before producing anything. Then run the 90-day plan in Chapter 10, one channel at a time, and make the keep, change or stop decision with the measures set up in Chapter 7.
 
 ## How to read the colour system
 
@@ -42,7 +42,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results as you test them: the prompt, the date, the tool, the result and any corrections are enough.
 
 # Copyright and disclaimer
 
@@ -50,7 +50,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 This book provides general educational guidance on marketing. Advertising rules, data-protection and consumer-protection requirements, and platform policies differ by country and change over time. Check the current rules and platform documentation before running any campaign, and take professional advice where needed.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}
@@ -559,7 +559,7 @@ Do not add a pillar until the existing ones have been published for a measured p
 5. **Approve.** The named approver signs off.
 6. **Publish and log.** The piece is published and its URL, date and pillar are logged.
 
-The log is what makes measurement possible in Chapter 8.
+The log is what makes measurement possible in Chapter 7.
 
 ## Prompt: Draft inside a format template
 
@@ -596,7 +596,7 @@ The table shows a hypothetical month for the garden-design business from Chapter
 | 4 | Small-space ideas | Answer to a common question | Enquiry log (anonymised) | Answer matches the current offer |
 | End of month | All | Email: the month's best piece plus one tip | Published pieces | Links and dates checked |
 
-Planning a month at a time keeps each week's work small. Write the month's plan in the first planning session, then produce pieces in batches during one production block (Chapter 4's production cycle).
+Planning a month at a time keeps each week's work small. Write the month's plan in the first planning session, then produce pieces in batches during one production block (the production cycle above).
 
 ## The content brief
 
@@ -699,7 +699,7 @@ A channel is a place where your audience sees your content. The right channel is
 
 ## Channel selection rules
 
-Score each candidate channel from 1 to 3 on four rules:
+Score each candidate channel from 1 to 5 on four rules:
 
 1. **Audience presence:** do your audience members use it for the decision you serve?
 2. **Sustainability:** can you publish on the cadence you commit to for 90 days?
@@ -736,12 +736,12 @@ Search visibility grows slowly and rewards pages that answer specific questions 
 
 ## Paid channels
 
-Paid promotion can test an offer quickly, but it is covered in Chapter 7 with spend caps, test design and stop rules. Do not start paid promotion before the offer statement and the measurement plan are complete.
+Paid promotion can test an offer quickly, but it is covered in Chapter 8 with spend caps, test design and stop rules. Do not start paid promotion before the offer statement and the measurement plan are complete.
 
 
 ## Choosing the primary channel: a worked scoring
 
-Score each candidate channel from 1 to 5 on four criteria, using evidence where you have it. The weights below are an example; set your own before scoring.
+Score each candidate channel from 1 to 5, using evidence where you have it. This worked example is a weighted version of the four rules: audience presence is the first row, sustainability becomes time to produce, measurability becomes evidence of enquiries so far, and the owner added cost; ownership is kept as the tie-breaker. The weights below are an example; set your own before scoring.
 
 | Criterion | Weight | Local social group | Search listing | Video platform |
 |---|---|---|---|---|
@@ -1083,7 +1083,7 @@ Measures are useful only when they are read and acted on. Put them on one page e
 
 Keep each report in one folder with the month in the file name. After a quarter, read the three reports together before the quarterly review (Chapter 13); patterns that are invisible month to month often appear across three.
 
-An AI tool can draft the report from your measure sheet (use the prompt above), but you write the headline and the decisions. Those are judgements about your business, and they are the part of the report that matters most.
+An AI tool can draft the report from your measure sheet (use the prompt below), but you write the headline and the decisions. Those are judgements about your business, and they are the part of the report that matters most.
 
 ## Prompt: Summarise the weekly measures
 
@@ -1101,7 +1101,7 @@ Here are my measures for eight weeks (table below), with each measure's definiti
 :::
 
 
-Recalculate the averages yourself, using the worksheet in this package.
+Recalculate the averages yourself, using the measurement workbook supplied with this book.
 
 
 ## A worked funnel from the measurement workbook
@@ -1452,7 +1452,7 @@ The edit removes three problems: an alarm the reader did not have ("Don't panic"
 
 ## Running a drift review
 
-Once a quarter, take ten recently published pieces and score each against the voice card: one point for each rule it follows. Pieces that score low show where drift has started, often in channels where content is produced quickly. Update the card if the business has genuinely changed; otherwise, add an example of the right way to the card and brief whoever produces that channel's content.
+Once a quarter, as a deeper version of the monthly drift review, take ten recently published pieces and score each against the voice card: one point for each rule it follows. Pieces that score low show where drift has started, often in channels where content is produced quickly. Update the card if the business has genuinely changed; otherwise, add an example of the right way to the card and brief whoever produces that channel's content.
 
 
 ::: {.example}
@@ -1534,7 +1534,7 @@ Learning objectives
 
 :::
 
-This final chapter puts the system together into a 90-day cycle. Each phase has a purpose, a set of outputs and an exit check. Do not skip an exit check to move faster; the checks are what make the next phase informed.
+This chapter puts the system together into a 90-day cycle. Each phase has a purpose, a set of outputs and an exit check. Do not skip an exit check to move faster; the checks are what make the next phase informed.
 
 ## Phase 1: Days 1–14, Foundation
 
@@ -1620,7 +1620,7 @@ The phases above describe what to do. The plan below shows how it might look for
 | 11 | Test | One test card (subject line or offer wording), within the normal send | 4 | Test result against the pre-set rule |
 | 12–13 | Decide | Review the measures; keep, change or stop each channel; write next quarter's plan | 4 | Summary sheet and next quarter's one-page plan |
 
-*Hypothetical plan.* About 48 planned hours over thirteen weeks. If the bakery's busy season falls in the middle, move the test to a quieter week; keep the order of the phases.
+*Hypothetical plan.* About 48 planned hours over thirteen weeks. If the bakery's busy season falls in the middle, move the test to a quieter week; keep the order of the phases. The bakery fitted the four phases to its own weeks, so the week ranges in the table do not match the day ranges of the phases exactly; what matters is that each exit check is met before the next phase begins.
 
 **What to do when the plan slips.** If production takes longer than planned, cut the number of pieces, not the approval step. If measures are missing for a week, record the gap and its reason rather than estimating the numbers afterwards.
 
@@ -1691,7 +1691,7 @@ Learning objectives
 
 :::
 
-Many small businesses win most of their customers close to home: through recommendations, reviews, local listings and the reputation that builds up in a neighbourhood or a trade. This kind of marketing is slower to set up than an advertisement, but it compounds: each satisfied customer makes the next one easier to win. AI tools help with the drafting and organising; the relationships remain human.
+Many small businesses find their customers close to home: through recommendations, reviews, local listings and the reputation that builds up in a neighbourhood or a trade. This kind of marketing is slower to set up than an advertisement, but it compounds: each satisfied customer makes the next one easier to win. AI tools help with the drafting and organising; the relationships remain human.
 
 ## Why word of mouth needs a system
 
@@ -1704,7 +1704,7 @@ Reviews on a public platform are one of the few forms of proof a prospective cus
 1. **Ask after a good outcome,** not before the work is finished. The close of a job, or a few days after delivery, is usually right.
 2. **Ask every customer the same way,** not only those you expect to be happy. Selective asking distorts the picture and may breach platform rules.
 3. **Make it easy:** one sentence, one link, no pressure.
-4. **Never offer a reward for a positive review,** never write a review yourself or ask someone else to, and never edit a customer's words. Platform rules and consumer-protection rules in many countries prohibit these practices.
+4. **Never offer a reward for a review,** never write a review yourself or ask someone else to, and never edit a customer's words. Some review platforms ban any reward for a review. In the United States, for example, a consumer-protection rule bans fake reviews and rewards conditioned on a positive review; other countries have their own rules. Check the current rules of each platform you use and of your market.
 
 Keep a simple record: the date you asked and whether a review followed. It tells you whether the timing works.
 
@@ -1780,7 +1780,7 @@ Implementation checklist
 
 
 - [ ] I ask every customer for a review at the same point, in the same way.
-- [ ] I never offer rewards for positive reviews or write reviews myself.
+- [ ] I never offer rewards for reviews or write reviews myself.
 - [ ] I reply to every review within a few days, without disclosing personal details.
 - [ ] Referral thank-yous have written terms and are applied consistently.
 - [ ] I record referral sources and review the local measures monthly.
@@ -2155,19 +2155,19 @@ How to reach you, your service area or address, your hours, and what happens aft
 
 ## Designing the enquiry form
 
-The enquiry form is the most important element on the site. Every extra field reduces the number of people who finish it; every missing field creates a round of follow-up questions. Ask only what you need to give a useful first reply.
+The enquiry form is the most important element on the site. Each extra field is one more reason for a visitor to stop before sending; every missing field creates a round of follow-up questions. Ask only what you need to give a useful first reply.
 
 | Field | Keep it? | Why |
 |---|---|---|
 | Name | Yes | To address the reply |
 | Email or phone | Yes, at least one | To reply |
 | What do you need help with? | Yes | The core of the enquiry |
-| When do you need it? | Usually | Helps you qualify (Chapter 13 of EB002 covers qualifying) |
+| When do you need it? | Usually | Helps you qualify (Chapter 13 of *The One-Person AI Company* covers qualifying) |
 | Budget range | Optional | Useful for some services; off-putting for others |
 | Where did you hear about us? | Yes | Needed for attribution (Chapter 7) |
 | Full address, company size, many tick-boxes | Usually not at this stage | Ask later, when the customer is engaged |
 
-Tell the person what happens after they press send, and send an automatic acknowledgement that repeats it. Collect only the personal data you need, explain how you use it, and keep it secure; data-protection rules apply to enquiry forms in most countries.
+Tell the person what happens after they press send, and send an automatic acknowledgement that repeats it. Collect only the personal data you need, explain how you use it, and keep it secure; check the data-protection rules that apply where you and your customers are, and take advice if you are unsure.
 
 ## Speed, clarity and accessibility
 
@@ -2175,7 +2175,7 @@ You do not need technical expertise to catch the most common problems. Check the
 
 - Does the first screen of each page load quickly and show the offer and the call to action?
 - Can you read the text without zooming? Is the contrast between text and background strong?
-- Do images have short text descriptions for people using screen readers (EB003, workflow 27)?
+- Do images have short text descriptions for people using screen readers (*100 Practical AI Workflows for Business*, workflow 27)?
 - Do all links and buttons work, and do they lead where they say?
 - Is the phone number tappable on a phone?
 
@@ -2229,7 +2229,7 @@ Warning: common mistakes
 
 
 - **Opening pages with the business instead of the customer's problem.**
-- **Long enquiry forms.** Every extra field loses people.
+- **Long enquiry forms.** Each extra field is another reason to give up.
 - **Out-of-date prices or hours.** They break trust and may break advertising rules.
 - **Never testing the enquiry form.** A broken form loses every enquiry silently.
 
@@ -2277,7 +2277,7 @@ Learning objectives
 
 :::
 
-Most of this book is about winning customers. This chapter is about keeping them. For many small businesses, repeat customers and the recommendations they bring are the most reliable source of income, and the cheapest to earn: there is no need to explain who you are, and trust already exists. Retention is also where AI tools can help most safely, because the messages go to people who already know you and the facts come from your own records.
+Most of this book is about winning customers. This chapter is about keeping them. For many small businesses, repeat customers and the recommendations they bring are a dependable source of income that takes less effort to win: there is no need to explain who you are, and trust already exists. Retention is also where AI tools can help most safely, because the messages go to people who already know you and the facts come from your own records.
 
 ## Measuring repeat business
 
@@ -2338,7 +2338,7 @@ Record the replies. A pattern in the reasons (for example, several customers men
 
 ## Listening to customers
 
-Retention improves fastest when you act on what customers tell you. Collect feedback in two ways: a short question after each purchase (for example, "How likely are you to recommend us, and why?"), and the replies to win-back messages. Read them monthly, group them into themes (EB003, workflow 36), and choose one theme to act on each quarter. Tell customers when you have changed something because of their feedback; it shows that feedback is worth giving.
+The most direct retention work is acting on what customers tell you. Collect feedback in two ways: a short question after each purchase (for example, "How likely are you to recommend us, and why?"), and the replies to win-back messages. Read them monthly, group them into themes (*100 Practical AI Workflows for Business*, workflow 36), and choose one theme to act on each quarter. Tell customers when you have changed something because of their feedback; it shows that feedback is worth giving.
 
 
 ::: {.example}
@@ -2570,13 +2570,13 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB004_measurement.xlsx, sheet Weekly measures
+**Tool:** Excel or Google Sheets, with the measurement workbook supplied with this book (EB004_measurement.xlsx, sheet Weekly measures)
 
-**Functions used and their verification:** Division, IF, COUNT, AVERAGE, OR (IF and COUNT verified on Google's function list only for IF; AVERAGE is unverified)
+**Functions used:** division, IF, COUNT, AVERAGE and OR. All four named functions appear on Google's Sheets function list and on Microsoft's list of Excel functions (see References).
 
 **1. Business objective.** Measure the weekly enquiry rate (enquiries per visit) and compare weeks 1-4 with weeks 5-8, without reporting a comparison from incomplete data.
 
-**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
+**2. Required tools.** The tool above, and the measurement workbook supplied with this book.
 
 **3. Synthetic input preparation.** Synthetic eight weeks: visits B2:B9 = 400, 420, 380, 410, 450, 440, 460, 430; enquiries C2:C9 = 20, 22, 18, 21, 25, 24, 26, 23. Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
@@ -2594,13 +2594,13 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 **6. Expected output.** F2 = 5.00%; F12 (weeks 1-4) = 5.02%; F13 (weeks 5-8) = 5.50%; F14 = 0.48% (change in percentage points: 0.48). (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: F2 = 0.05, F12 and F13 equal the Python-computed averages, F14 equals their difference (pass). Week 8 missing (visits blank): F9 blank, F11 and F13 show INCOMPLETE, F12 still computed (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
+**7. Actual tested output.** The workbook was recalculated in LibreOffice Calc when this edition was prepared. Normal case: F2 = 0.05; F12 and F13 matched averages calculated independently, and F14 matched their difference. Week 8 missing (visits blank): F9 was blank, F11 and F13 showed INCOMPLETE, and F12 was still calculated. Blank, zero and negative enquiry counts in week 2 gave a blank rate, a zero rate and a blank rate respectively, as step 2 describes.
 
 **8. Common errors and edge cases.** A missing week silently lowers the average if the formula ignores blanks; the COUNT guard blocks this. A week with zero visits gives a blank rate, not an error. Averaging rates is not the same as dividing total enquiries by total visits: this workbook uses the average of weekly rates.
 
 **9. Business implementation guidance.** Enter the same definitions every week. Record any week that is missing and say why, instead of leaving it blank.
 
-**10. Limitations and unverified points.** Excel and Google Sheets not tested directly (LibreOffice only). Google's AVERAGE, COUNT and OR are not confirmed on the function list in this review; check them on the function list before relying on the formulas in Google Sheets.
+**10. Limitations.** The formulas were recalculated in LibreOffice only; they were not run in Excel or Google Sheets. The functions they use appear on both vendors' function lists, but check the results against step 6 the first time you open the workbook in your own tool.
 
 
 # Appendix B: Case Studies (Hypothetical)
@@ -2670,7 +2670,12 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 # References
 
-Accessed 28 November 2026. This playbook contains no market statistics. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Platform rules and search-engine guidance change; check the current official documentation before relying on any specific requirement.
+This playbook contains no market statistics. Its few factual statements about spreadsheet functions and review rules were checked on 2 December 2026 against the pages below. Platform rules, consumer-protection rules and search-engine guidance change; check the current official documentation before relying on any specific requirement, and take professional advice where the stakes are high.
+
+- Google Docs Editors Help, *Google Sheets function list*: https://support.google.com/docs/table/25273 (IF, COUNT, AVERAGE and OR; Appendix A).
+- Microsoft Support, *Excel functions (alphabetical)*: https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (the same four functions; Appendix A).
+- US Federal Trade Commission, *The Consumer Reviews and Testimonials Rule: Questions and Answers*: https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers (fake reviews and rewards tied to a review's sentiment; Chapter 11).
+- Google Maps user-contributed content policy, *Prohibited & restricted content*: https://support.google.com/contributionpolicy/answer/7400114 (no incentives in exchange for posting any review; Chapter 11).
 
 # Glossary
 

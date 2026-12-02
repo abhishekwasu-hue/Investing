@@ -27,7 +27,7 @@ Set a rule for stale items: an opportunity with no activity for a set period is 
 
 ## Weekly pipeline review
 
-Hold a fifteen-minute review each week. Check three things: items past their next-step date, items at a stage longer than usual, and handoffs not accepted within the set time.
+Hold a thirty-minute review each week (the agenda later in this chapter shows how to use the time). Check three things: items past their next-step date, items at a stage longer than usual, and handoffs not accepted within the set time.
 
 ## Prompt: Prepare the handoff note
 

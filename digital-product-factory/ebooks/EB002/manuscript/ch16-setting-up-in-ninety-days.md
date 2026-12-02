@@ -9,6 +9,7 @@ The plan assumes a few hours a week for setup, alongside normal work. If you hav
 **Purpose:** know what you sell, to whom, at what rate, and with what capacity.
 
 **Tasks:**
+
 - Complete the self-assessment and the canvas (Chapter 1).
 - Choose one primary model and calculate billable capacity, the required rate and the plannable-hours rate (Chapter 2). Run the sensitivity table with your own numbers.
 - Write the offer specification for your main offer, including exclusions (Chapter 5).
@@ -21,6 +22,7 @@ The plan assumes a few hours a week for setup, alongside normal work. If you hav
 **Purpose:** make delivery repeatable and checkable.
 
 **Tasks:**
+
 - Write job cards for the roles you will use (Chapter 3), and set up the drafter–checker separation.
 - Build the delivery procedure and the deliverable checklist for your main offer (Chapters 5 and 6).
 - Start the error log and the AI-use log, even if they are empty.
@@ -34,6 +36,7 @@ The plan assumes a few hours a week for setup, alongside normal work. If you hav
 **Purpose:** create a steady flow of work that fits your capacity.
 
 **Tasks:**
+
 - Set the weekly allowance for the client system and create the pipeline list (Chapter 13).
 - Write the four qualifying questions and your qualifying rule.
 - Set up the five message templates and the fourteen-day onboarding sequence (Chapter 8).
@@ -47,6 +50,7 @@ The plan assumes a few hours a week for setup, alongside normal work. If you hav
 **Purpose:** reduce the risks that could stop the business.
 
 **Tasks:**
+
 - Fill the records table and confirm retention periods with your adviser (Chapter 10).
 - Write the two-week continuity runbook and agree it with the named person.
 - Complete the risk register and discuss insurance with an adviser (Chapter 14).
@@ -59,6 +63,7 @@ The plan assumes a few hours a week for setup, alongside normal work. If you hav
 **Purpose:** decide what to keep, change or stop, using records rather than memory.
 
 **Tasks:**
+
 - Review the measures you have collected: hours, effective rate, errors, replies within standard, client-system measures.
 - Run the stop-doing review (Chapter 9).
 - Identify the first operating asset to harvest from delivery (Chapter 15).

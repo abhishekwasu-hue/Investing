@@ -1,10 +1,10 @@
 # Chapter 14: The Weekly Dashboard
 
-Each chapter of this book introduces one or two measures. Scattered across documents, they are easy to collect and hard to use. This chapter brings them together into one weekly dashboard for sales and service: a single page that a small team reads in ten minutes and acts on. It covers which measures to include, how to define each one, how to read them together, and how to keep the dashboard honest.
+Most chapters of this book introduce one or two measures. Scattered across documents, they are easy to collect and hard to use. This chapter brings them together into one weekly dashboard for sales and service: a single page that a small team reads in ten minutes and acts on. It covers which measures to include, how to define each one, how to read them together, and how to keep the dashboard honest.
 
 ## Choose few measures, define each one
 
-Choose no more than eight measures, split between sales and service. Each needs a written definition (EB004 Chapter 7 gives the fields). A hypothetical set:
+Choose no more than eight measures, split between sales and service. Each needs a written definition (Chapter 7 of the companion book *AI Marketing Playbook* gives the fields). A hypothetical set:
 
 | Area | Measure | Definition |
 |---|---|---|

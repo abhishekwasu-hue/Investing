@@ -1,7 +1,7 @@
 {
   "id": "EB003",
   "title": "100 Practical AI Workflows for Business",
-  "subtitle": "Tested Recipes for Admin, Sales, Marketing, Service, Finance, Operations and Strategy",
+  "subtitle": "Step-by-Step Recipes for Admin, Sales, Marketing, Service, Finance, Operations and Strategy",
   "accent": "#b5542d",
   "kicker": "WORKFLOW RECIPE BOOK",
   "about": [
@@ -11,7 +11,7 @@
   ],
   "cover_bullets": [
     "100 numbered workflows, each with a human check and one measure",
-    "Eleven chapters: ten business functions plus ten end-to-end workflow chains",
+    "Eleven chapters: ten business functions, plus a chapter of ten end-to-end workflow chains",
     "Copy-ready prompts, each marked untested unless a test is recorded",
     "A workflow card format you can reuse for your own processes"
   ],

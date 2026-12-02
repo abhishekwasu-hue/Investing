@@ -2,7 +2,7 @@
 
 This book is for small teams, from two to ten people, and for owners who have one assistant. It treats sales and customer service as one operating system: how leads are routed and qualified, how the team hands over, how objections are answered, how service tiers and escalation work, and how conversations are checked for quality.
 
-EB001 introduces AI in sales and service, and EB003 gives single-task recipes. This book is about the structure around the tasks: who owns what, what the standards are, and how the team keeps them when AI drafts are part of the workflow. Later chapters cover quotes and pricing conversations, complaints and recovery, onboarding and account care, the weekly dashboard, training the team, running phone, email and messaging to one standard, and selling more to existing customers responsibly.
+*AI for Small Business Owners* introduces AI in sales and service; *100 Practical AI Workflows for Business* gives single-task recipes. This book is about the structure around the tasks: who owns what, what the standards are, and how the team keeps them when AI drafts are part of the workflow. Later chapters cover quotes and pricing conversations, complaints and recovery, onboarding and account care, the weekly dashboard, training the team, running phone, email and messaging to one standard, and selling more to existing customers responsibly.
 
 **How to use it.** Work through Chapters 1–3 as a team, then build the routing and standards in Chapters 4–7. Chapter 10 gives a 60-day implementation plan.
 
@@ -42,7 +42,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results as you test them: the prompt, the date, the tool, the result and any corrections are enough.
 
 # Copyright and disclaimer
 
@@ -50,7 +50,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 This book provides general educational guidance. Consumer-protection, data-protection, telemarketing and AI-disclosure rules differ by country and change over time. Check the rules that apply to your market, and take professional advice on contracts, refunds and regulated sales.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}
@@ -120,7 +120,7 @@ The five layers become real when every activity has one owner. The table below i
 | Qualification standard (Chapter 3) | Approves | Owns and scores | — | Records evidence |
 | Proposals (Chapter 4) | Approves prices and exceptions | Writes and sends | — | Prepares templates |
 | Handoff notes (Chapter 5) | — | Writes at sale | Receives and confirms | — |
-| Service tiers and standards (Chapter 6) | Approves | — | Owns and measures | Sends acknowledgements |
+| Service tiers and standards (Chapter 6) | Approves | — | Owns and measures | Sends receipt replies |
 | Knowledge base (Chapter 7) | Approves policy answers | Supplies sales answers | Owns and maintains | Flags missing answers |
 | AI assistant (Chapter 8) | Approves its job statement | — | Owns its boundaries | Reviews its hand-overs |
 | Quality control (Chapter 9) | Reviews monthly | Checks service replies | Checks sales replies | — |
@@ -383,7 +383,7 @@ Once a quarter, compare qualification scores with outcomes. If high-scoring lead
 
 ## Reviewing the standard against outcomes: a worked example
 
-The standard is only useful if higher scores really go with more sales. Once a quarter, compare each lead's score with what happened. The figures below are hypothetical, for twenty leads decided in one quarter.
+The standard is only useful if higher scores really go with more sales. The worked example below shows the quarterly comparison in practice: each lead's score set beside what happened. The figures are hypothetical, for twenty leads decided in one quarter.
 
 | Score band | Leads | Won | Win rate |
 |---|---|---|---|
@@ -606,22 +606,22 @@ Agree on a follow-up cadence in advance and record it. A common pattern is a che
 
 ## A thirty-minute discovery call
 
-The discovery guide becomes easier to follow as a timed agenda. The times below are a guide for a thirty-minute call; keep the order.
+The five-part discovery guide becomes easier to follow as a timed agenda. The agenda below keeps the five parts in order and adds a short fit check before the next step. The times are a guide for a thirty-minute call; keep the order.
 
 | Minutes | Section | Purpose |
 |---|---|---|
-| 0–3 | Opening | Confirm the time available and the purpose of the call |
-| 3–12 | Situation and problem | The customer describes their situation and the problem in their own words |
-| 12–18 | Impact and timing | What happens if nothing changes; any dates or triggers |
+| 0–3 | Opening (context) | Confirm the time available and the purpose of the call |
+| 3–12 | Need | The customer describes their situation and the problem in their own words |
+| 12–18 | Constraints and timing | What happens if nothing changes; any dates or triggers |
 | 18–23 | Decision | Who else is involved and how the decision is made |
-| 23–28 | Fit | A short description of how you would approach it, and any limits |
+| 23–28 | Fit (added) | A short description of how you would approach it, and any limits |
 | 28–30 | Next step | Agree one next step with a date, and confirm it in writing |
 
 Take notes in the customer's words during the call. Those words become the evidence for the qualification score and the opening of the proposal.
 
-## Objection answers, written once
+## An objection library, filled in
 
-Common objections recur. Write an approved answer for each, with its source, so that every person on the team answers the same way and nobody invents a promise.
+The table below applies the three-column method above to five common objections. Once each answer is approved, every person on the team answers the same way and nobody invents a promise.
 
 | Objection | Approved answer (summary) | Source |
 |---|---|---|
@@ -635,7 +635,7 @@ Common objections recur. Write an approved answer for each, with its source, so 
 
 ## A proposal outline, filled in
 
-A one-to-two page proposal for a small service sale might run: (1) the customer's situation and goal, in their words from the call; (2) the recommended scope, from your offer specification, with inclusions and exclusions; (3) how the work will run, in three to five steps with dates; (4) the price and payment terms; (5) what you need from the customer to start; (6) the validity date and the next step. Draft it from a template, check every fact against the call notes and the price list, and have the approver sign off any non-standard term before sending.
+A one-to-two page proposal for a small service sale follows the six-part structure: (1) their situation: the customer's situation and goal, in their words from the call; (2) what we will do: the recommended scope, from your offer specification, with inclusions and exclusions; (3) timeline: how the work will run, in three to five steps with dates, including what you need from the customer to start; (4) price: the amount as approved; (5) terms: payment, changes and cancellation; (6) next step: one action and its date, with the date until which the quote is valid. Draft it from a template, check every fact against the call notes and the price list, and have the approver sign off any non-standard term before sending.
 
 
 ::: {.example}
@@ -744,7 +744,7 @@ Set a rule for stale items: an opportunity with no activity for a set period is 
 
 ## Weekly pipeline review
 
-Hold a fifteen-minute review each week. Check three things: items past their next-step date, items at a stage longer than usual, and handoffs not accepted within the set time.
+Hold a thirty-minute review each week (the agenda later in this chapter shows how to use the time). Check three things: items past their next-step date, items at a stage longer than usual, and handoffs not accepted within the set time.
 
 ## Prompt: Prepare the handoff note
 
@@ -912,7 +912,7 @@ Track three numbers each week: median time to acknowledgement, median time to an
 
 ## Measuring response times from the tracker
 
-The response tracker supplied with this book (sheet Response log) contains eight synthetic cases. Reading them shows how the standards work in practice.
+The response tracker supplied with this book (sheet Response log) contains eight synthetic cases. Reading them shows how the standards work in practice. The tracker records elapsed hours, so it states the Priority answer standard of one working day as 24 hours and the Standard answer standard of three working days as 72 hours. That is a simplification for the example; if your clock counts only service hours (see the response-clock section below), enter your standards in the same unit as your recorded times.
 
 | Measure | Value | How it is calculated |
 |---|---|---|
@@ -1233,7 +1233,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 ## Hand-over quality
 
-When the assistant hands over, the person must not ask the customer to repeat anything. The handoff note from Chapter 5 applies, with the transcript attached.
+When the assistant hands over, the person must not ask the customer to repeat anything. The handoff note from Chapter 5 applies, with the transcript attached; the hand-over note section later in this chapter lists what it should contain.
 
 ## Data minimisation
 
@@ -1245,11 +1245,13 @@ Ask the assistant only for information needed to answer the question. If a custo
 The assistant's job statement and boundaries are short, specific and testable. Two hypothetical examples follow.
 
 **Example 1: first-reply assistant for a dental practice**
+
 - *Job statement:* "Answer questions about opening hours, location, booking steps and the published price list, using only the approved answers, and hand everything else to reception."
 - *Always hands over:* anything about symptoms, pain, treatment choices, complaints, payments and personal medical information.
 - *Never does:* book, cancel or change appointments; give clinical advice; discuss another patient.
 
 **Example 2: order-status assistant for an online shop**
+
 - *Job statement:* "Give order status from the tracking record for the order reference provided, and explain the returns process using the approved answer."
 - *Always hands over:* refunds, damaged items, missing parcels after the delivery date, and any complaint.
 - *Never does:* promise delivery dates beyond the tracking record; issue refunds; change addresses.
@@ -1557,7 +1559,7 @@ This chapter turns the operating system into a sequence of steps for a small tea
 - Introduce the handoff note and the pipeline stage criteria (Chapter 5).
 - Run the first two weekly quality samples (Chapter 9).
 
-**Exit check:** the assistant's job is written and tested with at least twenty real questions reviewed by a person, and handoff notes are used on every handover.
+**Exit check:** the assistant's job is written and tested with at least twenty test questions (synthetic, or real enquiries with names and contact details removed) reviewed by a person, including ten boundary cases that must be handed over; and handoff notes are used on every handover. If no assistant is used, the exit check is the handoff notes alone.
 
 ## Phase 4: Days 46–60, Review and decide
 
@@ -1570,17 +1572,16 @@ This chapter turns the operating system into a sequence of steps for a small tea
 
 ## A filled sixty-day plan, with hours
 
-The plan below shows how the four phases might look for a hypothetical four-person team that can give the rollout about five hours a week in total, shared between people. Record actual hours at each weekly review.
+The plan below shows how the four phases might look for a hypothetical four-person team that can give the rollout about 38 hours in total, shared between people: heaviest in the first phase, and about four to five hours a week on average. Record actual hours at each weekly review.
 
-| Weeks | Phase | Main tasks | Team hours per week | Exit evidence |
-|---|---|---|---|---|
-| 1–2 | Map and agree | System map with gaps, duplicates and waits; roles table; routing rules tested on twenty anonymised enquiries | 5 | Routing test results; agreed roles |
-| 3 | Map and agree | Qualification standard; shared record fields | 4 | Three enquiries scored with evidence |
-| 4–5 | Standards and knowledge | Two-week response baseline; tier standards; acknowledgements; first twenty approved answers | 5 | Baseline report; published standards |
-| 6–7 | Assistant and handoffs | Assistant job statement and boundary test; handoff note template; pipeline stages | 5 | Ten boundary cases handed over correctly |
-| 8 | Review and decide | Dashboard from the measures; quality sample; keep, change or stop each part | 4 | Rollout summary with decisions |
+| Days | Phase | Main tasks | Team hours (phase total) | Exit evidence |
+|----|--------|--------------------|------|--------------|
+| 1–15 | Map and agree | System map with gaps, duplicates and waits; roles table; routing rules tested on twenty anonymised enquiries; qualification standard; shared record fields | 14 | Routing test results; agreed roles; three enquiries scored with evidence |
+| 16–30 | Standards and knowledge | Two-week response baseline; tier standards; receipt-reply templates; first ten approved answers; escalation matrix | 10 | Baseline report; published standards; each escalation destination tested |
+| 31–45 | Assistant and handoffs | Assistant job statement and boundary test (if an assistant is used); handoff note template; pipeline stages; first two quality samples | 10 | Twenty test questions reviewed, ten of them boundary cases handed over correctly; handoff notes in use |
+| 46–60 | Review and decide | Dashboard from the measures; quality sample; keep, change or stop each part | 4 | Rollout summary with decisions |
 
-*Hypothetical plan.* About 38 team hours over eight weeks. If a phase overruns, do not start the assistant before the knowledge base has approved answers; that order protects customers.
+*Hypothetical plan.* About 38 team hours over the sixty days (14 + 10 + 10 + 4). If a phase overruns, do not start the assistant before the knowledge base has approved answers; that order protects customers.
 
 ## The rollout summary
 
@@ -1684,7 +1685,7 @@ Every discount or exception is recorded with the reason and the person who appro
 
 ## Before offering any discount, calculate it
 
-A discount comes entirely from margin. The calculation in EB004 Chapter 12 applies: at a 40% gross margin, a 10% discount requires about a third more sales to keep the same gross profit. Show the approver the margin effect when you request a discount; a request with the arithmetic attached is a better request.
+A discount comes entirely from margin. The calculation in Chapter 12 of the companion book *AI Marketing Playbook* applies: at a 40% gross margin, a 10% discount requires about a third more sales to keep the same gross profit (the margin per sale falls from 40 to 30 for every 100 of list price, and 40 ÷ 30 ≈ 1.33). Show the approver the margin effect when you request a discount; a request with the arithmetic attached is a better request.
 
 ## Handling price conversations
 
@@ -1945,7 +1946,7 @@ Each step has an owner and a target date counted from the sale. Review onboardin
 
 ## The first check-in
 
-Two to four weeks after the start, contact the customer with three questions: Is everything working as you expected? Is there anything you are not sure how to do? Is there anything we said at the start that has not happened? Record the answers in the customer's account notes. Problems raised here are cheap to fix; the same problems raised months later often arrive as complaints.
+About two weeks after setup (step 5 of the checklist above), and no later than four weeks after the start, contact the customer with three questions: Is everything working as you expected? Is there anything you are not sure how to do? Is there anything we said at the start that has not happened? Record the answers in the customer's account notes. Problems raised here are cheap to fix; the same problems raised months later often arrive as complaints.
 
 ## Account notes that others can use
 
@@ -1957,7 +1958,7 @@ In a small team, any person may need to help any customer. Account notes make th
 - open issues and the next action;
 - a dated log of significant conversations.
 
-Never record opinions about the customer, and keep personal data to what is needed. Customers may be entitled to see what you hold about them.
+Never record opinions about the customer, and keep personal data to what is needed. Customers may be entitled to see what you hold about them; check the data-protection rules for your market, and take professional advice if you are unsure.
 
 ## A care calendar for existing customers
 
@@ -1978,7 +1979,7 @@ Watch for a small set of signals in the shared record: fewer requests or orders 
 
 ## Measuring onboarding and care
 
-Record each month: onboarding completed within the target time (share of new customers); first check-in held (share); customers retained over twelve months (the repeat or renewal rate, as defined in EB004 Chapter 15); and signals followed up within a week (share).
+Record each month: onboarding completed within the target time (share of new customers); first check-in held (share); customers retained over twelve months (the repeat or renewal rate, as defined in Chapter 15 of the companion book *AI Marketing Playbook*); and signals followed up within a week (share).
 
 
 ::: {.example}
@@ -2062,11 +2063,11 @@ Learning objectives
 
 :::
 
-Each chapter of this book introduces one or two measures. Scattered across documents, they are easy to collect and hard to use. This chapter brings them together into one weekly dashboard for sales and service: a single page that a small team reads in ten minutes and acts on. It covers which measures to include, how to define each one, how to read them together, and how to keep the dashboard honest.
+Most chapters of this book introduce one or two measures. Scattered across documents, they are easy to collect and hard to use. This chapter brings them together into one weekly dashboard for sales and service: a single page that a small team reads in ten minutes and acts on. It covers which measures to include, how to define each one, how to read them together, and how to keep the dashboard honest.
 
 ## Choose few measures, define each one
 
-Choose no more than eight measures, split between sales and service. Each needs a written definition (EB004 Chapter 7 gives the fields). A hypothetical set:
+Choose no more than eight measures, split between sales and service. Each needs a written definition (Chapter 7 of the companion book *AI Marketing Playbook* gives the fields). A hypothetical set:
 
 | Area | Measure | Definition |
 |---|---|---|
@@ -2340,7 +2341,7 @@ Customers contact small businesses through several channels at once: phone calls
 
 ## One record, whatever the channel
 
-The most important rule is that every conversation that matters ends up in the shared record (Chapter 1), with the date, the channel, the person who handled it, and what was agreed. A promise made on the phone, in a messaging app or in a personal inbox and never recorded is the most common cause of the "promise not kept" complaints in Chapter 12. Decide, for each channel, how its conversations reach the record: copied in, forwarded, or summarised.
+The most important rule is that every conversation that matters ends up in the shared record (Chapter 1), with the date, the channel, the person who handled it, and what was agreed. A promise made on the phone, in a messaging app or in a personal inbox and never recorded is exactly the kind of gap behind the "promise not kept" complaints described in Chapter 12. Decide, for each channel, how its conversations reach the record: copied in, forwarded, or summarised.
 
 ## Phone calls
 
@@ -2362,7 +2363,7 @@ Email is the channel with the best record, but it can still fragment.
 
 ## Messaging apps
 
-Many customers prefer messaging apps for quick questions. They bring specific risks: conversations on personal phones, informal promises, and personal data on devices the business does not control.
+Some customers prefer messaging apps for quick questions. They bring specific risks: conversations on personal phones, informal promises, and personal data on devices the business does not control.
 
 - **Business accounts only.** Use a business account on a device or service the business controls, never a personal number on a personal phone.
 - **Consent and opt-in.** Message customers only when they have contacted you first or agreed to receive messages. Check the platform's business policies and the marketing rules where your customers live.
@@ -2460,7 +2461,7 @@ Learning objectives
 
 :::
 
-Existing customers already trust you, and they are often the people most likely to buy again or buy something additional. That makes them valuable, and it also makes it easy to misuse their trust: recommending things they do not need, pressing at the wrong moment, or using service conversations as sales opportunities. This chapter sets out a responsible approach to additional sales: offer only what fits the customer's recorded goal, at a sensible moment, with clear information and no pressure.
+Existing customers already know you and your work, so a recommendation that fits is easy for them to judge. That makes them valuable, and it also makes it easy to misuse their trust: recommending things they do not need, pressing at the wrong moment, or using service conversations as sales opportunities. This chapter sets out a responsible approach to additional sales: offer only what fits the customer's recorded goal, at a sensible moment, with clear information and no pressure.
 
 ## The fit rule
 
@@ -2481,7 +2482,7 @@ Moments that do not suit a recommendation include: the middle of a complaint, a 
 
 ## Clear information, no pressure
 
-When you recommend something, give the customer what they need to decide: what it is, what it costs, what it includes and does not include, and how to say no. Avoid pressure tactics such as false deadlines, exaggerated scarcity or implying that the customer's current purchase will not work without the addition. Many countries regulate unfair or aggressive selling practices; check the rules that apply to you, and keep your approved answers consistent with them.
+When you recommend something, give the customer what they need to decide: what it is, what it costs, what it includes and does not include, and how to say no. Avoid pressure tactics such as false deadlines, exaggerated scarcity or implying that the customer's current purchase will not work without the addition. Many countries regulate unfair or aggressive selling practices; check the rules that apply to you, take professional advice if you are unsure, and keep your approved answers consistent with them.
 
 ## Rules for AI assistants and templates
 
@@ -2544,7 +2545,7 @@ Warning: common mistakes
 
 - **Offering everything to everyone.** Fit matters more than volume.
 - **Selling during a complaint or service request.**
-- **Pressure tactics.** They cost more trust than they win in sales.
+- **Pressure tactics.** They damage the trust that account care builds.
 - **Letting an assistant introduce offers in service conversations.**
 
 :::
@@ -2590,9 +2591,9 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB005_service_response_tracker.xlsx, sheet Response log
+**Tool:** Excel or Google Sheets; file EB005_service_response_tracker.xlsx (in the package's worksheets folder), sheet Response log
 
-**Functions used and their verification:** IF, COUNTIF (both confirmed on Google's function list), MEDIAN (not confirmed on the Google page in this review), MEDIAN(IF(...)) array formula (Excel array entry; not tested in Google Sheets)
+**Functions used and their verification:** IF, OR, COUNT, COUNTIF, MEDIAN and SUMPRODUCT all appear on Google's Sheets function list (accessed 2 December 2026); all are standard Excel functions. MEDIAN(IF(...)) is an array formula; it was recalculated in LibreOffice Calc, not tested in Excel or Google Sheets (see step 7).
 
 **1. Business objective.** Measure median hours to answer and the share of answered cases within the standard, with blank hours excluded from both.
 
@@ -2606,19 +2607,19 @@ Original diagrams for this edition. They show process logic only and contain no 
 2. Status in F: `=IF(OR(D2="",E2=""),"",IF(D2<=E2,"YES","NO"))`, copied to F9. A blank hours or blank standard stays blank.
 3. Median of all answered cases: D11 `=IF(COUNT(D2:D9)=0,"",MEDIAN(D2:D9))`.
 4. Share within standard: D12 `=IF(COUNTIF(F2:F9,"YES")+COUNTIF(F2:F9,"NO")=0,"",COUNTIF(F2:F9,"YES")/(COUNTIF(F2:F9,"YES")+COUNTIF(F2:F9,"NO")))`. The denominator counts only YES and NO records.
-5. Median for Priority tier: D13 is an array formula `=IF(SUMPRODUCT((B2:B9="Priority")*(D2:D9<>""))=0,"",MEDIAN(IF((B2:B9="Priority")*(D2:D9<>""),D2:D9)))`. Blank Priority hours are excluded, not counted as zero. Enter it as an array formula in Excel. Check its value by hand before using it in Google Sheets, because the array behaviour was not tested there.
+5. Median for Priority tier: D13 is an array formula `=IF(SUMPRODUCT((B2:B9="Priority")*(D2:D9<>""))=0,"",MEDIAN(IF((B2:B9="Priority")*(D2:D9<>""),D2:D9)))`. Blank Priority hours are excluded, not counted as zero. In current Microsoft 365 Excel, type it and press Enter; in older Excel versions, confirm it with Ctrl+Shift+Enter (Microsoft's array-formula guidance). In Google Sheets, pressing Ctrl+Shift+Enter while editing wraps the formula in ARRAYFORMULA (Google's ARRAYFORMULA help page). Check its value by hand against step 6 before relying on it in either program, because the array behaviour was not tested there.
 
 **5. Copy-ready prompt.** Not applicable. This tutorial uses no AI step.
 
 **6. Expected output.** D12 = 0.875 (7 YES of 8 cases; C06 at 30 hours misses its 24-hour standard). D11 = 21 hours. D13 = 16 hours (Priority cases 6, 10, 30, 22). (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: D12 = 0.875, D11 = 21, D13 = 16 (pass). One hours value blank: F2 blank, D12 = 0.857 (6 of 7), D11 = 22 (pass). All hours blank: D12 blank, no #DIV/0! (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
+**7. Actual tested output.** The publisher recalculated the workbook in LibreOffice Calc on 29 November 2026 (not in Excel or Google Sheets). Normal case: D12 = 0.875, D11 = 21, D13 = 16 (pass). One hours value blank: F2 blank, D12 = 0.857 (6 of 7), D11 = 22 (pass). All hours blank: D12 blank, no #DIV/0! (pass).
 
-**8. Common errors and edge cases.** Before this correction, a blank hours cell was counted as YES, because a blank is less than the standard. The blank guard in F now prevents that. The share uses YES and NO records only, so a status typed by hand as 'Pending' is not counted. Medians are not averages: use the median for response times.
+**8. Common errors and edge cases.** Without a blank guard, a blank hours cell would be counted as YES, because a blank is treated as less than the standard. The blank guard in F prevents that. The share uses YES and NO records only, so a status typed by hand as 'Pending' is not counted. Medians are not averages: use the median for response times.
 
 **9. Business implementation guidance.** Enter hours from a fixed rule: the time the first substantive reply is sent. Record the rule in the sheet. Review the standards each quarter.
 
-**10. Limitations and unverified points.** The array formula in D13 was not tested in Google Sheets. Google's MEDIAN and COUNT behaviour is not confirmed on the function list in this review.
+**10. Limitations and unverified points.** The formulas were recalculated in LibreOffice Calc only. The function names are confirmed on Google's function list, but the array formula in D13 and the handling of blank cells were not tested in Excel or Google Sheets. After opening the file, compare D11, D12 and D13 with step 6 before entering your own records.
 
 
 # Appendix B: Case Studies (Hypothetical)
@@ -2688,7 +2689,13 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 # References
 
-Accessed 28 November 2026. This book contains no market statistics. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Automated-contact, data-protection and consumer-protection rules differ by country; check them for your market before deploying any assistant.
+This book contains no market statistics; the businesses and figures in its examples are hypothetical. Sources checked for the spreadsheet tutorial in Appendix A (accessed 2 December 2026):
+
+- Google Docs Editors Help, Google Sheets function list: support.google.com/docs/table/25273
+- Google Docs Editors Help, ARRAYFORMULA: support.google.com/docs/answer/3093275
+- Microsoft Support, Guidelines and examples of array formulas: support.microsoft.com/en-us/office/guidelines-and-examples-of-array-formulas-7d94a64e-3ff3-4686-9372-ecfd5caa57c7
+
+Automated-contact, data-protection and consumer-protection rules differ by country; check them for your market before deploying any assistant.
 
 # Glossary
 

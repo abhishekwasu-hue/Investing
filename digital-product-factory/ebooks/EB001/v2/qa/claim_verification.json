@@ -1,0 +1,217 @@
+[
+ {
+  "match": "Test the grouping with fifty synthetic notes",
+  "status": "METHOD",
+  "source": "Book's own test advice inside a labelled hypothetical case study (Appendix B)"
+ },
+ {
+  "match": "List leads with no contact in the last 7 days",
+  "status": "METHOD",
+  "source": "Prompt instruction; the 7-day window is the reader's own setting, not a factual claim"
+ },
+ {
+  "match": "you must decide what data is safe to share (see Chapter 13)",
+  "status": "METHOD",
+  "source": "Book's own advice"
+ },
+ {
+  "match": "nearly 40% of respondents",
+  "status": "VERIFIED",
+  "source": "https://www.frbsf.org/research-and-insights/publications/community-development-research-briefs/2026/07/ai-adoption-in-small-businesses-2024-sbcs/ (accessed 2026-12-02); page: 'Nearly 40% of small business respondents to the 2024 Small Business Credit Survey (SBCS) reported' using or planning to use AI; brief 2026-01, 15 July 2026; described as initial qualitative inquiry"
+ },
+ {
+  "match": "A 2026 survey by Bookipi of 2,121 small business owners in 17 industries",
+  "status": "VERIFIED",
+  "source": "https://bookipi.com/ai-adoption/ (accessed 2026-12-02); 2,121 small businesses, 17 industries, collected October 2025; marketing 36.2%, customer service 36.1%, finance 16.4%, inventory 10.9%, HR 6.4%"
+ },
+ {
+  "match": "rechecked on the vendors' official pages on 2 December 2026",
+  "status": "VERIFIED",
+  "source": "https://openai.com/business/chatgpt-pricing/ and https://help.openai.com/en/articles/8792828-chatgpt-business-overview (accessed 2026-12-02); https://claude.com/pricing (accessed 2026-12-02)"
+ },
+ {
+  "match": "found marketing to be the most common function, at 36.2%",
+  "status": "VERIFIED",
+  "source": "https://bookipi.com/ai-adoption/ (accessed 2026-12-02); 'Marketing leads adoption at 36.2%'"
+ },
+ {
+  "match": "second most common AI use in the Bookipi survey (36.1%)",
+  "status": "VERIFIED",
+  "source": "https://bookipi.com/ai-adoption/ (accessed 2026-12-02); 'followed closely by customer service at 36.1%'"
+ },
+ {
+  "match": "Finance is a less common AI use in the Bookipi survey (16.4%",
+  "status": "VERIFIED",
+  "source": "https://bookipi.com/ai-adoption/ (accessed 2026-12-02); CORRECTED: old text called finance 'the least common' use, but inventory (10.9%) and HR (6.4%) are lower; unsupported inference about owner caution removed"
+ },
+ {
+  "match": "Here are my notes from three observations of how we [task]",
+  "status": "METHOD",
+  "source": "Prompt template; book's own method"
+ },
+ {
+  "match": "Six needed a correction within seven days",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled hypothetical example ('Paper Route', fictional); 6/40 = 15.0% recomputed"
+ },
+ {
+  "match": "the same measure was 3 ÷ 42, which is 7.1%",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled hypothetical example; 3/42 = 7.14% recomputed"
+ },
+ {
+  "match": "The procedure was written from three observations, not from memory",
+  "status": "METHOD",
+  "source": "Checklist item; book's own method"
+ },
+ {
+  "match": "means no data is kept.** Read the vendor's definition",
+  "status": "METHOD",
+  "source": "Warning advising the reader to read the vendor's own definition; no factual claim about a vendor"
+ },
+ {
+  "match": "The result is only as reliable as the timed log behind the 5 hours",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled hypothetical arithmetic; 100 x 4.33 = 433, 433 - 40 = 393 recomputed"
+ },
+ {
+  "match": "Gemini Apps privacy hub (support.google.com/gemini/answer/13594961",
+  "status": "VERIFIED",
+  "source": "https://support.google.com/gemini/answer/13594961 (accessed 2026-12-02); setting named 'Gemini History'"
+ },
+ {
+  "match": "Google also uses your history to train generative AI models",
+  "status": "VERIFIED",
+  "source": "https://support.google.com/gemini/answer/13594961 (accessed 2026-12-02); page: 'Depending on your settings, Google also uses your history to train generative AI models'"
+ },
+ {
+  "match": "if you have a work or school account, your use of Gemini may be subject",
+  "status": "VERIFIED",
+  "source": "https://support.google.com/gemini/answer/13594961 (accessed 2026-12-02); page: 'If you have a work or school Google Account, your use of Gemini Apps may be subject to different data handling terms.'"
+ },
+ {
+  "match": "A Google account with Google Sheets. The worksheets",
+  "status": "METHOD",
+  "source": "Tool requirement for the tutorial, not a factual claim"
+ },
+ {
+  "match": "Google's function list gives that syntax",
+  "status": "VERIFIED",
+  "source": "https://support.google.com/docs/table/25273 (accessed 2026-12-02); 'ROUNDUP(value, [places])'; rewritten from 'not verified'"
+ },
+ {
+  "match": "The worksheet formulas were recalculated in LibreOffice, not in Google Sheets",
+  "status": "VERIFIED",
+  "source": "Internal recalculation record ebooks/EB001/v2/qa/recalc (toolkit sheets recalculated with LibreOffice); statement describes the book's own test and its limit"
+ },
+ {
+  "match": "Google's function list changes. Confirm each function",
+  "status": "METHOD",
+  "source": "Caution directing the reader to the vendor page"
+ },
+ {
+  "match": "Microsoft Excel and the toolkit workbook",
+  "status": "METHOD",
+  "source": "Tool requirement for the tutorial"
+ },
+ {
+  "match": "Check the function's syntax in Microsoft's own function reference",
+  "status": "METHOD",
+  "source": "Directs the reader to the vendor reference; no Excel syntax is asserted"
+ },
+ {
+  "match": "I use Microsoft Excel. For the table below, write one formula",
+  "status": "METHOD",
+  "source": "Prompt text written in the reader's voice"
+ },
+ {
+  "match": "Do not decide tax treatment",
+  "status": "METHOD",
+  "source": "Prompt instruction (ch09 and bonus pack); keeps tax decisions with a qualified professional"
+ },
+ {
+  "match": "Standard seat USD 25 per user per month, or USD 20 per user",
+  "status": "VERIFIED",
+  "source": "https://openai.com/business/chatgpt-pricing/ and https://help.openai.com/en/articles/8792828-chatgpt-business-overview (accessed 2026-12-02); '$20/month if billed annually. $25/month if billed monthly'; premium $100/$125; help centre: start with 1 paid seat; pricing FAQ: 'starting at 2 users'; 'pricing may vary depending on your country and currency type'"
+ },
+ {
+  "match": "The pricing page says \"For teams of 2 to 150\"",
+  "status": "VERIFIED",
+  "source": "https://claude.com/pricing (accessed 2026-12-02); Team standard $20 annual / $25 monthly, premium $100 / $125, 'For teams of 2 to 150', '$' without currency code; text changed from 'USD' to '$' to match the page"
+ },
+ {
+  "match": "check the checkout page, not only the price page",
+  "status": "QUALIFIED",
+  "source": "Removed the unsupported generalisation '(it often does not)'"
+ },
+ {
+  "match": "listed \"No training on your business data by default\"",
+  "status": "VERIFIED",
+  "source": "https://openai.com/business/chatgpt-pricing/ and https://help.openai.com/en/articles/8792828-chatgpt-business-overview (accessed 2026-12-02); https://claude.com/pricing (accessed 2026-12-02); Claude Team feature list: 'No model training on your content by default'"
+ },
+ {
+  "match": "Money decisions carry legal and tax consequences",
+  "status": "METHOD",
+  "source": "General caution; chapter directs reader to a qualified accountant"
+ },
+ {
+  "match": "It is not tax, accounting, legal or investment advice",
+  "status": "METHOD",
+  "source": "Disclaimer"
+ },
+ {
+  "match": "you should involve a qualified accountant for filings and tax positions",
+  "status": "METHOD",
+  "source": "Directs the reader to a qualified professional"
+ },
+ {
+  "match": "Tax treatment of any expense, or which tax rate applies",
+  "status": "METHOD",
+  "source": "List of decisions AI must not make; book's own rule"
+ },
+ {
+  "match": "Do not state whether it is tax deductible",
+  "status": "METHOD",
+  "source": "Prompt instruction; book's own rule"
+ },
+ {
+  "match": "Tax and legal questions go to a qualified professional",
+  "status": "METHOD",
+  "source": "Checklist item directing to a professional"
+ },
+ {
+  "match": "Privacy law differs by country and by sector, and it changes",
+  "status": "METHOD",
+  "source": "General caution that directs the reader to a qualified professional for their jurisdiction"
+ },
+ {
+  "match": "Tax on the subscription, where applicable",
+  "status": "METHOD",
+  "source": "Cost item in the reader's own ROI worksheet"
+ },
+ {
+  "match": "Plan the budget before the pilot: subscriptions, usage charges",
+  "status": "METHOD",
+  "source": "Book's own planning advice"
+ },
+ {
+  "match": "It does not provide legal, tax, accounting, financial or investment advice",
+  "status": "METHOD",
+  "source": "Disclaimer"
+ },
+ {
+  "match": "OpenAI won't train on your workspace's data",
+  "status": "VERIFIED",
+  "source": "https://help.openai.com/en/articles/8792828-chatgpt-business-overview (accessed 2026-12-02); quoted verbatim"
+ },
+ {
+  "match": "toggle labelled \"Help Improve our AI models\"",
+  "status": "VERIFIED",
+  "source": "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings (accessed 2026-12-02); consumer plans Free, Pro, Max; commercial products covered separately; old text 'Model Improvement' setting name and 'HTTP 404' note replaced"
+ },
+ {
+  "match": "data accessed through Microsoft Graph are not used to train",
+  "status": "VERIFIED",
+  "source": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy (accessed 2026-12-02); 'Prompts, responses, and data accessed through Microsoft Graph aren't used to train foundation LLMs'"
+ }
+]

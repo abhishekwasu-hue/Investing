@@ -1,0 +1,107 @@
+[
+ {
+  "match": "All four named functions appear on Google's Sheets function list",
+  "status": "VERIFIED",
+  "source": "Register row 2 (rewritten). IF, COUNT, AVERAGE, OR each listed: https://support.google.com/docs/table/25273 (accessed 2026-12-02); https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (accessed 2026-12-02)"
+ },
+ {
+  "match": "they were not run in Excel or Google Sheets",
+  "status": "QUALIFIED",
+  "source": "Register row 5 (rewritten). States the test scope honestly (LibreOffice only); Local recalculation record ebooks/business_workbook_fixture_results_2026-11-29.md; functions confirmed on https://support.google.com/docs/table/25273 (accessed 2026-12-02) and https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (accessed 2026-12-02)"
+ },
+ {
+  "match": "The functions they use appear on both vendors' function lists",
+  "status": "VERIFIED",
+  "source": "Register row 6 (rewritten). https://support.google.com/docs/table/25273 (accessed 2026-12-02); https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (accessed 2026-12-02)"
+ },
+ {
+  "match": "applied the formula in Chapter 12 and saw that a 20% discount",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 8. Labelled hypothetical case B3; 0.20/(0.40-0.20) = 100% recomputed"
+ },
+ {
+  "match": "I have chosen one primary channel for the next 90 days.",
+  "status": "METHOD",
+  "source": "Register row 9. Checklist item: the book's own method"
+ },
+ {
+  "match": "can you publish on the cadence you commit to for 90 days?",
+  "status": "METHOD",
+  "source": "Register row 10. Selection rule: the book's own method"
+ },
+ {
+  "match": "Advertising standards, consumer-protection law and data-protection rules",
+  "status": "QUALIFIED",
+  "source": "Register row 11. General caution that asserts no specific rule; directs the reader to professional advice"
+ },
+ {
+  "match": "Overall, 30 of 3,390 visits became customers, or 0.88%.",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 12. Labelled synthetic workbook data; totals match templates/EB004_measurement.xlsx; 30/3390 = 0.885% recomputed"
+ },
+ {
+  "match": "at least 80% of the planned cadence was published",
+  "status": "METHOD",
+  "source": "Register row 14. Exit check set by the book's own method"
+ },
+ {
+  "match": "Phase 2 reached 84% of the planned cadence",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 15. Inside the labelled hypothetical example (Maya Chen)"
+ },
+ {
+  "match": "A 10% discount reduces the price to 90, and the gross profit to 30.",
+  "status": "METHOD",
+  "source": "Register row 16. Worked arithmetic on an illustrative price of 100; recomputed in WORKED_ARITHMETIC_CHECK"
+ },
+ {
+  "match": "The price fell by 10%, but the profit on each sale fell by 25%.",
+  "status": "METHOD",
+  "source": "Register row 17. Worked arithmetic: (40-30)/40 = 25%"
+ },
+ {
+  "match": "At a 40% margin, a 20% discount requires you to double your sales",
+  "status": "METHOD",
+  "source": "Register row 18. Follows from the stated formula: 0.20/(0.40-0.20) = 100%"
+ },
+ {
+  "match": "At a 25% margin, even a 10% discount requires two-thirds more sales.",
+  "status": "METHOD",
+  "source": "Register row 19. Follows from the stated formula: 0.10/(0.25-0.10) = 66.7%"
+ },
+ {
+  "match": "which cost her about 3% of the qualifying sales",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 21. Inside the labelled hypothetical tea-shop example"
+ },
+ {
+  "match": "Use your own records for each number, and be conservative",
+  "status": "METHOD",
+  "source": "Register row 23. The book's own advice"
+ },
+ {
+  "match": "The repeat rate is 84 ÷ 240 = 35%.",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 24. Labelled worked example (hypothetical); 84/240 = 35% recomputed"
+ },
+ {
+  "match": "that would be 12 more repeat customers (0.05 × 240)",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 25. Text states the figures are hypothetical; 0.05 x 240 = 12 recomputed"
+ },
+ {
+  "match": "Grouping customers showed a sizeable number of lapsed regulars",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 27. Inside the labelled hypothetical bike-shop example"
+ },
+ {
+  "match": "Some review platforms ban any reward for a review.",
+  "status": "VERIFIED",
+  "source": "Not in register; corrected in this review (was 'reward for a positive review'). Google Maps contributed-content policy, Prohibited & restricted content, Fake engagement: https://support.google.com/contributionpolicy/answer/7400114 (accessed 2026-12-02)"
+ },
+ {
+  "match": "a consumer-protection rule bans fake reviews and rewards conditioned",
+  "status": "VERIFIED",
+  "source": "Not in register. FTC, The Consumer Reviews and Testimonials Rule: Questions and Answers (Sections 465.2 and 465.4): https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers (accessed 2026-12-02)"
+ }
+]

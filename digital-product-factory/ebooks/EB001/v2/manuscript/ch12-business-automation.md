@@ -1,6 +1,6 @@
 # Chapter 12: Business Automation
 
-Automation means a process runs with less manual work: when a form is submitted, a row is added to a spreadsheet and a confirmation is sent. AI can sit inside an automation, for example to classify a message before it is routed. Automation without coding, and the testing approach needed for it, are covered in more depth in EB009. This chapter sets the principles you need before you connect anything.
+Automation means a process runs with less manual work: when a form is submitted, a row is added to a spreadsheet and a confirmation is sent. AI can sit inside an automation, for example to classify a message before it is routed. Automation without coding, and the testing approach needed for it, are covered in more depth in the companion title *AI Business Automation Without Coding*. This chapter sets the principles you need before you connect anything.
 
 ## Automate only a process you already run well by hand
 

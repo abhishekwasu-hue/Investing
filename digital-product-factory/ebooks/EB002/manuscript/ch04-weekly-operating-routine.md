@@ -1,6 +1,6 @@
 # Chapter 4: The Weekly Operating Routine
 
-A one-person company fails more often from disorganisation than from lack of skill. Work arrives in bursts, admin accumulates, and the owner spends the best hours on whatever is most urgent. A fixed weekly routine protects planning, delivery and review time, and gives every task a place.
+A one-person company can struggle from disorganisation even when the owner's skill is sound. Work arrives in bursts, admin accumulates, and the owner spends the best hours on whatever is most urgent. A fixed weekly routine protects planning, delivery and review time, and gives every task a place.
 
 ## The four blocks
 
@@ -48,15 +48,15 @@ Track four numbers each week: planned hours, actual billable hours, reserve used
 
 ## A sample week, hour by hour
 
-The four blocks become real only when they sit in a calendar. The example below assumes 22 sellable hours and about 15 planned hours (70%), with the remainder kept as reserve. Adjust the times to your own life; keep the sequence.
+The four blocks become real only when they sit in a calendar. The example below assumes 22 sellable hours: 15 planned delivery hours (about 70%; 22 × 0.7 = 15.4) and the remaining 7 hours kept as reserve. Adjust the times to your own life; keep the sequence.
 
 | Day | Morning | Afternoon |
 |---|---|---|
 | Monday | Plan (45 min): pipeline, deadlines, three priorities. Deliver (2.5 h). | Deliver (2 h). Administer (45 min). |
 | Tuesday | Deliver (3 h). | Sales and follow-ups (1 h). Reserve (1.5 h). |
 | Wednesday | Deliver (3 h). | Administer (45 min). Reserve (1.5 h). |
-| Thursday | Deliver (3 h). | Product or improvement work (1.5 h). |
-| Friday | Deliver (1.5 h). Administer (45 min). | Review (30 min). Close the week (15 min). |
+| Thursday | Deliver (3 h). | Product or improvement work (1.5 h). Reserve (2 h). |
+| Friday | Deliver (1.5 h). Administer (45 min). | Reserve (2 h). Review (30 min). Close the week (15 min). |
 
 *Hypothetical schedule.* Reserve time that is not needed by Thursday afternoon can be moved to improvement work or released as free time. Do not convert it into new client commitments, or next week starts without a reserve.
 

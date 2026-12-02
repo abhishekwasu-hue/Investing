@@ -9,10 +9,12 @@ def svg(name, w, h, body, title):
     (OUT / f"{name}.svg").write_text(s); return name
 def box(x, y, w, h, color, title, sub=""):
     t = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="8" fill="{TINT[color]}" stroke="{C[color]}" stroke-width="2"/>'
-    t += f'<text x="{x+w/2}" y="{y+22}" text-anchor="middle" class="b" fill="{C[color]}">{title}</text>'
+    tl = title.split("|")
+    for j, tline in enumerate(tl):
+        t += f'<text x="{x+w/2}" y="{y+22+j*16}" text-anchor="middle" class="b" fill="{C[color]}">{tline}</text>'
     if sub:
         for i, line in enumerate(sub.split("|")):
-            t += f'<text x="{x+w/2}" y="{y+40+i*15}" text-anchor="middle" class="s">{line}</text>'
+            t += f'<text x="{x+w/2}" y="{y+40+(len(tl)-1)*16+i*15}" text-anchor="middle" class="s">{line}</text>'
     return t
 def arrow(x1, y1, x2, y2, color="mid"):
     return f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{C[color] if color in C else color}" stroke-width="2" marker-end="url(#a)"/>'
@@ -31,9 +33,9 @@ svg("01-readiness-factors", 800, 360, b, "Readiness: four factors and the best f
 
 # 2 Tool categories decision flow
 b = DEFS + head("Choosing an AI tool category", "Answer four questions (Chapter 3)")
-qs = [("royal","1. What task?","One sentence from Chapter 2"),("purple","2. Which data?","Public, internal, personal, sensitive"),("emerald","3. Who uses it?","One owner, a team, or customers"),("orange","4. What must it connect to?","Email, sheet, accounts, shop, or nothing")]
+qs = [("royal","1. What task?","One sentence|from Chapter 2"),("purple","2. Which data?","Public, internal,|personal, sensitive"),("emerald","3. Who uses it?","One owner, a team,|or customers"),("orange","4. Connects to?","Email, sheet, accounts,|shop, or nothing")]
 for i,(c,t,s) in enumerate(qs): b += box(20+i*195, 80, 180, 78, c, t, s)
-cats = [("General chat assistant","drafting, summaries"),("AI inside existing software","summaries in your tools"),("Customer chat or helpdesk AI","answers from your facts"),("Automation platform","apps + AI step"),("Specialist tool","accounts, design, invoicing")]
+cats = [("General chat|assistant","drafting, summaries"),("AI inside existing|software","summaries in tools"),("Customer chat or|helpdesk AI","answers from facts"),("Automation|platform","apps + AI step"),("Specialist tool","accounts, design,|invoicing")]
 for i,(t,s) in enumerate(cats): b += box(20+i*156, 210, 146, 78, "navy", t, s)
 b += f'<path d="M400 160 L400 185 L100 185 L100 208 M400 160 L400 185 L330 185 L330 208 M400 160 L400 185 L570 185 L570 208" stroke="{C["mid"]}" stroke-width="1.5" fill="none"/>'
 b += f'<text x="20" y="330" class="s">The answers narrow the field. Check the vendor\'s data terms and current price on the day you decide.</text>'
@@ -49,9 +51,9 @@ svg("03-prompt-structure", 800, 330, b, "Five-part prompt structure with an exam
 # 4 Draft-check-decide cycle
 b = DEFS + head("Draft, check, decide", "Every AI task in this book (Chapter 1)")
 steps = [("royal","Draft","AI writes a first version"),("orange","Check","Person checks facts and claims"),("emerald","Decide","Person approves, edits or stops")]
-for i,(c,t,s) in enumerate(steps): b += box(40+i*270, 100, 230, 90, c, t, s)
-b += arrow(272, 145, 308, 145, "mid") + arrow(542, 145, 578, 145, "mid")
-b += f'<path d="M655 192 L655 230 L155 230 L155 196" stroke="{C["red"]}" stroke-width="2" fill="none" stroke-dasharray="5 3" marker-end="url(#a)"/>'
+for i,(c,t,s) in enumerate(steps): b += box(30+i*260, 100, 220, 90, c, t, s)
+b += arrow(252, 145, 286, 145, "mid") + arrow(512, 145, 546, 145, "mid")
+b += f'<path d="M660 192 L660 230 L140 230 L140 196" stroke="{C["red"]}" stroke-width="2" fill="none" stroke-dasharray="5 3" marker-end="url(#a)"/>'
 b += f'<text x="400" y="250" text-anchor="middle" class="s">Rejected or unclear: return to draft with a better brief</text>'
 svg("04-draft-check-decide", 800, 280, b, "Draft, check and decide cycle")
 
@@ -67,7 +69,7 @@ svg("05-sales-pipeline", 800, 230, b, "Six-stage sales pipeline")
 
 # 6 Support lanes
 b = DEFS + head("Customer support: three lanes", "Who answers what (Chapter 8)")
-lanes = [("emerald","Routine","Opening hours, delivery status, standard steps","AI draft; person sends or approves"),("orange","Judgement","Refund within policy, changed order","AI drafts; person decides"),("red","Escalate","Complaint with legal or safety words, data, distress","Person only, same day")]
+lanes = [("emerald","Routine","Opening hours, delivery|status, standard steps","AI draft; person sends|or approves"),("orange","Judgement","Refund within policy,|changed order","AI drafts; person decides"),("red","Escalate","Complaint with legal or|safety words, data, distress","Person only, same day")]
 for i,(c,t,s,r) in enumerate(lanes):
     b += box(20+i*260, 80, 240, 120, c, t, s + "|" + r)
 b += f'<text x="20" y="230" class="s">The AI never decides the lane alone. The lane rules are written by the owner.</text>'
@@ -94,13 +96,13 @@ svg("08-roi-logic", 800, 240, b, "AI ROI logic")
 
 # 9 Data classes
 b = DEFS + head("Four data classes and the default rule", "Decide before pasting anything (Chapter 13)")
-dc = [("emerald","Public","Published text, opening hours","Allowed, subject to tool terms"),("royal","Internal","Unpublished prices, SOPs","Approved tools with data controls only"),("orange","Personal","Names, phones, addresses","Remove identifiers first, or do not use AI"),("red","Sensitive","Health, card data, IDs, bank, passwords","Do not paste into general AI tools")]
-for i,(c,t,s,r) in enumerate(dc): b += box(20+i*192, 80, 180, 170, c, t, s + "|" + r)
+dc = [("emerald","Public","Published text,|opening hours| |Allowed, subject|to tool terms"),("royal","Internal","Unpublished prices,|SOPs| |Approved tools with|data controls only"),("orange","Personal","Names, phones,|addresses| |Remove identifiers|first, or do not use AI"),("red","Sensitive","Health, card data, IDs,|bank, passwords| |Do not paste into|general AI tools")]
+for i,(c,t,s) in enumerate(dc): b += box(20+i*192, 80, 180, 170, c, t, s)
 svg("09-data-classes", 800, 270, b, "Four data classes with default rules")
 
 # 10 90-day roadmap
 b = DEFS + head("The 90-day implementation roadmap", "One process at a time, with an exit check per phase (Chapter 15)")
-ph = [("royal","Days 1–14","Assess and choose","Exit: one task, one baseline, one tool"),("purple","Days 15–45","Pilot","Exit: error rate and net time known"),("orange","Days 46–75","Operate and measure","Exit: continue / revise / stop written"),("emerald","Days 76–90","Extend or stop","Exit: next process chosen")]
+ph = [("royal","Days 1–14","Assess and choose","Exit: one task,|one baseline, one tool"),("purple","Days 15–45","Pilot","Exit: error rate and|net time known"),("orange","Days 46–75","Operate and measure","Exit: continue / revise /|stop written"),("emerald","Days 76–90","Extend or stop","Exit: next process|chosen")]
 for i,(c,t,s,e) in enumerate(ph): b += box(20+i*194, 90, 184, 130, c, t, s + "|" + e)
 b += f'<line x1="20" y1="240" x2="780" y2="240" stroke="{C["mid"]}" stroke-width="2" marker-end="url(#a)"/>'
 svg("10-roadmap-90-days", 800, 270, b, "90-day roadmap with four phases")

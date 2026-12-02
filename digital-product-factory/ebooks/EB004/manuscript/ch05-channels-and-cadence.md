@@ -4,7 +4,7 @@ A channel is a place where your audience sees your content. The right channel is
 
 ## Channel selection rules
 
-Score each candidate channel from 1 to 3 on four rules:
+Score each candidate channel from 1 to 5 on four rules:
 
 1. **Audience presence:** do your audience members use it for the decision you serve?
 2. **Sustainability:** can you publish on the cadence you commit to for 90 days?
@@ -41,12 +41,12 @@ Search visibility grows slowly and rewards pages that answer specific questions 
 
 ## Paid channels
 
-Paid promotion can test an offer quickly, but it is covered in Chapter 7 with spend caps, test design and stop rules. Do not start paid promotion before the offer statement and the measurement plan are complete.
+Paid promotion can test an offer quickly, but it is covered in Chapter 8 with spend caps, test design and stop rules. Do not start paid promotion before the offer statement and the measurement plan are complete.
 
 
 ## Choosing the primary channel: a worked scoring
 
-Score each candidate channel from 1 to 5 on four criteria, using evidence where you have it. The weights below are an example; set your own before scoring.
+Score each candidate channel from 1 to 5, using evidence where you have it. This worked example is a weighted version of the four rules: audience presence is the first row, sustainability becomes time to produce, measurability becomes evidence of enquiries so far, and the owner added cost; ownership is kept as the tie-breaker. The weights below are an example; set your own before scoring.
 
 | Criterion | Weight | Local social group | Search listing | Video platform |
 |---|---|---|---|---|

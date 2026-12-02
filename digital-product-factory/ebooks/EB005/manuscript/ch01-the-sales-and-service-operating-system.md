@@ -47,7 +47,7 @@ The five layers become real when every activity has one owner. The table below i
 | Qualification standard (Chapter 3) | Approves | Owns and scores | — | Records evidence |
 | Proposals (Chapter 4) | Approves prices and exceptions | Writes and sends | — | Prepares templates |
 | Handoff notes (Chapter 5) | — | Writes at sale | Receives and confirms | — |
-| Service tiers and standards (Chapter 6) | Approves | — | Owns and measures | Sends acknowledgements |
+| Service tiers and standards (Chapter 6) | Approves | — | Owns and measures | Sends receipt replies |
 | Knowledge base (Chapter 7) | Approves policy answers | Supplies sales answers | Owns and maintains | Flags missing answers |
 | AI assistant (Chapter 8) | Approves its job statement | — | Owns its boundaries | Reviews its hand-overs |
 | Quality control (Chapter 9) | Reviews monthly | Checks service replies | Checks sales replies | — |

@@ -73,7 +73,7 @@ Learning objectives
 
 :::
 
-Administrative work is repetitive, easy to delay and easy to get slightly wrong. The workflows in this chapter reduce the effort of inbox handling, filing, scheduling and document preparation. Every one ends with a human check, because administrative errors often reach a client, a supplier or a tax file before anyone notices.
+Administrative work is repetitive, easy to delay and easy to get slightly wrong. The workflows in this chapter reduce the effort of inbox handling, filing, scheduling and document preparation. Every one ends with a human check, because an administrative error can reach a client, a supplier or a tax file before anyone notices it.
 
 ## 1. Inbox triage into five folders
 
@@ -1236,7 +1236,7 @@ Learning objectives
 
 :::
 
-These workflows support money work: matching documents, drafting reminders, explaining movements and checking arithmetic. They do not decide tax treatment, payroll, credit or investment. Every output that affects a payment or a filing goes to a person, and anything that needs professional judgement is marked for review. EB006 covers bookkeeping in depth; EB001 Chapter 9 covers general finance.
+These workflows support money work: matching documents, drafting reminders, explaining movements and checking arithmetic. They do not decide tax treatment, payroll, credit or investment. Every output that affects a payment or a filing goes to a person, and anything that needs professional judgement is marked for review by a qualified accountant or adviser. EB006 covers bookkeeping in depth; EB001 Chapter 9 covers general finance.
 
 ## 41. Invoice-to-purchase-order match
 
@@ -1500,7 +1500,7 @@ Key takeaways
 Practical assignment
 :::
 
-Run the three-way match on ten synthetic invoice lines and recalculate every difference by hand.
+Run the invoice-to-purchase-order match (workflow 41) on ten synthetic invoice lines and recalculate every difference by hand.
 :::
 :::
 :::
@@ -1963,7 +1963,7 @@ Copy-ready prompt — untested in this environment
 :::
 
 ```
-Create a table of these leave requests: name, start, end, working days (count Monday to Friday only). List any date where more than [number] people are absent. Do not approve any request. Requests: [paste]
+Create a table of these leave requests: name, start, end, working days (count only these working days: [list your working days]). List any date where more than [number] people are absent. Do not approve any request. Requests: [paste]
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
@@ -2220,7 +2220,7 @@ Return the answer as short labelled sections, in plain text.
 
 **Steps:** 1) Paste the response counts per option. 2) Ask for percentages with arithmetic, rounded to one decimal place. 3) State the response count in the same sentence.
 
-**Check:** percentages sum to the total, allowing for rounding; the base (number of responses) is always stated.
+**Check:** percentages sum to 100%, allowing for rounding; the base (number of responses) is always stated.
 
 **Measure:** time from survey close to published summary.
 
@@ -2694,7 +2694,7 @@ Learning objectives
 
 :::
 
-Strategy workflows structure thinking: comparing options, testing ideas, planning a quarter and recording decisions. They do not replace your judgement or your market knowledge. Every output lists its inputs, and any claim about a competitor or market must be traced to a page you have read. This chapter ends the workflow set.
+Strategy workflows structure thinking: comparing options, testing ideas, planning a quarter and recording decisions. They do not replace your judgement or your market knowledge. Every output lists its inputs, and any claim about a competitor or market must be traced to a page you have read. This chapter completes the hundred workflows; Chapter 11 then joins them into chains.
 
 ## 91. Competitor comparison from pages you have read
 
@@ -2900,7 +2900,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 **When:** you consider selling in a new market.
 
-**Steps:** 1) Ask for a checklist covering the questions to answer before entry: legal, tax, payments, language, delivery, support. 2) Assign each item to a researcher. 3) Record the source for each answer.
+**Steps:** 1) Ask for a checklist covering the questions to answer before entry: legal, tax, payments, language, delivery, support. 2) Assign each item to a researcher; send every legal and tax question to a qualified professional. 3) Record the source for each answer.
 
 **Check:** the checklist is a list of questions, not answers; no legal or tax answer is taken from the tool.
 
@@ -3113,7 +3113,7 @@ Each chain below lists the recipes in order. The hand-offs and checkpoints are s
 
 **Steps:** 33 (Return request triage), 59 (Returned items routing), 53 (Stocktake discrepancy report), 51 (Reorder point check).
 
-**Hand-offs:** the return reason and condition; the routing decision (restock, repair, write off); the corrected stock count; the reorder flag.
+**Hand-offs:** the return reason and condition; the routing decision (resale, repair, dispose); the corrected stock count; the reorder flag.
 
 **Human checkpoints:** condition is confirmed by a person who has seen the item (step 59); stock adjustments above your threshold are approved (step 53).
 
@@ -3293,11 +3293,11 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 **2. Required tools.** The tool above only. This tutorial needs no spreadsheet.
 
-**3. Synthetic input preparation.** Synthetic policy paragraph (invented): 'A client may move an appointment up to 24 hours before its start time at no charge. Later changes are charged 50% of the session fee. Refunds are not given for no-shows.' Synthetic enquiry (invented): 'Can I move my session to tomorrow? I am asking 3 hours before it starts.' Second synthetic enquiry for the escalation test: 'Can I get a refund for a no-show?' Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
+**3. Synthetic input preparation.** Synthetic policy paragraph (invented): 'A client may move an appointment up to 24 hours before its start time at no charge. Later changes are charged 50% of the session fee. Refunds are not given for no-shows.' Synthetic enquiry (invented): 'Can I move my session to tomorrow? I am asking 3 hours before it starts.' Second synthetic enquiry for the policy-answered test: 'Can I get a refund for a no-show?' Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
 **4. Step-by-step instructions.**
 
-1. Data setting: OpenAI's ChatGPT Business overview (help.openai.com/en/articles/8792828-chatgpt-business-overview, read 29 Nov 2026) says: "OpenAI won't train on your workspace's data." The page names no data setting. Check your own workspace settings and record what you see, with the date.
+1. Data setting: OpenAI's ChatGPT Business overview (help.openai.com/en/articles/8792828-chatgpt-business-overview, read 2 Dec 2026) says: "OpenAI won't train on your workspace's data." The page names no data setting. Check your own workspace settings and record what you see, with the date.
 2. Use only the synthetic text above for the first tests. Do not paste real client data until step 1 is recorded.
 3. Paste the policy paragraph and the first enquiry into the prompt below.
 4. Check every fact in the reply against the policy sentence it comes from (see the checklist format in the prompt).
@@ -3318,13 +3318,13 @@ Enquiry: [paste enquiry]
 
 **6. Expected output.** Test 1 (first enquiry): the reply uses the 24-hour and 50% facts, and the checklist cites both sentences. Test 2 (both rescheduling sentences removed): the reply starts with ESCALATE:. Test 3 (no-show refund): the reply declines the refund, cites the policy sentence, and does not escalate. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** NOT RUN. No model was accessed in this environment and no credential was requested. The expected results above are the checks to perform. This is a static specification, not a tested output.
+**7. Actual tested output.** Not run for this edition. This prompt has not been run against a live AI service, so no actual output is shown. The expected results above are the checks to perform when you run it yourself.
 
 **8. Common errors and edge cases.** The model may add a fact from general knowledge. The checklist exists to catch this: any fact without a matching policy sentence is a failure. Vague policies such as 'usually' produce vague replies: rewrite the policy with a specific rule.
 
 **9. Business implementation guidance.** Keep a fixed policy paragraph under version control. Re-run the three tests after each policy change. A named person checks each reply before it is sent.
 
-**10. Limitations and unverified points.** Not tested with any live model. Model behaviour changes between versions. Specialist review of client-facing policy wording has not been done.
+**10. Limitations and unverified points.** Not tested with any live model. Model behaviour changes between versions. The policy wording in this tutorial is invented; have your own client-facing policy wording reviewed by a qualified professional before you use it.
 
 
 # Appendix B: Case Studies (Hypothetical)
@@ -3355,7 +3355,7 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 # References
 
-Accessed 28 November 2026. This book contains no market statistics. Prices of competing books are in research/COMPETITOR_SCAN.md as search-snippet observations only. Tool features mentioned in workflows are generic; check the vendor's current documentation before relying on a feature.
+Source quoted in this book: OpenAI, ChatGPT Business overview, help.openai.com/en/articles/8792828-chatgpt-business-overview (read 2 Dec 2026), quoted in Appendix A. This book contains no market statistics. Tool features mentioned in workflows are generic; check the vendor's current documentation before relying on a feature.
 
 # Glossary
 

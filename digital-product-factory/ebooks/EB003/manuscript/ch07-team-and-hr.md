@@ -77,7 +77,7 @@ Return the answer as short labelled sections, in plain text.
 **Measure:** number of requests resolved within your standard time.
 **Prompt (untested in this environment):**
 ```
-Create a table of these leave requests: name, start, end, working days (count Monday to Friday only). List any date where more than [number] people are absent. Do not approve any request. Requests: [paste]
+Create a table of these leave requests: name, start, end, working days (count only these working days: [list your working days]). List any date where more than [number] people are absent. Do not approve any request. Requests: [paste]
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```

@@ -26,7 +26,7 @@ This chapter turns the operating system into a sequence of steps for a small tea
 - Introduce the handoff note and the pipeline stage criteria (Chapter 5).
 - Run the first two weekly quality samples (Chapter 9).
 
-**Exit check:** the assistant's job is written and tested with at least twenty real questions reviewed by a person, and handoff notes are used on every handover.
+**Exit check:** the assistant's job is written and tested with at least twenty test questions (synthetic, or real enquiries with names and contact details removed) reviewed by a person, including ten boundary cases that must be handed over; and handoff notes are used on every handover. If no assistant is used, the exit check is the handoff notes alone.
 
 ## Phase 4: Days 46–60, Review and decide
 
@@ -39,17 +39,16 @@ This chapter turns the operating system into a sequence of steps for a small tea
 
 ## A filled sixty-day plan, with hours
 
-The plan below shows how the four phases might look for a hypothetical four-person team that can give the rollout about five hours a week in total, shared between people. Record actual hours at each weekly review.
+The plan below shows how the four phases might look for a hypothetical four-person team that can give the rollout about 38 hours in total, shared between people: heaviest in the first phase, and about four to five hours a week on average. Record actual hours at each weekly review.
 
-| Weeks | Phase | Main tasks | Team hours per week | Exit evidence |
-|---|---|---|---|---|
-| 1–2 | Map and agree | System map with gaps, duplicates and waits; roles table; routing rules tested on twenty anonymised enquiries | 5 | Routing test results; agreed roles |
-| 3 | Map and agree | Qualification standard; shared record fields | 4 | Three enquiries scored with evidence |
-| 4–5 | Standards and knowledge | Two-week response baseline; tier standards; acknowledgements; first twenty approved answers | 5 | Baseline report; published standards |
-| 6–7 | Assistant and handoffs | Assistant job statement and boundary test; handoff note template; pipeline stages | 5 | Ten boundary cases handed over correctly |
-| 8 | Review and decide | Dashboard from the measures; quality sample; keep, change or stop each part | 4 | Rollout summary with decisions |
+| Days | Phase | Main tasks | Team hours (phase total) | Exit evidence |
+|----|--------|--------------------|------|--------------|
+| 1–15 | Map and agree | System map with gaps, duplicates and waits; roles table; routing rules tested on twenty anonymised enquiries; qualification standard; shared record fields | 14 | Routing test results; agreed roles; three enquiries scored with evidence |
+| 16–30 | Standards and knowledge | Two-week response baseline; tier standards; receipt-reply templates; first ten approved answers; escalation matrix | 10 | Baseline report; published standards; each escalation destination tested |
+| 31–45 | Assistant and handoffs | Assistant job statement and boundary test (if an assistant is used); handoff note template; pipeline stages; first two quality samples | 10 | Twenty test questions reviewed, ten of them boundary cases handed over correctly; handoff notes in use |
+| 46–60 | Review and decide | Dashboard from the measures; quality sample; keep, change or stop each part | 4 | Rollout summary with decisions |
 
-*Hypothetical plan.* About 38 team hours over eight weeks. If a phase overruns, do not start the assistant before the knowledge base has approved answers; that order protects customers.
+*Hypothetical plan.* About 38 team hours over the sixty days (14 + 10 + 10 + 4). If a phase overruns, do not start the assistant before the knowledge base has approved answers; that order protects customers.
 
 ## The rollout summary
 

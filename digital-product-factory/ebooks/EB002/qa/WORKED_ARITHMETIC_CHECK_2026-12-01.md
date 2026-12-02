@@ -30,5 +30,11 @@ Each figure stated in the new EB002 worked examples was recomputed independently
 | Ch 12 annual review | 36,400 / (19.5 × 46) | 40.5797 | 40.58 | PASS |
 | Ch 12 annual review | 41,200 / (21 × 46) | 42.6501 | 42.65 | PASS |
 | Ch 6 error log | (4 + 3) / 10 × 100 | 70.0000 | 70 | PASS |
+| Ch 4 sample week (updated 2 Dec 2026) | 22 × 0.7 | 15.4000 | 15.4 | PASS |
+| Ch 4 sample week (updated 2 Dec 2026) | Deliver blocks 2.5 + 2 + 3 + 3 + 3 + 1.5 | 15.0000 | 15 | PASS |
+| Ch 4 sample week (updated 2 Dec 2026) | 22 − 15 | 7.0000 | 7 | PASS |
+| Ch 4 sample week (updated 2 Dec 2026) | Reserve blocks 1.5 + 1.5 + 2 + 2 | 7.0000 | 7 | PASS |
 
-Result: 26/26 PASS.
+Result: 30/30 PASS.
+
+Update, 2 Dec 2026: the Chapter 4 sample week previously showed only 3 reserve hours against a stated 22 sellable hours with 15 planned; two reserve blocks (Thursday 2 h, Friday 2 h) were added so the table shows 15 delivery hours plus 7 reserve hours = 22. Four rows above were added and recomputed.

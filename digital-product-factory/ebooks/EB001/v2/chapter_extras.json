@@ -217,7 +217,7 @@
  },
  "12": {
   "objectives": [
-   "Design an automation as trigger, check, action and log.",
+   "Design an automation as trigger, action, check and log.",
    "Mark every point where a person must approve.",
    "Test an automation with the standard cases before going live."
   ],

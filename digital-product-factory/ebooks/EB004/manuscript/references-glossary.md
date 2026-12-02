@@ -1,6 +1,11 @@
 # References
 
-Accessed 28 November 2026. This playbook contains no market statistics. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Platform rules and search-engine guidance change; check the current official documentation before relying on any specific requirement.
+This playbook contains no market statistics. Its few factual statements about spreadsheet functions and review rules were checked on 2 December 2026 against the pages below. Platform rules, consumer-protection rules and search-engine guidance change; check the current official documentation before relying on any specific requirement, and take professional advice where the stakes are high.
+
+- Google Docs Editors Help, *Google Sheets function list*: https://support.google.com/docs/table/25273 (IF, COUNT, AVERAGE and OR; Appendix A).
+- Microsoft Support, *Excel functions (alphabetical)*: https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (the same four functions; Appendix A).
+- US Federal Trade Commission, *The Consumer Reviews and Testimonials Rule: Questions and Answers*: https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers (fake reviews and rewards tied to a review's sentiment; Chapter 11).
+- Google Maps user-contributed content policy, *Prohibited & restricted content*: https://support.google.com/contributionpolicy/answer/7400114 (no incentives in exchange for posting any review; Chapter 11).
 
 # Glossary
 

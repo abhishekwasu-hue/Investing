@@ -66,7 +66,7 @@ The edit removes three problems: an alarm the reader did not have ("Don't panic"
 
 ## Running a drift review
 
-Once a quarter, take ten recently published pieces and score each against the voice card: one point for each rule it follows. Pieces that score low show where drift has started, often in channels where content is produced quickly. Update the card if the business has genuinely changed; otherwise, add an example of the right way to the card and brief whoever produces that channel's content.
+Once a quarter, as a deeper version of the monthly drift review, take ten recently published pieces and score each against the voice card: one point for each rule it follows. Pieces that score low show where drift has started, often in channels where content is produced quickly. Update the card if the business has genuinely changed; otherwise, add an example of the right way to the card and brief whoever produces that channel's content.
 
 ## Hypothetical example
 

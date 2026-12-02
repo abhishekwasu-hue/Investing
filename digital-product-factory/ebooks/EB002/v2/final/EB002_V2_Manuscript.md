@@ -42,7 +42,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results as you test them: the prompt, the date, the tool, the result and any corrections are enough.
 
 # Copyright and disclaimer
 
@@ -50,7 +50,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 This book provides general educational guidance. It is not legal, tax, accounting, insurance, financial or investment advice. For tax registration, invoicing, contracts, insurance and employment matters, consult a qualified professional in your jurisdiction.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}
@@ -88,7 +88,7 @@ A one-person company has no employees. The owner may use contractors for specifi
 
 ## What AI changes
 
-AI tools can absorb work that used to require a second person: first drafts, summaries, research notes, reformatting, checklists, routine replies and data cleaning. For a one-person business, this changes the economics of small tasks. A task that used to take an hour of administration may take fifteen minutes plus checking.
+AI tools can absorb work that used to require a second person: first drafts, summaries, research notes, reformatting, checklists, routine replies and data cleaning. For a one-person business, this changes the economics of small tasks. A routine administrative task may take much less of your time, plus the time to check the result; your own time log shows how much less.
 
 ## What AI does not change
 
@@ -111,7 +111,7 @@ Write these three roles on one page and keep them visible:
 Before you design anything, test the fit honestly. Score each statement from 1 (not true for me) to 3 (clearly true for me).
 
 | # | Statement | Score (1–3) |
-|---|---|---|
+|--|----------------|------|
 | 1 | I can describe what I sell in one sentence that a customer would recognise. | |
 | 2 | I am willing to do the parts of the business I find dull, every week, without anyone to hand them to. | |
 | 3 | I can keep working on a plan for a month without outside deadlines. | |
@@ -235,7 +235,7 @@ No model is better in general. Choose the one that matches your capacity and the
 Use this calculation before choosing a model.
 
 1. Working weeks per year: weeks you can realistically work, after holidays and illness allowance.
-2. Hours per week you can sell: total working hours minus admin and planning time (usually 30–40%).
+2. Hours per week you can sell: total working hours minus admin and planning time (measure your own share for a month rather than guessing).
 3. Billable capacity per year = working weeks × sellable hours per week.
 4. Target annual revenue ÷ billable capacity = required average rate per hour.
 
@@ -264,7 +264,7 @@ A productised service is only productised if the scope is written. Write each pa
 - Exclusions, stated plainly
 - Delivery time from the date inputs are complete
 
-Scope creep is the most common reason a one-person business loses margin. AI drafting makes it easier to accept requests that were previously declined, so the written scope matters more, not less.
+Scope creep is a direct way for a one-person business to lose margin: every unpriced extra hour lowers the effective rate. AI drafting makes it easier to accept requests that were previously declined, so the written scope matters more, not less.
 
 
 ## How sensitive is your required rate?
@@ -280,7 +280,7 @@ The worked example above uses one set of numbers. Real years vary: illness remov
 
 *Figures are hypothetical, in no currency, rounded to two decimals. Required rate = target ÷ hours.*
 
-Two lessons follow. First, losing four sellable hours a week raises the required rate more than losing two working weeks a year, so protect your sellable hours first. Second, if your reserve time does not earn anything, the rate you need is far higher than the simple calculation suggests. Decide which column applies to you, and use that rate as your floor. The EB002 worksheet calculates both (Appendix A).
+Two lessons follow. First, losing four sellable hours a week raises the required rate more than losing two working weeks a year, so protect your sellable hours first. Second, if your reserve time does not earn anything, the rate you need is far higher than the simple calculation suggests. Decide which column applies to you, and use that rate as your floor. The worksheet supplied with this book calculates both (Appendix A).
 
 ## Testing a productised package against your floor
 
@@ -370,7 +370,7 @@ Learning objectives
 
 :::
 
-People who run one-person companies often describe their tools as "my team". That description is useful only if it is precise. A team has roles, each role has an owner, and the owner is accountable for the result. This chapter shows how to define AI-supported roles so that every task has a clear performer, a checker and a standard.
+It is tempting to describe your AI tools as "my team". That description is useful only if it is precise. A team has roles, each role has an owner, and the owner is accountable for the result. This chapter shows how to define AI-supported roles so that every task has a clear performer, a checker and a standard.
 
 ## Roles, not tools
 
@@ -396,7 +396,7 @@ For each role, write a job card:
 - **Rules:** what it must not do (for example, "do not invent figures").
 - **Escalation:** what it must flag for you.
 
-A job card becomes the prompt template for the role (see Chapter 4 for prompt structure). Keeping job cards in one document means you can change a rule once and every task inherits it.
+A job card becomes the prompt template for the role (see EB001 Chapter 4 for prompt structure). Keeping job cards in one document means you can change a rule once and every task inherits it.
 
 ## Separate the drafter from the checker
 
@@ -412,6 +412,7 @@ Keep a short log for every customer-facing output: date, task, drafter tool and 
 The table above lists the roles. The cards below show how each role looks when written out in full. Adapt the wording to your business; keep the five fields.
 
 **Researcher**
+
 - *Purpose:* organise information from sources I provide, so that I can decide faster.
 - *Inputs allowed:* documents, web pages and notes I paste or attach; never client data that has not been redacted.
 - *Output format:* a table of findings, each with the source and the exact line it came from.
@@ -419,6 +420,7 @@ The table above lists the roles. The cards below show how each role looks when w
 - *Escalation:* flag any two sources that contradict each other.
 
 **Drafter**
+
 - *Purpose:* produce a first version of a document within a delivery template.
 - *Inputs allowed:* the template, the brief, the facts sheet.
 - *Output format:* the template's own headings, filled.
@@ -427,6 +429,7 @@ The table above lists the roles. The cards below show how each role looks when w
 
 
 **Checker**
+
 - *Purpose:* compare a draft with its sources and checklist, and report every difference.
 - *Inputs allowed:* the draft, the source documents, the deliverable checklist (Chapter 6) — not the drafter's notes or reasoning.
 - *Output format:* a list of issues, each with its location and the checklist item it fails.
@@ -434,6 +437,7 @@ The table above lists the roles. The cards below show how each role looks when w
 - *Escalation:* any issue involving money, dates, legal wording or personal data.
 
 **Administrator**
+
 - *Purpose:* keep records, reminders and filing up to date.
 - *Inputs allowed:* the log, the invoice list, the calendar export.
 - *Output format:* a weekly admin list with due dates.
@@ -441,6 +445,7 @@ The table above lists the roles. The cards below show how each role looks when w
 - *Escalation:* anything overdue.
 
 **Specialist (human only)**
+
 - *Purpose:* tax, legal, insurance and other regulated advice.
 - *Inputs allowed:* what the professional asks for.
 - *Output format:* their written advice.
@@ -532,7 +537,7 @@ Learning objectives
 
 :::
 
-A one-person company fails more often from disorganisation than from lack of skill. Work arrives in bursts, admin accumulates, and the owner spends the best hours on whatever is most urgent. A fixed weekly routine protects planning, delivery and review time, and gives every task a place.
+A one-person company can struggle from disorganisation even when the owner's skill is sound. Work arrives in bursts, admin accumulates, and the owner spends the best hours on whatever is most urgent. A fixed weekly routine protects planning, delivery and review time, and gives every task a place.
 
 ## The four blocks
 
@@ -587,15 +592,15 @@ Track four numbers each week: planned hours, actual billable hours, reserve used
 
 ## A sample week, hour by hour
 
-The four blocks become real only when they sit in a calendar. The example below assumes 22 sellable hours and about 15 planned hours (70%), with the remainder kept as reserve. Adjust the times to your own life; keep the sequence.
+The four blocks become real only when they sit in a calendar. The example below assumes 22 sellable hours: 15 planned delivery hours (about 70%; 22 × 0.7 = 15.4) and the remaining 7 hours kept as reserve. Adjust the times to your own life; keep the sequence.
 
 | Day | Morning | Afternoon |
 |---|---|---|
 | Monday | Plan (45 min): pipeline, deadlines, three priorities. Deliver (2.5 h). | Deliver (2 h). Administer (45 min). |
 | Tuesday | Deliver (3 h). | Sales and follow-ups (1 h). Reserve (1.5 h). |
 | Wednesday | Deliver (3 h). | Administer (45 min). Reserve (1.5 h). |
-| Thursday | Deliver (3 h). | Product or improvement work (1.5 h). |
-| Friday | Deliver (1.5 h). Administer (45 min). | Review (30 min). Close the week (15 min). |
+| Thursday | Deliver (3 h). | Product or improvement work (1.5 h). Reserve (2 h). |
+| Friday | Deliver (1.5 h). Administer (45 min). | Reserve (2 h). Review (30 min). Close the week (15 min). |
 
 *Hypothetical schedule.* Reserve time that is not needed by Thursday afternoon can be moved to improvement work or released as free time. Do not convert it into new client commitments, or next week starts without a reserve.
 
@@ -732,7 +737,7 @@ Parts with high hours, high repetition and low judgement are the first candidate
 
 ## The three offer levels
 
-Most service owners can work with three levels of offer:
+This book uses three levels of offer, which is enough for most of the decisions in this chapter:
 
 - **Entry:** a narrow, fixed deliverable with one revision round.
 - **Core:** the standard offer, with defined revisions and a delivery date.
@@ -785,7 +790,7 @@ Before any delivery:
 
 The three offer levels describe the structure. The specification below shows one level written in full, in the form you would give a client. Every line removes a question that would otherwise become a negotiation.
 
-**Offer name:** Website copy refresh — Standard.
+**Offer name:** Website copy refresh — Core.
 
 **For:** small service businesses with an existing website of up to five pages.
 
@@ -908,7 +913,7 @@ Add a question each time an error reaches a client. Remove a question only after
 
 ## Error log and root cause
 
-Record each error: date, deliverable, what went wrong, where it was caught, and the root cause (tool error, input error, process gap, or your own slip). Review the log monthly. Most errors repeat in a small number of root causes; fixing those is worth more than checking harder.
+Record each error: date, deliverable, what went wrong, where it was caught, and the root cause (tool error, input error, process gap, or your own slip). Review the log monthly. Look for root causes that repeat; fixing a repeated cause is worth more than checking harder.
 
 ## When to stop a process
 
@@ -948,7 +953,7 @@ Use this as a second pass only. The owner decides what to change.
 A log is useful only when you read it for patterns. The example below shows ten errors recorded over one quarter by a hypothetical solo consultant, and how to analyse them.
 
 | # | Deliverable | What went wrong | Caught where | Root-cause category |
-|---|---|---|---|---|
+|--|-----|------|-----|-----|
 | 1 | Report | Client's revenue figure from last year used | Client | Input missing |
 | 2 | Proposal | Wrong delivery date | Checker | Checklist gap |
 | 3 | Report | Chart labels mismatched | Self, before sending | Checklist gap |
@@ -1231,7 +1236,7 @@ Learning objectives
 
 :::
 
-Communication takes a larger share of a one-person company's hours than most owners expect. Replies, updates, scheduling and handovers accumulate across every client. The goal is not to answer faster at any cost, but to set response standards you can keep, and to hand off the right items to yourself at the right time. EB005 covers sales and service workflows for teams; this chapter covers the standards that let one person sustain them.
+Communication can take a larger share of a one-person company's hours than the owner expects; your time log will show the real share. Replies, updates, scheduling and handovers accumulate across every client. The goal is not to answer faster at any cost, but to set response standards you can keep, and to hand off the right items to yourself at the right time. EB005 covers sales and service workflows for teams; this chapter covers the standards that let one person sustain them.
 
 ## Set response standards
 
@@ -1279,7 +1284,7 @@ Escalate to yourself, and pause the automated reply, when a message:
 
 ## The first fourteen days with a new client
 
-Most misunderstandings start in the first two weeks. A fixed onboarding sequence sets expectations once, in writing, instead of repeatedly.
+Misunderstandings that start in the first two weeks can shape the whole engagement. A fixed onboarding sequence sets expectations once, in writing, instead of repeatedly.
 
 | Day | Action | Message or document |
 |---|---|---|
@@ -1412,7 +1417,7 @@ Learning objectives
 
 :::
 
-Running a business alone removes the colleague who would notice that you are exhausted. The warning signs appear in the quality of your work before they appear anywhere else. This chapter covers the boundaries that protect capacity, the decisions that cause the most fatigue, and the signs that the workload has become unsustainable. It is general wellbeing guidance, not medical advice; if you are struggling, speak to a qualified health professional.
+Running a business alone removes the colleague who would notice that you are exhausted. Warning signs can show in the quality of your work before you notice them yourself. This chapter covers the boundaries that protect capacity, the decisions that cause the most fatigue, and the signs that the workload has become unsustainable. It is general wellbeing guidance, not medical advice; if you are struggling, speak to a qualified health professional.
 
 ## Capacity limits you write down
 
@@ -1471,7 +1476,7 @@ Track the load figure every week. Three weeks in a row above 100% is a signal th
 
 ## The stop-doing review
 
-Once a quarter, list every recurring task and mark each with one of four decisions: **keep**, **template** (make it faster), **delegate** (to a tool under a job card, or to a contractor — Chapter 11), or **stop**. Most solo operators find at least one task that nobody would notice if it stopped: a report nobody reads, a platform that brings no enquiries, a meeting with no decisions. Stopping it returns hours without any new tool.
+Once a quarter, list every recurring task and mark each with one of four decisions: **keep**, **template** (make it faster), **delegate** (to a tool under a job card, or to a contractor — Chapter 11), or **stop**. Look for at least one task that nobody would notice if it stopped: a report nobody reads, a platform that brings no enquiries, a meeting with no decisions. Stopping it returns hours without any new tool.
 
 ## Recovering after an overload period
 
@@ -1580,9 +1585,9 @@ Keep one document, dated and versioned, with these sections:
 
 Review the manual every quarter. An outdated manual is worse than none because it misleads.
 
-## Records you must keep
+## Records to keep
 
-Confirm with a qualified adviser which records your jurisdiction requires you to keep, and for how long. At minimum, most owners keep: invoices issued, payments received, contracts, client correspondence for each engagement, and a log of significant decisions. Store them in one place with a consistent naming pattern.
+Confirm with a qualified adviser which records your jurisdiction requires you to keep, and for how long. A starting list to discuss with your adviser: invoices issued, payments received, contracts, client correspondence for each engagement, and a log of significant decisions. Store them in one place with a consistent naming pattern.
 
 ## The continuity plan
 
@@ -1732,7 +1737,7 @@ Add capacity only when all three are true:
 
 1. **Demand is recurring.** The same type of work has arrived at least three times in a quarter, or you have signed commitments.
 2. **The work is separable.** It can be defined with inputs, outputs and a checklist, so someone else can do it without your constant input.
-3. **The unit economics work.** After paying for the help or tool, your margin on that work remains above your target, counting coordination and checking time.
+3. **The unit economics work.** After paying for the help or tool, your margin on that work stays above target, counting coordination and checking time.
 
 If one of the three is not true, the answer is to improve the process, raise prices, or decline.
 
@@ -1806,7 +1811,7 @@ When you have more than one option, score them on the same criteria. Choose the 
 | Coordination time | 0.20 | 2 | 4 | 5 |
 | **Weighted score** | | **3.15** | **3.45** | **3.95** |
 
-*Scores 1–5, higher is better; hypothetical.* Weighted score = sum of weight × score. Here, declining or repricing scores highest, which is a common and useful result: the bottleneck may be work that should not be done at its current price.
+*Scores 1–5, higher is better; hypothetical.* Weighted score = sum of weight × score. Here, declining or repricing scores highest, which can be a useful result: the bottleneck may be work that should not be done at its current price.
 
 ## A contractor brief in one page
 
@@ -2064,7 +2069,7 @@ Decide how many hours a week the client system gets, and protect them in the wee
 | Referrals and relationships | About one sixth | Thank-you notes, check-ins with past clients, introductions |
 | Pipeline review | About one sixth | An updated pipeline list and the next action for each entry |
 
-Follow-up comes first because it acts on interest that already exists. Many solo operators spend their client time on new visibility while enquiries and proposals go unanswered.
+Follow-up comes first because it acts on interest that already exists. Time spent on new visibility is wasted if enquiries and proposals go unanswered in the meantime.
 
 ## The pipeline, kept in one list
 
@@ -2110,7 +2115,7 @@ Follow up a sent proposal twice at most: once after about a week with a short qu
 
 ## Referrals, written as a routine
 
-Past clients who were well served are the cheapest source of new work for most service businesses, but referrals rarely happen by themselves. Build a small routine:
+Past clients who were well served already know your work and can vouch for it, but you cannot rely on referrals arriving by themselves. Build a small routine:
 
 - At the close of every project (Chapter 8, the close message), ask whether the client was satisfied and whether they know anyone with a similar need. Ask once; do not repeat.
 - Three months after a project, send a short check-in that offers something useful (a relevant update, a reminder of a maintenance step), with no sales request.
@@ -2139,7 +2144,7 @@ Read them together. Many enquiries with a low qualification rate mean the messag
 
 ## Keeping clients: the quiet half of the system
 
-Keeping a client is usually cheaper than finding a new one. Three habits do most of the work: delivering what the scope promised, on the date promised; telling the client early when something changes; and closing every project with a clear summary of what was delivered and what you recommend next. None of these needs a tool, but an AI drafter can prepare the close summary from your delivery records, for you to check and send.
+Keeping a client needs no qualifying, proposal or onboarding, so it usually costs you fewer hours than finding a new one. Three habits do most of the work: delivering what the scope promised, on the date promised; telling the client early when something changes; and closing every project with a clear summary of what was delivered and what you recommend next. None of these needs a tool, but an AI drafter can prepare the close summary from your delivery records, for you to check and send.
 
 
 ::: {.example}
@@ -2148,7 +2153,7 @@ Practical example (hypothetical)
 :::
 
 
-*A hypothetical solo translator ("Ana", a fictional person) had plenty of enquiries but won few. Her pipeline showed 24 enquiries in a quarter, 15 qualified, 12 proposals sent and 3 won. She noticed that 7 of the 9 lost proposals had been followed up once or not at all, and that most enquiries came from a directory listing rather than her social posts. She moved her visibility hour to improving the directory listing, added the two-step follow-up, and stopped writing proposals for enquiries without a deadline. The next quarter's records showed fewer enquiries but more wins; she noted that one quarter is too short to be sure the change caused the result. The figures are invented for illustration.*
+*A hypothetical solo translator ("Hana", a fictional person) had plenty of enquiries but won few. Her pipeline showed 24 enquiries in a quarter, 15 qualified, 12 proposals sent and 3 won. She noticed that 7 of the 9 lost proposals had been followed up once or not at all, and that most enquiries came from a directory listing rather than her social posts. She moved her visibility hour to improving the directory listing, added the two-step follow-up, and stopped writing proposals for enquiries without a deadline. The next quarter's records showed fewer enquiries but more wins; she noted that one quarter is too short to be sure the change caused the result. The figures are invented for illustration.*
 
 :::
 
@@ -2227,7 +2232,7 @@ In a one-person company the owner usually deals with every risk directly: a disp
 
 ## The contract as a working document
 
-For a solo operator, a contract is not paperwork filed after the sale. It is the written version of the offer specification (Chapter 5) and the rules of the relationship. Many disputes in small service work start with something that was never written down: what was included, when payment was due, or who owned the final files.
+For a solo operator, a contract is not paperwork filed after the sale. It is the written version of the offer specification (Chapter 5) and the rules of the relationship. A dispute is hard to settle when the point in question was never written down: what was included, when payment was due, or who owned the final files.
 
 Ask your lawyer to help you prepare a standard agreement for your main offer, then reuse it. A standard agreement reviewed once by a professional is usually better protection than a new document written in a hurry for each client.
 
@@ -2268,14 +2273,14 @@ Keep the policy documents and renewal dates with your records (Chapter 10).
 
 ## Payment risk
 
-Late or missing payment is a frequent financial problem for solo operators, and one that is largely within your control. Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepted, not at month end; and follow a fixed reminder sequence (EB003 workflow 42, if you use it). Track the days from invoice to payment for every client. A client whose payments are consistently late is a risk to your cash flow, whatever the value of the work.
+Late or missing payment hits a solo operator's cash directly, and much of the risk is within your control. Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepted, not at month end; and follow a fixed reminder sequence (EB003 workflow 42, if you use it). Track the days from invoice to payment for every client. A client whose payments are consistently late is a risk to your cash flow, whatever the value of the work.
 
 ## A simple risk register
 
 List the risks that could stop or seriously damage the business, and review them each quarter.
 
-| Risk | Likelihood (low/medium/high) | Impact (low/medium/high) | What I do to reduce it | Owner | Review date |
-|---|---|---|---|---|---|
+| Risk | Likelihood | Impact | What I do to reduce it | Owner | Review date |
+|----|----|---|-----|---|---|
 | A client does not pay a large invoice | | | Deposits; milestone invoicing; reminder sequence | Me | |
 | I cannot work for two weeks | | | Continuity runbook (Chapter 10) | Me and the named person | |
 | Client data shared in error | | | Redaction rule; data rules; incident steps | Me | |
@@ -2283,7 +2288,7 @@ List the risks that could stop or seriously damage the business, and review them
 | Main AI tool changes its terms or price | | | Terms checked quarterly; alternative noted | Me | |
 | Dispute over scope | | | Written specification; change approvals in writing | Me | |
 
-*Example rows; fill in your own ratings and actions.* Address the risks with high impact first, whatever their likelihood, because a single event could end the business.
+*Example rows; fill in your own ratings (low, medium or high) and actions.* Address the risks with high impact first, whatever their likelihood, because a single event could end the business.
 
 ## When something goes wrong
 
@@ -2296,7 +2301,7 @@ Practical example (hypothetical)
 :::
 
 
-*A hypothetical solo web developer ("Kofi", a fictional person) used the same short email agreement for every client. When a client asked for a full redesign under a "small update" job, there was no written scope to point to. Kofi asked a lawyer to review a standard agreement based on his offer specification, added a change-approval clause and a deposit, and recorded his insurance renewal dates. He also added a line on his use of AI tools for drafting code comments and documentation, with client consent. The details are invented for illustration and are not legal advice.*
+*A hypothetical solo web developer ("Tariq", a fictional person) used the same short email agreement for every client. When a client asked for a full redesign under a "small update" job, there was no written scope to point to. Tariq asked a lawyer to review a standard agreement based on his offer specification, added a change-approval clause and a deposit, and recorded his insurance renewal dates. He also added a line on his use of AI tools for drafting code comments and documentation, with client consent. The details are invented for illustration and are not legal advice.*
 
 :::
 
@@ -2381,7 +2386,7 @@ A one-person company that sells only hours has a hard ceiling: the owner's time.
 | Client-facing asset | A setup guide, a maintenance checklist, a short video walkthrough, an FAQ | Clients | Fewer repeat questions; better results; stronger referrals |
 | Product | A paid template pack, a guide, a short course, a toolkit | Buyers you may never speak to | Income without delivery hours per sale |
 
-Most solo operators should build in that order. Operating assets pay back at once and are needed anyway; client-facing assets reduce support load; products need demand and marketing, and are the riskiest to build first.
+This book recommends building in that order. Operating assets pay back at once and are needed anyway; client-facing assets reduce support load; products need demand and marketing, and are the riskiest to build first.
 
 ## Harvesting assets from delivery
 
@@ -2421,7 +2426,7 @@ Some assets are valuable enough that people outside your client base would pay f
 4. **Sell to a small first group,** collect their questions, and improve the product before wider release.
 5. **Decide with your measures:** sales, refund requests, questions per buyer, and the time you spend on support.
 
-Products bring new obligations: consumer-protection rules for digital goods, tax on digital sales, platform terms and refund policies all vary by country. Take advice before selling to the public, especially across borders.
+Products bring new obligations: consumer-protection rules for digital goods, tax on digital sales, platform terms and refund policies. Which rules apply depends on where you and your buyers are; in the European Union, for example, VAT on many cross-border sales to consumers is due in the buyer's country. Take advice before selling to the public, especially across borders.
 
 ## Protecting what you build
 
@@ -2518,6 +2523,7 @@ The plan assumes a few hours a week for setup, alongside normal work. If you hav
 **Purpose:** know what you sell, to whom, at what rate, and with what capacity.
 
 **Tasks:**
+
 - Complete the self-assessment and the canvas (Chapter 1).
 - Choose one primary model and calculate billable capacity, the required rate and the plannable-hours rate (Chapter 2). Run the sensitivity table with your own numbers.
 - Write the offer specification for your main offer, including exclusions (Chapter 5).
@@ -2530,6 +2536,7 @@ The plan assumes a few hours a week for setup, alongside normal work. If you hav
 **Purpose:** make delivery repeatable and checkable.
 
 **Tasks:**
+
 - Write job cards for the roles you will use (Chapter 3), and set up the drafter–checker separation.
 - Build the delivery procedure and the deliverable checklist for your main offer (Chapters 5 and 6).
 - Start the error log and the AI-use log, even if they are empty.
@@ -2543,6 +2550,7 @@ The plan assumes a few hours a week for setup, alongside normal work. If you hav
 **Purpose:** create a steady flow of work that fits your capacity.
 
 **Tasks:**
+
 - Set the weekly allowance for the client system and create the pipeline list (Chapter 13).
 - Write the four qualifying questions and your qualifying rule.
 - Set up the five message templates and the fourteen-day onboarding sequence (Chapter 8).
@@ -2556,6 +2564,7 @@ The plan assumes a few hours a week for setup, alongside normal work. If you hav
 **Purpose:** reduce the risks that could stop the business.
 
 **Tasks:**
+
 - Fill the records table and confirm retention periods with your adviser (Chapter 10).
 - Write the two-week continuity runbook and agree it with the named person.
 - Complete the risk register and discuss insurance with an adviser (Chapter 14).
@@ -2568,6 +2577,7 @@ The plan assumes a few hours a week for setup, alongside normal work. If you hav
 **Purpose:** decide what to keep, change or stop, using records rather than memory.
 
 **Tasks:**
+
 - Review the measures you have collected: hours, effective rate, errors, replies within standard, client-system measures.
 - Run the stop-doing review (Chapter 9).
 - Identify the first operating asset to harvest from delivery (Chapter 15).
@@ -2669,13 +2679,13 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB002_worksheets.xlsx, sheet Capacity
+**Tool:** Excel or Google Sheets, using the worksheet file supplied with this book (EB002_worksheets.xlsx in the worksheets folder), sheet Capacity
 
-**Functions used and their verification:** Multiplication, division, subtraction, IF (IF is confirmed on Google's function list)
+**Functions used:** multiplication, division, subtraction and IF. IF appears in both Google's Sheets function list and Microsoft's Excel help, with the form IF(test, value if true, value if false).
 
 **1. Business objective.** Turn a yearly income target into the average rate you must earn per billable hour, and see how many hours you can plan each week.
 
-**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
+**2. Required tools.** The spreadsheet tool above, and the worksheet file from the worksheets folder supplied with this book.
 
 **3. Synthetic input preparation.** Synthetic: B2 = 46 working weeks; B3 = 22 sellable hours per week; B5 = 40000 target; B7 = 0.3 reserve share. Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
@@ -2692,20 +2702,20 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 **6. Expected output.** B4 = 1,012 hours; B6 = 39.53 per hour (sellable-hours basis) (40000 / 1012 = 39.5257); B8 = 15.4 hours per week; B11 = 56.47 per hour if the reserve is not billable (40000 / 708.4 = 56.4653). (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test: LibreOffice headless recalculation of the packaged template, 29 Nov 2026. Normal case: B4 = 1012, B6 = 39.5257, B8 = 15.4, B11 = 56.4653 (pass). Floor 30 entered: B13 = Meets floor (pass). No floor entered: B13 = Enter floor rate (pass). Zero working weeks: B4 = 0, B6 and B11 blank with no error (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
+**7. Actual tested output.** The supplied worksheet was recalculated in LibreOffice Calc (not in Excel or Google Sheets). Normal case: B4 = 1012, B6 = 39.5257, B8 = 15.4, B11 = 56.4653 (pass). Floor 30 entered: B13 = Meets floor (pass). No floor entered: B13 = Enter floor rate (pass). Zero working weeks: B4 = 0, B6 and B11 blank with no error (pass). Repeat these four checks in your own spreadsheet tool before relying on the sheet.
 
 **8. Common errors and edge cases.** Working weeks of zero: B6 is blank by design, so no #DIV/0! error appears. Entering hours as text (for example '22 hrs') makes B4 fail: enter numbers only. A floor comparison written with > instead of >= reports an equal rate as below floor (the workbook uses >=).
 
 **9. Business implementation guidance.** Keep one master copy. Change the inputs only when your own figures change, and record the date of each change.
 
-**10. Limitations and unverified points.** Excel and Google Sheets were not tested directly; only LibreOffice recalculation was run. The figures are synthetic. The floor comparison is a static check.
+**10. Limitations.** The worksheet has been recalculated in LibreOffice Calc only; it has not been run in Excel or Google Sheets, so check the four cases in step 7 in your own tool. The figures are synthetic. The floor comparison is a static check.
 
 
 # Appendix B: Case Studies (Hypothetical)
 
 All case studies are hypothetical. Names, businesses and figures are invented to illustrate the method and do not describe real results.
 
-## B1. A consultant moves from hours to a productised package
+## B1. A bookkeeper moves from hours to a productised package
 
 **Original problem and existing process.** A bookkeeper billed by the hour and kept 30% of time in reserve. The owner wrote a three-part package with a fixed revision count and exclusions, and checked the margin of each package against the required hourly rate. The example is hypothetical; figures are illustrative.
 
@@ -2729,10 +2739,18 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 # References
 
-Accessed 28 November 2026 unless stated. This edition's statistical content has been limited to what could be read at primary level. No adoption statistics are used for solo businesses because no primary source for them could be verified in this production run.
+This book uses no adoption or market statistics for solo businesses, because no primary source for such figures could be confirmed. Survey figures from vendor-commissioned research were considered and left out. All worked figures in the book are hypothetical and labelled as such.
 
-1. Competitor and listing data for this book are recorded in the project's research folder (ebooks/EB002/research/SOURCE_REGISTER.md). Survey figures from vendor-commissioned research were reviewed and excluded.
-2. Pricing and feature statements, where used, are from vendor pages and must be re-checked before publication.
+The following official pages were read on 2 December 2026 to check specific statements:
+
+1. Google Docs Editors Help, Google Sheets function list: https://support.google.com/docs/table/25273 (the IF function, Appendix A).
+2. Microsoft Support, IF function: https://support.microsoft.com/en-us/office/if-function-69aed7c9-4e8a-4755-a9bc-aa8bbff73be2 (the IF function, Appendix A).
+3. U.S. Small Business Administration, Choose a business structure: https://www.sba.gov/business-guide/launch-your-business/choose-business-structure (personal liability by business form, Chapter 14).
+4. GOV.UK, Set up as a sole trader: https://www.gov.uk/set-up-sole-trader (personal responsibility for business debts, Chapter 14).
+5. GOV.UK, Employing staff for the first time: https://www.gov.uk/employing-staff, and U.S. Small Business Administration, Hire and manage employees: https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees (employer obligations, Chapter 11).
+6. European Commission, VAT One Stop Shop: https://vat-one-stop-shop.ec.europa.eu/one-stop-shop_en (where VAT on cross-border sales to consumers is due, Chapter 15).
+
+These pages change. Rules differ by country; check the current version for your jurisdiction and take professional advice. This book quotes no vendor prices; check current prices and features on vendor websites.
 
 # Glossary
 

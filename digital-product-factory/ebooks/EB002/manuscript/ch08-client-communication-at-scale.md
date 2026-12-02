@@ -1,6 +1,6 @@
 # Chapter 8: Client Communication at Scale
 
-Communication takes a larger share of a one-person company's hours than most owners expect. Replies, updates, scheduling and handovers accumulate across every client. The goal is not to answer faster at any cost, but to set response standards you can keep, and to hand off the right items to yourself at the right time. EB005 covers sales and service workflows for teams; this chapter covers the standards that let one person sustain them.
+Communication can take a larger share of a one-person company's hours than the owner expects; your time log will show the real share. Replies, updates, scheduling and handovers accumulate across every client. The goal is not to answer faster at any cost, but to set response standards you can keep, and to hand off the right items to yourself at the right time. EB005 covers sales and service workflows for teams; this chapter covers the standards that let one person sustain them.
 
 ## Set response standards
 
@@ -41,7 +41,7 @@ Escalate to yourself, and pause the automated reply, when a message:
 
 ## The first fourteen days with a new client
 
-Most misunderstandings start in the first two weeks. A fixed onboarding sequence sets expectations once, in writing, instead of repeatedly.
+Misunderstandings that start in the first two weeks can shape the whole engagement. A fixed onboarding sequence sets expectations once, in writing, instead of repeatedly.
 
 | Day | Action | Message or document |
 |---|---|---|

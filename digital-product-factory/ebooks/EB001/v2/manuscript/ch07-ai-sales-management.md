@@ -1,6 +1,6 @@
 # Chapter 7: AI Sales Management
 
-Sales for a small business is a sequence: a lead arrives, someone responds, a quote is sent, the customer decides, and the relationship continues. AI can help at each step, but it works best on the routine parts of the sequence. This chapter covers lead handling, quotes, follow-up and a weekly pipeline review. The sales-specific playbook for a team is covered in EB005.
+Sales for a small business is a sequence: a lead arrives, someone responds, a quote is sent, the customer decides, and the relationship continues. AI can help at each step, but it works best on the routine parts of the sequence. This chapter covers lead handling, quotes, follow-up and a weekly pipeline review. The sales-specific playbook for a team is covered in the companion title *AI-Powered Sales & Customer Service*.
 
 ## Map your sales sequence
 
@@ -33,7 +33,7 @@ Under 120 words. If the enquiry asks for something not in the facts, write "NEED
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
-## Prompt: Qualifying questions
+## Qualifying questions
 
 Qualifying means finding out whether a lead fits what you sell. Use AI to draft questions, not to decide. Ask for the question list, then choose the ones you will use.
 

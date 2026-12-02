@@ -22,7 +22,7 @@ Do not add a pillar until the existing ones have been published for a measured p
 5. **Approve.** The named approver signs off.
 6. **Publish and log.** The piece is published and its URL, date and pillar are logged.
 
-The log is what makes measurement possible in Chapter 8.
+The log is what makes measurement possible in Chapter 7.
 
 ## Prompt: Draft inside a format template
 
@@ -52,7 +52,7 @@ The table shows a hypothetical month for the garden-design business from Chapter
 | 4 | Small-space ideas | Answer to a common question | Enquiry log (anonymised) | Answer matches the current offer |
 | End of month | All | Email: the month's best piece plus one tip | Published pieces | Links and dates checked |
 
-Planning a month at a time keeps each week's work small. Write the month's plan in the first planning session, then produce pieces in batches during one production block (Chapter 4's production cycle).
+Planning a month at a time keeps each week's work small. Write the month's plan in the first planning session, then produce pieces in batches during one production block (the production cycle above).
 
 ## The content brief
 

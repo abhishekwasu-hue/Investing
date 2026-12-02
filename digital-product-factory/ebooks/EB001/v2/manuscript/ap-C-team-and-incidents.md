@@ -97,7 +97,7 @@ Sooner or later a draft with an error will be sent, paid or recorded. The aim is
 | Rule change | What was changed to prevent a repeat, and who approved it. |
 | Restart date | When the task resumed. |
 
-**Prompt (untested in this environment): drafting a short incident summary for the log.**
+### Prompt (untested in this environment): drafting a short incident summary for the log
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.

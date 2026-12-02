@@ -1,6 +1,6 @@
 # Chapter 10: Strategy and Planning Workflows
 
-Strategy workflows structure thinking: comparing options, testing ideas, planning a quarter and recording decisions. They do not replace your judgement or your market knowledge. Every output lists its inputs, and any claim about a competitor or market must be traced to a page you have read. This chapter ends the workflow set.
+Strategy workflows structure thinking: comparing options, testing ideas, planning a quarter and recording decisions. They do not replace your judgement or your market knowledge. Every output lists its inputs, and any claim about a competitor or market must be traced to a page you have read. This chapter completes the hundred workflows; Chapter 11 then joins them into chains.
 
 ## 91. Competitor comparison from pages you have read
 
@@ -108,7 +108,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 ## 99. Market-entry checklist
 
 **When:** you consider selling in a new market.
-**Steps:** 1) Ask for a checklist covering the questions to answer before entry: legal, tax, payments, language, delivery, support. 2) Assign each item to a researcher. 3) Record the source for each answer.
+**Steps:** 1) Ask for a checklist covering the questions to answer before entry: legal, tax, payments, language, delivery, support. 2) Assign each item to a researcher; send every legal and tax question to a qualified professional. 3) Record the source for each answer.
 **Check:** the checklist is a list of questions, not answers; no legal or tax answer is taken from the tool.
 **Measure:** number of checklist items with a sourced answer before entry.
 **Prompt (untested in this environment):**

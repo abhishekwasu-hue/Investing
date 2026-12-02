@@ -1,6 +1,6 @@
 # Chapter 8: AI Customer Service
 
-Customer service is the second most common AI use in the Bookipi survey (36.1%), after marketing. It is also where a mistake reaches a customer directly. This chapter explains how to answer routine questions faster, how to decide what AI must never answer alone, and how to keep a human in control of complaints. Customer service for a team is covered in depth in EB005.
+Customer service is the second most common AI use in the Bookipi survey (36.1%), after marketing. It is also where a mistake reaches a customer directly. This chapter explains how to answer routine questions faster, how to decide what AI must never answer alone, and how to keep a human in control of complaints. Customer service for a team is covered in depth in the companion title *AI-Powered Sales & Customer Service*.
 
 ## Sort enquiries into three lanes
 
@@ -75,7 +75,7 @@ Track, weekly: median first response time, number of escalations, number of AI d
 ## A five-step routine for a complaint reply
 
 1. **Read the full thread yourself.** Do not work from a summary alone; summaries drop the detail that matters.
-2. **Decide the lane.** Routine, judgement or escalation (see the table above). If in doubt, choose the higher lane.
+2. **Decide the lane.** Routine, judgement or escalation (see the lane table earlier in this chapter). If in doubt, choose the higher lane.
 3. **Gather the facts.** Order details, dates and what was promised, each with its source in the record.
 4. **Draft, then strip out anything not in the facts.** An assistant may draft; you remove any apology that admits fault where policy does not allow it, and any offer not on the approved list.
 5. **Send, then log.** Record the outcome, the time taken, and whether the draft needed changes. The count of drafts sent unchanged feeds the quality review.

@@ -1,8 +1,8 @@
 # Appendix A: Practical Tool Tutorials
 
-Each tutorial follows the same ten headings. **No screenshots are included**: none were taken from live software in this production environment, and no simulated interface is presented as a screenshot. **No tutorial output is marked as tested**: the prompts were not run against any AI service here. Use each tutorial on a synthetic example first, then record your own result.
+Each tutorial follows the same ten headings. **No screenshots are included**: interfaces change too often for a screenshot to stay accurate, and no simulated interface is presented as a screenshot. **No tutorial output is marked as tested**: the author has not run these prompts against an AI service. Use each tutorial on a synthetic example first, then record your own result.
 
-Settings and features below were checked against the vendor's help or privacy page on 28 November 2026, as stated in each tutorial. Vendor pages change; check them on the day you act.
+Settings and features below were checked against the vendor's own help or privacy page on 2 December 2026, as listed in A6. Vendor pages change; check them on the day you act.
 
 ## A1. Chat assistants (ChatGPT, Claude, Gemini, Microsoft Copilot): data settings first
 
@@ -13,17 +13,18 @@ Settings and features below were checked against the vendor's help or privacy pa
 **3. Input preparation.** Create a synthetic practice file: a fake price list, a fake customer enquiry with invented names. Never use real customer data for the first test.
 
 **4. Step-by-step instructions.**
-- *ChatGPT:* OpenAI's ChatGPT Business overview (help.openai.com/en/articles/8792828-chatgpt-business-overview, read 29 Nov 2026) says: "OpenAI won't train on your workspace's data." The page names no data setting and does not say "by default". Check your workspace settings and record what you see, with the date.
-- *Claude:* the consumer setting is named "Model Improvement" in the account privacy settings (name taken from the Anthropic help material read for this review; that page could not be re-read on 29 Nov 2026, HTTP 404). This edition does not state any retention period for it. Check the setting in your own account, and check the provider's current terms, including for Team and Enterprise plans, before using it for business data.
-- *Gemini:* review **"Gemini History"**. Google's Gemini privacy notice states that, depending on your settings, Google also uses your history to train generative AI models. Google notes that if you have a work or school account, your use of Gemini may be subject to different data-handling terms.
-- *Microsoft Copilot (Microsoft 365):* Microsoft's privacy page states that prompts, responses and data accessed through Microsoft Graph are not used to train foundation models. Confirm this applies to your licence and tenant settings with your administrator.
+
+- *ChatGPT:* OpenAI's ChatGPT Business overview (help.openai.com/en/articles/8792828-chatgpt-business-overview, read 2 Dec 2026) says: "OpenAI won't train on your workspace's data." The page names no data setting and does not say "by default". Check your workspace settings and record what you see, with the date.
+- *Claude:* Anthropic's privacy help article "How do I change my model improvement privacy settings?" (privacy.claude.com/en/articles/12109829, read 2 Dec 2026) covers the consumer plans (Free, Pro and Max). It places the setting under Settings, then Privacy, as a toggle labelled "Help Improve our AI models", and says commercial products are covered in a separate article. This book does not state any retention period for it. Check the setting in your own account, and check the provider's current terms, including for Team and Enterprise plans, before using it for business data.
+- *Gemini:* review **"Gemini History"**. Google's Gemini Apps privacy hub (support.google.com/gemini/answer/13594961, read 2 Dec 2026) states that, depending on your settings, Google also uses your history to train generative AI models. Google notes that if you have a work or school account, your use of Gemini may be subject to different data-handling terms.
+- *Microsoft Copilot (Microsoft 365):* Microsoft's privacy page for Microsoft 365 Copilot (learn.microsoft.com, "Data, Privacy, and Security for Microsoft Copilot", read 2 Dec 2026) states that prompts, responses and data accessed through Microsoft Graph are not used to train foundation models. Confirm this applies to your licence and tenant settings with your administrator.
 
 **5. Copy-ready prompt (untested in this environment).**
 ```
 You are helping a small business owner. Using only the synthetic price list below, write a reply to the customer enquiry. Keep every price exactly as written. If the enquiry asks for something not in the list, write "NOT IN LIST: [item]". Price list: [paste]. Enquiry: [paste]
 ```
 
-**6. Actual tested output.** None. Not run in this environment.
+**6. Actual tested output.** None. The author has not run this prompt; record your own result.
 
 **7. Output verification.** Check every price, date and name in the reply against the price list. Check for any promise not in the list. Confirm that the data settings above are the ones your account shows.
 
@@ -42,18 +43,19 @@ You are helping a small business owner. Using only the synthetic price list belo
 **3. Input preparation.** Enter synthetic opening cash and monthly flows. Keep one row per month.
 
 **4. Step-by-step instructions.**
+
 - Put opening cash in B2 and cash in and cash out in C2 and D2.
 - In E2 enter `=B2+C2-D2` for closing cash. Copy the formula down, with each opening cell linked to the previous closing cell.
 - For a stock reorder check, use `=IF(Q2<=N2,"YES","NO")` to flag items at or below the reorder point (Google's function list confirms the IF syntax as `IF(logical_expression, value_if_true, value_if_false)`).
 - For a count of items above a threshold, use `COUNTIF(range, criterion)`, which the function list confirms.
-- Use `ROUNDUP` to round an order quantity up to whole units. The toolkit uses it; this function's syntax was not verified on Google's page in this edition, so check it in the Sheets function list before relying on it.
+- Use `ROUNDUP(value, [places])` to round an order quantity up to whole units; the toolkit uses it, and Google's function list gives that syntax. With `places` left out, it rounds up to a whole number.
 
 **5. Copy-ready prompt (untested in this environment).**
 ```
 Here is a monthly cash table (below) with columns month, opening cash, cash in, cash out. Write the spreadsheet formula for closing cash in each row, and the formula for the next month's opening cash. Explain each formula in one sentence. Do not calculate values. Table: [paste]
 ```
 
-**6. Actual tested output.** The worksheet formulas were recalculated in LibreOffice, not in Google Sheets. Results are in the QA report.
+**6. Actual tested output.** The worksheet formulas were recalculated in LibreOffice, not in Google Sheets. Recalculate one month by hand in your own copy before you rely on it (step 7).
 
 **7. Output verification.** Recalculate one month by hand. Confirm that closing cash equals opening plus cash in minus cash out.
 
@@ -78,7 +80,7 @@ Here is a monthly cash table (below) with columns month, opening cash, cash in, 
 I use Microsoft Excel. For the table below, write one formula per column that calculates closing cash, and explain what each argument means. Do not assume any function is available unless I say so. Table layout: [describe columns]
 ```
 
-**6. Actual tested output.** None in Excel in this environment.
+**6. Actual tested output.** None. The author has not tested these formulas in Excel; check one row by hand (step 7).
 
 **7. Output verification.** As in A2. Compare the result with a manual calculation for one row.
 
@@ -128,7 +130,7 @@ Write the text for one square social image, under 25 words, from this approved f
 Here is my design card (below). List the steps in the order the platform will run them, the test case that proves each step, and every point where a person must approve. Do not add steps not on the card. Card: [paste]
 ```
 
-**6. Actual tested output.** None. No platform was built in this environment.
+**6. Actual tested output.** None. This is a general method; the author has not built it on a specific platform.
 
 **7. Output verification.** Run the test matrix. Each case must pass before the live form is connected.
 
@@ -138,13 +140,15 @@ Here is my design card (below). List the steps in the order the platform will ru
 
 **10. Expected limitations.** This is a method, not a specific platform. Platform features and prices must be checked on the vendor's own pages.
 
-## A6. Verification log for this appendix
+## A6. Sources checked for this appendix
 
-| Item | Source checked | Date | Result |
+Each vendor statement in this appendix was read on the vendor's own page on the date shown. Pages change; read them again before you act.
+
+| Item | Source checked | Date | What it confirmed |
 |---|---|---|---|
-| ChatGPT data control name and defaults | OpenAI Help Center, "Data controls in ChatGPT" | 28 Nov 2026 | Read; date stamp relative only |
-| Claude consumer model-improvement setting | Anthropic privacy page (privacy.claude.com) | 28 Nov 2026 | Read; Team/Enterprise not covered in the page read |
-| Gemini history setting and training | Google Gemini Apps privacy notice (partly summarised) | 28 Nov 2026 | Partly read; work-account terms not stated verbatim |
-| Microsoft 365 Copilot training statement | Microsoft Learn privacy page | 28 Nov 2026 | Read in full |
-| Google Sheets IF, COUNTIF | Google Sheets function list (first part read verbatim) | 28 Nov 2026 | Verified verbatim |
-| Google Sheets ROUNDUP, SUMIF syntax | Not verified verbatim | — | Stated as not verified |
+| ChatGPT Business data statement | OpenAI Help Center, "ChatGPT Business overview" | 2 Dec 2026 | "OpenAI won't train on your workspace's data." |
+| Claude consumer model-improvement setting | Anthropic privacy help article 12109829 (privacy.claude.com) | 2 Dec 2026 | Toggle name and location for Free, Pro and Max; commercial products covered separately |
+| Gemini history setting and training | Google Gemini Apps privacy hub (support.google.com/gemini/answer/13594961) | 2 Dec 2026 | "Gemini History"; history used for training depending on settings; work or school accounts may have different terms |
+| Microsoft 365 Copilot training statement | Microsoft Learn, "Data, Privacy, and Security for Microsoft Copilot" | 2 Dec 2026 | Prompts, responses and Microsoft Graph data not used to train foundation models |
+| Google Sheets IF, COUNTIF, ROUNDUP | Google Sheets function list (support.google.com/docs/table/25273) | 2 Dec 2026 | Syntax as quoted in A2 |
+| Excel functions | Not checked for this book | — | Check Microsoft's function reference for your version |

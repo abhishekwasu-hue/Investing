@@ -2,7 +2,7 @@
 
 All case studies are hypothetical. Names, businesses and figures are invented to illustrate the method and do not describe real results.
 
-## B1. A consultant moves from hours to a productised package
+## B1. A bookkeeper moves from hours to a productised package
 
 **Original problem and existing process.** A bookkeeper billed by the hour and kept 30% of time in reserve. The owner wrote a three-part package with a fixed revision count and exclusions, and checked the margin of each package against the required hourly rate. The example is hypothetical; figures are illustrative.
 

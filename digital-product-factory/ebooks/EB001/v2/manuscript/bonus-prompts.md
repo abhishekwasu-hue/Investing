@@ -1,6 +1,6 @@
-# Bonus: Prompt Pack for EB001
+# Bonus: Prompt Pack
 
-Each prompt below was drafted for this edition. **Not tested against live AI tools during production.** Test each on your own examples, record the result date and tool version, and keep a human reviewer in the loop.
+Each prompt below was drafted for this edition. **Not tested against live AI tools by the author.** Test each on your own examples, record the result date and tool version, and keep a human reviewer in the loop.
 
 ## P01 Rewrite for a specific reader
 ```

@@ -1,0 +1,127 @@
+[
+  {
+    "match": "an administrative error can reach a client, a supplier or a tax file",
+    "status": "QUALIFIED",
+    "source": "rewritten from 'often reach' (unsupported frequency claim) to 'can reach'"
+  },
+  {
+    "match": "Measure:** number of open issues older than 30 days",
+    "status": "METHOD",
+    "source": "method: the book's own advice or measure, not a factual claim"
+  },
+  {
+    "match": "Measure:** minutes to locate clauses before a lawyer review",
+    "status": "METHOD",
+    "source": "method: the book's own advice or measure, not a factual claim"
+  },
+  {
+    "match": "find clauses about: payment terms, termination, liability limits",
+    "status": "METHOD",
+    "source": "method: prompt instruction; output is marked FOR PROFESSIONAL REVIEW"
+  },
+  {
+    "match": "share of calls with a recorded next step within 24 hours",
+    "status": "METHOD",
+    "source": "method: the book's own advice or measure, not a factual claim"
+  },
+  {
+    "match": "share of reschedules confirmed within 24 hours",
+    "status": "METHOD",
+    "source": "method: the book's own advice or measure, not a factual claim"
+  },
+  {
+    "match": "They do not decide tax treatment, payroll, credit or investment.",
+    "status": "METHOD",
+    "source": "method: scope statement of the book; sentence now also directs to a qualified accountant or adviser"
+  },
+  {
+    "match": "Set your reminder days (for example, 1, 7 and 14 days after due)",
+    "status": "HYPOTHETICAL",
+    "source": "labelled example ('for example'); reader sets own days"
+  },
+  {
+    "match": "Stage 1 friendly (after 1 day), Stage 2 firm (after 7 days)",
+    "status": "METHOD",
+    "source": "method: example reminder stages in a prompt the reader adapts; no fee or legal claim"
+  },
+  {
+    "match": "Do not decide tax treatment. Suppliers: [paste]",
+    "status": "METHOD",
+    "source": "method: prompt instruction keeping tax treatment with the bookkeeper"
+  },
+  {
+    "match": "Create two scenarios: (A) one customer pays 30 days late",
+    "status": "METHOD",
+    "source": "method: scenario inputs chosen by the reader in a prompt"
+  },
+  {
+    "match": "Ask for date, supplier, net amount, tax amount and total in columns",
+    "status": "METHOD",
+    "source": "method: the book's own advice or measure, not a factual claim"
+  },
+  {
+    "match": "Check that net plus tax equals total for every row",
+    "status": "METHOD",
+    "source": "method: arithmetic check the reader performs"
+  },
+  {
+    "match": "net plus tax equals total; any row that does not match is flagged",
+    "status": "METHOD",
+    "source": "method: arithmetic check the reader performs"
+  },
+  {
+    "match": "Extract from each receipt: date, supplier name, net amount, tax amount",
+    "status": "METHOD",
+    "source": "method: prompt instruction"
+  },
+  {
+    "match": "Add a column \"Check\" showing YES if net + tax = total, otherwise NO",
+    "status": "METHOD",
+    "source": "method: prompt instruction"
+  },
+  {
+    "match": "Name any line where actual exceeds budget by more than 10%",
+    "status": "METHOD",
+    "source": "method: reader-set threshold in a prompt; worksheet uses the same 10% flag"
+  },
+  {
+    "match": "Write the steps yourself from observation",
+    "status": "METHOD",
+    "source": "method: the book's own advice or measure, not a factual claim"
+  },
+  {
+    "match": "Ask for a checklist covering the questions to answer before entry",
+    "status": "METHOD",
+    "source": "method: step now also sends legal and tax questions to a qualified professional"
+  },
+  {
+    "match": "the checklist is a list of questions, not answers; no legal or tax",
+    "status": "METHOD",
+    "source": "method: the book's own advice or measure, not a factual claim"
+  },
+  {
+    "match": "List the questions to answer in these areas: legal, tax, payments",
+    "status": "METHOD",
+    "source": "method: prompt instruction"
+  },
+  {
+    "match": "Give answers only as TO RESEARCH. Do not state any legal or tax position",
+    "status": "METHOD",
+    "source": "method: prompt instruction"
+  },
+  {
+    "match": "her own records for the last ten paid jobs showed a median of 31 days",
+    "status": "HYPOTHETICAL",
+    "source": "labelled 'Practical example (hypothetical)'; text states 'The figures are invented for illustration'"
+  },
+  {
+    "match": "her records for the next ten paid jobs showed a median of 22 days",
+    "status": "HYPOTHETICAL",
+    "source": "labelled 'Practical example (hypothetical)'; figures invented for illustration"
+  },
+  {
+    "match": "says: \"OpenAI won't train on your workspace's data.\"",
+    "status": "VERIFIED",
+    "source": "https://help.openai.com/en/articles/8792828-chatgpt-business-overview accessed 2 Dec 2026: sentence present verbatim; page names no data setting"
+  }
+]

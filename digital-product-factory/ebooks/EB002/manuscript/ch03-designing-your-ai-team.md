@@ -1,6 +1,6 @@
 # Chapter 3: Designing Your AI Team
 
-People who run one-person companies often describe their tools as "my team". That description is useful only if it is precise. A team has roles, each role has an owner, and the owner is accountable for the result. This chapter shows how to define AI-supported roles so that every task has a clear performer, a checker and a standard.
+It is tempting to describe your AI tools as "my team". That description is useful only if it is precise. A team has roles, each role has an owner, and the owner is accountable for the result. This chapter shows how to define AI-supported roles so that every task has a clear performer, a checker and a standard.
 
 ## Roles, not tools
 
@@ -26,7 +26,7 @@ For each role, write a job card:
 - **Rules:** what it must not do (for example, "do not invent figures").
 - **Escalation:** what it must flag for you.
 
-A job card becomes the prompt template for the role (see Chapter 4 for prompt structure). Keeping job cards in one document means you can change a rule once and every task inherits it.
+A job card becomes the prompt template for the role (see EB001 Chapter 4 for prompt structure). Keeping job cards in one document means you can change a rule once and every task inherits it.
 
 ## Separate the drafter from the checker
 
@@ -42,6 +42,7 @@ Keep a short log for every customer-facing output: date, task, drafter tool and 
 The table above lists the roles. The cards below show how each role looks when written out in full. Adapt the wording to your business; keep the five fields.
 
 **Researcher**
+
 - *Purpose:* organise information from sources I provide, so that I can decide faster.
 - *Inputs allowed:* documents, web pages and notes I paste or attach; never client data that has not been redacted.
 - *Output format:* a table of findings, each with the source and the exact line it came from.
@@ -49,6 +50,7 @@ The table above lists the roles. The cards below show how each role looks when w
 - *Escalation:* flag any two sources that contradict each other.
 
 **Drafter**
+
 - *Purpose:* produce a first version of a document within a delivery template.
 - *Inputs allowed:* the template, the brief, the facts sheet.
 - *Output format:* the template's own headings, filled.
@@ -56,6 +58,7 @@ The table above lists the roles. The cards below show how each role looks when w
 - *Escalation:* list every placeholder left unfilled.
 
 **Checker**
+
 - *Purpose:* compare a draft with its sources and checklist, and report every difference.
 - *Inputs allowed:* the draft, the source documents, the deliverable checklist (Chapter 6) — not the drafter's notes or reasoning.
 - *Output format:* a list of issues, each with its location and the checklist item it fails.
@@ -63,6 +66,7 @@ The table above lists the roles. The cards below show how each role looks when w
 - *Escalation:* any issue involving money, dates, legal wording or personal data.
 
 **Administrator**
+
 - *Purpose:* keep records, reminders and filing up to date.
 - *Inputs allowed:* the log, the invoice list, the calendar export.
 - *Output format:* a weekly admin list with due dates.
@@ -70,6 +74,7 @@ The table above lists the roles. The cards below show how each role looks when w
 - *Escalation:* anything overdue.
 
 **Specialist (human only)**
+
 - *Purpose:* tax, legal, insurance and other regulated advice.
 - *Inputs allowed:* what the professional asks for.
 - *Output format:* their written advice.

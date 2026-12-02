@@ -35,7 +35,7 @@ Track three numbers each week: median time to acknowledgement, median time to an
 
 ## Measuring response times from the tracker
 
-The response tracker supplied with this book (sheet Response log) contains eight synthetic cases. Reading them shows how the standards work in practice.
+The response tracker supplied with this book (sheet Response log) contains eight synthetic cases. Reading them shows how the standards work in practice. The tracker records elapsed hours, so it states the Priority answer standard of one working day as 24 hours and the Standard answer standard of three working days as 72 hours. That is a simplification for the example; if your clock counts only service hours (see the response-clock section below), enter your standards in the same unit as your recorded times.
 
 | Measure | Value | How it is calculated |
 |---|---|---|

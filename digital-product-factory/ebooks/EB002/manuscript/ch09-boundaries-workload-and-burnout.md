@@ -1,6 +1,6 @@
 # Chapter 9: Boundaries, Workload and Burnout
 
-Running a business alone removes the colleague who would notice that you are exhausted. The warning signs appear in the quality of your work before they appear anywhere else. This chapter covers the boundaries that protect capacity, the decisions that cause the most fatigue, and the signs that the workload has become unsustainable. It is general wellbeing guidance, not medical advice; if you are struggling, speak to a qualified health professional.
+Running a business alone removes the colleague who would notice that you are exhausted. Warning signs can show in the quality of your work before you notice them yourself. This chapter covers the boundaries that protect capacity, the decisions that cause the most fatigue, and the signs that the workload has become unsustainable. It is general wellbeing guidance, not medical advice; if you are struggling, speak to a qualified health professional.
 
 ## Capacity limits you write down
 
@@ -59,7 +59,7 @@ Track the load figure every week. Three weeks in a row above 100% is a signal th
 
 ## The stop-doing review
 
-Once a quarter, list every recurring task and mark each with one of four decisions: **keep**, **template** (make it faster), **delegate** (to a tool under a job card, or to a contractor — Chapter 11), or **stop**. Most solo operators find at least one task that nobody would notice if it stopped: a report nobody reads, a platform that brings no enquiries, a meeting with no decisions. Stopping it returns hours without any new tool.
+Once a quarter, list every recurring task and mark each with one of four decisions: **keep**, **template** (make it faster), **delegate** (to a tool under a job card, or to a contractor — Chapter 11), or **stop**. Look for at least one task that nobody would notice if it stopped: a report nobody reads, a platform that brings no enquiries, a meeting with no decisions. Stopping it returns hours without any new tool.
 
 ## Recovering after an overload period
 

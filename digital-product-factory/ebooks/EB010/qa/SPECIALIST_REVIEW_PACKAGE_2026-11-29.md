@@ -23,5 +23,28 @@
 - Is the privacy guidance sufficient for personal data processed by AI tools in India?
 - Are the disclaimers sufficient?
 
+## Added 2 Dec 2026 — expansion passages for review
+**Tax (accountant)**
+8. ch03 worked arithmetic check of a bill (₹24,500 + ₹2,205 + ₹2,205 = ₹28,910): confirm the text makes clear it checks printed arithmetic only, not the tax type or rate.
+9. ch03 invoice-sequence check and cancelled invoice recorded as cancelled: confirm against current rules.
+10. ch06 worksheet example uses a tax figure of 18 as an example input: confirm it is clearly marked as an example and not a rate for any supply.
+11. ch12 quote comparison "tax treatment confirmed with the accountant, not assumed equal": confirm wording.
+12. ch13 dispatch checklist item "invoice or delivery document in the parcel or sent, as your accountant advises": confirm wording.
+13. ch19 division of work and "filing dates come from the accountant": confirm.
+14. ch09 loan quote arithmetic (36 × ₹7,800 = ₹2,80,800; cost ₹40,800 before separate fees): confirm wording is not financial advice.
+
+**Legal and privacy (lawyer)**
+15. ch07 personal data list and request log: confirm wording; response times are not stated and are referred to the lawyer.
+16. ch11 customer master: consent for offers recorded with the date; deletion on request subject to retention advice.
+17. ch14 MSMED Act, 2006 and MSME Samadhaan named without periods or rates; confirm the wording is accurate and sufficiently qualified (source register I10–I11).
+18. ch15 complaints and online reviews (no fake or undisclosed reviews); consumer protection referred to an adviser.
+19. ch16 consent for promotional messages, platform policies, ASCI code named, claims and AI images; confirm wording.
+20. ch17 payment safety: "UPI PIN is never needed to receive money" attributed to NPCI (source register I12); fraud reporting through official cybercrime channels (no helpline number stated).
+21. ch18 incident reporting: "some incidents may have to be reported to authorities such as CERT-In"; confirm wording and whether any time limit should be stated.
+22. ch22 one-page AI use policy: employment and data wording to be checked by an adviser.
+
+**Calculations to verify by hand (added)**
+- See ebooks/EB010/qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md (62/62 recomputed in Python).
+
 ## Result
 Tax reviewer: [pending] · Legal reviewer: [pending] · Date: [pending] · Outcome: [pending]

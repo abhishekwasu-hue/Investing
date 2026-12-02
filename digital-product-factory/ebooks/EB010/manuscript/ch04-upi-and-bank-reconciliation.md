@@ -28,9 +28,40 @@ Reconcile each bank account monthly as in EB006, Chapter 4: bank statement balan
 
 A refund sent back by UPI or transfer is a payment out, recorded against the original invoice. Do not net a refund against a new sale without a record. Failed or reversed payments must be recorded, not left unexplained.
 
+## Matching, worked
+
+*Hypothetical example.* Six payments received in a week, matched against open invoices with a window of 10 days:
+
+| Payment | Amount (₹) | Method | Payer name | Invoice | Result |
+|---|---|---|---|---|---|
+| P1 | 4,720 | UPI | Matches customer | 1311 (₹4,720) | Matched |
+| P2 | 12,000 | Bank transfer | Matches customer | 1315 (₹12,500) | Query: short by ₹500 |
+| P3 | 2,360 | UPI | Different name | 1318 (₹2,360) | Query: payer name |
+| P4 | 8,850 | UPI | Matches customer | 1302 (₹8,850), invoice dated 18 days earlier | Query: outside the window |
+| P5 | 1,180 | Card | Matches customer | 1320 (₹1,180) | Matched |
+| P6 | 3,540 | UPI | Unknown | None | No match |
+
+Two payments match outright. P4 probably belongs to invoice 1302, but the date is outside the window, so a person confirms it with the customer before marking it paid. P6 is held as unidentified until the payer is traced.
+
+## Reconciliation, worked
+
+*Hypothetical example.* At the month end:
+
+| Item | Amount (₹) |
+|---|---|
+| Balance on the bank statement | 1,24,500 |
+| Add: deposit made on the last day, not yet on the statement | 8,000 |
+| Less: cheque issued, not yet presented | 12,300 |
+| Adjusted bank balance | 1,20,200 |
+| Balance in the ledger before adjustments | 1,20,450 |
+| Less: bank charges on the statement, not yet in the ledger | 250 |
+| Adjusted ledger balance | 1,20,200 |
+
+The two adjusted balances agree. The bank charges are entered in the ledger with the statement as the document.
+
 ## A hypothetical example
 
-*A hypothetical sweet shop ("Mithai Corner", a fictional name) took UPI payments to one account and cash to another, banked daily. The owner's month-end reconciliation found a gap of 2,400 units of currency. The gap was traced to a day when cash was banked the next day and recorded twice in the cash book. The correction was recorded with the bank deposit slip, and the cash book routine was changed to bank on the same day.*
+*A hypothetical sweet shop ("Mithai Corner", a fictional name) took UPI payments to one account and cash to another, banked daily. The owner's month-end reconciliation found a gap of ₹2,400. The gap was traced to a day when cash was banked the next day and recorded twice in the cash book. The correction was recorded with the bank deposit slip, and the cash book routine was changed to bank on the same day.*
 
 The figures are hypothetical.
 

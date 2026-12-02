@@ -37,6 +37,29 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
+## A personal data list, filled in
+
+*Hypothetical example.* A coaching institute's list:
+
+| Place | Personal data | Purpose | Who can see it | Action |
+|---|---|---|---|---|
+| Admissions sheet | Student and parent names, phone numbers, address, class | Admission, fees, contact | Office staff (2) | Keep; limit edit access to office staff |
+| Old admissions sheet (two years ago) | Same | None now | Anyone with the link | Delete after checking with the lawyer how long records must be kept |
+| Teachers' WhatsApp group | Student names, marks, parent numbers | Class updates | All teachers | Remove parent numbers; share marks only through the office |
+| Fees receipts folder | Names, amounts paid, payment references | Fees records | Owner, accountant | Keep for the period the accountant advises |
+| CCTV recorder | Video of students and staff | Safety | Owner | Write the retention period; restrict access |
+
+## A request log
+
+Record every request from a person about their data:
+
+| Date received | Request type | Verified identity? | Action taken | Date closed |
+|---|---|---|---|---|
+| Recorded | Correction of phone number | Yes, from registered number | Corrected in admissions sheet | Recorded |
+| Recorded | Deletion after leaving | Yes | Deleted from active lists; fee records kept as advised by the accountant, with reason told to the person | Recorded |
+
+The log shows that requests are handled, and how. Response times and the exact duties that apply to you should be confirmed with your lawyer against the Act and the Rules in force.
+
 ## Hypothetical example
 
 *A hypothetical coaching institute ("Learn Bright", a fictional name) kept student details in three places. It listed the personal data, wrote the purpose for each list, deleted two copies that were no longer needed, and set a single email address for access and correction requests. The owner asked a lawyer to confirm the notice wording before it was published.*

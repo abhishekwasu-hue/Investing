@@ -32,6 +32,21 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 Staff who worry that AI will replace them need honest information. State what the tool is for and what decisions remain with people. Record any change in roles in writing, and discuss it with the people affected before it happens.
 
+## A training plan across shifts
+
+*Hypothetical example.* A bakery introduces AI-drafted order confirmations:
+
+| Week | Morning shift | Evening shift | Night shift |
+|---|---|---|---|
+| 1 | Owner shows the task; two staff practise | Supervisor shown; practises | Not yet |
+| 2 | Staff use the tool; supervisor checks every message | Staff practise; owner checks | Supervisor shown in chosen language |
+| 3 | Supervisor checks a sample of ten a day | Supervisor checks every message | Staff practise; supervisor checks |
+| 4 | Review meeting | Review meeting | Review meeting |
+
+## Measuring corrections
+
+Record the number of messages and corrections each week. *Hypothetical example:* in week 1, supervisors corrected 14 of 60 drafted messages (23.3 percent); by week 3, 5 of 62 (8.1 percent). The most common corrections were delivery times and the name of a cake size, which were added to the term list (Chapter 2). The check step stays in place: a falling correction rate is a reason to sample, not to stop checking.
+
 ## A hypothetical example
 
 *A hypothetical cold-storage contractor ("Frost Line", a fictional name) introduced an AI-drafted delivery-confirmation message across three shifts. The first version was written in English only, and the night-shift staff did not read it well. The owner asked the staff what they read most easily, rewrote the card in the language they chose, and added a check step that a shift supervisor signed at handover. The following week, the number of messages returned for correction fell in the owner's log.*

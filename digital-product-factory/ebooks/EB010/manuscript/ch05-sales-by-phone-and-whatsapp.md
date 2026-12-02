@@ -30,6 +30,30 @@ A follow-up is a short message that refers to the quote and offers one clear nex
 
 Summarise a long conversation into the order record at the end of each working day: what was agreed, what is pending, and any price or promise. The summary is written by a person; an AI tool may draft it, and the person checks it against the chat.
 
+## The enquiry log, measured
+
+Keep the enquiry log long enough to see the pattern. *Hypothetical example:* in one month a furniture workshop logged 40 enquiries by phone and WhatsApp. It sent 32 quotes, and 12 became orders.
+
+| Measure | Calculation | Result |
+|---|---|---|
+| Enquiries quoted | 32 ÷ 40 | 80% |
+| Quotes that became orders | 12 ÷ 32 | 37.5% |
+| Enquiries that became orders | 12 ÷ 40 | 30% |
+| Exceptions to the rate card | Counted in the log | 3 |
+
+The eight enquiries not quoted were for products the workshop does not make; the owner added a polite standard reply for those. The three exceptions were reviewed: two were bulk discounts the owner approved and added to the card as a dated rule.
+
+## A follow-up rule, written
+
+| Step | When | Message |
+|---|---|---|
+| Quote sent | Day 0 | Quote from the card, with validity date |
+| First follow-up | After 2 working days | Short reminder with one question ("Shall I reserve the delivery slot?") |
+| Second follow-up | After 5 more working days | Last reminder, with the validity date |
+| Close | After validity date | Enquiry closed with reason; no further messages |
+
+Messages go only within working hours, and never to a customer who has asked you to stop.
+
 ## A hypothetical example
 
 *A hypothetical tiffin-service operator ("Dabba Route", a fictional name) took subscription enquiries by WhatsApp. Earlier, prices were quoted from memory and differed by staff member. After a single rate card and a rule that any other price is an exception, the owner's log showed fewer price disputes in the next month. The card was reviewed at the end of the month, and one price was changed with a dated note.*

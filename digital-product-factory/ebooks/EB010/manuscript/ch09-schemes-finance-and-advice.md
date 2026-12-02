@@ -26,6 +26,24 @@ Here is a scheme or credit offer as written (below). List: eligibility condition
 
 Keep the scheme's documents, the application, the approval letter, and the conditions in one folder, linked to the project. Schemes often require reports and proof of expenditure; the records in Chapter 4 and Chapter 3 are the source for them.
 
+## A scheme check record
+
+*Hypothetical example.* The record an owner keeps for an offer received by message:
+
+| Item | What the official source says | Status |
+|---|---|---|
+| Official source | Ministry portal; address and date recorded | Read |
+| Eligibility | Conditions copied from the portal | Read |
+| Documents required | List copied from the portal | Read |
+| Fees | Portal states no application fee | Read |
+| Intermediary's fee | Requested by the person who sent the message | Not required by the scheme |
+| Deadline | NOT STATED on the page read | Ask the department in writing |
+| Tax or accounts effect | Not covered by the portal | Ask the accountant |
+
+## Reading a loan quote
+
+Before borrowing, write the full cost from the lender's written quote. *Hypothetical example:* a quote for ₹2,40,000 over 36 months states an instalment of ₹7,800 a month. The total repaid is 36 × 7,800 = ₹2,80,800, so the cost of borrowing is 2,80,800 − 2,40,000 = ₹40,800, before any fees stated separately. Compare the monthly instalment with the monthly benefit you have measured (Chapter 20), not the benefit you hope for. Discuss the decision with your banker or accountant.
+
 ## A hypothetical example
 
 *A hypothetical packaging-design studio ("Box Atelier", a fictional name) was contacted by an intermediary offering a fee-based service to arrange a subsidy. The owner checked the offer against the official portal of the relevant ministry, found that the scheme's application was free, and declined the fee-based service. The check and the decision were recorded in the folder.*

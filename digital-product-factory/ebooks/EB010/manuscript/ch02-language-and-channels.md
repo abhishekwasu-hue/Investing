@@ -42,6 +42,32 @@ WhatsApp is a working channel for many businesses, but conversations are not a r
 
 Customers share personal information in chats: addresses, phone numbers and sometimes identity details. Do not paste whole chat histories into a general AI tool. Remove personal details first, as in Chapter 7.
 
+## A language plan, filled in
+
+*Hypothetical example.* A spice trader's plan for its main customer texts:
+
+| Text | Source language | Customer languages | Reviewer | Reviewed on |
+|---|---|---|---|---|
+| Rate card | English | Hindi, Marathi | Sales assistant (reads both) | Date recorded |
+| Delivery and returns terms | English | Hindi, Marathi | Qualified translator | Date recorded |
+| Standard order confirmation | English | Hindi, Marathi | Sales assistant | Date recorded |
+| Payment reminder | English | Hindi | Owner | Date recorded |
+
+## A fixed term list
+
+Some words must never vary between languages: product names, units (kg, dozen, box), delivery terms and payment terms. Keep a short term list with the approved word in each language, and give it to the reviewer and to the AI tool with every translation request. A term that is translated differently in two messages invites a dispute.
+
+## Checking a translated reply
+
+The reviewer checks four things in every translated reply, against the source:
+
+1. Every number: price, quantity, minimum order, totals.
+2. Every date and time.
+3. Every unit and product name, against the term list.
+4. Any promise: delivery, returns, discounts.
+
+*Hypothetical example:* in one week the reviewer checked 46 drafted replies and corrected 5, of which 3 had a unit translated loosely ("packet" instead of "box") and 2 had a delivery day changed. The term list was updated with the unit, and the delivery day was added to the fields the prompt must copy exactly.
+
 ## A hypothetical example
 
 *A hypothetical handloom seller ("Loom Lane", a fictional name) sold to customers in three languages. The owner wrote the delivery and returns terms in English, then had a qualified translator produce approved versions in the two regional languages. The AI tool drafted routine replies in each language, and a staff member who reads the language checked every reply for prices and dates before sending. The first month's replies were logged with the reviewer's initials.*

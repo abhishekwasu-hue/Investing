@@ -30,6 +30,32 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 Keep one invoice sequence per registration, with no reuse of numbers. A cancelled invoice is recorded as cancelled, not deleted. Changes to an issued invoice follow the procedure your accountant gives you, such as a credit note.
 
+## A document status tracker
+
+Keep a simple tracker with one row per document and its status. At the month end, count the documents at each status before sending the pack. *Hypothetical example:*
+
+| Status | Sales invoices | Purchase bills | Expense receipts | Total |
+|---|---|---|---|---|
+| Captured | 0 | 3 | 5 | 8 |
+| Drafted | 0 | 2 | 0 | 2 |
+| Checked | 142 | 61 | 38 | 241 |
+| Filed (sent to accountant) | 0 | 0 | 0 | 0 |
+| **Total** | **142** | **66** | **43** | **251** |
+
+Ten documents are not yet checked (8 captured and 2 drafted). The pack can go to the accountant with those ten listed as pending, or after they are checked; the accountant decides which.
+
+## The arithmetic check, worked
+
+The check compares only figures printed on the document. *Hypothetical example:* a purchase bill shows taxable value ₹24,500, tax lines of ₹2,205 and ₹2,205, and a total of ₹28,910. The check: 24,500 + 2,205 + 2,205 = 28,910, so the arithmetic agrees. It does not say whether the rate or the type of tax is correct for the supply; that is for your accountant. A bill where the figures do not add up goes on the query list with the difference.
+
+## Checking the invoice sequence
+
+Sort the month's sales invoices by number and look for gaps and repeats. *Hypothetical example:* numbers run from 1201 to 1343, which is 143 numbers, but only 142 invoices are in the tracker. The missing number, 1287, was an invoice cancelled on the day of issue and never recorded. It is now recorded as cancelled, with the reason, following the accountant's instructions.
+
+## The query list
+
+Each query has: the document, the field, what is wrong or unclear, and the question for the accountant. Keep queries short and specific: "Bill 4471 from the packaging supplier: total ₹11,800 does not equal the printed taxable value plus tax (₹11,600). Ask supplier for a corrected bill?"
+
 ## Hypothetical example
 
 *A hypothetical packaging supplier ("Carton Works", a fictional name) found two invoices in one month with the same number, issued from two different billing tools. The owner moved all invoicing to one tool with a locked sequence, and recorded the duplicate with the accountant's instructions. The checked document pack went to the accountant on time for the first time that quarter, in the owner's own record.*

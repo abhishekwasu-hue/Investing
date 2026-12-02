@@ -1,57 +1,125 @@
 # EB010 page ledger (1 Dec 2026)
 
-PDF: EB010_V2_Premium_Ebook.pdf · SHA-256 394ce542178b1302ad01a70385310b83aa4701bb9240e96aa14757a6a41f4ef2
-Pages: 48 · Included (owner definition): 42
+PDF: EB010_V2_Premium_Ebook.pdf · SHA-256 1c505c5d7a0a8145c26151cf6dc815f55c523a010ce34731e75d7aad0f7be0c8
+Pages: 116 · Included (owner definition): 110
 
 Extraction screening only. 'Visual review' records a readable-size check of the rendered page; 'pending' means not yet done.
 
 | Page | Size (mm) | Words | Image | Type | Included | Reason | Anchor | Visual review |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 148.2×210.2 | 0 | yes | cover | no | cover excluded |  | pending |
-| 2 | 148.2×210.2 | 97 | no | front matter | no | before the first chapter heading |  | pending |
-| 3 | 148.2×210.2 | 190 | no | front matter | no | before the first chapter heading |  | pending |
-| 4 | 148.2×210.2 | 144 | no | front matter | no | before the first chapter heading |  | pending |
+| 2 | 148.2×210.2 | 145 | no | front matter | no | before the first chapter heading |  | pending |
+| 3 | 148.2×210.2 | 148 | no | front matter | no | before the first chapter heading |  | pending |
+| 4 | 148.2×210.2 | 122 | no | front matter | no | before the first chapter heading |  | pending |
 | 5 | 148.2×210.2 | 171 | no | body | yes | text page | Chapter 1: Readiness in an | pending |
-| 6 | 148.2×210.2 | 286 | no | body | yes | text page | Chapter 1: Readiness in an | pending |
-| 7 | 148.2×210.2 | 125 | no | body | yes | text page | Chapter 1: Readiness in an | pending |
-| 8 | 148.2×210.2 | 187 | no | body | yes | text page | Chapter 2: Language and | pending |
-| 9 | 148.2×210.2 | 203 | no | body | yes | text page | Chapter 2: Language and | pending |
-| 10 | 148.2×210.2 | 215 | no | body | yes | text page | Chapter 2: Language and | pending |
-| 11 | 148.2×210.2 | 155 | no | body | yes | text page | Chapter 2: Language and | pending |
-| 12 | 148.2×210.2 | 203 | no | body | yes | text page | Chapter 3: GSTReady | pending |
-| 13 | 148.2×210.2 | 247 | no | body | yes | text page | Chapter 3: GSTReady | pending |
-| 14 | 148.2×210.2 | 182 | no | body | yes | text page | Chapter 3: GSTReady | pending |
-| 15 | 148.2×210.2 | 131 | no | body | yes | text page | Chapter 4: UPI and Bank | pending |
-| 16 | 148.2×210.2 | 199 | no | body | yes | text page | Chapter 4: UPI and Bank | pending |
-| 17 | 148.2×210.2 | 211 | no | body | yes | text page | Chapter 4: UPI and Bank | pending |
-| 18 | 148.2×210.2 | 173 | no | body | yes | text page | Chapter 4: UPI and Bank | pending |
-| 19 | 148.2×210.2 | 132 | no | body | yes | text page | Chapter 5: Sales by Phone and | pending |
-| 20 | 148.2×210.2 | 243 | no | body | yes | text page | Chapter 5: Sales by Phone and | pending |
-| 21 | 148.2×210.2 | 225 | no | body | yes | text page | Chapter 5: Sales by Phone and | pending |
-| 22 | 148.2×210.2 | 87 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 6: Choosing Tools in | pending |
-| 23 | 148.2×210.2 | 249 | no | body | yes | text page | Chapter 6: Choosing Tools in | pending |
-| 24 | 148.2×210.2 | 219 | no | body | yes | text page | Chapter 6: Choosing Tools in | pending |
-| 25 | 148.2×210.2 | 118 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 6: Choosing Tools in | pending |
-| 26 | 148.2×210.2 | 205 | no | body | yes | text page | Chapter 7: Data Protection | pending |
-| 27 | 148.2×210.2 | 236 | no | body | yes | text page | Chapter 7: Data Protection | pending |
-| 28 | 148.2×210.2 | 202 | no | body | yes | text page | Chapter 7: Data Protection | pending |
-| 29 | 148.2×210.2 | 127 | no | body | yes | text page | Chapter 7: Data Protection | pending |
-| 30 | 148.2×210.2 | 186 | no | body | yes | text page | Chapter 8: People and Shift | pending |
-| 31 | 148.2×210.2 | 164 | no | body | yes | text page | Chapter 8: People and Shift | pending |
-| 32 | 148.2×210.2 | 200 | no | body | yes | text page | Chapter 8: People and Shift | pending |
-| 33 | 148.2×210.2 | 127 | no | body | yes | text page | Chapter 8: People and Shift | pending |
-| 34 | 148.2×210.2 | 177 | no | body | yes | text page | Chapter 9: Schemes, Finance | pending |
-| 35 | 148.2×210.2 | 223 | no | body | yes | text page | Chapter 9: Schemes, Finance | pending |
-| 36 | 148.2×210.2 | 165 | no | body | yes | text page | Chapter 9: Schemes, Finance | pending |
-| 37 | 148.2×210.2 | 161 | no | body | yes | text page | Chapter 10: The 90Day Rollout | pending |
-| 38 | 148.2×210.2 | 216 | no | body | yes | text page | Chapter 10: The 90Day Rollout | pending |
-| 39 | 148.2×210.2 | 116 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 10: The 90Day Rollout | pending |
-| 40 | 148.2×210.2 | 214 | no | body | yes | text page | Chapter 10: The 90Day Rollout | pending |
-| 41 | 148.2×210.2 | 130 | no | body | yes | text page | Appendix: Visual Guides | pending |
-| 42 | 148.2×210.2 | 154 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
-| 43 | 148.2×210.2 | 263 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
-| 44 | 148.2×210.2 | 344 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
-| 45 | 148.2×210.2 | 168 | no | body | yes | text page | Appendix B: Case Studies | pending |
-| 46 | 148.2×210.2 | 205 | no | body | yes | text page | Appendix B: Case Studies | pending |
-| 47 | 148.2×210.2 | 106 | no | references/glossary | no | back matter excluded |  | pending |
-| 48 | 148.2×210.2 | 0 | yes | cover | no | cover excluded |  | pending |
+| 6 | 148.2×210.2 | 234 | no | body | yes | text page | Chapter 1: Readiness in an | pending |
+| 7 | 148.2×210.2 | 296 | no | body | yes | text page | Chapter 1: Readiness in an | pending |
+| 8 | 148.2×210.2 | 118 | no | body | yes | short page: confirmed substantive by visual review | Chapter 1: Readiness in an | pending |
+| 9 | 148.2×210.2 | 187 | no | body | yes | text page | Chapter 2: Language and | pending |
+| 10 | 148.2×210.2 | 203 | no | body | yes | text page | Chapter 2: Language and | pending |
+| 11 | 148.2×210.2 | 179 | no | body | yes | text page | Chapter 2: Language and | pending |
+| 12 | 148.2×210.2 | 189 | no | body | yes | text page | Chapter 2: Language and | pending |
+| 13 | 148.2×210.2 | 183 | no | body | yes | text page | Chapter 2: Language and | pending |
+| 14 | 148.2×210.2 | 135 | no | body | yes | text page | Chapter 3: GSTReady | pending |
+| 15 | 148.2×210.2 | 279 | no | body | yes | text page | Chapter 3: GSTReady | pending |
+| 16 | 148.2×210.2 | 194 | no | body | yes | text page | Chapter 3: GSTReady | pending |
+| 17 | 148.2×210.2 | 249 | no | body | yes | text page | Chapter 3: GSTReady | pending |
+| 18 | 148.2×210.2 | 167 | no | body | yes | text page | Chapter 3: GSTReady | pending |
+| 19 | 148.2×210.2 | 131 | no | body | yes | text page | Chapter 4: UPI and Bank | pending |
+| 20 | 148.2×210.2 | 199 | no | body | yes | text page | Chapter 4: UPI and Bank | pending |
+| 21 | 148.2×210.2 | 211 | no | body | yes | text page | Chapter 4: UPI and Bank | pending |
+| 22 | 148.2×210.2 | 157 | no | body | yes | text page | Chapter 4: UPI and Bank | pending |
+| 23 | 148.2×210.2 | 167 | no | body | yes | text page | Chapter 4: UPI and Bank | pending |
+| 24 | 148.2×210.2 | 111 | no | body | yes | short page: confirmed substantive by visual review | Chapter 4: UPI and Bank | pending |
+| 25 | 148.2×210.2 | 171 | no | body | yes | text page | Chapter 5: Sales by Phone and | pending |
+| 26 | 148.2×210.2 | 239 | no | body | yes | text page | Chapter 5: Sales by Phone and | pending |
+| 27 | 148.2×210.2 | 194 | no | body | yes | text page | Chapter 5: Sales by Phone and | pending |
+| 28 | 148.2×210.2 | 178 | no | body | yes | text page | Chapter 5: Sales by Phone and | pending |
+| 29 | 148.2×210.2 | 76 | no | body | yes | short page: confirmed substantive by visual review | Chapter 5: Sales by Phone and | pending |
+| 30 | 148.2×210.2 | 179 | no | body | yes | text page | Chapter 6: Choosing Tools in | pending |
+| 31 | 148.2×210.2 | 237 | no | body | yes | text page | Chapter 6: Choosing Tools in | pending |
+| 32 | 148.2×210.2 | 223 | no | body | yes | text page | Chapter 6: Choosing Tools in | pending |
+| 33 | 148.2×210.2 | 177 | no | body | yes | text page | Chapter 6: Choosing Tools in | pending |
+| 34 | 148.2×210.2 | 118 | no | body | yes | short page: confirmed substantive by visual review | Chapter 6: Choosing Tools in | pending |
+| 35 | 148.2×210.2 | 205 | no | body | yes | text page | Chapter 7: Data Protection | pending |
+| 36 | 148.2×210.2 | 236 | no | body | yes | text page | Chapter 7: Data Protection | pending |
+| 37 | 148.2×210.2 | 184 | no | body | yes | text page | Chapter 7: Data Protection | pending |
+| 38 | 148.2×210.2 | 135 | no | body | yes | text page | Chapter 7: Data Protection | pending |
+| 39 | 148.2×210.2 | 185 | no | body | yes | text page | Chapter 7: Data Protection | pending |
+| 40 | 148.2×210.2 | 81 | no | body | yes | short page: confirmed substantive by visual review | Chapter 7: Data Protection | pending |
+| 41 | 148.2×210.2 | 186 | no | body | yes | text page | Chapter 8: People and Shift | pending |
+| 42 | 148.2×210.2 | 164 | no | body | yes | text page | Chapter 8: People and Shift | pending |
+| 43 | 148.2×210.2 | 193 | no | body | yes | text page | Chapter 8: People and Shift | pending |
+| 44 | 148.2×210.2 | 211 | no | body | yes | text page | Chapter 8: People and Shift | pending |
+| 45 | 148.2×210.2 | 83 | no | body | yes | short page: confirmed substantive by visual review | Chapter 8: People and Shift | pending |
+| 46 | 148.2×210.2 | 177 | no | body | yes | text page | Chapter 9: Schemes, Finance | pending |
+| 47 | 148.2×210.2 | 223 | no | body | yes | text page | Chapter 9: Schemes, Finance | pending |
+| 48 | 148.2×210.2 | 191 | no | body | yes | text page | Chapter 9: Schemes, Finance | pending |
+| 49 | 148.2×210.2 | 165 | no | body | yes | text page | Chapter 9: Schemes, Finance | pending |
+| 50 | 148.2×210.2 | 161 | no | body | yes | text page | Chapter 10: The 90Day Rollout | pending |
+| 51 | 148.2×210.2 | 216 | no | body | yes | text page | Chapter 10: The 90Day Rollout | pending |
+| 52 | 148.2×210.2 | 116 | no | body | yes | short page: confirmed substantive by visual review | Chapter 10: The 90Day Rollout | pending |
+| 53 | 148.2×210.2 | 201 | no | body | yes | text page | Chapter 10: The 90Day Rollout | pending |
+| 54 | 148.2×210.2 | 150 | no | body | yes | text page | Chapter 10: The 90Day Rollout | pending |
+| 55 | 148.2×210.2 | 156 | no | body | yes | text page | Chapter 11: Customer Records | pending |
+| 56 | 148.2×210.2 | 201 | no | body | yes | text page | Chapter 11: Customer Records | pending |
+| 57 | 148.2×210.2 | 243 | no | body | yes | text page | Chapter 11: Customer Records | pending |
+| 58 | 148.2×210.2 | 159 | no | body | yes | text page | Chapter 11: Customer Records | pending |
+| 59 | 148.2×210.2 | 123 | no | body | yes | text page | Chapter 12: Suppliers and | pending |
+| 60 | 148.2×210.2 | 237 | no | body | yes | text page | Chapter 12: Suppliers and | pending |
+| 61 | 148.2×210.2 | 213 | no | body | yes | text page | Chapter 12: Suppliers and | pending |
+| 62 | 148.2×210.2 | 204 | no | body | yes | text page | Chapter 12: Suppliers and | pending |
+| 63 | 148.2×210.2 | 70 | no | body | yes | short page: confirmed substantive by visual review | Chapter 12: Suppliers and | pending |
+| 64 | 148.2×210.2 | 180 | no | body | yes | text page | Chapter 13: Stock, Orders and | pending |
+| 65 | 148.2×210.2 | 241 | no | body | yes | text page | Chapter 13: Stock, Orders and | pending |
+| 66 | 148.2×210.2 | 212 | no | body | yes | text page | Chapter 13: Stock, Orders and | pending |
+| 67 | 148.2×210.2 | 120 | no | body | yes | text page | Chapter 13: Stock, Orders and | pending |
+| 68 | 148.2×210.2 | 162 | no | body | yes | text page | Chapter 14: Collections and | pending |
+| 69 | 148.2×210.2 | 174 | no | body | yes | text page | Chapter 14: Collections and | pending |
+| 70 | 148.2×210.2 | 263 | no | body | yes | text page | Chapter 14: Collections and | pending |
+| 71 | 148.2×210.2 | 150 | no | body | yes | text page | Chapter 14: Collections and | pending |
+| 72 | 148.2×210.2 | 114 | no | body | yes | short page: confirmed substantive by visual review | Chapter 15: Complaints and | pending |
+| 73 | 148.2×210.2 | 219 | no | body | yes | text page | Chapter 15: Complaints and | pending |
+| 74 | 148.2×210.2 | 232 | no | body | yes | text page | Chapter 15: Complaints and | pending |
+| 75 | 148.2×210.2 | 195 | no | body | yes | text page | Chapter 15: Complaints and | pending |
+| 76 | 148.2×210.2 | 76 | no | body | yes | short page: confirmed substantive by visual review | Chapter 16: Marketing on | pending |
+| 77 | 148.2×210.2 | 254 | no | body | yes | text page | Chapter 16: Marketing on | pending |
+| 78 | 148.2×210.2 | 176 | no | body | yes | text page | Chapter 16: Marketing on | pending |
+| 79 | 148.2×210.2 | 217 | no | body | yes | text page | Chapter 16: Marketing on | pending |
+| 80 | 148.2×210.2 | 121 | no | body | yes | text page | Chapter 16: Marketing on | pending |
+| 81 | 148.2×210.2 | 201 | no | body | yes | text page | Chapter 17: Payment Safety and | pending |
+| 82 | 148.2×210.2 | 249 | no | body | yes | text page | Chapter 17: Payment Safety and | pending |
+| 83 | 148.2×210.2 | 183 | no | body | yes | text page | Chapter 17: Payment Safety and | pending |
+| 84 | 148.2×210.2 | 164 | no | body | yes | text page | Chapter 17: Payment Safety and | pending |
+| 85 | 148.2×210.2 | 120 | no | body | yes | text page | Chapter 18: Cyber Security for | pending |
+| 86 | 148.2×210.2 | 194 | no | body | yes | text page | Chapter 18: Cyber Security for | pending |
+| 87 | 148.2×210.2 | 251 | no | body | yes | text page | Chapter 18: Cyber Security for | pending |
+| 88 | 148.2×210.2 | 201 | no | body | yes | text page | Chapter 18: Cyber Security for | pending |
+| 89 | 148.2×210.2 | 65 | no | body | yes | short page: confirmed substantive by visual review | Chapter 18: Cyber Security for | pending |
+| 90 | 148.2×210.2 | 146 | no | body | yes | text page | Chapter 19: Working with Your | pending |
+| 91 | 148.2×210.2 | 181 | no | body | yes | text page | Chapter 19: Working with Your | pending |
+| 92 | 148.2×210.2 | 227 | no | body | yes | text page | Chapter 19: Working with Your | pending |
+| 93 | 148.2×210.2 | 156 | no | body | yes | text page | Chapter 19: Working with Your | pending |
+| 94 | 148.2×210.2 | 112 | no | body | yes | short page: confirmed substantive by visual review | Chapter 20: Measuring Results | pending |
+| 95 | 148.2×210.2 | 219 | no | body | yes | text page | Chapter 20: Measuring Results | pending |
+| 96 | 148.2×210.2 | 240 | no | body | yes | text page | Chapter 20: Measuring Results | pending |
+| 97 | 148.2×210.2 | 161 | no | body | yes | text page | Chapter 20: Measuring Results | pending |
+| 98 | 148.2×210.2 | 100 | no | body | yes | short page: confirmed substantive by visual review | Chapter 21: The Second | pending |
+| 99 | 148.2×210.2 | 231 | no | body | yes | text page | Chapter 21: The Second | pending |
+| 100 | 148.2×210.2 | 218 | no | body | yes | text page | Chapter 21: The Second | pending |
+| 101 | 148.2×210.2 | 200 | no | body | yes | text page | Chapter 21: The Second | pending |
+| 102 | 148.2×210.2 | 141 | no | body | yes | text page | Chapter 22: A One-Page AI Use | pending |
+| 103 | 148.2×210.2 | 195 | no | body | yes | text page | Chapter 22: A One-Page AI Use | pending |
+| 104 | 148.2×210.2 | 285 | no | body | yes | text page | Chapter 22: A One-Page AI Use | pending |
+| 105 | 148.2×210.2 | 219 | no | body | yes | text page | Chapter 22: A One-Page AI Use | pending |
+| 106 | 148.2×210.2 | 120 | no | body | yes | text page | Chapter 22: A One-Page AI Use | pending |
+| 107 | 148.2×210.2 | 131 | no | body | yes | text page | Appendix: Visual Guides | pending |
+| 108 | 148.2×210.2 | 192 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
+| 109 | 148.2×210.2 | 276 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
+| 110 | 148.2×210.2 | 258 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
+| 111 | 148.2×210.2 | 236 | no | body | yes | text page | Appendix B: Case Studies | pending |
+| 112 | 148.2×210.2 | 228 | no | body | yes | text page | Appendix B: Case Studies | pending |
+| 113 | 148.2×210.2 | 255 | no | body | yes | text page | Appendix B: Case Studies | pending |
+| 114 | 148.2×210.2 | 240 | no | body | yes | text page | Appendix B: Case Studies | pending |
+| 115 | 148.2×210.2 | 200 | no | references/glossary | no | back matter excluded |  | pending |
+| 116 | 148.2×210.2 | 0 | yes | cover | no | cover excluded |  | pending |

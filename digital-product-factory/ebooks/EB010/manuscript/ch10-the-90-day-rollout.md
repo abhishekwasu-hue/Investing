@@ -58,10 +58,20 @@ From the baseline and pilot figures below (time per cycle, corrections per 100 o
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
+## The pilot review, worked
+
+*Hypothetical example.* The hardware shop from Chapter 1 reviews its quote pilot after 90 days:
+
+| Measure | Baseline (two weeks) | Pilot (last two weeks) | Change |
+|---|---|---|---|
+| Quote requests | 85 | 92 | +7 |
+| Minutes per quote, including checking | 8 | 4 | −4 |
+| Total minutes | 85 × 8 = 680 | 92 × 4 = 368 | −312 |
+| Quotes with a wrong price | 4 of 85 (4.7%) | 1 of 92 (1.1%) | −3.6 points |
+| Monthly tool cost (₹) | 0 | 1,445.50 | +1,445.50 |
+
+The data shows less time per quote and fewer wrong prices in the pilot period. It does not show why: the rate card was also tidied during Phase 1, which may explain part of the fall in errors. The owner records this and decides to keep the pilot, and to extend it to WhatsApp enquiries.
+
 ## Hypothetical example
 
 *A hypothetical electrical-goods shop in a mid-sized city ("Circuit Bazaar", a fictional name) ran the first pilot on quotes from the rate card. After 90 days, its own records showed fewer price disputes and a shorter time per quote. The owner kept the pilot, extended it to WhatsApp enquiries, and chose the next process, reconciling UPI payments, with a named owner and a monthly check.*
-
-## Closing note
-
-AI implementation in an Indian MSME works when the owner starts with a real process, keeps records that an accountant can check, uses the languages and channels the team already uses, respects personal data, and decides with the people who do the work. The tools will change; this sequence will still apply.

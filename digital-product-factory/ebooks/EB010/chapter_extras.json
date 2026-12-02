@@ -9,7 +9,19 @@
   "7": "III",
   "8": "III",
   "9": "III",
-  "10": "IV"
+  "10": "IV",
+  "11": "IV",
+  "12": "IV",
+  "13": "IV",
+  "14": "IV",
+  "15": "IV",
+  "16": "IV",
+  "17": "IV",
+  "18": "IV",
+  "19": "IV",
+  "20": "IV",
+  "21": "IV",
+  "22": "IV"
  },
  "1": {
   "objectives": [
@@ -140,5 +152,161 @@
    "Decide keep, change or stop in writing."
   ],
   "assignment": "Write the 90-day plan for your pilot with an exit check for each phase, and the measures you will track."
+ },
+ "11": {
+  "objectives": [
+   "Build one customer master with permanent IDs.",
+   "Merge duplicates safely.",
+   "Keep only needed data."
+  ],
+  "takeaways": [
+   "Use the customer ID on every record.",
+   "A person decides every merge.",
+   "Give AI tools only the fields a reply needs."
+  ],
+  "assignment": "Build a customer master from your existing lists and mark likely duplicates for checking."
+ },
+ "12": {
+  "objectives": [
+   "Keep a supplier list with verified details.",
+   "Compare quotes on the same basis.",
+   "Match order, delivery note and bill before paying."
+  ],
+  "takeaways": [
+   "Never change bank details on a message alone.",
+   "Record the reason for each supplier choice.",
+   "Tax treatment is for the accountant."
+  ],
+  "assignment": "Set up the three-way match for your next ten purchase bills."
+ },
+ "13": {
+  "objectives": [
+   "Run all orders through one order sheet.",
+   "Keep a stock register with counts.",
+   "Use a dispatch checklist."
+  ],
+  "takeaways": [
+   "Check stock before promising dates.",
+   "Find the cause before adjusting the register.",
+   "Confirm addresses for every order."
+  ],
+  "assignment": "Set reorder levels for your five most-sold items and start the dispatch checklist."
+ },
+ "14": {
+  "objectives": [
+   "Agree credit terms in writing.",
+   "Keep a weekly ageing table.",
+   "Follow a polite reminder sequence."
+  ],
+  "takeaways": [
+   "Chase on a routine, not when cash is short.",
+   "Never threaten.",
+   "Check legal protections with an adviser before using them."
+  ],
+  "assignment": "Prepare this week's ageing table and send reminders by the written sequence."
+ },
+ "15": {
+  "objectives": [
+   "Log every complaint with an owner.",
+   "Resolve complaints by written guidelines.",
+   "Measure service monthly."
+  ],
+  "takeaways": [
+   "Acknowledge the same day.",
+   "Complaint replies are checked by a person.",
+   "Fix one cause each month."
+  ],
+  "assignment": "Start a complaint log and write your response standards and approval limits."
+ },
+ "16": {
+  "objectives": [
+   "Market only to people who agreed.",
+   "Plan content a month ahead.",
+   "Use AI text and images without misleading."
+  ],
+  "takeaways": [
+   "Honour every stop request.",
+   "Every claim must be true and supported.",
+   "AI images must not misrepresent products."
+  ],
+  "assignment": "Record consent for your current broadcast list and plan next month's posts."
+ },
+ "17": {
+  "objectives": [
+   "Confirm receipts in your own app or account.",
+   "Know that a UPI PIN is never needed to receive money.",
+   "Respond quickly to fraud."
+  ],
+  "takeaways": [
+   "Screenshots are not proof of payment.",
+   "Call back on a known number before unusual payments.",
+   "Train staff in their language."
+  ],
+  "assignment": "Put the five receiving rules on a card at your counter and train every staff member who handles money."
+ },
+ "18": {
+  "objectives": [
+   "Keep basic security habits across the team.",
+   "Use business numbers and devices.",
+   "Plan for an incident."
+  ],
+  "takeaways": [
+   "No shared passwords.",
+   "Two-step sign-in everywhere it is offered.",
+   "Remove access on a leaver's last day."
+  ],
+  "assignment": "Run the quarterly security check on your business accounts."
+ },
+ "19": {
+  "objectives": [
+   "Agree the division of work with your accountant.",
+   "Send a monthly pack on an agreed date.",
+   "Ask specific questions and keep the answers."
+  ],
+  "takeaways": [
+   "Filing dates come from the accountant.",
+   "AI tools word questions; they do not answer them.",
+   "Never share passwords or codes."
+  ],
+  "assignment": "Agree the division-of-work table and the monthly pack date with your accountant."
+ },
+ "20": {
+  "objectives": [
+   "Keep a monthly measurement sheet with a baseline.",
+   "Value time cautiously.",
+   "Report results honestly."
+  ],
+  "takeaways": [
+   "No rupee benefit without evidence.",
+   "Include all costs and checking time.",
+   "Note other changes in the period."
+  ],
+  "assignment": "Fill the measurement sheet for your pilot process for last month."
+ },
+ "21": {
+  "objectives": [
+   "Choose the second process carefully.",
+   "Standardise before extending to a location.",
+   "Review locations with the same measures."
+  ],
+  "takeaways": [
+   "Keep one master copy of templates.",
+   "Run alongside the old method first.",
+   "Do not extend a process that failed its exit check."
+  ],
+  "assignment": "Write the same-everywhere and may-differ table for your business."
+ },
+ "22": {
+  "objectives": [
+   "Write a one-page AI use policy in nine sections.",
+   "Introduce it to staff with examples.",
+   "Keep it reviewed."
+  ],
+  "takeaways": [
+   "Plain instructions in the team's languages.",
+   "Business accounts only.",
+   "Review every six months and after incidents."
+  ],
+  "assignment": "Draft your one-page policy and ask an adviser to check the data and employment wording."
  }
 }

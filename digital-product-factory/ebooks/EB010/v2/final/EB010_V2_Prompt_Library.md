@@ -100,3 +100,84 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 Status: UNTESTED in this environment.
+
+## Prompt 11 (source: ch11-customer-records.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Below is a list of customer rows with names replaced by codes. Identify rows that may be the same customer, using the same number code, similar business names or the same address code. For each pair, give the row numbers and the reason. Do not merge or delete anything. List: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 12 (source: ch12-suppliers-and-purchases.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Put the three quotes below into one comparison table with: price per unit, delivery charge, total cost for [quantity] units before tax (show arithmetic), delivery time and payment terms. Write NOT STATED for anything missing. Do not recommend a supplier. Quotes: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 13 (source: ch13-stock-orders-and-dispatch.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Using the template and the order fields below, write a dispatch message in [language] under 60 words. Copy the order ID, item names, quantities, dispatch date and tracking reference exactly. Do not add promises or dates not given. Template: [paste] Fields: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 14 (source: ch14-collections-and-credit-control.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Draft a polite payment reminder in [language], under 80 words, using only these fields: invoice number, invoice date, amount, due date, days overdue, payment methods. Do not add interest, penalties, legal language or any figure not given. Fields: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 15 (source: ch15-complaints-and-customer-service.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write a polite reply in [language], under 100 words, to the complaint below. Acknowledge the problem, state the action decided: [action], and the date by which it will happen: [date]. Do not admit fault beyond the facts given, do not offer anything else, and do not argue. Complaint: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 16 (source: ch16-responsible-marketing.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write three short social media captions in [language] for the product below. Use only these facts: [facts], and this price from the rate card: [price], valid until [date]. Do not add claims such as "best", "guaranteed" or health benefits. Mark any fact you would need but do not have as MISSING.
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 17 (source: ch17-payment-safety-and-fraud.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+List any warning signs of a payment scam in the message below, such as urgency, a request for a PIN or password, a changed account, or a request to approve a payment in order to receive money. Do not say whether the message is genuine. Message: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 18 (source: ch19-working-with-your-accountant.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Rewrite my notes below as a numbered list of clear questions for my accountant. Each question names the document number, the amount and what I need to know. Do not answer the questions or state any tax rule. Notes: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 19 (source: ch22-a-one-page-ai-use-policy.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Using only the points below, draft a one-page AI use policy for a small business in nine sections: purpose, approved tools, allowed uses, not allowed, data rules, checks, records, questions and incidents, review. Write short instructions a new staff member can follow. Do not add rules that are not in my points; list any section without points as TO BE DECIDED. Points: [paste]
+```
+
+Status: UNTESTED in this environment.

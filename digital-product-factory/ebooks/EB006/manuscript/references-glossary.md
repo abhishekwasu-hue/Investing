@@ -1,6 +1,14 @@
 # References
 
-Accessed 28 November 2026. This book contains no market statistics and no tax, legal or accounting-standard citations. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Tax rules, invoicing rules, record-keeping periods and reporting obligations differ by jurisdiction; obtain them from a qualified professional or the official tax authority for your country before acting on them.
+This book contains no market statistics. The official tax pages below are cited only as examples that local rules exist, not as rules for your business. The sources below support the specific points named; each was accessed on 2 December 2026.
+
+- Google Sheets function list (IF, COUNT, ROUND, MAX and SUMIF, Appendix A): https://support.google.com/docs/table/25273
+- Microsoft Support, SUMIF function (Appendix A): https://support.microsoft.com/en-us/office/sumif-function-169b8c99-c05c-4483-a712-1697a653039b
+- OpenAI Help Center, "Does ChatGPT tell the truth?" (AI tools can sound confident while wrong, Chapter 2): https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+- GOV.UK, VAT Notice 700, section 16 (an example of local invoicing rules, Chapter 5): https://www.gov.uk/guidance/vat-guide-notice-700
+- GOV.UK, PAYE for employers: keeping records, and IRS, Employment Tax Recordkeeping (examples of payroll record retention periods, Chapter 16): https://www.gov.uk/paye-for-employers/keeping-records and https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-recordkeeping
+
+Tax rules, invoicing rules, record-keeping periods and reporting obligations differ by jurisdiction; obtain them from a qualified professional or the official tax authority for your country before acting on them.
 
 # Glossary
 

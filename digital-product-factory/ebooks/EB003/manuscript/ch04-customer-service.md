@@ -1,6 +1,6 @@
 # Chapter 4: Customer Service Workflows
 
-Customer service workflows deal directly with people who are often waiting or unhappy. Accuracy and tone matter more here than speed alone. Each workflow uses fixed policy facts, and sends anything outside those facts to a person. The broader service model is in EB001, Chapter 8; the workflows here are specific tasks.
+Customer service workflows deal directly with people who are often waiting or unhappy. Accuracy and tone matter more here than speed alone. Each workflow uses fixed policy facts, and sends anything outside those facts to a person. The broader service model is in *AI for Small Business Owners*, Chapter 8; the workflows here are specific tasks.
 
 ## 31. FAQ from ticket themes
 

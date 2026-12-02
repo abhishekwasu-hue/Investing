@@ -31,7 +31,7 @@ You do not need complex software to know where you stand. A one-page view, updat
 
 ## Getting paid on time
 
-Most late payments come from unclear terms or slow invoicing, not from bad clients. Agree payment terms in writing before work starts. Invoice as soon as work is finished, not at the end of the month. State the due date clearly on the invoice. Send a reminder on the day after the due date and again one week later, then call. Record each reminder, so you know the history if the matter escalates.
+Unclear terms and slow invoicing are two causes of late payment that you control. Agree payment terms in writing before work starts. Invoice as soon as work is finished, not at the end of the month. State the due date clearly on the invoice. Send a reminder on the day after the due date and again one week later, then call. Record each reminder, so you know the history if the matter escalates.
 
 ## Using AI tools for admin
 

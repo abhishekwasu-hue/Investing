@@ -32,7 +32,7 @@ Resist the urge to add every idea at once. A first automation with four steps th
 
 Switch from test to live only when all the tests on the card have passed. Start with the live source switched on for one day and check every output by hand. Then leave it running and check the log on the schedule in Chapter 7.
 
-## Prompt: Check the build against the design card (untested in this environment)
+## Prompt: Check the build against the design card
 
 **Prompt (untested in this environment):**
 

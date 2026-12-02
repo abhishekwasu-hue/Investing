@@ -4,7 +4,7 @@ This guide shows a non-programmer how to design, build, test and maintain busine
 
 It assumes you can use a spreadsheet and a few business apps. It does not teach programming. It covers the data map, the trigger and action design, the AI step with its validation, the error and log design, the test matrix, the credentials rule, the running cost, and change control.
 
-**How to use it.** Read Chapters 1–3 before building anything. Build your first automation using Chapter 4, test it with the matrix in Chapter 6, and then use Chapter 10 for the rollout. Part IV (Chapters 11–22) covers choosing a platform, spreadsheets as a data store, forms, messages, documents, scheduled reports, approvals, privacy, reliability, documentation and handover, measuring value, and working with outside help.
+**How to use it.** Read Chapters 1–3 before building anything. Build your first automation using Chapter 4, test it with the matrix in Chapter 6, and then use Chapter 10 for the rollout. Part IV (Chapters 10–22) starts with that rollout and then covers choosing a platform, spreadsheets as a data store, forms, messages, documents, scheduled reports, approvals, privacy, reliability, documentation and handover, measuring value, and working with outside help.
 
 ## How to read the colour system
 
@@ -42,7 +42,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results as you test them: the prompt, the date, the tool, the result and any corrections are enough.
 
 # Copyright and disclaimer
 
@@ -50,7 +50,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 General educational guidance. Platform features, plans and prices change; check each vendor's current documentation and price page on the day you decide. Data-protection, security and sector rules apply to any automation that handles personal or financial data; take professional advice where needed.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}
@@ -114,9 +114,9 @@ Not every repetitive task is worth automating. Before building, score each candi
 | Error cost (reversed) | If the automation gets it wrong, how much harm follows? Low harm scores 3. |
 | Rule clarity | Can the rule be written in one or two plain sentences? |
 
-*Hypothetical example.* An owner scores three candidates:
+*Hypothetical example.* An owner scores three candidates (column headings shortened from the five points above; error cost is the reversed score):
 
-| Process | Frequency | Time | Data quality | Error cost (reversed) | Rule clarity | Total |
+| Process | Freq. | Time | Data | Error cost | Rule | Total |
 |---|---|---|---|---|---|---|
 | Copy web enquiries to the sheet | 3 | 2 | 3 | 3 | 3 | 14 |
 | Chase unpaid invoices | 2 | 2 | 2 | 1 | 2 | 9 |
@@ -205,13 +205,13 @@ Every automation moves data from one place to another, and the most common cause
 
 ## Build the map
 
-For each automation, make a table:
+For each automation, make a table with one row per field and these columns: source app, source field, format in source, destination app, destination field, format required, conversion rule, and whether the field is required. Where every field moves between the same two apps, write the apps once above the table. Three rows for a web form (source) that feeds a sheet (destination):
 
-| Source app | Source field | Format in source | Destination app | Destination field | Format required | Conversion rule | Required? |
-|---|---|---|---|---|---|---|---|
-| Form | Full name | Text | Sheet | Customer name | Text, trimmed | Trim spaces | Yes |
-| Form | Enquiry date | Date and time | Sheet | Date received | YYYY-MM-DD | Convert to date only | Yes |
-| Form | Budget | Dropdown text | Sheet | Budget band | One of four bands | Map to band code | No |
+| Source field | Source format | Sheet field | Sheet format | Rule | Required? |
+|---|---|---|---|---|---|
+| Full name | Text | Customer name | Text, trimmed | Trim spaces | Yes |
+| Enquiry date | Date and time | Date received | YYYY-MM-DD | Convert to date only | Yes |
+| Budget | Dropdown text | Budget band | One of four bands | Map to band code | No |
 
 Fill every row before building. A field with no conversion rule is a field that will fail.
 
@@ -245,7 +245,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 *Hypothetical example.* The map for a tutoring agency's enquiry form:
 
-| Source field | Format in source | Destination field | Format required | Conversion rule | Required? |
+| Form field | Form format | Sheet field | Sheet format | Rule | Required? |
 |---|---|---|---|---|---|
 | Name | Text | Contact name | Text, trimmed | Trim spaces | Yes |
 | Email | Text | Email | Valid email | Lower case; reject if no "@" and domain | Yes |
@@ -521,7 +521,7 @@ Resist the urge to add every idea at once. A first automation with four steps th
 
 Switch from test to live only when all the tests on the card have passed. Start with the live source switched on for one day and check every output by hand. Then leave it running and check the log on the schedule in Chapter 7.
 
-## Prompt: Check the build against the design card (untested in this environment)
+## Prompt: Check the build against the design card
 
 
 
@@ -693,7 +693,7 @@ Test an AI step with at least twenty real examples, including unclear ones, and 
 
 ## Reading the test results
 
-*Hypothetical example (continued).* The garage's 30 test requests, recorded by the label the person expected and the label the AI step returned:
+*Hypothetical example.* A car-repair garage tested an AI step that labels service requests (the full case is at the end of this chapter). Its 30 test requests, recorded by the label the person expected and the label the AI step returned:
 
 | Expected label | Tested | Correct | Incorrect | Unclear |
 |---|---|---|---|---|
@@ -704,7 +704,7 @@ Test an AI step with at least twenty real examples, including unclear ones, and 
 | Other | 4 | 2 | 1 | 1 |
 | **Total** | **30** | **26** | **2** | **2** |
 
-26 of 30 correct is 86.7 percent. The table shows more than the total: both incorrect labels and one unclear label involved "engine" or "other", where customers described symptoms rather than parts. The garage added two example descriptions to the prompt, repeated the full test with 30 new requests, and kept the review queue for anything unclear.
+26 of 30 correct is 86.7 percent. The breakdown shows where the misses fall: both incorrect labels and one unclear label involved "engine" or "other", where customers described symptoms rather than parts. The garage added two example descriptions to the prompt, repeated the full test with 30 new requests, and kept the review queue for anything unclear.
 
 ## Validation rules, written out
 
@@ -994,7 +994,7 @@ From this run log for the last seven days (run ID, automation, outcome, step), p
 
 The worksheet supplied with this book contains a synthetic log for two automations. The summary a log check produces:
 
-| Automation | Runs | Success | Exception | Retried | Failed |
+| Name | Runs | Success | Exception | Retried | Failed |
 |---|---|---|---|---|---|
 | Enquiry intake | 180 | 166 (92.22%) | 9 (5.00%) | 3 (1.67%) | 2 (1.11%) |
 | Availability confirmation | 120 | 101 (84.17%) | 14 (11.67%) | 2 (1.67%) | 3 (2.50%) |
@@ -1102,11 +1102,13 @@ Many platforms charge by runs, tasks, operations or executions. The unit differs
 
 **Monthly units = runs per month × billable steps per run**
 
-**Monthly cost = monthly units ÷ units included in plan × plan price, or the overage rate on units above the included amount**
+**Monthly cost = plan price + (monthly units − units included in the plan) × overage rate**
+
+The second part applies only when monthly units exceed the included units; otherwise the cost is the plan price. If your plan is priced differently, for example in fixed tiers with no overage rate, use the rule stated on its price page instead.
 
 Keep the calculation with the design card. Recalculate when the plan, the volume or the number of steps changes.
 
-The worksheet in this package (EB009_cost_and_test_log.xlsx) includes a cost calculator with the formulas. Enter your platform's own figures; the book does not provide any.
+The cost and test log workbook supplied with this book (EB009_cost_and_test_log.xlsx) includes a cost calculator with the formulas. Enter your platform's own figures; the book does not provide any.
 
 
 
@@ -1370,7 +1372,7 @@ Learning objectives
 
 :::
 
-Automation is most useful as a portfolio: a set of automations, each with a design card, a test record and an owner, managed together. This final chapter sets out a 90-day rollout that adds automations one at a time, and a portfolio review that decides what to keep, change or retire.
+Automation is most useful as a portfolio: a set of automations, each with a design card, a test record and an owner, managed together. This chapter sets out a 90-day rollout that adds automations one at a time, and a portfolio review that decides what to keep, change or retire.
 
 ## The 90-day rollout
 
@@ -1415,7 +1417,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 *Hypothetical example.* A business with four automations at its quarterly review:
 
-| Automation | Status | Exception rate | Monthly cost | Net time saved per month | Decision |
+| Name | Status | Exception rate | Monthly cost | Net time saved per month | Decision |
 |---|---|---|---|---|---|
 | Enquiry intake | Live | 5.0% | Within plan | 19.2 h | Keep |
 | Availability confirmation | Live | 11.7% | Within plan | 6 h | Change: fix free-text calendar field |
@@ -1637,7 +1639,7 @@ A spreadsheet stops being the right store when:
 - you need relationships between records that lookups cannot handle reliably;
 - you need detailed control over who can see which rows.
 
-Moving is a project in its own right (Chapter 19), with a data map from the old structure to the new.
+Moving is a project in its own right: run it through the change routine (Chapter 9), with a data map (Chapter 2) from the old structure to the new.
 
 
 ::: {.example}
@@ -2002,7 +2004,7 @@ Extracting fields from receipts, invoices or forms is a common AI step. Treat it
 - Store originals as well as extracted data, so any figure can be checked against its source.
 - Keep files for the period your record rules require, and delete them when that period ends, following a written rule.
 - Limit access to folders holding personal or financial documents.
-- Back up the folders, and test a restore (EB008 covers backups for the owner's own files).
+- Back up the folders, and test a restore (the companion book *AI Productivity for Entrepreneurs*, Chapter 16, covers backups for the owner's own files).
 
 ## Testing document automations
 
@@ -2372,7 +2374,7 @@ Decide how long each kind of data is kept, with your adviser, and write it on th
 
 ## When something goes wrong
 
-If personal data is sent to the wrong person or system, or an account is compromised, act quickly: stop the automation, record what happened and which data was involved, and take advice on whether you must tell the people affected or an authority. Some laws set short time limits for notification. Then fix the cause and add a matrix case so it cannot recur unnoticed.
+If personal data is sent to the wrong person or system, or an account is compromised, act quickly: stop the automation, record what happened and which data was involved, and take advice on whether you must tell the people affected or an authority. Some laws set short time limits for notification: in the UK, for example, a notifiable breach must be reported to the regulator within 72 hours of becoming aware of it (see References). Then fix the cause and add a matrix case so it cannot recur unnoticed.
 
 
 ::: {.example}
@@ -2932,13 +2934,13 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB009_cost_and_test_log.xlsx. The expected-versus-actual test matrix is a text template in this tutorial, not a live automation.
+**Tool:** Excel or Google Sheets, with the cost and test log workbook supplied with this book (EB009_cost_and_test_log.xlsx). The expected-versus-actual test matrix is a text template in this tutorial, not a live automation.
 
-**Functions used and their verification:** Division, IF, MAX, SUM (IF confirmed on Google's function list; MAX and SUM not confirmed there in this review)
+**Functions used:** division, IF, MAX, MIN, SUM, COUNT, COUNTIF, OR and INT. All eight named functions appear on Google's Sheets function list and on Microsoft's list of Excel functions (see References).
 
 **1. Business objective.** Check run-log arithmetic and cost estimates, and record each automation test as expected result, actual result and evidence before go-live.
 
-**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
+**2. Required tools.** The tool above, and the cost and test log workbook supplied with this book (sheets Running cost and Test and run log summary).
 
 **3. Synthetic input preparation.** Synthetic running cost: runs per day B2 = 20; days per month B3 = 22; billable steps per run B4 = 4; included units B6 = 2000; plan price B8 = 20; overage rate B9 = 0.01. Example values only, not prices. Synthetic log: Enquiry intake 180 runs, 166 success, 9 exception, 3 retried, 2 failed; Availability confirmation 120 runs, 101 success, 14 exception, 2 retried, 3 failed. Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
@@ -2954,13 +2956,13 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 **6. Expected output.** B5 = 1,760; B7 = 0; B11 = 20 (example values). Enquiry intake failure rate = 1.11%; availability exception rate = 11.67%; H4 = YES. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: B5, B11, G2, H3 and H4 match (pass). 120 runs per day: B7 = 8,560, B10 = 85.60, B11 = 105.60 (pass). Zero runs for Enquiry intake: G2 blank and H4 = NO, which correctly flags that the outcomes no longer add up to the runs (pass). The automation test matrix was NOT run: no automation exists in this environment. Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
+**7. Actual tested output.** The workbook was recalculated in LibreOffice Calc when this edition was prepared. Normal case: B5, B11, G2, H3 and H4 match (pass). 120 runs per day: B7 = 8,560, B10 = 85.60, B11 = 105.60 (pass). Zero runs for Enquiry intake: G2 blank and H4 = NO, which correctly flags that the outcomes no longer add up to the runs (pass). A row left blank showed INCOMPLETE and H4 = NO; a row with every count entered as zero showed YES; two rows with errors that cancel out in the totals each showed NO, and H4 = NO (pass). The automation test matrix in step 4 was not run, because it is a template for your own automation; no live automation was built for this book.
 
 **8. Common errors and edge cases.** A test marked PASS without its evidence (a screenshot, a log line, or a row export) is not a test record. Testing only the case that was changed misses breaks elsewhere: always re-run the full matrix. The plan price and overage rate are example values and must be replaced from the vendor's page with its date.
 
 **9. Business implementation guidance.** Keep the matrix with the design card. Attach evidence for each FAIL and re-run it after the fix. Record the date and the tester.
 
-**10. Limitations and unverified points.** No live automation was tested. Platform billing rules and prices were not verified; the cost sheet holds example values only. Google's MAX and SUM were not confirmed on the function list in this review.
+**10. Limitations.** No live automation was tested. The formulas were recalculated in LibreOffice only; they were not run in Excel or Google Sheets, so check the results against step 6 the first time you open the workbook in your own tool. Platform billing rules and prices are not stated in this book; the cost sheet holds example values only.
 
 
 # Appendix B: Case Studies (Hypothetical)
@@ -3038,7 +3040,12 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 # References
 
-Accessed 28 November 2026. Competitor and platform information is recorded in research/COMPETITOR_SCAN.md. Platform features, plans, limits and prices change frequently and are not stated as facts in this book; check each vendor's current documentation and price page before any decision. Data-protection, security and sector rules apply to automations that handle personal or financial data.
+This guide names no platform and states no platform features, plans, limits or prices as facts: these change frequently, so check each vendor's current documentation and price page before any decision. Data-protection, security and sector rules apply to automations that handle personal or financial data; take advice from a qualified adviser. The few factual statements in this book about spreadsheet functions and data-protection rules were checked on 2 December 2026 against the pages below.
+
+- Google Docs Editors Help, *Google Sheets function list*: https://support.google.com/docs/table/25273 (IF, MAX, MIN, SUM, COUNT, COUNTIF, OR and INT; Appendix A).
+- Microsoft Support, *Excel functions (alphabetical)*: https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (the same eight functions; Appendix A).
+- European Commission, *Data protection explained*: https://commission.europa.eu/law/law-topic/data-protection/data-protection-explained_en (an example of a data-protection law that sets principles for collecting, using and keeping personal data, and rights including erasure; Chapter 18).
+- UK Information Commissioner's Office, *Personal data breaches: a guide*: https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/ (an example of a short time limit: a notifiable breach must be reported without undue delay and not later than 72 hours after becoming aware of it; Chapter 18).
 
 # Glossary
 

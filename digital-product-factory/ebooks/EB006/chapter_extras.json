@@ -99,7 +99,7 @@
  },
  "7": {
   "objectives": [
-   "Run the month-end close in three working days.",
+   "Run the month-end close on a fixed calendar in the first working days of the month.",
    "Use a close checklist with owners and sign-off.",
    "Apply controls for separation of duties and locked periods."
   ],
@@ -112,7 +112,7 @@
  },
  "8": {
   "objectives": [
-   "Build a four-page reporting pack with defined figures.",
+   "Build a reporting pack of five pages or fewer with defined figures.",
    "Report cash movement as well as profit.",
    "Write commentary that quotes its figures."
   ],
@@ -121,7 +121,7 @@
    "Commentary does not state causes the records do not show.",
    "Keep definitions fixed so comparisons hold."
   ],
-  "assignment": "Build a four-page synthetic pack from two months of figures and write three sentences of commentary with the arithmetic shown."
+  "assignment": "Build a synthetic reporting pack of five pages or fewer from two months of figures and write three sentences of commentary with the arithmetic shown."
  },
  "9": {
   "objectives": [

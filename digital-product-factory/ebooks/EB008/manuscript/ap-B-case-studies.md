@@ -6,7 +6,7 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 **Original problem and existing process.** A hypothetical freelance translator kept tasks in four places: a paper notebook, flagged emails, a messaging app and memory. Twice in one month a client chased a revision she had forgotten.
 
-**What she did.** She moved every open item into one capture inbox (Chapter 3) and counted 67 items. In her first full triage (Chapter 1) she gave each one an outcome: 12 done at once, 25 scheduled, 4 delegated (two to an assistant, two drafted with a tool under a delegation card), and 26 dropped or filed. She then set a fifteen-minute daily triage after her first coffee (Chapter 21).
+**What she did.** She moved every open item into one capture inbox (Chapter 3) and counted 67 items. In her first full triage (Chapters 1 and 4) she gave each one an outcome: 12 done at once, 25 scheduled, 4 delegated (two to an assistant, two drafted with a tool under a delegation card), and 26 dropped or filed. She then set a fifteen-minute daily triage after her first coffee (Chapter 21).
 
 **Check of the figures.** 12 + 25 + 4 + 26 = 67, so every item had an outcome.
 

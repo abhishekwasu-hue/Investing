@@ -1,6 +1,6 @@
 # EB006 page ledger (1 Dec 2026)
 
-PDF: EB006_V2_Premium_Ebook.pdf · SHA-256 7ca0cc475d1ca185e1fca34b21f43a147a73e6babec3d13ba3b95003d2a4480d
+PDF: EB006_V2_Premium_Ebook.pdf · SHA-256 86b8dca0dd29dd09e0561a28627548e39f631feeec294bb73ddbfbf6d3c7467e
 Pages: 109 · Included (owner definition): 103
 
 Extraction screening only. 'Visual review' records a readable-size check of the rendered page; 'pending' means not yet done.
@@ -8,15 +8,15 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | Page | Size (mm) | Words | Image | Type | Included | Reason | Anchor | Visual review |
 |---|---|---|---|---|---|---|---|---|
 | 1 | 148.2×210.2 | 0 | yes | cover | no | cover excluded |  | pending |
-| 2 | 148.2×210.2 | 135 | no | front matter | no | before the first chapter heading |  | pending |
-| 3 | 148.2×210.2 | 136 | no | front matter | no | before the first chapter heading |  | pending |
-| 4 | 148.2×210.2 | 121 | no | front matter | no | before the first chapter heading |  | pending |
-| 5 | 148.2×210.2 | 171 | no | body | yes | text page | Chapter 1: Bookkeeping | pending |
-| 6 | 148.2×210.2 | 247 | no | body | yes | text page | Chapter 1: Bookkeeping | pending |
-| 7 | 148.2×210.2 | 256 | no | body | yes | text page | Chapter 1: Bookkeeping | pending |
-| 8 | 148.2×210.2 | 189 | no | body | yes | text page | Chapter 1: Bookkeeping | pending |
-| 9 | 148.2×210.2 | 184 | no | body | yes | text page | Chapter 1: Bookkeeping | pending |
-| 10 | 148.2×210.2 | 70 | no | body | yes | short page: confirmed substantive by visual review | Chapter 1: Bookkeeping | pending |
+| 2 | 148.2×210.2 | 118 | no | front matter | no | before the first chapter heading |  | pending |
+| 3 | 148.2×210.2 | 206 | no | front matter | no | before the first chapter heading |  | pending |
+| 4 | 148.2×210.2 | 110 | no | front matter | no | before the first chapter heading |  | pending |
+| 5 | 148.2×210.2 | 156 | no | body | yes | text page | Chapter 1: Bookkeeping | pending |
+| 6 | 148.2×210.2 | 224 | no | body | yes | text page | Chapter 1: Bookkeeping | pending |
+| 7 | 148.2×210.2 | 281 | no | body | yes | text page | Chapter 1: Bookkeeping | pending |
+| 8 | 148.2×210.2 | 204 | no | body | yes | text page | Chapter 1: Bookkeeping | pending |
+| 9 | 148.2×210.2 | 203 | no | body | yes | text page | Chapter 1: Bookkeeping | pending |
+| 10 | 148.2×210.2 | 109 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 1: Bookkeeping | pending |
 | 11 | 148.2×210.2 | 184 | no | body | yes | text page | Chapter 2: AI Tools in | pending |
 | 12 | 148.2×210.2 | 162 | no | body | yes | text page | Chapter 2: AI Tools in | pending |
 | 13 | 148.2×210.2 | 191 | no | body | yes | text page | Chapter 2: AI Tools in | pending |
@@ -35,7 +35,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 26 | 148.2×210.2 | 161 | no | body | yes | text page | Chapter 4: Bank Reconciliation | pending |
 | 27 | 148.2×210.2 | 256 | no | body | yes | text page | Chapter 4: Bank Reconciliation | pending |
 | 28 | 148.2×210.2 | 227 | no | body | yes | text page | Chapter 4: Bank Reconciliation | pending |
-| 29 | 148.2×210.2 | 90 | no | body | yes | short page: confirmed substantive by visual review | Chapter 4: Bank Reconciliation | pending |
+| 29 | 148.2×210.2 | 90 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 4: Bank Reconciliation | pending |
 | 30 | 148.2×210.2 | 188 | no | body | yes | text page | Chapter 5: Receivables and | pending |
 | 31 | 148.2×210.2 | 184 | no | body | yes | text page | Chapter 5: Receivables and | pending |
 | 32 | 148.2×210.2 | 170 | no | body | yes | text page | Chapter 5: Receivables and | pending |
@@ -52,7 +52,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 43 | 148.2×210.2 | 220 | no | body | yes | text page | Chapter 7: The Month-End | pending |
 | 44 | 148.2×210.2 | 190 | no | body | yes | text page | Chapter 7: The Month-End | pending |
 | 45 | 148.2×210.2 | 210 | no | body | yes | text page | Chapter 7: The Month-End | pending |
-| 46 | 148.2×210.2 | 102 | no | body | yes | short page: confirmed substantive by visual review | Chapter 7: The Month-End | pending |
+| 46 | 148.2×210.2 | 102 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 7: The Month-End | pending |
 | 47 | 148.2×210.2 | 179 | no | body | yes | text page | Chapter 8: Reporting and the | pending |
 | 48 | 148.2×210.2 | 158 | no | body | yes | text page | Chapter 8: Reporting and the | pending |
 | 49 | 148.2×210.2 | 203 | no | body | yes | text page | Chapter 8: Reporting and the | pending |
@@ -78,7 +78,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 69 | 148.2×210.2 | 289 | no | body | yes | text page | Chapter 12: Margin and Break- | pending |
 | 70 | 148.2×210.2 | 209 | no | body | yes | text page | Chapter 12: Margin and Break- | pending |
 | 71 | 148.2×210.2 | 187 | no | body | yes | text page | Chapter 12: Margin and Break- | pending |
-| 72 | 148.2×210.2 | 90 | no | body | yes | short page: confirmed substantive by visual review | Chapter 12: Margin and Break- | pending |
+| 72 | 148.2×210.2 | 90 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 12: Margin and Break- | pending |
 | 73 | 148.2×210.2 | 171 | no | body | yes | text page | Chapter 13: Fraud Red Flags and | pending |
 | 74 | 148.2×210.2 | 214 | no | body | yes | text page | Chapter 13: Fraud Red Flags and | pending |
 | 75 | 148.2×210.2 | 255 | no | body | yes | text page | Chapter 13: Fraud Red Flags and | pending |
@@ -92,12 +92,12 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 83 | 148.2×210.2 | 198 | no | body | yes | text page | Chapter 15: Choosing and | pending |
 | 84 | 148.2×210.2 | 255 | no | body | yes | text page | Chapter 15: Choosing and | pending |
 | 85 | 148.2×210.2 | 224 | no | body | yes | text page | Chapter 15: Choosing and | pending |
-| 86 | 148.2×210.2 | 88 | no | body | yes | short page: confirmed substantive by visual review | Chapter 15: Choosing and | pending |
+| 86 | 148.2×210.2 | 88 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 15: Choosing and | pending |
 | 87 | 148.2×210.2 | 154 | no | body | yes | text page | Chapter 16: Payroll Records and | pending |
 | 88 | 148.2×210.2 | 190 | no | body | yes | text page | Chapter 16: Payroll Records and | pending |
 | 89 | 148.2×210.2 | 260 | no | body | yes | text page | Chapter 16: Payroll Records and | pending |
 | 90 | 148.2×210.2 | 170 | no | body | yes | text page | Chapter 16: Payroll Records and | pending |
-| 91 | 148.2×210.2 | 96 | no | body | yes | short page: confirmed substantive by visual review | Chapter 16: Payroll Records and | pending |
+| 91 | 148.2×210.2 | 96 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 16: Payroll Records and | pending |
 | 92 | 148.2×210.2 | 177 | no | body | yes | text page | Chapter 17: Stock and Cost | pending |
 | 93 | 148.2×210.2 | 209 | no | body | yes | text page | Chapter 17: Stock and Cost | pending |
 | 94 | 148.2×210.2 | 227 | no | body | yes | text page | Chapter 17: Stock and Cost | pending |
@@ -106,7 +106,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 97 | 148.2×210.2 | 147 | no | body | yes | text page | Chapter 18: The Twelve-Month | pending |
 | 98 | 148.2×210.2 | 122 | no | body | yes | text page | Chapter 18: The Twelve-Month | pending |
 | 99 | 148.2×210.2 | 215 | no | body | yes | text page | Chapter 18: The Twelve-Month | pending |
-| 100 | 148.2×210.2 | 103 | no | body | yes | short page: confirmed substantive by visual review | Appendix: Visual Guides | pending |
+| 100 | 148.2×210.2 | 103 | no | body | yes | short page: provisional, visual adjudication pending | Appendix: Visual Guides | pending |
 | 101 | 148.2×210.2 | 139 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
 | 102 | 148.2×210.2 | 265 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
 | 103 | 148.2×210.2 | 349 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |

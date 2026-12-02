@@ -34,14 +34,14 @@ Staff who worry that AI will replace them need honest information. State what th
 
 ## A training plan across shifts
 
-*Hypothetical example.* A bakery introduces AI-drafted order confirmations:
-
 | Week | Morning shift | Evening shift | Night shift |
 |---|---|---|---|
 | 1 | Owner shows the task; two staff practise | Supervisor shown; practises | Not yet |
 | 2 | Staff use the tool; supervisor checks every message | Staff practise; owner checks | Supervisor shown in chosen language |
 | 3 | Supervisor checks a sample of ten a day | Supervisor checks every message | Staff practise; supervisor checks |
 | 4 | Review meeting | Review meeting | Review meeting |
+
+*Hypothetical example.* The table above is a bakery's plan for introducing AI-drafted order confirmations.
 
 ## Measuring corrections
 

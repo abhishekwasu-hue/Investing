@@ -41,9 +41,9 @@ Not every repetitive task is worth automating. Before building, score each candi
 | Error cost (reversed) | If the automation gets it wrong, how much harm follows? Low harm scores 3. |
 | Rule clarity | Can the rule be written in one or two plain sentences? |
 
-*Hypothetical example.* An owner scores three candidates:
+*Hypothetical example.* An owner scores three candidates (column headings shortened from the five points above; error cost is the reversed score):
 
-| Process | Frequency | Time | Data quality | Error cost (reversed) | Rule clarity | Total |
+| Process | Freq. | Time | Data | Error cost | Rule | Total |
 |---|---|---|---|---|---|---|
 | Copy web enquiries to the sheet | 3 | 2 | 3 | 3 | 3 | 14 |
 | Chase unpaid invoices | 2 | 2 | 2 | 1 | 2 | 9 |

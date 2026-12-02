@@ -12,7 +12,7 @@ Write a card for each recurring delegated task, with five fields:
 4. **Checks:** the specific facts to confirm before use.
 5. **Owner:** you, always, with the date of the last check.
 
-A card takes ten minutes to write and saves hours of rework.
+A card takes about ten minutes to write and can save a great deal of rework.
 
 ## Verification levels
 
@@ -57,7 +57,7 @@ The numbered list makes the check fast: any "NOT IN FACTS" line must be removed 
 
 ## Measuring whether delegation saves time
 
-*Hypothetical example:* writing the weekly update by hand took about 45 minutes. With the card, drafting takes 15 minutes (pasting notes and reading the draft) and checking takes 10 minutes, 25 minutes in total. The saving is 20 minutes a week, roughly 80 minutes over four weeks. Record the times for the first month. If checking regularly finds errors that take longer to fix than the saving, the card needs better inputs or the task should go back to manual.
+*Hypothetical example:* writing the weekly update by hand took about 45 minutes. With the card, drafting takes 15 minutes (pasting notes and reading the draft) and checking takes 10 minutes, 25 minutes in total. The saving is 20 minutes a week, 80 minutes over four weeks. Record the times for the first month. If checking regularly finds errors that take longer to fix than the saving, the card needs better inputs or the task should go back to manual.
 
 ## Hypothetical example
 

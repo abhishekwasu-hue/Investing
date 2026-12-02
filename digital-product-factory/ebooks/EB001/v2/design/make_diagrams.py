@@ -109,7 +109,7 @@ svg("10-roadmap-90-days", 800, 270, b, "90-day roadmap with four phases")
 
 # 11 Chart: Bookipi function use (primary source, n=2,121, self-reported)
 vals = [("Marketing",36.2),("Customer service",36.1),("Finance",16.4),("Inventory",10.9),("HR",6.4)]
-b = DEFS + head("Where small businesses use AI today (Bookipi 2026)", "Share of 2,121 owners by business function, self-reported, October 2025 survey")
+b = DEFS + head("Where small businesses use AI today (Bookipi 2026)", "Share of 2,121 small businesses by business function, self-reported, October 2025 survey")
 for i,(n,v) in enumerate(vals):
     y = 90 + i*44; wbar = v/40*420
     col = "royal" if i<2 else "navy"

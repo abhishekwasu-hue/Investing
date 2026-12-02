@@ -8,7 +8,7 @@ Write down, in hours, the working week you intend: the hours you will normally w
 
 ## Leave slack in every plan
 
-Plans that use every available hour fail at the first surprise. Keep a share of each week unplanned, and treat the unplanned time as protection, not as idle capacity to fill. When a week runs smoothly and the slack is not needed, use it for learning (Chapter 9) or rest rather than new commitments.
+A plan that uses every available hour has no room for the first surprise. Keep a share of each week unplanned, and treat the unplanned time as protection, not as idle capacity to fill. When a week runs smoothly and the slack is not needed, use it for learning (Chapter 9) or rest rather than new commitments.
 
 ## Early warning signs in your own records
 

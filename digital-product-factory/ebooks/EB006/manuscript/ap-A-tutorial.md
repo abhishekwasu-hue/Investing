@@ -1,6 +1,6 @@
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB006_reconciliation_and_aging.xlsx, sheets Reconciliation, Receivables aging, Cash movement
+**Tool:** Excel or Google Sheets, with the workbook EB006_reconciliation_and_aging.xlsx supplied with this book (sheets Reconciliation, Receivables aging and Cash movement).
 
 **Functions used and their verification:** Addition, subtraction, IF, COUNT, ROUND, MAX and SUMIF. All five named functions appear in Google Sheets' official function list, and SUMIF is documented for current versions of Excel.
 
@@ -24,7 +24,7 @@
 
 **6. Expected output.** B5 = 12,050; B7 = 0; B8 = Reconciled. Aging buckets: Current 450 (INV-1004); 1-30 days 500 (INV-1001); 31-60 days 1,200 (INV-1002); over 60 days 1,100 (INV-1003 and INV-1005); total 3,250; check YES. Cash movement closing month 3 = 10,600. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: B5, B7, B8, the bucket totals, D13 and E4 match the expected values (pass). Deposit in transit blank: B8 = INCOMPLETE INPUT (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md. SUMIF was exercised by that recalculation in LibreOffice only.
+**7. Actual tested output.** The workbook was recalculated in LibreOffice on 29 Nov 2026. Normal case: B5, B7, B8, the bucket totals, D13 and E4 match the expected values (pass). Deposit in transit blank: B8 = INCOMPLETE INPUT (pass). SUMIF was exercised by that recalculation, in LibreOffice only.
 
 **8. Common errors and edge cases.** Entering outstanding payments as negative makes B5 wrong: enter them as positive. A difference that is not zero must be explained item by item with its document, not forced to zero. Dates typed as text are not reliable: depending on the spreadsheet and its regional settings, a text date may be read as a date or may show #VALUE! in Days overdue and Bucket. An invoice with an error drops out of the bucket totals, and the check in D13 shows NO. Enter every due date and the as-of date as real dates, and do not use the totals until D13 shows YES. The status rounds the difference to two decimals. If your currency uses a different number of decimal places, change the 2 in ROUND(B7,2) to match.
 

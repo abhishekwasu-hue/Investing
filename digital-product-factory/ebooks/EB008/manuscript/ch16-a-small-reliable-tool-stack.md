@@ -1,6 +1,6 @@
 # Chapter 16: A Small, Reliable Tool Stack
 
-Entrepreneurs are offered a constant stream of productivity tools, many now with AI features. Each new tool promises time saved; together they often cost more time than they save, through switching, duplicated information and subscriptions nobody reviews. This chapter shows how to choose a small set of tools that cover the system in this book, how to keep the information in them tidy and safe, and how to decide when to add or remove a tool. It names no products; check every tool's features, prices and data terms on its own pages, with the date.
+Entrepreneurs are offered a constant stream of productivity tools, many now with AI features. Each new tool promises time saved; together they can cost more time than they save, through switching, duplicated information and subscriptions nobody reviews. This chapter shows how to choose a small set of tools that cover the system in this book, how to keep the information in them tidy and safe, and how to decide when to add or remove a tool. It names no products; check every tool's features, prices and data terms on its own pages, with the date.
 
 ## The minimum stack
 

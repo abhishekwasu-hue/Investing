@@ -7,7 +7,7 @@
   "about": [
     "This guide shows a non-programmer how to design, build, test and maintain business automations that use no-code workflow tools and AI steps. It is platform-neutral: the method stays the same when any particular product changes its screens, plans or prices.",
     "It assumes you can use a spreadsheet and a few business apps. It does not teach programming. It covers the data map, the trigger and action design, the AI step with its validation, the error and log design, the test matrix, the credentials rule, the running cost, and change control.",
-    "**How to use it.** Read Chapters 1–3 before building anything. Build your first automation using Chapter 4, test it with the matrix in Chapter 6, and then use Chapter 10 for the rollout. Part IV (Chapters 11–22) covers choosing a platform, spreadsheets as a data store, forms, messages, documents, scheduled reports, approvals, privacy, reliability, documentation and handover, measuring value, and working with outside help."
+    "**How to use it.** Read Chapters 1–3 before building anything. Build your first automation using Chapter 4, test it with the matrix in Chapter 6, and then use Chapter 10 for the rollout. Part IV (Chapters 10–22) starts with that rollout and then covers choosing a platform, spreadsheets as a data store, forms, messages, documents, scheduled reports, approvals, privacy, reliability, documentation and handover, measuring value, and working with outside help."
   ],
   "cover_bullets": [
     "A data map and a design card for every automation",

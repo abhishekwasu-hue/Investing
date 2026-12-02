@@ -18,7 +18,7 @@ Define each figure once and keep the definition in the pack. Changing a definiti
 
 Cash is not profit. An invoice raised this month may be paid next month; a large purchase may be paid before any sale is recorded. A cash view shows what actually moved through the bank. Use it for planning payments and for the owner's personal decisions about drawings, with professional advice where needed.
 
-The worksheet in this package (EB006_reconciliation_and_aging.xlsx) includes a monthly cash-movement table with formulas. Check the closing balance formula by hand for the first month.
+The workbook supplied with this book (EB006_reconciliation_and_aging.xlsx) includes a monthly cash-movement table with formulas. Check the closing balance formula by hand for the first month.
 
 ## Commentary with AI
 

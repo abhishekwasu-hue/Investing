@@ -1,6 +1,6 @@
 # Chapter 21: Routines That Last
 
-The system in this book depends on a few routines repeated reliably: daily triage, focus blocks, message sessions, the weekly plan, the admin block and the monthly review. Most people can start a routine; fewer keep it going after the first busy week. This chapter offers practical ways to make routines stick: starting small, attaching routines to fixed points in the day, keeping a simple record, recovering after a miss, and adjusting routines that do not fit rather than abandoning them.
+The system in this book depends on a few routines repeated reliably: daily triage, focus blocks, message sessions, the weekly plan, the admin block and the monthly review. Starting a routine is easy; keeping it going after the first busy week is harder. This chapter offers practical ways to make routines stick: starting small, attaching routines to fixed points in the day, keeping a simple record, recovering after a miss, and adjusting routines that do not fit rather than abandoning them.
 
 ## Start smaller than you think
 

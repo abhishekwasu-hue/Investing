@@ -2530,13 +2530,13 @@ Here is my design card (below). List the steps in the order the platform will ru
 
 Each vendor statement in this appendix was read on the vendor's own page on the date shown. Pages change; read them again before you act.
 
-| Item | Source checked | Date | What it confirmed |
-|----------|------------|------|----------------|
-| ChatGPT Business data statement | OpenAI Help Center, "ChatGPT Business overview" | 2 Dec 2026 | "OpenAI won't train on your workspace's data." |
-| Claude consumer model-improvement setting | Anthropic privacy help article 12109829 (privacy.claude.com) | 2 Dec 2026 | Toggle name and location for Free, Pro and Max; commercial products covered separately |
-| Gemini history setting and training | Google Gemini Apps privacy hub (support.google.com/gemini/answer/13594961) | 2 Dec 2026 | "Gemini History"; history used for training depending on settings; work or school accounts may have different terms |
-| Microsoft 365 Copilot training statement | Microsoft Learn, "Data, Privacy, and Security for Microsoft Copilot" | 2 Dec 2026 | Prompts, responses and Microsoft Graph data not used to train foundation models |
-| Google Sheets IF, COUNTIF, ROUNDUP | Google Sheets function list (support.google.com/docs/table/25273) | 2 Dec 2026 | Syntax as quoted in A2 |
+| Item | Source (see References) | Date | What it confirmed |
+|---|---|---|---|
+| ChatGPT Business data | OpenAI Help Center | 2 Dec 2026 | "OpenAI won't train on your workspace's data." |
+| Claude consumer setting | Anthropic privacy help | 2 Dec 2026 | Toggle name and location for Free, Pro and Max; commercial products covered separately |
+| Gemini history and training | Gemini Apps privacy hub | 2 Dec 2026 | "Gemini History"; history used for training depending on settings; work or school accounts may have different terms |
+| Microsoft 365 Copilot training | Microsoft Learn privacy page | 2 Dec 2026 | Prompts, responses and Microsoft Graph data not used to train foundation models |
+| Sheets IF, COUNTIF, ROUNDUP | Google Sheets function list | 2 Dec 2026 | Syntax as quoted in A2 |
 | Excel functions | Not checked for this book | — | Check Microsoft's function reference for your version |
 
 

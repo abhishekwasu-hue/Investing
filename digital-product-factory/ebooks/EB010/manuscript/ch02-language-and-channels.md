@@ -44,14 +44,14 @@ Customers share personal information in chats: addresses, phone numbers and some
 
 ## A language plan, filled in
 
-*Hypothetical example.* A spice trader's plan for its main customer texts:
-
 | Text | Source language | Customer languages | Reviewer | Reviewed on |
 |---|---|---|---|---|
 | Rate card | English | Hindi, Marathi | Sales assistant (reads both) | Date recorded |
 | Delivery and returns terms | English | Hindi, Marathi | Qualified translator | Date recorded |
 | Standard order confirmation | English | Hindi, Marathi | Sales assistant | Date recorded |
 | Payment reminder | English | Hindi | Owner | Date recorded |
+
+*Hypothetical example.* The table above is a spice trader's plan for its main customer texts.
 
 ## A fixed term list
 

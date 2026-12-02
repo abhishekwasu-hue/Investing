@@ -1,6 +1,6 @@
 # Chapter 10: The Monthly Review and the 90-Day System
 
-A personal productivity system decays unless it is reviewed. Tasks accumulate, rules drift, tools change, and the time audit that showed the problem is forgotten. The final chapter sets a monthly review and a 90-day rollout, so that the system you build in this book keeps working after the first enthusiasm has passed.
+A personal productivity system decays unless it is reviewed. Tasks accumulate, rules drift, tools change, and the time audit that showed the problem is forgotten. This chapter sets a monthly review and a 90-day rollout, so that the system you build in this book keeps working after the first enthusiasm has passed.
 
 ## The monthly review (60 minutes)
 
@@ -17,7 +17,7 @@ Keep the review short. A long review is a sign that the system has too many part
 
 ## The worksheet
 
-The EB008 time-audit worksheet records the shares for each category and the monthly comparison. Use it for each month's audit so that trends are visible.
+The time-audit workbook supplied with this book records the shares for each category and the monthly comparison. Use it for each month's audit so that trends are visible.
 
 ## The 90-day rollout
 

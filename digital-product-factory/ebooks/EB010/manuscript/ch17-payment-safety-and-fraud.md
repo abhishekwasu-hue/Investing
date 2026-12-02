@@ -22,9 +22,7 @@ Digital payments have made selling easier for Indian MSMEs, and fraudsters have 
 
 Train every staff member who handles money with real examples of tricks, in the language they read best, and repeat the training whenever a new trick is reported. Put the five receiving rules on a card at the counter, with the cybercrime helpline number, 1930. Make it clear that staff will never be blamed for stopping a payment to check it.
 
-## If fraud happens
-
-Act quickly:
+## If fraud happens, act quickly
 
 1. Contact your bank or payment provider at once through its official channels, and ask what can be done.
 2. Report the fraud at once on the national cybercrime helpline, 1930, or on the National Cyber Crime Reporting Portal, cybercrime.gov.in. Reporting quickly can help, where possible, to stop the money from being moved on.

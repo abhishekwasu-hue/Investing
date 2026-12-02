@@ -34,7 +34,7 @@ A spreadsheet stops being the right store when:
 - you need relationships between records that lookups cannot handle reliably;
 - you need detailed control over who can see which rows.
 
-Moving is a project in its own right (Chapter 19), with a data map from the old structure to the new.
+Moving is a project in its own right: run it through the change routine (Chapter 9), with a data map (Chapter 2) from the old structure to the new.
 
 ## Hypothetical example
 

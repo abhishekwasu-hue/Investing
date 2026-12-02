@@ -4,13 +4,13 @@ Every automation moves data from one place to another, and the most common cause
 
 ## Build the map
 
-For each automation, make a table:
+For each automation, make a table with one row per field and these columns: source app, source field, format in source, destination app, destination field, format required, conversion rule, and whether the field is required. Where every field moves between the same two apps, write the apps once above the table. Three rows for a web form (source) that feeds a sheet (destination):
 
-| Source app | Source field | Format in source | Destination app | Destination field | Format required | Conversion rule | Required? |
-|---|---|---|---|---|---|---|---|
-| Form | Full name | Text | Sheet | Customer name | Text, trimmed | Trim spaces | Yes |
-| Form | Enquiry date | Date and time | Sheet | Date received | YYYY-MM-DD | Convert to date only | Yes |
-| Form | Budget | Dropdown text | Sheet | Budget band | One of four bands | Map to band code | No |
+| Source field | Source format | Sheet field | Sheet format | Rule | Required? |
+|---|---|---|---|---|---|
+| Full name | Text | Customer name | Text, trimmed | Trim spaces | Yes |
+| Enquiry date | Date and time | Date received | YYYY-MM-DD | Convert to date only | Yes |
+| Budget | Dropdown text | Budget band | One of four bands | Map to band code | No |
 
 Fill every row before building. A field with no conversion rule is a field that will fail.
 
@@ -37,7 +37,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 *Hypothetical example.* The map for a tutoring agency's enquiry form:
 
-| Source field | Format in source | Destination field | Format required | Conversion rule | Required? |
+| Form field | Form format | Sheet field | Sheet format | Rule | Required? |
 |---|---|---|---|---|---|
 | Name | Text | Contact name | Text, trimmed | Trim spaces | Yes |
 | Email | Text | Email | Valid email | Lower case; reject if no "@" and domain | Yes |

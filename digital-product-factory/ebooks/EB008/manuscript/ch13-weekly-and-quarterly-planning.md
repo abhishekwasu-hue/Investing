@@ -38,11 +38,11 @@ Once a quarter, step back:
 4. **List the projects** each goal needs, and check them against your capacity: hours available for project work after client work and admin.
 5. **Drop or defer** whatever does not fit. Write down what you are deliberately not doing this quarter.
 
-The last step is the one most often skipped. A plan that lists everything is not a plan.
+The last step is easy to skip. A plan that lists everything is not a plan.
 
 ## Checking capacity before committing
 
-Estimate the hours each project needs, add them up, and compare with the hours you realistically have for project work. *Hypothetical example:* an owner has about 8 hours a week for projects over a 12-week quarter, so roughly 96 hours. Her three goals need projects estimated at 60, 40 and 30 hours: 130 in total. She defers the 30-hour project to the next quarter and plans the other two, leaving a small margin for estimates that run over.
+Estimate the hours each project needs, add them up, and compare with the hours you realistically have for project work. *Hypothetical example:* an owner has about 8 hours a week for projects over a 12-week quarter, so 96 hours. Her three goals need projects estimated at 50, 40 and 30 hours: 120 in total. She defers the 30-hour project to the next quarter and plans the other two, 90 hours, leaving a 6-hour margin for estimates that run over.
 
 ## Using AI tools in planning
 

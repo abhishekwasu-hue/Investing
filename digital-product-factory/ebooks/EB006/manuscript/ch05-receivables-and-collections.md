@@ -12,7 +12,7 @@ Invoices must follow the invoicing rules that apply in your jurisdiction. Those 
 
 An aging report groups unpaid invoices by how long they have been overdue. A simple version has four buckets: current, 1–30 days overdue, 31–60 days, and over 60 days. The report answers two questions: how much is owed, and how old is it.
 
-The worksheet in this package (EB006_reconciliation_and_aging.xlsx) calculates days overdue and the bucket totals with formulas. Check the total equals the sum of the open invoices.
+The workbook supplied with this book (EB006_reconciliation_and_aging.xlsx) calculates days overdue and the bucket totals with formulas. Check the total equals the sum of the open invoices.
 
 ## Collection routine
 
@@ -48,7 +48,7 @@ The receivables sheet in the workbook ages five synthetic invoices against an as
 | Over 60 days overdue | 1,100 | 33.8% |
 | **Total** | **3,250** | **100%** |
 
-*Synthetic data from the workbook.* More than a third of the money owed is over 60 days late. The owner's first action is not a general reminder to everyone, but a personal call about the two oldest invoices, recorded in the collection log.
+*Synthetic data from the workbook; shares are rounded to one decimal, so they add to 99.9%.* More than a third of the money owed is over 60 days late. The owner's first action is not a general reminder to everyone, but a personal call about the two oldest invoices, recorded in the collection log.
 
 ## A collection routine with stages
 

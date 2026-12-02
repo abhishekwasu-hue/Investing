@@ -45,7 +45,7 @@ Mistakes happen. Respond calmly and quickly:
 
 1. **Stop** using the conversation, and delete it if the tool allows, noting that this may not remove all copies.
 2. **Record** what was shared, when, in which tool and under which account.
-3. **Assess** with your adviser whether the information was personal or confidential and whether you have a duty to tell the client or an authority; some laws set short time limits for this.
+3. **Assess** with your adviser whether the information was personal or confidential and whether you have a duty to tell the client or an authority; some laws set short time limits for this. For example, guidance from the UK data protection regulator says a notifiable personal data breach must be reported to it within 72 hours of becoming aware of it (see References).
 4. **Fix the cause:** a missing redaction step, an unclear rule or a rushed habit.
 
 ## Hypothetical example

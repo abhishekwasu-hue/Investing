@@ -31,3 +31,5 @@ el.append(["", "", "", "", "", ""])
 for col, w in zip("ABCDEF", [12, 22, 40, 18, 22, 30]): el.column_dimensions[col].width = w
 wb.save(Path(__file__).with_name("EB002_worksheets.xlsx"))
 print("built")
+# NOTE (2 Dec 2026): the shipped EB002_worksheets.xlsx was later extended by hand (guards in B6, rows 11-14, note in C3).
+# This script reproduces only the first version; do not re-run it to regenerate the shipped workbook.

@@ -32,7 +32,7 @@ The score points to a starting route:
 | 8 to 11 | Fix the lowest-scoring question first, then start the pilot. |
 | Below 8 | Settle records and written procedures first (Phase 1), then score again. |
 
-*Hypothetical example.* The garment-finishing unit's first scores were: work 2, language 1, channels 2, records 1, people 1, a total of 7. Records and people were weakest. After a month of the written rate card and the evening check, records rose to 2 and people to 2 (one staff member now checked orders): 2 + 1 + 2 + 2 + 2 = 9. The unit then fixed language, its lowest score, by agreeing which texts would be written in which language (Chapter 2).
+*Hypothetical example.* The garment-finishing unit described at the end of this chapter first scored: work 2, language 1, channels 2, records 1, people 1, a total of 7. Records and people were weakest. After a month of the written rate card and the evening check, records rose to 2 and people to 2 (one staff member now checked orders): 2 + 1 + 2 + 2 + 2 = 9. The unit then fixed language, its lowest score, by agreeing which texts would be written in which language (Chapter 2).
 
 ## Measuring the baseline
 

@@ -2,9 +2,9 @@
 
 This guide is for owners and managers of micro, small and medium enterprises in India. It shows how to introduce AI tools in a way that fits Indian business practice: multilingual customers, WhatsApp and phone-led sales, UPI and bank payments, GST-compliant documents prepared with your professional, shift-based teams, and the data-protection duties the Digital Personal Data Protection Act, 2023 places on businesses.
 
-It is not a general AI guide (see EB001) and does not repeat the functional tasks in EB003 or EB005. It is about implementation in an Indian setting, and it treats every legal, tax and scheme question as one for a qualified professional.
+It is not a general AI guide (see *AI for Small Business Owners*) and does not repeat the functional tasks in *100 Practical AI Workflows for Business* or *AI-Powered Sales & Customer Service*. It is about implementation in an Indian setting, and it treats every legal, tax and scheme question as one for a qualified professional.
 
-Part IV (Chapters 11–22) extends the plan to customer records, suppliers and purchases, stock and dispatch, collections, complaints, responsible marketing, payment safety, cyber security, working with your accountant, measuring results in rupees, extending to a second process or location, and a one-page AI use policy.
+Part IV starts with the 90-day rollout (Chapter 10); Chapters 11–22 then extend the plan to customer records, suppliers and purchases, stock and dispatch, collections, complaints, responsible marketing, payment safety, cyber security, working with your accountant, measuring results in rupees, extending to a second process or location, and a one-page AI use policy.
 
 **Important.** Statements about rule dates, thresholds and scheme eligibility are deliberately absent where they could not be verified from a primary source. Check the official Gazette, the GST portal and the relevant ministry pages on the day you act.
 
@@ -44,7 +44,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results as you test them: the prompt, the date, the tool, the result and any corrections are enough.
 
 # Copyright and disclaimer
 
@@ -52,7 +52,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 General educational guidance. This book is not legal, tax, accounting, insurance, financial or investment advice. Statutory dates, GST invoicing requirements, e-invoicing applicability, data-protection obligations and government scheme terms change; verify them on official sources and with a qualified professional before acting. Product and service names mentioned in this book, such as WhatsApp, UPI, Excel and Google Sheets, belong to their owners; their mention does not imply endorsement.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}
@@ -107,7 +107,7 @@ The score points to a starting route:
 | 8 to 11 | Fix the lowest-scoring question first, then start the pilot. |
 | Below 8 | Settle records and written procedures first (Phase 1), then score again. |
 
-*Hypothetical example.* The garment-finishing unit's first scores were: work 2, language 1, channels 2, records 1, people 1, a total of 7. Records and people were weakest. After a month of the written rate card and the evening check, records rose to 2 and people to 2 (one staff member now checked orders): 2 + 1 + 2 + 2 + 2 = 9. The unit then fixed language, its lowest score, by agreeing which texts would be written in which language (Chapter 2).
+*Hypothetical example.* The garment-finishing unit described at the end of this chapter first scored: work 2, language 1, channels 2, records 1, people 1, a total of 7. Records and people were weakest. After a month of the written rate card and the evening check, records rose to 2 and people to 2 (one staff member now checked orders): 2 + 1 + 2 + 2 + 2 = 9. The unit then fixed language, its lowest score, by agreeing which texts would be written in which language (Chapter 2).
 
 ## Measuring the baseline
 
@@ -239,14 +239,14 @@ Customers share personal information in chats: addresses, phone numbers and some
 
 ## A language plan, filled in
 
-*Hypothetical example.* A spice trader's plan for its main customer texts:
-
 | Text | Source language | Customer languages | Reviewer | Reviewed on |
 |---|---|---|---|---|
 | Rate card | English | Hindi, Marathi | Sales assistant (reads both) | Date recorded |
 | Delivery and returns terms | English | Hindi, Marathi | Qualified translator | Date recorded |
 | Standard order confirmation | English | Hindi, Marathi | Sales assistant | Date recorded |
 | Payment reminder | English | Hindi | Owner | Date recorded |
+
+*Hypothetical example.* The table above is a spice trader's plan for its main customer texts.
 
 ## A fixed term list
 
@@ -483,7 +483,7 @@ Learning objectives
 
 :::
 
-Many Indian small businesses receive payments through UPI, bank transfers, cards and cash, often into more than one account. Each payment must match an invoice or sale, or be explained. Without that matching, cash appears to be missing, and disputes with customers take longer to resolve. This chapter applies the reconciliation method from EB006 to the payment mix common in Indian businesses, with checks that keep a person in control.
+Many Indian small businesses receive payments through UPI, bank transfers, cards and cash, often into more than one account. Each payment must match an invoice or sale, or be explained. Without that matching, cash appears to be missing, and disputes with customers take longer to resolve. This chapter applies the reconciliation method from *AI for Accounting & Business Finance* (Chapter 4) to the payment mix common in Indian businesses, with checks that keep a person in control.
 
 ## The payment record
 
@@ -495,7 +495,7 @@ Income-tax law restricts some large cash receipts and some cash payments. Ask yo
 
 ## Matching payments to invoices
 
-Matching is the first step, and AI can suggest matches, but the rule is the same as in EB006: the amount must agree, the date must fall within a set window, and the reference should be checked. A payer name that differs from the customer name is a query, not an automatic match, because a family member or an employer may pay on someone else's behalf.
+Matching is the first step, and AI can suggest matches, but the rule is the same as in *AI for Accounting & Business Finance*: the amount must agree, the date must fall within a set window, and the reference should be checked. A payer name that differs from the customer name is a query, not an automatic match, because a family member or an employer may pay on someone else's behalf.
 
 
 
@@ -514,7 +514,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 ## Reconciliation
 
-Reconcile each bank account monthly as in EB006, Chapter 4: bank statement balance, adjusted for deposits in transit and outstanding payments, equals the ledger balance. Differences caused by payment gateway deductions, refunds and bank charges must each be recorded with the document that supports them. The gateway's statement is a document; ask your payment provider for it on your own account.
+Reconcile each bank account monthly as in *AI for Accounting & Business Finance*, Chapter 4: bank statement balance, adjusted for deposits in transit and outstanding payments, equals the ledger balance. Differences caused by payment gateway deductions, refunds and bank charges must each be recorded with the document that supports them. The gateway's statement is a document; ask your payment provider for it on your own account.
 
 ## Refunds and reversals
 
@@ -779,7 +779,7 @@ For each candidate tool, record:
 
 ## Cost in use
 
-The monthly cost of a tool is the subscription plus all usage charges, plus the time spent checking its output. Calculate it with the worksheet in this package (EB010_rupee_cost_worksheet.xlsx), entering each figure from the vendor's page with the date.
+The monthly cost of a tool is the subscription plus all usage charges, plus the time spent checking its output. Calculate it with the rupee cost worksheet supplied with this book (Appendix A shows how it works), entering each figure from the vendor's page with the date.
 
 
 
@@ -956,8 +956,6 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 ## A personal data list, filled in
 
-*Hypothetical example.* A coaching institute's list:
-
 | Place | Personal data | Purpose | Who can see it | Action |
 |---|---|---|---|---|
 | Admissions sheet | Student and parent names, phone numbers, address, class | Admission, fees, contact | Office staff (2) | Keep; limit edit access to office staff |
@@ -965,6 +963,8 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 | Teachers' WhatsApp group | Student names, marks, parent numbers | Class updates | All teachers | Remove parent numbers; share marks only through the office |
 | Fees receipts folder | Names, amounts paid, payment references | Fees records | Owner, accountant | Keep for the period the accountant advises |
 | CCTV recorder | Video of students and staff | Safety | Owner | Write the retention period; restrict access |
+
+*Hypothetical example.* The table above is a coaching institute's list.
 
 **Children's data.** The Act treats anyone under 18 as a child. Before processing a child's personal data, a business must obtain verifiable consent from a parent or lawful guardian, and it must not track or monitor children's behaviour or direct targeted advertising at them. The Rules relax some of these duties for certain classes, such as educational institutions for their educational activities and for children's safety, subject to conditions. A coaching institute, or any business whose customers include children, should confirm with its lawyer how these duties apply.
 
@@ -1101,14 +1101,14 @@ Staff who worry that AI will replace them need honest information. State what th
 
 ## A training plan across shifts
 
-*Hypothetical example.* A bakery introduces AI-drafted order confirmations:
-
 | Week | Morning shift | Evening shift | Night shift |
 |---|---|---|---|
 | 1 | Owner shows the task; two staff practise | Supervisor shown; practises | Not yet |
 | 2 | Staff use the tool; supervisor checks every message | Staff practise; owner checks | Supervisor shown in chosen language |
 | 3 | Supervisor checks a sample of ten a day | Supervisor checks every message | Staff practise; supervisor checks |
 | 4 | Review meeting | Review meeting | Review meeting |
+
+*Hypothetical example.* The table above is a bakery's plan for introducing AI-drafted order confirmations.
 
 ## Measuring corrections
 
@@ -1187,7 +1187,7 @@ Learning objectives
 
 :::
 
-Many Indian MSMEs look for government schemes, subsidies, credit lines and training programmes to support digital adoption. Terms, eligibility and amounts change, and many offers are made through intermediaries. This chapter explains how to find, check and record such offers. It does not list any scheme, because no scheme was verified in this production run, and it does not advise on borrowing or investment.
+Many Indian MSMEs look for government schemes, subsidies, credit lines and training programmes to support digital adoption. Terms, eligibility and amounts change, and many offers are made through intermediaries. This chapter explains how to find, check and record such offers. It does not list any scheme, because scheme terms change often and none could be confirmed on an official source when this edition was prepared, and it does not advise on borrowing or investment.
 
 ## How to check a scheme
 
@@ -1313,7 +1313,7 @@ Learning objectives
 
 :::
 
-This final chapter brings the earlier chapters into one plan for an Indian MSME. It is designed for an owner with a small team, and it introduces one process at a time, with a check at the end of each phase. Adjust the dates to your business; keep the order.
+This chapter brings the earlier chapters into one plan for an Indian MSME. It is designed for an owner with a small team, and it introduces one process at a time, with a check at the end of each phase. Adjust the dates to your business; keep the order.
 
 ## Phase 1: Days 1–20, Readiness and records
 
@@ -1713,7 +1713,7 @@ Learning objectives
 
 :::
 
-For businesses that sell goods, the link between an order and a delivered product is where promises are kept or broken. Stock that the records say exists but the shelf does not, a parcel sent to an old address, or a delivery date promised without checking capacity all lead to disputes. EB007 covers stock control for retail in depth. This chapter sets out a lighter routine suited to a small Indian MSME taking orders by phone, WhatsApp and in person.
+For businesses that sell goods, the link between an order and a delivered product is where promises are kept or broken. Stock that the records say exists but the shelf does not, a parcel sent to an old address, or a delivery date promised without checking capacity all lead to disputes. *AI Automation for Retail Businesses* covers stock control for retail in depth. This chapter sets out a lighter routine suited to a small Indian MSME taking orders by phone, WhatsApp and in person.
 
 ## One order sheet, one status
 
@@ -2256,9 +2256,7 @@ Digital payments have made selling easier for Indian MSMEs, and fraudsters have 
 
 Train every staff member who handles money with real examples of tricks, in the language they read best, and repeat the training whenever a new trick is reported. Put the five receiving rules on a card at the counter, with the cybercrime helpline number, 1930. Make it clear that staff will never be blamed for stopping a payment to check it.
 
-## If fraud happens
-
-Act quickly:
+## If fraud happens, act quickly
 
 1. Contact your bank or payment provider at once through its official channels, and ask what can be done.
 2. Report the fraud at once on the national cybercrime helpline, 1930, or on the National Cyber Crime Reporting Portal, cybercrime.gov.in. Reporting quickly can help, where possible, to stop the money from being moved on.
@@ -3000,13 +2998,13 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB010_rupee_cost_worksheet.xlsx (sheet Rupee cost); a chat assistant for the reply step, with the data setting checked first
+**Tool:** Excel or Google Sheets, with the rupee cost worksheet supplied with this book (sheet Rupee cost); a chat assistant for the reply step, with the data setting checked first
 
-**Functions used and their verification:** Multiplication, MAX, IF, COUNT (IF confirmed on Google's function list; MAX and COUNT not confirmed there in this review)
+**Functions used:** Multiplication, MAX, IF and COUNT. All three named functions appear on both Google's and Microsoft's published function lists (see References).
 
 **1. Business objective.** Estimate the monthly cost of a vendor plan in rupees with tax and extra units, and draft a rate-card reply that uses only the approved card.
 
-**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
+**2. Required tools.** The tool above, and the rupee cost worksheet supplied with this book (in the worksheets folder of the download).
 
 **3. Synthetic input preparation.** EXAMPLE values only, not prices: plan price B2 = 1000 INR before tax; tax B3 = 18 (enter the number 18, not 18%; the formula divides by 100); included units B4 = 500; expected units B5 = 650; extra-unit charge B6 = 1.50 INR before tax. Synthetic rate card for the reply step (invented, not a real business's card). Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
@@ -3031,13 +3029,13 @@ Output: the reply, then one line per price quoted, with the card line it comes f
 
 **6. Expected output.** B7 = 150; B8 = 1,180; B9 = 265.50; B10 = 1,445.50 (example values). If B2 is blank, B10 shows INCOMPLETE INPUT. If expected units are 400, B7 = 0 and B10 = 1,180. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test (worksheet only): LibreOffice headless recalculation, 29 Nov 2026. Normal case: B7, B8, B9 and B10 match (pass). Plan price blank: B10 = INCOMPLETE INPUT (pass). Expected units 400: B7 = 0, B10 = 1,180 (pass). The reply step was NOT run: no model was accessed in this environment.
+**7. Actual tested output.** The worksheet was recalculated in LibreOffice on 29 Nov 2026; it was not run in Excel or Google Sheets. Normal case: B7, B8, B9 and B10 match the expected values (pass). Plan price blank: B10 = INCOMPLETE INPUT (pass). Expected units 400: B7 = 0, B10 = 1,180 (pass). The reply step has not been tested: the prompt was not run in any AI assistant.
 
-**8. Common errors and edge cases.** Tax applied twice (once in the plan price and again in the formula) is a common error: B2 must be before tax. A blank input must not produce a cost: the COUNT guard blocks this. The data setting of the assistant: no vendor's data or training setting was verified for this book, because the vendor help page checked could not be read. Check your own account's privacy and data settings, including any business-plan terms, and record what you see with the date.
+**8. Common errors and edge cases.** Tax applied twice (once in the plan price and again in the formula) is a common error: B2 must be before tax. A blank input must not produce a cost: the COUNT guard blocks this. The data setting of the assistant: this book does not state any vendor's data or training setting, because these differ by vendor and plan and can change. Check your own account's privacy and data settings, including any business-plan terms, and record what you see with the date.
 
 **9. Business implementation guidance.** Keep the vendor page and its date next to the sheet. Re-check prices before each renewal.
 
-**10. Limitations and unverified points.** No vendor price, tax rate or plan limit was verified in this review; all rupee values are examples. The reply step is a static specification, untested. Team and Enterprise data terms for any assistant were not verified.
+**10. Limitations.** This tutorial states no vendor price, tax rate or plan limit; all rupee values are examples. The reply step is written out but untested. Data terms for business plans differ by vendor; read them on the vendor's own page and record the date.
 
 
 # Appendix B: Case Studies (Hypothetical)
@@ -3117,7 +3115,7 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 # References
 
-Accessed 28 November 2026 unless stated. Statistics on Indian MSME AI adoption from the CII–ISB study and the OECD were NOT used: the primary pages could not be read in this production run (HTTP 403). The commencement phases of the DPDP Rules are taken from rule 1 of the Rules as published in the Gazette. Check the official Gazette, the GST portal and the relevant ministry or public-sector bank pages on the day you act.
+Sources were accessed between 28 November and 2 December 2026. Published survey figures on AI adoption by Indian MSMEs are not used in this book, because their primary sources could not be opened and checked. The commencement phases of the DPDP Rules are taken from rule 1 of the Rules as published in the Gazette. Check the official Gazette, the GST portal and the relevant ministry or public-sector bank pages on the day you act.
 
 1. Digital Personal Data Protection Act, 2023 (India). Verify the text and its commencement notifications on the official Gazette.
 2. Digital Personal Data Protection Rules, 2025 (India), G.S.R. 846(E), Gazette of India, November 2025. Rule 1 sets the commencement phases; check the Gazette for any later amendment.
@@ -3127,6 +3125,7 @@ Accessed 28 November 2026 unless stated. Statistics on Indian MSME AI adoption f
 6. NPCI, BHIM-UPI guidelines, safety check points: "Only sending money requires UPI PIN" (npci.org.in).
 7. Press Information Bureau, "Curbing Cyber Frauds in Digital India", 8 October 2025: national cybercrime helpline 1930 and portal cybercrime.gov.in.
 8. Central Goods and Services Tax Act, 2017 and CGST Rules, 2017 (CBIC consolidated copies): invoice particulars (rule 46), credit and debit notes (section 34), responsibility for returns (section 48), e-way bills and documents in transit (rules 138 and 138A).
+9. Google Sheets function list (support.google.com/docs/table/25273) and Microsoft's Excel functions (alphabetical) page (support.microsoft.com), accessed 2 December 2026: MAX, COUNT and IF are listed on both.
 
 # Glossary
 

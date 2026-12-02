@@ -41,7 +41,7 @@ From this run log for the last seven days (run ID, automation, outcome, step), p
 
 The worksheet supplied with this book contains a synthetic log for two automations. The summary a log check produces:
 
-| Automation | Runs | Success | Exception | Retried | Failed |
+| Name | Runs | Success | Exception | Retried | Failed |
 |---|---|---|---|---|---|
 | Enquiry intake | 180 | 166 (92.22%) | 9 (5.00%) | 3 (1.67%) | 2 (1.11%) |
 | Availability confirmation | 120 | 101 (84.17%) | 14 (11.67%) | 2 (1.67%) | 3 (2.50%) |

@@ -2,9 +2,9 @@
 
 This guide is for owners and managers of micro, small and medium enterprises in India. It shows how to introduce AI tools in a way that fits Indian business practice: multilingual customers, WhatsApp and phone-led sales, UPI and bank payments, GST-compliant documents prepared with your professional, shift-based teams, and the data-protection duties the Digital Personal Data Protection Act, 2023 places on businesses.
 
-It is not a general AI guide (see EB001) and does not repeat the functional tasks in EB003 or EB005. It is about implementation in an Indian setting, and it treats every legal, tax and scheme question as one for a qualified professional.
+It is not a general AI guide (see *AI for Small Business Owners*) and does not repeat the functional tasks in *100 Practical AI Workflows for Business* or *AI-Powered Sales & Customer Service*. It is about implementation in an Indian setting, and it treats every legal, tax and scheme question as one for a qualified professional.
 
-Part IV (Chapters 11–22) extends the plan to customer records, suppliers and purchases, stock and dispatch, collections, complaints, responsible marketing, payment safety, cyber security, working with your accountant, measuring results in rupees, extending to a second process or location, and a one-page AI use policy.
+Part IV starts with the 90-day rollout (Chapter 10); Chapters 11–22 then extend the plan to customer records, suppliers and purchases, stock and dispatch, collections, complaints, responsible marketing, payment safety, cyber security, working with your accountant, measuring results in rupees, extending to a second process or location, and a one-page AI use policy.
 
 **Important.** Statements about rule dates, thresholds and scheme eligibility are deliberately absent where they could not be verified from a primary source. Check the official Gazette, the GST portal and the relevant ministry pages on the day you act.
 
@@ -44,7 +44,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results as you test them: the prompt, the date, the tool, the result and any corrections are enough.
 
 # Copyright and disclaimer
 
@@ -52,7 +52,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 General educational guidance. This book is not legal, tax, accounting, insurance, financial or investment advice. Statutory dates, GST invoicing requirements, e-invoicing applicability, data-protection obligations and government scheme terms change; verify them on official sources and with a qualified professional before acting. Product and service names mentioned in this book, such as WhatsApp, UPI, Excel and Google Sheets, belong to their owners; their mention does not imply endorsement.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}
@@ -107,7 +107,7 @@ The score points to a starting route:
 | 8 to 11 | Fix the lowest-scoring question first, then start the pilot. |
 | Below 8 | Settle records and written procedures first (Phase 1), then score again. |
 
-*Hypothetical example.* The garment-finishing unit's first scores were: work 2, language 1, channels 2, records 1, people 1, a total of 7. Records and people were weakest. After a month of the written rate card and the evening check, records rose to 2 and people to 2 (one staff member now checked orders): 2 + 1 + 2 + 2 + 2 = 9. The unit then fixed language, its lowest score, by agreeing which texts would be written in which language (Chapter 2).
+*Hypothetical example.* The garment-finishing unit described at the end of this chapter first scored: work 2, language 1, channels 2, records 1, people 1, a total of 7. Records and people were weakest. After a month of the written rate card and the evening check, records rose to 2 and people to 2 (one staff member now checked orders): 2 + 1 + 2 + 2 + 2 = 9. The unit then fixed language, its lowest score, by agreeing which texts would be written in which language (Chapter 2).
 
 ## Measuring the baseline
 
@@ -239,14 +239,14 @@ Customers share personal information in chats: addresses, phone numbers and some
 
 ## A language plan, filled in
 
-*Hypothetical example.* A spice trader's plan for its main customer texts:
-
 | Text | Source language | Customer languages | Reviewer | Reviewed on |
 |---|---|---|---|---|
 | Rate card | English | Hindi, Marathi | Sales assistant (reads both) | Date recorded |
 | Delivery and returns terms | English | Hindi, Marathi | Qualified translator | Date recorded |
 | Standard order confirmation | English | Hindi, Marathi | Sales assistant | Date recorded |
 | Payment reminder | English | Hindi | Owner | Date recorded |
+
+*Hypothetical example.* The table above is a spice trader's plan for its main customer texts.
 
 ## A fixed term list
 

@@ -2,7 +2,7 @@
 
 All case studies are hypothetical. Names, businesses and figures are invented to illustrate the methods in this book and do not describe real results. None of them is tax, accounting or legal advice. Each case shows the problem, what the owner did, what the owner's own records showed, and the limits of what those records can prove.
 
-## B1. A small café closes its month in three days
+## B1. A small café closes its month in five working days
 
 **Original problem and existing process.** A hypothetical café closed its books irregularly, often weeks after month end, so the owner rarely knew the month's results in time to act.
 

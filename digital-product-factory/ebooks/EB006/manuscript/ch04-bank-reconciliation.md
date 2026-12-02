@@ -28,7 +28,7 @@ The reconciliation is a sum. For example, with hypothetical figures in no curren
 
 Check the subtraction yourself. A reconciliation whose difference is not zero is not complete, even if the tool reports that it is.
 
-The worksheet in this package (EB006_reconciliation_and_aging.xlsx) recalculates the adjusted balance and the difference with formulas. Test it on your own statement before relying on it.
+The workbook supplied with this book (EB006_reconciliation_and_aging.xlsx) recalculates the adjusted balance and the difference with formulas. Test it on your own statement before relying on it.
 
 ## Matching with AI
 

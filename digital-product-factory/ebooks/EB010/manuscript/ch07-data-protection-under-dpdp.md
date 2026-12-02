@@ -41,8 +41,6 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 ## A personal data list, filled in
 
-*Hypothetical example.* A coaching institute's list:
-
 | Place | Personal data | Purpose | Who can see it | Action |
 |---|---|---|---|---|
 | Admissions sheet | Student and parent names, phone numbers, address, class | Admission, fees, contact | Office staff (2) | Keep; limit edit access to office staff |
@@ -50,6 +48,8 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 | Teachers' WhatsApp group | Student names, marks, parent numbers | Class updates | All teachers | Remove parent numbers; share marks only through the office |
 | Fees receipts folder | Names, amounts paid, payment references | Fees records | Owner, accountant | Keep for the period the accountant advises |
 | CCTV recorder | Video of students and staff | Safety | Owner | Write the retention period; restrict access |
+
+*Hypothetical example.* The table above is a coaching institute's list.
 
 **Children's data.** The Act treats anyone under 18 as a child. Before processing a child's personal data, a business must obtain verifiable consent from a parent or lawful guardian, and it must not track or monitor children's behaviour or direct targeted advertising at them. The Rules relax some of these duties for certain classes, such as educational institutions for their educational activities and for children's safety, subject to conditions. A coaching institute, or any business whose customers include children, should confirm with its lawyer how these duties apply.
 

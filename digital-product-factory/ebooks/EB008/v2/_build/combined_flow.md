@@ -2,9 +2,9 @@
 
 This book is about the individual entrepreneur's own working day: capturing what needs doing, deciding what matters, protecting focus, measuring where time actually goes, and using AI tools without losing control of quality or attention.
 
-It is not the business operating model (EB002) or the functions of a business (EB001). It is the personal layer that makes those possible, and it avoids the common trap of adding tools to a day that has no structure.
+It is not the business operating model, which *The One-Person AI Company* covers, or the functions of a business, which *AI for Small Business Owners* covers. It is the personal layer that makes those possible, and it avoids the common trap of adding tools to a day that has no structure.
 
-**How to use it.** Start with the time audit in Chapter 2, then build the capture and triage system in Chapters 3–4. Use the focus and review chapters to keep it running. Part IV (Chapters 11–22) extends the system to messages, meetings, weekly and quarterly planning, decisions, delegating to people, the tool stack, a sustainable pace, admin and money routines, projects, data protection, routines and client expectations.
+**How to use it.** Start with the time audit in Chapter 2, then build the capture and triage system in Chapters 3–4. Use the focus and review chapters to keep it running. Part IV opens with the monthly review and the 90-day system (Chapter 10); Chapters 11–22 then extend the system to messages, meetings, weekly and quarterly planning, decisions, delegating to people, the tool stack, a sustainable pace, admin and money routines, projects, data protection, routines and client expectations.
 
 ## How to read the colour system
 
@@ -132,7 +132,7 @@ The session takes about forty minutes. Nothing remains as "maybe later". The nin
 
 ## A hypothetical example
 
-*A hypothetical independent translator ("Elif Demir", a fictional name) had her tasks in five places. In a week she counted 67 open items, many duplicated across places. She moved everything to one inbox and applied the four outcomes. Within the week, 22 items were dropped and 19 were scheduled; the remaining items were done or delegated.*
+*A hypothetical independent tutor ("Elif Demir", a fictional name) had her tasks in five places. In a week she counted 58 open items, many duplicated across places. She moved everything to one inbox and applied the four outcomes. Within the week, 22 items were dropped and 19 were scheduled; the remaining items were done or delegated.*
 
 The numbers belong to the example only.
 
@@ -206,7 +206,7 @@ Learning objectives
 
 :::
 
-You cannot manage time you have not measured. A time audit records where your working hours actually go over a set period, usually one week. It usually surprises people: the time spent on email and messages is often larger than expected, and creative or strategic work is smaller. The audit gives you the baseline for every change in this book.
+You cannot manage time you have not measured. A time audit records where your working hours actually go over a set period, usually one week. It can show something you did not expect: for example, that email and messages take more time than you thought, or that creative or strategic work takes less. The audit gives you the baseline for every change in this book.
 
 ## How to run a one-week audit
 
@@ -219,7 +219,7 @@ A log kept on paper or in a notes app is enough. Accuracy matters more than deta
 
 ## Calculating the shares
 
-The worksheet in this package (EB008_time_audit.xlsx) calculates the total hours per category and the share of the week each one takes. The formula is simple:
+The time-audit workbook supplied with this book calculates the total hours per category and the share of the week each one takes. The formula is simple:
 
 **Share = category hours ÷ total logged hours**
 
@@ -265,7 +265,7 @@ The time-audit workbook supplied with this book contains one synthetic week of 2
 
 ## Comparing two audits
 
-The second sheet in the workbook compares a first audit with a second one, a quarter later, after changes to the message routine (Chapter 11):
+The second sheet in the workbook holds a separate synthetic example with its own figures, including an estimate of unlogged interruptions. It compares a first audit with a second one, a quarter later, after changes to the message routine (Chapter 11):
 
 | Category | First audit | Second audit | Change (points) |
 |---|---|---|---|
@@ -546,8 +546,8 @@ Brief: [describe the task in two sentences]. Facts you may use (only these): [pa
 
 | Item | Real external deadline? | Value to the business (one line) | Effort | Order |
 |---|---|---|---|---|
-| Client report | Friday | Paid work; client waiting | 4 h | 1 |
-| Tax documents to accountant | Thursday | Avoids a penalty risk | 1 h | 2 |
+| Tax documents to accountant | Thursday | Avoids a penalty risk | 1 h | 1 |
+| Client report | Friday | Paid work; client waiting | 4 h | 2 |
 | Proposal for a new client | No | Possible new income | 3 h | 3 |
 | Update website services page | No | Supports enquiries | 2 h | 4 |
 | Tidy the shared drive | No | Saves search time later | 2 h | 6 |
@@ -784,7 +784,7 @@ Write a card for each recurring delegated task, with five fields:
 4. **Checks:** the specific facts to confirm before use.
 5. **Owner:** you, always, with the date of the last check.
 
-A card takes ten minutes to write and saves hours of rework.
+A card takes about ten minutes to write and can save a great deal of rework.
 
 ## Verification levels
 
@@ -837,7 +837,7 @@ The numbered list makes the check fast: any "NOT IN FACTS" line must be removed 
 
 ## Measuring whether delegation saves time
 
-*Hypothetical example:* writing the weekly update by hand took about 45 minutes. With the card, drafting takes 15 minutes (pasting notes and reading the draft) and checking takes 10 minutes, 25 minutes in total. The saving is 20 minutes a week, roughly 80 minutes over four weeks. Record the times for the first month. If checking regularly finds errors that take longer to fix than the saving, the card needs better inputs or the task should go back to manual.
+*Hypothetical example:* writing the weekly update by hand took about 45 minutes. With the card, drafting takes 15 minutes (pasting notes and reading the draft) and checking takes 10 minutes, 25 minutes in total. The saving is 20 minutes a week, 80 minutes over four weeks. Record the times for the first month. If checking regularly finds errors that take longer to fix than the saving, the card needs better inputs or the task should go back to manual.
 
 
 ::: {.example}
@@ -953,7 +953,7 @@ Return the answer as short labelled sections, in plain text.
 
 ## The decision log
 
-A decision log is a dated list with four fields: the decision, the options considered, the reason, and the date to review it. Review each entry at the time it falls due, and mark it as confirmed, changed or reversed. This log is the most valuable reference you will keep, because it records your own reasoning.
+A decision log is a dated list with four fields: the decision, the options considered, the reason, and the date to review it. Review each entry at the time it falls due, and mark it as confirmed, changed or reversed. This log is a valuable reference to keep, because it records your own reasoning.
 
 ## A reference note, written properly
 
@@ -969,7 +969,7 @@ AI summaries can draft the summary line, but the source, the date and any quotat
 
 ## The decision log, filled in
 
-| Date | Decision | Options considered | Reason | Review date | Outcome at review |
+| Date | Decision | Options | Reason | Review date | Outcome at review |
 |---|---|---|---|---|---|
 | (date) | Raise the standard package price by 10% at renewal | Keep price; raise 10%; raise 20% | Costs rose; clients reported no price concerns | In three months | (filled at review) |
 
@@ -1231,7 +1231,7 @@ At the end of the 30 days, test yourself on the goal. If you can perform the obs
 
 | Weeks | Focus | Practice | Evidence of progress |
 |---|---|---|---|
-| 1–3 | Basic formulas and references | Rebuild the capacity sheet from EB002 from a blank file | Sheet matches the original's results |
+| 1–3 | Basic formulas and references | Rebuild the capacity sheet from *The One-Person AI Company* from a blank file | Sheet matches the original's results |
 | 4–6 | Conditional formulas and checks | Add input checks that refuse blanks and negatives | Five test inputs behave as expected |
 | 7–9 | Scenarios | Build a price-sensitivity table | Results recalculated by hand for two rows |
 | 10–12 | Apply to own business | Model next year's pricing | Model reviewed with an adviser or peer |
@@ -1319,7 +1319,7 @@ Learning objectives
 
 :::
 
-A personal productivity system decays unless it is reviewed. Tasks accumulate, rules drift, tools change, and the time audit that showed the problem is forgotten. The final chapter sets a monthly review and a 90-day rollout, so that the system you build in this book keeps working after the first enthusiasm has passed.
+A personal productivity system decays unless it is reviewed. Tasks accumulate, rules drift, tools change, and the time audit that showed the problem is forgotten. This chapter sets a monthly review and a 90-day rollout, so that the system you build in this book keeps working after the first enthusiasm has passed.
 
 ## The monthly review (60 minutes)
 
@@ -1336,7 +1336,7 @@ Keep the review short. A long review is a sign that the system has too many part
 
 ## The worksheet
 
-The EB008 time-audit worksheet records the shares for each category and the monthly comparison. Use it for each month's audit so that trends are visible.
+The time-audit workbook supplied with this book records the shares for each category and the monthly comparison. Use it for each month's audit so that trends are visible.
 
 ## The 90-day rollout
 
@@ -1428,11 +1428,11 @@ Learning objectives
 
 :::
 
-For many entrepreneurs, email and messaging take more time than any single piece of client work. The time audit in Chapter 2 usually confirms it. Messages are not the enemy: they carry enquiries, decisions and payments. The problem is the way they are handled — continuously, in small fragments, between other tasks — which turns a few hours of real work into a whole day of interruptions. This chapter sets out a message routine that handles everything properly while protecting the rest of the day.
+For many entrepreneurs, email and messaging take more time than they expect. The time audit in Chapter 2 shows how much. Messages are not the enemy: they carry enquiries, decisions and payments. The problem is the way they are handled — continuously, in small fragments, between other tasks — which turns a few hours of real work into a whole day of interruptions. This chapter sets out a message routine that handles everything properly while protecting the rest of the day.
 
 ## Process in sessions, not continuously
 
-Decide when you will process messages, and process them only then. A common pattern is two or three sessions a day: late morning, early afternoon and before the end of the day. Outside the sessions, notifications are off and message apps are closed. If your work needs faster replies for some people or some topics, set a specific rule for them (for example, phone calls from active clients are always answered) rather than leaving everything open.
+Decide when you will process messages, and process them only then. One workable pattern is two or three sessions a day: late morning, early afternoon and before the end of the day. Outside the sessions, notifications are off and message apps are closed. If your work needs faster replies for some people or some topics, set a specific rule for them (for example, phone calls from active clients are always answered) rather than leaving everything open.
 
 Tell regular contacts when to expect replies. An honest standard, such as "I reply to messages within one working day", removes the pressure to answer at once.
 
@@ -1445,11 +1445,11 @@ In a session, go through messages from oldest to newest and make one decision fo
 - **Delegate:** forward with a clear request, or draft with a tool under a delegation card, and note the check date.
 - **File or delete:** reference messages go to a folder with a clear name; the rest are deleted or archived.
 
-A message that has been read but not decided is the most expensive kind: it will be read again, perhaps several times.
+A message that has been read but not decided wastes time: it will be read again, perhaps several times.
 
 ## Templates for recurring replies
 
-Most entrepreneurs write the same few replies again and again: confirming a booking, sending prices, declining a request, asking for missing information. Write each one once as a template, with placeholders, and check every filled version before sending. An AI tool can help adapt a template to a specific message, provided it uses only the facts you supply.
+Many entrepreneurs write the same few replies again and again: confirming a booking, sending prices, declining a request, asking for missing information. Write each one once as a template, with placeholders, and check every filled version before sending. An AI tool can help adapt a template to a specific message, provided it uses only the facts you supply.
 
 
 
@@ -1467,7 +1467,7 @@ Using the template and the facts below, write a reply under 120 words to the mes
 
 ## Rules and folders that do the sorting
 
-Most email and messaging tools let you sort incoming messages automatically: newsletters to a reading folder, receipts to a finance folder, notifications to a low-priority view. Set up a few rules based on your own time audit, test each one for a week, and check the folders weekly so that nothing important is buried. Keep the rules few and simple; a complicated set of rules is hard to trust.
+Many email and messaging tools offer rules or filters that sort incoming messages automatically (check what yours supports): newsletters to a reading folder, receipts to a finance folder, notifications to a low-priority view. Set up a few rules based on your own time audit, test each one for a week, and check the folders weekly so that nothing important is buried. Keep the rules few and simple; a complicated set of rules is hard to trust.
 
 ## Measuring the routine
 
@@ -1519,7 +1519,7 @@ Warning: common mistakes
 Key takeaways
 :::
 
-- A read but undecided message is the most expensive kind.
+- Decide each message when you read it; an undecided message gets read again.
 - State a reply standard so contacts know what to expect.
 - Watch for message time moving into unlogged checking.
 :::
@@ -1580,7 +1580,7 @@ Actions go into the capture inbox (Chapter 3) at the end of the meeting, not lat
 
 ## AI note-takers: consent and checking
 
-Tools that record and summarise meetings can save time, but they raise two issues. First, consent: tell participants that a tool is recording or transcribing, and ask for agreement before you start; many places have legal rules about recording conversations, and client contracts may restrict it. Second, accuracy: automated summaries can miss decisions, attribute statements to the wrong person or invent details. Treat the summary as a draft. Check every decision and action against your own notes before sending it to anyone, and do not use a tool on meetings where confidential or personal matters are discussed unless everyone has agreed and the tool's terms are acceptable for that data.
+Tools that record and summarise meetings can save time, but they raise two issues. First, consent: tell participants that a tool is recording or transcribing, and ask for agreement before you start; recording conversations can be subject to legal rules and to your client contracts, so check what applies where you and the participants are, and take legal advice if you are unsure. Second, accuracy: automated summaries can miss decisions, attribute statements to the wrong person or invent details. Treat the summary as a draft. Check every decision and action against your own notes before sending it to anyone, and do not use a tool on meetings where confidential or personal matters are discussed unless everyone has agreed and the tool's terms are acceptable for that data.
 
 ## Protecting focus from meetings
 
@@ -1711,11 +1711,11 @@ Once a quarter, step back:
 4. **List the projects** each goal needs, and check them against your capacity: hours available for project work after client work and admin.
 5. **Drop or defer** whatever does not fit. Write down what you are deliberately not doing this quarter.
 
-The last step is the one most often skipped. A plan that lists everything is not a plan.
+The last step is easy to skip. A plan that lists everything is not a plan.
 
 ## Checking capacity before committing
 
-Estimate the hours each project needs, add them up, and compare with the hours you realistically have for project work. *Hypothetical example:* an owner has about 8 hours a week for projects over a 12-week quarter, so roughly 96 hours. Her three goals need projects estimated at 60, 40 and 30 hours: 130 in total. She defers the 30-hour project to the next quarter and plans the other two, leaving a small margin for estimates that run over.
+Estimate the hours each project needs, add them up, and compare with the hours you realistically have for project work. *Hypothetical example:* an owner has about 8 hours a week for projects over a 12-week quarter, so 96 hours. Her three goals need projects estimated at 50, 40 and 30 hours: 120 in total. She defers the 30-hour project to the next quarter and plans the other two, 90 hours, leaving a 6-hour margin for estimates that run over.
 
 ## Using AI tools in planning
 
@@ -2057,7 +2057,7 @@ Learning objectives
 
 :::
 
-Entrepreneurs are offered a constant stream of productivity tools, many now with AI features. Each new tool promises time saved; together they often cost more time than they save, through switching, duplicated information and subscriptions nobody reviews. This chapter shows how to choose a small set of tools that cover the system in this book, how to keep the information in them tidy and safe, and how to decide when to add or remove a tool. It names no products; check every tool's features, prices and data terms on its own pages, with the date.
+Entrepreneurs are offered a constant stream of productivity tools, many now with AI features. Each new tool promises time saved; together they can cost more time than they save, through switching, duplicated information and subscriptions nobody reviews. This chapter shows how to choose a small set of tools that cover the system in this book, how to keep the information in them tidy and safe, and how to decide when to add or remove a tool. It names no products; check every tool's features, prices and data terms on its own pages, with the date.
 
 ## The minimum stack
 
@@ -2185,7 +2185,7 @@ Write down, in hours, the working week you intend: the hours you will normally w
 
 ## Leave slack in every plan
 
-Plans that use every available hour fail at the first surprise. Keep a share of each week unplanned, and treat the unplanned time as protection, not as idle capacity to fill. When a week runs smoothly and the slack is not needed, use it for learning (Chapter 9) or rest rather than new commitments.
+A plan that uses every available hour has no room for the first surprise. Keep a share of each week unplanned, and treat the unplanned time as protection, not as idle capacity to fill. When a week runs smoothly and the slack is not needed, use it for learning (Chapter 9) or rest rather than new commitments.
 
 ## Early warning signs in your own records
 
@@ -2326,7 +2326,7 @@ You do not need complex software to know where you stand. A one-page view, updat
 
 ## Getting paid on time
 
-Most late payments come from unclear terms or slow invoicing, not from bad clients. Agree payment terms in writing before work starts. Invoice as soon as work is finished, not at the end of the month. State the due date clearly on the invoice. Send a reminder on the day after the due date and again one week later, then call. Record each reminder, so you know the history if the matter escalates.
+Unclear terms and slow invoicing are two causes of late payment that you control. Agree payment terms in writing before work starts. Invoice as soon as work is finished, not at the end of the month. State the due date clearly on the invoice. Send a reminder on the day after the due date and again one week later, then call. Record each reminder, so you know the history if the matter escalates.
 
 ## Using AI tools for admin
 
@@ -2450,7 +2450,7 @@ If you cannot write the brief, the project is not ready to start. For client pro
 
 ## Milestones and estimates
 
-Break the project into milestones: points where a piece of work is finished and can be checked. For each, estimate the hours and set a date. Add the estimates, compare with your capacity (Chapter 13), and add a margin, because estimates usually run over.
+Break the project into milestones: points where a piece of work is finished and can be checked. For each, estimate the hours and set a date. Add the estimates, compare with your capacity (Chapter 13), and add a margin, because estimates often run over.
 
 *Hypothetical example.* A consultant plans a new workshop:
 
@@ -2615,7 +2615,7 @@ Mistakes happen. Respond calmly and quickly:
 
 1. **Stop** using the conversation, and delete it if the tool allows, noting that this may not remove all copies.
 2. **Record** what was shared, when, in which tool and under which account.
-3. **Assess** with your adviser whether the information was personal or confidential and whether you have a duty to tell the client or an authority; some laws set short time limits for this.
+3. **Assess** with your adviser whether the information was personal or confidential and whether you have a duty to tell the client or an authority; some laws set short time limits for this. For example, guidance from the UK data protection regulator says a notifiable personal data breach must be reported to it within 72 hours of becoming aware of it (see References).
 4. **Fix the cause:** a missing redaction step, an unclear rule or a rushed habit.
 
 
@@ -2700,7 +2700,7 @@ Learning objectives
 
 :::
 
-The system in this book depends on a few routines repeated reliably: daily triage, focus blocks, message sessions, the weekly plan, the admin block and the monthly review. Most people can start a routine; fewer keep it going after the first busy week. This chapter offers practical ways to make routines stick: starting small, attaching routines to fixed points in the day, keeping a simple record, recovering after a miss, and adjusting routines that do not fit rather than abandoning them.
+The system in this book depends on a few routines repeated reliably: daily triage, focus blocks, message sessions, the weekly plan, the admin block and the monthly review. Starting a routine is easy; keeping it going after the first busy week is harder. This chapter offers practical ways to make routines stick: starting small, attaching routines to fixed points in the day, keeping a simple record, recovering after a miss, and adjusting routines that do not fit rather than abandoning them.
 
 ## Start smaller than you think
 
@@ -2938,13 +2938,13 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB008_time_audit.xlsx, sheets Time audit and Audit comparison
+**Tool:** Excel or Google Sheets, with the time-audit workbook supplied with this book (sheets Time audit and Audit comparison)
 
-**Functions used and their verification:** Division, SUM, IF (IF confirmed on Google's function list); SUM is not confirmed there in this review
+**Functions used:** division, SUM and IF. Both named functions appear on Google's Sheets function list and on Microsoft's list of Excel functions (see References).
 
 **1. Business objective.** Calculate each category's share of one logged week, and compare two audits by share in percentage points.
 
-**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
+**2. Required tools.** The tool above, and the time-audit workbook supplied with this book.
 
 **3. Synthetic input preparation.** Synthetic week: minutes B2:B7 = Client work 1230; Business admin 360; Sales and marketing 420; Learning 90; Messages and email 510; Personal 60. Comparison sheet: first and second audit shares typed as given in the sheet. Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
@@ -2961,13 +2961,13 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 **6. Expected output.** B8 = 2,670 minutes; D2 = 46.07%; D8 = 100%. Comparison: Client work +3.0 points; Interruptions (unlogged) +6.0 points; both audits total 1.00. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: B8, D2, D8, comparison D2 and D8 match (pass). All minutes zero: D2 blank, D8 = 0, no #DIV/0! (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
+**7. Actual tested output.** The workbook was recalculated in LibreOffice Calc when this edition was prepared. Normal case: B8 = 2,670, D2 = 46.07% and D8 = 100% on the Time audit sheet, and D2 = +3.0 and D8 = +6.0 on the Audit comparison sheet, all matching step 6. With every minute total set to zero, D2 was blank rather than a #DIV/0! error, and D8 showed 0.
 
 **8. Common errors and edge cases.** Shares are only as good as the logged minutes: unlogged interruptions appear only in the comparison sheet, not in the log. A share column that uses the wrong total (for example B7 instead of $B$8) gives wrong shares that still look plausible.
 
 **9. Business implementation guidance.** Repeat the audit on the same days each time. Log interruptions as a category rather than leaving them out.
 
-**10. Limitations and unverified points.** Synthetic week only. Excel and Google Sheets not tested directly (LibreOffice only).
+**10. Limitations.** The figures are a synthetic week only. The formulas were recalculated in LibreOffice only; they were not run in Excel or Google Sheets. The functions they use appear on both vendors' function lists, but check the results against step 6 the first time you open the workbook in your own tool.
 
 
 # Appendix B: Case Studies (Hypothetical)
@@ -2978,7 +2978,7 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 **Original problem and existing process.** A hypothetical freelance translator kept tasks in four places: a paper notebook, flagged emails, a messaging app and memory. Twice in one month a client chased a revision she had forgotten.
 
-**What she did.** She moved every open item into one capture inbox (Chapter 3) and counted 67 items. In her first full triage (Chapter 1) she gave each one an outcome: 12 done at once, 25 scheduled, 4 delegated (two to an assistant, two drafted with a tool under a delegation card), and 26 dropped or filed. She then set a fifteen-minute daily triage after her first coffee (Chapter 21).
+**What she did.** She moved every open item into one capture inbox (Chapter 3) and counted 67 items. In her first full triage (Chapters 1 and 4) she gave each one an outcome: 12 done at once, 25 scheduled, 4 delegated (two to an assistant, two drafted with a tool under a delegation card), and 26 dropped or filed. She then set a fifteen-minute daily triage after her first coffee (Chapter 21).
 
 **Check of the figures.** 12 + 25 + 4 + 26 = 67, so every item had an outcome.
 
@@ -3047,17 +3047,31 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 # References
 
-Accessed 28 November 2026. This book contains no market statistics. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Productivity tool features and prices change; check the vendor's current documentation before relying on any feature.
+This book contains no market statistics. Productivity tool features and prices change; check the vendor's current documentation before relying on any feature. The following pages were read on 2 December 2026:
+
+- Google Docs Editors Help, "Google Sheets function list": https://support.google.com/docs/table/25273 (SUM and IF, Appendix A).
+- Microsoft Support, "Excel functions (alphabetical)": https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (SUM and IF, Appendix A).
+- Information Commissioner's Office (UK), "Personal data breaches: a guide": https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/ (an example of a legal time limit for reporting a breach, Chapter 20).
 
 # Glossary
 
 **Capture inbox.** The single place where every item that may need attention is written down, once.
 
+**Decision log.** A dated list of decisions with the options considered, the reason and a review date.
+
 **Delegation card.** A short written brief for a recurring delegated task: task, inputs, format, checks and owner.
+
+**Exit check.** The test at day 90 of the rollout that shows whether the system is working.
 
 **Focus block.** A period of protected time for one must-finish task, with interruptions switched off.
 
 **Must-finish items.** No more than three tasks chosen each day as the ones that must be completed.
+
+**Pre-mortem.** Imagining that a decision has gone badly and listing the most plausible reasons, before you decide.
+
+**Redaction.** Removing or replacing details that identify a person, a client or an account before text is pasted into a tool.
+
+**Slack.** A share of each week left unplanned, as protection against surprises.
 
 **Time audit.** A log of where working time goes over a set period, summarised as shares by category.
 

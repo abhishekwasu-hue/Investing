@@ -80,13 +80,7 @@ h1{break-after:avoid;page-break-after:avoid}
 <header id="title-block-header">
 <h1 class="title">AI Business Automation Without Coding — Sample</h1>
 </header>
-<nav id="TOC" role="doc-toc">
-<ul>
-<li><a href="#about-this-edition" id="toc-about-this-edition">About this
-edition</a></li>
-<li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
-</ul>
-</nav>
+<nav id="TOC" role="doc-toc"><ul><li><a href="#about-this-edition">About this edition</a></li><li><a href="#copyright-and-disclaimer">Copyright and disclaimer</a></li><li><a href="#sec-1">Chapter 1: What No-Code Automation Is</a></li><li><a href="#sec-2">Chapter 2: The Data Map</a></li></ul></nav>
 <h1 id="about-this-edition">About this edition</h1>
 <p>This guide shows a non-programmer how to design, build, test and
 maintain business automations that use no-code workflow tools and AI
@@ -100,10 +94,10 @@ control.</p>
 <p><strong>How to use it.</strong> Read Chapters 1–3 before building
 anything. Build your first automation using Chapter 4, test it with the
 matrix in Chapter 6, and then use Chapter 10 for the rollout. Part IV
-(Chapters 11–22) covers choosing a platform, spreadsheets as a data
-store, forms, messages, documents, scheduled reports, approvals,
-privacy, reliability, documentation and handover, measuring value, and
-working with outside help.</p>
+(Chapters 10–22) starts with that rollout and then covers choosing a
+platform, spreadsheets as a data store, forms, messages, documents,
+scheduled reports, approvals, privacy, reliability, documentation and
+handover, measuring value, and working with outside help.</p>
 <h2 id="how-to-read-the-colour-system">How to read the colour
 system</h2>
 <div class="objectives">
@@ -134,8 +128,9 @@ record is given.</p>
 <h2 id="testing-status-of-this-edition">Testing status of this
 edition</h2>
 <p>Prompts in this edition have <strong>not</strong> been run against
-live AI services. Each is marked untested. Record your own results on
-the test-tracking sheet supplied with the book.</p>
+live AI services. Each is marked untested. Record your own results as
+you test them: the prompt, the date, the tool, the result and any
+corrections are enough.</p>
 <h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
 <p>Copyright © 2026. All rights reserved. No part of this publication
 may be reproduced for resale. Personal use of the templates in this book
@@ -145,11 +140,10 @@ change; check each vendor’s current documentation and price page on the
 day you decide. Data-protection, security and sector rules apply to any
 automation that handles personal or financial data; take professional
 advice where needed.</p>
-<p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
-decision.</em></p>
+<p><em>Author: Sharayu Gaigole.</em></p>
 <div class="part-royal">
 <section id="chapter-1-what-no-code-automation-is" class="chapter-open">
-<h1>Chapter 1: What No-Code Automation Is</h1>
+<h1 id="sec-1">Chapter 1: What No-Code Automation Is</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 1</p>
 </div>
@@ -248,25 +242,18 @@ scores 3.</td>
 </tr>
 </tbody>
 </table>
-<p><em>Hypothetical example.</em> An owner scores three candidates:</p>
-<table style="width:100%;">
-<colgroup>
-<col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
-</colgroup>
+<p><em>Hypothetical example.</em> An owner scores three candidates
+(column headings shortened from the five points above; error cost is the
+reversed score):</p>
+<table>
 <thead>
 <tr class="header">
 <th>Process</th>
-<th>Frequency</th>
+<th>Freq.</th>
 <th>Time</th>
-<th>Data quality</th>
-<th>Error cost (reversed)</th>
-<th>Rule clarity</th>
+<th>Data</th>
+<th>Error cost</th>
+<th>Rule</th>
 <th>Total</th>
 </tr>
 </thead>
@@ -369,7 +356,7 @@ point where a person decides.</p>
 </div>
 <div class="part-royal">
 <section id="chapter-2-the-data-map" class="chapter-open">
-<h1>Chapter 2: The Data Map</h1>
+<h1 id="sec-2">Chapter 2: The Data Map</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 2</p>
 </div>
@@ -392,56 +379,51 @@ records each field, its source, its destination, and the rule that
 converts it. Building the map before the automation saves most of the
 debugging later.</p>
 <h2 id="build-the-map">Build the map</h2>
-<p>For each automation, make a table:</p>
-<table>
+<p>For each automation, make a table with one row per field and these
+columns: source app, source field, format in source, destination app,
+destination field, format required, conversion rule, and whether the
+field is required. Where every field moves between the same two apps,
+write the apps once above the table. Three rows for a web form (source)
+that feeds a sheet (destination):</p>
+<table style="width:100%;">
 <colgroup>
-<col style="width: 12%" />
-<col style="width: 12%" />
-<col style="width: 12%" />
-<col style="width: 12%" />
-<col style="width: 12%" />
-<col style="width: 12%" />
-<col style="width: 12%" />
-<col style="width: 12%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
 </colgroup>
 <thead>
 <tr class="header">
-<th>Source app</th>
 <th>Source field</th>
-<th>Format in source</th>
-<th>Destination app</th>
-<th>Destination field</th>
-<th>Format required</th>
-<th>Conversion rule</th>
+<th>Source format</th>
+<th>Sheet field</th>
+<th>Sheet format</th>
+<th>Rule</th>
 <th>Required?</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Form</td>
 <td>Full name</td>
 <td>Text</td>
-<td>Sheet</td>
 <td>Customer name</td>
 <td>Text, trimmed</td>
 <td>Trim spaces</td>
 <td>Yes</td>
 </tr>
 <tr class="even">
-<td>Form</td>
 <td>Enquiry date</td>
 <td>Date and time</td>
-<td>Sheet</td>
 <td>Date received</td>
 <td>YYYY-MM-DD</td>
 <td>Convert to date only</td>
 <td>Yes</td>
 </tr>
 <tr class="odd">
-<td>Form</td>
 <td>Budget</td>
 <td>Dropdown text</td>
-<td>Sheet</td>
 <td>Budget band</td>
 <td>One of four bands</td>
 <td>Map to band code</td>
@@ -490,11 +472,11 @@ enquiry form:</p>
 </colgroup>
 <thead>
 <tr class="header">
-<th>Source field</th>
-<th>Format in source</th>
-<th>Destination field</th>
-<th>Format required</th>
-<th>Conversion rule</th>
+<th>Form field</th>
+<th>Form format</th>
+<th>Sheet field</th>
+<th>Sheet format</th>
+<th>Rule</th>
 <th>Required?</th>
 </tr>
 </thead>

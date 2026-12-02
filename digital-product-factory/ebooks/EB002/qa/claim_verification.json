@@ -60,7 +60,7 @@
     "source": "The book's own planning rule, not a factual claim"
   },
   {
-    "match": "Reserve to keep: 30%.",
+    "match": "hours this week: [number]. Reserve to keep: 30%.",
     "status": "METHOD",
     "source": "Input line inside an untested prompt template; reader supplies own figure"
   },
@@ -105,7 +105,7 @@
     "source": "Directs to professional adviser"
   },
   {
-    "match": "Do not recalculate tax.",
+    "match": "Do not recalculate tax. Do not recommend any financial product",
     "status": "METHOD",
     "source": "Instruction inside an untested prompt template"
   },

@@ -1,6 +1,6 @@
 # Chapter 2: The Time Audit
 
-You cannot manage time you have not measured. A time audit records where your working hours actually go over a set period, usually one week. It usually surprises people: the time spent on email and messages is often larger than expected, and creative or strategic work is smaller. The audit gives you the baseline for every change in this book.
+You cannot manage time you have not measured. A time audit records where your working hours actually go over a set period, usually one week. It can show something you did not expect: for example, that email and messages take more time than you thought, or that creative or strategic work takes less. The audit gives you the baseline for every change in this book.
 
 ## How to run a one-week audit
 
@@ -13,7 +13,7 @@ A log kept on paper or in a notes app is enough. Accuracy matters more than deta
 
 ## Calculating the shares
 
-The worksheet in this package (EB008_time_audit.xlsx) calculates the total hours per category and the share of the week each one takes. The formula is simple:
+The time-audit workbook supplied with this book calculates the total hours per category and the share of the week each one takes. The formula is simple:
 
 **Share = category hours ÷ total logged hours**
 
@@ -52,7 +52,7 @@ The time-audit workbook supplied with this book contains one synthetic week of 2
 
 ## Comparing two audits
 
-The second sheet in the workbook compares a first audit with a second one, a quarter later, after changes to the message routine (Chapter 11):
+The second sheet in the workbook holds a separate synthetic example with its own figures, including an estimate of unlogged interruptions. It compares a first audit with a second one, a quarter later, after changes to the message routine (Chapter 11):
 
 | Category | First audit | Second audit | Change (points) |
 |---|---|---|---|

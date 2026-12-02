@@ -1,6 +1,6 @@
 # References
 
-Accessed 28 November 2026 unless stated. Statistics on Indian MSME AI adoption from the CII–ISB study and the OECD were NOT used: the primary pages could not be read in this production run (HTTP 403). The commencement phases of the DPDP Rules are taken from rule 1 of the Rules as published in the Gazette. Check the official Gazette, the GST portal and the relevant ministry or public-sector bank pages on the day you act.
+Sources were accessed between 28 November and 2 December 2026. Published survey figures on AI adoption by Indian MSMEs are not used in this book, because their primary sources could not be opened and checked. The commencement phases of the DPDP Rules are taken from rule 1 of the Rules as published in the Gazette. Check the official Gazette, the GST portal and the relevant ministry or public-sector bank pages on the day you act.
 
 1. Digital Personal Data Protection Act, 2023 (India). Verify the text and its commencement notifications on the official Gazette.
 2. Digital Personal Data Protection Rules, 2025 (India), G.S.R. 846(E), Gazette of India, November 2025. Rule 1 sets the commencement phases; check the Gazette for any later amendment.
@@ -10,6 +10,7 @@ Accessed 28 November 2026 unless stated. Statistics on Indian MSME AI adoption f
 6. NPCI, BHIM-UPI guidelines, safety check points: "Only sending money requires UPI PIN" (npci.org.in).
 7. Press Information Bureau, "Curbing Cyber Frauds in Digital India", 8 October 2025: national cybercrime helpline 1930 and portal cybercrime.gov.in.
 8. Central Goods and Services Tax Act, 2017 and CGST Rules, 2017 (CBIC consolidated copies): invoice particulars (rule 46), credit and debit notes (section 34), responsibility for returns (section 48), e-way bills and documents in transit (rules 138 and 138A).
+9. Google Sheets function list (support.google.com/docs/table/25273) and Microsoft's Excel functions (alphabetical) page (support.microsoft.com), accessed 2 December 2026: MAX, COUNT and IF are listed on both.
 
 # Glossary
 

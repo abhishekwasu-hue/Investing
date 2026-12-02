@@ -4,7 +4,7 @@ This guide shows a non-programmer how to design, build, test and maintain busine
 
 It assumes you can use a spreadsheet and a few business apps. It does not teach programming. It covers the data map, the trigger and action design, the AI step with its validation, the error and log design, the test matrix, the credentials rule, the running cost, and change control.
 
-**How to use it.** Read Chapters 1–3 before building anything. Build your first automation using Chapter 4, test it with the matrix in Chapter 6, and then use Chapter 10 for the rollout. Part IV (Chapters 11–22) covers choosing a platform, spreadsheets as a data store, forms, messages, documents, scheduled reports, approvals, privacy, reliability, documentation and handover, measuring value, and working with outside help.
+**How to use it.** Read Chapters 1–3 before building anything. Build your first automation using Chapter 4, test it with the matrix in Chapter 6, and then use Chapter 10 for the rollout. Part IV (Chapters 10–22) starts with that rollout and then covers choosing a platform, spreadsheets as a data store, forms, messages, documents, scheduled reports, approvals, privacy, reliability, documentation and handover, measuring value, and working with outside help.
 
 ## How to read the colour system
 
@@ -42,7 +42,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results as you test them: the prompt, the date, the tool, the result and any corrections are enough.
 
 # Copyright and disclaimer
 
@@ -50,7 +50,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 General educational guidance. Platform features, plans and prices change; check each vendor's current documentation and price page on the day you decide. Data-protection, security and sector rules apply to any automation that handles personal or financial data; take professional advice where needed.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}
@@ -114,9 +114,9 @@ Not every repetitive task is worth automating. Before building, score each candi
 | Error cost (reversed) | If the automation gets it wrong, how much harm follows? Low harm scores 3. |
 | Rule clarity | Can the rule be written in one or two plain sentences? |
 
-*Hypothetical example.* An owner scores three candidates:
+*Hypothetical example.* An owner scores three candidates (column headings shortened from the five points above; error cost is the reversed score):
 
-| Process | Frequency | Time | Data quality | Error cost (reversed) | Rule clarity | Total |
+| Process | Freq. | Time | Data | Error cost | Rule | Total |
 |---|---|---|---|---|---|---|
 | Copy web enquiries to the sheet | 3 | 2 | 3 | 3 | 3 | 14 |
 | Chase unpaid invoices | 2 | 2 | 2 | 1 | 2 | 9 |
@@ -205,13 +205,13 @@ Every automation moves data from one place to another, and the most common cause
 
 ## Build the map
 
-For each automation, make a table:
+For each automation, make a table with one row per field and these columns: source app, source field, format in source, destination app, destination field, format required, conversion rule, and whether the field is required. Where every field moves between the same two apps, write the apps once above the table. Three rows for a web form (source) that feeds a sheet (destination):
 
-| Source app | Source field | Format in source | Destination app | Destination field | Format required | Conversion rule | Required? |
-|---|---|---|---|---|---|---|---|
-| Form | Full name | Text | Sheet | Customer name | Text, trimmed | Trim spaces | Yes |
-| Form | Enquiry date | Date and time | Sheet | Date received | YYYY-MM-DD | Convert to date only | Yes |
-| Form | Budget | Dropdown text | Sheet | Budget band | One of four bands | Map to band code | No |
+| Source field | Source format | Sheet field | Sheet format | Rule | Required? |
+|---|---|---|---|---|---|
+| Full name | Text | Customer name | Text, trimmed | Trim spaces | Yes |
+| Enquiry date | Date and time | Date received | YYYY-MM-DD | Convert to date only | Yes |
+| Budget | Dropdown text | Budget band | One of four bands | Map to band code | No |
 
 Fill every row before building. A field with no conversion rule is a field that will fail.
 
@@ -245,7 +245,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 *Hypothetical example.* The map for a tutoring agency's enquiry form:
 
-| Source field | Format in source | Destination field | Format required | Conversion rule | Required? |
+| Form field | Form format | Sheet field | Sheet format | Rule | Required? |
 |---|---|---|---|---|---|
 | Name | Text | Contact name | Text, trimmed | Trim spaces | Yes |
 | Email | Text | Email | Valid email | Lower case; reject if no "@" and domain | Yes |

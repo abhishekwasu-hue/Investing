@@ -1,6 +1,6 @@
 # Chapter 17: Stock and Cost Records for Product Businesses
 
-The earlier chapters work for any business. A business that buys or makes goods to sell has an extra set of records to keep: what stock it holds, what that stock cost, and what happened to it. Without these records, the books cannot show the true cost of what was sold, and the margin (Chapter 12) is unreliable. This chapter covers the records and controls. How stock is valued and reported in your accounts follows rules your accountant applies; the companion book *AI Automation for Retail Businesses* in this set covers stock operations, such as reorder points, in depth.
+The earlier chapters work for any business. A business that buys or makes goods to sell has an extra set of records to keep: what stock it holds, what that stock cost, and what happened to it. Without these records, the books cannot show the true cost of what was sold, and the margin (Chapter 12) is unreliable. This chapter covers the records and controls. How stock is valued and reported in your accounts follows rules your accountant applies; the companion book *AI Automation for Retail Businesses* in this set, sold separately, covers stock operations, such as reorder points, in depth.
 
 ## The stock records you need
 
@@ -24,7 +24,7 @@ A count compares what the records say you hold with what is physically there. Sm
 4. **Investigate** differences above a value threshold before adjusting: a miscount, an unrecorded sale, a return not entered, or loss.
 5. **Adjust** the records only with an approved note, and keep the count sheet as the document.
 
-The count-variance sheet in the workbook supplied with *AI Automation for Retail Businesses* uses this method with a value threshold.
+The count-variance sheet in the workbook supplied with *AI Automation for Retail Businesses* (sold separately) uses this method with a value threshold.
 
 ## Cost of goods sold, in principle
 

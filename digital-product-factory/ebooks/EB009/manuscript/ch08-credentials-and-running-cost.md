@@ -16,11 +16,13 @@ Many platforms charge by runs, tasks, operations or executions. The unit differs
 
 **Monthly units = runs per month × billable steps per run**
 
-**Monthly cost = monthly units ÷ units included in plan × plan price, or the overage rate on units above the included amount**
+**Monthly cost = plan price + (monthly units − units included in the plan) × overage rate**
+
+The second part applies only when monthly units exceed the included units; otherwise the cost is the plan price. If your plan is priced differently, for example in fixed tiers with no overage rate, use the rule stated on its price page instead.
 
 Keep the calculation with the design card. Recalculate when the plan, the volume or the number of steps changes.
 
-The worksheet in this package (EB009_cost_and_test_log.xlsx) includes a cost calculator with the formulas. Enter your platform's own figures; the book does not provide any.
+The cost and test log workbook supplied with this book (EB009_cost_and_test_log.xlsx) includes a cost calculator with the formulas. Enter your platform's own figures; the book does not provide any.
 
 **Prompt (untested in this environment):**
 

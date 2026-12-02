@@ -20,7 +20,8 @@ def classify(b):
     Owner definition, with these rules (revised 1 Dec 2026 after review 0fd2782):
     - anchors change only on a chapter or appendix HEADING line (start of line, followed by a colon),
       so cross-references such as "(Chapter 7)" do not move the anchor;
-    - every page before the first chapter heading is front matter and excluded;
+    - every page before the first chapter heading is front matter and excluded (contents pages, which list three or
+      or more chapter headings, are never taken as the first chapter heading);
     - back matter (references, glossary) is excluded: a page that starts with it is excluded, and when the
       heading appears mid-page, that page is classified normally and every later page is excluded;
     - pages with fewer than 45 words and no image are near-blank and excluded;
@@ -34,7 +35,8 @@ def classify(b):
         w_mm = round(float(p.mediabox.width) * 25.4 / 72, 1); h_mm = round(float(p.mediabox.height) * 25.4 / 72, 1)
         words = len(t.split()); img = len(p.images) > 0
         heads = HEAD.findall(t)
-        if heads and i > 2:
+        toc_page = anchor is None and len(heads) >= 3   # contents page lists several chapter headings: not a chapter start
+        if heads and i > 2 and not toc_page:
             m = [x for x in HEAD.finditer(t)][-1]
             line = t[m.start():].split("\n")[0]
             anchor = line.replace("\ue092", ":").strip()[:60]

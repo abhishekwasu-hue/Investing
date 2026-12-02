@@ -1,6 +1,6 @@
 # Chapter 16: Payroll Records and Controls
 
-Paying people correctly is one of the most regulated activities in any business. Pay calculations, deductions, filings and payment dates are governed by employment and tax rules that vary by country and change often. This chapter does not explain those rules and gives no payroll, tax or employment advice. Most small businesses use a qualified payroll provider or accountant to run payroll. What the business itself must do well is keep accurate records, send correct information on time, and control the payments. That is what this chapter covers.
+Paying people correctly is one of the most regulated activities in any business. Pay calculations, deductions, filings and payment dates are governed by employment and tax rules that vary by country and can change. This chapter does not explain those rules and gives no payroll, tax or employment advice. Many small businesses use a qualified payroll provider or accountant to run payroll. What the business itself must do well is keep accurate records, send correct information on time, and control the payments. That is what this chapter covers.
 
 ## Who does what
 
@@ -35,7 +35,7 @@ Only then is payment released, by the person with that authority, as part of a c
 
 ## Privacy
 
-Payroll records contain some of the most sensitive personal data a business holds: pay, bank details, identity numbers, and sometimes health or family information related to absences. Restrict access to the people who need it, store records securely, send them only by channels agreed with your provider, and never paste them into AI tools that are not approved for that data. Retention periods for payroll records are set by law in many countries; confirm them with your adviser and record them in your records table.
+Payroll records contain some of the most sensitive personal data a business holds: pay, bank details, identity numbers, and sometimes health or family information related to absences. Restrict access to the people who need it, store records securely, send them only by channels agreed with your provider, and never paste them into AI tools that are not approved for that data. Retention periods for payroll records are often set in law or by the tax authority (the UK and US tax authorities, for example, each publish a minimum period); confirm the periods that apply to you with your adviser and record them in your records table.
 
 ## Recording payroll in the books
 

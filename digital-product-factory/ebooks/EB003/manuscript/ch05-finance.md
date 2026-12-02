@@ -1,6 +1,6 @@
 # Chapter 5: Finance Workflows
 
-These workflows support money work: matching documents, drafting reminders, explaining movements and checking arithmetic. They do not decide tax treatment, payroll, credit or investment. Every output that affects a payment or a filing goes to a person, and anything that needs professional judgement is marked for review by a qualified accountant or adviser. EB006 covers bookkeeping in depth; EB001 Chapter 9 covers general finance.
+These workflows support money work: matching documents, drafting reminders, explaining movements and checking arithmetic. They do not decide tax treatment, payroll, credit or investment. Every output that affects a payment or a filing goes to a person, and anything that needs professional judgement is marked for review by a qualified accountant or adviser. *AI for Accounting & Business Finance* covers bookkeeping in depth; *AI for Small Business Owners*, Chapter 9 covers general finance.
 
 ## 41. Invoice-to-purchase-order match
 

@@ -1,6 +1,6 @@
 # Chapter 10: Rollout and the Automation Portfolio
 
-Automation is most useful as a portfolio: a set of automations, each with a design card, a test record and an owner, managed together. This final chapter sets out a 90-day rollout that adds automations one at a time, and a portfolio review that decides what to keep, change or retire.
+Automation is most useful as a portfolio: a set of automations, each with a design card, a test record and an owner, managed together. This chapter sets out a 90-day rollout that adds automations one at a time, and a portfolio review that decides what to keep, change or retire.
 
 ## The 90-day rollout
 
@@ -38,7 +38,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 *Hypothetical example.* A business with four automations at its quarterly review:
 
-| Automation | Status | Exception rate | Monthly cost | Net time saved per month | Decision |
+| Name | Status | Exception rate | Monthly cost | Net time saved per month | Decision |
 |---|---|---|---|---|---|
 | Enquiry intake | Live | 5.0% | Within plan | 19.2 h | Keep |
 | Availability confirmation | Live | 11.7% | Within plan | 6 h | Change: fix free-text calendar field |

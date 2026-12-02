@@ -1,6 +1,6 @@
 # Chapter 7: Money for a Solo Operator
 
-This chapter is general educational guidance on managing money in a one-person business. It does not give tax, accounting, legal or investment advice. Registration, invoicing rules, tax treatment, insurance and any retirement or investment decisions depend on your jurisdiction and your situation. Consult a qualified professional before acting on these matters. EB001 Chapter 9 and EB006 cover bookkeeping in more depth.
+This chapter is general educational guidance on managing money in a one-person business. It does not give tax, accounting, legal or investment advice. Registration, invoicing rules, tax treatment, insurance and any retirement or investment decisions depend on your jurisdiction and your situation. Consult a qualified professional before acting on these matters. *AI for Small Business Owners*, Chapter 9 and *AI for Accounting & Business Finance* cover bookkeeping in more depth.
 
 ## Three money accounts, even if one bank
 
@@ -84,7 +84,7 @@ Set the buffer target as a number of months of fixed costs. If fixed costs are 3
 
 ## The monthly money review
 
-Once a month, spend 30 minutes on five checks: cash received against invoices issued; the three pool balances; invoices overdue and the reminder stage of each (EB003, workflow 42, if you use it); any price below your floor in the month's work; and next month's known costs. Write one decision from the review, even if the decision is "no change".
+Once a month, spend 30 minutes on five checks: cash received against invoices issued; the three pool balances; invoices overdue and the reminder stage of each (*100 Practical AI Workflows for Business*, workflow 42, if you use it); any price below your floor in the month's work; and next month's known costs. Write one decision from the review, even if the decision is "no change".
 
 ## Checklist
 

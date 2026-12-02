@@ -17,7 +17,7 @@ For each candidate tool, record:
 
 ## Cost in use
 
-The monthly cost of a tool is the subscription plus all usage charges, plus the time spent checking its output. Calculate it with the worksheet in this package (EB010_rupee_cost_worksheet.xlsx), entering each figure from the vendor's page with the date.
+The monthly cost of a tool is the subscription plus all usage charges, plus the time spent checking its output. Calculate it with the rupee cost worksheet supplied with this book (Appendix A shows how it works), entering each figure from the vendor's page with the date.
 
 **Prompt (untested in this environment):**
 

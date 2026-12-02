@@ -1,0 +1,122 @@
+[
+  {
+    "match": "all appear on Google's Sheets function list (accessed 2 December 2026)",
+    "status": "VERIFIED",
+    "source": "https://support.google.com/docs/table/25273 (accessed 2 Dec 2026): IF, OR, COUNT, COUNTIF, MEDIAN, SUMPRODUCT all listed. Register row 2; sentence rewritten (array formula stated as tested in LibreOffice Calc only)."
+  },
+  {
+    "match": "in older Excel versions, confirm it with Ctrl+Shift+Enter",
+    "status": "VERIFIED",
+    "source": "https://support.microsoft.com/en-us/office/guidelines-and-examples-of-array-formulas-7d94a64e-3ff3-4686-9372-ecfd5caa57c7 (accessed 2 Dec 2026) (legacy CSE entry vs dynamic arrays confirmed with Enter); https://support.google.com/docs/answer/3093275 (accessed 2 Dec 2026) (Ctrl+Shift+Enter adds ARRAYFORMULA). Register row 3; rewritten. Behaviour of this formula in Excel/Google Sheets remains untested and the text says so."
+  },
+  {
+    "match": "The function names are confirmed on Google's function list, but the array",
+    "status": "VERIFIED",
+    "source": "https://support.google.com/docs/table/25273 (accessed 2 Dec 2026): MEDIAN and COUNT listed. Register row 9; rewritten; untested array/blank behaviour stated as a limitation."
+  },
+  {
+    "match": "Seasonal peaks (tax deadlines) would test the standard",
+    "status": "HYPOTHETICAL",
+    "source": "Appendix B case B1, labelled hypothetical. Register row 11."
+  },
+  {
+    "match": "\"Can you help with our group's international tax filings?\"",
+    "status": "HYPOTHETICAL",
+    "source": "Labelled hypothetical enquiry C (scored example). Register row 13."
+  },
+  {
+    "match": "Remedies follow the authority table and are consistent with consumer law",
+    "status": "METHOD",
+    "source": "Checklist item: the book's own process; the chapter directs readers to check the consumer rules for their market. Register row 22."
+  },
+  {
+    "match": "They published a standard they had already met at least 80% of the time",
+    "status": "HYPOTHETICAL",
+    "source": "Appendix B case B1, labelled hypothetical; the 80% rule is the book's own method (Ch 6). Register row 10."
+  },
+  {
+    "match": "Overall, 6 of 40 qualified leads became customers, a 15% conversion.",
+    "status": "HYPOTHETICAL",
+    "source": "Figures labelled hypothetical; arithmetic 6/40 = 15% recomputed (WORKED_ARITHMETIC_CHECK). Register row 14."
+  },
+  {
+    "match": "Set a target you have achieved at least 80% of the time in that baseline.",
+    "status": "METHOD",
+    "source": "The book's own standard-setting rule, not a factual claim. Register row 15."
+  },
+  {
+    "match": "The one case outside its standard is a Priority case answered in 30 hours",
+    "status": "HYPOTHETICAL",
+    "source": "Synthetic tracker data, labelled; matches tracker C06 (30 > 24). Register row 16."
+  },
+  {
+    "match": "Notice that the Standard tier contains one case of 60 hours.",
+    "status": "HYPOTHETICAL",
+    "source": "Synthetic tracker data, labelled; matches tracker C03 (60 <= 72). Register row 17."
+  },
+  {
+    "match": "The owner introduced a Priority tier for students with a lesson within 48 hours.",
+    "status": "HYPOTHETICAL",
+    "source": "Labelled hypothetical example (Tempo Studio, fictional). Register row 18."
+  },
+  {
+    "match": "at a 40% gross margin, a 10% discount requires about a third more sales",
+    "status": "METHOD",
+    "source": "Arithmetic, not a sourced fact: 0.40/(0.40-0.10) = 1.333, now shown in the sentence; recorded in WORKED_ARITHMETIC_CHECK. Internal code 'EB004' replaced by the companion book title. Register row 20."
+  },
+  {
+    "match": "Separate observed from caused.** A measure moving after a change",
+    "status": "METHOD",
+    "source": "The book's own dashboard rule. Register row 23."
+  },
+  {
+    "match": "Use them for coaching privately and constructively",
+    "status": "METHOD",
+    "source": "The book's own coaching advice. Register row 24."
+  },
+  {
+    "match": "Customer email should arrive in a shared inbox that the team can see",
+    "status": "METHOD",
+    "source": "The book's own operating advice. Register row 26."
+  },
+  {
+    "match": "A hypothetical two-person home-renovation firm",
+    "status": "HYPOTHETICAL",
+    "source": "Labelled hypothetical. Register row 12 (already HYPOTHETICAL)."
+  },
+  {
+    "match": "A sample is meant to show patterns, not to grade individuals",
+    "status": "METHOD",
+    "source": "The book's own sampling advice. Register row 19 (register said HYPOTHETICAL)."
+  },
+  {
+    "match": "refunds, repairs and replacements are set by law in many countries",
+    "status": "QUALIFIED",
+    "source": "General statement with 'in many countries' and an instruction to check the rules that apply; no specific statute asserted. Register row 21."
+  },
+  {
+    "match": "Coaching uses specific examples, privately; system changes are logged",
+    "status": "METHOD",
+    "source": "Checklist item. Register row 25."
+  },
+  {
+    "match": "Some customers prefer messaging apps for quick questions.",
+    "status": "QUALIFIED",
+    "source": "Not in register; found in page review. 'Many' changed to 'Some'; no statistic asserted."
+  },
+  {
+    "match": "is exactly the kind of gap behind the \"promise not kept\" complaints",
+    "status": "QUALIFIED",
+    "source": "Not in register; unsupported 'most common cause' ranking removed."
+  },
+  {
+    "match": "Existing customers already know you and your work",
+    "status": "QUALIFIED",
+    "source": "Not in register; unsupported 'most likely to buy again' claim removed."
+  },
+  {
+    "match": "They damage the trust that account care builds.",
+    "status": "QUALIFIED",
+    "source": "Not in register; unsupported comparison 'cost more trust than they win in sales' removed."
+  }
+]

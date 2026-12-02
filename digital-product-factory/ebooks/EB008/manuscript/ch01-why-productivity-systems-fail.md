@@ -58,7 +58,7 @@ The session takes about forty minutes. Nothing remains as "maybe later". The nin
 
 ## A hypothetical example
 
-*A hypothetical independent translator ("Elif Demir", a fictional name) had her tasks in five places. In a week she counted 67 open items, many duplicated across places. She moved everything to one inbox and applied the four outcomes. Within the week, 22 items were dropped and 19 were scheduled; the remaining items were done or delegated.*
+*A hypothetical independent tutor ("Elif Demir", a fictional name) had her tasks in five places. In a week she counted 58 open items, many duplicated across places. She moved everything to one inbox and applied the four outcomes. Within the week, 22 items were dropped and 19 were scheduled; the remaining items were done or delegated.*
 
 The numbers belong to the example only.
 

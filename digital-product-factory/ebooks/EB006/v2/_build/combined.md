@@ -44,7 +44,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results as you test them: the prompt, the date, the tool, the result and any corrections are enough.
 
 # Copyright and disclaimer
 
@@ -52,7 +52,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 General educational guidance only. Not tax, accounting, legal or financial advice. Tax rules, accounting standards and reporting obligations differ by jurisdiction and change. Consult a qualified accountant or tax adviser before filing, before preparing statutory accounts, and before any tax decision.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}
@@ -77,7 +77,7 @@ Learning objectives
 
 Bookkeeping is the discipline of recording every money movement in your business accurately, consistently and in a way you can later prove. It is not the same as tax preparation, and it is not the same as financial analysis. Good bookkeeping makes both possible: it gives an accountant reliable records, and it gives you a true picture of cash and profit.
 
-AI tools can help with the repetitive parts of bookkeeping. They cannot decide what a transaction is for, whether a cost is allowable for tax, or whether a record is complete. This chapter lays the foundations: the records you need, the chart of accounts that organises them, and the control rules that stop errors compounding.
+AI tools can help with the repetitive parts of bookkeeping. They should not be left to decide what a transaction is for, whether a cost is allowable for tax, or whether a record is complete. This chapter lays the foundations: the records you need, the chart of accounts that organises them, and the control rules that stop errors compounding.
 
 ## The core records
 
@@ -596,7 +596,7 @@ The reconciliation is a sum. For example, with hypothetical figures in no curren
 
 Check the subtraction yourself. A reconciliation whose difference is not zero is not complete, even if the tool reports that it is.
 
-The worksheet in this package (EB006_reconciliation_and_aging.xlsx) recalculates the adjusted balance and the difference with formulas. Test it on your own statement before relying on it.
+The workbook supplied with this book (EB006_reconciliation_and_aging.xlsx) recalculates the adjusted balance and the difference with formulas. Test it on your own statement before relying on it.
 
 ## Matching with AI
 
@@ -753,7 +753,7 @@ Invoices must follow the invoicing rules that apply in your jurisdiction. Those 
 
 An aging report groups unpaid invoices by how long they have been overdue. A simple version has four buckets: current, 1–30 days overdue, 31–60 days, and over 60 days. The report answers two questions: how much is owed, and how old is it.
 
-The worksheet in this package (EB006_reconciliation_and_aging.xlsx) calculates days overdue and the bucket totals with formulas. Check the total equals the sum of the open invoices.
+The workbook supplied with this book (EB006_reconciliation_and_aging.xlsx) calculates days overdue and the bucket totals with formulas. Check the total equals the sum of the open invoices.
 
 ## Collection routine
 
@@ -796,7 +796,7 @@ The receivables sheet in the workbook ages five synthetic invoices against an as
 | Over 60 days overdue | 1,100 | 33.8% |
 | **Total** | **3,250** | **100%** |
 
-*Synthetic data from the workbook.* More than a third of the money owed is over 60 days late. The owner's first action is not a general reminder to everyone, but a personal call about the two oldest invoices, recorded in the collection log.
+*Synthetic data from the workbook; shares are rounded to one decimal, so they add to 99.9%.* More than a third of the money owed is over 60 days late. The owner's first action is not a general reminder to everyone, but a personal call about the two oldest invoices, recorded in the collection log.
 
 ## A collection routine with stages
 
@@ -960,7 +960,7 @@ Paying suppliers in a fixed run, rather than one at a time, makes control possib
 
 Requests to change a supplier's bank details are a common route for fraud: an email that appears to come from a real supplier asks you to pay a new account. Never act on a bank-detail change received only by email or message. Confirm it by calling the supplier on a number you already hold (not one given in the request), record who confirmed it and when, and have a second person approve the change before the next payment. Chapter 13 covers this and other fraud risks in more detail.
 
-## A duplicate payment check
+## The duplicate check, worked through
 
 Before each run, sort the list by supplier and amount and look for pairs. *Synthetic example:* two lines for the same cleaning supplier, same amount, invoice numbers 2045 and 2045A. On checking, 2045A is a copy re-sent with a corrected address. One is removed from the run, and the duplicate is recorded in the payables log.
 
@@ -1051,7 +1051,7 @@ PART III · CHAPTER 7
 Learning objectives
 :::
 
-- Run the month-end close in three working days.
+- Run the month-end close on a fixed calendar in the first working days of the month.
 - Use a close checklist with owners and sign-off.
 - Apply controls for separation of duties and locked periods.
 :::
@@ -1215,7 +1215,7 @@ PART III · CHAPTER 8
 Learning objectives
 :::
 
-- Build a four-page reporting pack with defined figures.
+- Build a reporting pack of five pages or fewer with defined figures.
 - Report cash movement as well as profit.
 - Write commentary that quotes its figures.
 :::
@@ -1240,7 +1240,7 @@ Define each figure once and keep the definition in the pack. Changing a definiti
 
 Cash is not profit. An invoice raised this month may be paid next month; a large purchase may be paid before any sale is recorded. A cash view shows what actually moved through the bank. Use it for planning payments and for the owner's personal decisions about drawings, with professional advice where needed.
 
-The worksheet in this package (EB006_reconciliation_and_aging.xlsx) includes a monthly cash-movement table with formulas. Check the closing balance formula by hand for the first month.
+The workbook supplied with this book (EB006_reconciliation_and_aging.xlsx) includes a monthly cash-movement table with formulas. Check the closing balance formula by hand for the first month.
 
 ## Commentary with AI
 
@@ -1352,7 +1352,7 @@ Key takeaways
 Practical assignment
 :::
 
-Build a four-page synthetic pack from two months of figures and write three sentences of commentary with the arithmetic shown.
+Build a synthetic reporting pack of five pages or fewer from two months of figures and write three sentences of commentary with the arithmetic shown.
 :::
 :::
 :::
@@ -1718,7 +1718,7 @@ Variance = actual − budget. Express it both as an amount and as a percentage o
 
 | Line | Budget | Actual | Variance | Variance % | Over the threshold? |
 |---|---|---|---|---|---|
-| Software subscriptions | 2,600 | 3,000 | +400 | +15.4% | Yes (above 10%) |
+| Software | 2,600 | 3,000 | +400 | +15.4% | Yes (above 10%) |
 | Travel | 2,000 | 1,800 | −200 | −10.0% | No (a saving, at the threshold) |
 
 *Synthetic figures for one quarter.* For costs, a positive variance means you spent more than planned. Decide a threshold in advance — for example, any line more than 10% above or below budget — and explain every line that crosses it. A large under-spend needs an explanation too: it may be a saving, or a bill that has not been recorded yet. If you want a ready template, any spreadsheet with budget, actual, variance and variance % columns will do.
@@ -1840,6 +1840,7 @@ The books record what happened. Two simple calculations turn those records into 
 ## Gross margin
 
 **Gross profit = sales − direct costs.**
+
 **Gross margin = gross profit ÷ sales.**
 
 *Worked example (synthetic):* in a year, a business has sales of 50,000 and direct costs (materials and subcontractors) of 30,000. Gross profit is 20,000 and the gross margin is 20,000 ÷ 50,000 = 40%.
@@ -1852,14 +1853,16 @@ Overheads come next. Continuing the example, if overheads are 12,000:
 
 **Operating profit = gross profit − overheads = 20,000 − 12,000 = 8,000,** which is 16% of sales.
 
-This is a simplified management view. Statutory accounts, tax calculations and the treatment of items such as equipment, loans and owner's drawings follow rules that differ by country; your accountant prepares or reviews those. Use the management view to understand the business, not as a tax figure.
+This is a simplified management view. Statutory accounts, tax calculations and the treatment of items such as equipment, loans and owner's drawings follow rules that can differ by country; your accountant prepares or reviews those. Use the management view to understand the business, not as a tax figure.
 
 ## Break-even
 
 Break-even is the level of sales at which the money left from each sale after its variable costs exactly covers the fixed costs, so operating profit is zero. The standard calculation uses the contribution margin ratio:
 
 **Contribution margin = sales − variable costs.**
+
 **Contribution margin ratio = contribution margin ÷ sales.**
+
 **Break-even sales = fixed costs ÷ contribution margin ratio.**
 
 In this book's simple example, the direct costs (materials and subcontractors) are treated as fully variable and the overheads as fully fixed, so the contribution margin ratio equals the gross margin of 40%, and break-even sales are 12,000 ÷ 0.40 = 30,000 a year. That equality holds only under those assumptions. In a real business some direct costs are partly fixed (a salaried production worker), some overheads rise with sales (card fees, delivery), and the mix of products changes the margin. Separate fixed and variable costs before calculating, ideally with your accountant, and recalculate when the mix changes. If the contribution margin ratio is zero or negative, there is no break-even level of sales: each sale adds to the loss, and pricing or costs must change first.
@@ -1878,7 +1881,7 @@ In this book's simple example, the direct costs (materials and subcontractors) a
 
 ## Margin by product or service
 
-The overall margin can hide differences. If your records allow, calculate gross margin for each main product or service, using the direct costs that belong to it. The results often surprise owners: the service that feels busiest may have the lowest margin. Use the results to question pricing (the companion book *AI Marketing Playbook* in this set shows how discounts affect margin) and to decide where to focus, not to drop a line without considering what it contributes to overheads and customer relationships.
+The overall margin can hide differences. If your records allow, calculate gross margin for each main product or service, using the direct costs that belong to it. The results often surprise owners: the service that feels busiest may have the lowest margin. Use the results to question pricing (the companion book *AI Marketing Playbook* in this set, sold separately, shows how discounts affect margin) and to decide where to focus, not to drop a line without considering what it contributes to overheads and customer relationships.
 
 ## Limits of these calculations
 
@@ -2340,7 +2343,7 @@ Learning objectives
 
 :::
 
-Paying people correctly is one of the most regulated activities in any business. Pay calculations, deductions, filings and payment dates are governed by employment and tax rules that vary by country and change often. This chapter does not explain those rules and gives no payroll, tax or employment advice. Most small businesses use a qualified payroll provider or accountant to run payroll. What the business itself must do well is keep accurate records, send correct information on time, and control the payments. That is what this chapter covers.
+Paying people correctly is one of the most regulated activities in any business. Pay calculations, deductions, filings and payment dates are governed by employment and tax rules that vary by country and can change. This chapter does not explain those rules and gives no payroll, tax or employment advice. Many small businesses use a qualified payroll provider or accountant to run payroll. What the business itself must do well is keep accurate records, send correct information on time, and control the payments. That is what this chapter covers.
 
 ## Who does what
 
@@ -2375,7 +2378,7 @@ Only then is payment released, by the person with that authority, as part of a c
 
 ## Privacy
 
-Payroll records contain some of the most sensitive personal data a business holds: pay, bank details, identity numbers, and sometimes health or family information related to absences. Restrict access to the people who need it, store records securely, send them only by channels agreed with your provider, and never paste them into AI tools that are not approved for that data. Retention periods for payroll records are set by law in many countries; confirm them with your adviser and record them in your records table.
+Payroll records contain some of the most sensitive personal data a business holds: pay, bank details, identity numbers, and sometimes health or family information related to absences. Restrict access to the people who need it, store records securely, send them only by channels agreed with your provider, and never paste them into AI tools that are not approved for that data. Retention periods for payroll records are often set in law or by the tax authority (the UK and US tax authorities, for example, each publish a minimum period); confirm the periods that apply to you with your adviser and record them in your records table.
 
 ## Recording payroll in the books
 
@@ -2463,7 +2466,7 @@ Learning objectives
 
 :::
 
-The earlier chapters work for any business. A business that buys or makes goods to sell has an extra set of records to keep: what stock it holds, what that stock cost, and what happened to it. Without these records, the books cannot show the true cost of what was sold, and the margin (Chapter 12) is unreliable. This chapter covers the records and controls. How stock is valued and reported in your accounts follows rules your accountant applies; the companion book *AI Automation for Retail Businesses* in this set covers stock operations, such as reorder points, in depth.
+The earlier chapters work for any business. A business that buys or makes goods to sell has an extra set of records to keep: what stock it holds, what that stock cost, and what happened to it. Without these records, the books cannot show the true cost of what was sold, and the margin (Chapter 12) is unreliable. This chapter covers the records and controls. How stock is valued and reported in your accounts follows rules your accountant applies; the companion book *AI Automation for Retail Businesses* in this set, sold separately, covers stock operations, such as reorder points, in depth.
 
 ## The stock records you need
 
@@ -2487,7 +2490,7 @@ A count compares what the records say you hold with what is physically there. Sm
 4. **Investigate** differences above a value threshold before adjusting: a miscount, an unrecorded sale, a return not entered, or loss.
 5. **Adjust** the records only with an approved note, and keep the count sheet as the document.
 
-The count-variance sheet in the workbook supplied with *AI Automation for Retail Businesses* uses this method with a value threshold.
+The count-variance sheet in the workbook supplied with *AI Automation for Retail Businesses* (sold separately) uses this method with a value threshold.
 
 ## Cost of goods sold, in principle
 
@@ -2672,7 +2675,7 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB006_reconciliation_and_aging.xlsx, sheets Reconciliation, Receivables aging, Cash movement
+**Tool:** Excel or Google Sheets, with the workbook EB006_reconciliation_and_aging.xlsx supplied with this book (sheets Reconciliation, Receivables aging and Cash movement).
 
 **Functions used and their verification:** Addition, subtraction, IF, COUNT, ROUND, MAX and SUMIF. All five named functions appear in Google Sheets' official function list, and SUMIF is documented for current versions of Excel.
 
@@ -2696,7 +2699,7 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 **6. Expected output.** B5 = 12,050; B7 = 0; B8 = Reconciled. Aging buckets: Current 450 (INV-1004); 1-30 days 500 (INV-1001); 31-60 days 1,200 (INV-1002); over 60 days 1,100 (INV-1003 and INV-1005); total 3,250; check YES. Cash movement closing month 3 = 10,600. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: B5, B7, B8, the bucket totals, D13 and E4 match the expected values (pass). Deposit in transit blank: B8 = INCOMPLETE INPUT (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md. SUMIF was exercised by that recalculation in LibreOffice only.
+**7. Actual tested output.** The workbook was recalculated in LibreOffice on 29 Nov 2026. Normal case: B5, B7, B8, the bucket totals, D13 and E4 match the expected values (pass). Deposit in transit blank: B8 = INCOMPLETE INPUT (pass). SUMIF was exercised by that recalculation, in LibreOffice only.
 
 **8. Common errors and edge cases.** Entering outstanding payments as negative makes B5 wrong: enter them as positive. A difference that is not zero must be explained item by item with its document, not forced to zero. Dates typed as text are not reliable: depending on the spreadsheet and its regional settings, a text date may be read as a date or may show #VALUE! in Days overdue and Bucket. An invoice with an error drops out of the bucket totals, and the check in D13 shows NO. Enter every due date and the as-of date as real dates, and do not use the totals until D13 shows YES. The status rounds the difference to two decimals. If your currency uses a different number of decimal places, change the 2 in ROUND(B7,2) to match.
 
@@ -2709,7 +2712,7 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 All case studies are hypothetical. Names, businesses and figures are invented to illustrate the methods in this book and do not describe real results. None of them is tax, accounting or legal advice. Each case shows the problem, what the owner did, what the owner's own records showed, and the limits of what those records can prove.
 
-## B1. A small café closes its month in three days
+## B1. A small café closes its month in five working days
 
 **Original problem and existing process.** A hypothetical café closed its books irregularly, often weeks after month end, so the owner rarely knew the month's results in time to act.
 
@@ -2772,7 +2775,15 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 # References
 
-Accessed 28 November 2026. This book contains no market statistics and no tax, legal or accounting-standard citations. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Tax rules, invoicing rules, record-keeping periods and reporting obligations differ by jurisdiction; obtain them from a qualified professional or the official tax authority for your country before acting on them.
+This book contains no market statistics. The official tax pages below are cited only as examples that local rules exist, not as rules for your business. The sources below support the specific points named; each was accessed on 2 December 2026.
+
+- Google Sheets function list (IF, COUNT, ROUND, MAX and SUMIF, Appendix A): https://support.google.com/docs/table/25273
+- Microsoft Support, SUMIF function (Appendix A): https://support.microsoft.com/en-us/office/sumif-function-169b8c99-c05c-4483-a712-1697a653039b
+- OpenAI Help Center, "Does ChatGPT tell the truth?" (AI tools can sound confident while wrong, Chapter 2): https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+- GOV.UK, VAT Notice 700, section 16 (an example of local invoicing rules, Chapter 5): https://www.gov.uk/guidance/vat-guide-notice-700
+- GOV.UK, PAYE for employers: keeping records, and IRS, Employment Tax Recordkeeping (examples of payroll record retention periods, Chapter 16): https://www.gov.uk/paye-for-employers/keeping-records and https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-recordkeeping
+
+Tax rules, invoicing rules, record-keeping periods and reporting obligations differ by jurisdiction; obtain them from a qualified professional or the official tax authority for your country before acting on them.
 
 # Glossary
 

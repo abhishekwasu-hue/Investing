@@ -30,7 +30,7 @@ Decide how long each kind of data is kept, with your adviser, and write it on th
 
 ## When something goes wrong
 
-If personal data is sent to the wrong person or system, or an account is compromised, act quickly: stop the automation, record what happened and which data was involved, and take advice on whether you must tell the people affected or an authority. Some laws set short time limits for notification. Then fix the cause and add a matrix case so it cannot recur unnoticed.
+If personal data is sent to the wrong person or system, or an account is compromised, act quickly: stop the automation, record what happened and which data was involved, and take advice on whether you must tell the people affected or an authority. Some laws set short time limits for notification: in the UK, for example, a notifiable breach must be reported to the regulator within 72 hours of becoming aware of it (see References). Then fix the cause and add a matrix case so it cannot recur unnoticed.
 
 ## Hypothetical example
 

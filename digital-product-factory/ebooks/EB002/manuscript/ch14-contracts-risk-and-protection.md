@@ -28,7 +28,7 @@ The table lists the areas most service agreements cover. The right-hand column g
 AI tools add a specific risk for solo operators: client material pasted into a tool may be handled under the tool's terms, not yours. Before using any AI tool on client work, check three things.
 
 1. **The contract.** Does it restrict where client data may be processed, or require consent for third-party tools?
-2. **The tool's terms and settings.** What does the vendor say about training, retention and access for your plan? Record the date you checked (EB001 Chapter 13).
+2. **The tool's terms and settings.** What does the vendor say about training, retention and access for your plan? Record the date you checked (*AI for Small Business Owners*, Chapter 13).
 3. **The data itself.** Can the task be done with redacted or synthetic text? If so, redact first.
 
 When the answer to the first question is unclear, ask the client in writing before using the tool on their material, and record the answer. Some clients will prefer that you do not use AI tools on their work; that is their decision.
@@ -45,7 +45,7 @@ Keep the policy documents and renewal dates with your records (Chapter 10).
 
 ## Payment risk
 
-Late or missing payment hits a solo operator's cash directly, and much of the risk is within your control. Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepted, not at month end; and follow a fixed reminder sequence (EB003 workflow 42, if you use it). Track the days from invoice to payment for every client. A client whose payments are consistently late is a risk to your cash flow, whatever the value of the work.
+Late or missing payment hits a solo operator's cash directly, and much of the risk is within your control. Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepted, not at month end; and follow a fixed reminder sequence (*100 Practical AI Workflows for Business*, workflow 42, if you use it). Track the days from invoice to payment for every client. A client whose payments are consistently late is a risk to your cash flow, whatever the value of the work.
 
 ## A simple risk register
 

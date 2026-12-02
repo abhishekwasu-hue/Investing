@@ -1,6 +1,6 @@
 # Chapter 10: The 90-Day Rollout
 
-This final chapter brings the earlier chapters into one plan for an Indian MSME. It is designed for an owner with a small team, and it introduces one process at a time, with a check at the end of each phase. Adjust the dates to your business; keep the order.
+This chapter brings the earlier chapters into one plan for an Indian MSME. It is designed for an owner with a small team, and it introduces one process at a time, with a check at the end of each phase. Adjust the dates to your business; keep the order.
 
 ## Phase 1: Days 1–20, Readiness and records
 

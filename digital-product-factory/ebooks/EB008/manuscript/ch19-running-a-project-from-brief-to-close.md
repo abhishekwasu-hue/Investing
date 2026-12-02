@@ -17,7 +17,7 @@ If you cannot write the brief, the project is not ready to start. For client pro
 
 ## Milestones and estimates
 
-Break the project into milestones: points where a piece of work is finished and can be checked. For each, estimate the hours and set a date. Add the estimates, compare with your capacity (Chapter 13), and add a margin, because estimates usually run over.
+Break the project into milestones: points where a piece of work is finished and can be checked. For each, estimate the hours and set a date. Add the estimates, compare with your capacity (Chapter 13), and add a margin, because estimates often run over.
 
 *Hypothetical example.* A consultant plans a new workshop:
 

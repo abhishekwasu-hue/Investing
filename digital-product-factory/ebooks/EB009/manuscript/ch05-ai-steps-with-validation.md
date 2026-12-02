@@ -51,7 +51,7 @@ Test an AI step with at least twenty real examples, including unclear ones, and 
 
 ## Reading the test results
 
-*Hypothetical example (continued).* The garage's 30 test requests, recorded by the label the person expected and the label the AI step returned:
+*Hypothetical example.* A car-repair garage tested an AI step that labels service requests (the full case is at the end of this chapter). Its 30 test requests, recorded by the label the person expected and the label the AI step returned:
 
 | Expected label | Tested | Correct | Incorrect | Unclear |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ Test an AI step with at least twenty real examples, including unclear ones, and 
 | Other | 4 | 2 | 1 | 1 |
 | **Total** | **30** | **26** | **2** | **2** |
 
-26 of 30 correct is 86.7 percent. The table shows more than the total: both incorrect labels and one unclear label involved "engine" or "other", where customers described symptoms rather than parts. The garage added two example descriptions to the prompt, repeated the full test with 30 new requests, and kept the review queue for anything unclear.
+26 of 30 correct is 86.7 percent. The breakdown shows where the misses fall: both incorrect labels and one unclear label involved "engine" or "other", where customers described symptoms rather than parts. The garage added two example descriptions to the prompt, repeated the full test with 30 new requests, and kept the review queue for anything unclear.
 
 ## Validation rules, written out
 

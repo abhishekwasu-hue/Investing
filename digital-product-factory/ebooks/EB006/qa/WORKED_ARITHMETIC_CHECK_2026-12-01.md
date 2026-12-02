@@ -25,5 +25,6 @@ Each figure in the EB006 worked examples was recomputed in Python. Aging shares 
 | Ch 12 operating % | 8,000 / 50,000 × 100 | 16.0000 | 16 | PASS |
 | Ch 12 break-even | 12,000 / 0.40 | 30000.0000 | 30000 | PASS |
 | Ch 17 cost of goods sold | 4,000 + 9,000 − 3,500 | 9500.0000 | 9500 | PASS |
+| Ch 5 displayed shares sum (added 2 Dec 2026, page review) | 13.8 + 15.4 + 36.9 + 33.8 | 99.9000 | 99.9 | PASS |
 
-Result: 21/21 PASS.
+Result: 22/22 PASS. No existing figure was changed in the 2 Dec 2026 page review; the added row checks the new note that the rounded shares add to 99.9%.

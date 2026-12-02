@@ -10,7 +10,7 @@ Replenishment answers two questions: when to order, and how much. Small shops of
 4. **Reorder point (the trigger).** The reorder point is lead time demand plus safety stock. An order is considered when stock on hand plus on order (the position) is at or below that point.
 5. **Order-up-to level and quantity.** The target is the reorder point plus average weekly demand × your order cycle in weeks (how often you normally order). The order quantity is the target minus the position, rounded up to whole units. No minimum order quantity is added by the worksheet; a supplier's own minimum is checked at approval (Chapter 4).
 
-The worksheet in this package (EB007_replenishment_worksheet.xlsx) performs these steps with formulas, and an input-check column refuses rows with missing or negative values. Recalculate one item by hand before using the worksheet. Appendix A and the policy note in the QA folder explain the rule and its boundaries.
+The worksheet in this package (EB007_replenishment_worksheet.xlsx) performs these steps with formulas, and an input-check column refuses rows with missing or negative values. Recalculate one item by hand before using the worksheet. Appendix A explains the rule, the formulas and their boundaries.
 
 ## An example calculation (hypothetical)
 
@@ -20,7 +20,7 @@ Suppose a shop sold these units in the last four weeks: 12, 15, 9 and 14. The mo
 
 A moving average reacts slowly to change and cannot see promotions, weather, seasonality or a new competitor. Use it to set a baseline and to flag items for review. For seasonal lines, compare with the same period last year, and record the reason for any unusual week (a promotion, a closure) so that it is not treated as normal demand.
 
-## Prompt: Explain a reorder flag (untested in this environment)
+## Prompt: Explain a reorder flag
 
 **Prompt (untested in this environment):**
 

@@ -24,7 +24,7 @@ Actions go into the capture inbox (Chapter 3) at the end of the meeting, not lat
 
 ## AI note-takers: consent and checking
 
-Tools that record and summarise meetings can save time, but they raise two issues. First, consent: tell participants that a tool is recording or transcribing, and ask for agreement before you start; many places have legal rules about recording conversations, and client contracts may restrict it. Second, accuracy: automated summaries can miss decisions, attribute statements to the wrong person or invent details. Treat the summary as a draft. Check every decision and action against your own notes before sending it to anyone, and do not use a tool on meetings where confidential or personal matters are discussed unless everyone has agreed and the tool's terms are acceptable for that data.
+Tools that record and summarise meetings can save time, but they raise two issues. First, consent: tell participants that a tool is recording or transcribing, and ask for agreement before you start; recording conversations can be subject to legal rules and to your client contracts, so check what applies where you and the participants are, and take legal advice if you are unsure. Second, accuracy: automated summaries can miss decisions, attribute statements to the wrong person or invent details. Treat the summary as a draft. Check every decision and action against your own notes before sending it to anyone, and do not use a tool on meetings where confidential or personal matters are discussed unless everyone has agreed and the tool's terms are acceptable for that data.
 
 ## Protecting focus from meetings
 

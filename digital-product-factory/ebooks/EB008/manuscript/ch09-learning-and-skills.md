@@ -32,7 +32,7 @@ At the end of the 30 days, test yourself on the goal. If you can perform the obs
 
 | Weeks | Focus | Practice | Evidence of progress |
 |---|---|---|---|
-| 1–3 | Basic formulas and references | Rebuild the capacity sheet from EB002 from a blank file | Sheet matches the original's results |
+| 1–3 | Basic formulas and references | Rebuild the capacity sheet from *The One-Person AI Company* from a blank file | Sheet matches the original's results |
 | 4–6 | Conditional formulas and checks | Add input checks that refuse blanks and negatives | Five test inputs behave as expected |
 | 7–9 | Scenarios | Build a price-sensitivity table | Results recalculated by hand for two rows |
 | 10–12 | Apply to own business | Model next year's pricing | Model reviewed with an adviser or peer |

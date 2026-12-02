@@ -50,7 +50,7 @@ Paying suppliers in a fixed run, rather than one at a time, makes control possib
 
 Requests to change a supplier's bank details are a common route for fraud: an email that appears to come from a real supplier asks you to pay a new account. Never act on a bank-detail change received only by email or message. Confirm it by calling the supplier on a number you already hold (not one given in the request), record who confirmed it and when, and have a second person approve the change before the next payment. Chapter 13 covers this and other fraud risks in more detail.
 
-## A duplicate payment check
+## The duplicate check, worked through
 
 Before each run, sort the list by supplier and amount and look for pairs. *Synthetic example:* two lines for the same cleaning supplier, same amount, invoice numbers 2045 and 2045A. On checking, 2045A is a copy re-sent with a corrected address. One is removed from the run, and the duplicate is recorded in the payables log.
 

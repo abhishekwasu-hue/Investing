@@ -9,7 +9,7 @@ Write one standard for each product record. A simple version has these fields, e
 | Field | Rule |
 |---|---|
 | SKU | Unique; never reused after a product is discontinued |
-| Name | Follows the naming pattern: type, attribute, size (for example, "Oak Shelf 80 cm") |
+| Name | Follows the naming pattern: type, attribute, size (for example, "Shelf, oak, 80 cm") |
 | Attributes | Colour, size and material from fixed lists |
 | Cost price | The supplier price excluding tax, dated |
 | Selling price | The current price, dated, matching the price list |
@@ -49,7 +49,7 @@ Every item record should have the same fields, filled the same way. A hypothetic
 | Field | Rule | Example |
 |---|---|---|
 | Item code | Unique; letters and numbers only; never reused | HM-101 |
-| Name | Brand, product, key attribute; no abbreviations | Linen cushion cover, 45 cm, sage |
+| Name | Type, key attributes, size; no abbreviations | Cushion cover, linen, sage, 45 cm |
 | Unit | The unit you sell and count in | Each |
 | Supplier and supplier code | As on the supplier's invoice | Supplier code LC45-SG |
 | Cost | Latest invoice cost per unit, with date | 12.50 (date) |
@@ -62,7 +62,7 @@ Every item record should have the same fields, filled the same way. A hypothetic
 
 ## A data clean-up, worked
 
-Take an export of all items and check each field against its rule. Typical findings: the same item entered twice with different names ("Cushion 45 sage" and "Linen cushion cover, 45 cm, sage"); costs not updated after a supplier price rise; discontinued items still marked active. An AI tool can list possible duplicates and fields that break a rule; a person confirms each change. Fix the data in small batches, and keep the export from before the clean-up so that any mistake can be reversed.
+Take an export of all items and check each field against its rule. Typical findings: the same item entered twice with different names ("Cushion 45 sage" and "Cushion cover, linen, sage, 45 cm"); costs not updated after a supplier price rise; discontinued items still marked active. An AI tool can list possible duplicates and fields that break a rule; a person confirms each change. Fix the data in small batches, and keep the export from before the clean-up so that any mistake can be reversed.
 
 
 ## Drafting descriptions from the record
@@ -71,7 +71,7 @@ AI tools can draft product descriptions quickly, but a description is a set of c
 
 ## Hypothetical example
 
-*A hypothetical stationery shop ("Paper Lantern", a fictional name) found 41 products with prices that differed between the till and the price list. The owner checked the price list against the most recent supplier invoices, corrected 36 entries, and recorded the four others as queries for the supplier. After the import, a sample of ten products matched the invoices.*
+*A hypothetical stationery shop ("Paper Lantern", a fictional name) found 41 products with prices that differed between the till and the price list. The owner checked each one against the dated price change record, corrected 36 entries, and recorded the five others as queries for her own decision, because they had no dated record. After the import, a sample of ten products matched the price list.*
 
 ## Checklist
 

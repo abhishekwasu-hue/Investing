@@ -2,7 +2,7 @@
  {
   "id": "eb009-automation-anatomy",
   "title": "Anatomy of an automation",
-  "subtitle": "Four parts, with approval where money or customers are involved (Chapter 1)",
+  "subtitle": "Trigger, steps (check and action) and a logged output; add approval where money or customers are involved (Chapters 1 and 5)",
   "steps": [
    {
     "title": "Trigger",

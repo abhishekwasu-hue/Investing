@@ -26,7 +26,7 @@ Return the answer as short labelled sections, in plain text.
 
 ## The decision log
 
-A decision log is a dated list with four fields: the decision, the options considered, the reason, and the date to review it. Review each entry at the time it falls due, and mark it as confirmed, changed or reversed. This log is the most valuable reference you will keep, because it records your own reasoning.
+A decision log is a dated list with four fields: the decision, the options considered, the reason, and the date to review it. Review each entry at the time it falls due, and mark it as confirmed, changed or reversed. This log is a valuable reference to keep, because it records your own reasoning.
 
 ## A reference note, written properly
 
@@ -42,7 +42,7 @@ AI summaries can draft the summary line, but the source, the date and any quotat
 
 ## The decision log, filled in
 
-| Date | Decision | Options considered | Reason | Review date | Outcome at review |
+| Date | Decision | Options | Reason | Review date | Outcome at review |
 |---|---|---|---|---|---|
 | (date) | Raise the standard package price by 10% at renewal | Keep price; raise 10%; raise 20% | Costs rose; clients reported no price concerns | In three months | (filled at review) |
 

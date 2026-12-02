@@ -132,7 +132,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services in this production environment. Each prompt is marked untested in the book and in the prompt library. Record your own test results with the Prompt Testing Tracker in the toolkit.
+Prompts in this edition have **not** been run against live AI services by the author. Each prompt is marked untested in the book and in the prompt library. Record your own test results with the Prompt Testing Tracker in the toolkit.
 
 ## Hypothetical examples
 
@@ -144,7 +144,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 This book provides general educational guidance. It is not legal, tax, accounting, financial or investment advice. Prices and tool features are dated snapshots that must be checked on vendor websites. Trademarks belong to their owners; mention of a tool does not imply endorsement.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 """
 
 def assemble_markdown():
@@ -204,7 +204,7 @@ h1{{position:absolute;top:270px;left:100px;right:100px;font-size:118px;line-heig
 body{{margin:0;width:1200px;height:1800px;background:#fff;font-family:"Helvetica Neue",Arial,sans-serif;color:#1E2433;position:relative;overflow:hidden}}
 .wrap{{position:absolute;top:110px;left:100px;right:100px}}
 h2{{color:#1B2A4A;font-size:50px;margin:0 0 26px}}
-li{{font-size:31px;line-height:1.45;margin-bottom:16px;color:#1E2433}}
+li{{font-size:31px;line-height:1.45;margin-bottom:16px;color:#1E2433;list-style:none}}
 .card{{border-radius:14px;padding:24px 28px;font-size:27px;line-height:1.4;margin-top:30px;color:#1E2433}}
 .foot{{position:absolute;bottom:90px;left:100px;right:100px;font-size:25px;color:#4A5366;line-height:1.4}}
 .bar{{position:absolute;bottom:0;left:0;right:0;height:26px;display:flex}}

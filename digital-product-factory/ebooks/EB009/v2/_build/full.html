@@ -80,20 +80,9 @@ h1{break-after:avoid;page-break-after:avoid}
 <header id="title-block-header">
 <h1 class="title">AI Business Automation Without Coding</h1>
 </header>
-<nav id="TOC" role="doc-toc">
-<ul>
-<li><a href="#about-this-edition" id="toc-about-this-edition">About this
-edition</a></li>
-<li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
-<li><a href="#appendix-visual-guides" id="toc-appendix-visual-guides">Appendix: Visual Guides</a></li>
-<li><a href="#appendix-a-practical-tutorial" id="toc-appendix-a-practical-tutorial">Appendix A: Practical
-Tutorial</a></li>
-<li><a href="#appendix-b-case-studies-hypothetical" id="toc-appendix-b-case-studies-hypothetical">Appendix B: Case Studies
-(Hypothetical)</a></li>
-<li><a href="#references" id="toc-references">References</a></li>
-<li><a href="#glossary" id="toc-glossary">Glossary</a></li>
-</ul>
-</nav>
+<nav id="TOC" role="doc-toc"><ul><li><a href="#about-this-edition">About this edition</a></li><li><a href="#copyright-and-disclaimer">Copyright and disclaimer</a></li><li><a href="#sec-1">Chapter 1: What No-Code Automation Is</a></li><li><a href="#sec-2">Chapter 2: The Data Map</a></li><li><a href="#sec-3">Chapter 3: Design Cards</a></li><li><a href="#sec-4">Chapter 4: Building Your First Automation</a></li><li><a href="#sec-5">Chapter 5: AI Steps with Validation</a></li><li><a href="#sec-6">Chapter 6: The Testing Matrix</a></li><li><a href="#sec-7">Chapter 7: Errors, Logs and Alerts</a></li><li><a href="#sec-8">Chapter 8: Credentials and Running Cost</a></li><li><a href="#sec-9">Chapter 9: Change Control and Maintenance</a></li><li><a href="#sec-10">Chapter 10: Rollout and the Automation Portfolio</a></li><li><a href="#sec-11">Chapter 11: Choosing a Platform</a></li><li><a href="#sec-12">Chapter 12: Spreadsheets as a Data Store</a></li><li><a href="#sec-13">Chapter 13: Forms and Intake Design</a></li><li><a href="#sec-14">Chapter 14: Email and Message Automations</a></li><li><a href="#sec-15">Chapter 15: Documents and Files</a></li><li><a href="#sec-16">Chapter 16: Scheduled Reports and Summaries</a></li><li><a href="#sec-17">Chapter 17: Approvals and Human Steps</a></li><li><a href="#sec-18">Chapter 18: Privacy and Data Protection in Automations</a></li><li><a href="#sec-19">Chapter 19: Reliability: Duplicates, Retries and Reconciliation</a></li><li><a href="#sec-20">Chapter 20: Documentation, Runbooks and Handover</a></li><li><a href="#sec-21">Chapter 21: Measuring Value</a></li><li><a href="#sec-22">Chapter 22: Working with a Freelancer or Developer</a></li><li><a href="#sec-23">Appendix: Visual Guides</a></li><li><a href="#appendix-a-practical-tutorial">Appendix A: Practical
+Tutorial</a></li><li><a href="#appendix-b-case-studies-hypothetical">Appendix B: Case Studies
+(Hypothetical)</a></li><li><a href="#references">References</a></li><li><a href="#glossary">Glossary</a></li></ul></nav>
 <h1 id="about-this-edition">About this edition</h1>
 <p>This guide shows a non-programmer how to design, build, test and
 maintain business automations that use no-code workflow tools and AI
@@ -107,10 +96,10 @@ control.</p>
 <p><strong>How to use it.</strong> Read Chapters 1–3 before building
 anything. Build your first automation using Chapter 4, test it with the
 matrix in Chapter 6, and then use Chapter 10 for the rollout. Part IV
-(Chapters 11–22) covers choosing a platform, spreadsheets as a data
-store, forms, messages, documents, scheduled reports, approvals,
-privacy, reliability, documentation and handover, measuring value, and
-working with outside help.</p>
+(Chapters 10–22) starts with that rollout and then covers choosing a
+platform, spreadsheets as a data store, forms, messages, documents,
+scheduled reports, approvals, privacy, reliability, documentation and
+handover, measuring value, and working with outside help.</p>
 <h2 id="how-to-read-the-colour-system">How to read the colour
 system</h2>
 <div class="objectives">
@@ -141,8 +130,9 @@ record is given.</p>
 <h2 id="testing-status-of-this-edition">Testing status of this
 edition</h2>
 <p>Prompts in this edition have <strong>not</strong> been run against
-live AI services. Each is marked untested. Record your own results on
-the test-tracking sheet supplied with the book.</p>
+live AI services. Each is marked untested. Record your own results as
+you test them: the prompt, the date, the tool, the result and any
+corrections are enough.</p>
 <h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
 <p>Copyright © 2026. All rights reserved. No part of this publication
 may be reproduced for resale. Personal use of the templates in this book
@@ -152,11 +142,10 @@ change; check each vendor’s current documentation and price page on the
 day you decide. Data-protection, security and sector rules apply to any
 automation that handles personal or financial data; take professional
 advice where needed.</p>
-<p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
-decision.</em></p>
+<p><em>Author: Sharayu Gaigole.</em></p>
 <div class="part-royal">
 <section id="chapter-1-what-no-code-automation-is" class="chapter-open">
-<h1>Chapter 1: What No-Code Automation Is</h1>
+<h1 id="sec-1">Chapter 1: What No-Code Automation Is</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 1</p>
 </div>
@@ -255,25 +244,18 @@ scores 3.</td>
 </tr>
 </tbody>
 </table>
-<p><em>Hypothetical example.</em> An owner scores three candidates:</p>
-<table style="width:100%;">
-<colgroup>
-<col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
-</colgroup>
+<p><em>Hypothetical example.</em> An owner scores three candidates
+(column headings shortened from the five points above; error cost is the
+reversed score):</p>
+<table>
 <thead>
 <tr class="header">
 <th>Process</th>
-<th>Frequency</th>
+<th>Freq.</th>
 <th>Time</th>
-<th>Data quality</th>
-<th>Error cost (reversed)</th>
-<th>Rule clarity</th>
+<th>Data</th>
+<th>Error cost</th>
+<th>Rule</th>
 <th>Total</th>
 </tr>
 </thead>
@@ -376,7 +358,7 @@ point where a person decides.</p>
 </div>
 <div class="part-royal">
 <section id="chapter-2-the-data-map" class="chapter-open">
-<h1>Chapter 2: The Data Map</h1>
+<h1 id="sec-2">Chapter 2: The Data Map</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 2</p>
 </div>
@@ -399,56 +381,51 @@ records each field, its source, its destination, and the rule that
 converts it. Building the map before the automation saves most of the
 debugging later.</p>
 <h2 id="build-the-map">Build the map</h2>
-<p>For each automation, make a table:</p>
-<table>
+<p>For each automation, make a table with one row per field and these
+columns: source app, source field, format in source, destination app,
+destination field, format required, conversion rule, and whether the
+field is required. Where every field moves between the same two apps,
+write the apps once above the table. Three rows for a web form (source)
+that feeds a sheet (destination):</p>
+<table style="width:100%;">
 <colgroup>
-<col style="width: 12%" />
-<col style="width: 12%" />
-<col style="width: 12%" />
-<col style="width: 12%" />
-<col style="width: 12%" />
-<col style="width: 12%" />
-<col style="width: 12%" />
-<col style="width: 12%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
 </colgroup>
 <thead>
 <tr class="header">
-<th>Source app</th>
 <th>Source field</th>
-<th>Format in source</th>
-<th>Destination app</th>
-<th>Destination field</th>
-<th>Format required</th>
-<th>Conversion rule</th>
+<th>Source format</th>
+<th>Sheet field</th>
+<th>Sheet format</th>
+<th>Rule</th>
 <th>Required?</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Form</td>
 <td>Full name</td>
 <td>Text</td>
-<td>Sheet</td>
 <td>Customer name</td>
 <td>Text, trimmed</td>
 <td>Trim spaces</td>
 <td>Yes</td>
 </tr>
 <tr class="even">
-<td>Form</td>
 <td>Enquiry date</td>
 <td>Date and time</td>
-<td>Sheet</td>
 <td>Date received</td>
 <td>YYYY-MM-DD</td>
 <td>Convert to date only</td>
 <td>Yes</td>
 </tr>
 <tr class="odd">
-<td>Form</td>
 <td>Budget</td>
 <td>Dropdown text</td>
-<td>Sheet</td>
 <td>Budget band</td>
 <td>One of four bands</td>
 <td>Map to band code</td>
@@ -497,11 +474,11 @@ enquiry form:</p>
 </colgroup>
 <thead>
 <tr class="header">
-<th>Source field</th>
-<th>Format in source</th>
-<th>Destination field</th>
-<th>Format required</th>
-<th>Conversion rule</th>
+<th>Form field</th>
+<th>Form format</th>
+<th>Sheet field</th>
+<th>Sheet format</th>
+<th>Rule</th>
 <th>Required?</th>
 </tr>
 </thead>
@@ -681,7 +658,7 @@ records.</p>
 </div>
 <div class="part-royal">
 <section id="chapter-3-design-cards" class="chapter-open">
-<h1>Chapter 3: Design Cards</h1>
+<h1 id="sec-3">Chapter 3: Design Cards</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 3</p>
 </div>
@@ -879,7 +856,7 @@ the required form.</p>
 </div>
 <div class="part-emerald">
 <section id="chapter-4-building-your-first-automation" class="chapter-open">
-<h1>Chapter 4: Building Your First Automation</h1>
+<h1 id="sec-4">Chapter 4: Building Your First Automation</h1>
 <div class="chapter-tag">
 <p>PART II · CHAPTER 4</p>
 </div>
@@ -941,9 +918,8 @@ fails in unknown ways.</p>
 passed. Start with the live source switched on for one day and check
 every output by hand. Then leave it running and check the log on the
 schedule in Chapter 7.</p>
-<h2 id="prompt-check-the-build-against-the-design-card-untested-in-this-environment">Prompt:
-Check the build against the design card (untested in this
-environment)</h2>
+<h2 id="prompt-check-the-build-against-the-design-card">Prompt: Check
+the build against the design card</h2>
 <div class="prompt">
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
@@ -1084,7 +1060,7 @@ and record the result of the first test run.</p>
 </div>
 <div class="part-emerald">
 <section id="chapter-5-ai-steps-with-validation" class="chapter-open">
-<h1>Chapter 5: AI Steps with Validation</h1>
+<h1 id="sec-5">Chapter 5: AI Steps with Validation</h1>
 <div class="chapter-tag">
 <p>PART II · CHAPTER 5</p>
 </div>
@@ -1163,9 +1139,10 @@ no incorrect results in the last fifty items, with unclear items routed
 to review). Repeat the test after any change to the prompt or the
 model.</p>
 <h2 id="reading-the-test-results">Reading the test results</h2>
-<p><em>Hypothetical example (continued).</em> The garage’s 30 test
-requests, recorded by the label the person expected and the label the AI
-step returned:</p>
+<p><em>Hypothetical example.</em> A car-repair garage tested an AI step
+that labels service requests (the full case is at the end of this
+chapter). Its 30 test requests, recorded by the label the person
+expected and the label the AI step returned:</p>
 <table>
 <thead>
 <tr class="header">
@@ -1221,12 +1198,12 @@ step returned:</p>
 </tr>
 </tbody>
 </table>
-<p>26 of 30 correct is 86.7 percent. The table shows more than the
-total: both incorrect labels and one unclear label involved “engine” or
-“other”, where customers described symptoms rather than parts. The
-garage added two example descriptions to the prompt, repeated the full
-test with 30 new requests, and kept the review queue for anything
-unclear.</p>
+<p>26 of 30 correct is 86.7 percent. The breakdown shows where the
+misses fall: both incorrect labels and one unclear label involved
+“engine” or “other”, where customers described symptoms rather than
+parts. The garage added two example descriptions to the prompt, repeated
+the full test with 30 new requests, and kept the review queue for
+anything unclear.</p>
 <h2 id="validation-rules-written-out">Validation rules, written out</h2>
 <table>
 <colgroup>
@@ -1330,7 +1307,7 @@ results.</p>
 </div>
 <div class="part-emerald">
 <section id="chapter-6-the-testing-matrix" class="chapter-open">
-<h1>Chapter 6: The Testing Matrix</h1>
+<h1 id="sec-6">Chapter 6: The Testing Matrix</h1>
 <div class="chapter-tag">
 <p>PART II · CHAPTER 6</p>
 </div>
@@ -1609,7 +1586,7 @@ expected and actual results.</p>
 </div>
 <div class="part-orange">
 <section id="chapter-7-errors-logs-and-alerts" class="chapter-open">
-<h1>Chapter 7: Errors, Logs and Alerts</h1>
+<h1 id="sec-7">Chapter 7: Errors, Logs and Alerts</h1>
 <div class="chapter-tag">
 <p>PART III · CHAPTER 7</p>
 </div>
@@ -1686,7 +1663,7 @@ two automations. The summary a log check produces:</p>
 </colgroup>
 <thead>
 <tr class="header">
-<th>Automation</th>
+<th>Name</th>
 <th>Runs</th>
 <th>Success</th>
 <th>Exception</th>
@@ -1792,7 +1769,7 @@ automation, and summarise a synthetic week of runs.</p>
 </div>
 <div class="part-orange">
 <section id="chapter-8-credentials-and-running-cost" class="chapter-open">
-<h1>Chapter 8: Credentials and Running Cost</h1>
+<h1 id="sec-8">Chapter 8: Credentials and Running Cost</h1>
 <div class="chapter-tag">
 <p>PART III · CHAPTER 8</p>
 </div>
@@ -1833,14 +1810,18 @@ unit differs, so read your platform’s current definition on its price
 page and record the date. Then calculate:</p>
 <p><strong>Monthly units = runs per month × billable steps per
 run</strong></p>
-<p><strong>Monthly cost = monthly units ÷ units included in plan × plan
-price, or the overage rate on units above the included
-amount</strong></p>
+<p><strong>Monthly cost = plan price + (monthly units − units included
+in the plan) × overage rate</strong></p>
+<p>The second part applies only when monthly units exceed the included
+units; otherwise the cost is the plan price. If your plan is priced
+differently, for example in fixed tiers with no overage rate, use the
+rule stated on its price page instead.</p>
 <p>Keep the calculation with the design card. Recalculate when the plan,
 the volume or the number of steps changes.</p>
-<p>The worksheet in this package (EB009_cost_and_test_log.xlsx) includes
-a cost calculator with the formulas. Enter your platform’s own figures;
-the book does not provide any.</p>
+<p>The cost and test log workbook supplied with this book
+(EB009_cost_and_test_log.xlsx) includes a cost calculator with the
+formulas. Enter your platform’s own figures; the book does not provide
+any.</p>
 <div class="prompt">
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
@@ -1989,7 +1970,7 @@ using the worksheet, with example inputs labelled as examples.</p>
 </div>
 <div class="part-orange">
 <section id="chapter-9-change-control-and-maintenance" class="chapter-open">
-<h1>Chapter 9: Change Control and Maintenance</h1>
+<h1 id="sec-9">Chapter 9: Change Control and Maintenance</h1>
 <div class="chapter-tag">
 <p>PART III · CHAPTER 9</p>
 </div>
@@ -2177,7 +2158,7 @@ cases that must be re-run.</p>
 </div>
 <div class="part-navy">
 <section id="chapter-10-rollout-and-the-automation-portfolio" class="chapter-open">
-<h1>Chapter 10: Rollout and the Automation Portfolio</h1>
+<h1 id="sec-10">Chapter 10: Rollout and the Automation Portfolio</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 10</p>
 </div>
@@ -2194,9 +2175,8 @@ cases that must be re-run.</p>
 </section>
 <p>Automation is most useful as a portfolio: a set of automations, each
 with a design card, a test record and an owner, managed together. This
-final chapter sets out a 90-day rollout that adds automations one at a
-time, and a portfolio review that decides what to keep, change or
-retire.</p>
+chapter sets out a 90-day rollout that adds automations one at a time,
+and a portfolio review that decides what to keep, change or retire.</p>
 <h2 id="the-90-day-rollout">The 90-day rollout</h2>
 <ul>
 <li><strong>Days 1–20:</strong> map three to five processes (Chapter 1).
@@ -2253,7 +2233,7 @@ its quarterly review:</p>
 </colgroup>
 <thead>
 <tr class="header">
-<th>Automation</th>
+<th>Name</th>
 <th>Status</th>
 <th>Exception rate</th>
 <th>Monthly cost</th>
@@ -2339,7 +2319,7 @@ the quarter’s decision for each.</p>
 </div>
 <div class="part-navy">
 <section id="chapter-11-choosing-a-platform" class="chapter-open">
-<h1>Chapter 11: Choosing a Platform</h1>
+<h1 id="sec-11">Chapter 11: Choosing a Platform</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 11</p>
 </div>
@@ -2528,7 +2508,7 @@ question table, recording page addresses and dates.</p>
 </div>
 <div class="part-navy">
 <section id="chapter-12-spreadsheets-as-a-data-store" class="chapter-open">
-<h1>Chapter 12: Spreadsheets as a Data Store</h1>
+<h1 id="sec-12">Chapter 12: Spreadsheets as a Data Store</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 12</p>
 </div>
@@ -2600,8 +2580,9 @@ collide;</li>
 reliably;</li>
 <li>you need detailed control over who can see which rows.</li>
 </ul>
-<p>Moving is a project in its own right (Chapter 19), with a data map
-from the old structure to the new.</p>
+<p>Moving is a project in its own right: run it through the change
+routine (Chapter 9), with a data map (Chapter 2) from the old structure
+to the new.</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -2664,7 +2645,7 @@ add a check sheet.</p>
 </div>
 <div class="part-navy">
 <section id="chapter-13-forms-and-intake-design" class="chapter-open">
-<h1>Chapter 13: Forms and Intake Design</h1>
+<h1 id="sec-13">Chapter 13: Forms and Intake Design</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 13</p>
 </div>
@@ -2826,7 +2807,7 @@ awkward entries.</p>
 </div>
 <div class="part-navy">
 <section id="chapter-14-email-and-message-automations" class="chapter-open">
-<h1>Chapter 14: Email and Message Automations</h1>
+<h1 id="sec-14">Chapter 14: Email and Message Automations</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 14</p>
 </div>
@@ -2968,7 +2949,7 @@ your own addresses.</p>
 </div>
 <div class="part-navy">
 <section id="chapter-15-documents-and-files" class="chapter-open">
-<h1>Chapter 15: Documents and Files</h1>
+<h1 id="sec-15">Chapter 15: Documents and Files</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 15</p>
 </div>
@@ -3061,8 +3042,9 @@ checked against its source.</li>
 when that period ends, following a written rule.</li>
 <li>Limit access to folders holding personal or financial
 documents.</li>
-<li>Back up the folders, and test a restore (EB008 covers backups for
-the owner’s own files).</li>
+<li>Back up the folders, and test a restore (the companion book <em>AI
+Productivity for Entrepreneurs</em>, Chapter 16, covers backups for the
+owner’s own files).</li>
 </ul>
 <h2 id="testing-document-automations">Testing document automations</h2>
 <p>Add document cases to the matrix: a template field empty, a very long
@@ -3129,7 +3111,7 @@ document automation.</p>
 </div>
 <div class="part-navy">
 <section id="chapter-16-scheduled-reports-and-summaries" class="chapter-open">
-<h1>Chapter 16: Scheduled Reports and Summaries</h1>
+<h1 id="sec-16">Chapter 16: Scheduled Reports and Summaries</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 16</p>
 </div>
@@ -3267,7 +3249,7 @@ report.</p>
 </div>
 <div class="part-navy">
 <section id="chapter-17-approvals-and-human-steps" class="chapter-open">
-<h1>Chapter 17: Approvals and Human Steps</h1>
+<h1 id="sec-17">Chapter 17: Approvals and Human Steps</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 17</p>
 </div>
@@ -3410,7 +3392,7 @@ escalation and decision logging.</p>
 </div>
 <div class="part-navy">
 <section id="chapter-18-privacy-and-data-protection-in-automations" class="chapter-open">
-<h1>Chapter 18: Privacy and Data Protection in Automations</h1>
+<h1 id="sec-18">Chapter 18: Privacy and Data Protection in Automations</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 18</p>
 </div>
@@ -3476,8 +3458,10 @@ copy; the data flow map makes that possible.</p>
 is compromised, act quickly: stop the automation, record what happened
 and which data was involved, and take advice on whether you must tell
 the people affected or an authority. Some laws set short time limits for
-notification. Then fix the cause and add a matrix case so it cannot
-recur unnoticed.</p>
+notification: in the UK, for example, a notifiable breach must be
+reported to the regulator within 72 hours of becoming aware of it (see
+References). Then fix the cause and add a matrix case so it cannot recur
+unnoticed.</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -3542,7 +3526,7 @@ flow.</p>
 </div>
 <div class="part-navy">
 <section id="chapter-19-reliability-duplicates-retries-and-reconciliation" class="chapter-open">
-<h1>Chapter 19: Reliability: Duplicates, Retries and Reconciliation</h1>
+<h1 id="sec-19">Chapter 19: Reliability: Duplicates, Retries and Reconciliation</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 19</p>
 </div>
@@ -3678,7 +3662,7 @@ automation.</p>
 </div>
 <div class="part-navy">
 <section id="chapter-20-documentation-runbooks-and-handover" class="chapter-open">
-<h1>Chapter 20: Documentation, Runbooks and Handover</h1>
+<h1 id="sec-20">Chapter 20: Documentation, Runbooks and Handover</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 20</p>
 </div>
@@ -3844,7 +3828,7 @@ restore it using only the runbook.</p>
 </div>
 <div class="part-navy">
 <section id="chapter-21-measuring-value" class="chapter-open">
-<h1>Chapter 21: Measuring Value</h1>
+<h1 id="sec-21">Chapter 21: Measuring Value</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 21</p>
 </div>
@@ -4037,7 +4021,7 @@ building it.</p>
 </div>
 <div class="part-navy">
 <section id="chapter-22-working-with-a-freelancer-or-developer" class="chapter-open">
-<h1>Chapter 22: Working with a Freelancer or Developer</h1>
+<h1 id="sec-22">Chapter 22: Working with a Freelancer or Developer</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 22</p>
 </div>
@@ -4175,11 +4159,11 @@ hand to a freelancer.</p>
 </div>
 </div>
 <section id="appendix-visual-guides" class="chapter-open">
-<h1>Appendix: Visual Guides</h1>
+<h1 id="sec-23">Appendix: Visual Guides</h1>
 <p>Original diagrams for this edition. They show process logic only and
 contain no data.</p>
 <figure>
-<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDIgMzE0IiB3aWR0aD0iODAyIiBoZWlnaHQ9IjMxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBbmF0b215IG9mIGFuIGF1dG9tYXRpb24iPjxkZWZzPjxtYXJrZXIgaWQ9ImFyIiBtYXJrZXJXaWR0aD0iMTAiIG1hcmtlckhlaWdodD0iMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAsMCBMMTAsNSBMMCwxMCB6IiBmaWxsPSIjNEE1MzY2Ii8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSI4MDIiIGhlaWdodD0iMzE0IiBmaWxsPSIjRkZGRkZGIi8+PHRleHQgeD0iMjQiIHk9IjM0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxQjJBNEEiPkFuYXRvbXkgb2YgYW4gYXV0b21hdGlvbjwvdGV4dD48dGV4dCB4PSIyNCIgeT0iNTYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzRBNTM2NiI+Rm91ciBwYXJ0cywgd2l0aCBhcHByb3ZhbCB3aGVyZSBtb25leSBvciBjdXN0b21lcnMgYXJlIGludm9sdmVkIChDaGFwdGVyIDEpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI4MCIgd2lkdGg9IjE2NSIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0U4RUZGQiIgc3Ryb2tlPSIjMkY1REJBIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMiIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMyRjVEQkEiPjEuIFRyaWdnZXI8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5UaGUgZXZlbnQgdGhhdCBzdGFydHM8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjE0MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj50aGUgZmxvdy48L3RleHQ+PHJlY3QgeD0iMjE5IiB5PSI4MCIgd2lkdGg9IjE2NSIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0ZERjBFNiIgc3Ryb2tlPSIjRTg3NzJFIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyMzEiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjRTg3NzJFIj4yLiBDaGVjazwvdGV4dD48dGV4dCB4PSIyMzEiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5SZXF1aXJlZCBmaWVsZHMgYW5kPC90ZXh0Pjx0ZXh0IHg9IjIzMSIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPmFsbG93ZWQgdmFsdWVzLjwvdGV4dD48cmVjdCB4PSI0MTgiIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRjFFQkZBIiBzdHJva2U9IiM2QjNGQTAiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjQzMCIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM2QjNGQTAiPjMuIEFjdGlvbjwvdGV4dD48dGV4dCB4PSI0MzAiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5XaGF0IGhhcHBlbnMgbmV4dDsgQUk8L3RleHQ+PHRleHQgeD0iNDMwIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+c3RlcHMgdmFsaWRhdGVkLjwvdGV4dD48cmVjdCB4PSI2MTciIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRTdGNUVFIiBzdHJva2U9IiMxRThFNUEiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYyOSIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxRThFNUEiPjQuIExvZzwvdGV4dD48dGV4dCB4PSI2MjkiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5FdmVyeSBydW4gcmVjb3JkZWQ8L3RleHQ+PHRleHQgeD0iNjI5IiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+d2l0aCBhbiBpZGVudGlmaWVyLjwvdGV4dD48bGluZSB4MT0iMTg3IiB5MT0iMTM5LjAiIHgyPSIyMTciIHkyPSIxMzkuMCIgc3Ryb2tlPSIjNEE1MzY2IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXIpIi8+PGxpbmUgeDE9IjM4NiIgeTE9IjEzOS4wIiB4Mj0iNDE2IiB5Mj0iMTM5LjAiIHN0cm9rZT0iIzRBNTM2NiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FyKSIvPjxsaW5lIHgxPSI1ODUiIHkxPSIxMzkuMCIgeDI9IjYxNSIgeTI9IjEzOS4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48L3N2Zz4K" alt="Anatomy of an automation" />
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDIgMzE0IiB3aWR0aD0iODAyIiBoZWlnaHQ9IjMxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBbmF0b215IG9mIGFuIGF1dG9tYXRpb24iPjxkZWZzPjxtYXJrZXIgaWQ9ImFyIiBtYXJrZXJXaWR0aD0iMTAiIG1hcmtlckhlaWdodD0iMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAsMCBMMTAsNSBMMCwxMCB6IiBmaWxsPSIjNEE1MzY2Ii8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSI4MDIiIGhlaWdodD0iMzE0IiBmaWxsPSIjRkZGRkZGIi8+PHRleHQgeD0iMjQiIHk9IjM0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxQjJBNEEiPkFuYXRvbXkgb2YgYW4gYXV0b21hdGlvbjwvdGV4dD48dGV4dCB4PSIyNCIgeT0iNTYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzRBNTM2NiI+VHJpZ2dlciwgc3RlcHMgKGNoZWNrIGFuZCBhY3Rpb24pIGFuZCBhIGxvZ2dlZCBvdXRwdXQ7IGFkZCBhcHByb3ZhbCB3aGVyZSBtb25leSBvciBjdXN0b21lcnMgYXJlIGludm9sdmVkIChDaGFwdGVycyAxIGFuZCA1KTwvdGV4dD48cmVjdCB4PSIyMCIgeT0iODAiIHdpZHRoPSIxNjUiIGhlaWdodD0iMTE4IiByeD0iMTAiIGZpbGw9IiNFOEVGRkIiIHN0cm9rZT0iIzJGNURCQSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzIiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMkY1REJBIj4xLiBUcmlnZ2VyPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+VGhlIGV2ZW50IHRoYXQgc3RhcnRzPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+dGhlIGZsb3cuPC90ZXh0PjxyZWN0IHg9IjIxOSIgeT0iODAiIHdpZHRoPSIxNjUiIGhlaWdodD0iMTE4IiByeD0iMTAiIGZpbGw9IiNGREYwRTYiIHN0cm9rZT0iI0U4NzcyRSIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMjMxIiB5PSIxMDQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI0U4NzcyRSI+Mi4gQ2hlY2s8L3RleHQ+PHRleHQgeD0iMjMxIiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+UmVxdWlyZWQgZmllbGRzIGFuZDwvdGV4dD48dGV4dCB4PSIyMzEiIHk9IjE0MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5hbGxvd2VkIHZhbHVlcy48L3RleHQ+PHJlY3QgeD0iNDE4IiB5PSI4MCIgd2lkdGg9IjE2NSIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0YxRUJGQSIgc3Ryb2tlPSIjNkIzRkEwIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI0MzAiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNkIzRkEwIj4zLiBBY3Rpb248L3RleHQ+PHRleHQgeD0iNDMwIiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+V2hhdCBoYXBwZW5zIG5leHQ7IEFJPC90ZXh0Pjx0ZXh0IHg9IjQzMCIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPnN0ZXBzIHZhbGlkYXRlZC48L3RleHQ+PHJlY3QgeD0iNjE3IiB5PSI4MCIgd2lkdGg9IjE2NSIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0U3RjVFRSIgc3Ryb2tlPSIjMUU4RTVBIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2MjkiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMUU4RTVBIj40LiBMb2c8L3RleHQ+PHRleHQgeD0iNjI5IiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+RXZlcnkgcnVuIHJlY29yZGVkPC90ZXh0Pjx0ZXh0IHg9IjYyOSIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPndpdGggYW4gaWRlbnRpZmllci48L3RleHQ+PGxpbmUgeDE9IjE4NyIgeTE9IjEzOS4wIiB4Mj0iMjE3IiB5Mj0iMTM5LjAiIHN0cm9rZT0iIzRBNTM2NiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FyKSIvPjxsaW5lIHgxPSIzODYiIHkxPSIxMzkuMCIgeDI9IjQxNiIgeTI9IjEzOS4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48bGluZSB4MT0iNTg1IiB5MT0iMTM5LjAiIHgyPSI2MTUiIHkyPSIxMzkuMCIgc3Ryb2tlPSIjNEE1MzY2IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXIpIi8+PC9zdmc+Cg==" alt="Anatomy of an automation" />
 <figcaption aria-hidden="true">Anatomy of an automation</figcaption>
 </figure>
 </section>
@@ -4193,17 +4177,20 @@ contain no data.</p>
 </figure>
 <h1 id="appendix-a-practical-tutorial">Appendix A: Practical
 Tutorial</h1>
-<p><strong>Tool:</strong> Excel or Google Sheets, file
-templates/EB009_cost_and_test_log.xlsx. The expected-versus-actual test
-matrix is a text template in this tutorial, not a live automation.</p>
-<p><strong>Functions used and their verification:</strong> Division, IF,
-MAX, SUM (IF confirmed on Google’s function list; MAX and SUM not
-confirmed there in this review)</p>
+<p><strong>Tool:</strong> Excel or Google Sheets, with the cost and test
+log workbook supplied with this book (EB009_cost_and_test_log.xlsx). The
+expected-versus-actual test matrix is a text template in this tutorial,
+not a live automation.</p>
+<p><strong>Functions used:</strong> division, IF, MAX, MIN, SUM, COUNT,
+COUNTIF, OR and INT. All eight named functions appear on Google’s Sheets
+function list and on Microsoft’s list of Excel functions (see
+References).</p>
 <p><strong>1. Business objective.</strong> Check run-log arithmetic and
 cost estimates, and record each automation test as expected result,
 actual result and evidence before go-live.</p>
-<p><strong>2. Required tools.</strong> The tool above, and the worksheet
-in the package’s worksheets folder.</p>
+<p><strong>2. Required tools.</strong> The tool above, and the cost and
+test log workbook supplied with this book (sheets Running cost and Test
+and run log summary).</p>
 <p><strong>3. Synthetic input preparation.</strong> Synthetic running
 cost: runs per day B2 = 20; days per month B3 = 22; billable steps per
 run B4 = 4; included units B6 = 2000; plan price B8 = 20; overage rate
@@ -4238,14 +4225,16 @@ uses no AI step.</p>
 (example values). Enquiry intake failure rate = 1.11%; availability
 exception rate = 11.67%; H4 = YES. (Expected values are calculated by
 hand or independently; they are not measured output.)</p>
-<p><strong>7. Actual tested output.</strong> Actual local test:
-LibreOffice headless recalculation, 29 Nov 2026. Normal case: B5, B11,
-G2, H3 and H4 match (pass). 120 runs per day: B7 = 8,560, B10 = 85.60,
-B11 = 105.60 (pass). Zero runs for Enquiry intake: G2 blank and H4 = NO,
-which correctly flags that the outcomes no longer add up to the runs
-(pass). The automation test matrix was NOT run: no automation exists in
-this environment. Results:
-ebooks/business_workbook_fixture_results_2026-11-29.md.</p>
+<p><strong>7. Actual tested output.</strong> The workbook was
+recalculated in LibreOffice Calc when this edition was prepared. Normal
+case: B5, B11, G2, H3 and H4 match (pass). 120 runs per day: B7 = 8,560,
+B10 = 85.60, B11 = 105.60 (pass). Zero runs for Enquiry intake: G2 blank
+and H4 = NO, which correctly flags that the outcomes no longer add up to
+the runs (pass). A row left blank showed INCOMPLETE and H4 = NO; a row
+with every count entered as zero showed YES; two rows with errors that
+cancel out in the totals each showed NO, and H4 = NO (pass). The
+automation test matrix in step 4 was not run, because it is a template
+for your own automation; no live automation was built for this book.</p>
 <p><strong>8. Common errors and edge cases.</strong> A test marked PASS
 without its evidence (a screenshot, a log line, or a row export) is not
 a test record. Testing only the case that was changed misses breaks
@@ -4255,10 +4244,12 @@ its date.</p>
 <p><strong>9. Business implementation guidance.</strong> Keep the matrix
 with the design card. Attach evidence for each FAIL and re-run it after
 the fix. Record the date and the tester.</p>
-<p><strong>10. Limitations and unverified points.</strong> No live
-automation was tested. Platform billing rules and prices were not
-verified; the cost sheet holds example values only. Google’s MAX and SUM
-were not confirmed on the function list in this review.</p>
+<p><strong>10. Limitations.</strong> No live automation was tested. The
+formulas were recalculated in LibreOffice only; they were not run in
+Excel or Google Sheets, so check the results against step 6 the first
+time you open the workbook in your own tool. Platform billing rules and
+prices are not stated in this book; the cost sheet holds example values
+only.</p>
 <h1 id="appendix-b-case-studies-hypothetical">Appendix B: Case Studies
 (Hypothetical)</h1>
 <p>All case studies are hypothetical. Names, businesses and figures are
@@ -4369,12 +4360,33 @@ practice now updates them at every change request.</p>
 <p><strong>Human verification.</strong> The practice partner signed off
 the access list after the leaver’s access was removed.</p>
 <h1 id="references">References</h1>
-<p>Accessed 28 November 2026. Competitor and platform information is
-recorded in research/COMPETITOR_SCAN.md. Platform features, plans,
-limits and prices change frequently and are not stated as facts in this
-book; check each vendor’s current documentation and price page before
-any decision. Data-protection, security and sector rules apply to
-automations that handle personal or financial data.</p>
+<p>This guide names no platform and states no platform features, plans,
+limits or prices as facts: these change frequently, so check each
+vendor’s current documentation and price page before any decision.
+Data-protection, security and sector rules apply to automations that
+handle personal or financial data; take advice from a qualified adviser.
+The few factual statements in this book about spreadsheet functions and
+data-protection rules were checked on 2 December 2026 against the pages
+below.</p>
+<ul>
+<li>Google Docs Editors Help, <em>Google Sheets function list</em>:
+https://support.google.com/docs/table/25273 (IF, MAX, MIN, SUM, COUNT,
+COUNTIF, OR and INT; Appendix A).</li>
+<li>Microsoft Support, <em>Excel functions (alphabetical)</em>:
+https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188
+(the same eight functions; Appendix A).</li>
+<li>European Commission, <em>Data protection explained</em>:
+https://commission.europa.eu/law/law-topic/data-protection/data-protection-explained_en
+(an example of a data-protection law that sets principles for
+collecting, using and keeping personal data, and rights including
+erasure; Chapter 18).</li>
+<li>UK Information Commissioner’s Office, <em>Personal data breaches: a
+guide</em>:
+https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/
+(an example of a short time limit: a notifiable breach must be reported
+without undue delay and not later than 72 hours after becoming aware of
+it; Chapter 18).</li>
+</ul>
 <h1 id="glossary">Glossary</h1>
 <p><strong>AI step.</strong> A point in an automation where a language
 model reads input and returns a bounded output.</p>

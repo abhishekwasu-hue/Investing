@@ -26,7 +26,7 @@ For each role, write a job card:
 - **Rules:** what it must not do (for example, "do not invent figures").
 - **Escalation:** what it must flag for you.
 
-A job card becomes the prompt template for the role (see EB001 Chapter 4 for prompt structure). Keeping job cards in one document means you can change a rule once and every task inherits it.
+A job card becomes the prompt template for the role (see *AI for Small Business Owners*, Chapter 4 for prompt structure). Keeping job cards in one document means you can change a rule once and every task inherits it.
 
 ## Separate the drafter from the checker
 

@@ -2,9 +2,9 @@
 
 This book is about the individual entrepreneur's own working day: capturing what needs doing, deciding what matters, protecting focus, measuring where time actually goes, and using AI tools without losing control of quality or attention.
 
-It is not the business operating model (EB002) or the functions of a business (EB001). It is the personal layer that makes those possible, and it avoids the common trap of adding tools to a day that has no structure.
+It is not the business operating model, which *The One-Person AI Company* covers, or the functions of a business, which *AI for Small Business Owners* covers. It is the personal layer that makes those possible, and it avoids the common trap of adding tools to a day that has no structure.
 
-**How to use it.** Start with the time audit in Chapter 2, then build the capture and triage system in Chapters 3–4. Use the focus and review chapters to keep it running. Part IV (Chapters 11–22) extends the system to messages, meetings, weekly and quarterly planning, decisions, delegating to people, the tool stack, a sustainable pace, admin and money routines, projects, data protection, routines and client expectations.
+**How to use it.** Start with the time audit in Chapter 2, then build the capture and triage system in Chapters 3–4. Use the focus and review chapters to keep it running. Part IV opens with the monthly review and the 90-day system (Chapter 10); Chapters 11–22 then extend the system to messages, meetings, weekly and quarterly planning, decisions, delegating to people, the tool stack, a sustainable pace, admin and money routines, projects, data protection, routines and client expectations.
 
 ## How to read the colour system
 
@@ -131,7 +131,7 @@ The session takes about forty minutes. Nothing remains as "maybe later". The nin
 
 ## A hypothetical example
 
-*A hypothetical independent translator ("Elif Demir", a fictional name) had her tasks in five places. In a week she counted 67 open items, many duplicated across places. She moved everything to one inbox and applied the four outcomes. Within the week, 22 items were dropped and 19 were scheduled; the remaining items were done or delegated.*
+*A hypothetical independent tutor ("Elif Demir", a fictional name) had her tasks in five places. In a week she counted 58 open items, many duplicated across places. She moved everything to one inbox and applied the four outcomes. Within the week, 22 items were dropped and 19 were scheduled; the remaining items were done or delegated.*
 
 The numbers belong to the example only.
 
@@ -204,7 +204,7 @@ Learning objectives
 
 :::
 
-You cannot manage time you have not measured. A time audit records where your working hours actually go over a set period, usually one week. It usually surprises people: the time spent on email and messages is often larger than expected, and creative or strategic work is smaller. The audit gives you the baseline for every change in this book.
+You cannot manage time you have not measured. A time audit records where your working hours actually go over a set period, usually one week. It can show something you did not expect: for example, that email and messages take more time than you thought, or that creative or strategic work takes less. The audit gives you the baseline for every change in this book.
 
 ## How to run a one-week audit
 
@@ -217,7 +217,7 @@ A log kept on paper or in a notes app is enough. Accuracy matters more than deta
 
 ## Calculating the shares
 
-The worksheet in this package (EB008_time_audit.xlsx) calculates the total hours per category and the share of the week each one takes. The formula is simple:
+The time-audit workbook supplied with this book calculates the total hours per category and the share of the week each one takes. The formula is simple:
 
 **Share = category hours ÷ total logged hours**
 
@@ -263,7 +263,7 @@ The time-audit workbook supplied with this book contains one synthetic week of 2
 
 ## Comparing two audits
 
-The second sheet in the workbook compares a first audit with a second one, a quarter later, after changes to the message routine (Chapter 11):
+The second sheet in the workbook holds a separate synthetic example with its own figures, including an estimate of unlogged interruptions. It compares a first audit with a second one, a quarter later, after changes to the message routine (Chapter 11):
 
 | Category | First audit | Second audit | Change (points) |
 |---|---|---|---|

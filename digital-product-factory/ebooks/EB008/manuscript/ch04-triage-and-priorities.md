@@ -37,8 +37,8 @@ Brief: [describe the task in two sentences]. Facts you may use (only these): [pa
 
 | Item | Real external deadline? | Value to the business (one line) | Effort | Order |
 |---|---|---|---|---|
-| Client report | Friday | Paid work; client waiting | 4 h | 1 |
-| Tax documents to accountant | Thursday | Avoids a penalty risk | 1 h | 2 |
+| Tax documents to accountant | Thursday | Avoids a penalty risk | 1 h | 1 |
+| Client report | Friday | Paid work; client waiting | 4 h | 2 |
 | Proposal for a new client | No | Possible new income | 3 h | 3 |
 | Update website services page | No | Supports enquiries | 2 h | 4 |
 | Tidy the shared drive | No | Saves search time later | 2 h | 6 |

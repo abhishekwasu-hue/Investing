@@ -213,5 +213,35 @@
   "match": "data accessed through Microsoft Graph are not used to train",
   "status": "VERIFIED",
   "source": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy (accessed 2026-12-02); 'Prompts, responses, and data accessed through Microsoft Graph aren't used to train foundation LLMs'"
+ },
+ {
+  "match": "review **\"Gemini History\"**",
+  "status": "VERIFIED",
+  "source": "https://support.google.com/gemini/answer/13594961 (accessed 2026-12-02); setting named 'Gemini History'"
+ },
+ {
+  "match": "A Google account with Google Sheets",
+  "status": "METHOD",
+  "source": "tutorial tool requirement, not a factual claim"
+ },
+ {
+  "match": "Google's function list changes",
+  "status": "QUALIFIED",
+  "source": "general caution telling the reader to recheck the vendor list; no specific claim"
+ },
+ {
+  "match": "I use Microsoft Excel",
+  "status": "METHOD",
+  "source": "reader scenario heading in the tutorial"
+ },
+ {
+  "match": "Standard seat \\$25 per seat per month",
+  "status": "VERIFIED",
+  "source": "https://claude.com/pricing (accessed 2026-12-02): Team standard $25 monthly / $20 annual"
+ },
+ {
+  "match": "Premium seat \\$125 monthly or \\$100 annually",
+  "status": "VERIFIED",
+  "source": "https://claude.com/pricing (accessed 2026-12-02): premium $125 monthly / $100 annual"
  }
 ]

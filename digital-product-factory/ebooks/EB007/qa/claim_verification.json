@@ -93,5 +93,10 @@
   "match": "so sell-through is 18 ÷ 24 = 75%",
   "status": "HYPOTHETICAL",
   "source": "Register row 27. Labelled 'Worked example (hypothetical)'; 18/24 = 75% recomputed."
+ },
+ {
+  "match": "Customers' rights to return and refund are set by law in many countries",
+  "status": "VERIFIED",
+  "source": "https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm and https://www.gov.uk/accepting-returns-and-giving-refunds (accessed 2 Dec 2026): 14-day distance-sale rights; in-store change-of-mind refunds not required in the UK"
  }
 ]

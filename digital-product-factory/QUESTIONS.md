@@ -181,3 +181,15 @@ Recommended titles in short:
 |---|---|---|---|
 | Q32-OWNER | Adopt the recommended titles (all, some or none)? | Keep current titles until the owner answers (EB003 subtitle correction stays because it fixes a false claim) | OPEN (owner) |
 | Q-XREF | Cross-references between books by code ("EB001") vs by title | Use full titles in reader-facing text (applied centrally after the reviews) | PROVISIONAL DEFAULT |
+
+## Producer implementation — 2 Dec 2026, Q37 page and claim review of EB001–EB010 (AI review, owner decision)
+| ID | Implementation and evidence | Status |
+|---|---|---|
+| Q37 | Every page of all ten books was viewed at 75 dpi, two pages per image (no sampling), one AI reviewer per book. Brief: prompts/Q37_PAGE_AND_CLAIM_REVIEW_BRIEF.md; reports: reviews/2026-12-02_PAGE_REVIEW_EB001.md … EB010.md. About 240 findings were fixed across the set (counts per book are in each review report): contradictions (several in my own expansion text, e.g. the EB008 capacity example, the EB002 sample week, the EB005 plan table, the EB009 cost formula), wrong cross-references, internal production wording in reader text, broken lists and tables, stranded headings, diagram text, and unsupported generalisations. | IMPLEMENTED |
+| Q37-builder | Found during review and fixed centrally: the contents page listed no chapters and the EPUB merged all chapters into one file (layout wrapper); internal imprint and test-sheet lines on the front matter; prompt library file names. Page classifier no longer treats a contents page as the first chapter. | IMPLEMENTED |
+| Q-CLAIMS | Every claim-bearing sentence in all ten registers is now VERIFIED (dated primary or official source), QUALIFIED, the book's own METHOD, or a labelled example; per-book qa/claim_verification.json; all registers show Status: COMPLETE. | IMPLEMENTED |
+| Q36 | Whitespace accepted after the readable review: remaining part-empty pages come from tables or prompt boxes kept whole; no padding or smaller type used. | IMPLEMENTED |
+| GATE-FINAL | Final rebuild of all ten books: confirmed substantive pages EB001 114, EB002 104, EB003 107, EB004 103, EB005 101, EB006 103, EB007 103, EB008 103, EB009 108, EB010 113 (all PASS; 90 short pages visually adjudicated, 3 excluded in EB001). EPUBCheck 0/0 for all; ZIPs and manifests OK; workbook fixtures 118/118. | IMPLEMENTED |
+| Q-XREF | Cross-references between books use full titles in reader text. | IMPLEMENTED |
+| OPEN (owner) | Q32 titles; LEG-23 rights holder / imprint; USD price; publication approval. | OPEN |
+| BLOCKED | Live prompt tests (no model access), real-device and Kindle Previewer tests (no device or tool here). | BLOCKED |

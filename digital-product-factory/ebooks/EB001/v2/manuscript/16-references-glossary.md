@@ -23,6 +23,10 @@ First read 28 November 2026 and rechecked 2 December 2026 unless stated. Each so
 
 **Data-use terms.** The vendor's written rules on how it stores, uses and deletes the data you submit.
 
+**Escalation.** Passing a case to a named person because it is outside the rules, sensitive or uncertain; the AI tool does not decide it.
+
+**Exception.** A case that the normal steps do not cover, recorded and handled by a person.
+
 **Hallucination.** An AI output that is confident but false or unsupported by the input.
 
 **Knowledge base.** A dated document of approved facts that an AI tool may use to answer questions.
@@ -36,3 +40,7 @@ First read 28 November 2026 and rechecked 2 December 2026 unless stated. Each so
 **ROI (return on investment).** Net benefit divided by cost, or net benefit over a period; this book uses net monthly benefit in currency terms.
 
 **SOP (standard operating procedure).** A written, dated set of steps for a recurring task, with an owner and exception handling.
+
+**Synthetic data.** Invented records that look like real ones but describe no real person or business, used to test a tool or a prompt safely.
+
+**Workflow.** A repeatable sequence of steps from a trigger to a checked output, with a named owner.

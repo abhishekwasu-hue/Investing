@@ -1,197 +1,212 @@
 [
-  {
-    "match": "division, SUM and IF. Both named functions appear",
-    "status": "VERIFIED",
-    "source": "https://support.google.com/docs/table/25273 (SUM and IF listed; read 2 Dec 2026); https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (SUM and IF listed; read 2 Dec 2026)"
-  },
-  {
-    "match": "recalculated in LibreOffice only; they were not run in Excel",
-    "status": "QUALIFIED",
-    "source": "Rewritten as an honest limitation; LibreOffice recalculation recorded in ebooks/business_workbook_fixture_results_2026-11-29.md (EB008 rows, all PASS)"
-  },
-  {
-    "match": "A month later she kept 12 of 15, which is 80 percent",
-    "status": "HYPOTHETICAL",
-    "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
-  },
-  {
-    "match": "compared them with his capacity of about 7 hours a week",
-    "status": "HYPOTHETICAL",
-    "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
-  },
-  {
-    "match": "He kept the 40-hour and 25-hour projects, which total 65",
-    "status": "HYPOTHETICAL",
-    "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
-  },
-  {
-    "match": "contains one synthetic week of 2,670 logged minutes",
-    "status": "HYPOTHETICAL",
-    "source": "Synthetic data from the time-audit workbook supplied with the book (labelled synthetic); figures recomputed from templates/EB008_time_audit.xlsx"
-  },
-  {
-    "match": "Messages and email take almost a fifth of logged time",
-    "status": "HYPOTHETICAL",
-    "source": "Synthetic data from the time-audit workbook supplied with the book (labelled synthetic); figures recomputed from templates/EB008_time_audit.xlsx"
-  },
-  {
-    "match": "And learning gets 1.5 hours, which may be less than",
-    "status": "HYPOTHETICAL",
-    "source": "Synthetic data from the time-audit workbook supplied with the book (labelled synthetic); figures recomputed from templates/EB008_time_audit.xlsx"
-  },
-  {
-    "match": "Client development was 41 percent",
-    "status": "HYPOTHETICAL",
-    "source": "Part of the labelled hypothetical example (fictional web developer)"
-  },
-  {
-    "match": "AI grouping is done on a copy, and checked",
-    "status": "METHOD",
-    "source": "Checklist item: the book's own method"
-  },
-  {
-    "match": "14 of the 20 planned blocks took place, a 70% hit rate",
-    "status": "HYPOTHETICAL",
-    "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
-  },
-  {
-    "match": "Pick one skill for the next 30 days, from a need you can name",
-    "status": "METHOD",
-    "source": "The book's own advice"
-  },
-  {
-    "match": "At the end of the 30 days, test yourself on the goal",
-    "status": "METHOD",
-    "source": "The book's own advice"
-  },
-  {
-    "match": "triage happens on at least 80 percent of working days",
-    "status": "METHOD",
-    "source": "Exit-check threshold set by the book's own method"
-  },
-  {
-    "match": "messages and email fell from 21% to 12% of logged time",
-    "status": "HYPOTHETICAL",
-    "source": "Labelled hypothetical worked review; matches the synthetic comparison sheet"
-  },
-  {
-    "match": "His second audit showed messages falling from 21 percent",
-    "status": "HYPOTHETICAL",
-    "source": "Part of the labelled hypothetical example (fictional freelancer)"
-  },
-  {
-    "match": "with triage recorded on 84 percent of working days",
-    "status": "HYPOTHETICAL",
-    "source": "Part of the labelled hypothetical example (fictional freelancer)"
-  },
-  {
-    "match": "goals need projects estimated at 50, 40 and 30 hours: 120 in total",
-    "status": "HYPOTHETICAL",
-    "source": "Labelled hypothetical example; corrected (the two kept projects now fit 96 hours: 90 planned, 6-hour margin); arithmetic record updated"
-  },
-  {
-    "match": "step 4 includes asking a qualified adviser",
-    "status": "METHOD",
-    "source": "Advice to consult a qualified professional"
-  },
-  {
-    "match": "do not state facts about laws, taxes or markets",
-    "status": "METHOD",
-    "source": "Instruction inside a copy-ready prompt"
-  },
-  {
-    "match": "Give feedback soon after the work, specifically and privately",
-    "status": "METHOD",
-    "source": "The book's own advice"
-  },
-  {
-    "match": "start with the date in year-month-day order",
-    "status": "METHOD",
-    "source": "The book's own naming convention"
-  },
-  {
-    "match": "It is not accounting, tax or legal advice; take that from",
-    "status": "METHOD",
-    "source": "Disclaimer directing the reader to a qualified professional"
-  },
-  {
-    "match": "An owner's view shows cash of 4,200",
-    "status": "HYPOTHETICAL",
-    "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
-  },
-  {
-    "match": "They should not decide amounts, interpret tax rules",
-    "status": "METHOD",
-    "source": "The book's own rule for AI use"
-  },
-  {
-    "match": "AI tools draft admin text but never decide amounts",
-    "status": "METHOD",
-    "source": "Checklist item: the book's own rule"
-  },
-  {
-    "match": "She adds a 20 percent margin, 30 × 0.20 = 6 hours",
-    "status": "HYPOTHETICAL",
-    "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
-  },
-  {
-    "match": "Workshop: materials 60% drafted, on track for week 3",
-    "status": "HYPOTHETICAL",
-    "source": "Example status line inside a labelled hypothetical workshop"
-  },
-  {
-    "match": "Data protection laws, client contracts and professional rules vary",
-    "status": "QUALIFIED",
-    "source": "States that rules vary and directs the reader to a qualified professional; no specific legal rule asserted"
-  },
-  {
-    "match": "and by laws on personal data",
-    "status": "QUALIFIED",
-    "source": "Conditional statement ('may also be bound'); no specific law asserted. See the ICO guide for one example"
-  },
-  {
-    "match": "some laws set short time limits for this",
-    "status": "VERIFIED",
-    "source": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/ (\"not later than 72 hours after becoming aware of it\"; read 2 Dec 2026)"
-  },
-  {
-    "match": "daily triage on 17 of 20 days, which is 85 percent",
-    "status": "HYPOTHETICAL",
-    "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
-  },
-  {
-    "match": "at her agreed hourly rate of 50 that is 6 × 50 = 300",
-    "status": "HYPOTHETICAL",
-    "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
-  },
-  {
-    "match": "notifiable personal data breach must be reported to it within 72 hours",
-    "status": "VERIFIED",
-    "source": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/ (\"not later than 72 hours after becoming aware of it\"; read 2 Dec 2026)"
-  },
-  {
-    "match": "recording conversations can be subject to legal rules",
-    "status": "QUALIFIED",
-    "source": "Added in this pass: no rule asserted; reader told to check local rules and take legal advice"
-  },
-  {
-    "match": "Many email and messaging tools offer rules or filters",
-    "status": "QUALIFIED",
-    "source": "Replaced 'Most ... tools' (unsourced) with 'Many' and 'check what yours supports'"
-  },
-  {
-    "match": "Unclear terms and slow invoicing are two causes of late payment",
-    "status": "QUALIFIED",
-    "source": "Replaced unsourced 'Most late payments come from...' claim"
-  },
-  {
-    "match": "email and messaging take more time than they expect",
-    "status": "QUALIFIED",
-    "source": "Replaced unsourced comparison with client work"
-  },
-  {
-    "match": "It can show something you did not expect",
-    "status": "QUALIFIED",
-    "source": "Replaced 'It usually surprises people' (unsourced generalisation)"
-  }
+ {
+  "match": "division, SUM and IF. Both named functions appear",
+  "status": "VERIFIED",
+  "source": "https://support.google.com/docs/table/25273 (SUM and IF listed; read 2 Dec 2026); https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (SUM and IF listed; read 2 Dec 2026)"
+ },
+ {
+  "match": "recalculated in LibreOffice only; they were not run in Excel",
+  "status": "QUALIFIED",
+  "source": "Rewritten as an honest limitation; LibreOffice recalculation recorded in ebooks/business_workbook_fixture_results_2026-11-29.md (EB008 rows, all PASS)"
+ },
+ {
+  "match": "A month later she kept 12 of 15, which is 80 percent",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
+ },
+ {
+  "match": "compared them with his capacity of about 7 hours a week",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
+ },
+ {
+  "match": "He kept the 40-hour and 25-hour projects, which total 65",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
+ },
+ {
+  "match": "contains one synthetic week of 2,670 logged minutes",
+  "status": "HYPOTHETICAL",
+  "source": "Synthetic data from the time-audit workbook supplied with the book (labelled synthetic); figures recomputed from templates/EB008_time_audit.xlsx"
+ },
+ {
+  "match": "Messages and email take almost a fifth of logged time",
+  "status": "HYPOTHETICAL",
+  "source": "Synthetic data from the time-audit workbook supplied with the book (labelled synthetic); figures recomputed from templates/EB008_time_audit.xlsx"
+ },
+ {
+  "match": "And learning gets 1.5 hours, which may be less than",
+  "status": "HYPOTHETICAL",
+  "source": "Synthetic data from the time-audit workbook supplied with the book (labelled synthetic); figures recomputed from templates/EB008_time_audit.xlsx"
+ },
+ {
+  "match": "Client development was 41 percent",
+  "status": "HYPOTHETICAL",
+  "source": "Part of the labelled hypothetical example (fictional web developer)"
+ },
+ {
+  "match": "AI grouping is done on a copy, and checked",
+  "status": "METHOD",
+  "source": "Checklist item: the book's own method"
+ },
+ {
+  "match": "14 of the 20 planned blocks took place, a 70% hit rate",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
+ },
+ {
+  "match": "Pick one skill for the next 30 days, from a need you can name",
+  "status": "METHOD",
+  "source": "The book's own advice"
+ },
+ {
+  "match": "At the end of the 30 days, test yourself on the goal",
+  "status": "METHOD",
+  "source": "The book's own advice"
+ },
+ {
+  "match": "triage happens on at least 80 percent of working days",
+  "status": "METHOD",
+  "source": "Exit-check threshold set by the book's own method"
+ },
+ {
+  "match": "messages and email fell from 21% to 12% of logged time",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled hypothetical worked review; matches the synthetic comparison sheet"
+ },
+ {
+  "match": "His second audit showed messages falling from 21 percent",
+  "status": "HYPOTHETICAL",
+  "source": "Part of the labelled hypothetical example (fictional freelancer)"
+ },
+ {
+  "match": "with triage recorded on 84 percent of working days",
+  "status": "HYPOTHETICAL",
+  "source": "Part of the labelled hypothetical example (fictional freelancer)"
+ },
+ {
+  "match": "goals need projects estimated at 50, 40 and 30 hours: 120 in total",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled hypothetical example; corrected (the two kept projects now fit 96 hours: 90 planned, 6-hour margin); arithmetic record updated"
+ },
+ {
+  "match": "step 4 includes asking a qualified adviser",
+  "status": "METHOD",
+  "source": "Advice to consult a qualified professional"
+ },
+ {
+  "match": "do not state facts about laws, taxes or markets",
+  "status": "METHOD",
+  "source": "Instruction inside a copy-ready prompt"
+ },
+ {
+  "match": "Give feedback soon after the work, specifically and privately",
+  "status": "METHOD",
+  "source": "The book's own advice"
+ },
+ {
+  "match": "start with the date in year-month-day order",
+  "status": "METHOD",
+  "source": "The book's own naming convention"
+ },
+ {
+  "match": "It is not accounting, tax or legal advice; take that from",
+  "status": "METHOD",
+  "source": "Disclaimer directing the reader to a qualified professional"
+ },
+ {
+  "match": "An owner's view shows cash of 4,200",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
+ },
+ {
+  "match": "They should not decide amounts, interpret tax rules",
+  "status": "METHOD",
+  "source": "The book's own rule for AI use"
+ },
+ {
+  "match": "AI tools draft admin text but never decide amounts",
+  "status": "METHOD",
+  "source": "Checklist item: the book's own rule"
+ },
+ {
+  "match": "She adds a 20 percent margin, 30 × 0.20 = 6 hours",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
+ },
+ {
+  "match": "Workshop: materials 60% drafted, on track for week 3",
+  "status": "HYPOTHETICAL",
+  "source": "Example status line inside a labelled hypothetical workshop"
+ },
+ {
+  "match": "Data protection laws, client contracts and professional rules vary",
+  "status": "QUALIFIED",
+  "source": "States that rules vary and directs the reader to a qualified professional; no specific legal rule asserted"
+ },
+ {
+  "match": "and by laws on personal data",
+  "status": "QUALIFIED",
+  "source": "Conditional statement ('may also be bound'); no specific law asserted. See the ICO guide for one example"
+ },
+ {
+  "match": "some laws set short time limits for this",
+  "status": "VERIFIED",
+  "source": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/ (\"not later than 72 hours after becoming aware of it\"; read 2 Dec 2026)"
+ },
+ {
+  "match": "daily triage on 17 of 20 days, which is 85 percent",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
+ },
+ {
+  "match": "at her agreed hourly rate of 50 that is 6 × 50 = 300",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled hypothetical example; arithmetic rechecked in qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md"
+ },
+ {
+  "match": "notifiable personal data breach must be reported to it within 72 hours",
+  "status": "VERIFIED",
+  "source": "https://ico.org.uk/for-organisations/report-a-breach/personal-data-breach/personal-data-breaches-a-guide/ (\"not later than 72 hours after becoming aware of it\"; read 2 Dec 2026)"
+ },
+ {
+  "match": "recording conversations can be subject to legal rules",
+  "status": "QUALIFIED",
+  "source": "Added in this pass: no rule asserted; reader told to check local rules and take legal advice"
+ },
+ {
+  "match": "Many email and messaging tools offer rules or filters",
+  "status": "QUALIFIED",
+  "source": "Replaced 'Most ... tools' (unsourced) with 'Many' and 'check what yours supports'"
+ },
+ {
+  "match": "Unclear terms and slow invoicing are two causes of late payment",
+  "status": "QUALIFIED",
+  "source": "Replaced unsourced 'Most late payments come from...' claim"
+ },
+ {
+  "match": "email and messaging take more time than they expect",
+  "status": "QUALIFIED",
+  "source": "Replaced unsourced comparison with client work"
+ },
+ {
+  "match": "It can show something you did not expect",
+  "status": "QUALIFIED",
+  "source": "Replaced 'It usually surprises people' (unsourced generalisation)"
+ },
+ {
+  "match": "Excel or Google Sheets, with the time-audit workbook",
+  "status": "METHOD",
+  "source": "tutorial tool line"
+ },
+ {
+  "match": "Both named functions appear on Google's Sheets function list",
+  "status": "VERIFIED",
+  "source": "https://support.google.com/docs/table/25273 and Microsoft's Excel functions (alphabetical) page (accessed 2 Dec 2026): SUM, IF"
+ },
+ {
+  "match": "She defers the 30-hour project to the next quarter",
+  "status": "HYPOTHETICAL",
+  "source": "labelled hypothetical capacity example; arithmetic in WORKED_ARITHMETIC_CHECK"
+ }
 ]

@@ -533,5 +533,10 @@
   "match": "On time alone, the gain is ₹1,560 − ₹1,445.50 = ₹114.50 a month",
   "status": "HYPOTHETICAL",
   "source": "Register row 139. Hypothetical example; recomputed 1,560 - 1,445.50 = 114.50"
+ },
+ {
+  "match": "Excel or Google Sheets, with the rupee cost worksheet",
+  "status": "METHOD",
+  "source": "tutorial tool line"
  }
 ]

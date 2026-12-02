@@ -1,6 +1,6 @@
 # EB001 page ledger (1 Dec 2026)
 
-PDF: EB001_V2_Premium_Multicolour_Ebook.pdf · SHA-256 fff4748e24257639ee47760d9a4794e1d686bbbcd570a69a971567d3e71440a2
+PDF: EB001_V2_Premium_Multicolour_Ebook.pdf · SHA-256 db99406e25ba7d0e7d7c01ee3134240a9b04019a38ae1a718efc9c751777c4eb
 Pages: 127 · Included (owner definition): 114
 
 Extraction screening only. 'Visual review' records a readable-size check of the rendered page; 'pending' means not yet done.
@@ -131,6 +131,6 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 122 | 148.2×210.2 | 53 | no | short page | no | visual review: too little content to count |  | pending |
 | 123 | 148.2×210.2 | 253 | no | references/glossary | no | back matter excluded |  | pending |
 | 124 | 148.2×210.2 | 153 | no | references/glossary | no | back matter excluded |  | pending |
-| 125 | 148.2×210.2 | 177 | no | references/glossary | no | back matter excluded |  | pending |
-| 126 | 148.2×210.2 | 29 | no | references/glossary | no | back matter excluded |  | pending |
+| 125 | 148.2×210.2 | 183 | no | references/glossary | no | back matter excluded |  | pending |
+| 126 | 148.2×210.2 | 105 | no | references/glossary | no | back matter excluded |  | pending |
 | 127 | 148.2×210.2 | 0 | yes | cover | no | cover excluded |  | pending |

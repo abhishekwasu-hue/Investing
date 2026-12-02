@@ -1,11 +1,20 @@
 | Book | PDF pages | words | undefined | orphans | colon artefacts | EPUBCheck | ZIP | manifest |
 |---|---|---|---|---|---|---|---|---|
-| EB002 | 106 | 19998 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
-| EB003 | 113 | 20699 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (14 entries) | OK (10 checked) |
-| EB004 | 106 | 19472 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
-| EB005 | 105 | 19377 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
-| EB006 | 109 | 19887 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
-| EB007 | 108 | 20051 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
-| EB008 | 108 | 20172 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
-| EB009 | 112 | 19915 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
-| EB010 | 119 | 22714 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+| EB002 | 109 | 20365 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+
+| EB003 | 113 | 20840 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (14 entries) | OK (10 checked) |
+
+| EB004 | 107 | 19875 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+
+| EB005 | 107 | 19935 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+
+| EB006 | 110 | 20159 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+
+| EB007 | 109 | 20556 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+
+| EB008 | 109 | 20626 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+
+| EB009 | 114 | 20435 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+
+| EB010 | 122 | 23135 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+

@@ -194,3 +194,9 @@ Older entries in this file are a dated history. Where they conflict with this se
 ## 2 Dec 2026: AI specialist reviews implemented (owner decision Q-SPEC-OWNER)
 - EB006 finance: 29 findings implemented; 109 pages, 103 confirmed. EB010 tax (19) and legal (24) findings implemented except the rights-holder name (owner); 119 pages, 112 confirmed. Reviews in reviews/2026-12-02_AI_SPECIALIST_REVIEW_*.md, labelled as AI reviews, not licensed professional reviews.
 - Gate: all ten books PASS. Open: Q37 readable review of every page; claim registers; Q32 titles; imprint, rights holder, USD price and publication (owner).
+
+## 2 Dec 2026 milestone: Q37 complete — every page reviewed, every claim classified, all ten books pass
+- AI page-and-claim review of every page of EB001–EB010 (owner decision: AI review is the expert review); about 240 fixes; shared builder fixed (contents page, EPUB chapters, internal wording).
+- Final rebuild: all ten books PASS the 100-page gate (lowest EB005 at 101); EPUBCheck 0/0; ZIP and manifests OK; fixtures 118/118; claim registers COMPLETE.
+- Title research done (ebooks/TITLE_RESEARCH_2026-12-02.md); decision with the owner.
+- Remaining: owner decisions (titles, imprint and rights holder, USD price, publication); live prompt, device and Kindle tests blocked in this environment.

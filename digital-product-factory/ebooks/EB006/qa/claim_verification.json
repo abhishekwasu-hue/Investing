@@ -1,252 +1,257 @@
 [
-  {
-    "match": "All five named functions appear in Google Sheets' official function list",
-    "status": "VERIFIED",
-    "source": "Google lists IF, COUNT, ROUND, MAX and SUMIF: https://support.google.com/docs/table/25273 (accessed 2 Dec 2026); Microsoft SUMIF page applies to Excel for Microsoft 365, 2024, 2021, 2019, 2016: https://support.microsoft.com/en-us/office/sumif-function-169b8c99-c05c-4483-a712-1697a653039b (accessed 2 Dec 2026)"
-  },
-  {
-    "match": "Ask an accountant to review the method before it is used for tax",
-    "status": "METHOD",
-    "source": "Book's own scope or role rule deferring to a qualified professional; no external fact asserted"
-  },
-  {
-    "match": "Ask your own accountant to confirm it before you rely on it for tax",
-    "status": "METHOD",
-    "source": "Book's own scope or role rule deferring to a qualified professional; no external fact asserted"
-  },
-  {
-    "match": "every function it uses (IF, COUNT, ROUND, MAX and SUMIF) appears in Google",
-    "status": "VERIFIED",
-    "source": "https://support.google.com/docs/table/25273 (accessed 2 Dec 2026); https://support.microsoft.com/en-us/office/sumif-function-169b8c99-c05c-4483-a712-1697a653039b (accessed 2 Dec 2026)"
-  },
-  {
-    "match": "None of them is tax, accounting or legal advice.",
-    "status": "METHOD",
-    "source": "Scope statement of the case-study appendix"
-  },
-  {
-    "match": "set a 10% variance threshold, and explained every line above it",
-    "status": "HYPOTHETICAL",
-    "source": "Appendix B case B4, labelled hypothetical"
-  },
-  {
-    "match": "It is not the same as tax preparation, and it is not the same as financial",
-    "status": "METHOD",
-    "source": "Book's definition of its scope; no external fact"
-  },
-  {
-    "match": "They should not be left to decide what a transaction is for",
-    "status": "QUALIFIED",
-    "source": "Rewritten from 'They cannot decide' (capability claim) to the book's role rule"
-  },
-  {
-    "match": "how each item is treated for tax are decisions for you and your accountant",
-    "status": "METHOD",
-    "source": "Book's own scope or role rule deferring to a qualified professional; no external fact asserted"
-  },
-  {
-    "match": "They also make confident errors, and in bookkeeping an error that is not",
-    "status": "VERIFIED",
-    "source": "OpenAI Help Center: 'it can produce incorrect or misleading outputs' and 'it might sound confident—even when it's wrong': https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth (accessed 2 Dec 2026)"
-  },
-  {
-    "match": "Decide the tax treatment of any item, or whether it is deductible.",
-    "status": "METHOD",
-    "source": "Book's list of tasks AI must not do alone"
-  },
-  {
-    "match": "Mark Low when the description is unclear. Do not decide tax treatment.",
-    "status": "METHOD",
-    "source": "Prompt instruction (book's method)"
-  },
-  {
-    "match": "**Tasks not allowed.** Decide tax treatment; post entries without review",
-    "status": "METHOD",
-    "source": "Hypothetical AI-use policy outline (book's method)"
-  },
-  {
-    "match": "**Using AI to decide tax treatment.**",
-    "status": "METHOD",
-    "source": "Common-mistakes warning (book's method)"
-  },
-  {
-    "match": "extract: Date, Supplier name, Invoice number, Net amount, Tax amount",
-    "status": "METHOD",
-    "source": "Prompt field list for capture; not a statement of legal invoice content"
-  },
-  {
-    "match": "Check that net plus tax equals total; write YES or NO.",
-    "status": "METHOD",
-    "source": "Prompt instruction; arithmetic check 380 + 76 = 456 in the arithmetic record"
-  },
-  {
-    "match": "reviewed against its document for: date, supplier, amount, tax, currency",
-    "status": "METHOD",
-    "source": "Book's review rule"
-  },
-  {
-    "match": "An invoice is correct when its customer, items, quantities, prices, tax lines",
-    "status": "METHOD",
-    "source": "Book's internal accuracy check against the agreed quote"
-  },
-  {
-    "match": "Those rules may require particular information, numbering or tax details.",
-    "status": "VERIFIED",
-    "source": "Example: UK VAT Notice 700 para 16.3.1 requires a sequential number, VAT registration number and VAT details on a full VAT invoice: https://www.gov.uk/guidance/vat-guide-notice-700 (accessed 2 Dec 2026)"
-  },
-  {
-    "match": "Confirm them with your accountant or tax adviser.",
-    "status": "METHOD",
-    "source": "Book's own scope or role rule deferring to a qualified professional; no external fact asserted"
-  },
-  {
-    "match": "A simple version has four buckets: current, 1–30 days overdue, 31–60 days",
-    "status": "METHOD",
-    "source": "Book's chosen ageing layout (matches the supplied workbook); presented as 'a simple version', not a standard"
-  },
-  {
-    "match": "Send a firm reminder at 7 days overdue, and phone at 14 days.",
-    "status": "METHOD",
-    "source": "Book's suggested routine; the staged table is labelled 'Hypothetical routine'"
-  },
-  {
-    "match": "At 30 days overdue, stop automated reminders, send a final written notice",
-    "status": "METHOD",
-    "source": "Book's suggested routine; follows contract terms and local law per the text"
-  },
-  {
-    "match": "More than a third of the money owed is over 60 days late.",
-    "status": "HYPOTHETICAL",
-    "source": "Synthetic workbook data: 1,100 / 3,250 = 33.85% > 33.33% (arithmetic record)"
-  },
-  {
-    "match": "the due date (not only \"30 days\"), and the payment terms agreed in the contract",
-    "status": "METHOD",
-    "source": "Book's invoice checklist; local rules deferred to the accountant in the same section"
-  },
-  {
-    "match": "Whether a particular expense is allowable for tax is a question for your tax",
-    "status": "METHOD",
-    "source": "Book's own scope or role rule deferring to a qualified professional; no external fact asserted"
-  },
-  {
-    "match": "Whether a claimed cost is treated as a business expense for tax, and how",
-    "status": "METHOD",
-    "source": "Book's own scope or role rule deferring to a qualified professional; no external fact asserted"
-  },
-  {
-    "match": "Other balances checked: aged receivables and payables totals agree with the",
-    "status": "METHOD",
-    "source": "Close checklist item added by the finance review (book's method)"
-  },
-  {
-    "match": "Payroll and tax items handled by the appropriate professional",
-    "status": "METHOD",
-    "source": "Book's own scope or role rule deferring to a qualified professional; no external fact asserted"
-  },
-  {
-    "match": "A management summary states, for the month: revenue, costs by main category",
-    "status": "METHOD",
-    "source": "Book's definition of its management summary"
-  },
-  {
-    "match": "write a one-page management summary: revenue, costs by category, opening",
-    "status": "METHOD",
-    "source": "Prompt (book's method)"
-  },
-  {
-    "match": "write three sentences of commentary: the largest change in profit",
-    "status": "METHOD",
-    "source": "Prompt (book's method)"
-  },
-  {
-    "match": "expected cash out from known bills, payroll, loan repayments, tax payments",
-    "status": "METHOD",
-    "source": "Book's forward-look method"
-  },
-  {
-    "match": "a quarterly insurance payment of 1,500 fell in this month (timing)",
-    "status": "HYPOTHETICAL",
-    "source": "Synthetic month-2 commentary example; figures consistent with cash out 13,200"
-  },
-  {
-    "match": "An accountant or tax adviser does what this book cannot",
-    "status": "METHOD",
-    "source": "Book's description of the professional's role; no jurisdiction-specific rule"
-  },
-  {
-    "match": "complete tax returns or filings;",
-    "status": "METHOD",
-    "source": "Book's data-handling rule"
-  },
-  {
-    "match": "the accountant's advice prevails for tax and accounting matters",
-    "status": "METHOD",
-    "source": "Book's rule for disagreements"
-  },
-  {
-    "match": "If you have no history, build the budget from known commitments",
-    "status": "METHOD",
-    "source": "Book's budgeting method"
-  },
-  {
-    "match": "Do not suggest tax treatment.",
-    "status": "METHOD",
-    "source": "Prompt instruction (book's method)"
-  },
-  {
-    "match": "software subscriptions ran 15% over budget",
-    "status": "HYPOTHETICAL",
-    "source": "Labelled hypothetical example; 400 / 2,600 = 15.4% (arithmetic record)"
-  },
-  {
-    "match": "Gross profit is 20,000 and the gross margin is 20,000 ÷ 50,000 = 40%.",
-    "status": "HYPOTHETICAL",
-    "source": "Labelled synthetic worked example; recomputed in the arithmetic record"
-  },
-  {
-    "match": "20,000 − 12,000 = 8,000,** which is 16% of sales",
-    "status": "HYPOTHETICAL",
-    "source": "Synthetic worked example; recomputed in the arithmetic record"
-  },
-  {
-    "match": "follow rules that can differ by country; your accountant prepares",
-    "status": "QUALIFIED",
-    "source": "Softened to 'can differ'; defers to the accountant"
-  },
-  {
-    "match": "Use the management view to understand the business, not as a tax figure.",
-    "status": "METHOD",
-    "source": "Book's advice"
-  },
-  {
-    "match": "I treat these figures as a management view, not as tax or statutory figures.",
-    "status": "METHOD",
-    "source": "Checklist item (book's method)"
-  },
-  {
-    "match": "payments to suppliers not in the approved supplier list",
-    "status": "METHOD",
-    "source": "Prompt (book's method)"
-  },
-  {
-    "match": "governed by employment and tax rules that vary by country and can change",
-    "status": "QUALIFIED",
-    "source": "'change often' removed; 'can change' asserts no frequency"
-  },
-  {
-    "match": "This chapter does not explain those rules and gives no payroll, tax",
-    "status": "METHOD",
-    "source": "Scope statement"
-  },
-  {
-    "match": "the UK and US tax authorities, for example, each publish a minimum period",
-    "status": "VERIFIED",
-    "source": "HMRC: keep payroll records 'for 3 years from the end of the tax year they relate to': https://www.gov.uk/paye-for-employers/keeping-records ; IRS: 'Keep all records of employment taxes for at least four years': https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-recordkeeping (both accessed 2 Dec 2026)"
-  },
-  {
-    "match": "Many small businesses use a qualified payroll provider or accountant",
-    "status": "QUALIFIED",
-    "source": "'Most small businesses' (unsourced share) changed to 'Many'"
-  }
+ {
+  "match": "All five named functions appear in Google Sheets' official function list",
+  "status": "VERIFIED",
+  "source": "Google lists IF, COUNT, ROUND, MAX and SUMIF: https://support.google.com/docs/table/25273 (accessed 2 Dec 2026); Microsoft SUMIF page applies to Excel for Microsoft 365, 2024, 2021, 2019, 2016: https://support.microsoft.com/en-us/office/sumif-function-169b8c99-c05c-4483-a712-1697a653039b (accessed 2 Dec 2026)"
+ },
+ {
+  "match": "Ask an accountant to review the method before it is used for tax",
+  "status": "METHOD",
+  "source": "Book's own scope or role rule deferring to a qualified professional; no external fact asserted"
+ },
+ {
+  "match": "Ask your own accountant to confirm it before you rely on it for tax",
+  "status": "METHOD",
+  "source": "Book's own scope or role rule deferring to a qualified professional; no external fact asserted"
+ },
+ {
+  "match": "every function it uses (IF, COUNT, ROUND, MAX and SUMIF) appears in Google",
+  "status": "VERIFIED",
+  "source": "https://support.google.com/docs/table/25273 (accessed 2 Dec 2026); https://support.microsoft.com/en-us/office/sumif-function-169b8c99-c05c-4483-a712-1697a653039b (accessed 2 Dec 2026)"
+ },
+ {
+  "match": "None of them is tax, accounting or legal advice.",
+  "status": "METHOD",
+  "source": "Scope statement of the case-study appendix"
+ },
+ {
+  "match": "set a 10% variance threshold, and explained every line above it",
+  "status": "HYPOTHETICAL",
+  "source": "Appendix B case B4, labelled hypothetical"
+ },
+ {
+  "match": "It is not the same as tax preparation, and it is not the same as financial",
+  "status": "METHOD",
+  "source": "Book's definition of its scope; no external fact"
+ },
+ {
+  "match": "They should not be left to decide what a transaction is for",
+  "status": "QUALIFIED",
+  "source": "Rewritten from 'They cannot decide' (capability claim) to the book's role rule"
+ },
+ {
+  "match": "how each item is treated for tax are decisions for you and your accountant",
+  "status": "METHOD",
+  "source": "Book's own scope or role rule deferring to a qualified professional; no external fact asserted"
+ },
+ {
+  "match": "They also make confident errors, and in bookkeeping an error that is not",
+  "status": "VERIFIED",
+  "source": "OpenAI Help Center: 'it can produce incorrect or misleading outputs' and 'it might sound confident—even when it's wrong': https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth (accessed 2 Dec 2026)"
+ },
+ {
+  "match": "Decide the tax treatment of any item, or whether it is deductible.",
+  "status": "METHOD",
+  "source": "Book's list of tasks AI must not do alone"
+ },
+ {
+  "match": "Mark Low when the description is unclear. Do not decide tax treatment.",
+  "status": "METHOD",
+  "source": "Prompt instruction (book's method)"
+ },
+ {
+  "match": "**Tasks not allowed.** Decide tax treatment; post entries without review",
+  "status": "METHOD",
+  "source": "Hypothetical AI-use policy outline (book's method)"
+ },
+ {
+  "match": "**Using AI to decide tax treatment.**",
+  "status": "METHOD",
+  "source": "Common-mistakes warning (book's method)"
+ },
+ {
+  "match": "extract: Date, Supplier name, Invoice number, Net amount, Tax amount",
+  "status": "METHOD",
+  "source": "Prompt field list for capture; not a statement of legal invoice content"
+ },
+ {
+  "match": "Check that net plus tax equals total; write YES or NO.",
+  "status": "METHOD",
+  "source": "Prompt instruction; arithmetic check 380 + 76 = 456 in the arithmetic record"
+ },
+ {
+  "match": "reviewed against its document for: date, supplier, amount, tax, currency",
+  "status": "METHOD",
+  "source": "Book's review rule"
+ },
+ {
+  "match": "An invoice is correct when its customer, items, quantities, prices, tax lines",
+  "status": "METHOD",
+  "source": "Book's internal accuracy check against the agreed quote"
+ },
+ {
+  "match": "Those rules may require particular information, numbering or tax details.",
+  "status": "VERIFIED",
+  "source": "Example: UK VAT Notice 700 para 16.3.1 requires a sequential number, VAT registration number and VAT details on a full VAT invoice: https://www.gov.uk/guidance/vat-guide-notice-700 (accessed 2 Dec 2026)"
+ },
+ {
+  "match": "Confirm them with your accountant or tax adviser.",
+  "status": "METHOD",
+  "source": "Book's own scope or role rule deferring to a qualified professional; no external fact asserted"
+ },
+ {
+  "match": "A simple version has four buckets: current, 1–30 days overdue, 31–60 days",
+  "status": "METHOD",
+  "source": "Book's chosen ageing layout (matches the supplied workbook); presented as 'a simple version', not a standard"
+ },
+ {
+  "match": "Send a firm reminder at 7 days overdue, and phone at 14 days.",
+  "status": "METHOD",
+  "source": "Book's suggested routine; the staged table is labelled 'Hypothetical routine'"
+ },
+ {
+  "match": "At 30 days overdue, stop automated reminders, send a final written notice",
+  "status": "METHOD",
+  "source": "Book's suggested routine; follows contract terms and local law per the text"
+ },
+ {
+  "match": "More than a third of the money owed is over 60 days late.",
+  "status": "HYPOTHETICAL",
+  "source": "Synthetic workbook data: 1,100 / 3,250 = 33.85% > 33.33% (arithmetic record)"
+ },
+ {
+  "match": "the due date (not only \"30 days\"), and the payment terms agreed in the contract",
+  "status": "METHOD",
+  "source": "Book's invoice checklist; local rules deferred to the accountant in the same section"
+ },
+ {
+  "match": "Whether a particular expense is allowable for tax is a question for your tax",
+  "status": "METHOD",
+  "source": "Book's own scope or role rule deferring to a qualified professional; no external fact asserted"
+ },
+ {
+  "match": "Whether a claimed cost is treated as a business expense for tax, and how",
+  "status": "METHOD",
+  "source": "Book's own scope or role rule deferring to a qualified professional; no external fact asserted"
+ },
+ {
+  "match": "Other balances checked: aged receivables and payables totals agree with the",
+  "status": "METHOD",
+  "source": "Close checklist item added by the finance review (book's method)"
+ },
+ {
+  "match": "Payroll and tax items handled by the appropriate professional",
+  "status": "METHOD",
+  "source": "Book's own scope or role rule deferring to a qualified professional; no external fact asserted"
+ },
+ {
+  "match": "A management summary states, for the month: revenue, costs by main category",
+  "status": "METHOD",
+  "source": "Book's definition of its management summary"
+ },
+ {
+  "match": "write a one-page management summary: revenue, costs by category, opening",
+  "status": "METHOD",
+  "source": "Prompt (book's method)"
+ },
+ {
+  "match": "write three sentences of commentary: the largest change in profit",
+  "status": "METHOD",
+  "source": "Prompt (book's method)"
+ },
+ {
+  "match": "expected cash out from known bills, payroll, loan repayments, tax payments",
+  "status": "METHOD",
+  "source": "Book's forward-look method"
+ },
+ {
+  "match": "a quarterly insurance payment of 1,500 fell in this month (timing)",
+  "status": "HYPOTHETICAL",
+  "source": "Synthetic month-2 commentary example; figures consistent with cash out 13,200"
+ },
+ {
+  "match": "An accountant or tax adviser does what this book cannot",
+  "status": "METHOD",
+  "source": "Book's description of the professional's role; no jurisdiction-specific rule"
+ },
+ {
+  "match": "complete tax returns or filings;",
+  "status": "METHOD",
+  "source": "Book's data-handling rule"
+ },
+ {
+  "match": "the accountant's advice prevails for tax and accounting matters",
+  "status": "METHOD",
+  "source": "Book's rule for disagreements"
+ },
+ {
+  "match": "If you have no history, build the budget from known commitments",
+  "status": "METHOD",
+  "source": "Book's budgeting method"
+ },
+ {
+  "match": "Do not suggest tax treatment.",
+  "status": "METHOD",
+  "source": "Prompt instruction (book's method)"
+ },
+ {
+  "match": "software subscriptions ran 15% over budget",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled hypothetical example; 400 / 2,600 = 15.4% (arithmetic record)"
+ },
+ {
+  "match": "Gross profit is 20,000 and the gross margin is 20,000 ÷ 50,000 = 40%.",
+  "status": "HYPOTHETICAL",
+  "source": "Labelled synthetic worked example; recomputed in the arithmetic record"
+ },
+ {
+  "match": "20,000 − 12,000 = 8,000,** which is 16% of sales",
+  "status": "HYPOTHETICAL",
+  "source": "Synthetic worked example; recomputed in the arithmetic record"
+ },
+ {
+  "match": "follow rules that can differ by country; your accountant prepares",
+  "status": "QUALIFIED",
+  "source": "Softened to 'can differ'; defers to the accountant"
+ },
+ {
+  "match": "Use the management view to understand the business, not as a tax figure.",
+  "status": "METHOD",
+  "source": "Book's advice"
+ },
+ {
+  "match": "I treat these figures as a management view, not as tax or statutory figures.",
+  "status": "METHOD",
+  "source": "Checklist item (book's method)"
+ },
+ {
+  "match": "payments to suppliers not in the approved supplier list",
+  "status": "METHOD",
+  "source": "Prompt (book's method)"
+ },
+ {
+  "match": "governed by employment and tax rules that vary by country and can change",
+  "status": "QUALIFIED",
+  "source": "'change often' removed; 'can change' asserts no frequency"
+ },
+ {
+  "match": "This chapter does not explain those rules and gives no payroll, tax",
+  "status": "METHOD",
+  "source": "Scope statement"
+ },
+ {
+  "match": "the UK and US tax authorities, for example, each publish a minimum period",
+  "status": "VERIFIED",
+  "source": "HMRC: keep payroll records 'for 3 years from the end of the tax year they relate to': https://www.gov.uk/paye-for-employers/keeping-records ; IRS: 'Keep all records of employment taxes for at least four years': https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-recordkeeping (both accessed 2 Dec 2026)"
+ },
+ {
+  "match": "Many small businesses use a qualified payroll provider or accountant",
+  "status": "QUALIFIED",
+  "source": "'Most small businesses' (unsourced share) changed to 'Many'"
+ },
+ {
+  "match": "Do not decide tax treatment",
+  "status": "METHOD",
+  "source": "prompt instruction"
+ }
 ]

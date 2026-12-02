@@ -14,6 +14,7 @@ export default function Admin() {
   const d = raw && raw.tab === tab ? raw.data : null; // never render another tab's data
   const [mfa, setMfa] = useState<{ secret?: string; need?: boolean }>({});
   const [msg, setMsg] = useState("");
+  const [denied, setDenied] = useState(false);
   const [otp, setOtp] = useState("");
   const [openPrice, setOpenPrice] = useState<number | null>(null);
   const load = async () => {
@@ -37,11 +38,13 @@ export default function Admin() {
     } catch (e) {
       if (e instanceof ApiError && e.status === 401) router.push("/login");
       else if (e instanceof ApiError && e.message.includes("MFA")) setMfa({ need: true });
+      else if (e instanceof ApiError && e.status === 403) setDenied(true);
       else setMsg((e as Error).message);
     }
   };
   useEffect(() => { load(); }, [tab]);
   const act = async (path: string, body?: unknown) => { try { await api(path, { method: "POST", body }); await load(); } catch (e) { setMsg((e as Error).message); } };
+  if (denied) return <div className="card p-6 max-w-md"><h1 className="text-xl font-bold">No access</h1><p className="mt-2 text-sm">This area is for staff accounts only. <a className="underline" href="/">Back to the shop</a></p></div>;
   if (mfa.need) return (<div className="card p-6 max-w-md"><h1 className="text-xl font-bold">Multi-factor authentication required</h1><p className="text-sm mt-2">Privileged accounts must use an authenticator app.</p>
     {!mfa.secret ? <button className="btn mt-3" onClick={async () => setMfa({ need: true, secret: (await api("/api/auth/mfa/setup", { method: "POST" })).secret })}>Set up MFA</button> :
       <div className="mt-3 flex flex-col gap-2"><p className="text-sm">Add this key to your authenticator app: <code className="break-all">{mfa.secret}</code></p><input className="input" placeholder="6-digit code" value={otp} onChange={(e) => setOtp(e.target.value)} />

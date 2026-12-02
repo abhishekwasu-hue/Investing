@@ -1,0 +1,97 @@
+[
+ {
+  "match": "AVERAGE, IF, AND, ABS and ROUNDUP in the calculation",
+  "status": "VERIFIED",
+  "source": "Register row 2. Google Sheets function list https://support.google.com/docs/table/25273 (accessed 2 Dec 2026): AVERAGE, IF, AND, ABS, ROUNDUP present; Excel list https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (accessed 2 Dec 2026): same functions present."
+ },
+ {
+  "match": "COUNT, MIN and OR in the input check; SUM for the count total",
+  "status": "VERIFIED",
+  "source": "Register row 3. Google Sheets function list https://support.google.com/docs/table/25273 (accessed 2 Dec 2026): COUNT, MIN, OR, SUM present; Excel list https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (accessed 2 Dec 2026): same functions present."
+ },
+ {
+  "match": "Each appears on Google's published Google Sheets function list",
+  "status": "VERIFIED",
+  "source": "Register row 8. https://support.google.com/docs/table/25273 (accessed 2 Dec 2026); https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (accessed 2 Dec 2026). All nine functions used by the worksheet appear on both lists."
+ },
+ {
+  "match": "The worksheet has not been recalculated in Excel or Google Sheets",
+  "status": "QUALIFIED",
+  "source": "Register row 7. Honest statement of the test limit; the reader is told to repeat the normal case in their own spreadsheet. No external fact asserted."
+ },
+ {
+  "match": "lead time demand is 12.5 × 2 = 25 units",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 9. Labelled 'An example calculation (hypothetical)'; arithmetic recomputed in the arithmetic record."
+ },
+ {
+  "match": "If the owner sets a minimum gross margin of 35% on an item",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 10. Example margin floor; the text states 35% is only an example and the owner's decision."
+ },
+ {
+  "match": "19.23 would give a margin of 34.997%, just below the 35% floor",
+  "status": "METHOD",
+  "source": "Register row 11. Arithmetic of the book's own example, recomputed: (19.23-12.50)/19.23 = 34.997%; (19.24-12.50)/19.24 = 35.03%."
+ },
+ {
+  "match": "The formula only works when the minimum margin is below 100%",
+  "status": "METHOD",
+  "source": "Register row 12. Mathematical property of cost/(1-margin); no external source needed."
+ },
+ {
+  "match": "The 20% markdown still clears the 35% floor",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 14. Labelled 'Hypothetical figures'; 47.9% recomputed."
+ },
+ {
+  "match": "a customer who buys online generally has 14 days to cancel",
+  "status": "VERIFIED",
+  "source": "Register row 15. https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm (accessed 2 Dec 2026): online/phone/doorstep purchases can be cancelled within 14 days; https://www.gov.uk/accepting-returns-and-giving-refunds (accessed 2 Dec 2026): 14 days for distance sales, no refund required for a change of mind on goods bought in person. Reader is directed to an official source or qualified adviser."
+ },
+ {
+  "match": "From this log of the first 60 days (automation name, runs",
+  "status": "METHOD",
+  "source": "Register row 16. Text of a copy-ready prompt; not a factual claim."
+ },
+ {
+  "match": "A for the items that together make up roughly the first 60",
+  "status": "METHOD",
+  "source": "Register row 18. The book's own grouping convention; the next sentence states the boundaries are a choice, not a rule."
+ },
+ {
+  "match": "Two items produce 61.5% of sales; five C items together",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 19. Labelled hypothetical worked example; shares recomputed (16,000/26,000 = 61.5%; 2,500/26,000 = 9.6%)."
+ },
+ {
+  "match": "Before acting on the grouping, check margin",
+  "status": "METHOD",
+  "source": "Register row 20. Cross-reference; target checked: 'AI for Accounting & Business Finance', Chapter 12 is 'Margin and Break-Even'. Code reference replaced with the full title."
+ },
+ {
+  "match": "Using units available (not only units received) keeps the figure",
+  "status": "METHOD",
+  "source": "Register row 21. Definition chosen by the book; follows arithmetically because units sold cannot exceed units available."
+ },
+ {
+  "match": "Suppose the marketplace charges 15% of the price plus a fixed 0.30",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 22. Labelled 'hypothetical fee structure'; the text says real fees vary and must be read on each platform's pages."
+ },
+ {
+  "match": "At 25.60 the contribution is 25.60 × 0.85 − 0.30 − 12.50 = 8.96",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 24. Arithmetic of the labelled hypothetical fee example, recomputed (8.96/25.60 = 35%)."
+ },
+ {
+  "match": "The formula fails when the percentage fee plus the target share",
+  "status": "METHOD",
+  "source": "Register row 25. Mathematical property of the book's own formula; no external source needed."
+ },
+ {
+  "match": "so sell-through is 18 ÷ 24 = 75%",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 27. Labelled 'Worked example (hypothetical)'; 18/24 = 75% recomputed."
+ }
+]

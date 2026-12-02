@@ -57,5 +57,7 @@ Each figure in the EB009 worked examples, including the expansion (Chapters 1–
 | App B3 | 26/30×100 | 86.6667 | 86.7 | PASS |
 | App B3 | 28/30×100 | 93.3333 | 93.3 | PASS |
 | App B4 | 38+2+1 | 41.0000 | 41 | PASS |
+| Ch 8 formula (corrected 2 Dec page review) | 20 + max(0, 1760−2000)×0.01 | 20.0000 | 20.00 | PASS |
+| Ch 8 formula (corrected 2 Dec page review) | 20 + max(0, 10560−2000)×0.01 | 105.6000 | 105.60 | PASS |
 
-Result: 53/53 PASS.
+Result: 55/55 PASS. (2 Dec page review: the Chapter 8 monthly-cost formula text was corrected to plan price + overage on units above the included amount, which is what the worksheet and the worked table already used; no stated figure changed.)

@@ -45,3 +45,19 @@ Each figure in the EB007 worked examples was recomputed in Python. Ch 3 now uses
 | Ch 5 fixture | (15−20)×12.50 | −62.5000 | −62.50 | PASS (workbook fixture) |
 
 Result: 38/38 PASS (31 original rows, 1 corrected, 7 added on 2 Dec 2026).
+
+## Page and claim review, 2 Dec 2026
+
+One figure changed (Ch 2 example). Further figures recomputed in Python during the page review:
+
+| Location | Calculation | Recomputed | Stated | Result |
+|---|---|---|---|---|
+| Ch 2 example (Paper Lantern) | 36 corrected + 5 queries | 41.0000 | 41 | PASS (corrected 2 Dec 2026: the text said four queries, and 36+4=40 did not equal the 41 products found) |
+| Ch 14 ABC B1 running | 19,000/26,000×100 | 73.0769 | 73.1 | PASS |
+| Ch 14 ABC C items total | (900+700+500+300+100)/26,000×100 | 9.6154 | under 10 | PASS |
+| Ch 14 ABC running C2 | 25,100/26,000×100 | 96.5385 | 96.5 | PASS |
+| App. A HM-205 | avg(6,5,4,4)×3+3 ; +4.75 ; ROUNDUP(22−8) | 17.2500 | 17.25 ; T 22.0 ; S 14 | PASS |
+| App. A HM-310 | avg(21,19,23,22)×1+10 ; +21.25 | 31.2500 | 31.25 ; T 52.5 | PASS |
+| App. A boundary | ROUNDUP(43.5−31) | 13.0000 | 13 | PASS |
+
+Result of this addition: 7/7 PASS (1 corrected).

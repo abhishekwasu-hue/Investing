@@ -1,0 +1,537 @@
+[
+ {
+  "match": "All three named functions appear on both Google",
+  "status": "VERIFIED",
+  "source": "Register row 2. https://support.google.com/docs/table/25273 and https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (both accessed 2026-12-02; MAX, COUNT, IF listed on each). Rewritten"
+ },
+ {
+  "match": "Estimate the monthly cost of a vendor plan in rupees",
+  "status": "METHOD",
+  "source": "Register row 3. Tutorial objective: the book's own method"
+ },
+ {
+  "match": "Confirm the tax rate with your accountant.",
+  "status": "METHOD",
+  "source": "Register row 5. Directs the reader to a professional"
+ },
+ {
+  "match": "Do not add tax unless the card states it.",
+  "status": "METHOD",
+  "source": "Register row 8. Instruction inside the prompt"
+ },
+ {
+  "match": "Counter staff were trained to confirm UPI receipts",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 14. Labelled hypothetical case B2"
+ },
+ {
+  "match": "The owner listed personal data and set data rules (Chapter 7)",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 18. Labelled hypothetical case B5"
+ },
+ {
+  "match": "and much of the work may happen by phone, WhatsApp",
+  "status": "QUALIFIED",
+  "source": "Register row 19. Rewritten: hedged description of the reader's setting; no statistic"
+ },
+ {
+  "match": "which channels bring customers and orders (shop visits",
+  "status": "METHOD",
+  "source": "Register row 20. Readiness question: the book's own method"
+ },
+ {
+  "match": "WhatsApp may be a working channel for your business, but conversations",
+  "status": "QUALIFIED",
+  "source": "Register row 23. Rewritten: removed the generalisation \"for many businesses\"; the rest is record-keeping advice"
+ },
+ {
+  "match": "requires specific information on invoices, returns and records",
+  "status": "VERIFIED",
+  "source": "Register row 24. CGST Rules (CBIC consolidated copy), https://cbic-gst.gov.in/pdf/24092021-CGST-Rules-2017-Part-A-Rules.pdf (accessed 2026-12-02, source register I19); rule 46 invoice particulars; CGST Act (CBIC consolidated copy), https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf (accessed 2026-12-02, source register I19), s.35"
+ },
+ {
+  "match": "This chapter does not explain GST rates, thresholds, return filing",
+  "status": "METHOD",
+  "source": "Register row 25. Scope statement"
+ },
+ {
+  "match": "It shows how to build a document routine that makes your professional",
+  "status": "METHOD",
+  "source": "Register row 26. Scope statement"
+ },
+ {
+  "match": "The fields are: supplier or customer name and identifiers",
+  "status": "METHOD",
+  "source": "Register row 27. Routine step: the book's own method"
+ },
+ {
+  "match": "Where net, tax and total do not add up, the document is queried.",
+  "status": "METHOD",
+  "source": "Register row 28. The book's own method or advice, not a factual claim"
+ },
+ {
+  "match": "Tax law requires invoices, bills and records to be kept for a period it sets",
+  "status": "VERIFIED",
+  "source": "Register row 29. CGST Act (CBIC consolidated copy), https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf (accessed 2026-12-02, source register I19), s.36 (no period stated in the book)"
+ },
+ {
+  "match": "Ask your accountant for your retention period",
+  "status": "METHOD",
+  "source": "Register row 30. Directs the reader to a professional"
+ },
+ {
+  "match": "Tax lines: rate, amount and total, checked by recalculation.",
+  "status": "METHOD",
+  "source": "Register row 31. The book's own method or advice, not a factual claim"
+ },
+ {
+  "match": "Whether tax is payable on reverse charge, where your accountant says",
+  "status": "VERIFIED",
+  "source": "Register row 32. CGST Rules (CBIC consolidated copy), https://cbic-gst.gov.in/pdf/24092021-CGST-Rules-2017-Part-A-Rules.pdf (accessed 2026-12-02, source register I19), rule 46(p)"
+ },
+ {
+  "match": "The arithmetic check is simple: net amount plus tax amount should equal",
+  "status": "METHOD",
+  "source": "Register row 33. The book's own method or advice, not a factual claim"
+ },
+ {
+  "match": "The tax rate must be confirmed by your accountant for each product",
+  "status": "METHOD",
+  "source": "Register row 34. Directs the reader to a professional"
+ },
+ {
+  "match": "From the document text below, extract these fields exactly as printed",
+  "status": "METHOD",
+  "source": "Register row 35. Prompt text (labelled untested)"
+ },
+ {
+  "match": "Check that taxable value plus tax equals total and write YES or NO.",
+  "status": "METHOD",
+  "source": "Register row 36. Prompt text (labelled untested)"
+ },
+ {
+  "match": "Do not decide any tax rate or treatment.",
+  "status": "METHOD",
+  "source": "Register row 37. Prompt text (labelled untested)"
+ },
+ {
+  "match": "Each invoice number must be used only once, and the law sets rules",
+  "status": "VERIFIED",
+  "source": "Register row 38. CGST Rules (CBIC consolidated copy), https://cbic-gst.gov.in/pdf/24092021-CGST-Rules-2017-Part-A-Rules.pdf (accessed 2026-12-02, source register I19), rule 46(b) (consecutive serial number, one or multiple series, unique for a financial year)"
+ },
+ {
+  "match": "It does not say whether the rate or the type of tax is correct",
+  "status": "METHOD",
+  "source": "Register row 40. The book's own method or advice, not a factual claim"
+ },
+ {
+  "match": "Bill 4471 from the packaging supplier: total",
+  "status": "METHOD",
+  "source": "Register row 41. Illustrative query format (invented figures: 11,800 vs 11,600)"
+ },
+ {
+  "match": "Net plus tax equals total for every document, checked by a person.",
+  "status": "METHOD",
+  "source": "Register row 42. Checklist item"
+ },
+ {
+  "match": "Tax rates and invoice requirements are confirmed by my accountant.",
+  "status": "METHOD",
+  "source": "Register row 43. Checklist item"
+ },
+ {
+  "match": "Taking tax rates from an AI tool or a blog.",
+  "status": "METHOD",
+  "source": "Register row 44. Common-mistake item"
+ },
+ {
+  "match": "A small business in India may receive payments through UPI",
+  "status": "QUALIFIED",
+  "source": "Register row 45. Rewritten from an unsourced generalisation (\"Many Indian small businesses\") to a hedged statement"
+ },
+ {
+  "match": "For every payment received, record: date, amount, payer name as shown",
+  "status": "METHOD",
+  "source": "Register row 46. The book's own method or advice, not a factual claim"
+ },
+ {
+  "match": "Income-tax law restricts some large cash receipts and some cash payments.",
+  "status": "QUALIFIED",
+  "source": "Register row 47. No limit stated; reader sent to the accountant. Primary page not readable (incometaxindia.gov.in HTTP 403 in the tax specialist review, 2026-12-02); source register I20"
+ },
+ {
+  "match": "A refund sent back by UPI or transfer is a payment out",
+  "status": "METHOD",
+  "source": "Register row 48. Record-keeping method; credit-note point refers to the accountant (CGST Act (CBIC consolidated copy), https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf (accessed 2026-12-02, source register I19), s.34)"
+ },
+ {
+  "match": "may be tax deducted at source by the customer",
+  "status": "VERIFIED",
+  "source": "Register row 50. Income-tax e-filing FAQ on tax credit mismatch (Form 26AS), https://www.incometax.gov.in/iec/foportal/help/e-filing-manage-tax-credit-mismatch-faq?mobile-app=1 (accessed 2026-12-02, tax specialist review P5)"
+ },
+ {
+  "match": "Ask the customer for the deduction details, record it separately",
+  "status": "VERIFIED",
+  "source": "Register row 51. Income-tax e-filing FAQ on tax credit mismatch (Form 26AS), https://www.incometax.gov.in/iec/foportal/help/e-filing-manage-tax-credit-mismatch-faq?mobile-app=1 (accessed 2026-12-02, tax specialist review P5); the step itself is the book's method"
+ },
+ {
+  "match": "month-end reconciliation found a gap of",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 53. Labelled hypothetical example (\"Mithai Corner\")"
+ },
+ {
+  "match": "If your business wins and keeps customers through phone calls",
+  "status": "QUALIFIED",
+  "source": "Register row 54. Rewritten from an unsourced generalisation to a conditional"
+ },
+ {
+  "match": "This chapter sets out a simple sales routine for phone and WhatsApp",
+  "status": "METHOD",
+  "source": "Register row 55. Scope statement"
+ },
+ {
+  "match": "Using only the rate card below, draft a WhatsApp reply in [language]",
+  "status": "METHOD",
+  "source": "Register row 56. Prompt text (labelled untested)"
+ },
+ {
+  "match": "You need to know the price in rupees, whether it includes tax",
+  "status": "METHOD",
+  "source": "Register row 59. The book's own method or advice, not a factual claim"
+ },
+ {
+  "match": "whether the displayed price includes tax, and what your invoice will show",
+  "status": "METHOD",
+  "source": "Register row 60. The book's own method or advice, not a factual claim"
+ },
+ {
+  "match": "If the vendor bills from outside India, your business may have to pay the GST",
+  "status": "VERIFIED",
+  "source": "Register row 61. Notification 10/2017-Integrated Tax (Rate), entry 1, https://gstcouncil.gov.in/sites/default/files/2024-02/10-reverse_charge-igst-01.04.2019.pdf (accessed 2026-12-02, source register I19); amendments of 2023-24 not read, so the sentence keeps \"may\" and refers to the accountant"
+ },
+ {
+  "match": "Here are the vendor's plan details I have read on [date]",
+  "status": "METHOD",
+  "source": "Register row 62. Prompt text (labelled untested)"
+ },
+ {
+  "match": "Calculate the monthly cost before and after tax, and the cost with extra units.",
+  "status": "METHOD",
+  "source": "Register row 63. Prompt text (labelled untested)"
+ },
+ {
+  "match": "Plan B costs ₹1,400 before tax and includes 1,000 units",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 65. Labelled hypothetical example; figures recomputed (1,400 x 1.18 = 1,652.00)"
+ },
+ {
+  "match": "The plans cost the same before tax when 1,000 + 1.50",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 67. Hypothetical example arithmetic; recomputed: 500 + 400/1.5 = 766.7, about 767 units"
+ },
+ {
+  "match": "If your business can claim the tax as input tax credit",
+  "status": "QUALIFIED",
+  "source": "Register row 68. Hedged (\"may\") and referred to the accountant; basis CGST Act (CBIC consolidated copy), https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf (accessed 2026-12-02, source register I19), s.16(1)"
+ },
+ {
+  "match": "Tax treatment is confirmed with my accountant.",
+  "status": "METHOD",
+  "source": "Register row 69. Checklist item"
+ },
+ {
+  "match": "sets duties for businesses that process digital personal data",
+  "status": "VERIFIED",
+  "source": "Register row 70. DPDP Act 2023 Gazette text, https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf (accessed 2026-12-02, source register I5)"
+ },
+ {
+  "match": "The Rules were published in the Official Gazette in November 2025",
+  "status": "VERIFIED",
+  "source": "Register row 71. DPDP Rules 2025, G.S.R. 846(E) Gazette pages, https://dpdpa.com/DPDP_Rules_2025_English_only.pdf (third-party-hosted Gazette copy) and PIB explainer https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf (accessed 2026-12-02, source register I6); rule 1"
+ },
+ {
+  "match": "Confirm the commencement of the Act's own sections, any later amendment",
+  "status": "METHOD",
+  "source": "Register row 72. Directs the reader to the Gazette and a lawyer (commencement notification not read at primary level)"
+ },
+ {
+  "match": "it removes section 43A of the Information Technology Act, 2000",
+  "status": "VERIFIED",
+  "source": "Register row 73. DPDP Act 2023 Gazette text, https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf (accessed 2026-12-02, source register I5), s.44(2)(a); commencement not stated"
+ },
+ {
+  "match": "Ask your lawyer which of these rules applies to your business",
+  "status": "METHOD",
+  "source": "Register row 74. Directs the reader to a professional"
+ },
+ {
+  "match": "Practically, a small business processes personal data when it keeps",
+  "status": "VERIFIED",
+  "source": "Register row 75. DPDP Act 2023 Gazette text, https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf (accessed 2026-12-02, source register I5), ss.2(t), 3"
+ },
+ {
+  "match": "the Act sets out the grounds on which personal data may be processed",
+  "status": "VERIFIED",
+  "source": "Register row 76. DPDP Act 2023 Gazette text, https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf (accessed 2026-12-02, source register I5), ss.4, 6, 7"
+ },
+ {
+  "match": "a detailed report follows within 72 hours of the business becoming aware",
+  "status": "VERIFIED",
+  "source": "Register row 77. DPDP Rules 2025, G.S.R. 846(E) Gazette pages, https://dpdpa.com/DPDP_Rules_2025_English_only.pdf (third-party-hosted Gazette copy) and PIB explainer https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf (accessed 2026-12-02, source register I6), rule 7"
+ },
+ {
+  "match": "every place names, phone numbers, addresses or identity details are kept",
+  "status": "METHOD",
+  "source": "Register row 78. The book's own method or advice, not a factual claim"
+ },
+ {
+  "match": "after checking with your accountant and lawyer how long each record must be kept",
+  "status": "METHOD",
+  "source": "Register row 79. Directs the reader to professionals"
+ },
+ {
+  "match": "a business must obtain verifiable consent from a parent or lawful guardian",
+  "status": "VERIFIED",
+  "source": "Register row 80. DPDP Act 2023 Gazette text, https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf (accessed 2026-12-02, source register I5), ss.2(f), 9; DPDP Rules 2025, G.S.R. 846(E) Gazette pages, https://dpdpa.com/DPDP_Rules_2025_English_only.pdf (third-party-hosted Gazette copy) and PIB explainer https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf (accessed 2026-12-02, source register I6)"
+ },
+ {
+  "match": "should confirm with its lawyer how these duties apply",
+  "status": "METHOD",
+  "source": "Register row 81. Directs the reader to a professional"
+ },
+ {
+  "match": "Confirm the time limits and the exact duties that apply to you",
+  "status": "METHOD",
+  "source": "Register row 82. Directs the reader to a professional"
+ },
+ {
+  "match": "The owner asked a lawyer to confirm the notice wording",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 83. Labelled hypothetical example (\"Learn Bright\")"
+ },
+ {
+  "match": "A request channel and a breach response exist, with the wording",
+  "status": "METHOD",
+  "source": "Register row 84. Checklist item"
+ },
+ {
+  "match": "Treating a WhatsApp group as outside the rules.",
+  "status": "METHOD",
+  "source": "Register row 85. Common-mistake item; refers to an adviser"
+ },
+ {
+  "match": "Changes to duties, hours, pay or jobs can be governed by employment law",
+  "status": "QUALIFIED",
+  "source": "Register row 86. Hedged (\"can be\") with no rule stated; reader sent to a qualified adviser (Labour Codes text not read, legal review S17)"
+ },
+ {
+  "match": "whether the scheme affects your tax or accounts.",
+  "status": "METHOD",
+  "source": "Register row 88. Directs the reader to a professional"
+ },
+ {
+  "match": "List: eligibility conditions, documents required, all costs and fees",
+  "status": "METHOD",
+  "source": "Register row 89. Prompt text (labelled untested)"
+ },
+ {
+  "match": "The total repaid is 36 × 7,800 = ₹2,80,800",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 91. Labelled hypothetical loan quote; recomputed 36 x 7,800 = 2,80,800; 2,80,800 - 2,40,000 = 40,800"
+ },
+ {
+  "match": "GST-related fields and reconciliation approach (Chapters 3 and 4)",
+  "status": "METHOD",
+  "source": "Register row 92. Rollout step"
+ },
+ {
+  "match": "The owner records this and decides to keep the pilot",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 94. Labelled hypothetical pilot review (hardware shop)"
+ },
+ {
+  "match": "After 90 days, its own records showed fewer price disputes",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 95. Labelled hypothetical example (\"Circuit Bazaar\")"
+ },
+ {
+  "match": "The owner kept the pilot, extended it to WhatsApp enquiries",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 96. Labelled hypothetical example (\"Circuit Bazaar\")"
+ },
+ {
+  "match": "A small business may know its customers well but keep the knowledge",
+  "status": "QUALIFIED",
+  "source": "Register row 97. Rewritten from an unsourced generalisation (\"Many Indian MSMEs\") to a hedged statement"
+ },
+ {
+  "match": "following the request log and your lawyer's advice on what must be retained",
+  "status": "METHOD",
+  "source": "Register row 98. Directs the reader to a professional"
+ },
+ {
+  "match": "Review the master monthly: new duplicates, missing languages",
+  "status": "METHOD",
+  "source": "Register row 99. The book's own method or advice, not a factual claim"
+ },
+ {
+  "match": "because late payment to such suppliers can have legal and income-tax effects",
+  "status": "QUALIFIED",
+  "source": "Register row 100. No period or section stated; reader sent to the accountant. MSMED ss.15-16 verified (MSMED Act 2006 Gazette copy, https://industries.delhi.gov.in/sites/default/files/Industries/generic_multiple_files/25_msmed_act_2006.pdf (accessed 2026-12-02, source register I10)); income-tax effect secondary only (source register I20)"
+ },
+ {
+  "match": "Tax treatment of each quote is confirmed with the accountant",
+  "status": "METHOD",
+  "source": "Register row 102. Directs the reader to a professional"
+ },
+ {
+  "match": "input tax credit on a purchase depends on the supplier having reported the bill",
+  "status": "VERIFIED",
+  "source": "Register row 103. CGST Act (CBIC consolidated copy), https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf (accessed 2026-12-02, source register I19), s.16(2)(c) and second proviso (later amendments not read; no period stated)"
+ },
+ {
+  "match": "Never change a supplier's bank details because of an email",
+  "status": "METHOD",
+  "source": "Register row 104. The book's own method or advice, not a factual claim"
+ },
+ {
+  "match": "They should not choose suppliers, approve payments or decide tax treatment.",
+  "status": "METHOD",
+  "source": "Register row 105. The book's own method or advice, not a factual claim"
+ },
+ {
+  "match": "Put the three quotes below into one comparison table with",
+  "status": "METHOD",
+  "source": "Register row 106. Prompt text (labelled untested)"
+ },
+ {
+  "match": "This chapter sets out a lighter routine suited to a small Indian MSME",
+  "status": "METHOD",
+  "source": "Register row 107. Scope statement"
+ },
+ {
+  "match": "Tell your accountant about stock that is lost, damaged, written off",
+  "status": "VERIFIED",
+  "source": "Register row 108. CGST Act (CBIC consolidated copy), https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf (accessed 2026-12-02, source register I19), s.17(5)(h)"
+ },
+ {
+  "match": "Of ₹70,000 owed, ₹45,500 is overdue",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 110. Labelled hypothetical ageing table; recomputed 22,500 + 9,000 + 14,000 = 45,500"
+ },
+ {
+  "match": "currently through Udyam registration; confirm with your adviser",
+  "status": "QUALIFIED",
+  "source": "Register row 111. Act and protection verified (MSMED Act 2006 Gazette copy, https://industries.delhi.gov.in/sites/default/files/Industries/generic_multiple_files/25_msmed_act_2006.pdf (accessed 2026-12-02, source register I10)); Udyam route hedged and referred to an adviser (MSME Samadhaan/Udyam pages not readable, source register I11)"
+ },
+ {
+  "match": "that period cannot be more than 45 days from the day the buyer accepts",
+  "status": "VERIFIED",
+  "source": "Register row 112. MSMED Act 2006 Gazette copy, https://industries.delhi.gov.in/sites/default/files/Industries/generic_multiple_files/25_msmed_act_2006.pdf (accessed 2026-12-02, source register I10), ss.15, 16"
+ },
+ {
+  "match": "Whether they apply to a particular sale depends on facts",
+  "status": "QUALIFIED",
+  "source": "Register row 113. Hedged; reader sent to the official text and an adviser"
+ },
+ {
+  "match": "Read the provisions on an official source and take advice",
+  "status": "METHOD",
+  "source": "Register row 114. Directs the reader to official sources and professionals"
+ },
+ {
+  "match": "Before you agree a reduced settlement or a discount after the sale",
+  "status": "QUALIFIED",
+  "source": "Register row 115. Hedged (\"may be needed\") and referred to the accountant; basis CGST Act (CBIC consolidated copy), https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf (accessed 2026-12-02, source register I19), s.34"
+ },
+ {
+  "match": "Over the next two quarters, the share of her receivables over 60 days fell",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 116. Labelled practical example (hypothetical fabric trader)"
+ },
+ {
+  "match": "complaints can arrive by phone, WhatsApp, at the counter and in online reviews",
+  "status": "QUALIFIED",
+  "source": "Register row 117. Rewritten: \"can arrive\"/\"may be handled\" instead of a general assertion"
+ },
+ {
+  "match": "Reply to public reviews politely and briefly, without customer details",
+  "status": "METHOD",
+  "source": "Register row 118. The book's own method or advice, not a factual claim"
+ },
+ {
+  "match": "can help a small Indian business reach customers in their own language",
+  "status": "QUALIFIED",
+  "source": "Register row 121. Rewritten: removed the unsupported \"cheaply\"; hedged with \"can help\""
+ },
+ {
+  "match": "Promotional SMS and voice calls are covered by separate regulations",
+  "status": "VERIFIED",
+  "source": "Register row 123. https://www.trai.gov.in/release-publication/regulations/amendments-page/7617 (Telecom Commercial Communications Customer Preference Regulations, 2018 and amendments to 4 Nov 2026) and https://trai.gov.in/telecom/consumer-initiatives/unsolicited-commercial-communication (items on SMS headers and voice under these Regulations) (both accessed 2026-12-02); regulation text itself not read, so the book states no rule and sends the reader to trai.gov.in"
+ },
+ {
+  "match": "If you send them, use a provider that follows these regulations",
+  "status": "METHOD",
+  "source": "Register row 124. The book's own method or advice, not a factual claim"
+ },
+ {
+  "match": "states that the PIN is entered only to make a payment",
+  "status": "VERIFIED",
+  "source": "Register row 125. NPCI BHIM-UPI Guidelines, https://www.npci.org.in/uploads/BHIM_UPI_Guidelines_2026_012a0b1bce.pdf (\"Only sending money requires UPI PIN\") (accessed 2026-12-02, source register I12)"
+ },
+ {
+  "match": "report listed types of cyber incident to CERT-In within 6 hours",
+  "status": "VERIFIED",
+  "source": "Register row 127. CERT-In Directions 28 Apr 2022, https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf and FAQs https://www.cert-in.org.in/PDF/FAQs_on_CyberSecurityDirections_May2022.pdf (accessed 2026-12-02, source register I14)"
+ },
+ {
+  "match": "An incident may also create duties under data-protection law (Chapter 7).",
+  "status": "QUALIFIED",
+  "source": "Register row 128. Hedged (\"may\"); DPDP s.8(6) breach duty verified (DPDP Act 2023 Gazette text, https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf (accessed 2026-12-02, source register I5))"
+ },
+ {
+  "match": "Your accountant or chartered accountant is the outside adviser for GST",
+  "status": "QUALIFIED",
+  "source": "Register row 129. Rewritten: removed the unsourced ranking \"for most Indian MSMEs ... the most important outside adviser\""
+ },
+ {
+  "match": "They cannot replace the professional's judgement on tax and law",
+  "status": "METHOD",
+  "source": "Register row 130. The book's own method or advice, not a factual claim"
+ },
+ {
+  "match": "The business remains responsible for the returns filed in its name",
+  "status": "VERIFIED",
+  "source": "Register row 131. CGST Act (CBIC consolidated copy), https://cbic-gst.gov.in/pdf/CGST-Act-Updated-31082021.pdf (accessed 2026-12-02, source register I19), s.48(3)"
+ },
+ {
+  "match": "Do not answer the questions or state any tax rule.",
+  "status": "METHOD",
+  "source": "Register row 133. Prompt text (labelled untested)"
+ },
+ {
+  "match": "the dealer's staff stopped asking the same tax questions every quarter",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 134. Labelled practical example (hypothetical auto-parts dealer)"
+ },
+ {
+  "match": "Taking filing dates or tax rules from AI tools.",
+  "status": "METHOD",
+  "source": "Register row 135. Common-mistake item"
+ },
+ {
+  "match": "The staff member's cost to the business is about ₹150 an hour",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 137. Hypothetical example (ch20 quote pilot); 10.4 x 150 = 1,560 recomputed"
+ },
+ {
+  "match": "The tool costs ₹1,445.50 a month.",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 138. Hypothetical example; equals the ch06 worksheet example (1,180.00 + 265.50)"
+ },
+ {
+  "match": "On time alone, the gain is ₹1,560 − ₹1,445.50 = ₹114.50 a month",
+  "status": "HYPOTHETICAL",
+  "source": "Register row 139. Hypothetical example; recomputed 1,560 - 1,445.50 = 114.50"
+ }
+]

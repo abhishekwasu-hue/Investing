@@ -36,7 +36,7 @@ Use the channel's own business features only after reading the platform's curren
 
 ## WhatsApp and records
 
-WhatsApp is a working channel for many businesses, but conversations are not a record. Any order, price or promise made in a chat must be copied to the order sheet, with the date, the message reference and the name of the person who agreed. Do not use a personal phone as the only record of a business commitment.
+WhatsApp may be a working channel for your business, but conversations are not a record. Any order, price or promise made in a chat must be copied to the order sheet, with the date, the message reference and the name of the person who agreed. Do not use a personal phone as the only record of a business commitment.
 
 ## Data in chats
 

@@ -76,7 +76,7 @@ Learning objectives
 
 :::
 
-An Indian micro, small or medium business is often run by an owner who also handles customers, suppliers, money and staff. Teams may be small, shifts may vary, and much of the work happens by phone, WhatsApp and in person. AI can help with that work, but only if the implementation fits how the business actually runs. This chapter sets out a readiness check suited to that context, before any tool is bought.
+An Indian micro, small or medium business is often run by an owner who also handles customers, suppliers, money and staff. Teams may be small, shifts may vary, and much of the work may happen by phone, WhatsApp and in person. AI can help with that work, but only if the implementation fits how the business actually runs. This chapter sets out a readiness check suited to that context, before any tool is bought.
 
 ## What readiness means here
 
@@ -233,7 +233,7 @@ Use the channel's own business features only after reading the platform's curren
 
 ## WhatsApp and records
 
-WhatsApp is a working channel for many businesses, but conversations are not a record. Any order, price or promise made in a chat must be copied to the order sheet, with the date, the message reference and the name of the person who agreed. Do not use a personal phone as the only record of a business commitment.
+WhatsApp may be a working channel for your business, but conversations are not a record. Any order, price or promise made in a chat must be copied to the order sheet, with the date, the message reference and the name of the person who agreed. Do not use a personal phone as the only record of a business commitment.
 
 ## Data in chats
 
@@ -487,7 +487,7 @@ Learning objectives
 
 :::
 
-Many Indian small businesses receive payments through UPI, bank transfers, cards and cash, often into more than one account. Each payment must match an invoice or sale, or be explained. Without that matching, cash appears to be missing, and disputes with customers take longer to resolve. This chapter applies the reconciliation method from *AI for Accounting & Business Finance* (Chapter 4) to the payment mix common in Indian businesses, with checks that keep a person in control.
+A small business in India may receive payments through UPI, bank transfers, cards and cash, sometimes into more than one account. Each payment must match an invoice or sale, or be explained. Without that matching, cash appears to be missing, and disputes with customers take longer to resolve. This chapter applies the reconciliation method from *AI for Accounting & Business Finance* (Chapter 4) to the payment mix common in Indian businesses, with checks that keep a person in control.
 
 ## The payment record
 
@@ -633,7 +633,7 @@ Learning objectives
 
 :::
 
-Phone calls and WhatsApp conversations are how many Indian MSMEs win and keep customers. They are fast and personal, and they are hard to measure. AI can help prepare replies, quotes and follow-ups, and summarise conversations, but the owner must keep the promises, the prices and the relationship. This chapter sets out a simple sales routine for phone and WhatsApp that fits a small team.
+If your business wins and keeps customers through phone calls and WhatsApp conversations, you will know that they are fast and personal, and hard to measure. AI can help prepare replies, quotes and follow-ups, and summarise conversations, but the owner must keep the promises, the prices and the relationship. This chapter sets out a simple sales routine for phone and WhatsApp that fits a small team.
 
 ## The enquiry routine
 
@@ -1456,7 +1456,7 @@ Learning objectives
 
 :::
 
-Many Indian MSMEs know their customers well but keep the knowledge in many places: a notebook at the counter, contacts on two phones, WhatsApp chats, and the billing software. When a customer calls, nobody can see their past orders, payments or complaints in one view. AI tools can help draft replies and summaries, but only if there is one reliable customer record to draw from. This chapter shows how to build that record in a simple sheet before considering any customer-management software.
+A small business may know its customers well but keep the knowledge in many places: a notebook at the counter, contacts on two phones, WhatsApp chats, and the billing software. When a customer calls, nobody can see their past orders, payments or complaints in one view. AI tools can help draft replies and summaries, but only if there is one reliable customer record to draw from. This chapter shows how to build that record in a simple sheet before considering any customer-management software.
 
 ## The customer master
 
@@ -1989,7 +1989,7 @@ Learning objectives
 
 :::
 
-A complaint handled well often keeps a customer; one ignored or argued over loses that customer and others who hear about it. In a small business, complaints arrive by phone, WhatsApp, at the counter and in online reviews, and are often handled by whoever happens to be there. This chapter sets out a complaint log, response standards, a fair resolution routine, and careful use of AI tools for drafting replies.
+A complaint handled well can keep a customer; one ignored or argued over can lose that customer, and others who hear about it. In a small business, complaints can arrive by phone, WhatsApp, at the counter and in online reviews, and may be handled by whoever happens to be there. This chapter sets out a complaint log, response standards, a fair resolution routine, and careful use of AI tools for drafting replies.
 
 ## The complaint log
 
@@ -2124,7 +2124,7 @@ Learning objectives
 
 :::
 
-WhatsApp, social media and marketplaces let a small Indian business reach customers cheaply and in their own language. AI tools make it easy to produce posts, captions, images and offers in volume. That ease brings risks: messages to people who did not agree to receive them, claims that cannot be supported, and images that mislead. This chapter sets out a simple, responsible marketing routine.
+WhatsApp, social media and marketplaces can help a small Indian business reach customers in their own language. AI tools make it easy to produce posts, captions, images and offers in volume. That ease brings risks: messages to people who did not agree to receive them, claims that cannot be supported, and images that mislead. This chapter sets out a simple, responsible marketing routine.
 
 ## Permission first
 
@@ -2501,7 +2501,7 @@ Learning objectives
 
 :::
 
-For most Indian MSMEs, the accountant or chartered accountant is the most important outside adviser: for GST, income tax, payroll and the accounts themselves. AI tools can make the business's side of that relationship much more organised, by preparing clean records and clear questions. They cannot replace the professional's judgement on tax and law, and they should not be used to second-guess it. This chapter sets out a working routine that saves both sides time.
+Your accountant or chartered accountant is the outside adviser for GST, income tax, payroll and the accounts themselves. AI tools can make the business's side of that relationship much more organised, by preparing clean records and clear questions. They cannot replace the professional's judgement on tax and law, and they should not be used to second-guess it. This chapter sets out a working routine that saves both sides time.
 
 ## Agree the division of work
 

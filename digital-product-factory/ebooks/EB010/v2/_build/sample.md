@@ -75,7 +75,7 @@ Learning objectives
 
 :::
 
-An Indian micro, small or medium business is often run by an owner who also handles customers, suppliers, money and staff. Teams may be small, shifts may vary, and much of the work happens by phone, WhatsApp and in person. AI can help with that work, but only if the implementation fits how the business actually runs. This chapter sets out a readiness check suited to that context, before any tool is bought.
+An Indian micro, small or medium business is often run by an owner who also handles customers, suppliers, money and staff. Teams may be small, shifts may vary, and much of the work may happen by phone, WhatsApp and in person. AI can help with that work, but only if the implementation fits how the business actually runs. This chapter sets out a readiness check suited to that context, before any tool is bought.
 
 ## What readiness means here
 
@@ -231,7 +231,7 @@ Use the channel's own business features only after reading the platform's curren
 
 ## WhatsApp and records
 
-WhatsApp is a working channel for many businesses, but conversations are not a record. Any order, price or promise made in a chat must be copied to the order sheet, with the date, the message reference and the name of the person who agreed. Do not use a personal phone as the only record of a business commitment.
+WhatsApp may be a working channel for your business, but conversations are not a record. Any order, price or promise made in a chat must be copied to the order sheet, with the date, the message reference and the name of the person who agreed. Do not use a personal phone as the only record of a business commitment.
 
 ## Data in chats
 

@@ -1,6 +1,6 @@
 # EB001 fact-check register (claim-level), 29 Nov 2026
 
-**Status: INCOMPLETE. This register lists every claim-bearing sentence. Only the calculations in tutorials are tested (fixture report). No general claim has been checked against a source in this pass. Each UNVERIFIED row needs a source, or qualifying words, before publication.**
+**Status: INCOMPLETE. This register lists every claim-bearing sentence. Each UNVERIFIED or VENDOR-PARTLY row needs a source, or qualifying words, before publication.**
 
 Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business overview says only 'OpenAI won't train on your workspace's data' (help.openai.com/en/articles/8792828-chatgpt-business-overview). Anthropic 'Model Improvement' help page: HTTP 404, not verified. Google Sheets function list (support.google.com/docs/table/25273): IF, COUNTIF, ARRAYFORMULA, ABS verified verbatim; others not confirmed. Wikipedia: reorder point and safety stock definitions (en.wikipedia.org/wiki/Reorder_point, /wiki/Safety_stock); EOQ formula (/wiki/Economic_order_quantity); base-stock page 404.
 
@@ -11,6 +11,9 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 - Calculation-tested (tutorial figures): 5
 - Vendor or legal statements, partly checked: 26
 - Unverified: 16
+- Verified against a source: 0
+- Qualified (rewritten): 0
+- Book's own method (not a factual claim): 0
 
 ## Register
 

@@ -115,7 +115,7 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results as you test them: the prompt, the date, the tool, the result and any corrections are enough.
 
 # Copyright and disclaimer
 
@@ -123,7 +123,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 {CFG['disclaimer']}
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 """
 
 def assemble():
@@ -135,6 +135,9 @@ def assemble():
     rel = re.sub(r"\((?:/[^)\s]*/)?diagrams/([^)\s]+\.svg)\)", lambda m: "(diagrams/" + m.group(1) + ")", body)
     absolute = re.sub(r"\(diagrams/([^)\s]+\.svg)\)", lambda m: "(" + str((DIAG / m.group(1)).resolve()) + ")", rel)
     (TMP / "combined.md").write_text(absolute)
+    # EPUB and DOCX: lift each chapter heading out of its layout wrappers so that readers' navigation lists every chapter
+    flow = re.sub(r"^(::: \{\.[\w-]+\})\n(::: \{\.chapter-open\})\n(# [^\n]+)\n", r"\3\n\n\1\n\2\n", absolute, flags=re.M)
+    (TMP / "combined_flow.md").write_text(flow)
     shutil.copy(THEME, TMP / "theme.css")
     out("md").write_text(rel)
     return TMP / "combined.md"
@@ -145,6 +148,17 @@ def node(mode, inp, outp, a="", b=""):
 def pandoc_html(md, html, title):
     subprocess.run(["pandoc", str(md), "-f", "markdown+smart+fenced_divs+pipe_tables", "-t", "html5", "-s", "--metadata", f"title={title}",
                     "--css", str(TMP / "theme.css"), "--embed-resources", "--toc", "--toc-depth=1", "-o", str(html)], check=True)
+    h = html.read_text()
+    m = re.search(r'(<nav id="TOC"[^>]*>)(.*?)(</nav>)', h, re.S)
+    if m:
+        counter = iter(range(1, 10000))
+        h = re.sub(r"<h1>", lambda _: f'<h1 id="sec-{next(counter)}">', h)
+        m = re.search(r'(<nav id="TOC"[^>]*>)(.*?)(</nav>)', h, re.S)
+        rest = h[:m.start()] + h[m.end():]
+        heads = re.findall(r'<h1 id="([^"]+)"[^>]*>(.*?)</h1>', rest, re.S)
+        items = "".join(f'<li><a href="#{i}">{re.sub(r"<[^>]+>", "", txt).strip()}</a></li>' for i, txt in heads)
+        h = h[:m.start()] + m.group(1) + "<ul>" + items + "</ul>" + m.group(3) + h[m.end():]
+        html.write_text(h)
     return html
 
 def cover_html(kind):
@@ -198,6 +212,7 @@ def pdf(md):
     node("pdf", pandoc_html(sample, TMP / "sample.html", TITLE + " — Sample"), out("sample"), f"{TITLE} · Sample preview")
 
 def docx_epub(md):
+    md = TMP / "combined_flow.md"
     subprocess.run(["pandoc", str(md), "-f", "markdown+smart+fenced_divs+pipe_tables", "--toc", "--toc-depth=1", "--metadata", f"title={TITLE}",
                     "--metadata", f"subtitle={SUB}", "-o", str(out("docx"))], check=True)
     subprocess.run(["pandoc", str(md), "-f", "markdown+smart+fenced_divs+pipe_tables", "--toc", "--toc-depth=1", "--metadata", f"title={TITLE}",

@@ -7,7 +7,7 @@ def hdr(ws, row=1):
     for c in ws[row]:
         c.font = Font(bold=True, color="FFFFFF"); c.fill = HDR; c.alignment = Alignment(wrap_text=True, vertical="center")
 wb = openpyxl.Workbook(); ws = wb.active; ws.title = "Replenishment"
-ws.append(["SKU", "Wk1", "Wk2", "Wk3", "Wk4", "Wk5", "Wk6", "Wk7", "Wk8", "4-week avg (wk5-8)", "Lead time (weeks)", "Lead-time demand", "Safety stock (units)", "Reorder point", "On hand", "On order", "Position (on hand + on order)", "Order? (YES/NO)", "Order quantity to reach point (whole units, rounded up)"])
+ws.append(["SKU", "Wk1", "Wk2", "Wk3", "Wk4", "Wk5", "Wk6", "Wk7", "Wk8", "4-week avg (wk5-8)", "Lead time (weeks)", "Lead-time demand", "Safety stock (units)", "Reorder point", "On hand", "On order", "Position (on hand + on order)", "Order? (YES/NO)", "Order quantity to reach target (whole units, rounded up)"])
 hdr(ws)
 items = [
  ("HM-101", [10,12,9,11,12,15,9,14], 2, 6, 20, 0),

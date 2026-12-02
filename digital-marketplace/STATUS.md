@@ -47,3 +47,6 @@ Not done: VPS facts, deployment (awaiting owner approval of the configuration), 
 
 ## Complete visual review (2026-12-01)
 22 unique pages (18 templates; 14 admin tabs) captured with real Playwright screenshots at 3 sizes — 222 PNGs — from the latest main with real EB001–EB010 data and sandbox accounts (local throw-away DB; nothing published/deployed). Deliverables in `screenshots/complete-visual-review/` (PDF, ZIP, XLSX, HTML gallery) — see docs/VISUAL_REVIEW.md. Findings: 3 defects (library overflow on tablet/mobile, favicon 404, /admin shown to non-staff), 8 incomplete items, 5 placeholder items — not fixed.
+
+## Visual-review defects fixed (2026-12-02)
+B1 library overflow, B2 favicon, B3 /admin shell for non-staff — fixed in the frontend and verified in a browser at 390/820/1920 px. The 222 review screenshots predate the fix.

@@ -50,3 +50,6 @@ Not done: VPS facts, deployment (awaiting owner approval of the configuration), 
 
 ## Visual-review defects fixed (2026-12-02)
 B1 library overflow, B2 favicon, B3 /admin shell for non-staff — fixed in the frontend and verified in a browser at 390/820/1920 px. The 222 review screenshots predate the fix.
+
+## AI-prepared reviews and legal texts (2026-12-02)
+Owner decision: AI work replaces external specialists. Done: EB006 and EB010 AI reviews (docs/ai-review/, both "ready after listed fixes", fixes F1-F14 / F1-F13 NOT yet applied to the books, books not rebuilt); 7 full legal pages (terms, privacy, refunds, licences, copyright, seller agreement, support and AI-content) with `[[FIELD]]` fill-ins; 70 translation corrections. Not done: applying book fixes and rebuilding PDF/EPUB/DOCX/zip; filling legal fields (owner data); Razorpay live account/KYC (owner only); publication blockers still uncleared; none of this is professional certification. Books must not be marketed as lawyer- or accountant-reviewed.

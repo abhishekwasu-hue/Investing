@@ -33,3 +33,4 @@ Next exact action: owner decisions QUESTIONS 14–20 and Razorpay test keys.
 18. [B] VPS assessment output (owner runs one command) → owner approves configuration → run Block 1/2 → owner reviews the private staging site (next milestone)
 19. [x] Complete visual review delivered (docs/VISUAL_REVIEW.md). [ ] Owner decision: fix B1–B3 (library overflow, favicon, /admin shell for non-staff) before staging?
 20. [x] B1–B3 fixed (library overflow, favicon, /admin for non-staff).
+21. [x] AI reviews EB006/EB010, legal texts, translation review. [ ] Apply book fixes + rebuild + rerun workbook tests + update release manifests (needs go-ahead). [B] Razorpay live (owner).

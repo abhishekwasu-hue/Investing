@@ -1,4 +1,4 @@
-# AI Prompt Library — AI for Small Business Owners (V2.0)
+# AI Prompt Library — Using AI in Your Small Business (V2.0)
 
 **Testing status: every prompt in this library is UNTESTED.** The prompts were drafted for this edition. No model endpoint was reachable from the production environment, so no output was produced or evaluated. The Prompt Testing Tracker in the toolkit records your own tests. Test each prompt on synthetic data first; never paste real customer, employee or financial data into a tool whose data terms you have not checked.
 

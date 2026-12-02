@@ -23,7 +23,7 @@ Every discount or exception is recorded with the reason and the person who appro
 
 ## Before offering any discount, calculate it
 
-A discount comes entirely from margin. The calculation in Chapter 12 of the companion book *AI Marketing Playbook* applies: at a 40% gross margin, a 10% discount requires about a third more sales to keep the same gross profit (the margin per sale falls from 40 to 30 for every 100 of list price, and 40 ÷ 30 ≈ 1.33). Show the approver the margin effect when you request a discount; a request with the arithmetic attached is a better request.
+A discount comes entirely from margin. The calculation in Chapter 12 of the companion book *Small Business Marketing with AI* applies: at a 40% gross margin, a 10% discount requires about a third more sales to keep the same gross profit (the margin per sale falls from 40 to 30 for every 100 of list price, and 40 ÷ 30 ≈ 1.33). Show the approver the margin effect when you request a discount; a request with the arithmetic attached is a better request.
 
 ## Handling price conversations
 

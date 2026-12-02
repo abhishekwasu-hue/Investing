@@ -6,7 +6,7 @@ Automation in a shop changes what happens to stock, prices and customers. It nee
 
 Keep one register with an entry for each automation. Each entry records the automation's name, its purpose, its owner, the point where a person approves, the test record, where its log is kept, and the switch-off step.
 
-Each automation is added to the register only after its tests are recorded (see the method in *AI for Small Business Owners*, Chapter 12, and *100 Practical AI Workflows for Business*, Chapter 9).
+Each automation is added to the register only after its tests are recorded (see the method in *Using AI in Your Small Business*, Chapter 12, and *100 AI Workflows for Small Business*, Chapter 9).
 
 ## Testing before use
 

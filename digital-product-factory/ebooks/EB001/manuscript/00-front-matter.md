@@ -1,5 +1,5 @@
 ---
-title: "AI for Small Business Owners"
+title: "Using AI in Your Small Business"
 subtitle: "A Practical Guide to Using AI in Everyday Business"
 author: "Edition 1.0 (draft for human QA)"
 date: "2026-11-28"

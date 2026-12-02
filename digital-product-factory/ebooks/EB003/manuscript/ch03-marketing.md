@@ -1,6 +1,6 @@
 # Chapter 3: Marketing Workflows
 
-Marketing workflows create many drafts from few facts. The risk is volume without accuracy: claims drift, statistics appear that no one verified, and tone becomes generic. Each workflow below uses only the facts you supply and ends with a review that checks claims against those facts. Strategy and channel planning are covered in *AI Marketing Playbook*.
+Marketing workflows create many drafts from few facts. The risk is volume without accuracy: claims drift, statistics appear that no one verified, and tone becomes generic. Each workflow below uses only the facts you supply and ends with a review that checks claims against those facts. Strategy and channel planning are covered in *Small Business Marketing with AI*.
 
 ## 21. Blog outline from a keyword brief
 
@@ -109,7 +109,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 **When:** customers leave reviews that need a reply.
 **Steps:** 1) Paste the review. 2) Ask for a reply under 80 words that thanks, addresses any concern with a stated policy, and offers an offline channel for complaints. 3) Post after your check.
-**Check:** no reply admits fault or offers compensation unless your policy states it; complaints are escalated (see *AI for Small Business Owners*, Chapter 8).
+**Check:** no reply admits fault or offers compensation unless your policy states it; complaints are escalated (see *Using AI in Your Small Business*, Chapter 8).
 **Measure:** response time to reviews and the number of repeat complaints.
 **Prompt (untested in this environment):**
 ```

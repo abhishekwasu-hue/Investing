@@ -1,6 +1,6 @@
 # 90-Day AI Implementation Planner
 
-Companion to *AI for Small Business Owners*, Version 2.0. One process at a time. Do not move to the next phase until its exit check is written and true.
+Companion to *Using AI in Your Small Business*, Version 2.0. One process at a time. Do not move to the next phase until its exit check is written and true.
 
 ## Your process and owners
 

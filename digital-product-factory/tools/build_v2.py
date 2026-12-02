@@ -13,7 +13,7 @@ MS = V2 / "manuscript"; DIAG = V2 / "diagrams"; DES = V2 / "design"
 OUT = V2 / "final"; TMP = V2 / "design" / "_build"
 TMP.mkdir(parents=True, exist_ok=True); OUT.mkdir(parents=True, exist_ok=True)
 EXTRAS = json.loads((V2 / "chapter_extras.json").read_text())
-TITLE = "AI for Small Business Owners"; SUB = "A Practical Guide to Using AI in Everyday Business"
+TITLE = "Using AI in Your Small Business"; SUB = "A Practical Guide to Choosing Tools, Writing Prompts, Protecting Data and Measuring Results"
 PREFIX = "EB001_V2"
 NAMES = {
  "pdf": "Premium_Multicolour_Ebook.pdf", "epub": "Ebook.epub", "docx": "Editable_Manuscript.docx", "md": "Manuscript.md",
@@ -140,7 +140,7 @@ Names of people and businesses in examples are fictional. Figures in examples ar
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 This book provides general educational guidance. It is not legal, tax, accounting, financial or investment advice. Prices and tool features are dated snapshots that must be checked on vendor websites. Trademarks belong to their owners; mention of a tool does not imply endorsement.
 
@@ -184,20 +184,20 @@ html,body{{margin:0;height:100%}} body{{width:1200px;height:1800px;background:#f
 .top div{{flex:1}}
 .kick{{position:absolute;top:200px;left:100px;font-size:30px;letter-spacing:6px;color:#2F5DBA;font-weight:700}}
 h1{{position:absolute;top:270px;left:100px;right:100px;font-size:118px;line-height:1.02;margin:0;font-weight:800;color:#1B2A4A}}
-.sub{{position:absolute;top:860px;left:100px;right:140px;font-size:44px;line-height:1.3;color:#4A5366}}
-.rule{{position:absolute;top:1010px;left:100px;width:360px;height:10px;background:#2F5DBA}}
+.sub{{position:absolute;top:640px;left:100px;right:140px;font-size:44px;line-height:1.3;color:#4A5366}}
+.sub::after{{content:"";display:block;width:360px;height:10px;background:#2F5DBA;margin-top:44px}}
 .chips{{position:absolute;top:1100px;left:100px;display:flex;gap:18px}}
 .chips div{{width:150px;height:150px;border-radius:14px}}
 .foot{{position:absolute;bottom:110px;left:100px;right:100px;font-size:34px;color:#1B2A4A;font-weight:600}}
 .ver{{position:absolute;bottom:60px;left:100px;font-size:24px;color:#4A5366}}
+.author{{position:absolute;bottom:200px;left:100px;font-size:40px;font-weight:700;color:#1B2A4A;letter-spacing:1px}}
 </style></head><body>
 <div class="top"><div style="background:#1B2A4A"></div><div style="background:#2F5DBA"></div><div style="background:#1E8E5A"></div><div style="background:#6B3FA0"></div><div style="background:#E8772E"></div><div style="background:#D9A400"></div></div>
 <div class="kick">PREMIUM MULTICOLOUR EDITION</div>
-<h1>AI for Small Business Owners</h1>
-<div class="sub">A Practical Guide to Using AI in Everyday Business</div>
-<div class="rule"></div>
+<h1>{TITLE}</h1>
+<div class="sub">{SUB}</div>
 <div class="chips"><div style="background:#2F5DBA"></div><div style="background:#1E8E5A"></div><div style="background:#6B3FA0"></div><div style="background:#E8772E"></div></div>
-<div class="foot">Learn · Apply · Check · Measure</div>
+<div class="author">Sharayu Gaigole</div><div class="foot">Learn · Apply · Check · Measure</div>
 <div class="ver">Version 2.1</div>
 </body></html>"""
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>

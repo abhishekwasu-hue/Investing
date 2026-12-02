@@ -1,6 +1,6 @@
 # Chapter 9: Automation and Integration Workflows
 
-Automation workflows connect a trigger, a step and a result, often across apps. The main risk is not the first run but the silent failure and the wrong recipient. Each workflow here is written as a design card: trigger, check, human approval point and log. Test each one with a normal case, a missing field, a duplicate and a case that must go to a human before switching it on (see *AI for Small Business Owners*, Chapter 12).
+Automation workflows connect a trigger, a step and a result, often across apps. The main risk is not the first run but the silent failure and the wrong recipient. Each workflow here is written as a design card: trigger, check, human approval point and log. Test each one with a normal case, a missing field, a duplicate and a case that must go to a human before switching it on (see *Using AI in Your Small Business*, Chapter 12).
 
 ## 81. Form-to-spreadsheet intake with validation
 

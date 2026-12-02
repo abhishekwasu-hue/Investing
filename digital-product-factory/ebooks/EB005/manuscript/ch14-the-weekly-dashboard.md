@@ -4,7 +4,7 @@ Most chapters of this book introduce one or two measures. Scattered across docum
 
 ## Choose few measures, define each one
 
-Choose no more than eight measures, split between sales and service. Each needs a written definition (Chapter 7 of the companion book *AI Marketing Playbook* gives the fields). A hypothetical set:
+Choose no more than eight measures, split between sales and service. Each needs a written definition (Chapter 7 of the companion book *Small Business Marketing with AI* gives the fields). A hypothetical set:
 
 | Area | Measure | Definition |
 |---|---|---|

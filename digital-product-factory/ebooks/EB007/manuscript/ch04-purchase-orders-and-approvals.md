@@ -39,7 +39,7 @@ The approval record holds the name, date, the total approved, and any change mad
 
 ## Three-way check on receipt
 
-When goods arrive, compare the delivery note with the purchase order and the supplier invoice before the invoice is paid (see *AI for Accounting & Business Finance*, Chapter 6, on payables). Record any shortage or damage the same day.
+When goods arrive, compare the delivery note with the purchase order and the supplier invoice before the invoice is paid (see *Small Business Bookkeeping with AI*, Chapter 6, on payables). Record any shortage or damage the same day.
 
 
 ## Checking a draft order, line by line
@@ -56,7 +56,7 @@ Before approving, the approver checks each line of the draft against four source
 
 ## When the delivery does not match
 
-On receipt, compare the goods and the delivery note with the order; the supplier invoice is the third part of the three-way check. Record any difference in the receiving log: short delivery, wrong item, damaged goods. Do not update stock for goods not received, and hold the supplier invoice until the difference is resolved (*AI for Accounting & Business Finance*, Chapter 6, covers the payment side).
+On receipt, compare the goods and the delivery note with the order; the supplier invoice is the third part of the three-way check. Record any difference in the receiving log: short delivery, wrong item, damaged goods. Do not update stock for goods not received, and hold the supplier invoice until the difference is resolved (*Small Business Bookkeeping with AI*, Chapter 6, covers the payment side).
 
 
 ## The receiving log

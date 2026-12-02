@@ -119,7 +119,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 {CFG['disclaimer']}
 
@@ -168,14 +168,15 @@ body{{margin:0;width:1200px;height:1800px;background:#fff;font-family:"Helvetica
 .top{{position:absolute;top:0;left:0;right:0;height:120px;display:flex}}.top div{{flex:1}}
 .kick{{position:absolute;top:200px;left:100px;font-size:30px;letter-spacing:6px;color:{ACC};font-weight:700}}
 h1{{position:absolute;top:270px;left:100px;right:100px;font-size:{CFG.get('cover_title_px',100)}px;line-height:1.02;margin:0;font-weight:800}}
-.sub{{position:absolute;top:{CFG.get('cover_sub_top',860)}px;left:100px;right:140px;font-size:44px;line-height:1.3;color:#4A5366}}
-.rule{{position:absolute;top:1010px;left:100px;width:360px;height:10px;background:{ACC}}}
+.sub{{position:absolute;top:640px;left:100px;right:140px;font-size:44px;line-height:1.3;color:#4A5366}}
+.sub::after{{content:"";display:block;width:360px;height:10px;background:{ACC};margin-top:44px}}
 .foot{{position:absolute;bottom:110px;left:100px;right:100px;font-size:34px;font-weight:600}}
 .ver{{position:absolute;bottom:60px;left:100px;font-size:24px;color:#4A5366}}
+.author{{position:absolute;bottom:200px;left:100px;font-size:40px;font-weight:700;color:#1B2A4A;letter-spacing:1px}}
 </style></head><body>
 <div class="top"><div style="background:#1B2A4A"></div><div style="background:#2F5DBA"></div><div style="background:#1E8E5A"></div><div style="background:#6B3FA0"></div><div style="background:#E8772E"></div><div style="background:#D9A400"></div></div>
-<div class="kick">{CFG.get('kicker','PRACTICAL BUSINESS GUIDE')}</div><h1>{TITLE}</h1><div class="sub">{SUB}</div><div class="rule"></div>
-<div class="foot">{CFG.get('cover_foot','')}</div><div class="ver">Version 2.0</div></body></html>"""
+<div class="kick">{CFG.get('kicker','PRACTICAL BUSINESS GUIDE')}</div><h1>{TITLE}</h1><div class="sub">{SUB}</div>
+<div class="author">Sharayu Gaigole</div><div class="foot">{CFG.get('cover_foot','')}</div><div class="ver">Version 2.0</div></body></html>"""
     bullets = "".join(f"<li>{b}</li>" for b in CFG["cover_bullets"])
     return f"""<!doctype html><html><head><meta charset="utf-8"><style>
 body{{margin:0;width:1200px;height:1800px;background:#fff;font-family:"Helvetica Neue",Arial,sans-serif;color:#1E2433;position:relative;overflow:hidden}}

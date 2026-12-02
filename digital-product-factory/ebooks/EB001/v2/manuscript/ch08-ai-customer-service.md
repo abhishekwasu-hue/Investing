@@ -1,6 +1,6 @@
 # Chapter 8: AI Customer Service
 
-Customer service is the second most common AI use in the Bookipi survey (36.1%), after marketing. It is also where a mistake reaches a customer directly. This chapter explains how to answer routine questions faster, how to decide what AI must never answer alone, and how to keep a human in control of complaints. Customer service for a team is covered in depth in the companion title *AI-Powered Sales & Customer Service*.
+Customer service is the second most common AI use in the Bookipi survey (36.1%), after marketing. It is also where a mistake reaches a customer directly. This chapter explains how to answer routine questions faster, how to decide what AI must never answer alone, and how to keep a human in control of complaints. Customer service for a team is covered in depth in the companion title *Sales and Customer Service with AI for Small Teams*.
 
 ## Sort enquiries into three lanes
 

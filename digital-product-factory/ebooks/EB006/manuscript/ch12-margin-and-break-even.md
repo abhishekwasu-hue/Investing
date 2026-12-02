@@ -46,7 +46,7 @@ In this book's simple example, the direct costs (materials and subcontractors) a
 
 ## Margin by product or service
 
-The overall margin can hide differences. If your records allow, calculate gross margin for each main product or service, using the direct costs that belong to it. The results often surprise owners: the service that feels busiest may have the lowest margin. Use the results to question pricing (the companion book *AI Marketing Playbook* in this set, sold separately, shows how discounts affect margin) and to decide where to focus, not to drop a line without considering what it contributes to overheads and customer relationships.
+The overall margin can hide differences. If your records allow, calculate gross margin for each main product or service, using the direct costs that belong to it. The results often surprise owners: the service that feels busiest may have the lowest margin. Use the results to question pricing (the companion book *Small Business Marketing with AI* in this set, sold separately, shows how discounts affect margin) and to decide where to focus, not to drop a line without considering what it contributes to overheads and customer relationships.
 
 ## Limits of these calculations
 

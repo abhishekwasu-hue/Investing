@@ -1,6 +1,6 @@
 # Chapter 9: AI Financial Management
 
-Finance is a less common AI use in the Bookipi survey (16.4%, against 36.2% for marketing and 36.1% for customer service). Caution is right here. Money decisions carry legal and tax consequences. This chapter is **general educational guidance only**. It is not tax, accounting, legal or investment advice. Bookkeeping, tax and accounting automation are covered in more depth in the companion title *AI for Accounting & Business Finance*, and you should involve a qualified accountant for filings and tax positions.
+Finance is a less common AI use in the Bookipi survey (16.4%, against 36.2% for marketing and 36.1% for customer service). Caution is right here. Money decisions carry legal and tax consequences. This chapter is **general educational guidance only**. It is not tax, accounting, legal or investment advice. Bookkeeping, tax and accounting automation are covered in more depth in the companion title *Small Business Bookkeeping with AI*, and you should involve a qualified accountant for filings and tax positions.
 
 ## What AI can responsibly help with
 

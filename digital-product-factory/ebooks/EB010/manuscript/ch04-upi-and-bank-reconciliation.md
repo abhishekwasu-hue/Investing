@@ -1,6 +1,6 @@
 # Chapter 4: UPI and Bank Reconciliation
 
-A small business in India may receive payments through UPI, bank transfers, cards and cash, sometimes into more than one account. Each payment must match an invoice or sale, or be explained. Without that matching, cash appears to be missing, and disputes with customers take longer to resolve. This chapter applies the reconciliation method from *AI for Accounting & Business Finance* (Chapter 4) to the payment mix common in Indian businesses, with checks that keep a person in control.
+A small business in India may receive payments through UPI, bank transfers, cards and cash, sometimes into more than one account. Each payment must match an invoice or sale, or be explained. Without that matching, cash appears to be missing, and disputes with customers take longer to resolve. This chapter applies the reconciliation method from *Small Business Bookkeeping with AI* (Chapter 4) to the payment mix common in Indian businesses, with checks that keep a person in control.
 
 ## The payment record
 
@@ -12,7 +12,7 @@ Income-tax law restricts some large cash receipts and some cash payments. Ask yo
 
 ## Matching payments to invoices
 
-Matching is the first step, and AI can suggest matches, but the rule is the same as in *AI for Accounting & Business Finance*: the amount must agree, the date must fall within a set window, and the reference should be checked. A payer name that differs from the customer name is a query, not an automatic match, because a family member or an employer may pay on someone else's behalf.
+Matching is the first step, and AI can suggest matches, but the rule is the same as in *Small Business Bookkeeping with AI*: the amount must agree, the date must fall within a set window, and the reference should be checked. A payer name that differs from the customer name is a query, not an automatic match, because a family member or an employer may pay on someone else's behalf.
 
 **Prompt (untested in this environment):**
 
@@ -24,7 +24,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 ## Reconciliation
 
-Reconcile each bank account monthly as in *AI for Accounting & Business Finance*, Chapter 4: bank statement balance, adjusted for deposits in transit and outstanding payments, equals the ledger balance. Differences caused by payment gateway deductions, refunds and bank charges must each be recorded with the document that supports them. The gateway's statement is a document; ask your payment provider for it on your own account.
+Reconcile each bank account monthly as in *Small Business Bookkeeping with AI*, Chapter 4: bank statement balance, adjusted for deposits in transit and outstanding payments, equals the ledger balance. Differences caused by payment gateway deductions, refunds and bank charges must each be recorded with the document that supports them. The gateway's statement is a document; ask your payment provider for it on your own account.
 
 ## Refunds and reversals
 

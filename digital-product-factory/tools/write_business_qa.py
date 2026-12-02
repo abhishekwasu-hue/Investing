@@ -48,9 +48,9 @@ Status: build complete from the validated business template; NOT approved for sa
 - Tutorial spreadsheet tests: LibreOffice recalculation of the packaged template with synthetic inputs (ebooks/business_workbook_fixture_results_2026-11-29.md). Excel and Google Sheets were not tested directly.
 - Vendor claims: only text verified in this review is stated. Google Sheets IF, COUNTIF, ARRAYFORMULA and ABS are confirmed on Google's function list; other functions were not confirmed there.
 - Physical device review: not performed.
-- Commercial title and imprint checks: not performed for this book (see series notes for children's titles only).
-- Prices: the owner set the INR price for the ten-book set (list ₹2,000; ₹499 after discount), 1 Dec 2026. USD and per-book prices are not set.
-- Author: Sharayu Gaigole, printed in the front matter (owner decision, 1 Dec 2026). Publishing imprint: not printed (owner decision pending). Publication: not authorised.
+- Title: adopted by the owner on 2 Dec 2026 from the dated competitor research (ebooks/TITLE_RESEARCH_2026-12-02.md); exact-match store checks are done at upload.
+- Prices: the owner set the INR price for the ten-book set (list ₹2,000; ₹499 after discount), 1 Dec 2026. USD price for the set: $29.99 list, $9.99 offer (owner, 2 Dec 2026). Per-book prices are not set.
+- Author: Sharayu Gaigole, printed in the front matter (owner decision, 1 Dec 2026). Copyright © 2026 Sharayu Gaigole; published by the author (owner, 2 Dec 2026). Publication: authorised by the owner on 2 Dec 2026; upload needs the owner's store accounts.
 
 ## Files
 See final/RELEASE_MANIFEST.sha256 for hashes of every release file in ebooks/{b}/v2/final/ (the manifest excludes itself).

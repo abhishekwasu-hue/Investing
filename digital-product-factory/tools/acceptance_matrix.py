@@ -41,12 +41,12 @@ REC = {
  "Real-device phone and tablet test": {b: "BLOCKED (no device)" for b in BOOKS},
  "Kindle Previewer test": {b: "BLOCKED (tool not available here)" for b in BOOKS},
  "India price (INR)": {b: "OWNER SET (set of ten: ₹2,000 list, ₹499 after discount; per-book prices not set)" for b in BOOKS},
- "USD pricing evidence (working band)": {b: ("PASS (band from fetched rows)" if b in ("EB002","EB003","EB004","EB005","EB008","EB009","EB010") else "FAIL (too few fetched rows)") for b in BOOKS},
+ "USD price": {b: "OWNER SET (set of ten: $29.99 list, $9.99 offer)" for b in BOOKS},
  "Research register (sources with access dates)": {b: ("PASS (claim_verification.json sources)" if os.path.exists(f"ebooks/{b}/v2/qa/claim_verification.json" if b == "EB001" else f"ebooks/{b}/qa/claim_verification.json") else "FAIL") for b in BOOKS},
 }
 SPEC = {b: "N/A" for b in BOOKS}; SPEC["EB006"] = "PASS (AI specialist finance review, owner decision Q-SPEC-OWNER; not a licensed accountant)"; SPEC["EB010"] = "PASS (AI specialist tax and legal reviews, owner decision Q-SPEC-OWNER; not a licensed CA or lawyer; rights-holder name open)"
 SPEC["EB007"] = "N/A (owner decision on inventory rule, not a specialist gate)"
-PUB = {b: "NOT READY" for b in BOOKS}
+PUB = {b: "OWNER APPROVED 2 Dec 2026 (upload pending; live-prompt, device and Kindle tests not possible here)" for b in BOOKS}
 def row(name, d): return f"| {name} | " + " | ".join(d[b] for b in BOOKS) + " |"
 hdr = "| Criterion | " + " | ".join(BOOKS) + " |\n|---|" + "---|" * len(BOOKS)
 out = ["# Consolidated acceptance matrix, EB001–EB010 (29 Nov 2026)", "",
@@ -56,6 +56,6 @@ out = ["# Consolidated acceptance matrix, EB001–EB010 (29 Nov 2026)", "",
        "## B. External specialist approval (separate gates)", "", hdr, row("Specialist approval", SPEC), "",
        "N/A = no specialist gate defined for that book. BLOCKED = required approval not yet obtained.", "",
        "## C. Commercial publication readiness", "", hdr, row("Owner approval and readiness", PUB), "",
-       "Readiness requires: section A all PASS, the specialist gates in B resolved, and the owner's approval. None is met, so all books are NOT READY. EB001 is not in the same validation table as the other nine; its checks come from its own V2.1 QA report."]
+       "The owner approved publication on 2 Dec 2026 with the remaining BLOCKED tests in section A known (they cannot be run in this environment). Specialist gates in B were closed by AI review on the owner's decision. EB001 is not in the same validation table as the other nine; its checks come from its own V2.1 QA report."]
 open("ebooks/FINAL_ACCEPTANCE_MATRIX_2026-11-29.md", "w").write("\n".join(out) + "\n")
 print("\n".join(out[:12]))

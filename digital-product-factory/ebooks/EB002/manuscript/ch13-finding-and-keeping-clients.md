@@ -1,6 +1,6 @@
 # Chapter 13: Finding and Keeping Clients Alone
 
-A one-person company has no sales team, no marketing department and no account managers. The owner does all three, usually in the hours left over after delivery. This chapter sets out a client system that fits into a fixed weekly allowance of time, uses AI tools for the drafting and organising, and keeps every promise and price decision with the owner. *AI for Small Business Owners*, Chapters 6 and 7 describe AI in marketing and sales for a small business in general; this chapter is about running them alone, within a capacity limit.
+A one-person company has no sales team, no marketing department and no account managers. The owner does all three, usually in the hours left over after delivery. This chapter sets out a client system that fits into a fixed weekly allowance of time, uses AI tools for the drafting and organising, and keeps every promise and price decision with the owner. *Using AI in Your Small Business*, Chapters 6 and 7 describe AI in marketing and sales for a small business in general; this chapter is about running them alone, within a capacity limit.
 
 ## The client system on three hours a week
 

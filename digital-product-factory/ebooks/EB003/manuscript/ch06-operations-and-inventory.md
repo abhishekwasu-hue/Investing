@@ -1,6 +1,6 @@
 # Chapter 6: Operations and Inventory Workflows
 
-Operations workflows keep physical or scheduled work moving: stock counts, orders, deliveries, production plans and supplier performance. Errors here become shortages, delays and refunds. Each workflow uses records you supply, and every stock or order figure is recalculated before action. The general operations method is in *AI for Small Business Owners*, Chapter 10.
+Operations workflows keep physical or scheduled work moving: stock counts, orders, deliveries, production plans and supplier performance. Errors here become shortages, delays and refunds. Each workflow uses records you supply, and every stock or order figure is recalculated before action. The general operations method is in *Using AI in Your Small Business*, Chapter 10.
 
 ## 51. Reorder point check
 

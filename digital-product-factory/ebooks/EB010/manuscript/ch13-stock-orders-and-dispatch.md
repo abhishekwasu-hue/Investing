@@ -1,6 +1,6 @@
 # Chapter 13: Stock, Orders and Dispatch
 
-For businesses that sell goods, the link between an order and a delivered product is where promises are kept or broken. Stock that the records say exists but the shelf does not, a parcel sent to an old address, or a delivery date promised without checking capacity all lead to disputes. *AI Automation for Retail Businesses* covers stock control for retail in depth. This chapter sets out a lighter routine suited to a small Indian MSME taking orders by phone, WhatsApp and in person.
+For businesses that sell goods, the link between an order and a delivered product is where promises are kept or broken. Stock that the records say exists but the shelf does not, a parcel sent to an old address, or a delivery date promised without checking capacity all lead to disputes. *Small Shop Operations with AI* covers stock control for retail in depth. This chapter sets out a lighter routine suited to a small Indian MSME taking orders by phone, WhatsApp and in person.
 
 ## One order sheet, one status
 

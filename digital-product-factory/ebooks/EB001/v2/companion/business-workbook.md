@@ -1,6 +1,6 @@
 # Business Workbook — printable worksheets
 
-Companion to *AI for Small Business Owners*, Version 2.0. Print at A4 or A5. The editable versions are in the Editable Business Toolkit (xlsx). Example values are synthetic.
+Companion to *Using AI in Your Small Business*, Version 2.0. Print at A4 or A5. The editable versions are in the Editable Business Toolkit (xlsx). Example values are synthetic.
 
 ## Worksheet W1 — AI Business Readiness Scorecard
 

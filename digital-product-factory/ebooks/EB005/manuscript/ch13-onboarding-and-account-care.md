@@ -50,7 +50,7 @@ Watch for a small set of signals in the shared record: fewer requests or orders 
 
 ## Measuring onboarding and care
 
-Record each month: onboarding completed within the target time (share of new customers); first check-in held (share); customers retained over twelve months (the repeat or renewal rate, as defined in Chapter 15 of the companion book *AI Marketing Playbook*); and signals followed up within a week (share).
+Record each month: onboarding completed within the target time (share of new customers); first check-in held (share); customers retained over twelve months (the repeat or renewal rate, as defined in Chapter 15 of the companion book *Small Business Marketing with AI*); and signals followed up within a week (share).
 
 ## Hypothetical example
 

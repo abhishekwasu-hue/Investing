@@ -54,7 +54,7 @@ Record the replies. A pattern in the reasons (for example, several customers men
 
 ## Listening to customers
 
-The most direct retention work is acting on what customers tell you. Collect feedback in two ways: a short question after each purchase (for example, "How likely are you to recommend us, and why?"), and the replies to win-back messages. Read them monthly, group them into themes (*100 Practical AI Workflows for Business*, workflow 36), and choose one theme to act on each quarter. Tell customers when you have changed something because of their feedback; it shows that feedback is worth giving.
+The most direct retention work is acting on what customers tell you. Collect feedback in two ways: a short question after each purchase (for example, "How likely are you to recommend us, and why?"), and the replies to win-back messages. Read them monthly, group them into themes (*100 AI Workflows for Small Business*, workflow 36), and choose one theme to act on each quarter. Tell customers when you have changed something because of their feedback; it shows that feedback is worth giving.
 
 ## Hypothetical example
 

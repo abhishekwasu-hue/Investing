@@ -193,3 +193,25 @@ Recommended titles in short:
 | Q-XREF | Cross-references between books use full titles in reader text. | IMPLEMENTED |
 | OPEN (owner) | Q32 titles; LEG-23 rights holder / imprint; USD price; publication approval. | OPEN |
 | BLOCKED | Live prompt tests (no model access), real-device and Kindle Previewer tests (no device or tool here). | BLOCKED |
+
+## Owner decisions — 2 Dec 2026 (answer "1, 2, 3, 4 all yes" and the follow-up choices)
+| ID | Decision | Status |
+|---|---|---|
+| Q32-OWNER | Adopt the recommended titles and subtitles for all ten books. | OWNER_DECIDED, IMPLEMENTED |
+| LEG-23 / imprint | Copyright © 2026 Sharayu Gaigole; published by the author, no separate imprint name. | OWNER_DECIDED, IMPLEMENTED |
+| USD price | Set of 10: $29.99 list, $9.99 offer (INR remains ₹2,000 list, ₹499 offer). | OWNER_DECIDED |
+| Publication | Authorised by the owner. Uploading needs the owner's store accounts (for example KDP, Google Play Books, Gumroad or Instamojo); nothing was uploaded and no credential was requested here. | OWNER_DECIDED; upload pending (owner accounts) |
+
+Titles changed:
+- EB001: AI for Small Business Owners → **Using AI in Your Small Business** — A Practical Guide to Choosing Tools, Writing Prompts, Protecting Data and Measuring Results
+- EB002: The One-Person AI Company → **Running a Business Alone with AI** — Roles, Weekly Routines, Quality Checks and a Ninety-Day Setup for the Solo Owner
+- EB003: 100 Practical AI Workflows for Business → **100 AI Workflows for Small Business** — Step-by-Step Recipes Across Ten Business Functions, Each with a Human Check and One Measure
+- EB004: AI Marketing Playbook → **Small Business Marketing with AI** — A System for Audience, Offer, Content, Channels and Measurement, with a 90-Day Plan
+- EB005: AI-Powered Sales & Customer Service → **Sales and Customer Service with AI for Small Teams** — Lead Routing, Qualification, Handoffs, Service Standards and Quality Checks
+- EB006: AI for Accounting & Business Finance → **Small Business Bookkeeping with AI** — Document Capture, Bank Reconciliation and a Month-End Close, Reviewed with Your Accountant
+- EB007: AI Automation for Retail Businesses → **Small Shop Operations with AI** — Stock, Reordering, Pricing Guardrails and Store, Online and Marketplace Sales, with Owner Approvals
+- EB008: AI Productivity for Entrepreneurs → **The Entrepreneur's Working Day with AI** — A Personal Productivity System: Time Audit, Capture, Focus, Checked Delegation and Monthly Review
+- EB009: AI Business Automation Without Coding → **No-Code AI Automation for Small Business** — A Platform-Neutral Method to Design, Test and Maintain Workflows with Data Checks, Error Handling and Human Approval
+- EB010: AI Implementation Guide for Indian MSMEs → **AI for Indian MSMEs** — An Owner's 90-Day Plan: Local Languages, Phone and Messaging Sales, GST-Ready Records, Payment Reconciliation and DPDP Act Data Duties
+
+Implementation: book.json and the EB001 builder updated; every cross-reference between books uses the new titles; front covers redesigned so long subtitles do not overlap the rule, and every front cover now prints the author, Sharayu Gaigole (it was missing from the covers).

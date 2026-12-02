@@ -2,7 +2,7 @@
 
 This guide is for a person who runs, or is starting, a business with no employees and uses AI tools in place of a team for research, drafting, checking and administration. It is written for an international readership.
 
-It is not a list of functions. *AI for Small Business Owners* covers how AI supports marketing, sales, service, finance and operations in a small business. This book covers how one person designs and runs the whole business: the model, the roles, the weekly routine, the quality checks, the money boundaries, the decisions about when to add people or tools, and how to find clients, protect the business and build reusable assets. A final chapter sequences everything into a ninety-day setup plan.
+It is not a list of functions. *Using AI in Your Small Business* covers how AI supports marketing, sales, service, finance and operations in a small business. This book covers how one person designs and runs the whole business: the model, the roles, the weekly routine, the quality checks, the money boundaries, the decisions about when to add people or tools, and how to find clients, protect the business and build reusable assets. A final chapter sequences everything into a ninety-day setup plan.
 
 **How to use it.** Read Chapters 1–3 first. Then build your own weekly routine using Chapter 4, and return to the other chapters when you reach each problem.
 
@@ -46,7 +46,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 This book provides general educational guidance. It is not legal, tax, accounting, insurance, financial or investment advice. For tax registration, invoicing, contracts, insurance and employment matters, consult a qualified professional in your jurisdiction.
 

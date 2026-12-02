@@ -1,4 +1,4 @@
-# AI Implementation Guide for Indian MSMEs: Prompt Library
+# AI for Indian MSMEs: Prompt Library
 
 Every prompt below is copied from the book, with the chapter it comes from. None was tested against a live AI service before publication, so record your own results as you use them. Before pasting any prompt, follow its input-safety line.
 

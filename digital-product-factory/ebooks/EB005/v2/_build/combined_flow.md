@@ -2,7 +2,7 @@
 
 This book is for small teams, from two to ten people, and for owners who have one assistant. It treats sales and customer service as one operating system: how leads are routed and qualified, how the team hands over, how objections are answered, how service tiers and escalation work, and how conversations are checked for quality.
 
-*AI for Small Business Owners* introduces AI in sales and service; *100 Practical AI Workflows for Business* gives single-task recipes. This book is about the structure around the tasks: who owns what, what the standards are, and how the team keeps them when AI drafts are part of the workflow. Later chapters cover quotes and pricing conversations, complaints and recovery, onboarding and account care, the weekly dashboard, training the team, running phone, email and messaging to one standard, and selling more to existing customers responsibly.
+*Using AI in Your Small Business* introduces AI in sales and service; *100 AI Workflows for Small Business* gives single-task recipes. This book is about the structure around the tasks: who owns what, what the standards are, and how the team keeps them when AI drafts are part of the workflow. Later chapters cover quotes and pricing conversations, complaints and recovery, onboarding and account care, the weekly dashboard, training the team, running phone, email and messaging to one standard, and selling more to existing customers responsibly.
 
 **How to use it.** Work through Chapters 1–3 as a team, then build the routing and standards in Chapters 4–7. Chapter 10 gives a 60-day implementation plan.
 
@@ -46,7 +46,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 This book provides general educational guidance. Consumer-protection, data-protection, telemarketing and AI-disclosure rules differ by country and change over time. Check the rules that apply to your market, and take professional advice on contracts, refunds and regulated sales.
 
@@ -1696,7 +1696,7 @@ Every discount or exception is recorded with the reason and the person who appro
 
 ## Before offering any discount, calculate it
 
-A discount comes entirely from margin. The calculation in Chapter 12 of the companion book *AI Marketing Playbook* applies: at a 40% gross margin, a 10% discount requires about a third more sales to keep the same gross profit (the margin per sale falls from 40 to 30 for every 100 of list price, and 40 ÷ 30 ≈ 1.33). Show the approver the margin effect when you request a discount; a request with the arithmetic attached is a better request.
+A discount comes entirely from margin. The calculation in Chapter 12 of the companion book *Small Business Marketing with AI* applies: at a 40% gross margin, a 10% discount requires about a third more sales to keep the same gross profit (the margin per sale falls from 40 to 30 for every 100 of list price, and 40 ÷ 30 ≈ 1.33). Show the approver the margin effect when you request a discount; a request with the arithmetic attached is a better request.
 
 ## Handling price conversations
 
@@ -1992,7 +1992,7 @@ Watch for a small set of signals in the shared record: fewer requests or orders 
 
 ## Measuring onboarding and care
 
-Record each month: onboarding completed within the target time (share of new customers); first check-in held (share); customers retained over twelve months (the repeat or renewal rate, as defined in Chapter 15 of the companion book *AI Marketing Playbook*); and signals followed up within a week (share).
+Record each month: onboarding completed within the target time (share of new customers); first check-in held (share); customers retained over twelve months (the repeat or renewal rate, as defined in Chapter 15 of the companion book *Small Business Marketing with AI*); and signals followed up within a week (share).
 
 
 ::: {.example}
@@ -2081,7 +2081,7 @@ Most chapters of this book introduce one or two measures. Scattered across docum
 
 ## Choose few measures, define each one
 
-Choose no more than eight measures, split between sales and service. Each needs a written definition (Chapter 7 of the companion book *AI Marketing Playbook* gives the fields). A hypothetical set:
+Choose no more than eight measures, split between sales and service. Each needs a written definition (Chapter 7 of the companion book *Small Business Marketing with AI* gives the fields). A hypothetical set:
 
 | Area | Measure | Definition |
 |---|---|---|

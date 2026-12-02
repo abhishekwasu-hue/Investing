@@ -2,7 +2,7 @@
 
 This guide is for a person who runs, or is starting, a business with no employees and uses AI tools in place of a team for research, drafting, checking and administration. It is written for an international readership.
 
-It is not a list of functions. *AI for Small Business Owners* covers how AI supports marketing, sales, service, finance and operations in a small business. This book covers how one person designs and runs the whole business: the model, the roles, the weekly routine, the quality checks, the money boundaries, the decisions about when to add people or tools, and how to find clients, protect the business and build reusable assets. A final chapter sequences everything into a ninety-day setup plan.
+It is not a list of functions. *Using AI in Your Small Business* covers how AI supports marketing, sales, service, finance and operations in a small business. This book covers how one person designs and runs the whole business: the model, the roles, the weekly routine, the quality checks, the money boundaries, the decisions about when to add people or tools, and how to find clients, protect the business and build reusable assets. A final chapter sequences everything into a ninety-day setup plan.
 
 **How to use it.** Read Chapters 1–3 first. Then build your own weekly routine using Chapter 4, and return to the other chapters when you reach each problem.
 
@@ -46,7 +46,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 This book provides general educational guidance. It is not legal, tax, accounting, insurance, financial or investment advice. For tax registration, invoicing, contracts, insurance and employment matters, consult a qualified professional in your jurisdiction.
 
@@ -396,7 +396,7 @@ For each role, write a job card:
 - **Rules:** what it must not do (for example, "do not invent figures").
 - **Escalation:** what it must flag for you.
 
-A job card becomes the prompt template for the role (see *AI for Small Business Owners*, Chapter 4 for prompt structure). Keeping job cards in one document means you can change a rule once and every task inherits it.
+A job card becomes the prompt template for the role (see *Using AI in Your Small Business*, Chapter 4 for prompt structure). Keeping job cards in one document means you can change a rule once and every task inherits it.
 
 ## Separate the drafter from the checker
 
@@ -1067,7 +1067,7 @@ Learning objectives
 
 :::
 
-This chapter is general educational guidance on managing money in a one-person business. It does not give tax, accounting, legal or investment advice. Registration, invoicing rules, tax treatment, insurance and any retirement or investment decisions depend on your jurisdiction and your situation. Consult a qualified professional before acting on these matters. *AI for Small Business Owners*, Chapter 9 and *AI for Accounting & Business Finance* cover bookkeeping in more depth.
+This chapter is general educational guidance on managing money in a one-person business. It does not give tax, accounting, legal or investment advice. Registration, invoicing rules, tax treatment, insurance and any retirement or investment decisions depend on your jurisdiction and your situation. Consult a qualified professional before acting on these matters. *Using AI in Your Small Business*, Chapter 9 and *Small Business Bookkeeping with AI* cover bookkeeping in more depth.
 
 ## Three money accounts, even if one bank
 
@@ -1165,7 +1165,7 @@ Set the buffer target as a number of months of fixed costs. If fixed costs are 3
 
 ## The monthly money review
 
-Once a month, spend 30 minutes on five checks: cash received against invoices issued; the three pool balances; invoices overdue and the reminder stage of each (*100 Practical AI Workflows for Business*, workflow 42, if you use it); any price below your floor in the month's work; and next month's known costs. Write one decision from the review, even if the decision is "no change".
+Once a month, spend 30 minutes on five checks: cash received against invoices issued; the three pool balances; invoices overdue and the reminder stage of each (*100 AI Workflows for Small Business*, workflow 42, if you use it); any price below your floor in the month's work; and next month's known costs. Write one decision from the review, even if the decision is "no change".
 
 
 ::: {.checklist}
@@ -1236,7 +1236,7 @@ Learning objectives
 
 :::
 
-Communication can take a larger share of a one-person company's hours than the owner expects; your time log will show the real share. Replies, updates, scheduling and handovers accumulate across every client. The goal is not to answer faster at any cost, but to set response standards you can keep, and to hand off the right items to yourself at the right time. *AI-Powered Sales & Customer Service* covers sales and service workflows for teams; this chapter covers the standards that let one person sustain them.
+Communication can take a larger share of a one-person company's hours than the owner expects; your time log will show the real share. Replies, updates, scheduling and handovers accumulate across every client. The goal is not to answer faster at any cost, but to set response standards you can keep, and to hand off the right items to yourself at the right time. *Sales and Customer Service with AI for Small Teams* covers sales and service workflows for teams; this chapter covers the standards that let one person sustain them.
 
 ## Set response standards
 
@@ -2056,7 +2056,7 @@ Learning objectives
 
 :::
 
-A one-person company has no sales team, no marketing department and no account managers. The owner does all three, usually in the hours left over after delivery. This chapter sets out a client system that fits into a fixed weekly allowance of time, uses AI tools for the drafting and organising, and keeps every promise and price decision with the owner. *AI for Small Business Owners*, Chapters 6 and 7 describe AI in marketing and sales for a small business in general; this chapter is about running them alone, within a capacity limit.
+A one-person company has no sales team, no marketing department and no account managers. The owner does all three, usually in the hours left over after delivery. This chapter sets out a client system that fits into a fixed weekly allowance of time, uses AI tools for the drafting and organising, and keeps every promise and price decision with the owner. *Using AI in Your Small Business*, Chapters 6 and 7 describe AI in marketing and sales for a small business in general; this chapter is about running them alone, within a capacity limit.
 
 ## The client system on three hours a week
 
@@ -2256,7 +2256,7 @@ The table lists the areas most service agreements cover. The right-hand column g
 AI tools add a specific risk for solo operators: client material pasted into a tool may be handled under the tool's terms, not yours. Before using any AI tool on client work, check three things.
 
 1. **The contract.** Does it restrict where client data may be processed, or require consent for third-party tools?
-2. **The tool's terms and settings.** What does the vendor say about training, retention and access for your plan? Record the date you checked (*AI for Small Business Owners*, Chapter 13).
+2. **The tool's terms and settings.** What does the vendor say about training, retention and access for your plan? Record the date you checked (*Using AI in Your Small Business*, Chapter 13).
 3. **The data itself.** Can the task be done with redacted or synthetic text? If so, redact first.
 
 When the answer to the first question is unclear, ask the client in writing before using the tool on their material, and record the answer. Some clients will prefer that you do not use AI tools on their work; that is their decision.
@@ -2273,7 +2273,7 @@ Keep the policy documents and renewal dates with your records (Chapter 10).
 
 ## Payment risk
 
-Late or missing payment hits a solo operator's cash directly, and much of the risk is within your control. Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepted, not at month end; and follow a fixed reminder sequence (*100 Practical AI Workflows for Business*, workflow 42, if you use it). Track the days from invoice to payment for every client. A client whose payments are consistently late is a risk to your cash flow, whatever the value of the work.
+Late or missing payment hits a solo operator's cash directly, and much of the risk is within your control. Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepted, not at month end; and follow a fixed reminder sequence (*100 AI Workflows for Small Business*, workflow 42, if you use it). Track the days from invoice to payment for every client. A client whose payments are consistently late is a risk to your cash flow, whatever the value of the work.
 
 ## A simple risk register
 

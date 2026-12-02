@@ -2,7 +2,7 @@
 
 This guide is for owners and managers of small shops, including physical stores, online shops and businesses selling through marketplaces. It shows which retail operations tasks can be automated with AI-assisted tools, which must keep a person's approval, and how to check each result by hand.
 
-The focus is operations: product data, stock counts, replenishment, purchase orders, returns, pricing guardrails and omnichannel stock. Single-task recipes are in *100 Practical AI Workflows for Business*, and general business operations are in *AI for Small Business Owners*, Chapter 10. This book is about retail-specific routines and the controls that make automation safe. Later chapters cover suppliers and lead times, seasonal and promotional demand, the till and daily close, ABC analysis and slow movers, the measures that show whether the routines work, selling on marketplaces, merchandising and shelf space, shop staff routines, planning the retail year, and range reviews.
+The focus is operations: product data, stock counts, replenishment, purchase orders, returns, pricing guardrails and omnichannel stock. Single-task recipes are in *100 AI Workflows for Small Business*, and general business operations are in *Using AI in Your Small Business*, Chapter 10. This book is about retail-specific routines and the controls that make automation safe. Later chapters cover suppliers and lead times, seasonal and promotional demand, the till and daily close, ABC analysis and slow movers, the measures that show whether the routines work, selling on marketplaces, merchandising and shelf space, shop staff routines, planning the retail year, and range reviews.
 
 **How to use it.** Map your current routines in Chapter 1, fix your product data (Chapter 2), then add one automation at a time using the rollout in Chapter 10.
 
@@ -46,7 +46,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 General educational guidance. Consumer-protection, pricing, product-safety, labelling, data-protection and marketplace rules differ by country and platform and change over time. Check the rules that apply to your products and market before automating any price or customer communication.
 
@@ -557,7 +557,7 @@ The approval record holds the name, date, the total approved, and any change mad
 
 ## Three-way check on receipt
 
-When goods arrive, compare the delivery note with the purchase order and the supplier invoice before the invoice is paid (see *AI for Accounting & Business Finance*, Chapter 6, on payables). Record any shortage or damage the same day.
+When goods arrive, compare the delivery note with the purchase order and the supplier invoice before the invoice is paid (see *Small Business Bookkeeping with AI*, Chapter 6, on payables). Record any shortage or damage the same day.
 
 
 ## Checking a draft order, line by line
@@ -574,7 +574,7 @@ Before approving, the approver checks each line of the draft against four source
 
 ## When the delivery does not match
 
-On receipt, compare the goods and the delivery note with the order; the supplier invoice is the third part of the three-way check. Record any difference in the receiving log: short delivery, wrong item, damaged goods. Do not update stock for goods not received, and hold the supplier invoice until the difference is resolved (*AI for Accounting & Business Finance*, Chapter 6, covers the payment side).
+On receipt, compare the goods and the delivery note with the order; the supplier invoice is the third part of the three-way check. Record any difference in the receiving log: short delivery, wrong item, damaged goods. Do not update stock for goods not received, and hold the supplier invoice until the difference is resolved (*Small Business Bookkeeping with AI*, Chapter 6, covers the payment side).
 
 
 ## The receiving log
@@ -1450,7 +1450,7 @@ Automation in a shop changes what happens to stock, prices and customers. It nee
 
 Keep one register with an entry for each automation. Each entry records the automation's name, its purpose, its owner, the point where a person approves, the test record, where its log is kept, and the switch-off step.
 
-Each automation is added to the register only after its tests are recorded (see the method in *AI for Small Business Owners*, Chapter 12, and *100 Practical AI Workflows for Business*, Chapter 9).
+Each automation is added to the register only after its tests are recorded (see the method in *Using AI in Your Small Business*, Chapter 12, and *100 AI Workflows for Small Business*, Chapter 9).
 
 ## Testing before use
 
@@ -1968,7 +1968,7 @@ Two items produce 61.5% of sales; five C items together produce under 10%.
 | B | Quarterly | Normal worksheet routine | Standard positions |
 | C | Twice a year | Ordered only when flagged; candidates for smaller order cycles | Reviewed for continued range |
 
-Sales value is not the only consideration. An item in group C may be essential to customers who buy group A items, or may carry a high margin. Before acting on the grouping, check margin (see *AI for Accounting & Business Finance*, Chapter 12, on margin) and whether the item supports other sales.
+Sales value is not the only consideration. An item in group C may be essential to customers who buy group A items, or may carry a high margin. Before acting on the grouping, check margin (see *Small Business Bookkeeping with AI*, Chapter 12, on margin) and whether the item supports other sales.
 
 ## Slow movers
 

@@ -2,7 +2,7 @@
 
 This guide is for owners and managers of micro, small and medium enterprises in India. It shows how to introduce AI tools in a way that fits Indian business practice: multilingual customers, WhatsApp and phone-led sales, UPI and bank payments, GST-compliant documents prepared with your professional, shift-based teams, and the data-protection duties the Digital Personal Data Protection Act, 2023 places on businesses.
 
-It is not a general AI guide (see *AI for Small Business Owners*) and does not repeat the functional tasks in *100 Practical AI Workflows for Business* or *AI-Powered Sales & Customer Service*. It is about implementation in an Indian setting, and it treats every legal, tax and scheme question as one for a qualified professional.
+It is not a general AI guide (see *Using AI in Your Small Business*) and does not repeat the functional tasks in *100 AI Workflows for Small Business* or *Sales and Customer Service with AI for Small Teams*. It is about implementation in an Indian setting, and it treats every legal, tax and scheme question as one for a qualified professional.
 
 Part IV starts with the 90-day rollout (Chapter 10); Chapters 11–22 then extend the plan to customer records, suppliers and purchases, stock and dispatch, collections, complaints, responsible marketing, payment safety, cyber security, working with your accountant, measuring results in rupees, extending to a second process or location, and a one-page AI use policy.
 
@@ -48,7 +48,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 General educational guidance. This book is not legal, tax, accounting, insurance, financial or investment advice. Statutory dates, GST invoicing requirements, e-invoicing applicability, data-protection obligations and government scheme terms change; verify them on official sources and with a qualified professional before acting. Product and service names mentioned in this book, such as WhatsApp, UPI, Excel and Google Sheets, belong to their owners; their mention does not imply endorsement.
 
@@ -483,7 +483,7 @@ Learning objectives
 
 :::
 
-A small business in India may receive payments through UPI, bank transfers, cards and cash, sometimes into more than one account. Each payment must match an invoice or sale, or be explained. Without that matching, cash appears to be missing, and disputes with customers take longer to resolve. This chapter applies the reconciliation method from *AI for Accounting & Business Finance* (Chapter 4) to the payment mix common in Indian businesses, with checks that keep a person in control.
+A small business in India may receive payments through UPI, bank transfers, cards and cash, sometimes into more than one account. Each payment must match an invoice or sale, or be explained. Without that matching, cash appears to be missing, and disputes with customers take longer to resolve. This chapter applies the reconciliation method from *Small Business Bookkeeping with AI* (Chapter 4) to the payment mix common in Indian businesses, with checks that keep a person in control.
 
 ## The payment record
 
@@ -495,7 +495,7 @@ Income-tax law restricts some large cash receipts and some cash payments. Ask yo
 
 ## Matching payments to invoices
 
-Matching is the first step, and AI can suggest matches, but the rule is the same as in *AI for Accounting & Business Finance*: the amount must agree, the date must fall within a set window, and the reference should be checked. A payer name that differs from the customer name is a query, not an automatic match, because a family member or an employer may pay on someone else's behalf.
+Matching is the first step, and AI can suggest matches, but the rule is the same as in *Small Business Bookkeeping with AI*: the amount must agree, the date must fall within a set window, and the reference should be checked. A payer name that differs from the customer name is a query, not an automatic match, because a family member or an employer may pay on someone else's behalf.
 
 
 
@@ -514,7 +514,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 ## Reconciliation
 
-Reconcile each bank account monthly as in *AI for Accounting & Business Finance*, Chapter 4: bank statement balance, adjusted for deposits in transit and outstanding payments, equals the ledger balance. Differences caused by payment gateway deductions, refunds and bank charges must each be recorded with the document that supports them. The gateway's statement is a document; ask your payment provider for it on your own account.
+Reconcile each bank account monthly as in *Small Business Bookkeeping with AI*, Chapter 4: bank statement balance, adjusted for deposits in transit and outstanding payments, equals the ledger balance. Differences caused by payment gateway deductions, refunds and bank charges must each be recorded with the document that supports them. The gateway's statement is a document; ask your payment provider for it on your own account.
 
 ## Refunds and reversals
 
@@ -1713,7 +1713,7 @@ Learning objectives
 
 :::
 
-For businesses that sell goods, the link between an order and a delivered product is where promises are kept or broken. Stock that the records say exists but the shelf does not, a parcel sent to an old address, or a delivery date promised without checking capacity all lead to disputes. *AI Automation for Retail Businesses* covers stock control for retail in depth. This chapter sets out a lighter routine suited to a small Indian MSME taking orders by phone, WhatsApp and in person.
+For businesses that sell goods, the link between an order and a delivered product is where promises are kept or broken. Stock that the records say exists but the shelf does not, a parcel sent to an old address, or a delivery date promised without checking capacity all lead to disputes. *Small Shop Operations with AI* covers stock control for retail in depth. This chapter sets out a lighter routine suited to a small Indian MSME taking orders by phone, WhatsApp and in person.
 
 ## One order sheet, one status
 

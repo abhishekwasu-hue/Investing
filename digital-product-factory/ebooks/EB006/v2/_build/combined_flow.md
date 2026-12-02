@@ -48,7 +48,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 General educational guidance only. Not tax, accounting, legal or financial advice. Tax rules, accounting standards and reporting obligations differ by jurisdiction and change. Consult a qualified accountant or tax adviser before filing, before preparing statutory accounts, and before any tax decision.
 
@@ -1893,7 +1893,7 @@ In this book's simple example, the direct costs (materials and subcontractors) a
 
 ## Margin by product or service
 
-The overall margin can hide differences. If your records allow, calculate gross margin for each main product or service, using the direct costs that belong to it. The results often surprise owners: the service that feels busiest may have the lowest margin. Use the results to question pricing (the companion book *AI Marketing Playbook* in this set, sold separately, shows how discounts affect margin) and to decide where to focus, not to drop a line without considering what it contributes to overheads and customer relationships.
+The overall margin can hide differences. If your records allow, calculate gross margin for each main product or service, using the direct costs that belong to it. The results often surprise owners: the service that feels busiest may have the lowest margin. Use the results to question pricing (the companion book *Small Business Marketing with AI* in this set, sold separately, shows how discounts affect margin) and to decide where to focus, not to drop a line without considering what it contributes to overheads and customer relationships.
 
 ## Limits of these calculations
 
@@ -2483,7 +2483,7 @@ Learning objectives
 
 :::
 
-The earlier chapters work for any business. A business that buys or makes goods to sell has an extra set of records to keep: what stock it holds, what that stock cost, and what happened to it. Without these records, the books cannot show the true cost of what was sold, and the margin (Chapter 12) is unreliable. This chapter covers the records and controls. How stock is valued and reported in your accounts follows rules your accountant applies; the companion book *AI Automation for Retail Businesses* in this set, sold separately, covers stock operations, such as reorder points, in depth.
+The earlier chapters work for any business. A business that buys or makes goods to sell has an extra set of records to keep: what stock it holds, what that stock cost, and what happened to it. Without these records, the books cannot show the true cost of what was sold, and the margin (Chapter 12) is unreliable. This chapter covers the records and controls. How stock is valued and reported in your accounts follows rules your accountant applies; the companion book *Small Shop Operations with AI* in this set, sold separately, covers stock operations, such as reorder points, in depth.
 
 ## The stock records you need
 
@@ -2507,7 +2507,7 @@ A count compares what the records say you hold with what is physically there. Sm
 4. **Investigate** differences above a value threshold before adjusting: a miscount, an unrecorded sale, a return not entered, or loss.
 5. **Adjust** the records only with an approved note, and keep the count sheet as the document.
 
-The count-variance sheet in the workbook supplied with *AI Automation for Retail Businesses* (sold separately) uses this method with a value threshold.
+The count-variance sheet in the workbook supplied with *Small Shop Operations with AI* (sold separately) uses this method with a value threshold.
 
 ## Cost of goods sold, in principle
 

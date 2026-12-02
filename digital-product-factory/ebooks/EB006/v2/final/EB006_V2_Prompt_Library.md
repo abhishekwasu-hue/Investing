@@ -1,4 +1,4 @@
-# AI for Accounting & Business Finance: Prompt Library
+# Small Business Bookkeeping with AI: Prompt Library
 
 Every prompt below is copied from the book, with the chapter it comes from. None was tested against a live AI service before publication, so record your own results as you use them. Before pasting any prompt, follow its input-safety line.
 

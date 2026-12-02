@@ -2,7 +2,7 @@
 
 This guide is for owners and managers of small shops, including physical stores, online shops and businesses selling through marketplaces. It shows which retail operations tasks can be automated with AI-assisted tools, which must keep a person's approval, and how to check each result by hand.
 
-The focus is operations: product data, stock counts, replenishment, purchase orders, returns, pricing guardrails and omnichannel stock. Single-task recipes are in *100 Practical AI Workflows for Business*, and general business operations are in *AI for Small Business Owners*, Chapter 10. This book is about retail-specific routines and the controls that make automation safe. Later chapters cover suppliers and lead times, seasonal and promotional demand, the till and daily close, ABC analysis and slow movers, the measures that show whether the routines work, selling on marketplaces, merchandising and shelf space, shop staff routines, planning the retail year, and range reviews.
+The focus is operations: product data, stock counts, replenishment, purchase orders, returns, pricing guardrails and omnichannel stock. Single-task recipes are in *100 AI Workflows for Small Business*, and general business operations are in *Using AI in Your Small Business*, Chapter 10. This book is about retail-specific routines and the controls that make automation safe. Later chapters cover suppliers and lead times, seasonal and promotional demand, the till and daily close, ABC analysis and slow movers, the measures that show whether the routines work, selling on marketplaces, merchandising and shelf space, shop staff routines, planning the retail year, and range reviews.
 
 **How to use it.** Map your current routines in Chapter 1, fix your product data (Chapter 2), then add one automation at a time using the rollout in Chapter 10.
 
@@ -46,7 +46,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 General educational guidance. Consumer-protection, pricing, product-safety, labelling, data-protection and marketplace rules differ by country and platform and change over time. Check the rules that apply to your products and market before automating any price or customer communication.
 

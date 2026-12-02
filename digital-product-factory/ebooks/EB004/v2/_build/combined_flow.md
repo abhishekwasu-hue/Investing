@@ -2,7 +2,7 @@
 
 This playbook is a system for small business marketing with AI support. It covers the whole cycle: who the audience is, what the offer says, how content is produced and distributed, how measurement is set up, and how claims and brand standards are governed.
 
-It goes beyond the function overview in *AI for Small Business Owners* (Chapter 6) and the workflow recipes in *100 Practical AI Workflows for Business*. Where those show single tasks, this book shows how the tasks fit together into a repeatable marketing cycle with decisions and limits. Later chapters cover local and word-of-mouth marketing, promotions that protect margin, the annual budget and plan, the website as a sales tool, retention and repeat business, and working with freelancers and agencies.
+It goes beyond the function overview in *Using AI in Your Small Business* (Chapter 6) and the workflow recipes in *100 AI Workflows for Small Business*. Where those show single tasks, this book shows how the tasks fit together into a repeatable marketing cycle with decisions and limits. Later chapters cover local and word-of-mouth marketing, promotions that protect margin, the annual budget and plan, the website as a sales tool, retention and repeat business, and working with freelancers and agencies.
 
 **How to use it.** Read Chapters 1–3 before producing anything. Then run the 90-day plan in Chapter 10, one channel at a time, and make the keep, change or stop decision with the measures set up in Chapter 7.
 
@@ -46,7 +46,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 This book provides general educational guidance on marketing. Advertising rules, data-protection and consumer-protection requirements, and platform policies differ by country and change over time. Check the current rules and platform documentation before running any campaign, and take professional advice where needed.
 
@@ -2176,7 +2176,7 @@ The enquiry form is the most important element on the site. Each extra field is 
 | Name | Yes | To address the reply |
 | Email or phone | Yes, at least one | To reply |
 | What do you need help with? | Yes | The core of the enquiry |
-| When do you need it? | Usually | Helps you qualify (Chapter 13 of *The One-Person AI Company* covers qualifying) |
+| When do you need it? | Usually | Helps you qualify (Chapter 13 of *Running a Business Alone with AI* covers qualifying) |
 | Budget range | Optional | Useful for some services; off-putting for others |
 | Where did you hear about us? | Yes | Needed for attribution (Chapter 7) |
 | Full address, company size, many tick-boxes | Usually not at this stage | Ask later, when the customer is engaged |
@@ -2189,7 +2189,7 @@ You do not need technical expertise to catch the most common problems. Check the
 
 - Does the first screen of each page load quickly and show the offer and the call to action?
 - Can you read the text without zooming? Is the contrast between text and background strong?
-- Do images have short text descriptions for people using screen readers (*100 Practical AI Workflows for Business*, workflow 27)?
+- Do images have short text descriptions for people using screen readers (*100 AI Workflows for Small Business*, workflow 27)?
 - Do all links and buttons work, and do they lead where they say?
 - Is the phone number tappable on a phone?
 
@@ -2353,7 +2353,7 @@ Record the replies. A pattern in the reasons (for example, several customers men
 
 ## Listening to customers
 
-The most direct retention work is acting on what customers tell you. Collect feedback in two ways: a short question after each purchase (for example, "How likely are you to recommend us, and why?"), and the replies to win-back messages. Read them monthly, group them into themes (*100 Practical AI Workflows for Business*, workflow 36), and choose one theme to act on each quarter. Tell customers when you have changed something because of their feedback; it shows that feedback is worth giving.
+The most direct retention work is acting on what customers tell you. Collect feedback in two ways: a short question after each purchase (for example, "How likely are you to recommend us, and why?"), and the replies to win-back messages. Read them monthly, group them into themes (*100 AI Workflows for Small Business*, workflow 36), and choose one theme to act on each quarter. Tell customers when you have changed something because of their feedback; it shows that feedback is worth giving.
 
 
 ::: {.example}

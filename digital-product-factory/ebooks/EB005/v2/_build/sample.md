@@ -2,7 +2,7 @@
 
 This book is for small teams, from two to ten people, and for owners who have one assistant. It treats sales and customer service as one operating system: how leads are routed and qualified, how the team hands over, how objections are answered, how service tiers and escalation work, and how conversations are checked for quality.
 
-*AI for Small Business Owners* introduces AI in sales and service; *100 Practical AI Workflows for Business* gives single-task recipes. This book is about the structure around the tasks: who owns what, what the standards are, and how the team keeps them when AI drafts are part of the workflow. Later chapters cover quotes and pricing conversations, complaints and recovery, onboarding and account care, the weekly dashboard, training the team, running phone, email and messaging to one standard, and selling more to existing customers responsibly.
+*Using AI in Your Small Business* introduces AI in sales and service; *100 AI Workflows for Small Business* gives single-task recipes. This book is about the structure around the tasks: who owns what, what the standards are, and how the team keeps them when AI drafts are part of the workflow. Later chapters cover quotes and pricing conversations, complaints and recovery, onboarding and account care, the weekly dashboard, training the team, running phone, email and messaging to one standard, and selling more to existing customers responsibly.
 
 **How to use it.** Work through Chapters 1–3 as a team, then build the routing and standards in Chapters 4–7. Chapter 10 gives a 60-day implementation plan.
 
@@ -46,7 +46,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 This book provides general educational guidance. Consumer-protection, data-protection, telemarketing and AI-disclosure rules differ by country and change over time. Check the rules that apply to your market, and take professional advice on contracts, refunds and regulated sales.
 

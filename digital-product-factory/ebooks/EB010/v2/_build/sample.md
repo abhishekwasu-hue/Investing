@@ -2,7 +2,7 @@
 
 This guide is for owners and managers of micro, small and medium enterprises in India. It shows how to introduce AI tools in a way that fits Indian business practice: multilingual customers, WhatsApp and phone-led sales, UPI and bank payments, GST-compliant documents prepared with your professional, shift-based teams, and the data-protection duties the Digital Personal Data Protection Act, 2023 places on businesses.
 
-It is not a general AI guide (see *AI for Small Business Owners*) and does not repeat the functional tasks in *100 Practical AI Workflows for Business* or *AI-Powered Sales & Customer Service*. It is about implementation in an Indian setting, and it treats every legal, tax and scheme question as one for a qualified professional.
+It is not a general AI guide (see *Using AI in Your Small Business*) and does not repeat the functional tasks in *100 AI Workflows for Small Business* or *Sales and Customer Service with AI for Small Teams*. It is about implementation in an Indian setting, and it treats every legal, tax and scheme question as one for a qualified professional.
 
 Part IV starts with the 90-day rollout (Chapter 10); Chapters 11–22 then extend the plan to customer records, suppliers and purchases, stock and dispatch, collections, complaints, responsible marketing, payment safety, cyber security, working with your accountant, measuring results in rupees, extending to a second process or location, and a one-page AI use policy.
 
@@ -48,7 +48,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 General educational guidance. This book is not legal, tax, accounting, insurance, financial or investment advice. Statutory dates, GST invoicing requirements, e-invoicing applicability, data-protection obligations and government scheme terms change; verify them on official sources and with a qualified professional before acting. Product and service names mentioned in this book, such as WhatsApp, UPI, Excel and Google Sheets, belong to their owners; their mention does not imply endorsement.
 

@@ -46,7 +46,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 General educational guidance. Platform features, plans and prices change; check each vendor's current documentation and price page on the day you decide. Data-protection, security and sector rules apply to any automation that handles personal or financial data; take professional advice where needed.
 
@@ -2004,7 +2004,7 @@ Extracting fields from receipts, invoices or forms is a common AI step. Treat it
 - Store originals as well as extracted data, so any figure can be checked against its source.
 - Keep files for the period your record rules require, and delete them when that period ends, following a written rule.
 - Limit access to folders holding personal or financial documents.
-- Back up the folders, and test a restore (the companion book *AI Productivity for Entrepreneurs*, Chapter 16, covers backups for the owner's own files).
+- Back up the folders, and test a restore (the companion book *The Entrepreneur's Working Day with AI*, Chapter 16, covers backups for the owner's own files).
 
 ## Testing document automations
 

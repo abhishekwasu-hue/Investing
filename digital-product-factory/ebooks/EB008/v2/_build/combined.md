@@ -2,7 +2,7 @@
 
 This book is about the individual entrepreneur's own working day: capturing what needs doing, deciding what matters, protecting focus, measuring where time actually goes, and using AI tools without losing control of quality or attention.
 
-It is not the business operating model, which *The One-Person AI Company* covers, or the functions of a business, which *AI for Small Business Owners* covers. It is the personal layer that makes those possible, and it avoids the common trap of adding tools to a day that has no structure.
+It is not the business operating model, which *Running a Business Alone with AI* covers, or the functions of a business, which *Using AI in Your Small Business* covers. It is the personal layer that makes those possible, and it avoids the common trap of adding tools to a day that has no structure.
 
 **How to use it.** Start with the time audit in Chapter 2, then build the capture and triage system in Chapters 3–4. Use the focus and review chapters to keep it running. Part IV opens with the monthly review and the 90-day system (Chapter 10); Chapters 11–22 then extend the system to messages, meetings, weekly and quarterly planning, decisions, delegating to people, the tool stack, a sustainable pace, admin and money routines, projects, data protection, routines and client expectations.
 
@@ -46,7 +46,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 General educational guidance on personal productivity. This book is not medical, psychological or occupational health advice. If work pressure affects your health or wellbeing, speak to a qualified health professional.
 
@@ -1222,7 +1222,7 @@ At the end of the 30 days, test yourself on the goal. If you can perform the obs
 
 | Weeks | Focus | Practice | Evidence of progress |
 |---|---|---|---|
-| 1–3 | Basic formulas and references | Rebuild the capacity sheet from *The One-Person AI Company* from a blank file | Sheet matches the original's results |
+| 1–3 | Basic formulas and references | Rebuild the capacity sheet from *Running a Business Alone with AI* from a blank file | Sheet matches the original's results |
 | 4–6 | Conditional formulas and checks | Add input checks that refuse blanks and negatives | Five test inputs behave as expected |
 | 7–9 | Scenarios | Build a price-sensitivity table | Results recalculated by hand for two rows |
 | 10–12 | Apply to own business | Model next year's pricing | Model reviewed with an adviser or peer |

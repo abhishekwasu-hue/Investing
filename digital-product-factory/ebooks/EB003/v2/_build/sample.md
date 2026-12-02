@@ -2,7 +2,7 @@
 
 This book is a catalogue of 100 business workflows. Each workflow is a short, repeatable recipe: when to use it, the steps, the human check, one measure, and a prompt you can adapt.
 
-It is organised by business function so you can go straight to the area that matters. It does not repeat the general method of *AI for Small Business Owners* (how to choose and use AI in a small business); it assumes you have that basis, or that you can judge the examples for yourself.
+It is organised by business function so you can go straight to the area that matters. It does not repeat the general method of *Using AI in Your Small Business* (how to choose and use AI in a small business); it assumes you have that basis, or that you can judge the examples for yourself.
 
 **How to use it.** Pick one workflow from the chapter that matches your work. Run it on three real examples, check every output, record the time taken, and only then add it to your routine. Do not run several workflows at the same time.
 
@@ -46,7 +46,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 This book provides general educational guidance. Workflows touching money, employment, customer data or legal documents require the human review and professional advice described in each workflow.
 

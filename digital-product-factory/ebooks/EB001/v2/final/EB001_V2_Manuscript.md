@@ -1,6 +1,6 @@
 # About this edition
 
-This is the Version 2.1 premium edition of *AI for Small Business Owners*. It is written for owners and managers of small businesses who want to use AI in everyday work: replies, drafts, sorting, summaries, bookkeeping support and simple automation.
+This is the Version 2.1 premium edition of *Using AI in Your Small Business*. It is written for owners and managers of small businesses who want to use AI in everyday work: replies, drafts, sorting, summaries, bookkeeping support and simple automation.
 
 Version 2.1 adds learning objectives, takeaways and assignments to every chapter; visual learning diagrams; practical tutorials for common tools (Appendix A); hypothetical case studies (Appendix B); and team adoption with AI error handling (Appendix C). The organised prompt library, the printable business workbook, the 90-day planner and the editable toolkit are companion files in the same package.
 
@@ -56,7 +56,7 @@ Names of people and businesses in examples are fictional. Figures in examples ar
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026 Sharayu Gaigole. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
 This book provides general educational guidance. It is not legal, tax, accounting, financial or investment advice. Prices and tool features are dated snapshots that must be checked on vendor websites. Trademarks belong to their owners; mention of a tool does not imply endorsement.
 
@@ -813,7 +813,7 @@ Learning objectives
 :::
 
 
-Marketing is where many small businesses first use AI, and the Bookipi survey (2,121 owners, collected October 2025) found marketing to be the most common function, at 36.2%. Most of that use is drafting content. This chapter covers how to draft marketing material faster without losing accuracy, tone or your customers' trust. Detailed marketing strategy for a specific channel is covered in the companion title *AI Marketing Playbook*.
+Marketing is where many small businesses first use AI, and the Bookipi survey (2,121 owners, collected October 2025) found marketing to be the most common function, at 36.2%. Most of that use is drafting content. This chapter covers how to draft marketing material faster without losing accuracy, tone or your customers' trust. Detailed marketing strategy for a specific channel is covered in the companion title *Small Business Marketing with AI*.
 
 ## Where AI saves time in marketing
 
@@ -968,7 +968,7 @@ Learning objectives
 :::
 
 
-Sales for a small business is a sequence: a lead arrives, someone responds, a quote is sent, the customer decides, and the relationship continues. AI can help at each step, but it works best on the routine parts of the sequence. This chapter covers lead handling, quotes, follow-up and a weekly pipeline review. The sales-specific playbook for a team is covered in the companion title *AI-Powered Sales & Customer Service*.
+Sales for a small business is a sequence: a lead arrives, someone responds, a quote is sent, the customer decides, and the relationship continues. AI can help at each step, but it works best on the routine parts of the sequence. This chapter covers lead handling, quotes, follow-up and a weekly pipeline review. The sales-specific playbook for a team is covered in the companion title *Sales and Customer Service with AI for Small Teams*.
 
 ## Map your sales sequence
 
@@ -1141,7 +1141,7 @@ Learning objectives
 :::
 
 
-Customer service is the second most common AI use in the Bookipi survey (36.1%), after marketing. It is also where a mistake reaches a customer directly. This chapter explains how to answer routine questions faster, how to decide what AI must never answer alone, and how to keep a human in control of complaints. Customer service for a team is covered in depth in the companion title *AI-Powered Sales & Customer Service*.
+Customer service is the second most common AI use in the Bookipi survey (36.1%), after marketing. It is also where a mistake reaches a customer directly. This chapter explains how to answer routine questions faster, how to decide what AI must never answer alone, and how to keep a human in control of complaints. Customer service for a team is covered in depth in the companion title *Sales and Customer Service with AI for Small Teams*.
 
 ## Sort enquiries into three lanes
 
@@ -1309,7 +1309,7 @@ Learning objectives
 :::
 
 
-Finance is a less common AI use in the Bookipi survey (16.4%, against 36.2% for marketing and 36.1% for customer service). Caution is right here. Money decisions carry legal and tax consequences. This chapter is **general educational guidance only**. It is not tax, accounting, legal or investment advice. Bookkeeping, tax and accounting automation are covered in more depth in the companion title *AI for Accounting & Business Finance*, and you should involve a qualified accountant for filings and tax positions.
+Finance is a less common AI use in the Bookipi survey (16.4%, against 36.2% for marketing and 36.1% for customer service). Caution is right here. Money decisions carry legal and tax consequences. This chapter is **general educational guidance only**. It is not tax, accounting, legal or investment advice. Bookkeeping, tax and accounting automation are covered in more depth in the companion title *Small Business Bookkeeping with AI*, and you should involve a qualified accountant for filings and tax positions.
 
 ## What AI can responsibly help with
 
@@ -1680,7 +1680,7 @@ Learning objectives
 :::
 
 
-Productivity with AI is not about working faster on everything. It is about removing the small, repeated frictions that eat your day: writing the same email three times, rereading long documents, turning meeting notes into tasks, and preparing for the same weekly meeting from scratch. Personal productivity for entrepreneurs is covered in the companion title *AI Productivity for Entrepreneurs*; this chapter focuses on the business tasks that many owners share.
+Productivity with AI is not about working faster on everything. It is about removing the small, repeated frictions that eat your day: writing the same email three times, rereading long documents, turning meeting notes into tasks, and preparing for the same weekly meeting from scratch. Personal productivity for entrepreneurs is covered in the companion title *The Entrepreneur's Working Day with AI*; this chapter focuses on the business tasks that many owners share.
 
 ## Choose three friction points
 
@@ -1848,7 +1848,7 @@ Learning objectives
 :::
 
 
-Automation means a process runs with less manual work: when a form is submitted, a row is added to a spreadsheet and a confirmation is sent. AI can sit inside an automation, for example to classify a message before it is routed. Automation without coding, and the testing approach needed for it, are covered in more depth in the companion title *AI Business Automation Without Coding*. This chapter sets the principles you need before you connect anything.
+Automation means a process runs with less manual work: when a form is submitted, a row is added to a spreadsheet and a confirmation is sent. AI can sit inside an automation, for example to classify a message before it is routed. Automation without coding, and the testing approach needed for it, are covered in more depth in the companion title *No-Code AI Automation for Small Business*. This chapter sets the principles you need before you connect anything.
 
 ## Automate only a process you already run well by hand
 

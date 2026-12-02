@@ -1,168 +1,7 @@
 {
- "EB002": {
-  "pdf": "EB002_V2_Premium_Ebook.pdf",
-  "sha256": "0301ceab35a0a7f39dd81ef83dbf29b1cbc330bf157c64c217149f038eac4ed0",
-  "reviewed": "2026-12-02",
-  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
-  "exclude": [],
-  "confirmed": [
-   10,
-   34,
-   63,
-   69,
-   82,
-   95
-  ],
-  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
- },
- "EB003": {
-  "pdf": "EB003_V2_Premium_Ebook.pdf",
-  "sha256": "fe044c7306c47e4d2cb74ea00cd29adc1813f9f5465aa46004a7d178ff646cca",
-  "reviewed": "2026-12-02",
-  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
-  "exclude": [],
-  "confirmed": [
-   66,
-   105,
-   106
-  ],
-  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
- },
- "EB004": {
-  "pdf": "EB004_V2_Premium_Ebook.pdf",
-  "sha256": "72c70baab168858398bb89ef047a04561b7a2accd58c42d95a5a2a670f15fb34",
-  "reviewed": "2026-12-02",
-  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
-  "exclude": [],
-  "confirmed": [
-   9,
-   20,
-   25,
-   31,
-   38,
-   45,
-   51,
-   58,
-   60,
-   62,
-   68,
-   79,
-   97,
-   98
-  ],
-  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
- },
- "EB005": {
-  "pdf": "EB005_V2_Premium_Ebook.pdf",
-  "sha256": "039a2f192ec7bf16f13c5ffbe8bca4153a5b55b9d828f27db8f275aa87dcae7e",
-  "reviewed": "2026-12-02",
-  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
-  "exclude": [],
-  "confirmed": [
-   28,
-   39,
-   79,
-   93,
-   98
-  ],
-  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
- },
- "EB006": {
-  "pdf": "EB006_V2_Premium_Ebook.pdf",
-  "sha256": "bccf5008e0015cd850b8f6919dc79bc04bf9e9a4b4fda78b6d5a39f4e71dde6a",
-  "reviewed": "2026-12-02",
-  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
-  "exclude": [],
-  "confirmed": [
-   10,
-   29,
-   46,
-   72,
-   86,
-   91,
-   100
-  ],
-  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
- },
- "EB007": {
-  "pdf": "EB007_V2_Premium_Ebook.pdf",
-  "sha256": "275dfc4fb2d31f439e9b9ae27162e1850bc7b28b80b96209d921370b4eefd20f",
-  "reviewed": "2026-12-02",
-  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
-  "exclude": [],
-  "confirmed": [
-   10,
-   12,
-   16,
-   32,
-   56,
-   73,
-   77,
-   100
-  ],
-  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
- },
- "EB008": {
-  "pdf": "EB008_V2_Premium_Ebook.pdf",
-  "sha256": "6de4aa3540f5b0e2a91d10ecd3287f65dd847e3c8f704ee3604b5b97041a1c16",
-  "reviewed": "2026-12-02",
-  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
-  "exclude": [],
-  "confirmed": [
-   9,
-   19,
-   32,
-   57,
-   61,
-   66
-  ],
-  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
- },
- "EB009": {
-  "pdf": "EB009_V2_Premium_Ebook.pdf",
-  "sha256": "3a9fdf8b896cec24646c29857f783e97136d72dfe048040eb0e49fa48f247c24",
-  "reviewed": "2026-12-02",
-  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
-  "exclude": [],
-  "confirmed": [
-   9,
-   24,
-   35,
-   45,
-   58,
-   62,
-   66,
-   71,
-   83,
-   87,
-   103,
-   104,
-   105
-  ],
-  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
- },
- "EB010": {
-  "pdf": "EB010_V2_Premium_Ebook.pdf",
-  "sha256": "6e1920399a2f58a3bd8d198e85f7d2592f0277011115b9ee22d25aabe3757cec",
-  "reviewed": "2026-12-02",
-  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
-  "exclude": [],
-  "confirmed": [
-   9,
-   20,
-   26,
-   31,
-   75,
-   80,
-   93,
-   98,
-   102
-  ],
-  "notes": "Final rebuild 2 Dec 2026 after the Q37 page and claim reviews: every short page rendered on a 42-dpi contact sheet and inspected; confirmed pages carry chapter-end checklist, mistakes, takeaway and assignment boxes, tables, diagrams or chapter openings."
- },
  "EB001": {
   "pdf": "EB001_V2_Premium_Multicolour_Ebook.pdf",
-  "sha256": "db99406e25ba7d0e7d7c01ee3134240a9b04019a38ae1a718efc9c751777c4eb",
+  "sha256": "970294e39b8248149f4bb3f62a75b17504ff832394fa9a3a7fc871b11fc346e5",
   "reviewed": "2026-12-02",
   "method": "rendered contact sheets at 40-45 dpi, each page inspected",
   "exclude": [
@@ -181,13 +20,172 @@
    52,
    56,
    63,
-   70,
    71,
    77,
    83,
-   88,
-   119
+   88
   ],
-  "notes": "Rebuilt after glossary additions (body pages unchanged; same 19 short pages, same content checked by text). Confirmed pages carry boxes, tables, diagrams or chapter openings. Excluded 106, 112, 122 as too thin."
+  "notes": "Visual check of the 42-dpi contact sheets /tmp/claude-0/adj2/sheet0-1 after the title rebuild. Confirmed: 11, 22, 23, 36, 42, 44, 49, 52, 56, 63, 71, 77, 83, 88 (boxes, tables, prompt box, chapter opening). Excluded: 106 (one small table), 112 (two short paragraphs), 122 (three lines)."
+ },
+ "EB002": {
+  "pdf": "EB002_V2_Premium_Ebook.pdf",
+  "sha256": "023f399e0f66edaf5088f17a95853634ad970ed2eaf839783dea228e590cb04e",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   34,
+   63,
+   69,
+   82,
+   95
+  ],
+  "notes": "Contact sheet sheet1: pages 34, 63, 69, 82, 95 carry mistakes, takeaways and assignment boxes. All confirmed."
+ },
+ "EB003": {
+  "pdf": "EB003_V2_Premium_Ebook.pdf",
+  "sha256": "6b56bc987647ff1ae4de175ad523a2bbe81e8d950a6cfbb6ed1f94b77e0b55ee",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   66,
+   105,
+   106
+  ],
+  "notes": "Contact sheets sheet1-2: pages 66 (boxes and chapter opening), 105 (boxes), 106 (visual guide diagram). All confirmed."
+ },
+ "EB004": {
+  "pdf": "EB004_V2_Premium_Ebook.pdf",
+  "sha256": "9369870cfc78e1bb026202256963fa9c6d9adb5f4baf7eeb1024c9d6e73ef0d6",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   20,
+   25,
+   31,
+   38,
+   45,
+   51,
+   60,
+   62,
+   68,
+   79,
+   97,
+   98
+  ],
+  "notes": "Contact sheets sheet2-3: pages 20, 25, 31, 38, 45, 51, 60, 62, 68, 79, 97, 98 carry boxes, chapter openings, the 90-day table or the visual-guide diagram. All confirmed."
+ },
+ "EB005": {
+  "pdf": "EB005_V2_Premium_Ebook.pdf",
+  "sha256": "bddf28e6a12e640c6a13fc7dc700bb9ef272731365fa25d4a6ba150d5173fe5a",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   15,
+   28,
+   39,
+   76,
+   83,
+   88,
+   93,
+   99
+  ],
+  "notes": "Contact sheet sheet3: pages 15, 28, 39, 76, 83, 88, 93, 99 carry boxes, chapter openings or the visual-guide diagram. All confirmed."
+ },
+ "EB006": {
+  "pdf": "EB006_V2_Premium_Ebook.pdf",
+  "sha256": "25337e2a6b667093a9d6c29c518e1a1cf4a7639d40185d506b59ec97d33117aa",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   10,
+   29,
+   46,
+   72,
+   86,
+   91,
+   100
+  ],
+  "notes": "Contact sheets sheet3-4: pages 10, 29, 46, 72, 86, 91, 100 carry boxes or the visual-guide diagram. All confirmed."
+ },
+ "EB007": {
+  "pdf": "EB007_V2_Premium_Ebook.pdf",
+  "sha256": "ac46a4e87020c1b54b20fc0b09f5f71c0f417b70e53d95235f17bae0e8932871",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   10,
+   12,
+   16,
+   32,
+   56,
+   73,
+   77,
+   100
+  ],
+  "notes": "Contact sheet sheet4: pages 10, 12, 16, 32, 56, 73, 77, 100 carry boxes, the product-field table, chapter opening or diagram. All confirmed."
+ },
+ "EB008": {
+  "pdf": "EB008_V2_Premium_Ebook.pdf",
+  "sha256": "5cc69adc0943d4c505addf3b75c10ea0932ab99d7277ddc63545557da12286e8",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   19,
+   32,
+   61
+  ],
+  "notes": "Contact sheet sheet5: pages 19, 32, 61 carry boxes and a chapter opening. All confirmed."
+ },
+ "EB009": {
+  "pdf": "EB009_V2_Premium_Ebook.pdf",
+  "sha256": "8d0ef6f79563fd4ac2902d96cba8200c74506fea4447b3aa2507db0e96f54688",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   9,
+   24,
+   35,
+   58,
+   62,
+   66,
+   71,
+   83,
+   87,
+   103,
+   104,
+   105
+  ],
+  "notes": "Contact sheets sheet5-6: pages 9, 24, 35, 58, 62, 66, 71, 83, 87, 103, 104, 105 carry boxes, chapter openings, the closing note or visual-guide diagrams. All confirmed."
+ },
+ "EB010": {
+  "pdf": "EB010_V2_Premium_Ebook.pdf",
+  "sha256": "842f68d4f38b15199d24d25d64f1dac0003f1a8ec9616731c97233f13f8945d1",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   9,
+   20,
+   26,
+   31,
+   70,
+   75,
+   80,
+   84,
+   89,
+   93,
+   98,
+   102,
+   110
+  ],
+  "notes": "Contact sheets sheet6-7: pages 9, 20, 26, 31, 70, 75, 80, 84, 89, 93, 98, 102, 110 carry boxes, chapter openings or the closing note. All confirmed."
  }
 }

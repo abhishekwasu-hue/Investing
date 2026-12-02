@@ -1,6 +1,6 @@
 # EB003 page ledger (1 Dec 2026)
 
-PDF: EB003_V2_Premium_Ebook.pdf · SHA-256 fe044c7306c47e4d2cb74ea00cd29adc1813f9f5465aa46004a7d178ff646cca
+PDF: EB003_V2_Premium_Ebook.pdf · SHA-256 6b56bc987647ff1ae4de175ad523a2bbe81e8d950a6cfbb6ed1f94b77e0b55ee
 Pages: 113 · Included (owner definition): 107
 
 Extraction screening only. 'Visual review' records a readable-size check of the rendered page; 'pending' means not yet done.
@@ -9,8 +9,8 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 |---|---|---|---|---|---|---|---|---|
 | 1 | 148.2×210.2 | 0 | yes | cover | no | cover excluded |  | pending |
 | 2 | 148.2×210.2 | 93 | no | front matter | no | before the first chapter heading |  | pending |
-| 3 | 148.2×210.2 | 191 | no | front matter | no | before the first chapter heading |  | pending |
-| 4 | 148.2×210.2 | 117 | no | front matter | no | before the first chapter heading |  | pending |
+| 3 | 148.2×210.2 | 192 | no | front matter | no | before the first chapter heading |  | pending |
+| 4 | 148.2×210.2 | 119 | no | front matter | no | before the first chapter heading |  | pending |
 | 5 | 148.2×210.2 | 185 | no | body | yes | text page | Chapter 1: Admin and Office | pending |
 | 6 | 148.2×210.2 | 178 | no | body | yes | text page | Chapter 1: Admin and Office | pending |
 | 7 | 148.2×210.2 | 200 | no | body | yes | text page | Chapter 1: Admin and Office | pending |
@@ -29,16 +29,16 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 20 | 148.2×210.2 | 211 | no | body | yes | text page | Chapter 2: Sales Workflows | pending |
 | 21 | 148.2×210.2 | 154 | no | body | yes | text page | Chapter 2: Sales Workflows | pending |
 | 22 | 148.2×210.2 | 130 | no | body | yes | text page | Chapter 2: Sales Workflows | pending |
-| 23 | 148.2×210.2 | 180 | no | body | yes | text page | Chapter 3: Marketing | pending |
+| 23 | 148.2×210.2 | 182 | no | body | yes | text page | Chapter 3: Marketing | pending |
 | 24 | 148.2×210.2 | 206 | no | body | yes | text page | Chapter 3: Marketing | pending |
 | 25 | 148.2×210.2 | 224 | no | body | yes | text page | Chapter 3: Marketing | pending |
 | 26 | 148.2×210.2 | 145 | no | body | yes | text page | Chapter 3: Marketing | pending |
 | 27 | 148.2×210.2 | 159 | no | body | yes | text page | Chapter 3: Marketing | pending |
 | 28 | 148.2×210.2 | 194 | no | body | yes | text page | Chapter 3: Marketing | pending |
-| 29 | 148.2×210.2 | 227 | no | body | yes | text page | Chapter 3: Marketing | pending |
+| 29 | 148.2×210.2 | 228 | no | body | yes | text page | Chapter 3: Marketing | pending |
 | 30 | 148.2×210.2 | 159 | no | body | yes | text page | Chapter 3: Marketing | pending |
 | 31 | 148.2×210.2 | 121 | no | body | yes | text page | Chapter 3: Marketing | pending |
-| 32 | 148.2×210.2 | 165 | no | body | yes | text page | Chapter 4: Customer Service | pending |
+| 32 | 148.2×210.2 | 166 | no | body | yes | text page | Chapter 4: Customer Service | pending |
 | 33 | 148.2×210.2 | 212 | no | body | yes | text page | Chapter 4: Customer Service | pending |
 | 34 | 148.2×210.2 | 197 | no | body | yes | text page | Chapter 4: Customer Service | pending |
 | 35 | 148.2×210.2 | 210 | no | body | yes | text page | Chapter 4: Customer Service | pending |
@@ -55,7 +55,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 46 | 148.2×210.2 | 222 | no | body | yes | text page | Chapter 5: Finance Workflows | pending |
 | 47 | 148.2×210.2 | 219 | no | body | yes | text page | Chapter 5: Finance Workflows | pending |
 | 48 | 148.2×210.2 | 129 | no | body | yes | text page | Chapter 5: Finance Workflows | pending |
-| 49 | 148.2×210.2 | 166 | no | body | yes | text page | Chapter 6: Operations and | pending |
+| 49 | 148.2×210.2 | 167 | no | body | yes | text page | Chapter 6: Operations and | pending |
 | 50 | 148.2×210.2 | 155 | no | body | yes | text page | Chapter 6: Operations and | pending |
 | 51 | 148.2×210.2 | 210 | no | body | yes | text page | Chapter 6: Operations and | pending |
 | 52 | 148.2×210.2 | 205 | no | body | yes | text page | Chapter 6: Operations and | pending |
@@ -72,7 +72,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 63 | 148.2×210.2 | 214 | no | body | yes | text page | Chapter 7: Team and HR | pending |
 | 64 | 148.2×210.2 | 213 | no | body | yes | text page | Chapter 7: Team and HR | pending |
 | 65 | 148.2×210.2 | 208 | no | body | yes | text page | Chapter 7: Team and HR | pending |
-| 66 | 148.2×210.2 | 118 | no | body | yes | short page: confirmed substantive by visual review | Chapter 8: Data and Reporting | pending |
+| 66 | 148.2×210.2 | 118 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 8: Data and Reporting | pending |
 | 67 | 148.2×210.2 | 240 | no | body | yes | text page | Chapter 8: Data and Reporting | pending |
 | 68 | 148.2×210.2 | 162 | no | body | yes | text page | Chapter 8: Data and Reporting | pending |
 | 69 | 148.2×210.2 | 155 | no | body | yes | text page | Chapter 8: Data and Reporting | pending |
@@ -81,7 +81,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 72 | 148.2×210.2 | 229 | no | body | yes | text page | Chapter 8: Data and Reporting | pending |
 | 73 | 148.2×210.2 | 219 | no | body | yes | text page | Chapter 8: Data and Reporting | pending |
 | 74 | 148.2×210.2 | 184 | no | body | yes | text page | Chapter 8: Data and Reporting | pending |
-| 75 | 148.2×210.2 | 154 | no | body | yes | text page | Chapter 9: Automation and | pending |
+| 75 | 148.2×210.2 | 155 | no | body | yes | text page | Chapter 9: Automation and | pending |
 | 76 | 148.2×210.2 | 201 | no | body | yes | text page | Chapter 9: Automation and | pending |
 | 77 | 148.2×210.2 | 189 | no | body | yes | text page | Chapter 9: Automation and | pending |
 | 78 | 148.2×210.2 | 213 | no | body | yes | text page | Chapter 9: Automation and | pending |
@@ -111,8 +111,8 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 102 | 148.2×210.2 | 299 | no | body | yes | text page | Chapter 11: Workflow Chains | pending |
 | 103 | 148.2×210.2 | 244 | no | body | yes | text page | Chapter 11: Workflow Chains | pending |
 | 104 | 148.2×210.2 | 156 | no | body | yes | text page | Chapter 11: Workflow Chains | pending |
-| 105 | 148.2×210.2 | 71 | no | body | yes | short page: confirmed substantive by visual review | Chapter 11: Workflow Chains | pending |
-| 106 | 148.2×210.2 | 104 | no | body | yes | short page: confirmed substantive by visual review | Appendix: Visual Guides | pending |
+| 105 | 148.2×210.2 | 71 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 11: Workflow Chains | pending |
+| 106 | 148.2×210.2 | 104 | no | body | yes | short page: provisional, visual adjudication pending | Appendix: Visual Guides | pending |
 | 107 | 148.2×210.2 | 153 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
 | 108 | 148.2×210.2 | 289 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
 | 109 | 148.2×210.2 | 316 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |

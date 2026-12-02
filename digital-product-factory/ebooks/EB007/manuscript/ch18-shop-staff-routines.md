@@ -7,6 +7,7 @@ The routines in this book are carried out by people: the owner, assistants, part
 A short checklist for opening and one for closing make sure the routine tasks happen every day, whoever is on shift. A hypothetical example:
 
 **Opening**
+
 1. Check alarms and premises; note anything unusual.
 2. Count the till float and record it.
 3. Check the handover note from the last shift.
@@ -15,6 +16,7 @@ A short checklist for opening and one for closing make sure the routine tasks ha
 6. Check the online channel's order queue and any marketplace messages.
 
 **Closing**
+
 1. Run the daily close (Chapter 13) and sign it.
 2. Record any stock movement not yet entered: damages, samples, returns.
 3. Write the handover note.

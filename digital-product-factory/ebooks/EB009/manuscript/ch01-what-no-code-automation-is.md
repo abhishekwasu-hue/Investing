@@ -29,6 +29,32 @@ Describe every automation in these three parts before you open any tool. If you 
 
 Tasks that involve money movement, legal decisions or personal judgement need a human step, whether or not they are automated.
 
+## Choosing what to automate: a scoring table
+
+Not every repetitive task is worth automating. Before building, score each candidate process from 1 (low) to 3 (high) on five points, and reverse the score for risk:
+
+| Point | Question |
+|---|---|
+| Frequency | How often does it happen? Daily scores 3; monthly scores 1. |
+| Time per occurrence | How long does it take a person each time? |
+| Data quality | Does the input arrive in a consistent, complete form? |
+| Error cost (reversed) | If the automation gets it wrong, how much harm follows? Low harm scores 3. |
+| Rule clarity | Can the rule be written in one or two plain sentences? |
+
+*Hypothetical example.* An owner scores three candidates:
+
+| Process | Frequency | Time | Data quality | Error cost (reversed) | Rule clarity | Total |
+|---|---|---|---|---|---|---|
+| Copy web enquiries to the sheet | 3 | 2 | 3 | 3 | 3 | 14 |
+| Chase unpaid invoices | 2 | 2 | 2 | 1 | 2 | 9 |
+| Draft replies to complaints | 2 | 3 | 1 | 1 | 1 | 8 |
+
+The enquiry intake scores highest and is the natural first project. Chasing invoices can follow once the method is proven, with an approval point. Complaint replies stay with a person: the data is messy, the rule is unclear and a mistake is costly.
+
+## Measuring the baseline before you build
+
+Record how long the process takes by hand before you automate it, or you will not know whether the automation saved anything. For one or two weeks, note the number of occurrences and the minutes each takes. *Hypothetical example:* 110 enquiries in a week at about 3 minutes each is 330 minutes, or 5.5 hours. Keep this figure with the design card; Chapter 21 compares it with the measured time after go-live.
+
 ## A hypothetical example
 
 *A hypothetical tutoring agency ("Study Route", a fictional name) wanted to stop copying enquiries from its website form into a spreadsheet by hand. The owner wrote the three parts: trigger (new form submission), steps (check required fields, add a row, send the owner a notification), output (row in the enquiry sheet, log entry). The design took an hour, and the first test found that the form allowed an empty phone field, which the owner then made required.*

@@ -1,6 +1,6 @@
 # EB009 V2 QA report (regenerated 2026-12-02 from the current build)
 
-PDF checked: EB009_V2_Premium_Ebook.pdf · SHA-256 03251eea076d040d0d5ec8d20f2ec84cccd709d9ff9a42acd5b0f6d68b4b18c1
+PDF checked: EB009_V2_Premium_Ebook.pdf · SHA-256 01579564c2c9bdf31a0b28cadda3ddebd0cdda8f67a7bfd350837b58be7bcbf0
 Test dates: validation table and EPUBCheck as recorded in ebooks/business_v2_validation_2026-11-29.md (latest run 2026-12-02); workbook fixtures in ebooks/business_workbook_fixture_results_2026-11-29.md; page gate in ebooks/PAGE_AUDIT_2026-12-01.md.
 
 Reviews addressed: BUSINESS_V2_TUTORIAL_REVIEW, BUSINESS_FIXTURE_FOLLOWUP, FINAL_GATE_EVIDENCE_REVIEW (see reviews/).
@@ -12,8 +12,8 @@ Status: build complete from the validated business template; NOT approved for sa
 ## Measured results
 | Check | Result |
 |---|---|
-| PDF pages | 47 |
-| Words (PDF text) | 7924 |
+| PDF pages | 112 |
+| Words (PDF text) | 19915 |
 | 'undefined' text in PDF | False |
 | Orphaned labels (rule-based, end of page) | 0 |
 | Stray ':::' artefacts in PDF text | 0 |

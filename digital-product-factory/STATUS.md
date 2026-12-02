@@ -181,3 +181,7 @@ Older entries in this file are a dated history. Where they conflict with this se
 ## 2 Dec 2026 milestone: EB008 passes the 100-page gate
 - EB008: chapters 1–10 deepened; twelve chapters added (messages, meetings, planning, decisions, delegating to people, tool stack, sustainable pace, admin and money, projects, data protection with AI tools, routines, clients and scope); Appendix B rewritten with five cases. 108 rendered pages; 103 confirmed substantive (strict 97). Arithmetic 41/41. EPUBCheck 0/0; ZIP and manifest OK; fixtures 118/118.
 - Gate status (confirmed, fails closed): EB001–EB008 PASS; EB009 36, EB010 39 FAIL.
+
+## 2 Dec 2026 milestone: EB009 passes the 100-page gate
+- EB009: chapters 1–10 deepened with worked tools; twelve chapters added (platform choice, spreadsheets, forms, messages, documents, reports, approvals, privacy, reliability, documentation, measuring value, outside help); Appendix B rewritten with five cases. 112 rendered pages; 107 confirmed substantive (strict 95). Arithmetic 53/53. EPUBCheck 0/0; ZIP and manifest OK; fixtures 118/118.
+- Gate status (confirmed, fails closed): EB001–EB009 PASS; EB010 39 FAIL.

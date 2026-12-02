@@ -69,6 +69,11 @@ nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-si
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
 
 p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+
+h1{break-after:avoid;page-break-after:avoid}
+.chapter-tag{break-after:avoid;page-break-after:avoid}
+.objectives{break-before:avoid;page-break-before:avoid}
+.chapter-open{break-inside:avoid;page-break-inside:avoid}
 </style>
 </head>
 <body>
@@ -80,24 +85,6 @@ p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
 <li><a href="#about-this-edition" id="toc-about-this-edition">About this
 edition</a></li>
 <li><a href="#copyright-and-disclaimer" id="toc-copyright-and-disclaimer">Copyright and disclaimer</a></li>
-<li><a href="#chapter-1-what-no-code-automation-is" id="toc-chapter-1-what-no-code-automation-is">Chapter 1: What No-Code
-Automation Is</a></li>
-<li><a href="#chapter-2-the-data-map" id="toc-chapter-2-the-data-map">Chapter 2: The Data Map</a></li>
-<li><a href="#chapter-3-design-cards" id="toc-chapter-3-design-cards">Chapter 3: Design Cards</a></li>
-<li><a href="#chapter-4-building-your-first-automation" id="toc-chapter-4-building-your-first-automation">Chapter 4: Building
-Your First Automation</a></li>
-<li><a href="#chapter-5-ai-steps-with-validation" id="toc-chapter-5-ai-steps-with-validation">Chapter 5: AI Steps with
-Validation</a></li>
-<li><a href="#chapter-6-the-testing-matrix" id="toc-chapter-6-the-testing-matrix">Chapter 6: The Testing
-Matrix</a></li>
-<li><a href="#chapter-7-errors-logs-and-alerts" id="toc-chapter-7-errors-logs-and-alerts">Chapter 7: Errors, Logs and
-Alerts</a></li>
-<li><a href="#chapter-8-credentials-and-running-cost" id="toc-chapter-8-credentials-and-running-cost">Chapter 8: Credentials
-and Running Cost</a></li>
-<li><a href="#chapter-9-change-control-and-maintenance" id="toc-chapter-9-change-control-and-maintenance">Chapter 9: Change
-Control and Maintenance</a></li>
-<li><a href="#chapter-10-rollout-and-the-automation-portfolio" id="toc-chapter-10-rollout-and-the-automation-portfolio">Chapter 10:
-Rollout and the Automation Portfolio</a></li>
 <li><a href="#appendix-visual-guides" id="toc-appendix-visual-guides">Appendix: Visual Guides</a></li>
 <li><a href="#appendix-a-practical-tutorial" id="toc-appendix-a-practical-tutorial">Appendix A: Practical
 Tutorial</a></li>
@@ -119,7 +106,11 @@ test matrix, the credentials rule, the running cost, and change
 control.</p>
 <p><strong>How to use it.</strong> Read Chapters 1–3 before building
 anything. Build your first automation using Chapter 4, test it with the
-matrix in Chapter 6, and then use Chapter 10 for the rollout.</p>
+matrix in Chapter 6, and then use Chapter 10 for the rollout. Part IV
+(Chapters 11–22) covers choosing a platform, spreadsheets as a data
+store, forms, messages, documents, scheduled reports, approvals,
+privacy, reliability, documentation and handover, measuring value, and
+working with outside help.</p>
 <h2 id="how-to-read-the-colour-system">How to read the colour
 system</h2>
 <div class="objectives">
@@ -163,7 +154,8 @@ automation that handles personal or financial data; take professional
 advice where needed.</p>
 <p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
 decision.</em></p>
-<section id="chapter-1-what-no-code-automation-is" class="part-royal">
+<div class="part-royal">
+<section id="chapter-1-what-no-code-automation-is" class="chapter-open">
 <h1>Chapter 1: What No-Code Automation Is</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 1</p>
@@ -178,6 +170,7 @@ decision.</em></p>
 <li>Decide which steps need a person.</li>
 </ul>
 </div>
+</section>
 <p>No-code automation lets you connect business apps so that something
 happens automatically: a form submission creates a row in a spreadsheet,
 an invoice reminder is drafted when a payment is late, a new customer
@@ -222,6 +215,111 @@ from a fixed list.</li>
 </ul>
 <p>Tasks that involve money movement, legal decisions or personal
 judgement need a human step, whether or not they are automated.</p>
+<h2 id="choosing-what-to-automate-a-scoring-table">Choosing what to
+automate: a scoring table</h2>
+<p>Not every repetitive task is worth automating. Before building, score
+each candidate process from 1 (low) to 3 (high) on five points, and
+reverse the score for risk:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Point</th>
+<th>Question</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Frequency</td>
+<td>How often does it happen? Daily scores 3; monthly scores 1.</td>
+</tr>
+<tr class="even">
+<td>Time per occurrence</td>
+<td>How long does it take a person each time?</td>
+</tr>
+<tr class="odd">
+<td>Data quality</td>
+<td>Does the input arrive in a consistent, complete form?</td>
+</tr>
+<tr class="even">
+<td>Error cost (reversed)</td>
+<td>If the automation gets it wrong, how much harm follows? Low harm
+scores 3.</td>
+</tr>
+<tr class="odd">
+<td>Rule clarity</td>
+<td>Can the rule be written in one or two plain sentences?</td>
+</tr>
+</tbody>
+</table>
+<p><em>Hypothetical example.</em> An owner scores three candidates:</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Process</th>
+<th>Frequency</th>
+<th>Time</th>
+<th>Data quality</th>
+<th>Error cost (reversed)</th>
+<th>Rule clarity</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Copy web enquiries to the sheet</td>
+<td>3</td>
+<td>2</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+<td>14</td>
+</tr>
+<tr class="even">
+<td>Chase unpaid invoices</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>9</td>
+</tr>
+<tr class="odd">
+<td>Draft replies to complaints</td>
+<td>2</td>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>8</td>
+</tr>
+</tbody>
+</table>
+<p>The enquiry intake scores highest and is the natural first project.
+Chasing invoices can follow once the method is proven, with an approval
+point. Complaint replies stay with a person: the data is messy, the rule
+is unclear and a mistake is costly.</p>
+<h2 id="measuring-the-baseline-before-you-build">Measuring the baseline
+before you build</h2>
+<p>Record how long the process takes by hand before you automate it, or
+you will not know whether the automation saved anything. For one or two
+weeks, note the number of occurrences and the minutes each takes.
+<em>Hypothetical example:</em> 110 enquiries in a week at about 3
+minutes each is 330 minutes, or 5.5 hours. Keep this figure with the
+design card; Chapter 21 compares it with the measured time after
+go-live.</p>
 <h2 id="a-hypothetical-example">A hypothetical example</h2>
 <p><em>A hypothetical tutoring agency (“Study Route”, a fictional name)
 wanted to stop copying enquiries from its website form into a
@@ -275,8 +373,9 @@ process.</strong></li>
 point where a person decides.</p>
 </div>
 </div>
-</section>
-<section id="chapter-2-the-data-map" class="part-royal">
+</div>
+<div class="part-royal">
+<section id="chapter-2-the-data-map" class="chapter-open">
 <h1>Chapter 2: The Data Map</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 2</p>
@@ -291,6 +390,7 @@ point where a person decides.</p>
 <li>Record unmapped values, do not guess.</li>
 </ul>
 </div>
+</section>
 <p>Every automation moves data from one place to another, and the most
 common cause of failure is data that does not match: a field called
 “phone” in one app and “mobile” in another, a date stored as text, an
@@ -382,6 +482,145 @@ is wrong.</p>
 <pre><code>Here is a data map (table below) and ten sample source records. For each record, apply the conversion rule for every field and write the destination value. Mark any field that cannot be converted under the rules as &quot;UNMAPPED&quot; with the field name. Do not guess. Map: [paste] Records: [paste]
 Use synthetic or redacted data only: remove names, contact details and account numbers first.</code></pre>
 </div>
+<h2 id="a-complete-map-for-an-enquiry-form">A complete map for an
+enquiry form</h2>
+<p><em>Hypothetical example.</em> The map for a tutoring agency’s
+enquiry form:</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Source field</th>
+<th>Format in source</th>
+<th>Destination field</th>
+<th>Format required</th>
+<th>Conversion rule</th>
+<th>Required?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Name</td>
+<td>Text</td>
+<td>Contact name</td>
+<td>Text, trimmed</td>
+<td>Trim spaces</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Email</td>
+<td>Text</td>
+<td>Email</td>
+<td>Valid email</td>
+<td>Lower case; reject if no “@” and domain</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Phone</td>
+<td>Text</td>
+<td>Phone</td>
+<td>Digits with country code</td>
+<td>Remove spaces and dashes; add the country code if missing</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Subject</td>
+<td>Dropdown</td>
+<td>Subject code</td>
+<td>One of six codes</td>
+<td>Map by the subject list</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Year group</td>
+<td>Dropdown</td>
+<td>Year</td>
+<td>Number</td>
+<td>Map label to number</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Preferred days</td>
+<td>Checkboxes</td>
+<td>Days</td>
+<td>Comma-separated list</td>
+<td>Join selected days</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>Message</td>
+<td>Long text</td>
+<td>Notes</td>
+<td>Text up to 1,000 characters</td>
+<td>Trim; cut at 1,000 and flag</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>Submitted at</td>
+<td>Date and time</td>
+<td>Date received</td>
+<td>YYYY-MM-DD</td>
+<td>Convert to the business time zone, then to date</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<h2 id="recording-the-sample-check">Recording the sample check</h2>
+<p>Apply the map by hand to ten records and record the result for
+each:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Record</th>
+<th>Fields mapped</th>
+<th>Unmapped fields</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1–7</td>
+<td>All</td>
+<td>None</td>
+<td>PASS</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>7 of 8</td>
+<td>Phone: contains letters (“call after 5”)</td>
+<td>Exception</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>All</td>
+<td>None</td>
+<td>PASS</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>7 of 8</td>
+<td>Subject: “other” typed into a free-text box on an older form</td>
+<td>Exception</td>
+</tr>
+</tbody>
+</table>
+<p>Eight of ten records passed. The two exceptions are not errors in the
+map; they show where the form allows bad input. The fix belongs at the
+source: a phone field that accepts digits only, and an old form that is
+retired. Chapter 13 covers form design.</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -439,8 +678,9 @@ list.</strong></li>
 records.</p>
 </div>
 </div>
-</section>
-<section id="chapter-3-design-cards" class="part-royal">
+</div>
+<div class="part-royal">
+<section id="chapter-3-design-cards" class="chapter-open">
 <h1>Chapter 3: Design Cards</h1>
 <div class="chapter-tag">
 <p>PART I · CHAPTER 3</p>
@@ -455,6 +695,7 @@ records.</p>
 <li>Keep the card current.</li>
 </ul>
 </div>
+</section>
 <p>A design card is a one-page specification for an automation. It is
 written before building and updated after testing. It is what allows
 you, or someone else, to understand, change or switch off the automation
@@ -502,6 +743,84 @@ three months is marked for review.</p>
 <pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 Write a design card in the twelve fields below for this automation: [describe trigger and steps in your own words]. Write each step in the form &quot;When [condition], [action] using [data], and record [result] in [log]&quot;. Mark any field you cannot complete as TO CONFIRM. Do not add steps not described. Fields: [paste the twelve field names]</code></pre>
 </div>
+<h2 id="a-design-card-filled-in">A design card, filled in</h2>
+<p><em>Hypothetical example.</em> The card for the enquiry intake:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Entry</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Name and purpose</td>
+<td>Enquiry intake: copy each web enquiry to the enquiry sheet and
+notify the owner, to remove hand copying (baseline 5.5 hours a
+week).</td>
+</tr>
+<tr class="even">
+<td>Owner</td>
+<td>The agency owner.</td>
+</tr>
+<tr class="odd">
+<td>Trigger</td>
+<td>New form submission; expected 80–150 a week.</td>
+</tr>
+<tr class="even">
+<td>Steps</td>
+<td>1. When a submission arrives, check required fields using the data
+map, and record the result in the log. 2. When all required fields pass,
+add a row to the enquiry sheet using the mapped values, and record the
+row ID in the log. 3. When the row is added, send the owner a one-line
+notification with the row ID, and record “notified” in the log.</td>
+</tr>
+<tr class="odd">
+<td>Data map</td>
+<td>Linked: Enquiry intake map, version 2.</td>
+</tr>
+<tr class="even">
+<td>AI step</td>
+<td>None in version 1.</td>
+</tr>
+<tr class="odd">
+<td>Human approval points</td>
+<td>None: no message goes to the customer.</td>
+</tr>
+<tr class="even">
+<td>Errors and logs</td>
+<td>Failed validation goes to the exception sheet; a temporary failure
+is retried 3 times, 5 minutes apart; anything unresolved alerts the
+owner. Log: run log sheet.</td>
+</tr>
+<tr class="odd">
+<td>Test record</td>
+<td>Matrix version 1: 8 cases passed and 1 not applicable (date recorded
+on the matrix).</td>
+</tr>
+<tr class="even">
+<td>Switch-off step</td>
+<td>Turn off the flow in the builder; the form keeps collecting, and new
+submissions are copied by hand from the form’s own response list.</td>
+</tr>
+<tr class="odd">
+<td>Cost</td>
+<td>About 440 runs a month × 3 billable steps = 1,320 units (Chapter
+8).</td>
+</tr>
+<tr class="even">
+<td>Last review date</td>
+<td>Recorded at each quarterly review.</td>
+</tr>
+</tbody>
+</table>
+<p>A person who has never seen the automation could switch it off,
+explain what it does and check its output from this card alone. That is
+the test of a good card.</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -557,8 +876,9 @@ actions.</strong></li>
 the required form.</p>
 </div>
 </div>
-</section>
-<section id="chapter-4-building-your-first-automation" class="part-emerald">
+</div>
+<div class="part-emerald">
+<section id="chapter-4-building-your-first-automation" class="chapter-open">
 <h1>Chapter 4: Building Your First Automation</h1>
 <div class="chapter-tag">
 <p>PART II · CHAPTER 4</p>
@@ -573,6 +893,7 @@ the required form.</p>
 <li>Check the first live outputs by hand.</li>
 </ul>
 </div>
+</section>
 <p>Your first automation should be small, low-risk and useful. A good
 first project moves information from one place to another, sends one
 standard message, or collects data for a person to review. This chapter
@@ -631,6 +952,79 @@ environment)</h2>
 Here is my design card (below) and a description of the flow as I built it. Compare the two step by step. List each step on the card that is missing from the flow, each flow step that is not on the card, and each condition that differs. Do not suggest changes to the card. Card: [paste] Flow: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
 </div>
+<h2 id="a-build-log">A build log</h2>
+<p>Keep a short build log as you add each step. It shows which steps
+were tested and helps later when something breaks:</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Step added</th>
+<th>Test record</th>
+<th>Expected</th>
+<th>Actual</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Trigger: new submission</td>
+<td>Test enquiry 1</td>
+<td>Flow runs once</td>
+<td>Ran once</td>
+<td>PASS</td>
+</tr>
+<tr class="even">
+<td>Validation of required fields</td>
+<td>Test enquiry 2 (no phone)</td>
+<td>Goes to exception sheet</td>
+<td>Went to exception sheet</td>
+<td>PASS</td>
+</tr>
+<tr class="odd">
+<td>Add row to sheet</td>
+<td>Test enquiry 1</td>
+<td>Row with mapped values</td>
+<td>Date in wrong time zone</td>
+<td>FAIL</td>
+</tr>
+<tr class="even">
+<td>Add row (time zone fixed)</td>
+<td>Test enquiry 1</td>
+<td>Row with mapped values</td>
+<td>As expected</td>
+<td>PASS</td>
+</tr>
+<tr class="odd">
+<td>Notification</td>
+<td>Test enquiry 1</td>
+<td>One message with row ID</td>
+<td>As expected</td>
+<td>PASS</td>
+</tr>
+<tr class="even">
+<td>Log step</td>
+<td>Test enquiry 1</td>
+<td>One log line</td>
+<td>As expected</td>
+<td>PASS</td>
+</tr>
+</tbody>
+</table>
+<h2 id="triggers-that-run-on-a-schedule-or-by-checking">Triggers that
+run on a schedule or by checking</h2>
+<p>Some triggers fire as soon as the event happens; others check for new
+records at intervals, and the interval may depend on your plan. Read
+your platform’s documentation on how each trigger you use works, and
+record it on the design card. A checking interval matters when the
+business needs a quick response, and it affects how duplicates are
+handled if a record changes between checks (Chapter 19).</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -687,8 +1081,9 @@ outputs.</strong></li>
 and record the result of the first test run.</p>
 </div>
 </div>
-</section>
-<section id="chapter-5-ai-steps-with-validation" class="part-emerald">
+</div>
+<div class="part-emerald">
+<section id="chapter-5-ai-steps-with-validation" class="chapter-open">
 <h1>Chapter 5: AI Steps with Validation</h1>
 <div class="chapter-tag">
 <p>PART II · CHAPTER 5</p>
@@ -703,6 +1098,7 @@ and record the result of the first test run.</p>
 <li>Place approval points before customer or money actions.</li>
 </ul>
 </div>
+</section>
 <p>An AI step is a point in an automation where a language model reads
 some input and returns an output: a label, an extracted field, a summary
 or a draft message. Used well, it handles messy text that rules cannot.
@@ -766,6 +1162,113 @@ unclear results. Set the rule for when the step is trusted (for example,
 no incorrect results in the last fifty items, with unclear items routed
 to review). Repeat the test after any change to the prompt or the
 model.</p>
+<h2 id="reading-the-test-results">Reading the test results</h2>
+<p><em>Hypothetical example (continued).</em> The garage’s 30 test
+requests, recorded by the label the person expected and the label the AI
+step returned:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Expected label</th>
+<th>Tested</th>
+<th>Correct</th>
+<th>Incorrect</th>
+<th>Unclear</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Brakes</td>
+<td>8</td>
+<td>8</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>Engine</td>
+<td>7</td>
+<td>6</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>Electrical</td>
+<td>6</td>
+<td>5</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>Bodywork</td>
+<td>5</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr class="odd">
+<td>Other</td>
+<td>4</td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>30</strong></td>
+<td><strong>26</strong></td>
+<td><strong>2</strong></td>
+<td><strong>2</strong></td>
+</tr>
+</tbody>
+</table>
+<p>26 of 30 correct is 86.7 percent. The table shows more than the
+total: both incorrect labels and one unclear label involved “engine” or
+“other”, where customers described symptoms rather than parts. The
+garage added two example descriptions to the prompt, repeated the full
+test with 30 new requests, and kept the review queue for anything
+unclear.</p>
+<h2 id="validation-rules-written-out">Validation rules, written out</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Output</th>
+<th>Rule</th>
+<th>If it fails</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Label</td>
+<td>Exactly one value from the five labels</td>
+<td>Review queue, reason “label not in list”</td>
+</tr>
+<tr class="even">
+<td>Extracted date</td>
+<td>Valid date, not in the future</td>
+<td>Review queue, reason “date invalid”</td>
+</tr>
+<tr class="odd">
+<td>Extracted amount</td>
+<td>Number greater than 0</td>
+<td>Review queue, reason “amount invalid”</td>
+</tr>
+<tr class="even">
+<td>Line items and total</td>
+<td>Sum of lines equals total, to the cent</td>
+<td>Review queue, reason “total mismatch”</td>
+</tr>
+<tr class="odd">
+<td>Draft message</td>
+<td>Contains no placeholder text and no figure not in the input</td>
+<td>Approval queue with the difference highlighted</td>
+</tr>
+</tbody>
+</table>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -824,8 +1327,9 @@ twenty synthetic examples recording correct, incorrect and unclear
 results.</p>
 </div>
 </div>
-</section>
-<section id="chapter-6-the-testing-matrix" class="part-emerald">
+</div>
+<div class="part-emerald">
+<section id="chapter-6-the-testing-matrix" class="chapter-open">
 <h1>Chapter 6: The Testing Matrix</h1>
 <div class="chapter-tag">
 <p>PART II · CHAPTER 6</p>
@@ -840,6 +1344,7 @@ results.</p>
 <li>Re-run the whole matrix after any fix.</li>
 </ul>
 </div>
+</section>
 <p>A testing matrix is a list of cases, each with an input, an expected
 result and a recorded actual result. It is the difference between an
 automation you trust and one you hope works. This chapter sets out the
@@ -938,6 +1443,114 @@ version. Any change to the flow restarts the matrix.</p>
 Here is my testing matrix (below) with expected and actual results. For each case, state PASS or FAIL. Mark a case FAIL if any part of the expected result is missing from the actual result. Do not interpret causes. Matrix: [paste]
 Return the answer as short labelled sections, in plain text.</code></pre>
 </div>
+<h2 id="a-matrix-filled-in">A matrix, filled in</h2>
+<p><em>Hypothetical example.</em> The enquiry intake matrix after the
+first full run, with the design card’s own condition added as case
+9:</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Case</th>
+<th>Expected</th>
+<th>Actual</th>
+<th>Result</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Complete enquiry</td>
+<td>Row added; owner notified; log “success”</td>
+<td>As expected</td>
+<td>PASS</td>
+<td>Row ID and log line</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>No phone</td>
+<td>Exception sheet; no row; log “exception”</td>
+<td>As expected</td>
+<td>PASS</td>
+<td>Exception row</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Date near midnight in another time zone</td>
+<td>Date converted to the business time zone</td>
+<td>Date one day early</td>
+<td>FAIL</td>
+<td>Row export</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Submitted twice</td>
+<td>One row; duplicate logged</td>
+<td>As expected</td>
+<td>PASS</td>
+<td>Log lines</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Message of 1,200 characters</td>
+<td>Notes cut at 1,000 and flagged</td>
+<td>As expected</td>
+<td>PASS</td>
+<td>Row export</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Subject not in list</td>
+<td>Exception sheet, “unmapped subject”</td>
+<td>As expected</td>
+<td>PASS</td>
+<td>Exception row</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Human route</td>
+<td>Not applicable in version 1 (no approval point)</td>
+<td>—</td>
+<td>N/A</td>
+<td>Card note</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Sheet connection off</td>
+<td>Retried 3 times; alert; no partial row</td>
+<td>As expected</td>
+<td>PASS</td>
+<td>Alert and log</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Year group missing</td>
+<td>Exception sheet</td>
+<td>As expected</td>
+<td>PASS</td>
+<td>Exception row</td>
+</tr>
+</tbody>
+</table>
+<p>Case 3 failed. After the time zone fix, all cases were re-run, not
+just case 3, and all passed. A case that does not apply is marked N/A
+with the reason, never PASS.</p>
+<h2 id="evidence-that-someone-else-can-check">Evidence that someone else
+can check</h2>
+<p>A PASS without evidence is an opinion. For each case, keep something
+another person could inspect: the log line with its run ID, an export of
+the row, a screenshot of the exception sheet, or the alert message.
+Store the evidence in one folder per matrix version, named with the
+automation, the version and the date.</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -993,8 +1606,9 @@ recorded.</label></li>
 expected and actual results.</p>
 </div>
 </div>
-</section>
-<section id="chapter-7-errors-logs-and-alerts" class="part-orange">
+</div>
+<div class="part-orange">
+<section id="chapter-7-errors-logs-and-alerts" class="chapter-open">
 <h1>Chapter 7: Errors, Logs and Alerts</h1>
 <div class="chapter-tag">
 <p>PART III · CHAPTER 7</p>
@@ -1009,6 +1623,7 @@ expected and actual results.</p>
 <li>Run the weekly log check.</li>
 </ul>
 </div>
+</section>
 <p>Automations fail. A connection drops, a field changes name, a
 customer enters an unexpected value, or an external service is
 unavailable. The difference between a manageable failure and a serious
@@ -1057,6 +1672,68 @@ with the date and the initials of the person who did it.</p>
 <pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
 From this run log for the last seven days (run ID, automation, outcome, step), produce a summary table: total runs per automation, count of success, exception, retried and failed outcomes, and the rate of each (show arithmetic). List any automation with no run in the period. Log: [paste]</code></pre>
 </div>
+<h2 id="a-log-summary-worked">A log summary, worked</h2>
+<p>The worksheet supplied with this book contains a synthetic log for
+two automations. The summary a log check produces:</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Automation</th>
+<th>Runs</th>
+<th>Success</th>
+<th>Exception</th>
+<th>Retried</th>
+<th>Failed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Enquiry intake</td>
+<td>180</td>
+<td>166 (92.22%)</td>
+<td>9 (5.00%)</td>
+<td>3 (1.67%)</td>
+<td>2 (1.11%)</td>
+</tr>
+<tr class="even">
+<td>Availability confirmation</td>
+<td>120</td>
+<td>101 (84.17%)</td>
+<td>14 (11.67%)</td>
+<td>2 (1.67%)</td>
+<td>3 (2.50%)</td>
+</tr>
+<tr class="odd">
+<td><strong>Both</strong></td>
+<td><strong>300</strong></td>
+<td><strong>267 (89.00%)</strong></td>
+<td><strong>23 (7.67%)</strong></td>
+<td><strong>5 (1.67%)</strong></td>
+<td><strong>5 (1.67%)</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>Synthetic data.</em> Each row’s outcomes add up to its runs; the
+worksheet checks this for every row. The availability confirmation has
+more than twice the exception rate of the intake, which points to a data
+problem in its source. The next step is to read its 14 exceptions and
+group them by reason, not to adjust the threshold.</p>
+<h2 id="setting-the-thresholds">Setting the thresholds</h2>
+<p>Write thresholds on each design card, based on the first month’s log
+rather than a guess. <em>Hypothetical example:</em> the intake’s
+exception rate was about 5 percent in its first month, so the owner sets
+an alert if the weekly rate exceeds 10 percent, or if any exception is
+older than two working days. The availability confirmation gets a
+temporary threshold while its data problem is fixed, with a review
+date.</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -1112,8 +1789,9 @@ recorded.</label></li>
 automation, and summarise a synthetic week of runs.</p>
 </div>
 </div>
-</section>
-<section id="chapter-8-credentials-and-running-cost" class="part-orange">
+</div>
+<div class="part-orange">
+<section id="chapter-8-credentials-and-running-cost" class="chapter-open">
 <h1>Chapter 8: Credentials and Running Cost</h1>
 <div class="chapter-tag">
 <p>PART III · CHAPTER 8</p>
@@ -1128,6 +1806,7 @@ automation, and summarise a synthetic week of runs.</p>
 <li>Record the price source and date.</li>
 </ul>
 </div>
+</section>
 <p>Two things are easy to overlook when building no-code automations:
 the access the automation has to your accounts, and the cost it adds
 every month. This chapter sets out the rules for connecting accounts
@@ -1175,6 +1854,80 @@ from before and after, net of the checking time. An automation that
 costs more in platform fees than it saves in time is a decision to
 review, not automatically to switch off, because it may reduce errors.
 Record the reason in the decision log.</p>
+<h2 id="running-cost-worked-from-the-worksheet">Running cost, worked
+from the worksheet</h2>
+<p>The worksheet’s cost calculator uses synthetic plan figures (example
+values only, not any platform’s prices):</p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Normal volume</th>
+<th>High volume</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Runs per day</td>
+<td>20</td>
+<td>120</td>
+</tr>
+<tr class="even">
+<td>Days per month</td>
+<td>22</td>
+<td>22</td>
+</tr>
+<tr class="odd">
+<td>Billable steps per run</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>Monthly units</td>
+<td>20 × 22 × 4 = 1,760</td>
+<td>120 × 22 × 4 = 10,560</td>
+</tr>
+<tr class="odd">
+<td>Included units</td>
+<td>2,000</td>
+<td>2,000</td>
+</tr>
+<tr class="even">
+<td>Units over the plan</td>
+<td>0</td>
+<td>10,560 − 2,000 = 8,560</td>
+</tr>
+<tr class="odd">
+<td>Overage at 0.01 per unit</td>
+<td>0.00</td>
+<td>85.60</td>
+</tr>
+<tr class="even">
+<td>Plan price</td>
+<td>20.00</td>
+<td>20.00</td>
+</tr>
+<tr class="odd">
+<td><strong>Monthly cost</strong></td>
+<td><strong>20.00</strong></td>
+<td><strong>105.60</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Volume growth, not the plan price, drives the cost. If the business
+expects growth, recalculate at the expected volume before committing,
+and compare with the next plan up on the platform’s current price
+page.</p>
+<h2 id="cost-against-value-worked">Cost against value, worked</h2>
+<p><em>Hypothetical example.</em> The enquiry intake replaced about 3
+minutes of hand copying for each of 440 enquiries a month: 1,320
+minutes, or 22 hours. After go-live, the owner logs 22 exceptions in the
+month at about 5 minutes each (110 minutes) and four weekly log checks
+at 15 minutes each (60 minutes): 170 minutes in all. The net time saved
+is 1,320 − 170 = 1,150 minutes, about 19.2 hours a month, against a
+monthly platform cost from the calculation above. Record both figures
+with the date, and repeat the comparison at each portfolio review
+(Chapter 10).</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -1233,8 +1986,9 @@ connection.</strong></li>
 using the worksheet, with example inputs labelled as examples.</p>
 </div>
 </div>
-</section>
-<section id="chapter-9-change-control-and-maintenance" class="part-orange">
+</div>
+<div class="part-orange">
+<section id="chapter-9-change-control-and-maintenance" class="chapter-open">
 <h1>Chapter 9: Change Control and Maintenance</h1>
 <div class="chapter-tag">
 <p>PART III · CHAPTER 9</p>
@@ -1250,6 +2004,7 @@ close.</li>
 <li>Set the maintenance schedule.</li>
 </ul>
 </div>
+</section>
 <p>An automation that works today will need changing: a form gets a new
 field, a supplier changes its file format, a plan changes its limits, a
 staff member wants one more step. Each change is a risk, because it can
@@ -1303,6 +2058,66 @@ Here is a change request for this automation (below), its current design card an
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.</code></pre>
 </div>
+<h2 id="a-change-log-filled-in">A change log, filled in</h2>
+<p><em>Hypothetical example.</em> The enquiry intake’s change log over
+two quarters:</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Version</th>
+<th>Change and reason</th>
+<th>Matrix result</th>
+<th>Approved</th>
+<th>Watch period</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1.0</td>
+<td>First live version</td>
+<td>8 passed, 1 N/A</td>
+<td>Owner</td>
+<td>3 days, no failures</td>
+</tr>
+<tr class="even">
+<td>1.1</td>
+<td>Time zone fix after a near-midnight error</td>
+<td>All re-run; passed</td>
+<td>Owner</td>
+<td>3 days, no failures</td>
+</tr>
+<tr class="odd">
+<td>1.2</td>
+<td>New “preferred tutor” field added to the form</td>
+<td>Duplicate case failed; fixed; all re-run, passed</td>
+<td>Owner</td>
+<td>3 days, one exception (old form), resolved</td>
+</tr>
+<tr class="even">
+<td>2.0</td>
+<td>AI step added to label the subject of free-text enquiries</td>
+<td>Full matrix plus 30-item AI test; passed</td>
+<td>Owner</td>
+<td>5 days with every label checked by hand</td>
+</tr>
+</tbody>
+</table>
+<p>The version number rises by a whole number when the automation’s
+behaviour changes significantly (such as adding an AI step), and by a
+decimal for smaller changes. Whatever scheme you use, write it down and
+keep to it.</p>
+<h2 id="restoring-a-previous-version">Restoring a previous version</h2>
+<p>Test the restore once, before you need it: make a small change on a
+copy, restore the previous version, and run the normal case. Record how
+long the restore took and the steps, and add them to the runbook
+(Chapter 20).</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -1359,8 +2174,9 @@ written.</label></li>
 cases that must be re-run.</p>
 </div>
 </div>
-</section>
-<section id="chapter-10-rollout-and-the-automation-portfolio" class="part-navy">
+</div>
+<div class="part-navy">
+<section id="chapter-10-rollout-and-the-automation-portfolio" class="chapter-open">
 <h1>Chapter 10: Rollout and the Automation Portfolio</h1>
 <div class="chapter-tag">
 <p>PART IV · CHAPTER 10</p>
@@ -1375,6 +2191,7 @@ cases that must be re-run.</p>
 <li>Review the portfolio quarterly.</li>
 </ul>
 </div>
+</section>
 <p>Automation is most useful as a portfolio: a set of automations, each
 with a design card, a test record and an owner, managed together. This
 final chapter sets out a 90-day rollout that adds automations one at a
@@ -1421,6 +2238,73 @@ Record the decision and its reason.</p>
 From this portfolio register (below), produce a one-page review table: automation, status, error rate (from the log totals), monthly running cost, measured time saved per month, and a suggested decision category (keep, change, pause, retire) with the reason from the data given. The owner decides. Register: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
 </div>
+<h2 id="a-portfolio-register-filled-in">A portfolio register, filled
+in</h2>
+<p><em>Hypothetical example.</em> A business with four automations at
+its quarterly review:</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Automation</th>
+<th>Status</th>
+<th>Exception rate</th>
+<th>Monthly cost</th>
+<th>Net time saved per month</th>
+<th>Decision</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Enquiry intake</td>
+<td>Live</td>
+<td>5.0%</td>
+<td>Within plan</td>
+<td>19.2 h</td>
+<td>Keep</td>
+</tr>
+<tr class="even">
+<td>Availability confirmation</td>
+<td>Live</td>
+<td>11.7%</td>
+<td>Within plan</td>
+<td>6 h</td>
+<td>Change: fix free-text calendar field</td>
+</tr>
+<tr class="odd">
+<td>Invoice reminder drafts</td>
+<td>Testing</td>
+<td>—</td>
+<td>—</td>
+<td>Not yet measured</td>
+<td>Continue testing; approval point stays</td>
+</tr>
+<tr class="even">
+<td>Weekly sales summary</td>
+<td>Live</td>
+<td>0%</td>
+<td>Within plan</td>
+<td>1.5 h</td>
+<td>Keep; check totals monthly</td>
+</tr>
+</tbody>
+</table>
+<p>Each decision has a reason taken from the data in the row, and one
+owner. Decisions are revisited at the next review; nothing stays “under
+review” indefinitely.</p>
+<h2 id="choosing-the-next-automation">Choosing the next automation</h2>
+<p>After the first review, return to the scoring table in Chapter 1.
+Rescore the remaining candidates with what you have learned: data
+quality scores often fall once you look closely, and error-cost scores
+rise when customers are involved. Add one automation at a time, each
+with the full method.</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -1433,11 +2317,6 @@ intake, because one calendar field used free text. The owner changed the
 field to a fixed list, re-ran the matrix, and kept the
 automation.</em></p>
 </div>
-<h2 id="closing-note">Closing note</h2>
-<p>No-code automation is a set of ordinary business disciplines applied
-to workflows: clear purpose, clean data, tests, controls, costs and
-review. The tools will change. The method in this book is designed to
-outlast any single product.</p>
 <div class="endmatter">
 <div class="takeaway">
 <div class="box-title">
@@ -1457,14 +2336,1853 @@ outlast any single product.</p>
 the quarter’s decision for each.</p>
 </div>
 </div>
+</div>
+<div class="part-navy">
+<section id="chapter-11-choosing-a-platform" class="chapter-open">
+<h1>Chapter 11: Choosing a Platform</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 11</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Write platform requirements before comparing products.</li>
+<li>Check each platform on its own dated pages.</li>
+<li>Run a trial with the full matrix.</li>
+</ul>
+</div>
 </section>
-<h1 id="appendix-visual-guides">Appendix: Visual Guides</h1>
+<p>There are many no-code workflow platforms, and their features, plans
+and prices change often. This book names none of them, because any list
+would date quickly and because the right choice depends on your apps,
+your volume and your rules. This chapter gives a method instead: list
+your requirements, check each candidate against them on its own current
+pages, run a short trial on a real but low-risk automation, and record
+the decision with the date.</p>
+<h2 id="start-from-your-requirements">Start from your requirements</h2>
+<p>Before looking at any platform, write down what you need from the
+first three automations on your scoring table (Chapter 1):</p>
+<ul>
+<li><strong>Connections:</strong> which apps the automations must read
+from and write to.</li>
+<li><strong>Volume:</strong> expected runs per month and billable steps
+per run (Chapter 8).</li>
+<li><strong>Steps you need:</strong> conditions, lookups, loops over
+lists, AI steps, approval steps, scheduled runs.</li>
+<li><strong>Controls:</strong> error routes and retries, run logs and
+how long they are kept, version history, alerts.</li>
+<li><strong>People:</strong> who will build, who will approve, who needs
+view-only access.</li>
+<li><strong>Data rules:</strong> where data may be stored and processed,
+and any client or legal requirements (Chapter 18).</li>
+</ul>
+<h2 id="questions-to-check-on-each-platforms-own-pages">Questions to
+check on each platform’s own pages</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Area</th>
+<th>Question</th>
+<th>Where to look</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Connectors</td>
+<td>Does it connect to each of my apps, and with which actions?</td>
+<td>Connector or integration directory</td>
+</tr>
+<tr class="even">
+<td>Billing unit</td>
+<td>What counts as a billable run, task or step? Are failed runs or
+retries counted?</td>
+<td>Pricing page and its definitions</td>
+</tr>
+<tr class="odd">
+<td>Logs</td>
+<td>How long is run history kept on my plan? Can I export it?</td>
+<td>Plan comparison; help pages</td>
+</tr>
+<tr class="even">
+<td>Versions</td>
+<td>Is there version history, and can I restore a version?</td>
+<td>Help pages</td>
+</tr>
+<tr class="odd">
+<td>Errors</td>
+<td>Can I set retries, error routes and alerts?</td>
+<td>Help pages</td>
+</tr>
+<tr class="even">
+<td>AI steps</td>
+<td>Are AI steps built in or connected, and what are their data
+terms?</td>
+<td>Product and privacy pages</td>
+</tr>
+<tr class="odd">
+<td>Data</td>
+<td>Where is data processed and stored; what are the processing
+terms?</td>
+<td>Privacy, security and terms pages</td>
+</tr>
+<tr class="even">
+<td>Access</td>
+<td>Can I give people separate accounts and roles?</td>
+<td>Plan comparison</td>
+</tr>
+<tr class="odd">
+<td>Exit</td>
+<td>Can I export my flows and data if I leave?</td>
+<td>Help pages</td>
+</tr>
+</tbody>
+</table>
+<p>Record each answer with the page address and the date you read it. If
+a page does not answer a question, write “not stated” rather than
+assuming.</p>
+<h2 id="run-a-short-trial">Run a short trial</h2>
+<p>Build the first automation from your scoring table on a trial or the
+lowest suitable plan, using test copies of your data (Chapter 4). Run
+the full matrix (Chapter 6). Note how easy it was to find a failed run
+in the log, to restore a version, and to understand the billing count
+after the tests. These practical points often matter more than the
+length of the connector list.</p>
+<h2 id="comparing-candidates">Comparing candidates</h2>
+<p>Score each candidate against your requirements, marking any
+requirement it does not meet as a blocker. A platform with a blocker is
+out, however well it scores elsewhere. Among the rest, prefer the one
+whose controls and logs you understood best in the trial, and whose cost
+you can calculate at your expected volume.</p>
+<h2 id="avoiding-lock-in">Avoiding lock-in</h2>
+<p>Keep the design cards, data maps and matrices outside the platform,
+in your own documents. If you ever move platforms, these are the
+specification for rebuilding. Export run logs you need for your records
+at the interval your plan allows.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical yoga studio compared two platforms for its booking
+intake. One had a longer list of connectors, but its run history on the
+affordable plan was kept for a short period only, and the studio needed
+a month of history for its weekly checks and monthly review. The other
+kept a longer history and allowed log export. The studio chose the
+second, recorded the reasons and the page dates, and set a reminder to
+recheck the terms at the quarterly review. The details are invented for
+illustration.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Requirements were written before
+looking at platforms.</label></li>
+<li><label><input type="checkbox"></input>Each candidate was checked on its
+own current pages, with dates.</label></li>
+<li><label><input type="checkbox"></input>Unanswered questions are recorded as
+“not stated”.</label></li>
+<li><label><input type="checkbox"></input>A trial ran the full matrix on test
+data.</label></li>
+<li><label><input type="checkbox"></input>Design cards, maps and matrices are
+kept outside the platform.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Choosing by the length of the connector list.</strong></li>
+<li><strong>Assuming what counts as a billable step.</strong></li>
+<li><strong>Keeping the only copy of the design inside the
+platform.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>A blocker rules a platform out.</li>
+<li>Record ‘not stated’ rather than assuming.</li>
+<li>Keep the design outside the platform.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write your requirements and check two candidate platforms against the
+question table, recording page addresses and dates.</p>
+</div>
+</div>
+</div>
+<div class="part-navy">
+<section id="chapter-12-spreadsheets-as-a-data-store" class="chapter-open">
+<h1>Chapter 12: Spreadsheets as a Data Store</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 12</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Structure a sheet as a reliable data store.</li>
+<li>Read and write rows by identifier.</li>
+<li>Recognise when to move to a database.</li>
+</ul>
+</div>
+</section>
+<p>Many small-business automations read from or write to a spreadsheet.
+A spreadsheet is a sensible place to start: everyone can see it, and it
+needs no new software. But a sheet designed for people to read is often
+hard for an automation to use reliably. Merged cells, totals in the
+middle of data, colours that carry meaning, and columns that change
+order all break automations. This chapter sets out the rules that make a
+sheet a dependable data store, and the signs that it is time to move to
+a proper database.</p>
+<h2 id="structure-rules">Structure rules</h2>
+<ol type="1">
+<li><strong>One header row,</strong> in row 1, with short, unique column
+names that never change without a change request (Chapter 9).</li>
+<li><strong>One record per row,</strong> with nothing else in the data
+area: no blank rows, subtotals or notes.</li>
+<li><strong>A unique identifier</strong> in the first column, created
+once and never reused.</li>
+<li><strong>One kind of value per column:</strong> dates in a date
+column, numbers without currency symbols in a number column (Chapter
+2).</li>
+<li><strong>Fixed lists through validation,</strong> so that people
+choose from a list rather than typing.</li>
+<li><strong>No merged cells, and no meaning in colour alone;</strong> if
+a colour means something, add a status column.</li>
+<li><strong>Formulas in separate, protected columns,</strong> or on a
+separate sheet, so that an automation never writes over them.</li>
+<li><strong>Separate sheets</strong> for data, lookups, exceptions and
+the run log.</li>
+</ol>
+<h2 id="reading-and-writing-safely">Reading and writing safely</h2>
+<p>Automations should find rows by the identifier, not by row number,
+because row numbers change when someone sorts or deletes. When an
+automation updates a row, it should change only the columns it owns,
+listed on the design card. Columns that people edit should be separate
+from columns the automation writes, so that both do not change the same
+cell.</p>
+<h2 id="protecting-the-sheet">Protecting the sheet</h2>
+<p>Limit edit access to the people who need it. Protect the header row,
+the identifier column and formula columns. Keep version history switched
+on and know how to restore a version. Before any change to the columns,
+make a copy and follow the change routine.</p>
+<h2 id="checking-the-sheet-regularly">Checking the sheet regularly</h2>
+<p>Add a simple check row or check sheet that counts records, blank
+required cells and duplicate identifiers. <em>Hypothetical example:</em>
+a check sheet shows 412 records, 3 blank required cells and 0 duplicate
+identifiers. The owner fixes the three blanks at the weekly check. A
+rising count of blanks usually means a form or a person is bypassing
+validation.</p>
+<h2 id="signs-it-is-time-to-move">Signs it is time to move</h2>
+<p>A spreadsheet stops being the right store when:</p>
+<ul>
+<li>several people and automations edit it at the same time and changes
+collide;</li>
+<li>it is large enough that it becomes slow to open or recalculate;</li>
+<li>you need relationships between records that lookups cannot handle
+reliably;</li>
+<li>you need detailed control over who can see which rows.</li>
+</ul>
+<p>Moving is a project in its own right (Chapter 19), with a data map
+from the old structure to the new.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical cleaning company kept its jobs in a sheet with
+colour-coded statuses and a total row under each week. Its first
+automation failed whenever a new week was added, because the total row
+sat in the data. The owner moved the totals to a summary sheet, added a
+status column instead of colours and an identifier column, and the
+automation then ran without those failures. The details are invented for
+illustration.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>One header row, one record per row,
+a unique identifier.</label></li>
+<li><label><input type="checkbox"></input>Fixed lists use validation; meaning
+is never in colour alone.</label></li>
+<li><label><input type="checkbox"></input>Formulas sit in protected columns or
+a separate sheet.</label></li>
+<li><label><input type="checkbox"></input>Automations find rows by identifier
+and write only their own columns.</label></li>
+<li><label><input type="checkbox"></input>A check sheet counts records, blanks
+and duplicates.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Totals and notes inside the data area.</strong></li>
+<li><strong>Finding rows by row number.</strong></li>
+<li><strong>People and automations writing to the same
+cells.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>One header row, one record per row, one identifier.</li>
+<li>People and automations should not write the same cells.</li>
+<li>A check sheet shows blanks and duplicates.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Restructure one sheet used by an automation to the eight rules and
+add a check sheet.</p>
+</div>
+</div>
+</div>
+<div class="part-navy">
+<section id="chapter-13-forms-and-intake-design" class="chapter-open">
+<h1>Chapter 13: Forms and Intake Design</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 13</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Design form fields to match the data map.</li>
+<li>Write clear confirmations and notices.</li>
+<li>Test and retire forms properly.</li>
+</ul>
+</div>
+</section>
+<p>Most automations begin with an intake: a web form, a booking request,
+an order or an email. The quality of everything after it depends on the
+quality of what comes in. Fixing data at the source is cheaper than
+catching it later in validation. This chapter shows how to design forms
+that produce clean, complete data, tell people what will happen next,
+and collect only what the business needs.</p>
+<h2 id="ask-only-for-what-you-need">Ask only for what you need</h2>
+<p>Every field should have a purpose on the design card. Fields that are
+not used downstream add effort for the person filling in the form and
+may add data-protection obligations (Chapter 18). Remove them.</p>
+<h2 id="design-each-field-for-its-data">Design each field for its
+data</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Need</th>
+<th>Field design</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A choice from a known set</td>
+<td>Dropdown or option buttons with the exact list from the data
+map</td>
+</tr>
+<tr class="even">
+<td>A date</td>
+<td>A date picker, not free text</td>
+</tr>
+<tr class="odd">
+<td>A number</td>
+<td>A number field with a minimum and maximum</td>
+</tr>
+<tr class="even">
+<td>An email address</td>
+<td>An email field with format checking</td>
+</tr>
+<tr class="odd">
+<td>A phone number</td>
+<td>A field with format guidance and an example</td>
+</tr>
+<tr class="even">
+<td>Free description</td>
+<td>A long-text field with a character limit</td>
+</tr>
+</tbody>
+</table>
+<p>Mark required fields clearly and make the form refuse to submit
+without them. Where a field is optional, decide what the automation does
+when it is empty and write it in the data map.</p>
+<h2 id="help-the-person-filling-it-in">Help the person filling it
+in</h2>
+<p>Use plain labels and a short example where the format matters. Group
+related fields. Keep the form as short as the purpose allows. After
+submission, show a confirmation that says what happens next and when:
+“We reply within one working day.” If the automation sends a
+confirmation message, it should repeat the key details so the person can
+spot a mistake.</p>
+<h2 id="consent-and-notices">Consent and notices</h2>
+<p>If the form collects personal data, tell people who you are, what you
+will use the data for and how to contact you, in plain words near the
+submit button, with a link to your privacy notice. Where you want to
+send marketing messages, ask separately and do not tick the box in
+advance. The rules differ by country; check them with a qualified
+adviser (Chapter 18).</p>
+<h2 id="protecting-against-spam-and-duplicates">Protecting against spam
+and duplicates</h2>
+<p>Public forms attract automated spam. Use the spam protection your
+form tool offers, and add a check in the automation for obvious junk,
+routing it to the exception list rather than deleting it unseen. To
+reduce duplicates, show a clear confirmation so people do not submit
+twice, and give each submission an identifier that the automation checks
+(Chapter 19).</p>
+<h2 id="testing-a-form">Testing a form</h2>
+<p>Test a form as you would an automation: submit complete, incomplete,
+oddly formatted and duplicate entries, and check what arrives. Ask one
+person who has never seen it to fill it in while you watch, without
+helping. Their hesitations show where labels are unclear.</p>
+<h2 id="retiring-old-forms">Retiring old forms</h2>
+<p>Old versions of a form, still linked from old pages or emails, are a
+common source of bad data. When you replace a form, close the old one
+with a message pointing to the new one, and search your website and
+templates for links to it.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical tutoring agency found that a tenth of its
+enquiries arrived with a subject typed as free text. The cause was an
+old form still linked from a newsletter. The owner closed the old form
+with a pointer to the new one, and the share of unmapped subjects in the
+exception list fell sharply over the following month, by its own log.
+The details are invented for illustration.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every field has a purpose on the
+design card.</label></li>
+<li><label><input type="checkbox"></input>Field types match the data map;
+required fields are enforced.</label></li>
+<li><label><input type="checkbox"></input>The confirmation says what happens
+next.</label></li>
+<li><label><input type="checkbox"></input>Notices and consent are clear;
+marketing consent is separate and not pre-ticked.</label></li>
+<li><label><input type="checkbox"></input>Old forms are closed and their links
+removed.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Free-text fields where a list would do.</strong></li>
+<li><strong>Collecting data nobody uses.</strong></li>
+<li><strong>Leaving old forms open.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Fix data at the source.</li>
+<li>Collect only what has a purpose.</li>
+<li>Close old forms.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Review one intake form against the field table and test it with five
+awkward entries.</p>
+</div>
+</div>
+</div>
+<div class="part-navy">
+<section id="chapter-14-email-and-message-automations" class="chapter-open">
+<h1>Chapter 14: Email and Message Automations</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 14</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Build message templates with fallbacks.</li>
+<li>Separate service and marketing messages.</li>
+<li>Test messages safely.</li>
+</ul>
+</div>
+</section>
+<p>Sending a message automatically is one of the most common uses of
+no-code tools: booking confirmations, payment reminders, follow-ups and
+internal notifications. It is also one of the riskiest, because a
+mistake reaches a customer at once and cannot be recalled. This chapter
+covers templates with merge fields, the difference between service and
+marketing messages, approval points, sending limits and testing with
+safe addresses.</p>
+<h2 id="templates-with-merge-fields">Templates with merge fields</h2>
+<p>A message template has fixed text and merge fields that are filled
+from the data, such as the customer’s first name, the booking date or
+the invoice number. Write each template once, check it, and give it a
+version number. For every merge field, decide what happens if the value
+is empty: a sensible fallback (“Hello,”) or routing to the exception
+list. A message that says “Dear [First name]” or “Dear ,” damages
+trust.</p>
+<h2 id="service-messages-and-marketing-messages">Service messages and
+marketing messages</h2>
+<p>Distinguish two kinds of message:</p>
+<ul>
+<li><strong>Service messages</strong> are needed to deliver what the
+customer asked for: a booking confirmation, a receipt, a reminder of an
+appointment.</li>
+<li><strong>Marketing messages</strong> promote products or offers.</li>
+</ul>
+<p>Many countries have rules on marketing messages, such as needing
+consent and offering a simple way to unsubscribe, and some apply rules
+to service messages too. Keep the two separate in your automations,
+record consent where it is needed, and check the rules that apply to you
+with a qualified adviser.</p>
+<h2 id="when-a-person-must-approve">When a person must approve</h2>
+<p>Put an approval point before messages that:</p>
+<ul>
+<li>contain AI-drafted text (Chapter 5);</li>
+<li>mention money owed, penalties or legal matters;</li>
+<li>respond to a complaint;</li>
+<li>go to a large list at once.</li>
+</ul>
+<p>The approver sees the message exactly as it will be sent, with the
+data it came from.</p>
+<h2 id="sending-limits-and-timing">Sending limits and timing</h2>
+<p>Email and messaging services often limit how many messages an account
+can send in a period, and sending too many too quickly can harm
+delivery. Check the limits on your services’ own pages and record them
+on the design card. Schedule bulk sends in batches. Respect the time of
+day: an automated reminder at midnight may be accurate and still
+annoying.</p>
+<h2 id="testing-with-safe-addresses">Testing with safe addresses</h2>
+<p>Never test a message automation against real customer addresses. Use
+a test list of addresses you control, covering each template and each
+fallback. Check the subject, sender name, every merge field, links, and
+how the message looks on a phone. Add the message cases to the matrix:
+empty merge field, very long name, special characters, and a forced
+failure of the sending step.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here is a message template with merge fields in [square brackets], and five test records. For each record, write the message as it would be sent, and list any merge field that is empty or would produce odd text. Do not change the template wording. Template: [paste] Records: [paste]</code></pre>
+</div>
+<h2 id="logging-what-was-sent">Logging what was sent</h2>
+<p>Log each message sent with the run identifier, template version,
+recipient identifier (not the full address where an identifier will do)
+and time. If a customer asks what they were sent, or a template turns
+out to contain an error, the log tells you who received which
+version.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical physiotherapy practice automated appointment
+reminders. Testing with its own addresses showed that patients booked by
+phone had no first name in the system, so reminders began “Hello ,”. The
+practice added a fallback greeting and a matrix case for the empty name.
+It kept reminders as service messages only and sent its newsletter
+separately to people who had agreed to receive it. The details are
+invented for illustration.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every template is versioned, with a
+fallback for each merge field.</label></li>
+<li><label><input type="checkbox"></input>Service and marketing messages are
+separate; consent is recorded where needed.</label></li>
+<li><label><input type="checkbox"></input>Sensitive messages pass an approval
+point.</label></li>
+<li><label><input type="checkbox"></input>Sending limits are on the design
+card; bulk sends are batched.</label></li>
+<li><label><input type="checkbox"></input>Tests use only addresses I
+control.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Testing on real customers.</strong></li>
+<li><strong>Merge fields with no fallback.</strong></li>
+<li><strong>Mixing marketing into service messages.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Never test on real customers.</li>
+<li>Sensitive messages need approval.</li>
+<li>Log the template version sent.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Add a fallback for each merge field in one template and test it with
+your own addresses.</p>
+</div>
+</div>
+</div>
+<div class="part-navy">
+<section id="chapter-15-documents-and-files" class="chapter-open">
+<h1>Chapter 15: Documents and Files</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 15</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Generate documents from locked templates.</li>
+<li>Name and route files by identifier.</li>
+<li>Validate extracted fields.</li>
+</ul>
+</div>
+</section>
+<p>Automations can create documents from templates, file incoming
+attachments in the right folder, and extract information from receipts
+or forms. These tasks save a great deal of handling, and they also
+create risks: a document with a wrong figure, a file in the wrong
+client’s folder, or an extracted amount that nobody checked. This
+chapter covers document generation, file naming and routing, extraction
+with validation, and keeping files under control.</p>
+<h2 id="generating-documents-from-templates">Generating documents from
+templates</h2>
+<p>A document template, such as a quote, a letter or a certificate, has
+fixed text and fields filled from your data, like a message template
+(Chapter 14). Keep templates in one folder, with version numbers, and
+lock the fixed text. For documents that commit the business to anything,
+such as quotes, contracts or invoices, put an approval point before the
+document is sent, with the source data shown beside it.</p>
+<h2 id="naming-and-routing-files">Naming and routing files</h2>
+<p>Decide a naming rule and apply it in every automation: for example,
+client identifier, document type, date in year-month-day order and
+version, such as C0142_quote_2026-03-14_v1. Route files to folders by
+the identifier, never by a name typed by a person, because two clients
+can share a name. Log the destination of every file the automation
+saves.</p>
+<h2 id="extracting-information-from-documents">Extracting information
+from documents</h2>
+<p>Extracting fields from receipts, invoices or forms is a common AI
+step. Treat it like any other AI step (Chapter 5): a fixed list of
+fields, a fixed output format, and validation before use. Useful checks
+include:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Check</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Date</td>
+<td>Valid, not in the future, within the expected period</td>
+</tr>
+<tr class="even">
+<td>Supplier</td>
+<td>On the approved supplier list, or routed to review</td>
+</tr>
+<tr class="odd">
+<td>Total</td>
+<td>Greater than zero; equal to the sum of lines plus tax where both are
+extracted</td>
+</tr>
+<tr class="even">
+<td>Tax amount</td>
+<td>Consistent with the rate rules you have set with your adviser, or
+routed to review</td>
+</tr>
+<tr class="odd">
+<td>Reference number</td>
+<td>Matches the expected pattern; not already recorded (duplicate
+check)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Hypothetical example.</em> Of 50 test receipts, extraction passed
+validation on 43. The 7 that failed went to review: 4 had handwritten
+totals, 2 were photos taken at an angle, and 1 was a duplicate. The
+owner kept the review queue and asked staff to photograph receipts
+flat.</p>
+<h2 id="keeping-files-under-control">Keeping files under control</h2>
+<ul>
+<li>Store originals as well as extracted data, so any figure can be
+checked against its source.</li>
+<li>Keep files for the period your record rules require, and delete them
+when that period ends, following a written rule.</li>
+<li>Limit access to folders holding personal or financial
+documents.</li>
+<li>Back up the folders, and test a restore (EB008 covers backups for
+the owner’s own files).</li>
+</ul>
+<h2 id="testing-document-automations">Testing document automations</h2>
+<p>Add document cases to the matrix: a template field empty, a very long
+value, special characters in names, a file with the same name as an
+existing file, and an unreadable attachment. Open every generated test
+document and read it in full before go-live.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical training provider generated completion
+certificates from a sheet. A test revealed that course names longer than
+40 characters ran off the edge of the certificate. The template was
+changed to allow two lines, a matrix case was added for long names, and
+every certificate in the first live week was checked by hand. The
+details are invented for illustration.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Templates are versioned and locked;
+committing documents pass approval.</label></li>
+<li><label><input type="checkbox"></input>Files follow one naming rule and are
+routed by identifier.</label></li>
+<li><label><input type="checkbox"></input>Extracted fields are validated, with
+a review queue.</label></li>
+<li><label><input type="checkbox"></input>Originals are kept for the required
+period and access is limited.</label></li>
+<li><label><input type="checkbox"></input>Generated test documents were read
+in full.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Routing files by names people type.</strong></li>
+<li><strong>Using extracted figures without validation.</strong></li>
+<li><strong>Discarding the original after extraction.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Keep originals with extracted data.</li>
+<li>Committing documents need approval.</li>
+<li>Read every generated test document.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write a naming rule and an extraction validation table for one
+document automation.</p>
+</div>
+</div>
+</div>
+<div class="part-navy">
+<section id="chapter-16-scheduled-reports-and-summaries" class="chapter-open">
+<h1>Chapter 16: Scheduled Reports and Summaries</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 16</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Design reports around a decision.</li>
+<li>Show freshness and check totals.</li>
+<li>Use AI summaries safely.</li>
+</ul>
+</div>
+</section>
+<p>A scheduled report is an automation that runs at a set time, gathers
+data and sends a summary: daily bookings, weekly sales, outstanding
+invoices, open exceptions. It replaces the manual gathering of figures
+and makes sure the numbers are looked at regularly. Its main risk is
+quiet: a report that runs on time with wrong or stale data, which people
+trust because it arrives looking normal. This chapter shows how to
+design reports that state their own freshness and check their own
+totals.</p>
+<h2 id="decide-what-the-report-is-for">Decide what the report is
+for</h2>
+<p>Write the decision the report supports: “Decide each Monday which
+unpaid invoices to chase by phone.” A report with no decision attached
+tends to grow until nobody reads it. Include only the figures the
+decision needs, and the comparison that makes them meaningful, such as
+last week or the same week last year.</p>
+<h2 id="show-freshness-and-completeness">Show freshness and
+completeness</h2>
+<p>Every report should say, at the top:</p>
+<ul>
+<li>the period it covers;</li>
+<li>when the data was last updated at the source;</li>
+<li>how many records it includes, and how many were excluded and
+why.</li>
+</ul>
+<p>If the source has not updated since the last run, the report should
+say so plainly, or not be sent and raise an alert instead (Chapter
+7).</p>
+<h2 id="check-the-totals">Check the totals</h2>
+<p>Add a check that compares the report’s totals with an independent
+count. <em>Hypothetical example:</em> a weekly sales summary lists 134
+orders totalling 9,860. The check counts rows in the order sheet for the
+same dates: 134 rows, sum 9,860, so the report is consistent. If they
+differ, the report says “TOTALS DO NOT MATCH” in its first line and the
+owner is alerted.</p>
+<h2 id="keep-the-layout-stable">Keep the layout stable</h2>
+<p>People learn where to look in a report. Keep the order of sections
+and the column names stable, and change them only through change control
+(Chapter 9). Put the most important figure first. Mark rises and falls
+clearly, and do not rely on colour alone.</p>
+<h2 id="distribution-and-access">Distribution and access</h2>
+<p>Send each report only to the people who need it, and check the list
+at each quarterly review. Reports with personal or financial data should
+go to named people, not to shared lists, and should not include more
+detail than the decision needs.</p>
+<h2 id="ai-summaries-in-reports">AI summaries in reports</h2>
+<p>An AI step can add a short written summary of the figures. If you use
+one, give it only the figures in the report, ask it to mention only
+numbers that appear there, and validate that every number in its text
+exists in the report. Label the summary as automatically drafted. The
+table is the record; the summary is a convenience.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write three sentences summarising the table below for the owner. Use only numbers that appear in the table and state each one exactly as written. Do not give reasons or advice. Table: [paste]</code></pre>
+</div>
+<h2 id="testing-a-report">Testing a report</h2>
+<p>Test the report with a known data set where you have calculated the
+expected figures by hand, with an empty period, with a source that has
+not updated, and with a deliberately mismatched total. Each should
+produce the expected output or alert.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical florist received a daily orders report that looked
+normal for a week while the source sheet had stopped updating after a
+column was renamed. After the incident, the report added “data last
+updated” at the top and a check that refused to send if the source was
+more than a day old, alerting the owner instead. The details are
+invented for illustration.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each report states the decision it
+supports.</label></li>
+<li><label><input type="checkbox"></input>Reports show the period, data
+freshness and record counts.</label></li>
+<li><label><input type="checkbox"></input>Totals are checked against an
+independent count.</label></li>
+<li><label><input type="checkbox"></input>Layout is stable; distribution lists
+are reviewed quarterly.</label></li>
+<li><label><input type="checkbox"></input>AI summaries use only the report’s
+own numbers and are labelled.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Reports that run on stale data without saying
+so.</strong></li>
+<li><strong>Adding figures nobody uses.</strong></li>
+<li><strong>Trusting an AI summary over the table.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>A report on stale data must say so.</li>
+<li>The table is the record.</li>
+<li>Keep the layout stable.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Add freshness, record counts and a totals check to one scheduled
+report.</p>
+</div>
+</div>
+</div>
+<div class="part-navy">
+<section id="chapter-17-approvals-and-human-steps" class="chapter-open">
+<h1>Chapter 17: Approvals and Human Steps</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 17</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Design an approval queue with context.</li>
+<li>Set time limits and escalation.</li>
+<li>Apply separation of duties for money.</li>
+</ul>
+</div>
+</section>
+<p>Earlier chapters place approval points before customer messages,
+money actions and decisions about people. This chapter shows how to
+design those human steps so that they work in practice: a clear approval
+queue, enough context to decide quickly, time limits and escalation, a
+record of every decision, and separation of duties where money is
+involved.</p>
+<h2 id="the-approval-queue">The approval queue</h2>
+<p>Approvals should arrive in one place the approver checks regularly,
+such as a sheet, a task list or the platform’s own approval feature.
+Each item shows:</p>
+<ul>
+<li>what the automation proposes to do;</li>
+<li>the source data it used, side by side with the proposal;</li>
+<li>any validation warnings;</li>
+<li>the options: approve, reject with a reason, or edit and
+approve.</li>
+</ul>
+<p>The approver should be able to decide most items in under a minute.
+If decisions regularly take longer, the queue is missing context or the
+task is not suited to automation.</p>
+<h2 id="time-limits-and-escalation">Time limits and escalation</h2>
+<p>Decide what happens if nobody acts. For each approval point, set a
+time limit and the action at the limit: remind the approver, pass the
+item to a deputy, or hold it and alert the owner. Never let an item
+proceed automatically because the time ran out, unless the design card
+says that is safe and the owner has approved that rule.</p>
+<h2 id="recording-decisions">Recording decisions</h2>
+<p>Log every decision with the item identifier, the approver, the
+decision, the time and any reason or edit. The record shows who approved
+what if a question arises later, and it is the data for improving the
+automation: if approvers keep making the same edit, the template or the
+rule should change.</p>
+<p><em>Hypothetical example.</em> In a month, an approver handled 120
+drafted invoice reminders: 96 approved unchanged, 18 edited and
+approved, and 6 rejected. The edits were mostly the same correction to a
+payment-terms sentence, so the template was changed. The
+approve-unchanged rate was 96 ÷ 120 = 80 percent before the change; the
+owner will compare it the following month.</p>
+<h2 id="separation-of-duties-for-money">Separation of duties for
+money</h2>
+<p>Where an automation prepares a payment, a refund or a change to bank
+details, the person who requests or prepares it should not be the only
+person who approves it. In a very small business this may mean the owner
+approves what an assistant prepares, or a second person reviews a sample
+afterwards. Changes to supplier bank details deserve particular care:
+confirm them through a known contact method, not the message that
+requested the change. Your accountant can advise on controls suited to
+your size.</p>
+<h2 id="avoiding-approval-fatigue">Avoiding approval fatigue</h2>
+<p>If every item needs approval, approvers start clicking without
+reading. Reduce the load by:</p>
+<ul>
+<li>approving only the items that need it (customer-facing, money,
+exceptions);</li>
+<li>moving low-risk, well-tested items to sample checks once their
+record supports it;</li>
+<li>grouping similar items so they can be checked together.</li>
+</ul>
+<p>Write the rule for moving from full approval to sampling on the
+design card, with the evidence required (for example, no rejections in
+the last 200 items) and the owner’s sign-off.</p>
+<h2 id="testing-human-steps">Testing human steps</h2>
+<p>Add matrix cases for each approval outcome: approve, reject, edit and
+approve, and no action within the time limit. Check that a rejected item
+never proceeds and that the log records each decision.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical property manager automated repair requests to
+contractors, with approval for any job over a set amount. Approvals were
+sent to the manager’s personal email and were often missed during
+holidays, so jobs stalled. The approval queue was moved to a shared task
+list with a deputy, a two-day time limit and an alert to the owner, and
+stalled jobs became rare by the business’s own log. The details are
+invented for illustration.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Approvals arrive in one queue with
+source data and warnings.</label></li>
+<li><label><input type="checkbox"></input>Each approval point has a time limit
+and an escalation action.</label></li>
+<li><label><input type="checkbox"></input>Every decision is logged with
+approver, time and reason.</label></li>
+<li><label><input type="checkbox"></input>Money actions have separation of
+duties.</label></li>
+<li><label><input type="checkbox"></input>The rule for moving to sampling is
+written and approved.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Items that proceed automatically when time runs
+out.</strong></li>
+<li><strong>Approvals without the source data.</strong></li>
+<li><strong>Approving bank-detail changes on the strength of the
+requesting message.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Nothing proceeds because time ran out.</li>
+<li>Repeated edits mean the template should change.</li>
+<li>Move to sampling only on evidence.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Map the approval points in one automation and add time limits,
+escalation and decision logging.</p>
+</div>
+</div>
+</div>
+<div class="part-navy">
+<section id="chapter-18-privacy-and-data-protection-in-automations" class="chapter-open">
+<h1>Chapter 18: Privacy and Data Protection in Automations</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 18</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Map where personal data goes.</li>
+<li>Minimise the data each step receives.</li>
+<li>Cover copies in retention and deletion.</li>
+</ul>
+</div>
+</section>
+<p>Automations move data between systems, often including personal data
+about customers, staff and suppliers. Every new connection is a new
+place where data is copied, stored or processed, sometimes by a provider
+in another country. Data protection laws in many countries set duties
+for how personal data is collected, used, shared, kept and deleted. This
+chapter gives general practices that support those duties. It is not
+legal advice: the rules depend on your country, sector and customers,
+and you should confirm your obligations with a qualified adviser.</p>
+<h2 id="map-where-personal-data-goes">Map where personal data goes</h2>
+<p>Extend the data map (Chapter 2) with three columns for each field: is
+it personal data, which systems receive it, and why. Then draw the flow
+for each automation from intake to storage, including AI steps, logs,
+notifications and backups. Many owners are surprised by how many places
+a single enquiry ends up.</p>
+<h2 id="collect-and-copy-less">Collect and copy less</h2>
+<ul>
+<li>Collect only the fields the purpose needs (Chapter 13).</li>
+<li>Pass only the fields each step needs; a notification needs a record
+identifier, not the full enquiry.</li>
+<li>Use identifiers in logs (Chapter 7).</li>
+<li>Do not send personal data to an AI step unless the task needs it and
+the provider’s terms allow it; redact or replace names where the task
+does not.</li>
+</ul>
+<h2 id="check-each-provider">Check each provider</h2>
+<p>For each platform and app in the flow, record from its own current
+pages, with the date: where data is processed and stored, whether it
+acts as a processor on your behalf and offers terms for that, how it
+handles security, whether content sent to AI features is kept or used
+for training, and how you can delete data. If any answer is unclear, ask
+the provider in writing, and do not send personal data through that step
+until you are satisfied.</p>
+<h2 id="retention-and-deletion">Retention and deletion</h2>
+<p>Decide how long each kind of data is kept, with your adviser, and
+write it on the design card. Automations often leave copies behind: in
+run history, exception lists, notification emails and test sheets.
+Include these in your retention rule and in a deletion routine. When a
+person asks you to delete or correct their data, you need to find every
+copy; the data flow map makes that possible.</p>
+<h2 id="security-basics">Security basics</h2>
+<ul>
+<li>Use minimum access for every connection (Chapter 8).</li>
+<li>Turn on two-step sign-in for every platform account.</li>
+<li>Limit who can see run histories that contain personal data.</li>
+<li>Remove access promptly when people leave.</li>
+</ul>
+<h2 id="when-something-goes-wrong">When something goes wrong</h2>
+<p>If personal data is sent to the wrong person or system, or an account
+is compromised, act quickly: stop the automation, record what happened
+and which data was involved, and take advice on whether you must tell
+the people affected or an authority. Some laws set short time limits for
+notification. Then fix the cause and add a matrix case so it cannot
+recur unnoticed.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical dental clinic mapped the flow for its booking
+automation and found that full booking details, including the reason for
+the visit, were copied into notification emails to three staff members
+and kept in the platform’s run history. The clinic changed notifications
+to show only a booking identifier and time, limited run-history access
+to the practice manager, and set a retention rule for the exception list
+after taking advice. The details are invented for illustration.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The data map marks personal data and
+every system that receives it.</label></li>
+<li><label><input type="checkbox"></input>Each step receives only the fields
+it needs.</label></li>
+<li><label><input type="checkbox"></input>Provider terms are recorded with
+dates; unclear answers are resolved before use.</label></li>
+<li><label><input type="checkbox"></input>Retention covers run histories,
+exception lists and notifications.</label></li>
+<li><label><input type="checkbox"></input>I know the steps to take if data
+goes to the wrong place.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Full personal details in notifications and
+logs.</strong></li>
+<li><strong>Forgetting copies in run history and test
+sheets.</strong></li>
+<li><strong>Sending personal data to an AI step by
+default.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Logs and notifications need identifiers, not details.</li>
+<li>Check provider terms with dates.</li>
+<li>Take advice on legal duties.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Add personal-data columns to one data map and draw the full data
+flow.</p>
+</div>
+</div>
+</div>
+<div class="part-navy">
+<section id="chapter-19-reliability-duplicates-retries-and-reconciliation" class="chapter-open">
+<h1>Chapter 19: Reliability: Duplicates, Retries and Reconciliation</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 19</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Prevent duplicates with identifiers.</li>
+<li>Write retry and partial-failure rules.</li>
+<li>Run a daily reconciliation.</li>
+</ul>
+</div>
+</section>
+<p>Automations run in a world of dropped connections, slow services,
+double clicks and changing records. A reliable automation produces the
+right result once, even when its input arrives twice or a step fails
+halfway. This chapter explains the main reliability problems in plain
+terms and the no-code techniques that handle them: duplicate checks,
+careful retries, handling partial failures, and a daily reconciliation
+that compares what came in with what went out.</p>
+<h2 id="duplicates">Duplicates</h2>
+<p>The same event can reach an automation more than once: a person
+submits a form twice, a trigger fires again after a record is edited, or
+a retry repeats a step that had in fact succeeded. Protect against
+duplicates by:</p>
+<ul>
+<li>giving each incoming record a unique identifier and checking it
+against the destination before creating anything;</li>
+<li>choosing triggers carefully, for example new records only rather
+than new or updated (Chapter 4);</li>
+<li>logging duplicates rather than silently ignoring them, so that a
+rising count is visible.</li>
+</ul>
+<p>An automation that can safely receive the same input twice and
+produce one result is much easier to retry and repair.</p>
+<h2 id="retries">Retries</h2>
+<p>A temporary failure, such as a service that is briefly unavailable,
+often succeeds if tried again. Retry rules should state the number of
+attempts, the wait between them (waiting longer each time is gentler on
+busy services), and what happens after the last attempt: the item goes
+to the exception list and the owner is alerted. Never retry a step that
+failed because of bad data; it will fail again. Check before retrying a
+step that may have partly succeeded, such as sending a message.</p>
+<h2 id="partial-failures">Partial failures</h2>
+<p>When a flow has several steps, a failure in the middle can leave
+things half done: a row created but no notification sent, or a message
+sent but not logged. For each step on the design card, write what state
+the business is in if the flow stops right after it, and how to complete
+or undo the work. Where possible, order steps so that the most important
+record is created first and the log records each step as it
+completes.</p>
+<h2 id="limits-and-timeouts">Limits and timeouts</h2>
+<p>Platforms and apps limit how many requests can be made in a period,
+and how long a step may run. Large batches can hit these limits and fail
+partway. Check the limits on each provider’s own pages, record them on
+the design card, and process large jobs in smaller batches with a log
+line for each.</p>
+<h2 id="daily-reconciliation">Daily reconciliation</h2>
+<p>A reconciliation compares counts at each end. <em>Hypothetical
+example:</em> yesterday the form received 64 submissions. The run log
+shows 64 runs: 59 success, 4 exceptions and 1 duplicate. The enquiry
+sheet gained 59 rows. In = 64; accounted for = 59 + 4 + 1 = 64; rows
+added match successes. If the numbers do not balance, something was lost
+or duplicated, and the reconciliation shows where to look. A simple
+version can itself be automated as a scheduled report (Chapter 16), with
+an alert when the counts differ.</p>
+<h2 id="testing-reliability">Testing reliability</h2>
+<p>Add matrix cases for: the same record sent twice, a record edited
+after creation, a step forced to fail on the first attempt and succeed
+on the second, a step that fails on every attempt, and a batch larger
+than usual. Check the log and the reconciliation after each.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical online craft shop found occasional double
+shipments. The order automation’s trigger fired again when an order was
+edited to add a gift note. The shop changed the trigger to new orders
+only, added a check of the order identifier against the shipping sheet,
+and began a daily reconciliation of orders received against shipping
+rows. Double shipments stopped appearing in its records. The details are
+invented for illustration.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every record has an identifier
+checked before creating anything.</label></li>
+<li><label><input type="checkbox"></input>Retry rules state attempts, waits
+and the final route.</label></li>
+<li><label><input type="checkbox"></input>Each step’s partial-failure state
+and recovery are written.</label></li>
+<li><label><input type="checkbox"></input>Provider limits are recorded; large
+jobs run in batches.</label></li>
+<li><label><input type="checkbox"></input>A daily reconciliation balances
+inputs and outcomes.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Retrying data errors.</strong></li>
+<li><strong>Triggers that fire on updates as well as new
+records.</strong></li>
+<li><strong>No count comparing what came in with what went
+out.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Never retry a data error.</li>
+<li>Every input must be accounted for.</li>
+<li>Batch large jobs.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Add a duplicate check and a daily reconciliation to one
+automation.</p>
+</div>
+</div>
+</div>
+<div class="part-navy">
+<section id="chapter-20-documentation-runbooks-and-handover" class="chapter-open">
+<h1>Chapter 20: Documentation, Runbooks and Handover</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 20</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Keep one folder per automation.</li>
+<li>Write and test a runbook.</li>
+<li>Hand over with a checklist.</li>
+</ul>
+</div>
+</section>
+<p>An automation that only one person understands is a risk to the
+business. If that person is ill, on holiday or leaves, a failure can go
+unnoticed or unfixed for days. Good documentation is short, kept in one
+place, and written for the person who has to act in a hurry. This
+chapter describes the automation folder, the runbook for each
+automation, the access list, and a handover checklist.</p>
+<h2 id="one-folder-per-automation">One folder per automation</h2>
+<p>Keep, for each automation, one folder outside the platform (Chapter
+11) holding:</p>
+<ul>
+<li>the design card (Chapter 3) and data map (Chapter 2);</li>
+<li>the current testing matrix and evidence (Chapter 6);</li>
+<li>the change log (Chapter 9);</li>
+<li>the runbook (below);</li>
+<li>the cost calculation (Chapter 8).</li>
+</ul>
+<p>A portfolio register (Chapter 10) links to each folder.</p>
+<h2 id="the-runbook">The runbook</h2>
+<p>A runbook tells someone what to do when something happens. Keep it to
+one or two pages:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Situation</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pause the automation</td>
+<td>Exact steps, and what happens to new inputs while it is paused</td>
+</tr>
+<tr class="even">
+<td>An alert arrives</td>
+<td>Where to look in the log; the three most common causes and
+fixes</td>
+</tr>
+<tr class="odd">
+<td>The exception list grows</td>
+<td>How to work through it; when to pause</td>
+</tr>
+<tr class="even">
+<td>Restore the previous version</td>
+<td>Steps, and the test to run after restoring (Chapter 9)</td>
+</tr>
+<tr class="odd">
+<td>A connected account stops working</td>
+<td>Who owns the account; how to reconnect with minimum access</td>
+</tr>
+<tr class="even">
+<td>A customer complains about a message or document</td>
+<td>How to find what was sent from the log (Chapter 14)</td>
+</tr>
+</tbody>
+</table>
+<p>Write the runbook in plain steps and test it once: ask someone else
+to pause and restart the automation using only the runbook, and note
+where they hesitate.</p>
+<h2 id="the-access-list">The access list</h2>
+<p>Record who can view, edit and approve each automation, which accounts
+each connection uses, and who owns those accounts. Review it at the
+quarterly review alongside credentials (Chapter 8). The access list is
+what makes it possible to remove a departing person’s access
+completely.</p>
+<h2 id="handover">Handover</h2>
+<p>When ownership of an automation changes, use a checklist:</p>
+<ol type="1">
+<li>The new owner reads the design card, runbook and change log.</li>
+<li>The old and new owners run the weekly check together.</li>
+<li>The new owner pauses and restarts the automation using the
+runbook.</li>
+<li>Connections made with the old owner’s accounts are moved to a
+service account or the new owner’s, with minimum access (Chapter
+8).</li>
+<li>Alerts and approval queues are redirected to the new owner.</li>
+<li>The portfolio register and access list are updated.</li>
+<li>The old owner’s access is removed when the handover is
+complete.</li>
+</ol>
+<h2 id="keeping-documents-current">Keeping documents current</h2>
+<p>Documentation goes out of date quietly. Link updates to events that
+already happen: every change request updates the card and the runbook;
+every quarterly review checks the last-review dates; every incident adds
+its cause and fix to the runbook.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical accountancy practice’s office manager built six
+automations and then left. Two of them used connections made with her
+personal account, which stopped working when her account was closed, and
+nobody knew how to pause the invoice-filing automation that began
+failing. Afterwards, the practice created a folder and runbook for each
+automation, moved every connection to a service account, and added the
+handover checklist to its leaver process. The details are invented for
+illustration.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each automation has a folder with
+card, map, matrix, change log, runbook and cost.</label></li>
+<li><label><input type="checkbox"></input>The runbook was tested by someone
+other than its author.</label></li>
+<li><label><input type="checkbox"></input>An access list records viewers,
+editors, approvers and connection accounts.</label></li>
+<li><label><input type="checkbox"></input>Handover follows the checklist,
+including access removal.</label></li>
+<li><label><input type="checkbox"></input>Documents are updated at every
+change, review and incident.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Connections tied to one person’s account.</strong></li>
+<li><strong>Runbooks nobody has tried.</strong></li>
+<li><strong>Documentation updated only when someone
+remembers.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Connections must not depend on one person.</li>
+<li>A runbook is tested by someone else.</li>
+<li>Update documents at every change.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write a runbook for one automation and ask someone else to pause and
+restore it using only the runbook.</p>
+</div>
+</div>
+</div>
+<div class="part-navy">
+<section id="chapter-21-measuring-value" class="chapter-open">
+<h1>Chapter 21: Measuring Value</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 21</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Measure time, errors, response time and cost before and after.</li>
+<li>Include checking time.</li>
+<li>Report mixed results honestly.</li>
+</ul>
+</div>
+</section>
+<p>Automation is worth doing when it saves time, reduces errors or makes
+the business faster for customers, at a cost that is lower than those
+gains. The only way to know is to measure before and after. This chapter
+sets out a small set of measures, a worked comparison, and how to report
+results honestly, including when they are mixed.</p>
+<h2 id="the-measures">The measures</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Measure</th>
+<th>How to record it</th>
+<th>Before</th>
+<th>After</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Time spent</td>
+<td>Minutes per occurrence × occurrences, from a short log</td>
+<td>Manual handling</td>
+<td>Exceptions, approvals and checks</td>
+</tr>
+<tr class="even">
+<td>Error rate</td>
+<td>Errors found ÷ items handled</td>
+<td>From a sample check</td>
+<td>From the log and complaints</td>
+</tr>
+<tr class="odd">
+<td>Response time</td>
+<td>Time from input to output</td>
+<td>From records or a sample</td>
+<td>From the log</td>
+</tr>
+<tr class="even">
+<td>Running cost</td>
+<td>Platform and app costs per month (Chapter 8)</td>
+<td>Zero or existing tools</td>
+<td>Current plan at current volume</td>
+</tr>
+</tbody>
+</table>
+<p>Measure the “before” figures for one or two weeks before go-live
+(Chapter 1). Measure the “after” figures for at least a month after the
+automation has settled, because the first weeks include extra
+checking.</p>
+<h2 id="a-worked-comparison">A worked comparison</h2>
+<p><em>Hypothetical example.</em> For an invoice-reminder automation
+with an approval point:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Measure</th>
+<th>Before</th>
+<th>After</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Invoices needing reminders per month</td>
+<td>60</td>
+<td>60</td>
+</tr>
+<tr class="even">
+<td>Minutes per reminder</td>
+<td>6 (find invoice, write, send)</td>
+<td>1.5 (review and approve the draft)</td>
+</tr>
+<tr class="odd">
+<td>Total minutes</td>
+<td>60 × 6 = 360</td>
+<td>60 × 1.5 = 90, plus 30 for checks and exceptions = 120</td>
+</tr>
+<tr class="even">
+<td>Reminders sent late (more than 3 days after due)</td>
+<td>18 of 60</td>
+<td>2 of 60</td>
+</tr>
+<tr class="odd">
+<td>Running cost per month</td>
+<td>0</td>
+<td>Within the existing plan</td>
+</tr>
+</tbody>
+</table>
+<p>Time saved is 360 − 120 = 240 minutes, or 4 hours a month. Late
+reminders fell from 30 percent (18 ÷ 60) to about 3 percent (2 ÷ 60).
+Whether payments arrived sooner is a separate question, and needs its
+own measure from payment dates over several months; the reminder data
+does not show it.</p>
+<h2 id="reporting-honestly">Reporting honestly</h2>
+<ul>
+<li>State the period, the volume and how each figure was measured.</li>
+<li>Separate what the data shows from what you expect it to show.</li>
+<li>Include the time spent on checks and exceptions; leaving it out
+overstates the saving.</li>
+<li>Note other changes in the same period, such as a quiet season or a
+new staff member, that could explain part of the difference.</li>
+</ul>
+<h2 id="when-results-are-mixed">When results are mixed</h2>
+<p>An automation may save time and raise errors, or cost more than it
+saves and still reduce late responses. Record the trade-off and decide
+at the portfolio review (Chapter 10) with the owner’s priorities in
+view. Possible decisions include improving the automation, narrowing its
+scope to the cases it handles well, or retiring it.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical recruitment agency measured its candidate-intake
+automation after two months. Handling time fell by about a third, but
+the error rate in candidate records rose, because the AI step
+mislabelled some job categories. Rather than reporting only the time
+saved, the owner recorded both results, added validation against the
+agency’s category list, and measured again the following month. The
+details are invented for illustration.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Baseline figures were measured
+before go-live.</label></li>
+<li><label><input type="checkbox"></input>After figures cover at least a month
+after settling.</label></li>
+<li><label><input type="checkbox"></input>Checking and exception time is
+included.</label></li>
+<li><label><input type="checkbox"></input>Reports separate what the data shows
+from expectations.</label></li>
+<li><label><input type="checkbox"></input>Mixed results are recorded and
+decided at the review.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Claiming savings without a baseline.</strong></li>
+<li><strong>Leaving out checking time.</strong></li>
+<li><strong>Assuming one improvement causes another without measuring
+it.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>No baseline, no claim.</li>
+<li>Separate what the data shows from expectations.</li>
+<li>Decide trade-offs at the review.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Measure the baseline for your next automation for one week before
+building it.</p>
+</div>
+</div>
+</div>
+<div class="part-navy">
+<section id="chapter-22-working-with-a-freelancer-or-developer" class="chapter-open">
+<h1>Chapter 22: Working with a Freelancer or Developer</h1>
+<div class="chapter-tag">
+<p>PART IV · CHAPTER 22</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Brief outside help with the design card.</li>
+<li>Accept work only on the matrix.</li>
+<li>Keep ownership and access with the business.</li>
+</ul>
+</div>
+</section>
+<p>As the portfolio grows, you may hire a freelancer to build no-code
+automations, or hand a complex one to a developer. Outside help can save
+time and add skill, but only if the work is specified clearly, tested
+against your own standard, and handed back in a form you can run without
+them. The method in this book provides most of what you need: the design
+card is the brief, the matrix is the acceptance test, and the folder and
+runbook are the handover.</p>
+<h2 id="write-the-brief-from-the-design-card">Write the brief from the
+design card</h2>
+<p>Give the freelancer the design card, the data map, sample test data
+(synthetic or redacted, never live customer data), the matrix you will
+use to accept the work, and your rules on credentials, logs and
+approvals. State what is not included. Ask for questions in writing
+before work begins, and update the card with the answers.</p>
+<h2 id="agree-how-acceptance-works">Agree how acceptance works</h2>
+<p>Agree in advance that the work is accepted when every case in the
+matrix passes on your test data, with evidence, in your own account. Add
+cases for anything specific to the request. If you pay in stages, link
+each payment to a milestone you can check, such as the first matrix
+pass. Take advice on contract terms where the work is significant.</p>
+<h2 id="keep-ownership-and-access-with-the-business">Keep ownership and
+access with the business</h2>
+<ul>
+<li>The automations should be built in the business’s own platform
+account, not the freelancer’s.</li>
+<li>Give the freelancer their own user access at the lowest level
+needed, never your password (Chapter 8).</li>
+<li>Connections should use the business’s accounts or service
+accounts.</li>
+<li>Remove the freelancer’s access when the work is accepted, or set an
+end date.</li>
+</ul>
+<h2 id="what-to-receive-at-handover">What to receive at handover</h2>
+<ol type="1">
+<li>The updated design card and data map.</li>
+<li>The completed matrix with evidence.</li>
+<li>A runbook covering the situations in Chapter 20.</li>
+<li>A list of every connection, its account and its permissions.</li>
+<li>A note of any limits, costs or provider settings they relied on,
+with the pages and dates.</li>
+</ol>
+<p>Before final acceptance, pause and restore the automation yourself
+using the runbook.</p>
+<h2 id="reviewing-the-work">Reviewing the work</h2>
+<p>You do not need to be a builder to review the work. Check that each
+step on the card exists in the flow, that the log records every run,
+that exception and alert routes work in the forced-failure case, and
+that no credentials appear in any step’s text. An AI tool can help
+compare the card with a written description of the flow, using the
+prompt in Chapter 4.</p>
+<h2 id="when-to-bring-in-a-developer">When to bring in a developer</h2>
+<p>Consider a developer when an automation needs complex logic that the
+no-code builder handles poorly, very high volumes, detailed security
+controls, or connections the platform does not offer. Give the developer
+the same folder. The matrix and the log standard still apply, whatever
+technology they use.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A hypothetical events company hired a freelancer to build a
+supplier-booking automation. The brief was the design card and a
+twelve-case matrix. At the first review, two cases failed: a duplicate
+booking and a missing alert on forced failure. The freelancer fixed
+both, the full matrix passed with evidence in the company’s own account,
+and the company removed the freelancer’s access after paying the final
+milestone. The details are invented for illustration.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The brief includes the card, map,
+synthetic test data and acceptance matrix.</label></li>
+<li><label><input type="checkbox"></input>Acceptance means every case passes,
+with evidence, in my account.</label></li>
+<li><label><input type="checkbox"></input>The work is built in the business’s
+account with personal, minimal access.</label></li>
+<li><label><input type="checkbox"></input>Handover includes card, matrix,
+runbook, connection list and notes.</label></li>
+<li><label><input type="checkbox"></input>The freelancer’s access is removed
+at the end.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Automations built in the freelancer’s own
+account.</strong></li>
+<li><strong>Accepting work on a demonstration instead of the
+matrix.</strong></li>
+<li><strong>No runbook at handover.</strong></li>
+</ul>
+</div>
+<h2 id="closing-note">Closing note</h2>
+<p>No-code automation is a set of ordinary business disciplines applied
+to workflows: clear purpose, clean data, tests, controls, costs and
+review. The tools will change. The method in this book is designed to
+outlast any single product.</p>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Build in the business’s own account.</li>
+<li>Handover includes a runbook.</li>
+<li>Remove access at the end.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Prepare a brief and acceptance matrix for one automation you might
+hand to a freelancer.</p>
+</div>
+</div>
+</div>
+<section id="appendix-visual-guides" class="chapter-open">
+<h1>Appendix: Visual Guides</h1>
 <p>Original diagrams for this edition. They show process logic only and
 contain no data.</p>
 <figure>
 <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDIgMzE0IiB3aWR0aD0iODAyIiBoZWlnaHQ9IjMxNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJBbmF0b215IG9mIGFuIGF1dG9tYXRpb24iPjxkZWZzPjxtYXJrZXIgaWQ9ImFyIiBtYXJrZXJXaWR0aD0iMTAiIG1hcmtlckhlaWdodD0iMTAiIHJlZlg9IjgiIHJlZlk9IjUiIG9yaWVudD0iYXV0byI+PHBhdGggZD0iTTAsMCBMMTAsNSBMMCwxMCB6IiBmaWxsPSIjNEE1MzY2Ii8+PC9tYXJrZXI+PC9kZWZzPjxyZWN0IHdpZHRoPSI4MDIiIGhlaWdodD0iMzE0IiBmaWxsPSIjRkZGRkZGIi8+PHRleHQgeD0iMjQiIHk9IjM0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTciIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxQjJBNEEiPkFuYXRvbXkgb2YgYW4gYXV0b21hdGlvbjwvdGV4dD48dGV4dCB4PSIyNCIgeT0iNTYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzRBNTM2NiI+Rm91ciBwYXJ0cywgd2l0aCBhcHByb3ZhbCB3aGVyZSBtb25leSBvciBjdXN0b21lcnMgYXJlIGludm9sdmVkIChDaGFwdGVyIDEpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI4MCIgd2lkdGg9IjE2NSIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0U4RUZGQiIgc3Ryb2tlPSIjMkY1REJBIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMiIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMyRjVEQkEiPjEuIFRyaWdnZXI8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5UaGUgZXZlbnQgdGhhdCBzdGFydHM8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjE0MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj50aGUgZmxvdy48L3RleHQ+PHJlY3QgeD0iMjE5IiB5PSI4MCIgd2lkdGg9IjE2NSIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0ZERjBFNiIgc3Ryb2tlPSIjRTg3NzJFIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyMzEiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjRTg3NzJFIj4yLiBDaGVjazwvdGV4dD48dGV4dCB4PSIyMzEiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5SZXF1aXJlZCBmaWVsZHMgYW5kPC90ZXh0Pjx0ZXh0IHg9IjIzMSIgeT0iMTQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPmFsbG93ZWQgdmFsdWVzLjwvdGV4dD48cmVjdCB4PSI0MTgiIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRjFFQkZBIiBzdHJva2U9IiM2QjNGQTAiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjQzMCIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiM2QjNGQTAiPjMuIEFjdGlvbjwvdGV4dD48dGV4dCB4PSI0MzAiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5XaGF0IGhhcHBlbnMgbmV4dDsgQUk8L3RleHQ+PHRleHQgeD0iNDMwIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+c3RlcHMgdmFsaWRhdGVkLjwvdGV4dD48cmVjdCB4PSI2MTciIHk9IjgwIiB3aWR0aD0iMTY1IiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRTdGNUVFIiBzdHJva2U9IiMxRThFNUEiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYyOSIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxRThFNUEiPjQuIExvZzwvdGV4dD48dGV4dCB4PSI2MjkiIHk9IjEyNiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5FdmVyeSBydW4gcmVjb3JkZWQ8L3RleHQ+PHRleHQgeD0iNjI5IiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+d2l0aCBhbiBpZGVudGlmaWVyLjwvdGV4dD48bGluZSB4MT0iMTg3IiB5MT0iMTM5LjAiIHgyPSIyMTciIHkyPSIxMzkuMCIgc3Ryb2tlPSIjNEE1MzY2IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXIpIi8+PGxpbmUgeDE9IjM4NiIgeTE9IjEzOS4wIiB4Mj0iNDE2IiB5Mj0iMTM5LjAiIHN0cm9rZT0iIzRBNTM2NiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FyKSIvPjxsaW5lIHgxPSI1ODUiIHkxPSIxMzkuMCIgeDI9IjYxNSIgeTI9IjEzOS4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48L3N2Zz4K" alt="Anatomy of an automation" />
 <figcaption aria-hidden="true">Anatomy of an automation</figcaption>
 </figure>
+</section>
 <figure>
 <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA3MDggNDc4IiB3aWR0aD0iNzA4IiBoZWlnaHQ9IjQ3OCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJUaGUgc3RhbmRhcmQgdGVzdCBjYXNlcyI+PGRlZnM+PG1hcmtlciBpZD0iYXIiIG1hcmtlcldpZHRoPSIxMCIgbWFya2VySGVpZ2h0PSIxMCIgcmVmWD0iOCIgcmVmWT0iNSIgb3JpZW50PSJhdXRvIj48cGF0aCBkPSJNMCwwIEwxMCw1IEwwLDEwIHoiIGZpbGw9IiM0QTUzNjYiLz48L21hcmtlcj48L2RlZnM+PHJlY3Qgd2lkdGg9IjcwOCIgaGVpZ2h0PSI0NzgiIGZpbGw9IiNGRkZGRkYiLz48dGV4dCB4PSIyNCIgeT0iMzQiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzFCMkE0QSI+VGhlIHN0YW5kYXJkIHRlc3QgY2FzZXM8L3RleHQ+PHRleHQgeD0iMjQiIHk9IjU2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM0QTUzNjYiPlJ1biBiZWZvcmUgYW55IGxpdmUgc3dpdGNoLW9uIChDaGFwdGVyIDYpPC90ZXh0PjxyZWN0IHg9IjIwIiB5PSI4MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0U3RjVFRSIgc3Ryb2tlPSIjMUU4RTVBIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMiIgeT0iMTA0IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxRThFNUEiPjEuIE5vcm1hbDwvdGV4dD48dGV4dCB4PSIzMiIgeT0iMTI2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPkEgY29tcGxldGUsIHZhbGlkIHJlY29yZC48L3RleHQ+PHJlY3QgeD0iMjU0IiB5PSI4MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0ZERjBFNiIgc3Ryb2tlPSIjRTg3NzJFIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyNjYiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjRTg3NzJFIj4yLiBNaXNzaW5nIGZpZWxkPC90ZXh0Pjx0ZXh0IHg9IjI2NiIgeT0iMTI2IiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiMxRTI0MzMiPkdvZXMgdG8gdGhlIGV4Y2VwdGlvbjwvdGV4dD48dGV4dCB4PSIyNjYiIHk9IjE0MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5yb3V0ZS48L3RleHQ+PHJlY3QgeD0iNDg4IiB5PSI4MCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0YxRUJGQSIgc3Ryb2tlPSIjNkIzRkEwIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI1MDAiIHk9IjEwNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjNkIzRkEwIj4zLiBEdXBsaWNhdGU8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIxMjYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+T25seSBvbmUgb3V0cHV0OyBkdXBsaWNhdGU8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIxNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+bG9nZ2VkLjwvdGV4dD48cmVjdCB4PSIyMCIgeT0iMjQ0IiB3aWR0aD0iMjAwIiBoZWlnaHQ9IjExOCIgcng9IjEwIiBmaWxsPSIjRThFRkZCIiBzdHJva2U9IiMyRjVEQkEiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyIiB5PSIyNjgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzJGNURCQSI+NC4gSHVtYW4gcm91dGU8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjI5MCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5BcHByb3ZhbCByZXF1ZXN0ZWQ7PC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIzMDYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+bm90aGluZyBzZW50LjwvdGV4dD48cmVjdCB4PSIyNTQiIHk9IjI0NCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxMTgiIHJ4PSIxMCIgZmlsbD0iI0ZCRTlFNyIgc3Ryb2tlPSIjQjMyNjFFIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyNjYiIHk9IjI2OCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjQjMyNjFFIj41LiBGb3JjZWQgZmFpbHVyZTwvdGV4dD48dGV4dCB4PSIyNjYiIHk9IjI5MCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSIjMUUyNDMzIj5GYWlsdXJlIGxvZ2dlZDsgYWxlcnQ8L3RleHQ+PHRleHQgeD0iMjY2IiB5PSIzMDYiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0iIzFFMjQzMyI+c2VudC48L3RleHQ+PGxpbmUgeDE9IjIyMiIgeTE9IjEzOS4wIiB4Mj0iMjUyIiB5Mj0iMTM5LjAiIHN0cm9rZT0iIzRBNTM2NiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FyKSIvPjxsaW5lIHgxPSI0NTYiIHkxPSIxMzkuMCIgeDI9IjQ4NiIgeTI9IjEzOS4wIiBzdHJva2U9IiM0QTUzNjYiIHN0cm9rZS13aWR0aD0iMiIgbWFya2VyLWVuZD0idXJsKCNhcikiLz48bGluZSB4MT0iNTg4LjAiIHkxPSIyMDAiIHgyPSIxMjAuMCIgeTI9IjI0MiIgc3Ryb2tlPSIjNEE1MzY2IiBzdHJva2Utd2lkdGg9IjIiIG1hcmtlci1lbmQ9InVybCgjYXIpIi8+PGxpbmUgeDE9IjIyMiIgeTE9IjMwMy4wIiB4Mj0iMjUyIiB5Mj0iMzAzLjAiIHN0cm9rZT0iIzRBNTM2NiIgc3Ryb2tlLXdpZHRoPSIyIiBtYXJrZXItZW5kPSJ1cmwoI2FyKSIvPjwvc3ZnPgo=" alt="The standard test cases" />
 <figcaption aria-hidden="true">The standard test cases</figcaption>
@@ -1544,33 +4262,112 @@ were not confirmed on the function list in this review.</p>
 <h1 id="appendix-b-case-studies-hypothetical">Appendix B: Case Studies
 (Hypothetical)</h1>
 <p>All case studies are hypothetical. Names, businesses and figures are
-invented to illustrate the method and do not describe real results.</p>
-<h2 id="b1.-a-clinic-builds-an-enquiry-form-intake">B1. A clinic builds
-an enquiry form intake</h2>
+invented to illustrate the method and do not describe real results. Each
+case shows the starting problem, the steps taken with the chapters they
+draw on, the figures in the case’s own records, the result, the risks
+and limitations, and how a person checked the work.</p>
+<h2 id="b1.-a-clinic-builds-an-enquiry-intake">B1. A clinic builds an
+enquiry intake</h2>
 <p><strong>Original problem and existing process.</strong> A
-hypothetical dental clinic built a form-to-sheet intake with required
-fields. A duplicate case and a missing-field case were found in testing
-and fixed. The example is hypothetical.</p>
-<p><strong>Result (hypothetical, in the example’s own record).</strong>
-All eight test cases passed before go-live; one live failure in the
-first month was logged.</p>
-<p><strong>Risks and limitations.</strong> The clinic handles personal
-data and checked its vendor’s terms before use.</p>
-<p><strong>Human verification.</strong> A named person checks each
-output against its source before use.</p>
+hypothetical dental clinic’s receptionist copied web enquiries into a
+sheet by hand, about 70 a week at 3 minutes each: 210 minutes a
+week.</p>
+<p><strong>What it did.</strong> The clinic wrote a data map and design
+card (Chapters 2–3), made the phone and reason fields required on the
+form (Chapter 13), and built the intake on test copies (Chapter 4).
+Notifications showed only an enquiry identifier, not the reason for the
+visit (Chapter 18).</p>
+<p><strong>Test record.</strong> The first matrix run passed 7 of 8
+cases; the duplicate case failed when a patient submitted twice. After a
+check on the submission identifier, the full matrix was re-run and all 8
+passed (Chapter 6).</p>
+<p><strong>Result (hypothetical, in the case’s own record).</strong> In
+the first live month, one run failed when the sheet connection dropped;
+it was retried and alerted as designed. Weekly handling fell to
+exceptions and checks.</p>
+<p><strong>Risks and limitations.</strong> The clinic handles
+health-related personal data, so it checked the platform’s processing
+terms and took advice before go-live.</p>
+<p><strong>Human verification.</strong> The practice manager checked
+every row by hand on the first live day and the weekly log
+thereafter.</p>
 <h2 id="b2.-a-shop-changes-an-automation-safely">B2. A shop changes an
 automation safely</h2>
 <p><strong>Original problem and existing process.</strong> A
-hypothetical shop changed its confirmation message by copying the live
-version, re-running the full matrix, and approving the change. The
-example is hypothetical.</p>
-<p><strong>Result (hypothetical, in the example’s own record).</strong>
-The change passed all cases; the previous version was kept for
-restore.</p>
+hypothetical gift shop wanted to add a delivery-date field to its order
+confirmation messages.</p>
+<p><strong>What it did.</strong> The owner copied the live automation,
+made the change on the copy, and re-ran the full matrix rather than only
+the message case (Chapter 9). The duplicate case failed because the new
+field was not included in the duplicate check; this was fixed and all
+cases were re-run.</p>
+<p><strong>Result.</strong> The change went live as version 1.1 with the
+previous version kept. During the three-day watch period, no failures
+were logged.</p>
 <p><strong>Risks and limitations.</strong> A partial re-test would have
-missed the duplicate case.</p>
-<p><strong>Human verification.</strong> A named person checks each
-output against its source before use.</p>
+missed the duplicate failure, which would have sent some customers two
+confirmations.</p>
+<p><strong>Human verification.</strong> The owner read every
+confirmation sent during the watch period.</p>
+<h2 id="b3.-a-garage-adds-an-ai-labelling-step">B3. A garage adds an AI
+labelling step</h2>
+<p><strong>Original problem and existing process.</strong> A
+hypothetical car-repair garage’s manager sorted service requests by hand
+into five types each morning.</p>
+<p><strong>What it did.</strong> The garage added an AI step that
+returned exactly one of five labels or OTHER, with validation against
+the list and a review queue for anything unclear (Chapter 5). It tested
+30 requests, recorded expected and returned labels, then added two
+example descriptions to the prompt and tested 30 new requests.</p>
+<p><strong>Figures (hypothetical).</strong> First test: 26 of 30 correct
+(86.7%), 2 incorrect, 2 unclear. Second test: 28 of 30 correct (93.3%),
+0 incorrect, 2 unclear routed to review.</p>
+<p><strong>Result.</strong> Labels were used only to sort the morning
+list; no message to customers depended on them.</p>
+<p><strong>Risks and limitations.</strong> Thirty items per test is a
+small sample; the garage set a rule to re-test after any change to the
+prompt or model.</p>
+<p><strong>Human verification.</strong> The manager reviewed every
+unclear item and a weekly sample of ten labelled items.</p>
+<h2 id="b4.-a-florist-fixes-a-silent-report">B4. A florist fixes a
+silent report</h2>
+<p><strong>Original problem and existing process.</strong> A
+hypothetical florist’s daily orders report ran on time for a week while
+its source sheet had stopped updating after a column was renamed.</p>
+<p><strong>What it did.</strong> The report gained a “data last updated”
+line and a refusal to send if the source was more than a day old
+(Chapter 16). A daily reconciliation compared form submissions with rows
+added (Chapter 19), and column names were placed under change control
+(Chapter 12).</p>
+<p><strong>Figures (hypothetical).</strong> In the first reconciliation
+after the fix: 41 submissions in, 38 successes, 2 exceptions and 1
+duplicate: 38 + 2 + 1 = 41, balanced.</p>
+<p><strong>Result.</strong> Two later source problems were caught on the
+day they occurred, by the florist’s own record.</p>
+<p><strong>Risks and limitations.</strong> The reconciliation catches
+lost records, not wrong values; the weekly sample check still
+matters.</p>
+<p><strong>Human verification.</strong> The owner reads the
+reconciliation line each morning before the report.</p>
+<h2 id="b5.-a-practice-hands-over-its-automations">B5. A practice hands
+over its automations</h2>
+<p><strong>Original problem and existing process.</strong> A
+hypothetical accountancy practice’s office manager, who had built six
+automations, gave notice.</p>
+<p><strong>What it did.</strong> Before she left, the practice created a
+folder and runbook for each automation (Chapter 20), moved every
+connection from her personal account to a service account with minimum
+access (Chapter 8), and used the handover checklist. The new owner
+paused and restored each automation using only the runbook.</p>
+<p><strong>Figures (hypothetical).</strong> Six automations handed over;
+two runbooks were corrected after the new owner hesitated at the same
+step; all six restore tests passed.</p>
+<p><strong>Result.</strong> No automation stopped when the leaver’s
+account was closed.</p>
+<p><strong>Risks and limitations.</strong> Runbooks go out of date; the
+practice now updates them at every change request.</p>
+<p><strong>Human verification.</strong> The practice partner signed off
+the access list after the leaver’s access was removed.</p>
 <h1 id="references">References</h1>
 <p>Accessed 28 November 2026. Competitor and platform information is
 recorded in research/COMPETITOR_SCAN.md. Platform features, plans,

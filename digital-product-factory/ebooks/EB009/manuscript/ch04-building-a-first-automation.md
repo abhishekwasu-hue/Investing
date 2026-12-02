@@ -42,6 +42,23 @@ Here is my design card (below) and a description of the flow as I built it. Comp
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
+## A build log
+
+Keep a short build log as you add each step. It shows which steps were tested and helps later when something breaks:
+
+| Step added | Test record | Expected | Actual | Result |
+|---|---|---|---|---|
+| Trigger: new submission | Test enquiry 1 | Flow runs once | Ran once | PASS |
+| Validation of required fields | Test enquiry 2 (no phone) | Goes to exception sheet | Went to exception sheet | PASS |
+| Add row to sheet | Test enquiry 1 | Row with mapped values | Date in wrong time zone | FAIL |
+| Add row (time zone fixed) | Test enquiry 1 | Row with mapped values | As expected | PASS |
+| Notification | Test enquiry 1 | One message with row ID | As expected | PASS |
+| Log step | Test enquiry 1 | One log line | As expected | PASS |
+
+## Triggers that run on a schedule or by checking
+
+Some triggers fire as soon as the event happens; others check for new records at intervals, and the interval may depend on your plan. Read your platform's documentation on how each trigger you use works, and record it on the design card. A checking interval matters when the business needs a quick response, and it affects how duplicates are handled if a record changes between checks (Chapter 19).
+
 ## Hypothetical example
 
 *A hypothetical dog-walking service ("Walk Circle", a fictional name) built a first automation that added form bookings to a sheet and sent the owner a notification. The first test fired twice for one booking because the trigger was set to "new row or updated row". The owner changed the trigger to new rows only, retested, and then switched the live form on for one day with a manual check of every row.*

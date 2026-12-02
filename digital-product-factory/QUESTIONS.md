@@ -118,3 +118,11 @@ Evidence and implementation instructions: reviews/2026-11-29_CHECKPOINT4_EVIDENC
 | EB008-gate | 108 rendered pages; 103 confirmed substantive (strict 97); six short chapter-end box pages visually adjudicated against the current PDF hash; no stranded headings; EPUBCheck 0/0; ZIP and manifest OK; fixtures 118/118. | IMPLEMENTED |
 | Q37 | Readable-page review of EB008 still to be done with the other books. | OPEN |
 | Q-EB008-pronouns | Hypothetical cases use invented characters only; no real persons described. Proposed default: keep. | PROPOSED (reviewer may override) |
+
+## Producer implementation — 2 Dec 2026, EB009 expansion (100-page gate)
+| ID | Implementation and evidence | Status |
+|---|---|---|
+| EB009-expand | Chapters 1–10 deepened with worked tools (candidate scoring and baseline; full enquiry data map and sample record; filled design card; build log and trigger note; AI test table by label and written validation rules; filled matrix with evidence; log summary from the workbook's synthetic log and thresholds; cost at two volumes and cost against value; change log and restore test; filled portfolio register). Twelve chapters added (11 choosing a platform, 12 spreadsheets as a data store, 13 forms, 14 messages, 15 documents and files, 16 scheduled reports, 17 approvals, 18 privacy and data protection, 19 duplicates, retries and reconciliation, 20 documentation and handover, 21 measuring value, 22 working with outside help). Appendix B rewritten with five fuller cases. No platform is named; every platform fact is to be checked on the provider's own dated pages; legal, privacy and contract points are directed to qualified advisers. | IMPLEMENTED |
+| EB009-arith | 53/53 worked figures recomputed (ebooks/EB009/qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md). Aligned before commit: the design card's run volume now matches the cost chapter (440 a month), and the matrix record states 8 passed and 1 not applicable instead of 8 of 8 or 9 of 9. | IMPLEMENTED |
+| EB009-gate | 112 rendered pages; 107 confirmed substantive (strict 95); twelve short pages visually adjudicated against the current PDF hash; no stranded headings; EPUBCheck 0/0; ZIP and manifest OK; fixtures 118/118. | IMPLEMENTED |
+| Q37 | Readable-page review of EB009 still to be done with the other books. | OPEN |

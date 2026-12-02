@@ -88,3 +88,21 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
 Status: UNTESTED in this environment.
+
+## Prompt 10 (source: ch14-message-automations.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here is a message template with merge fields in [square brackets], and five test records. For each record, write the message as it would be sent, and list any merge field that is empty or would produce odd text. Do not change the template wording. Template: [paste] Records: [paste]
+```
+
+Status: UNTESTED in this environment.
+
+## Prompt 11 (source: ch16-scheduled-reports.md)
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write three sentences summarising the table below for the owner. Use only numbers that appear in the table and state each one exactly as written. Do not give reasons or advice. Table: [paste]
+```
+
+Status: UNTESTED in this environment.

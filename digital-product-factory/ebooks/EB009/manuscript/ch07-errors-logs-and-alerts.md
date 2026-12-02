@@ -37,6 +37,22 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 From this run log for the last seven days (run ID, automation, outcome, step), produce a summary table: total runs per automation, count of success, exception, retried and failed outcomes, and the rate of each (show arithmetic). List any automation with no run in the period. Log: [paste]
 ```
 
+## A log summary, worked
+
+The worksheet supplied with this book contains a synthetic log for two automations. The summary a log check produces:
+
+| Automation | Runs | Success | Exception | Retried | Failed |
+|---|---|---|---|---|---|
+| Enquiry intake | 180 | 166 (92.22%) | 9 (5.00%) | 3 (1.67%) | 2 (1.11%) |
+| Availability confirmation | 120 | 101 (84.17%) | 14 (11.67%) | 2 (1.67%) | 3 (2.50%) |
+| **Both** | **300** | **267 (89.00%)** | **23 (7.67%)** | **5 (1.67%)** | **5 (1.67%)** |
+
+*Synthetic data.* Each row's outcomes add up to its runs; the worksheet checks this for every row. The availability confirmation has more than twice the exception rate of the intake, which points to a data problem in its source. The next step is to read its 14 exceptions and group them by reason, not to adjust the threshold.
+
+## Setting the thresholds
+
+Write thresholds on each design card, based on the first month's log rather than a guess. *Hypothetical example:* the intake's exception rate was about 5 percent in its first month, so the owner sets an alert if the weekly rate exceeds 10 percent, or if any exception is older than two working days. The availability confirmation gets a temporary threshold while its data problem is fixed, with a review date.
+
 ## Hypothetical example
 
 *A hypothetical wedding-stationery shop ("Ink & Vow", a fictional name) had an automation that emailed order confirmations. The weekly log check showed three failed runs in one week, all with the same step error: the email service rejected messages with an empty subject. The owner added a default subject, re-ran the three failed records from the exception route, and set an alert for any future failure.*

@@ -34,10 +34,23 @@ From this portfolio register (below), produce a one-page review table: automatio
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
+## A portfolio register, filled in
+
+*Hypothetical example.* A business with four automations at its quarterly review:
+
+| Automation | Status | Exception rate | Monthly cost | Net time saved per month | Decision |
+|---|---|---|---|---|---|
+| Enquiry intake | Live | 5.0% | Within plan | 19.2 h | Keep |
+| Availability confirmation | Live | 11.7% | Within plan | 6 h | Change: fix free-text calendar field |
+| Invoice reminder drafts | Testing | — | — | Not yet measured | Continue testing; approval point stays |
+| Weekly sales summary | Live | 0% | Within plan | 1.5 h | Keep; check totals monthly |
+
+Each decision has a reason taken from the data in the row, and one owner. Decisions are revisited at the next review; nothing stays "under review" indefinitely.
+
+## Choosing the next automation
+
+After the first review, return to the scoring table in Chapter 1. Rescore the remaining candidates with what you have learned: data quality scores often fall once you look closely, and error-cost scores rise when customers are involved. Add one automation at a time, each with the full method.
+
 ## Hypothetical example
 
 *A hypothetical events-hire business ("Stage Crew", a fictional name) completed the 90-day rollout with two live automations: enquiry intake and availability confirmation. The first portfolio review found that the availability confirmation had a higher exception rate than the intake, because one calendar field used free text. The owner changed the field to a fixed list, re-ran the matrix, and kept the automation.*
-
-## Closing note
-
-No-code automation is a set of ordinary business disciplines applied to workflows: clear purpose, clean data, tests, controls, costs and review. The tools will change. The method in this book is designed to outlast any single product.

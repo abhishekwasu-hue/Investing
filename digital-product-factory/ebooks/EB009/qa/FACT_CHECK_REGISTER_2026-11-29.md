@@ -6,11 +6,11 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 
 ## Counts
 
-- Claim-bearing sentences: 6
-- Hypothetical (labelled): 0
+- Claim-bearing sentences: 19
+- Hypothetical (labelled): 4
 - Calculation-tested (tutorial figures): 4
-- Vendor or legal statements, partly checked: 2
-- Unverified: 0
+- Vendor or legal statements, partly checked: 4
+- Unverified: 7
 
 ## Register
 
@@ -22,3 +22,16 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 4 | ap-A-tutorial.md | Enquiry intake failure rate = 1.11%; availability exception rate = 11.67%; H4 = YES. | CALC-TESTED (see fixture report) |
 | 5 | ap-A-tutorial.md | Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. | CALC-TESTED (see fixture report) |
 | 6 | ap-A-tutorial.md | Google's MAX and SUM were not confirmed on the function list in this review. | VENDOR-PARTLY (see note) |
+| 7 | ap-B-case-studies.md | **Figures (hypothetical).** First test: 26 of 30 correct (86.7%), 2 incorrect, 2 unclear. | HYPOTHETICAL |
+| 8 | ap-B-case-studies.md | Second test: 28 of 30 correct (93.3%), 0 incorrect, 2 unclear routed to review. | UNVERIFIED |
+| 9 | ch01-what-no-code-automation-is.md | *Hypothetical example:* 110 enquiries in a week at about 3 minutes each is 330 minutes, or 5.5 hours. | HYPOTHETICAL |
+| 10 | ch05-ai-steps-with-validation.md | 26 of 30 correct is 86.7 percent. | UNVERIFIED |
+| 11 | ch07-errors-logs-and-alerts.md | *Hypothetical example:* the intake's exception rate was about 5 percent in its first month, so the owner sets an alert if the weekly rate exceeds 10 percent, or... | HYPOTHETICAL |
+| 12 | ch08-credentials-and-running-cost.md | *Hypothetical example.* The enquiry intake replaced about 3 minutes of hand copying for each of 440 enquiries a month: 1,320 minutes, or 22 hours. | HYPOTHETICAL |
+| 13 | ch08-credentials-and-running-cost.md | The net time saved is 1,320 − 170 = 1,150 minutes, about 19.2 hours a month, against a monthly platform cost from the calculation above. | UNVERIFIED |
+| 14 | ch17-approvals-and-human-steps.md | The approve-unchanged rate was 96 ÷ 120 = 80 percent before the change; the owner will compare it the following month. | UNVERIFIED |
+| 15 | ch17-approvals-and-human-steps.md | - grouping similar items so they can be checked together. | UNVERIFIED |
+| 16 | ch18-privacy-and-data-protection.md | Data protection laws in many countries set duties for how personal data is collected, used, shared, kept and deleted. | VENDOR-PARTLY (see note) |
+| 17 | ch18-privacy-and-data-protection.md | Some laws set short time limits for notification. | VENDOR-PARTLY (see note) |
+| 18 | ch21-measuring-value.md | Time saved is 360 − 120 = 240 minutes, or 4 hours a month. | UNVERIFIED |
+| 19 | ch21-measuring-value.md | Late reminders fell from 30 percent (18 ÷ 60) to about 3 percent (2 ÷ 60). | UNVERIFIED |

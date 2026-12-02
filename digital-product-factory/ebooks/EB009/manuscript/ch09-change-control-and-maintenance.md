@@ -36,6 +36,23 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
+## A change log, filled in
+
+*Hypothetical example.* The enquiry intake's change log over two quarters:
+
+| Version | Change and reason | Matrix result | Approved | Watch period |
+|---|---|---|---|---|
+| 1.0 | First live version | 8 passed, 1 N/A | Owner | 3 days, no failures |
+| 1.1 | Time zone fix after a near-midnight error | All re-run; passed | Owner | 3 days, no failures |
+| 1.2 | New "preferred tutor" field added to the form | Duplicate case failed; fixed; all re-run, passed | Owner | 3 days, one exception (old form), resolved |
+| 2.0 | AI step added to label the subject of free-text enquiries | Full matrix plus 30-item AI test; passed | Owner | 5 days with every label checked by hand |
+
+The version number rises by a whole number when the automation's behaviour changes significantly (such as adding an AI step), and by a decimal for smaller changes. Whatever scheme you use, write it down and keep to it.
+
+## Restoring a previous version
+
+Test the restore once, before you need it: make a small change on a copy, restore the previous version, and run the normal case. Record how long the restore took and the steps, and add them to the runbook (Chapter 20).
+
 ## Hypothetical example
 
 *A hypothetical pet-grooming booking business ("Groom Diary", a fictional name) changed its confirmation automation to add a new appointment field. The owner made the change on a copy, re-ran all eight cases, and found that the duplicate case failed because the new field was not part of the duplicate check. The check was updated, the full matrix re-run and passed, and the change was approved and deployed.*

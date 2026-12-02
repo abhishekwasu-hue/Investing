@@ -49,6 +49,31 @@ The approval step shows the output next to its source, so the approver can check
 
 Test an AI step with at least twenty real examples, including unclear ones, and record the output for each. Count the correct, incorrect and unclear results. Set the rule for when the step is trusted (for example, no incorrect results in the last fifty items, with unclear items routed to review). Repeat the test after any change to the prompt or the model.
 
+## Reading the test results
+
+*Hypothetical example (continued).* The garage's 30 test requests, recorded by the label the person expected and the label the AI step returned:
+
+| Expected label | Tested | Correct | Incorrect | Unclear |
+|---|---|---|---|---|
+| Brakes | 8 | 8 | 0 | 0 |
+| Engine | 7 | 6 | 1 | 0 |
+| Electrical | 6 | 5 | 0 | 1 |
+| Bodywork | 5 | 5 | 0 | 0 |
+| Other | 4 | 2 | 1 | 1 |
+| **Total** | **30** | **26** | **2** | **2** |
+
+26 of 30 correct is 86.7 percent. The table shows more than the total: both incorrect labels and one unclear label involved "engine" or "other", where customers described symptoms rather than parts. The garage added two example descriptions to the prompt, repeated the full test with 30 new requests, and kept the review queue for anything unclear.
+
+## Validation rules, written out
+
+| Output | Rule | If it fails |
+|---|---|---|
+| Label | Exactly one value from the five labels | Review queue, reason "label not in list" |
+| Extracted date | Valid date, not in the future | Review queue, reason "date invalid" |
+| Extracted amount | Number greater than 0 | Review queue, reason "amount invalid" |
+| Line items and total | Sum of lines equals total, to the cent | Review queue, reason "total mismatch" |
+| Draft message | Contains no placeholder text and no figure not in the input | Approval queue with the difference highlighted |
+
 ## Hypothetical example
 
 *A hypothetical car-repair garage ("Bay Two", a fictional name) used an AI step to label incoming service requests as brakes, engine, electrical, bodywork, or other. In the first test of 30 requests, 26 were labelled correctly, 2 were incorrect, and 2 were marked unclear. The garage routed unclear items and incorrect-risk items to the manager's review, and kept the step for labels only.*

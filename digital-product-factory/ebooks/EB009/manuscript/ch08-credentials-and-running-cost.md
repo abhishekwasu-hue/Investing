@@ -33,6 +33,28 @@ Return the answer as short labelled sections, in plain text.
 
 Compare the monthly cost with the time saved, using the measured time from before and after, net of the checking time. An automation that costs more in platform fees than it saves in time is a decision to review, not automatically to switch off, because it may reduce errors. Record the reason in the decision log.
 
+## Running cost, worked from the worksheet
+
+The worksheet's cost calculator uses synthetic plan figures (example values only, not any platform's prices):
+
+| Item | Normal volume | High volume |
+|---|---|---|
+| Runs per day | 20 | 120 |
+| Days per month | 22 | 22 |
+| Billable steps per run | 4 | 4 |
+| Monthly units | 20 × 22 × 4 = 1,760 | 120 × 22 × 4 = 10,560 |
+| Included units | 2,000 | 2,000 |
+| Units over the plan | 0 | 10,560 − 2,000 = 8,560 |
+| Overage at 0.01 per unit | 0.00 | 85.60 |
+| Plan price | 20.00 | 20.00 |
+| **Monthly cost** | **20.00** | **105.60** |
+
+Volume growth, not the plan price, drives the cost. If the business expects growth, recalculate at the expected volume before committing, and compare with the next plan up on the platform's current price page.
+
+## Cost against value, worked
+
+*Hypothetical example.* The enquiry intake replaced about 3 minutes of hand copying for each of 440 enquiries a month: 1,320 minutes, or 22 hours. After go-live, the owner logs 22 exceptions in the month at about 5 minutes each (110 minutes) and four weekly log checks at 15 minutes each (60 minutes): 170 minutes in all. The net time saved is 1,320 − 170 = 1,150 minutes, about 19.2 hours a month, against a monthly platform cost from the calculation above. Record both figures with the date, and repeat the comparison at each portfolio review (Chapter 10).
+
 ## Hypothetical example
 
 *A hypothetical accountancy-admin service ("Ledger Lane", a fictional name) calculated the monthly units for its document-filing automation: 20 documents a day, 22 working days, 4 billable steps per document, giving 1,760 units a month. The owner read the plan's included units and overage rate on the vendor's page on the day of the calculation and recorded both with the date. The calculation showed the plan's included units were enough for the current volume.*

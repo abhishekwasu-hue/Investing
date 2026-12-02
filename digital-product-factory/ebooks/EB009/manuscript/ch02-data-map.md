@@ -33,6 +33,34 @@ Here is a data map (table below) and ten sample source records. For each record,
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
+## A complete map for an enquiry form
+
+*Hypothetical example.* The map for a tutoring agency's enquiry form:
+
+| Source field | Format in source | Destination field | Format required | Conversion rule | Required? |
+|---|---|---|---|---|---|
+| Name | Text | Contact name | Text, trimmed | Trim spaces | Yes |
+| Email | Text | Email | Valid email | Lower case; reject if no "@" and domain | Yes |
+| Phone | Text | Phone | Digits with country code | Remove spaces and dashes; add the country code if missing | Yes |
+| Subject | Dropdown | Subject code | One of six codes | Map by the subject list | Yes |
+| Year group | Dropdown | Year | Number | Map label to number | Yes |
+| Preferred days | Checkboxes | Days | Comma-separated list | Join selected days | No |
+| Message | Long text | Notes | Text up to 1,000 characters | Trim; cut at 1,000 and flag | No |
+| Submitted at | Date and time | Date received | YYYY-MM-DD | Convert to the business time zone, then to date | Yes |
+
+## Recording the sample check
+
+Apply the map by hand to ten records and record the result for each:
+
+| Record | Fields mapped | Unmapped fields | Result |
+|---|---|---|---|
+| 1–7 | All | None | PASS |
+| 8 | 7 of 8 | Phone: contains letters ("call after 5") | Exception |
+| 9 | All | None | PASS |
+| 10 | 7 of 8 | Subject: "other" typed into a free-text box on an older form | Exception |
+
+Eight of ten records passed. The two exceptions are not errors in the map; they show where the form allows bad input. The fix belongs at the source: a phone field that accepts digits only, and an old form that is retired. Chapter 13 covers form design.
+
 ## Hypothetical example
 
 *A hypothetical property-cleaning business ("Fresh Keys", a fictional name) built its map for a quote-request form. Applying the map by hand to ten records showed that the "postcode" field sometimes contained a city name. The map was updated so that the form asked for postcode in its own field, and the automation was not switched on until the sample passed.*

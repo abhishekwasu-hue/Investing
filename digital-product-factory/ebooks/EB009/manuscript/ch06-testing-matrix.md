@@ -39,6 +39,28 @@ Here is my testing matrix (below) with expected and actual results. For each cas
 Return the answer as short labelled sections, in plain text.
 ```
 
+## A matrix, filled in
+
+*Hypothetical example.* The enquiry intake matrix after the first full run, with the design card's own condition added as case 9:
+
+| # | Case | Expected | Actual | Result | Evidence |
+|---|---|---|---|---|---|
+| 1 | Complete enquiry | Row added; owner notified; log "success" | As expected | PASS | Row ID and log line |
+| 2 | No phone | Exception sheet; no row; log "exception" | As expected | PASS | Exception row |
+| 3 | Date near midnight in another time zone | Date converted to the business time zone | Date one day early | FAIL | Row export |
+| 4 | Submitted twice | One row; duplicate logged | As expected | PASS | Log lines |
+| 5 | Message of 1,200 characters | Notes cut at 1,000 and flagged | As expected | PASS | Row export |
+| 6 | Subject not in list | Exception sheet, "unmapped subject" | As expected | PASS | Exception row |
+| 7 | Human route | Not applicable in version 1 (no approval point) | — | N/A | Card note |
+| 8 | Sheet connection off | Retried 3 times; alert; no partial row | As expected | PASS | Alert and log |
+| 9 | Year group missing | Exception sheet | As expected | PASS | Exception row |
+
+Case 3 failed. After the time zone fix, all cases were re-run, not just case 3, and all passed. A case that does not apply is marked N/A with the reason, never PASS.
+
+## Evidence that someone else can check
+
+A PASS without evidence is an opinion. For each case, keep something another person could inspect: the log line with its run ID, an export of the row, a screenshot of the exception sheet, or the alert message. Store the evidence in one folder per matrix version, named with the automation, the version and the date.
+
 ## Hypothetical example
 
 *A hypothetical dental-practice booking assistant ("Chairside", a fictional name) ran the matrix before go-live. Case 4 (duplicate) failed: the same booking request was added twice when the form was submitted twice. The owner added a check on the request identifier, re-ran all eight cases, and all passed. The live switch-on was made the following day.*

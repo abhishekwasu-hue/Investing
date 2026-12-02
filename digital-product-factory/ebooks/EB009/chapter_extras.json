@@ -9,7 +9,19 @@
   "7": "III",
   "8": "III",
   "9": "III",
-  "10": "IV"
+  "10": "IV",
+  "11": "IV",
+  "12": "IV",
+  "13": "IV",
+  "14": "IV",
+  "15": "IV",
+  "16": "IV",
+  "17": "IV",
+  "18": "IV",
+  "19": "IV",
+  "20": "IV",
+  "21": "IV",
+  "22": "IV"
  },
  "1": {
   "objectives": [
@@ -140,5 +152,161 @@
    "Keep, change, pause or retire, with a reason."
   ],
   "assignment": "Create a portfolio register with one row per automation and record the quarter's decision for each."
+ },
+ "11": {
+  "objectives": [
+   "Write platform requirements before comparing products.",
+   "Check each platform on its own dated pages.",
+   "Run a trial with the full matrix."
+  ],
+  "takeaways": [
+   "A blocker rules a platform out.",
+   "Record 'not stated' rather than assuming.",
+   "Keep the design outside the platform."
+  ],
+  "assignment": "Write your requirements and check two candidate platforms against the question table, recording page addresses and dates."
+ },
+ "12": {
+  "objectives": [
+   "Structure a sheet as a reliable data store.",
+   "Read and write rows by identifier.",
+   "Recognise when to move to a database."
+  ],
+  "takeaways": [
+   "One header row, one record per row, one identifier.",
+   "People and automations should not write the same cells.",
+   "A check sheet shows blanks and duplicates."
+  ],
+  "assignment": "Restructure one sheet used by an automation to the eight rules and add a check sheet."
+ },
+ "13": {
+  "objectives": [
+   "Design form fields to match the data map.",
+   "Write clear confirmations and notices.",
+   "Test and retire forms properly."
+  ],
+  "takeaways": [
+   "Fix data at the source.",
+   "Collect only what has a purpose.",
+   "Close old forms."
+  ],
+  "assignment": "Review one intake form against the field table and test it with five awkward entries."
+ },
+ "14": {
+  "objectives": [
+   "Build message templates with fallbacks.",
+   "Separate service and marketing messages.",
+   "Test messages safely."
+  ],
+  "takeaways": [
+   "Never test on real customers.",
+   "Sensitive messages need approval.",
+   "Log the template version sent."
+  ],
+  "assignment": "Add a fallback for each merge field in one template and test it with your own addresses."
+ },
+ "15": {
+  "objectives": [
+   "Generate documents from locked templates.",
+   "Name and route files by identifier.",
+   "Validate extracted fields."
+  ],
+  "takeaways": [
+   "Keep originals with extracted data.",
+   "Committing documents need approval.",
+   "Read every generated test document."
+  ],
+  "assignment": "Write a naming rule and an extraction validation table for one document automation."
+ },
+ "16": {
+  "objectives": [
+   "Design reports around a decision.",
+   "Show freshness and check totals.",
+   "Use AI summaries safely."
+  ],
+  "takeaways": [
+   "A report on stale data must say so.",
+   "The table is the record.",
+   "Keep the layout stable."
+  ],
+  "assignment": "Add freshness, record counts and a totals check to one scheduled report."
+ },
+ "17": {
+  "objectives": [
+   "Design an approval queue with context.",
+   "Set time limits and escalation.",
+   "Apply separation of duties for money."
+  ],
+  "takeaways": [
+   "Nothing proceeds because time ran out.",
+   "Repeated edits mean the template should change.",
+   "Move to sampling only on evidence."
+  ],
+  "assignment": "Map the approval points in one automation and add time limits, escalation and decision logging."
+ },
+ "18": {
+  "objectives": [
+   "Map where personal data goes.",
+   "Minimise the data each step receives.",
+   "Cover copies in retention and deletion."
+  ],
+  "takeaways": [
+   "Logs and notifications need identifiers, not details.",
+   "Check provider terms with dates.",
+   "Take advice on legal duties."
+  ],
+  "assignment": "Add personal-data columns to one data map and draw the full data flow."
+ },
+ "19": {
+  "objectives": [
+   "Prevent duplicates with identifiers.",
+   "Write retry and partial-failure rules.",
+   "Run a daily reconciliation."
+  ],
+  "takeaways": [
+   "Never retry a data error.",
+   "Every input must be accounted for.",
+   "Batch large jobs."
+  ],
+  "assignment": "Add a duplicate check and a daily reconciliation to one automation."
+ },
+ "20": {
+  "objectives": [
+   "Keep one folder per automation.",
+   "Write and test a runbook.",
+   "Hand over with a checklist."
+  ],
+  "takeaways": [
+   "Connections must not depend on one person.",
+   "A runbook is tested by someone else.",
+   "Update documents at every change."
+  ],
+  "assignment": "Write a runbook for one automation and ask someone else to pause and restore it using only the runbook."
+ },
+ "21": {
+  "objectives": [
+   "Measure time, errors, response time and cost before and after.",
+   "Include checking time.",
+   "Report mixed results honestly."
+  ],
+  "takeaways": [
+   "No baseline, no claim.",
+   "Separate what the data shows from expectations.",
+   "Decide trade-offs at the review."
+  ],
+  "assignment": "Measure the baseline for your next automation for one week before building it."
+ },
+ "22": {
+  "objectives": [
+   "Brief outside help with the design card.",
+   "Accept work only on the matrix.",
+   "Keep ownership and access with the business."
+  ],
+  "takeaways": [
+   "Build in the business's own account.",
+   "Handover includes a runbook.",
+   "Remove access at the end."
+  ],
+  "assignment": "Prepare a brief and acceptance matrix for one automation you might hand to a freelancer."
  }
 }

@@ -146,5 +146,27 @@
    65
   ],
   "notes": "Rendered contact sheet at 50 dpi after the final rebuild, each short page inspected (8, 18, 31, 56, 60, 65): all are chapter-end pages carrying the implementation-checklist, common-mistakes, key-takeaways and practical-assignment boxes, consistent with the EB003 precedent. No stranded headings."
+ },
+ "EB009": {
+  "pdf": "EB009_V2_Premium_Ebook.pdf",
+  "sha256": "01579564c2c9bdf31a0b28cadda3ddebd0cdda8f67a7bfd350837b58be7bcbf0",
+  "reviewed": "2026-12-02",
+  "method": "rendered contact sheets at 40-45 dpi, each page inspected",
+  "exclude": [],
+  "confirmed": [
+   23,
+   34,
+   44,
+   57,
+   61,
+   65,
+   70,
+   82,
+   86,
+   102,
+   103,
+   104
+  ],
+  "notes": "Rendered contact sheets at 45 dpi after the final rebuild, each short page inspected (23, 34, 44, 57, 61, 65, 70, 82, 86, 102, 103, 104): chapter-end pages carry the implementation-checklist, common-mistakes, key-takeaways and practical-assignment boxes; page 102 carries the closing note with boxes; pages 103-104 carry the visual-guide diagrams. Consistent with the EB003 precedent. No stranded headings."
  }
 }

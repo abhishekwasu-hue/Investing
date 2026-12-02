@@ -32,6 +32,27 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Write a design card in the twelve fields below for this automation: [describe trigger and steps in your own words]. Write each step in the form "When [condition], [action] using [data], and record [result] in [log]". Mark any field you cannot complete as TO CONFIRM. Do not add steps not described. Fields: [paste the twelve field names]
 ```
 
+## A design card, filled in
+
+*Hypothetical example.* The card for the enquiry intake:
+
+| Field | Entry |
+|---|---|
+| Name and purpose | Enquiry intake: copy each web enquiry to the enquiry sheet and notify the owner, to remove hand copying (baseline 5.5 hours a week). |
+| Owner | The agency owner. |
+| Trigger | New form submission; expected 80–150 a week. |
+| Steps | 1. When a submission arrives, check required fields using the data map, and record the result in the log. 2. When all required fields pass, add a row to the enquiry sheet using the mapped values, and record the row ID in the log. 3. When the row is added, send the owner a one-line notification with the row ID, and record "notified" in the log. |
+| Data map | Linked: Enquiry intake map, version 2. |
+| AI step | None in version 1. |
+| Human approval points | None: no message goes to the customer. |
+| Errors and logs | Failed validation goes to the exception sheet; a temporary failure is retried 3 times, 5 minutes apart; anything unresolved alerts the owner. Log: run log sheet. |
+| Test record | Matrix version 1: 8 cases passed and 1 not applicable (date recorded on the matrix). |
+| Switch-off step | Turn off the flow in the builder; the form keeps collecting, and new submissions are copied by hand from the form's own response list. |
+| Cost | About 440 runs a month × 3 billable steps = 1,320 units (Chapter 8). |
+| Last review date | Recorded at each quarterly review. |
+
+A person who has never seen the automation could switch it off, explain what it does and check its output from this card alone. That is the test of a good card.
+
 ## Hypothetical example
 
 *A hypothetical bookshop ("Page Turn", a fictional name) wrote a design card for its special-order alert: when a special order arrives, notify the shop assistant and log it. The card's step list showed a missing condition: the alert also fired for orders cancelled before arrival. The condition was added and tested before use.*

@@ -4,7 +4,7 @@ This guide shows a non-programmer how to design, build, test and maintain busine
 
 It assumes you can use a spreadsheet and a few business apps. It does not teach programming. It covers the data map, the trigger and action design, the AI step with its validation, the error and log design, the test matrix, the credentials rule, the running cost, and change control.
 
-**How to use it.** Read Chapters 1–3 before building anything. Build your first automation using Chapter 4, test it with the matrix in Chapter 6, and then use Chapter 10 for the rollout.
+**How to use it.** Read Chapters 1–3 before building anything. Build your first automation using Chapter 4, test it with the matrix in Chapter 6, and then use Chapter 10 for the rollout. Part IV (Chapters 11–22) covers choosing a platform, spreadsheets as a data store, forms, messages, documents, scheduled reports, approvals, privacy, reliability, documentation and handover, measuring value, and working with outside help.
 
 ## How to read the colour system
 
@@ -54,6 +54,7 @@ General educational guidance. Platform features, plans and prices change; check 
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 1: What No-Code Automation Is
 
 ::: {.chapter-tag}
@@ -70,6 +71,7 @@ Learning objectives
 - Decide which steps need a person.
 :::
 
+:::
 
 No-code automation lets you connect business apps so that something happens automatically: a form submission creates a row in a spreadsheet, an invoice reminder is drafted when a payment is late, a new customer enquiry is routed to the right person. You design these connections in a visual builder instead of writing programming code. AI steps, such as classifying a message or drafting a reply, can sit inside the same flow.
 
@@ -99,6 +101,32 @@ Describe every automation in these three parts before you open any tool. If you 
 - Calling an AI step for a bounded task, such as labelling an enquiry from a fixed list.
 
 Tasks that involve money movement, legal decisions or personal judgement need a human step, whether or not they are automated.
+
+## Choosing what to automate: a scoring table
+
+Not every repetitive task is worth automating. Before building, score each candidate process from 1 (low) to 3 (high) on five points, and reverse the score for risk:
+
+| Point | Question |
+|---|---|
+| Frequency | How often does it happen? Daily scores 3; monthly scores 1. |
+| Time per occurrence | How long does it take a person each time? |
+| Data quality | Does the input arrive in a consistent, complete form? |
+| Error cost (reversed) | If the automation gets it wrong, how much harm follows? Low harm scores 3. |
+| Rule clarity | Can the rule be written in one or two plain sentences? |
+
+*Hypothetical example.* An owner scores three candidates:
+
+| Process | Frequency | Time | Data quality | Error cost (reversed) | Rule clarity | Total |
+|---|---|---|---|---|---|---|
+| Copy web enquiries to the sheet | 3 | 2 | 3 | 3 | 3 | 14 |
+| Chase unpaid invoices | 2 | 2 | 2 | 1 | 2 | 9 |
+| Draft replies to complaints | 2 | 3 | 1 | 1 | 1 | 8 |
+
+The enquiry intake scores highest and is the natural first project. Chasing invoices can follow once the method is proven, with an approval point. Complaint replies stay with a person: the data is messy, the rule is unclear and a mistake is costly.
+
+## Measuring the baseline before you build
+
+Record how long the process takes by hand before you automate it, or you will not know whether the automation saved anything. For one or two weeks, note the number of occurrences and the minutes each takes. *Hypothetical example:* 110 enquiries in a week at about 3 minutes each is 330 minutes, or 5.5 hours. Keep this figure with the design card; Chapter 21 compares it with the measured time after go-live.
 
 ## A hypothetical example
 
@@ -154,6 +182,7 @@ Describe one process as trigger, steps and output, and mark every point where a 
 
 
 ::: {.part-royal}
+::: {.chapter-open}
 # Chapter 2: The Data Map
 
 ::: {.chapter-tag}
@@ -170,6 +199,7 @@ Learning objectives
 - Record unmapped values, do not guess.
 :::
 
+:::
 
 Every automation moves data from one place to another, and the most common cause of failure is data that does not match: a field called "phone" in one app and "mobile" in another, a date stored as text, an amount with a currency symbol that a calculation cannot read. A data map records each field, its source, its destination, and the rule that converts it. Building the map before the automation saves most of the debugging later.
 
@@ -210,6 +240,34 @@ Use synthetic or redacted data only: remove names, contact details and account n
 ```
 :::
 
+
+## A complete map for an enquiry form
+
+*Hypothetical example.* The map for a tutoring agency's enquiry form:
+
+| Source field | Format in source | Destination field | Format required | Conversion rule | Required? |
+|---|---|---|---|---|---|
+| Name | Text | Contact name | Text, trimmed | Trim spaces | Yes |
+| Email | Text | Email | Valid email | Lower case; reject if no "@" and domain | Yes |
+| Phone | Text | Phone | Digits with country code | Remove spaces and dashes; add the country code if missing | Yes |
+| Subject | Dropdown | Subject code | One of six codes | Map by the subject list | Yes |
+| Year group | Dropdown | Year | Number | Map label to number | Yes |
+| Preferred days | Checkboxes | Days | Comma-separated list | Join selected days | No |
+| Message | Long text | Notes | Text up to 1,000 characters | Trim; cut at 1,000 and flag | No |
+| Submitted at | Date and time | Date received | YYYY-MM-DD | Convert to the business time zone, then to date | Yes |
+
+## Recording the sample check
+
+Apply the map by hand to ten records and record the result for each:
+
+| Record | Fields mapped | Unmapped fields | Result |
+|---|---|---|---|
+| 1–7 | All | None | PASS |
+| 8 | 7 of 8 | Phone: contains letters ("call after 5") | Exception |
+| 9 | All | None | PASS |
+| 10 | 7 of 8 | Subject: "other" typed into a free-text box on an older form | Exception |
+
+Eight of ten records passed. The two exceptions are not errors in the map; they show where the form allows bad input. The fix belongs at the source: a phone field that accepts digits only, and an old form that is retired. Chapter 13 covers form design.
 
 
 ::: {.example}

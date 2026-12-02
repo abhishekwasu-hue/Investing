@@ -32,3 +32,6 @@ All open owner items are now in ONE document: docs/OWNER_CONFIGURATION_CHECKLIST
 
 ## After Phase 9 (private staging)
 Resolved: 16 (Factory merge — done, `3b22c14`), 30 (merge decision — done). Open and needed for staging only: (A) run the VPS assessment command (docs/VPS_ASSESSMENT.md) and send the output; (B) your staging domain/hostname (`staging.<your-domain>`) and DNS A record; (C) approve docs/PRIVATE_STAGING_CONFIGURATION.md (or state changes); (D) choose the reviewer password when the installer asks; (E) **rotate the exposed Anthropic key** (docs/CREDENTIAL_SECURITY.md) — not done by me.
+
+## After AI reviews (2026-12-02)
+(a) Approve rebuilding EB006/EB010 with the listed fixes. (b) Supply legal fields (entity name, address, CIN/GSTIN, support e-mail/phone, grievance officer, governing-law city, retention periods, seller economics). (c) Confirm the strict grievance clock (24h acknowledge / 7 days resolve). (d) EB010 F2: add primary-verified DPDP dates or keep no-dates wording. (e) Razorpay account + KYC + live keys (owner only).

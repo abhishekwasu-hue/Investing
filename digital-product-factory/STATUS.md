@@ -190,3 +190,7 @@ Older entries in this file are a dated history. Where they conflict with this se
 - EB010: chapters 1–10 deepened; twelve chapters added (customer records, suppliers, stock and dispatch, collections, complaints, responsible marketing, payment safety, cyber security, the accountant, measuring in rupees, second process and location, AI use policy); Appendix B rewritten. 116 rendered pages; 110 confirmed substantive (strict 97). Arithmetic 62/62. EPUBCheck 0/0; ZIP and manifest OK; fixtures 118/118. Specialist package extended (items 8–22); sources I10–I14 recorded.
 - Gate status (confirmed, fails closed): EB001 114, EB002 101, EB003 108, EB004 101, EB005 100, EB006 101, EB007 103, EB008 103, EB009 107, EB010 110 — all PASS.
 - Still open: Q37 readable review of every page; claim verification registers; Q32 title research; specialist gates (EB006 finance, EB010 legal/tax); imprint, USD price and publication (owner).
+
+## 2 Dec 2026: AI specialist reviews implemented (owner decision Q-SPEC-OWNER)
+- EB006 finance: 29 findings implemented; 109 pages, 103 confirmed. EB010 tax (19) and legal (24) findings implemented except the rights-holder name (owner); 119 pages, 112 confirmed. Reviews in reviews/2026-12-02_AI_SPECIALIST_REVIEW_*.md, labelled as AI reviews, not licensed professional reviews.
+- Gate: all ten books PASS. Open: Q37 readable review of every page; claim registers; Q32 titles; imprint, rights holder, USD price and publication (owner).

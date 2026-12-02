@@ -15,7 +15,7 @@ Record every complaint, however small, with: date, customer ID, channel, order o
 | Resolution | Agreed with the customer, recorded in the log |
 | Close | Confirmed with the customer where possible |
 
-Write your own standards to suit your business, tell staff, and keep to them. Where consumer protection rules or platform rules set requirements, such as for marketplace sales, follow those; check them with your adviser or on the platform's own pages.
+Write your own standards to suit your business, tell staff, and keep to them. Where consumer protection rules or platform rules set requirements, such as for marketplace sales, follow those; check them with your adviser or on the platform's own pages. Customers can also take complaints to the government's National Consumer Helpline (1915) or to a consumer commission; a complete complaint log helps you respond.
 
 ## A fair resolution routine
 
@@ -40,7 +40,7 @@ Write a polite reply in [language], under 100 words, to the complaint below. Ack
 
 ## Online reviews
 
-Reply to public reviews politely and briefly, without customer details, and move the conversation to a private channel. Do not post fake reviews or pay for them, and do not ask staff or family to post reviews without saying who they are. Platforms and advertising rules prohibit misleading reviews; check the platform's rules.
+Reply to public reviews politely and briefly, without customer details, and move the conversation to a private channel. Do not post fake reviews or pay for them, and do not ask staff or family to post reviews without saying who they are. Consumer-protection law covers this: for example, the Consumer Protection (E-Commerce) Rules, 2020 forbid a seller on a marketplace from posing as a consumer to post reviews, or from misrepresenting the quality or features of goods or services. Platforms have their own review rules too; check them, and ask your adviser if you are unsure.
 
 ## Measuring service
 

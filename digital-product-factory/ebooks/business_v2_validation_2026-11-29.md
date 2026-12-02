@@ -8,4 +8,4 @@
 | EB007 | 108 | 20051 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
 | EB008 | 108 | 20172 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
 | EB009 | 112 | 19915 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
-| EB010 | 116 | 20937 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+| EB010 | 119 | 22714 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |

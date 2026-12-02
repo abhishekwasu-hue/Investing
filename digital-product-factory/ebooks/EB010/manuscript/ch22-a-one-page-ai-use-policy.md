@@ -10,7 +10,7 @@ As more staff use AI tools, the rules in this book need to be written in one pla
 | 2. Approved tools | The tools staff may use for work, with the account type (business accounts only) |
 | 3. Allowed uses | Drafting replies from approved templates, translating approved texts for review, summarising chats for the order record, extracting document fields for checking |
 | 4. Not allowed | Deciding prices, tax, credit, refunds, hiring or discipline; sending anything to customers without the required check; using personal accounts for business |
-| 5. Data rules | Never paste customer lists, identity numbers, bank details, passwords, one-time codes or payroll data; redact first (Chapter 7) |
+| 5. Data rules | Never paste customer lists, staff details, identity numbers, bank details, passwords, one-time codes or payroll data; redact first (Chapter 7) |
 | 6. Checks | Every customer-facing output is checked by a named person; numbers, dates and promises are checked against the source |
 | 7. Records | Where approved templates, term lists and decisions are kept; how mistakes are logged |
 | 8. Questions and incidents | Who to ask; what to do if something goes wrong (Chapters 17 and 18) |

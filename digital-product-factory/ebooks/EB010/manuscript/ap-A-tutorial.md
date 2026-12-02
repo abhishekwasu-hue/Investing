@@ -33,7 +33,7 @@ Output: the reply, then one line per price quoted, with the card line it comes f
 
 **7. Actual tested output.** Actual local test (worksheet only): LibreOffice headless recalculation, 29 Nov 2026. Normal case: B7, B8, B9 and B10 match (pass). Plan price blank: B10 = INCOMPLETE INPUT (pass). Expected units 400: B7 = 0, B10 = 1,180 (pass). The reply step was NOT run: no model was accessed in this environment.
 
-**8. Common errors and edge cases.** Tax applied twice (once in the plan price and again in the formula) is a common error: B2 must be before tax. A blank input must not produce a cost: the COUNT guard blocks this. The data setting of the assistant: the page read for this review (Anthropic's Model Improvement help page) returned HTTP 404, so this review has NOT verified any Claude setting; check your own account's privacy settings and record what you see.
+**8. Common errors and edge cases.** Tax applied twice (once in the plan price and again in the formula) is a common error: B2 must be before tax. A blank input must not produce a cost: the COUNT guard blocks this. The data setting of the assistant: no vendor's data or training setting was verified for this book, because the vendor help page checked could not be read. Check your own account's privacy and data settings, including any business-plan terms, and record what you see with the date.
 
 **9. Business implementation guidance.** Keep the vendor page and its date next to the sheet. Re-check prices before each renewal.
 

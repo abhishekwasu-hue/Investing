@@ -32,7 +32,7 @@ Fraudulent messages now arrive in Hindi, regional languages and English, often w
 
 ## A small incident plan
 
-Write one page that answers: who to call first (owner, then the person who manages your devices or accounts), how to lock or reset accounts, how to contact your bank, and where to record what happened. Some incidents may have to be reported to authorities such as the national cyber security agency, CERT-In, or may create duties under data-protection law (Chapter 7); ask your adviser which apply to your business, and add the answer to the plan.
+Write one page that answers: who to call first (owner, then the person who manages your devices or accounts), how to lock or reset accounts, how to contact your bank, and where to record what happened. CERT-In, the national cyber security agency, has issued directions (dated 28 April 2022) that require service providers, intermediaries, data centres, body corporates and government organisations to report listed types of cyber incident to CERT-In within 6 hours of noticing them. CERT-In's published answers on these directions say that a "body corporate" includes a company, a firm or a sole proprietorship engaged in commercial or professional activities. The listed incidents include phishing, unauthorised access to systems, data or social media accounts, and data breaches. The directions also contain other duties, such as keeping system logs. An incident may also create duties under data-protection law (Chapter 7). Ask your adviser now how these apply to your business, and write the reporting route (CERT-In's current contact details are on cert-in.org.in) into the plan, so that no time is lost after an incident.
 
 ## A quarterly check
 
@@ -40,7 +40,7 @@ Write one page that answers: who to call first (owner, then the person who manag
 
 ## Hypothetical example
 
-*A hypothetical travel agency's email account was taken over after a staff member reused a password from a leaked shopping site. The attacker sent fake invoices to customers. The owner reset passwords, turned on two-step sign-in for every account, warned customers through a known channel, took advice on reporting, and moved to a password manager for the team. The details are invented for illustration.*
+*A hypothetical travel agency's email account was taken over after a staff member reused a password from a leaked shopping site. The attacker sent fake invoices to customers. The owner reset passwords, turned on two-step sign-in for every account, warned customers through a known channel, took advice on reporting the same day, and moved to a password manager for the team. The details are invented for illustration.*
 
 ## Checklist
 

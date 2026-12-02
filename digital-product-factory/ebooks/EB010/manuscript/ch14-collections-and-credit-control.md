@@ -4,7 +4,7 @@ Selling on credit is normal in Indian business-to-business trade, and late payme
 
 ## Agree terms before the sale
 
-For each credit customer, write down and agree: the credit period, the credit limit, the invoice and payment method, and who to contact about payments on both sides. Record the terms in the customer master (Chapter 11). Terms that were never agreed in writing are hard to enforce politely.
+For each credit customer, write down and agree: the credit period, the credit limit, the invoice and payment method, and who to contact about payments on both sides. Record the terms in the customer master (Chapter 11). Terms that were never agreed in writing are hard to enforce politely. If your business is a registered micro or small enterprise, read "Protections for micro and small suppliers" below before agreeing a credit period.
 
 ## The ageing table
 
@@ -40,7 +40,7 @@ Draft a polite payment reminder in [language], under 80 words, using only these 
 
 ## Protections for micro and small suppliers
 
-If your business is a micro or small enterprise registered under the government's MSME registration, the Micro, Small and Medium Enterprises Development Act, 2006 contains provisions on the time within which buyers must pay registered micro and small suppliers, and on interest for delayed payment. The government's MSME Samadhaan portal provides a channel for applications about delayed payments. Whether these apply to a particular sale, and how, depends on facts such as your registration and the buyer, and on the current text of the law. Read the provisions on an official source and take advice from your accountant or lawyer before relying on them or mentioning them to a customer.
+If your business is a micro or small enterprise registered with the government (currently through Udyam registration; confirm with your adviser), the Micro, Small and Medium Enterprises Development Act, 2006 protects you as a supplier. Under the Act, a buyer must pay by the date agreed in writing, and that period cannot be more than 45 days from the day the buyer accepts, or is treated as accepting, the goods or services; where no period was agreed in writing, payment is due within 15 days of acceptance. A buyer who pays late owes compound interest, with monthly rests, at three times the bank rate notified by the Reserve Bank of India. A dispute about such an amount can be referred to the Micro and Small Enterprises Facilitation Council; the government's MSME Samadhaan portal is the online channel for these applications. The same rules apply to you when you buy from a registered micro or small supplier. Whether they apply to a particular sale depends on facts such as your registration and its date, and the buyer, and on the current text of the law. Read the provisions on an official source and take advice from your accountant or lawyer before relying on them or mentioning them to a customer.
 
 ## When a customer cannot pay
 

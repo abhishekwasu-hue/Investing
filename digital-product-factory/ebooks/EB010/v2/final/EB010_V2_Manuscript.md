@@ -50,7 +50,7 @@ Prompts in this edition have **not** been run against live AI services. Each is 
 
 Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
-General educational guidance. This book is not legal, tax, accounting, insurance, financial or investment advice. Statutory dates, GST invoicing requirements, e-invoicing applicability, data-protection obligations and government scheme terms change; verify them on official sources and with a qualified professional before acting.
+General educational guidance. This book is not legal, tax, accounting, insurance, financial or investment advice. Statutory dates, GST invoicing requirements, e-invoicing applicability, data-protection obligations and government scheme terms change; verify them on official sources and with a qualified professional before acting. Product and service names mentioned in this book, such as WhatsApp, UPI, Excel and Google Sheets, belong to their owners; their mention does not imply endorsement.
 
 *Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
 
@@ -340,10 +340,12 @@ GST, the goods and services tax in India, requires specific information on invoi
 
 ## The routine
 
-1. **Capture:** every sales invoice, purchase bill and expense receipt is captured within a set time (for example, weekly) with a file name and a status (Captured, Drafted, Checked, Filed).
+1. **Capture:** every sales invoice, purchase bill and expense receipt is captured within a set time (for example, weekly) with a file name and a status (Captured, Drafted, Checked, Sent to accountant).
 2. **Draft:** an AI tool may extract fields from a bill or draft an invoice from the order record. The fields are: supplier or customer name and identifiers as they appear on the document, invoice number and date, description, quantities, values, and any tax amounts shown.
 3. **Check:** a person compares each drafted field to the original document. Where net, tax and total do not add up, the document is queried.
-4. **Hand over:** the checked documents go to your accountant in the monthly pack (EB006, Chapter 9), with the query list.
+4. **Hand over:** the checked documents go to your accountant in the monthly pack (Chapter 19), with the query list.
+
+Tax law requires invoices, bills and records to be kept for a period it sets, and longer in some cases. Ask your accountant for your retention period and do not delete any tax document before it ends.
 
 ## Fields to check by hand
 
@@ -352,8 +354,10 @@ GST, the goods and services tax in India, requires specific information on invoi
 - The invoice number sequence, with no gaps or duplicates.
 - Place of supply and any state details as your accountant advises.
 - Tax lines: rate, amount and total, checked by recalculation.
+- The HSN code for goods or the service code, with the number of digits your accountant tells you to show.
+- Whether tax is payable on reverse charge, where your accountant says this applies.
 
-The arithmetic check is simple: net amount plus tax amount must equal the total. The tax rate must be confirmed by your accountant for each product or service, not taken from a tool.
+The arithmetic check is simple: net amount plus tax amount should equal the total, apart from any rounding or other lines printed on the document. A difference you cannot explain goes on the query list. The tax rate must be confirmed by your accountant for each product or service, not taken from a tool.
 
 
 
@@ -363,7 +367,7 @@ Copy-ready prompt — untested in this environment
 :::
 
 ```
-From the document text below, extract these fields exactly as printed: seller name, seller identifier, buyer name, buyer identifier, invoice number, invoice date, description lines, quantity, unit price, taxable value, tax lines (name, rate, amount), total. If a field is not printed, write "NOT PRINTED". Check that taxable value plus tax equals total and write YES or NO. Do not decide any tax rate or treatment. Document: [paste]
+From the document text below, extract these fields exactly as printed: seller name, seller identifier, buyer name, buyer identifier, invoice number, invoice date, description lines, HSN or service code, place of supply, reverse charge (yes/no as printed), quantity, unit price, taxable value, tax lines (name, rate, amount), total. If a field is not printed, write "NOT PRINTED". Check that taxable value plus tax equals total and write YES or NO. Do not decide any tax rate or treatment. Document: [paste]
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 :::
@@ -371,7 +375,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 ## Invoice sequence
 
-Keep one invoice sequence per registration, with no reuse of numbers. A cancelled invoice is recorded as cancelled, not deleted. Changes to an issued invoice follow the procedure your accountant gives you, such as a credit note.
+Keep as few invoice series as you can (one is simplest), as your accountant advises. Each invoice number must be used only once, and the law sets rules on how numbers run and when a new series starts; ask your accountant for yours. A cancelled invoice is recorded as cancelled, not deleted. Changes to an issued invoice follow the procedure your accountant gives you, such as a credit note or a debit note.
 
 ## A document status tracker
 
@@ -382,7 +386,7 @@ Keep a simple tracker with one row per document and its status. At the month end
 | Captured | 0 | 3 | 5 | 8 |
 | Drafted | 0 | 2 | 0 | 2 |
 | Checked | 142 | 61 | 38 | 241 |
-| Filed (sent to accountant) | 0 | 0 | 0 | 0 |
+| Sent to accountant | 0 | 0 | 0 | 0 |
 | **Total** | **142** | **66** | **43** | **251** |
 
 Ten documents are not yet checked (8 captured and 2 drafted). The pack can go to the accountant with those ten listed as pending, or after they are checked; the accountant decides which.
@@ -432,7 +436,7 @@ Warning: common mistakes
 
 
 - **Taking tax rates from an AI tool or a blog.**
-- **Two invoice sequences from two tools.**
+- **Two billing tools issuing numbers without control, so the same number is used twice.**
 - **Deleting cancelled invoices.**
 
 :::
@@ -445,7 +449,7 @@ Key takeaways
 
 - Net plus tax must equal the total for every document.
 - Never take a tax rate from an AI tool or a blog.
-- Keep one invoice sequence per registration.
+- Use each invoice number once, in as few series as your accountant advises.
 :::
 
 ::: {.assignment}
@@ -487,6 +491,8 @@ For every payment received, record: date, amount, payer name as shown, payment m
 
 Cash must be recorded at the time it is received, and banked on a fixed schedule. Keep the cash book separate from the bank reconciliation, and reconcile the cash book to the amount banked.
 
+Income-tax law restricts some large cash receipts and some cash payments. Ask your accountant which limits apply to your business before you accept or pay a large amount in cash.
+
 ## Matching payments to invoices
 
 Matching is the first step, and AI can suggest matches, but the rule is the same as in EB006: the amount must agree, the date must fall within a set window, and the reference should be checked. A payer name that differs from the customer name is a query, not an automatic match, because a family member or an employer may pay on someone else's behalf.
@@ -512,7 +518,7 @@ Reconcile each bank account monthly as in EB006, Chapter 4: bank statement balan
 
 ## Refunds and reversals
 
-A refund sent back by UPI or transfer is a payment out, recorded against the original invoice. Do not net a refund against a new sale without a record. Failed or reversed payments must be recorded, not left unexplained.
+A refund sent back by UPI or transfer is a payment out, recorded against the original invoice. Do not net a refund against a new sale without a record. Failed or reversed payments must be recorded, not left unexplained. If the refund is for returned goods, a price reduction or a deficient service, ask your accountant whether a credit note must be issued; the refund and the credit note are then recorded together.
 
 ## Matching, worked
 
@@ -528,6 +534,8 @@ A refund sent back by UPI or transfer is a payment out, recorded against the ori
 | P6 | 3,540 | UPI | Unknown | None | No match |
 
 Two payments match outright. P4 probably belongs to invoice 1302, but the date is outside the window, so a person confirms it with the customer before marking it paid. P6 is held as unidentified until the payer is traced.
+
+A short payment from a business customer, such as P2, may be tax deducted at source by the customer. Ask the customer for the deduction details, record it separately from the unpaid balance, and give it to your accountant, who checks it against your tax credit statement.
 
 ## Reconciliation, worked
 
@@ -761,7 +769,7 @@ Choosing an AI or business tool for an Indian MSME involves more than the headli
 For each candidate tool, record:
 
 - **Price in rupees** from the vendor's page, with the date and the plan name.
-- **Tax:** whether the displayed price includes tax, and what your invoice will show. Confirm with your accountant.
+- **Tax:** whether the displayed price includes tax, and what your invoice will show. If the vendor bills from outside India, your business may have to pay the GST itself even though the invoice shows no Indian tax. Confirm both with your accountant.
 - **Usage charges:** any charge per message, per document, per user or per transaction.
 - **Currency of billing:** whether you pay in rupees or in another currency, and any conversion charge on your card.
 - **Data:** where data is stored, whether it is used for model training by default, and how to opt out, from the vendor's own terms.
@@ -811,7 +819,7 @@ The worksheet uses example values only, not any vendor's prices: plan price ₹1
 | 650 | (1,000 + 150 × 1.50) × 1.18 = 1,445.50 | 1,400 × 1.18 = 1,652.00 | A |
 | 900 | (1,000 + 400 × 1.50) × 1.18 = 1,888.00 | 1,652.00 | B |
 
-The plans cost the same before tax when 1,000 + 1.50 × (units − 500) = 1,400, that is, at about 767 units. Below that, Plan A is cheaper; above it, up to Plan B's 1,000 included units, Plan B is cheaper. Estimate your volume honestly, including growth, and recalculate when the vendor changes its prices.
+The plans cost the same before tax when 1,000 + 1.50 × (units − 500) = 1,400, that is, at about 767 units. Below that, Plan A is cheaper; above it, up to Plan B's 1,000 included units, Plan B is cheaper. Estimate your volume honestly, including growth, and recalculate when the vendor changes its prices. If your business can claim the tax as input tax credit, your accountant may tell you to compare and budget on the price before tax.
 
 ## The trial record
 
@@ -900,30 +908,32 @@ Learning objectives
 
 :::
 
-India's Digital Personal Data Protection Act, 2023 (the DPDP Act) sets duties for businesses that process digital personal data, including customer and employee information held by a small business. Rules made under the Act set out how those duties are carried out. This chapter explains the practical duties in plain terms, so that you can prepare. It is not legal advice. Commencement dates, the scope of obligations for your business, and any exemption that applies must be confirmed from the official Gazette notifications and with a qualified lawyer before you rely on them.
+India's Digital Personal Data Protection Act, 2023 (the DPDP Act) sets duties for businesses that process digital personal data, including customer and employee information held by a small business. Rules made under the Act set out how those duties are carried out. This chapter explains the practical duties in plain terms, so that you can prepare. It is not legal advice. The Rules were published in the Official Gazette in November 2025 and start in phases. Under rule 1 of the Rules, a few rules applied at once, the rule on consent managers one year after publication, and the rules on most day-to-day duties of businesses (notice, security safeguards, breach intimation, retention, contact details and individuals' rights) eighteen months after publication. The Act has no general exemption for small businesses; it allows the government to exempt some classes of business, including some startups, from certain duties by notification. Confirm the commencement of the Act's own sections, any later amendment and any exemption from the Gazette and with a qualified lawyer before you rely on them.
+
+When the relevant part of the DPDP Act commences, it removes section 43A of the Information Technology Act, 2000, under which earlier rules on protecting sensitive personal data were made. Ask your lawyer which of these rules applies to your business on the day you act.
 
 ## What the Act is about, in practice
 
-The Act concerns personal data: information about an identifiable person that is processed in digital form, or collected in digital form. Practically, a small business processes personal data when it keeps a customer list, takes orders with names and addresses, records staff details, or runs a WhatsApp list of customers.
+The Act concerns personal data: information about an identifiable person that is processed in digital form, or collected in digital form. Practically, a small business processes personal data when it keeps a customer list, takes orders with names and addresses, records staff details, or runs a WhatsApp list of customers. Paper records are covered once they are typed into a sheet or scanned. The Act does not apply to data an individual uses for purely personal or domestic purposes, but a business's customer and staff lists are business use.
 
 Core ideas you should understand and confirm with your adviser:
 
-- **Notice:** telling people what data is collected and why.
+- **Notice:** telling people, in clear and plain language, what data is collected and why; people must be able to read the notice in English or in a language listed in the Eighth Schedule to the Constitution.
 - **Consent or other lawful basis:** the Act sets out the grounds on which personal data may be processed.
 - **Purpose limitation and minimisation:** collect only what the stated purpose requires.
 - **Security safeguards:** reasonable steps to protect data.
-- **Rights of the individual:** to access, correction, erasure and grievance redress, through a channel the business provides.
-- **Breach response:** the duty to inform the authorities and the affected persons in the cases the Act sets out.
+- **Rights of the individual:** to access, correction, completion, updating and erasure, grievance redress, and naming another person to act for them on death or incapacity, through a channel the business provides.
+- **Breach response:** if a personal data breach happens, the Act requires the business to inform the Data Protection Board of India and each affected person. Under the Rules, once in force, the Board is told without delay, a detailed report follows within 72 hours of the business becoming aware of the breach (unless the Board allows longer), and each affected person is told in plain language what happened, what it may mean for them and whom to contact.
 
 ## Practical steps for a small business
 
 1. **List your personal data:** every place names, phone numbers, addresses or identity details are kept (order sheet, WhatsApp groups, payroll, CCTV, the website).
-2. **Write the purpose** for each list, and delete what is not needed for that purpose.
+2. **Write the purpose** for each list. Delete what is not needed for that purpose, after checking with your accountant and lawyer how long each record must be kept: tax, accounting and data-protection rules can each require records to be kept for a period.
 3. **Limit access:** staff see only the data their job needs. Remove access when staff leave.
 4. **Secure the records:** strong passwords, two-factor authentication where offered, device locks, and no sharing of logins.
 5. **Set a channel for requests:** a published way for customers to ask for access, correction or deletion, with a response record.
 6. **Plan a breach response:** who is told, in what order, and how the facts are recorded.
-7. **Check your vendors:** for each tool that holds personal data, read its data terms and its security commitments on its own site, and record the date.
+7. **Check your vendors:** your business stays responsible under the Act for personal data that a vendor, including an AI tool, processes on its behalf, and the Act requires a valid contract with such a vendor. For each tool that holds personal data, read its data terms and its security commitments on its own site, keep a copy of the terms you accepted, and record the date.
 
 ## AI tools and personal data
 
@@ -956,6 +966,8 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 | Fees receipts folder | Names, amounts paid, payment references | Fees records | Owner, accountant | Keep for the period the accountant advises |
 | CCTV recorder | Video of students and staff | Safety | Owner | Write the retention period; restrict access |
 
+**Children's data.** The Act treats anyone under 18 as a child. Before processing a child's personal data, a business must obtain verifiable consent from a parent or lawful guardian, and it must not track or monitor children's behaviour or direct targeted advertising at them. The Rules relax some of these duties for certain classes, such as educational institutions for their educational activities and for children's safety, subject to conditions. A coaching institute, or any business whose customers include children, should confirm with its lawyer how these duties apply.
+
 ## A request log
 
 Record every request from a person about their data:
@@ -965,7 +977,7 @@ Record every request from a person about their data:
 | Recorded | Correction of phone number | Yes, from registered number | Corrected in admissions sheet | Recorded |
 | Recorded | Deletion after leaving | Yes | Deleted from active lists; fee records kept as advised by the accountant, with reason told to the person | Recorded |
 
-The log shows that requests are handled, and how. Response times and the exact duties that apply to you should be confirmed with your lawyer against the Act and the Rules in force.
+The log shows that requests are handled, and how. Once the relevant Rules are in force, a business must publish on its website or app how people can make these requests, and the period within which it will answer grievances; that period cannot be longer than ninety days. Confirm the time limits and the exact duties that apply to you with your lawyer against the Act and the Rules in force.
 
 
 ::: {.example}
@@ -1085,7 +1097,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 ## Protecting trust
 
-Staff who worry that AI will replace them need honest information. State what the tool is for and what decisions remain with people. Record any change in roles in writing, and discuss it with the people affected before it happens.
+Staff who worry that AI will replace them need honest information. State what the tool is for and what decisions remain with people. Record any change in roles in writing, and discuss it with the people affected before it happens. Changes to duties, hours, pay or jobs can be governed by employment law and by each person's terms of employment; take advice from a qualified adviser before making them.
 
 ## A training plan across shifts
 
@@ -1224,7 +1236,7 @@ Keep the scheme's documents, the application, the approval letter, and the condi
 
 ## Reading a loan quote
 
-Before borrowing, write the full cost from the lender's written quote. *Hypothetical example:* a quote for ₹2,40,000 over 36 months states an instalment of ₹7,800 a month. The total repaid is 36 × 7,800 = ₹2,80,800, so the cost of borrowing is 2,80,800 − 2,40,000 = ₹40,800, before any fees stated separately. Compare the monthly instalment with the monthly benefit you have measured (Chapter 20), not the benefit you hope for. Discuss the decision with your banker or accountant.
+Before borrowing, write the full cost from the lender's written quote. *Hypothetical example:* a quote for ₹2,40,000 over 36 months states an instalment of ₹7,800 a month. The total repaid is 36 × 7,800 = ₹2,80,800, so the cost of borrowing is 2,80,800 − 2,40,000 = ₹40,800, before any fees stated separately. Ask the lender for its Key Facts Statement, which shows the annual percentage rate including all charges, and compare lenders on that figure with your banker or accountant. Compare the monthly instalment with the monthly benefit you have measured (Chapter 20), not the benefit you hope for. Discuss the decision with your banker or accountant.
 
 ## A hypothetical example
 
@@ -1485,7 +1497,7 @@ Below is a list of customer rows with names replaced by codes. Identify rows tha
 
 ## Keeping it current
 
-Add new customers on the day of the first order. Review the master monthly: new duplicates, missing languages, customers with no order in a year (contact them or mark inactive). Limit edit access to the staff who need it, and keep version history on.
+Add new customers on the day of the first order. Review the master monthly: new duplicates, missing languages, customers with no order in a year (contact them or mark inactive, and decide with your lawyer whether their data should now be deleted). Limit edit access to the staff who need it, and keep version history on.
 
 
 ::: {.example}
@@ -1572,7 +1584,7 @@ Purchases are where much of an MSME's money goes, and where small errors add up:
 
 ## The supplier list
 
-Keep one supplier list with: supplier ID, name as on bills, contact person, items supplied, agreed rates and validity, payment terms, bank details as verified (see below), the date of verification, and the person who verified them. Billing and registration details are recorded as the supplier's documents show them; your accountant tells you which details your records need.
+Keep one supplier list with: supplier ID, name as on bills, contact person, items supplied, agreed rates and validity, payment terms, bank details as verified (see below), the date of verification, and the person who verified them. Billing and registration details are recorded as the supplier's documents show them; your accountant tells you which details your records need. Record whether each supplier says it is a registered micro or small enterprise. Ask your accountant how this affects when you must pay it, because late payment to such suppliers can have legal and income-tax effects for your business.
 
 ## Comparing quotes
 
@@ -1595,6 +1607,8 @@ For purchases above an amount you set, ask for at least three quotes, or record 
 3. **Match the bill** to the order and the delivery note: quantity, rate and arithmetic (Chapter 3).
 4. **Approve for payment** only when all three agree, or the difference is resolved in writing.
 5. **Pay** by the agreed method, record the reference, and file the documents.
+
+Two points for your accountant: input tax credit on a purchase depends on the supplier having reported the bill and paid the tax, which your accountant checks on the GST portal; and the credit can be reversed if you do not pay the supplier within the period the law sets. Keep the list of unpaid supplier bills up to date so your accountant can check both.
 
 ## Bank details changes
 
@@ -1711,7 +1725,7 @@ Before confirming an order, check the stock register or, for made-to-order goods
 
 ## A simple stock register
 
-For each item: opening quantity, received, sold or used, closing quantity, and a physical count at a set interval. *Hypothetical example:* an item shows opening 240, received 500, sold 610, so the records say 240 + 500 − 610 = 130 should remain. The weekly count finds 124. The difference of 6 is investigated (an unrecorded sample, damage or a counting error) and the cause recorded before the register is adjusted.
+For each item: opening quantity, received, sold or used, closing quantity, and a physical count at a set interval. *Hypothetical example:* an item shows opening 240, received 500, sold 610, so the records say 240 + 500 − 610 = 130 should remain. The weekly count finds 124. The difference of 6 is investigated (an unrecorded sample, damage or a counting error) and the cause recorded before the register is adjusted. Tell your accountant about stock that is lost, damaged, written off or given as samples, because it can change your tax records.
 
 ## Reorder levels
 
@@ -1723,7 +1737,7 @@ Before any parcel leaves:
 
 1. Items and quantities match the order.
 2. The delivery address was confirmed with the customer for this order.
-3. The invoice or delivery document is in the parcel or sent, as your accountant advises.
+3. The invoice, bill of supply or delivery challan that must travel with the goods goes with them, and any e-way bill needed for this movement has been generated before the goods leave. Your accountant tells you which document to use and when an e-way bill is needed.
 4. The tracking or vehicle reference is recorded on the order sheet.
 5. The customer is told, in their language, with the reference and expected date.
 
@@ -1830,7 +1844,7 @@ Selling on credit is normal in Indian business-to-business trade, and late payme
 
 ## Agree terms before the sale
 
-For each credit customer, write down and agree: the credit period, the credit limit, the invoice and payment method, and who to contact about payments on both sides. Record the terms in the customer master (Chapter 11). Terms that were never agreed in writing are hard to enforce politely.
+For each credit customer, write down and agree: the credit period, the credit limit, the invoice and payment method, and who to contact about payments on both sides. Record the terms in the customer master (Chapter 11). Terms that were never agreed in writing are hard to enforce politely. If your business is a registered micro or small enterprise, read "Protections for micro and small suppliers" below before agreeing a credit period.
 
 ## The ageing table
 
@@ -1873,11 +1887,11 @@ Draft a polite payment reminder in [language], under 80 words, using only these 
 
 ## Protections for micro and small suppliers
 
-If your business is a micro or small enterprise registered under the government's MSME registration, the Micro, Small and Medium Enterprises Development Act, 2006 contains provisions on the time within which buyers must pay registered micro and small suppliers, and on interest for delayed payment. The government's MSME Samadhaan portal provides a channel for applications about delayed payments. Whether these apply to a particular sale, and how, depends on facts such as your registration and the buyer, and on the current text of the law. Read the provisions on an official source and take advice from your accountant or lawyer before relying on them or mentioning them to a customer.
+If your business is a micro or small enterprise registered with the government (currently through Udyam registration; confirm with your adviser), the Micro, Small and Medium Enterprises Development Act, 2006 protects you as a supplier. Under the Act, a buyer must pay by the date agreed in writing, and that period cannot be more than 45 days from the day the buyer accepts, or is treated as accepting, the goods or services; where no period was agreed in writing, payment is due within 15 days of acceptance. A buyer who pays late owes compound interest, with monthly rests, at three times the bank rate notified by the Reserve Bank of India. A dispute about such an amount can be referred to the Micro and Small Enterprises Facilitation Council; the government's MSME Samadhaan portal is the online channel for these applications. The same rules apply to you when you buy from a registered micro or small supplier. Whether they apply to a particular sale depends on facts such as your registration and its date, and the buyer, and on the current text of the law. Read the provisions on an official source and take advice from your accountant or lawyer before relying on them or mentioning them to a customer.
 
 ## When a customer cannot pay
 
-Sometimes a good customer is in difficulty. A written payment plan, with dates and amounts, often recovers more than pressure does. Record the plan, follow it, and do not extend new credit until it is complete, unless you decide otherwise for a stated reason.
+Sometimes a good customer is in difficulty. A written payment plan, with dates and amounts, often recovers more than pressure does. Record the plan, follow it, and do not extend new credit until it is complete, unless you decide otherwise for a stated reason. Before you agree a reduced settlement or a discount after the sale, or write off a debt, ask your accountant how to record it, because a credit note or another tax adjustment may be needed.
 
 
 ::: {.example}
@@ -1975,7 +1989,7 @@ Record every complaint, however small, with: date, customer ID, channel, order o
 | Resolution | Agreed with the customer, recorded in the log |
 | Close | Confirmed with the customer where possible |
 
-Write your own standards to suit your business, tell staff, and keep to them. Where consumer protection rules or platform rules set requirements, such as for marketplace sales, follow those; check them with your adviser or on the platform's own pages.
+Write your own standards to suit your business, tell staff, and keep to them. Where consumer protection rules or platform rules set requirements, such as for marketplace sales, follow those; check them with your adviser or on the platform's own pages. Customers can also take complaints to the government's National Consumer Helpline (1915) or to a consumer commission; a complete complaint log helps you respond.
 
 ## A fair resolution routine
 
@@ -1985,7 +1999,7 @@ Write your own standards to suit your business, tell staff, and keep to them. Wh
 4. **Act and confirm** in writing, in the customer's language.
 5. **Fix the cause:** at the monthly review, group complaints by cause and change one thing.
 
-Refunds follow the payment routine in Chapter 4, recorded against the original invoice.
+Refunds follow the payment routine in Chapter 4, recorded against the original invoice, with a credit note where your accountant says one is needed.
 
 ## AI drafts for complaint replies
 
@@ -2007,7 +2021,7 @@ Write a polite reply in [language], under 100 words, to the complaint below. Ack
 
 ## Online reviews
 
-Reply to public reviews politely and briefly, without customer details, and move the conversation to a private channel. Do not post fake reviews or pay for them, and do not ask staff or family to post reviews without saying who they are. Platforms and advertising rules prohibit misleading reviews; check the platform's rules.
+Reply to public reviews politely and briefly, without customer details, and move the conversation to a private channel. Do not post fake reviews or pay for them, and do not ask staff or family to post reviews without saying who they are. Consumer-protection law covers this: for example, the Consumer Protection (E-Commerce) Rules, 2020 forbid a seller on a marketplace from posing as a consumer to post reviews, or from misrepresenting the quality or features of goods or services. Platforms have their own review rules too; check them, and ask your adviser if you are unsure.
 
 ## Measuring service
 
@@ -2098,7 +2112,7 @@ WhatsApp, social media and marketplaces let a small Indian business reach custom
 
 ## Permission first
 
-Send promotional messages only to people who have agreed to receive them, and record the agreement with the date and channel in the customer master (Chapter 11). Make it easy to stop: honour every "stop" at once and record it. Messaging platforms have their own business and commerce policies, including rules on templates, opt-in and what may be promoted; read the current policies on the platform's own pages before using business features, and record the date.
+Send promotional messages only to people who have agreed to receive them, and record the agreement with the date and channel in the customer master (Chapter 11). Make it easy to stop: honour every "stop" at once and record it. Messaging platforms have their own business and commerce policies, including rules on templates, opt-in and what may be promoted. For example, WhatsApp's Business Messaging Policy requires a business to get a person's opt-in before messaging them, and to respect every request to stop or opt out, whether made on or off WhatsApp. Read the current policies on the platform's own pages before using business features, and record the date. Promotional SMS and voice calls are covered by separate regulations of the Telecom Regulatory Authority of India (TRAI) on commercial communications. If you send them, use a provider that follows these regulations, and check the current text on trai.gov.in.
 
 ## Keep promotional and service messages apart
 
@@ -2110,7 +2124,7 @@ Plan a month of posts at once: product posts, customer questions answered, behin
 
 ## Claims you can support
 
-Every claim in a post must be true and something you can show: "handmade" only if it is; "best price" only with evidence; health or safety claims only with proper basis and, where rules require, approvals. India has advertising rules and a self-regulatory code administered by the Advertising Standards Council of India; marketplaces and platforms have their own rules. Check claims against them, and ask an adviser where a claim touches health, safety, finance or comparisons with competitors.
+Every claim in a post must be true and something you can show: "handmade" only if it is; "best price" only with evidence; health or safety claims only with proper basis and, where rules require, approvals. India has advertising rules, including the Central Consumer Protection Authority's guidelines on misleading advertisements and endorsements, and a self-regulatory code administered by the Advertising Standards Council of India; marketplaces and platforms have their own rules. Check claims against them, and ask an adviser where a claim touches health, safety, finance or comparisons with competitors.
 
 ## AI-generated text and images
 
@@ -2240,14 +2254,14 @@ Digital payments have made selling easier for Indian MSMEs, and fraudsters have 
 
 ## Staff training
 
-Train every staff member who handles money with real examples of tricks, in the language they read best, and repeat the training whenever a new trick is reported. Put the five receiving rules on a card at the counter. Make it clear that staff will never be blamed for stopping a payment to check it.
+Train every staff member who handles money with real examples of tricks, in the language they read best, and repeat the training whenever a new trick is reported. Put the five receiving rules on a card at the counter, with the cybercrime helpline number, 1930. Make it clear that staff will never be blamed for stopping a payment to check it.
 
 ## If fraud happens
 
 Act quickly:
 
 1. Contact your bank or payment provider at once through its official channels, and ask what can be done.
-2. Report through the government's cybercrime reporting channels; the national helpline and portal details are published on official government sites.
+2. Report the fraud at once on the national cybercrime helpline, 1930, or on the National Cyber Crime Reporting Portal, cybercrime.gov.in. Reporting quickly can help, where possible, to stop the money from being moved on.
 3. Record what happened: times, amounts, references, messages and the people involved.
 4. Change passwords and remove any access the fraudster may have gained.
 5. Review the routine that allowed it, and train staff on the lesson.
@@ -2383,7 +2397,7 @@ Fraudulent messages now arrive in Hindi, regional languages and English, often w
 
 ## A small incident plan
 
-Write one page that answers: who to call first (owner, then the person who manages your devices or accounts), how to lock or reset accounts, how to contact your bank, and where to record what happened. Some incidents may have to be reported to authorities such as the national cyber security agency, CERT-In, or may create duties under data-protection law (Chapter 7); ask your adviser which apply to your business, and add the answer to the plan.
+Write one page that answers: who to call first (owner, then the person who manages your devices or accounts), how to lock or reset accounts, how to contact your bank, and where to record what happened. CERT-In, the national cyber security agency, has issued directions (dated 28 April 2022) that require service providers, intermediaries, data centres, body corporates and government organisations to report listed types of cyber incident to CERT-In within 6 hours of noticing them. CERT-In's published answers on these directions say that a "body corporate" includes a company, a firm or a sole proprietorship engaged in commercial or professional activities. The listed incidents include phishing, unauthorised access to systems, data or social media accounts, and data breaches. The directions also contain other duties, such as keeping system logs. An incident may also create duties under data-protection law (Chapter 7). Ask your adviser now how these apply to your business, and write the reporting route (CERT-In's current contact details are on cert-in.org.in) into the plan, so that no time is lost after an incident.
 
 ## A quarterly check
 
@@ -2396,7 +2410,7 @@ Practical example (hypothetical)
 :::
 
 
-*A hypothetical travel agency's email account was taken over after a staff member reused a password from a leaked shopping site. The attacker sent fake invoices to customers. The owner reset passwords, turned on two-step sign-in for every account, warned customers through a known channel, took advice on reporting, and moved to a password manager for the team. The details are invented for illustration.*
+*A hypothetical travel agency's email account was taken over after a staff member reused a password from a leaked shopping site. The attacker sent fake invoices to customers. The owner reset passwords, turned on two-step sign-in for every account, warned customers through a known channel, took advice on reporting the same day, and moved to a password manager for the team. The details are invented for illustration.*
 
 :::
 
@@ -2484,8 +2498,11 @@ Write down, with your accountant, who does what:
 | Prepare and file returns | Provides records | Yes |
 | Keep the compliance calendar | Keeps a copy | Provides and updates the dates |
 | Payroll records | Provides attendance and changes | Advises and prepares as agreed |
+| Tax deducted at source on payments the business makes | Deducts and pays as advised | Advises which payments need it; prepares and files the statements |
 
 The calendar of filing dates comes from your accountant, who tracks changes; do not rely on dates from AI tools or old articles.
+
+This division of work does not move legal responsibility. The business remains responsible for the returns filed in its name and for the tax shown in them, even when the accountant prepares and files them. Ask to see each return before it is filed, and keep the accountant's confirmation in the decisions file.
 
 ## The monthly pack
 
@@ -2867,7 +2884,7 @@ As more staff use AI tools, the rules in this book need to be written in one pla
 | 2. Approved tools | The tools staff may use for work, with the account type (business accounts only) |
 | 3. Allowed uses | Drafting replies from approved templates, translating approved texts for review, summarising chats for the order record, extracting document fields for checking |
 | 4. Not allowed | Deciding prices, tax, credit, refunds, hiring or discipline; sending anything to customers without the required check; using personal accounts for business |
-| 5. Data rules | Never paste customer lists, identity numbers, bank details, passwords, one-time codes or payroll data; redact first (Chapter 7) |
+| 5. Data rules | Never paste customer lists, staff details, identity numbers, bank details, passwords, one-time codes or payroll data; redact first (Chapter 7) |
 | 6. Checks | Every customer-facing output is checked by a named person; numbers, dates and promises are checked against the source |
 | 7. Records | Where approved templates, term lists and decisions are kept; how mistakes are logged |
 | 8. Questions and incidents | Who to ask; what to do if something goes wrong (Chapters 17 and 18) |
@@ -3016,7 +3033,7 @@ Output: the reply, then one line per price quoted, with the card line it comes f
 
 **7. Actual tested output.** Actual local test (worksheet only): LibreOffice headless recalculation, 29 Nov 2026. Normal case: B7, B8, B9 and B10 match (pass). Plan price blank: B10 = INCOMPLETE INPUT (pass). Expected units 400: B7 = 0, B10 = 1,180 (pass). The reply step was NOT run: no model was accessed in this environment.
 
-**8. Common errors and edge cases.** Tax applied twice (once in the plan price and again in the formula) is a common error: B2 must be before tax. A blank input must not produce a cost: the COUNT guard blocks this. The data setting of the assistant: the page read for this review (Anthropic's Model Improvement help page) returned HTTP 404, so this review has NOT verified any Claude setting; check your own account's privacy settings and record what you see.
+**8. Common errors and edge cases.** Tax applied twice (once in the plan price and again in the formula) is a common error: B2 must be before tax. A blank input must not produce a cost: the COUNT guard blocks this. The data setting of the assistant: no vendor's data or training setting was verified for this book, because the vendor help page checked could not be read. Check your own account's privacy and data settings, including any business-plan terms, and record what you see with the date.
 
 **9. Business implementation guidance.** Keep the vendor page and its date next to the sheet. Re-check prices before each renewal.
 
@@ -3100,20 +3117,33 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 # References
 
-Accessed 28 November 2026 unless stated. Statistics on Indian MSME AI adoption from the CII–ISB study and the OECD were NOT used: the primary pages could not be read in this production run (HTTP 403). Dates of DPDP Rules commencement were NOT verified at primary level and are not stated in this book. Check the official Gazette, the GST portal and the relevant ministry or public-sector bank pages on the day you act.
+Accessed 28 November 2026 unless stated. Statistics on Indian MSME AI adoption from the CII–ISB study and the OECD were NOT used: the primary pages could not be read in this production run (HTTP 403). The commencement phases of the DPDP Rules are taken from rule 1 of the Rules as published in the Gazette. Check the official Gazette, the GST portal and the relevant ministry or public-sector bank pages on the day you act.
 
 1. Digital Personal Data Protection Act, 2023 (India). Verify the text and its commencement notifications on the official Gazette.
-2. Digital Personal Data Protection Rules, 2025 (India). Secondary coverage reports notification in November 2025; the commencement schedule must be confirmed from the notification itself.
+2. Digital Personal Data Protection Rules, 2025 (India), G.S.R. 846(E), Gazette of India, November 2025. Rule 1 sets the commencement phases; check the Gazette for any later amendment.
 3. World Economic Forum, *Transforming Small Businesses: An AI Playbook for India's MSMEs* (free report). Listed as further reading; no figures from it are used in this book.
+4. Micro, Small and Medium Enterprises Development Act, 2006, sections 15 to 18 (official text on indiacode.nic.in).
+5. CERT-In, Directions under section 70B(6) of the Information Technology Act, 2000, dated 28 April 2022, and CERT-In's FAQs on these directions (cert-in.org.in).
+6. NPCI, BHIM-UPI guidelines, safety check points: "Only sending money requires UPI PIN" (npci.org.in).
+7. Press Information Bureau, "Curbing Cyber Frauds in Digital India", 8 October 2025: national cybercrime helpline 1930 and portal cybercrime.gov.in.
+8. Central Goods and Services Tax Act, 2017 and CGST Rules, 2017 (CBIC consolidated copies): invoice particulars (rule 46), credit and debit notes (section 34), responsibility for returns (section 48), e-way bills and documents in transit (rules 138 and 138A).
 
 # Glossary
 
+**Credit note.** A document a GST-registered supplier issues to reduce the value or tax of an earlier invoice; when one is needed is for your accountant.
+
 **DPDP Act.** The Digital Personal Data Protection Act, 2023, which governs digital personal data in India.
 
+**E-way bill.** An electronic document generated on the GST system before some movements of goods; your accountant tells you when one is needed.
+
 **GST.** Goods and services tax. Rates, registration and invoicing rules must be confirmed with your accountant and the official GST portal.
+
+**Input tax credit.** GST paid on purchases that a registered business may set against the GST it owes, subject to conditions your accountant checks.
 
 **MSME.** Micro, small and medium enterprise, as defined for the purposes concerned; the classification must be confirmed for your business.
 
 **Rate card.** The approved list of prices, minimum orders, delivery terms and validity used for every quote.
+
+**TDS.** Tax deducted at source: tax a payer deducts from certain payments and pays to the government on the payee's behalf.
 
 **UPI.** Unified Payments Interface, a payment method common in India. Records must show the transaction reference and the invoice it settles.

@@ -45,7 +45,7 @@ Below is a list of customer rows with names replaced by codes. Identify rows tha
 
 ## Keeping it current
 
-Add new customers on the day of the first order. Review the master monthly: new duplicates, missing languages, customers with no order in a year (contact them or mark inactive). Limit edit access to the staff who need it, and keep version history on.
+Add new customers on the day of the first order. Review the master monthly: new duplicates, missing languages, customers with no order in a year (contact them or mark inactive, and decide with your lawyer whether their data should now be deleted). Limit edit access to the staff who need it, and keep version history on.
 
 ## Hypothetical example
 

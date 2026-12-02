@@ -30,7 +30,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 ## Protecting trust
 
-Staff who worry that AI will replace them need honest information. State what the tool is for and what decisions remain with people. Record any change in roles in writing, and discuss it with the people affected before it happens.
+Staff who worry that AI will replace them need honest information. State what the tool is for and what decisions remain with people. Record any change in roles in writing, and discuss it with the people affected before it happens. Changes to duties, hours, pay or jobs can be governed by employment law and by each person's terms of employment; take advice from a qualified adviser before making them.
 
 ## A training plan across shifts
 

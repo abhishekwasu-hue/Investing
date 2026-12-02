@@ -4,7 +4,7 @@ WhatsApp, social media and marketplaces let a small Indian business reach custom
 
 ## Permission first
 
-Send promotional messages only to people who have agreed to receive them, and record the agreement with the date and channel in the customer master (Chapter 11). Make it easy to stop: honour every "stop" at once and record it. Messaging platforms have their own business and commerce policies, including rules on templates, opt-in and what may be promoted; read the current policies on the platform's own pages before using business features, and record the date.
+Send promotional messages only to people who have agreed to receive them, and record the agreement with the date and channel in the customer master (Chapter 11). Make it easy to stop: honour every "stop" at once and record it. Messaging platforms have their own business and commerce policies, including rules on templates, opt-in and what may be promoted. For example, WhatsApp's Business Messaging Policy requires a business to get a person's opt-in before messaging them, and to respect every request to stop or opt out, whether made on or off WhatsApp. Read the current policies on the platform's own pages before using business features, and record the date. Promotional SMS and voice calls are covered by separate regulations of the Telecom Regulatory Authority of India (TRAI) on commercial communications. If you send them, use a provider that follows these regulations, and check the current text on trai.gov.in.
 
 ## Keep promotional and service messages apart
 
@@ -16,7 +16,7 @@ Plan a month of posts at once: product posts, customer questions answered, behin
 
 ## Claims you can support
 
-Every claim in a post must be true and something you can show: "handmade" only if it is; "best price" only with evidence; health or safety claims only with proper basis and, where rules require, approvals. India has advertising rules and a self-regulatory code administered by the Advertising Standards Council of India; marketplaces and platforms have their own rules. Check claims against them, and ask an adviser where a claim touches health, safety, finance or comparisons with competitors.
+Every claim in a post must be true and something you can show: "handmade" only if it is; "best price" only with evidence; health or safety claims only with proper basis and, where rules require, approvals. India has advertising rules, including the Central Consumer Protection Authority's guidelines on misleading advertisements and endorsements, and a self-regulatory code administered by the Advertising Standards Council of India; marketplaces and platforms have their own rules. Check claims against them, and ask an adviser where a claim touches health, safety, finance or comparisons with competitors.
 
 ## AI-generated text and images
 

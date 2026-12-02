@@ -1,6 +1,6 @@
 # EB010 specialist review package (tax, GST, legal, privacy), 2026-11-29
 
-**Status: BLOCKED. AI-prepared passage list for a qualified accountant and a lawyer. Not professional review.**
+**Status: CLOSED by owner decision (QUESTIONS.md, Q-SPEC-OWNER, 2 Dec 2026) through AI specialist reviews: reviews/2026-12-02_AI_SPECIALIST_REVIEW_EB010_TAX.md (PASS WITH CORRECTIONS, 19 findings) and reviews/2026-12-02_AI_SPECIALIST_REVIEW_EB010_LEGAL.md (PASS WITH CORRECTIONS, 24 findings). All findings implemented on 2 Dec 2026 except the rights-holder name in LEG-23, which awaits the owner's imprint decision. Not a review by a licensed chartered accountant or lawyer; the book's disclaimer stays.**
 
 ## Tax (accountant)
 1. ch03 GST routines: the book says the tax rate must be confirmed by the accountant for each product. Confirm the wording and that no rate is stated as fact.

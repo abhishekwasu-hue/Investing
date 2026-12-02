@@ -6,7 +6,7 @@ Three separate questions. Passing one does not imply the next.
 
 | Criterion | EB001 | EB002 | EB003 | EB004 | EB005 | EB006 | EB007 | EB008 | EB009 | EB010 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 100 substantive A5 pages (owner definition; strict count in brackets) | PASS (114; strict 0) | PASS (101; strict 0) | PASS (108; strict 0) | PASS (101; strict 0) | PASS (100; strict 0) | PASS (103; strict 0) | PASS (103; strict 0) | PASS (103; strict 0) | PASS (107; strict 0) | PASS (110; strict 0) |
+| 100 substantive A5 pages (owner definition; strict count in brackets) | PASS (114; strict 0) | PASS (101; strict 0) | PASS (108; strict 0) | PASS (101; strict 0) | PASS (100; strict 0) | PASS (103; strict 0) | PASS (103; strict 0) | PASS (103; strict 0) | PASS (107; strict 0) | PASS (112; strict 0) |
 | EPUBCheck 5.4.0 (0 errors / 0 warnings) | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
 | ZIP testzip and release-manifest SHA-256 | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
 | Workbook fixture tests (formulas, boundaries) | PASS (EB001 toolkit recalc, V2.1 QA) | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS | PASS |
@@ -23,7 +23,7 @@ Three separate questions. Passing one does not imply the next.
 | USD pricing evidence (working band) | FAIL (too few fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) | FAIL (too few fetched rows) | FAIL (too few fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) | PASS (band from fetched rows) |
 | Research register (sources with access dates) | PASS | PASS | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | FAIL (competitor scan only) | PASS |
 
-Page counts (PDF): EB001 125, EB002 106, EB003 113, EB004 106, EB005 105, EB006 109, EB007 108, EB008 108, EB009 112, EB010 116
+Page counts (PDF): EB001 125, EB002 106, EB003 113, EB004 106, EB005 105, EB006 109, EB007 108, EB008 108, EB009 112, EB010 119
 
 ## B. External specialist approval (separate gates)
 

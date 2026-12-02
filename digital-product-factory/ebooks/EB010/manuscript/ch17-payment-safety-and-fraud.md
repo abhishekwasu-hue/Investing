@@ -20,14 +20,14 @@ Digital payments have made selling easier for Indian MSMEs, and fraudsters have 
 
 ## Staff training
 
-Train every staff member who handles money with real examples of tricks, in the language they read best, and repeat the training whenever a new trick is reported. Put the five receiving rules on a card at the counter. Make it clear that staff will never be blamed for stopping a payment to check it.
+Train every staff member who handles money with real examples of tricks, in the language they read best, and repeat the training whenever a new trick is reported. Put the five receiving rules on a card at the counter, with the cybercrime helpline number, 1930. Make it clear that staff will never be blamed for stopping a payment to check it.
 
 ## If fraud happens
 
 Act quickly:
 
 1. Contact your bank or payment provider at once through its official channels, and ask what can be done.
-2. Report through the government's cybercrime reporting channels; the national helpline and portal details are published on official government sites.
+2. Report the fraud at once on the national cybercrime helpline, 1930, or on the National Cyber Crime Reporting Portal, cybercrime.gov.in. Reporting quickly can help, where possible, to stop the money from being moved on.
 3. Record what happened: times, amounts, references, messages and the people involved.
 4. Change passwords and remove any access the fraudster may have gained.
 5. Review the routine that allowed it, and train staff on the lesson.

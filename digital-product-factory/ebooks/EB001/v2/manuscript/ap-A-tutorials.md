@@ -145,7 +145,7 @@ Here is my design card (below). List the steps in the order the platform will ru
 Each vendor statement in this appendix was read on the vendor's own page on the date shown. Pages change; read them again before you act.
 
 | Item | Source checked | Date | What it confirmed |
-|---|---|---|---|
+|----------|------------|------|----------------|
 | ChatGPT Business data statement | OpenAI Help Center, "ChatGPT Business overview" | 2 Dec 2026 | "OpenAI won't train on your workspace's data." |
 | Claude consumer model-improvement setting | Anthropic privacy help article 12109829 (privacy.claude.com) | 2 Dec 2026 | Toggle name and location for Free, Pro and Max; commercial products covered separately |
 | Gemini history setting and training | Google Gemini Apps privacy hub (support.google.com/gemini/answer/13594961) | 2 Dec 2026 | "Gemini History"; history used for training depending on settings; work or school accounts may have different terms |

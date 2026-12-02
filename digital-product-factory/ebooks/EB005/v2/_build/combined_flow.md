@@ -1582,10 +1582,10 @@ This chapter turns the operating system into a sequence of steps for a small tea
 
 ## A filled sixty-day plan, with hours
 
-The plan below shows how the four phases might look for a hypothetical four-person team that can give the rollout about 38 hours in total, shared between people: heaviest in the first phase, and about four to five hours a week on average. Record actual hours at each weekly review.
+The plan below shows how the four phases might look for a hypothetical four-person team that can give the rollout about 38 hours in total, shared between people: heaviest in the first phase, and about four to five hours a week on average. The hours column gives the total for each phase. Record actual hours at each weekly review.
 
-| Days | Phase | Main tasks | Team hours (phase total) | Exit evidence |
-|----|--------|--------------------|------|--------------|
+| Days | Phase | Main tasks | Team hours | Exit evidence |
+|-------|---------|-------------------|--------|-------------|
 | 1–15 | Map and agree | System map with gaps, duplicates and waits; roles table; routing rules tested on twenty anonymised enquiries; qualification standard; shared record fields | 14 | Routing test results; agreed roles; three enquiries scored with evidence |
 | 16–30 | Standards and knowledge | Two-week response baseline; tier standards; receipt-reply templates; first ten approved answers; escalation matrix | 10 | Baseline report; published standards; each escalation destination tested |
 | 31–45 | Assistant and handoffs | Assistant job statement and boundary test (if an assistant is used); handoff note template; pipeline stages; first two quality samples | 10 | Twenty test questions reviewed, ten of them boundary cases handed over correctly; handoff notes in use |

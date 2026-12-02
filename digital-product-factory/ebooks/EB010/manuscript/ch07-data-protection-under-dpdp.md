@@ -4,26 +4,26 @@ India's Digital Personal Data Protection Act, 2023 (the DPDP Act) sets duties fo
 
 ## What the Act is about, in practice
 
-The Act concerns personal data: information about an identifiable person that is processed in digital form, or collected in digital form. Practically, a small business processes personal data when it keeps a customer list, takes orders with names and addresses, records staff details, or runs a WhatsApp list of customers.
+The Act concerns digital personal data: information about an identifiable person that was collected in digital form, or collected on paper and then digitised. Practically, a small business processes personal data when it keeps a customer list, takes orders with names and addresses, records staff details, or runs a WhatsApp list of customers.
 
 Core ideas you should understand and confirm with your adviser:
 
 - **Notice:** telling people what data is collected and why.
-- **Consent or other lawful basis:** the Act sets out the grounds on which personal data may be processed.
+- **Consent or a legitimate use:** the Act allows personal data to be processed with the person's consent, or for certain uses it lists (for example, some uses connected with employment). Confirm which applies with your adviser.
 - **Purpose limitation and minimisation:** collect only what the stated purpose requires.
 - **Security safeguards:** reasonable steps to protect data.
-- **Rights of the individual:** to access, correction, erasure and grievance redress, through a channel the business provides.
-- **Breach response:** the duty to inform the authorities and the affected persons in the cases the Act sets out.
+- **Rights of the individual:** to access, correction, erasure and grievance redress, and to nominate another person to exercise these rights, through a channel the business provides.
+- **Breach response:** the duty to inform the Data Protection Board and each affected person when a personal data breach occurs; the Rules set what the notice must contain and the time limits.
 
 ## Practical steps for a small business
 
 1. **List your personal data:** every place names, phone numbers, addresses or identity details are kept (order sheet, WhatsApp groups, payroll, CCTV, the website).
-2. **Write the purpose** for each list, and delete what is not needed for that purpose.
+2. **Write the purpose** for each list. Delete copies you do not need, but do not delete records that the DPDP Rules or another law (for example, tax and accounts laws) require you to keep. Ask your accountant and lawyer how long each record must be kept, and write that period beside the list.
 3. **Limit access:** staff see only the data their job needs. Remove access when staff leave.
 4. **Secure the records:** strong passwords, two-factor authentication where offered, device locks, and no sharing of logins.
 5. **Set a channel for requests:** a published way for customers to ask for access, correction or deletion, with a response record.
 6. **Plan a breach response:** who is told, in what order, and how the facts are recorded.
-7. **Check your vendors:** for each tool that holds personal data, read its data terms and its security commitments on its own site, and record the date.
+7. **Check your vendors:** for each tool that holds personal data, read its data terms and its security commitments on its own site, and record the date. Where a tool processes personal data for you, the Act requires a valid contract with that processor, so keep the vendor's terms and any data-processing terms with the date.
 
 ## AI tools and personal data
 
@@ -39,12 +39,12 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 ## Hypothetical example
 
-*A hypothetical coaching institute ("Learn Bright", a fictional name) kept student details in three places. It listed the personal data, wrote the purpose for each list, deleted two copies that were no longer needed, and set a single email address for access and correction requests. The owner asked a lawyer to confirm the notice wording before it was published.*
+*A hypothetical coaching institute ("Learn Bright", a fictional name) kept student details in three places. It listed the personal data, wrote the purpose for each list, checked with its adviser which records it had to keep, deleted two duplicate copies, and set a single email address for access and correction requests. The owner asked a lawyer to confirm the notice wording before it was published.*
 
 ## Checklist
 
 - [ ] Personal data is listed by place and purpose.
-- [ ] Unneeded copies are deleted.
+- [ ] Duplicate copies are deleted; required records are kept for the period my adviser gives.
 - [ ] Staff access is limited and removed when staff leave.
 - [ ] A request channel and a breach response exist, with the wording checked by a lawyer.
 - [ ] Vendor data terms are recorded with the date.

@@ -42,15 +42,15 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+The prompts in this book have been checked for structure only. They were not run against live AI services by the author. Test each on synthetic data and record your own results before relying on it.
 
 # Copyright and disclaimer
 
 Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
-General educational guidance only. Not tax, accounting, legal or financial advice. Tax rules, accounting standards and reporting obligations differ by jurisdiction and change. Consult a qualified accountant or tax adviser before filing, before preparing statutory accounts, and before any tax decision.
+General educational guidance only. Not accounting, tax, legal or financial advice. Not reviewed or endorsed by any accountancy body or tax authority. Tax rules, accounting standards and reporting obligations differ by jurisdiction and change. Consult a qualified accountant or tax adviser before filing, before preparing statutory accounts, and before any tax decision.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}

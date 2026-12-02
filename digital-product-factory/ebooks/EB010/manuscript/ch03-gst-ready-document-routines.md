@@ -13,7 +13,7 @@ GST, the goods and services tax in India, requires specific information on invoi
 
 - Your business name, address and identifiers exactly as registered.
 - The customer's identifiers, where the invoice type requires them.
-- The invoice number sequence, with no gaps or duplicates.
+- The invoice number: consecutive, unique for the financial year, no duplicates; explain any gap.
 - Place of supply and any state details as your accountant advises.
 - Tax lines: rate, amount and total, checked by recalculation.
 
@@ -28,7 +28,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 ## Invoice sequence
 
-Keep one invoice sequence per registration, with no reuse of numbers. A cancelled invoice is recorded as cancelled, not deleted. Changes to an issued invoice follow the procedure your accountant gives you, such as a credit note.
+Give every invoice a number that is consecutive and unique within the financial year, with no reuse. The rules allow one or more series; ask your accountant which series your business should use. A cancelled invoice is recorded as cancelled, not deleted. Changes to an issued invoice follow the procedure your accountant gives you, such as a credit note.
 
 ## Hypothetical example
 
@@ -44,5 +44,5 @@ Keep one invoice sequence per registration, with no reuse of numbers. A cancelle
 ## Common mistakes
 
 - **Taking tax rates from an AI tool or a blog.**
-- **Two invoice sequences from two tools.**
+- **The same invoice number issued from two different tools.**
 - **Deleting cancelled invoices.**

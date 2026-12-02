@@ -10,11 +10,13 @@ Invoices must follow the invoicing rules that apply in your jurisdiction. Those 
 
 ## The aging report
 
-An aging report groups unpaid invoices by how long they have been overdue. A simple version has four buckets: current, 1–30 days overdue, 31–60 days, and over 60 days. The report answers two questions: how much is owed, and how old is it.
+An aging report groups unpaid invoices by how long they have been overdue. One common convention uses four buckets (it is a management convention, not a legal rule): current, 1–30 days overdue, 31–60 days, and over 60 days. "Current" means not yet due. The report answers two questions: how much is owed, and how old is it.
 
 The worksheet in this package (EB006_reconciliation_and_aging.xlsx) calculates days overdue and the bucket totals with formulas. Check the total equals the sum of the open invoices.
 
 ## Collection routine
+
+A suggested schedule, to adapt to your terms and customers:
 
 1. Send the invoice on the day it is issued.
 2. Send a friendly reminder on the due date plus one day.
@@ -22,7 +24,7 @@ The worksheet in this package (EB006_reconciliation_and_aging.xlsx) calculates d
 4. At 30 days overdue, stop automated reminders and review the account personally.
 5. Record every contact in the account's notes.
 
-Reminders should state only facts from the invoice: number, amount, due date and payment method. Late fees or interest may be charged only if your written terms state them, and the rules on them vary by jurisdiction.
+Reminders should state only facts from the invoice: number, amount, due date and payment method. Late fees or interest should be stated in your written terms. In some jurisdictions the law also gives interest or other rights on late payment regardless of the terms (for example, in India the MSMED Act 2006 gives micro and small enterprise suppliers statutory interest on delayed payments, and late payment to such suppliers can have tax consequences). Ask your accountant which rules apply to you before adding or waiving charges.
 
 **Prompt (untested in this environment):**
 
@@ -50,4 +52,4 @@ A debt may be written off only when the decision is made by the owner, recorded 
 
 - **Editing a sent invoice instead of issuing a credit note.**
 - **Automated reminders for disputed invoices.**
-- **Late fees not stated in the terms.**
+- **Late fees that are not in the terms, or that ignore local late-payment law.**

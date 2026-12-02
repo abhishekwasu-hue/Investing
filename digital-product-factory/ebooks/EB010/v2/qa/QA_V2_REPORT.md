@@ -6,19 +6,21 @@ Fact-check register (claim level, INCOMPLETE): ebooks/EB010/qa/FACT_CHECK_REGIST
 
 Legal and tax gate (external approval, separate): no tax or legal reviewer has checked the GST, invoice, privacy or disclaimer text. Package: ebooks/EB010/qa/SPECIALIST_REVIEW_PACKAGE_2026-11-29.md (not an approval).
 
+AI-review fixes F1-F13 applied 2 Dec 2026 (see digital-marketplace/docs/ai-review/EB010_FIXES_APPLIED.md); rebuilt with ebooks/EB010/build_eb010.py. This is an AI review, not a lawyer or accountant review.
+
 Status: build complete from the validated business template; NOT approved for sale or publication. Owner approval and human editorial review pending.
 
 ## Measured results
 | Check | Result |
 |---|---|
-| PDF pages | 48 |
-| Words (PDF text) | 8481 |
+| PDF pages | 49 (2 cover pages, 1 TOC page, 2 reference/glossary pages; ~44 substantive) |
+| Words (PDF text) | 8634 |
 | 'undefined' text in PDF | False |
 | Orphaned labels (rule-based, end of page) | 0 |
 | Stray ':::' artefacts in PDF text | 0 |
-| EPUBCheck 5.4.0 | 0 errors/0 warnings (fatal 0) |
-| ZIP integrity (testzip) | OK (13 entries) |
-| Release manifest hashes | OK (10 checked) |
+| EPUBCheck | NOT re-run after the 2 Dec 2026 fixes (no EPUBCheck jar available offline; running a downloaded jar was refused by the environment). Earlier build: 0 errors/0 warnings (EPUBCheck 5.4.0). Structural check after fixes: zip OK, all 30 XML/XHTML/SVG entries well-formed. |
+| ZIP integrity (testzip) | OK (13 entries; only the guarded V2 worksheet is packaged) |
+| Release manifest hashes | OK (10 checked, sha256sum -c) |
 | Static prompt check (rule-based, NOT live model tests) | Total prompts checked (static): 9; pass (static): 9; review: 0 |
 
 ## Not done for this book

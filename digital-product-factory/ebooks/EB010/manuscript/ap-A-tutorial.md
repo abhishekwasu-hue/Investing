@@ -1,8 +1,8 @@
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB010_rupee_cost_worksheet.xlsx (sheet Rupee cost); a chat assistant for the reply step, with the data setting checked first
+**Tool:** Excel or Google Sheets, the file worksheets/EB010_rupee_cost_worksheet.xlsx in your package (sheet Rupee cost); a chat assistant for the reply step, with the data setting checked first
 
-**Functions used and their verification:** Multiplication, MAX, IF, COUNT (IF confirmed on Google's function list; MAX and COUNT not confirmed there in this review)
+**Functions used:** multiplication, MAX, IF, COUNT.
 
 **1. Business objective.** Estimate the monthly cost of a vendor plan in rupees with tax and extra units, and draft a rate-card reply that uses only the approved card.
 
@@ -31,10 +31,10 @@ Output: the reply, then one line per price quoted, with the card line it comes f
 
 **6. Expected output.** B7 = 150; B8 = 1,180; B9 = 265.50; B10 = 1,445.50 (example values). If B2 is blank, B10 shows INCOMPLETE INPUT. If expected units are 400, B7 = 0 and B10 = 1,180. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test (worksheet only): LibreOffice headless recalculation, 29 Nov 2026. Normal case: B7, B8, B9 and B10 match (pass). Plan price blank: B10 = INCOMPLETE INPUT (pass). Expected units 400: B7 = 0, B10 = 1,180 (pass). The reply step was NOT run: no model was accessed in this environment.
+**7. Actual tested output.** Tested on the packaged worksheet by recalculating it in LibreOffice (not in Excel or Google Sheets). Normal case: B7, B8, B9 and B10 match (pass). Plan price blank: B10 = INCOMPLETE INPUT (pass). Expected units 400: B7 = 0, B10 = 1,180 (pass). The reply step has not been tested with a live AI tool.
 
-**8. Common errors and edge cases.** Tax applied twice (once in the plan price and again in the formula) is a common error: B2 must be before tax. A blank input must not produce a cost: the COUNT guard blocks this. The data setting of the assistant: the page read for this review (Anthropic's Model Improvement help page) returned HTTP 404, so this review has NOT verified any Claude setting; check your own account's privacy settings and record what you see.
+**8. Common errors and edge cases.** Tax applied twice (once in the plan price and again in the formula) is a common error: B2 must be before tax. A blank input must not produce a cost: the COUNT guard blocks this. Data setting of the assistant: this book does not describe any vendor's data settings, which change. Check your own account's privacy settings before pasting anything, and record what you see.
 
 **9. Business implementation guidance.** Keep the vendor page and its date next to the sheet. Re-check prices before each renewal.
 
-**10. Limitations and unverified points.** No vendor price, tax rate or plan limit was verified in this review; all rupee values are examples. The reply step is a static specification, untested. Team and Enterprise data terms for any assistant were not verified.
+**10. Limitations and unverified points.** All rupee values are examples, not vendor prices, tax rates or plan limits. The reply step has not been tested with a live AI tool. Read the data terms of your plan, including business plans, before use.

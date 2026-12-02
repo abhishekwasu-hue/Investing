@@ -1,10 +1,10 @@
 # About this edition
 
-This guide is for owners and managers of micro, small and medium enterprises in India. It shows how to introduce AI tools in a way that fits Indian business practice: multilingual customers, WhatsApp and phone-led sales, UPI and bank payments, GST-compliant documents prepared with your professional, shift-based teams, and the data-protection duties the Digital Personal Data Protection Act, 2023 places on businesses.
+This guide is for owners and managers of micro, small and medium enterprises in India. It shows how to introduce AI tools in a way that fits Indian business practice: multilingual customers, WhatsApp and phone-led sales, UPI and bank payments, GST-ready document routines prepared with your professional, shift-based teams, and practical steps for the data-protection duties of the Digital Personal Data Protection Act, 2023.
 
 It is not a general AI guide (see EB001) and does not repeat the functional tasks in EB003 or EB005. It is about implementation in an Indian setting, and it treats every legal, tax and scheme question as one for a qualified professional.
 
-**Important.** Statements about rule dates, thresholds and scheme eligibility are deliberately absent where they could not be verified from a primary source. Check the official Gazette, the GST portal and the relevant ministry pages on the day you act.
+**Important.** This book gives no GST rates, thresholds, due dates or scheme terms, because they change. Check the GST portal, the official Gazette and the relevant ministry or bank pages on the day you act, and confirm everything with your accountant or lawyer.
 
 ## How to read the colour system
 
@@ -42,15 +42,13 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results in a simple table: prompt, tool, date, result, corrections made.
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted. Author: Sharayu Gaigole.
 
-General educational guidance. This book is not legal, tax, accounting, insurance, financial or investment advice. Statutory dates, GST invoicing requirements, e-invoicing applicability, data-protection obligations and government scheme terms change; verify them on official sources and with a qualified professional before acting.
-
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+General educational guidance. This book is not legal, tax, accounting, insurance, financial or investment advice. Statutory dates, GST invoicing requirements, e-invoicing applicability, data-protection obligations and government scheme terms change; verify them on official sources and with a qualified professional before acting. This book was written with the help of AI tools and edited by the publisher. It has not been reviewed by a lawyer, accountant or other licensed professional. Nothing in it creates a professional relationship. Laws, rules and tax treatments change; check the official source and take professional advice before you act.
 
 
 ::: {.part-royal}
@@ -87,7 +85,7 @@ Write the answers on one page. Any question you cannot answer is the first task.
 
 ## The readiness score
 
-Score each of the five questions from 1 (not in place) to 3 (in place and written down). A total of 12 or more suggests you can start with one process. A total below 8 suggests starting with records and written procedures first, which AI can help you draft, but which must be settled by you and your accountant.
+Score each of the five questions from 1 (not in place) to 3 (in place and written down). A total of 12 or more suggests you can start with one process. A total of 8 to 11 suggests starting with one process, but first fix the questions you scored 1. A total below 8 suggests starting with records and written procedures first, which AI can help you draft, but which must be settled by you and your accountant.
 
 ## Start with one process
 

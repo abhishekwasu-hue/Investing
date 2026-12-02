@@ -42,15 +42,15 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+The prompts in this book have been checked for structure only. They were not run against live AI services by the author. Test each on synthetic data and record your own results before relying on it.
 
 # Copyright and disclaimer
 
 Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
 
-General educational guidance only. Not tax, accounting, legal or financial advice. Tax rules, accounting standards and reporting obligations differ by jurisdiction and change. Consult a qualified accountant or tax adviser before filing, before preparing statutory accounts, and before any tax decision.
+General educational guidance only. Not accounting, tax, legal or financial advice. Not reviewed or endorsed by any accountancy body or tax authority. Tax rules, accounting standards and reporting obligations differ by jurisdiction and change. Consult a qualified accountant or tax adviser before filing, before preparing statutory accounts, and before any tax decision.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 
 
 ::: {.part-royal}
@@ -360,6 +360,8 @@ Return the answer as short labelled sections, in plain text.
 
 Every drafted entry is reviewed against its document for: date, supplier, amount, tax, currency, and category. The reviewer initials or ticks the capture log. Where the arithmetic check says NO, the entry goes to Query, not to posting.
 
+The field list above is a general starting point. Add every field your local invoice rules require (for example tax registration numbers and tax breakdowns); ask your accountant for the list.
+
 
 ::: {.example}
 ::: {.box-title}
@@ -450,6 +452,8 @@ Start from the bank statement closing balance and the ledger closing balance for
 4. **If they do not agree,** list each difference with its cause and the document that proves it. Differences that cannot be explained are investigated before the period closes.
 
 The reconciled balance is the adjusted bank balance. It must equal the adjusted ledger balance.
+
+Items that the bank has recorded but your ledger has not (for example bank charges, interest or a bank error) are entered in the ledger, with their documents, until both sides agree; the worksheet in this package covers only the bank-side adjustments, so record ledger-side adjustments separately.
 
 ## The worksheet arithmetic
 
@@ -579,11 +583,13 @@ Invoices must follow the invoicing rules that apply in your jurisdiction. Those 
 
 ## The aging report
 
-An aging report groups unpaid invoices by how long they have been overdue. A simple version has four buckets: current, 1–30 days overdue, 31–60 days, and over 60 days. The report answers two questions: how much is owed, and how old is it.
+An aging report groups unpaid invoices by how long they have been overdue. One common convention uses four buckets (it is a management convention, not a legal rule): current, 1–30 days overdue, 31–60 days, and over 60 days. "Current" means not yet due. The report answers two questions: how much is owed, and how old is it.
 
 The worksheet in this package (EB006_reconciliation_and_aging.xlsx) calculates days overdue and the bucket totals with formulas. Check the total equals the sum of the open invoices.
 
 ## Collection routine
+
+A suggested schedule, to adapt to your terms and customers:
 
 1. Send the invoice on the day it is issued.
 2. Send a friendly reminder on the due date plus one day.
@@ -591,7 +597,7 @@ The worksheet in this package (EB006_reconciliation_and_aging.xlsx) calculates d
 4. At 30 days overdue, stop automated reminders and review the account personally.
 5. Record every contact in the account's notes.
 
-Reminders should state only facts from the invoice: number, amount, due date and payment method. Late fees or interest may be charged only if your written terms state them, and the rules on them vary by jurisdiction.
+Reminders should state only facts from the invoice: number, amount, due date and payment method. Late fees or interest should be stated in your written terms. In some jurisdictions the law also gives interest or other rights on late payment regardless of the terms (for example, in India the MSMED Act 2006 gives micro and small enterprise suppliers statutory interest on delayed payments, and late payment to such suppliers can have tax consequences). Ask your accountant which rules apply to you before adding or waiving charges.
 
 
 
@@ -645,7 +651,7 @@ Warning: common mistakes
 
 - **Editing a sent invoice instead of issuing a credit note.**
 - **Automated reminders for disputed invoices.**
-- **Late fees not stated in the terms.**
+- **Late fees that are not in the terms, or that ignore local late-payment law.**
 
 :::
 
@@ -657,7 +663,7 @@ Key takeaways
 
 - Reminders state only facts from the invoice.
 - Write-offs are the owner's decision and are recorded.
-- Late fees only if the written terms state them.
+- State late fees in the written terms, and check local late-payment law.
 :::
 
 ::: {.assignment}
@@ -700,6 +706,8 @@ Before paying a supplier invoice, check three documents against each other:
 3. **The invoice.**
 
 The item, quantity, price and total must agree. If one differs, the invoice is queried before payment, not after.
+
+Payment timing can have legal and tax effects. For example, in India, dues to micro and small enterprise suppliers have statutory time limits and consequences for late payment. Ask your accountant which payment-term rules apply before agreeing terms with suppliers.
 
 
 
@@ -803,7 +811,7 @@ PART III · CHAPTER 7
 Learning objectives
 :::
 
-- Run the month-end close in three working days.
+- Run the month-end close in two to three working days.
 - Use a close checklist with owners and sign-off.
 - Apply controls for separation of duties and locked periods.
 :::
@@ -1210,25 +1218,14 @@ Financial data is sensitive. Decide:
 - who may see bank and payroll details (name the roles);
 - how documents are shared with the accountant and by what secure method;
 - how long records are kept, as your accountant advises;
-- what is removed from documents before they go into any AI tool.
+- what is removed from documents before they go into any AI tool;
+- which data-protection law applies to the personal data you hold (in India, the Digital Personal Data Protection Act 2023 and its Rules); ask a qualified adviser what it requires of your business.
 
 Redact account numbers, card numbers, personal identifiers and any health or payroll details that are not needed for the task. Keep an original copy of unredacted documents where your records rules require it, stored securely.
 
+Redaction is best done manually or with a tool that runs on your own device, BEFORE any text reaches a cloud AI tool. If you use an AI tool to help, test it only on synthetic text containing fake numbers, never on real documents.
 
-
-::: {.prompt}
-::: {.box-title}
-Copy-ready prompt — untested in this environment
-:::
-
-```
-Scan the text below for: bank account numbers, card numbers, national identification numbers, email addresses, phone numbers, and salary figures. For each, show the line number and the type of data, and replace the value with [REDACTED]. Return the redacted text. Text: [paste]
-Mark any statement you cannot match to the input above as NOT IN INPUT.
-```
-:::
-
-
-Check the redaction yourself, because automated scanning can miss items.
+Manual redaction checklist: remove bank account numbers, card numbers, national identification numbers, email addresses, phone numbers and salary figures. Re-read the redacted text yourself, because any automated scanning can miss items.
 
 ## Review of the controls
 
@@ -1307,13 +1304,13 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB006_reconciliation_and_aging.xlsx, sheets Reconciliation, Receivables aging, Cash movement
+**Tool:** Excel or Google Sheets, file worksheets/EB006_reconciliation_and_aging.xlsx (in your download package), sheets Reconciliation, Receivables aging, Cash movement
 
-**Functions used and their verification:** Addition, subtraction, IF, COUNT, ROUND, MAX, COUNTIF-style sums. SUMIF and ROUND are not confirmed on the Google function list in this review.
+**Functions used:** addition, subtraction, IF, COUNT, ROUND, MAX and SUMIF. All are standard functions in Excel and Google Sheets.
 
 **1. Business objective.** Reconcile the bank statement to the ledger for one date, age receivables, and check the monthly cash movement.
 
-**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
+**2. Required tools.** The tool above, and the worksheet in the worksheets folder of your download package.
 
 **3. Synthetic input preparation.** Synthetic (one currency, no symbol): B2 bank closing 12400; B3 deposits in transit 800; B4 outstanding payments 1150 (enter as positive); B6 ledger closing 12050. Aging as-of date H2 = 30 Nov 2026. Five invoices INV-1001 to INV-1005 (see the sheet). Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
@@ -1329,15 +1326,15 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 **5. Copy-ready prompt.** Not applicable. This tutorial uses no AI step.
 
-**6. Expected output.** B5 = 12,050; B7 = 0; B8 = Reconciled. Aging buckets: Current 450 (INV-1004); 1-30 days 500 (INV-1001); 31-60 days 1,200 (INV-1002); over 60 days 1,100 (INV-1003 and INV-1005); total 3,250; check YES. Cash movement closing month 3 = 10,600. (Expected values are calculated by hand or independently; they are not measured output.)
+**6. Expected output.** B5 = 12,050; B7 = 0; B8 = Reconciled. Aging buckets: Current 450 (INV-1004); 1-30 days 500 (INV-1001); 31-60 days 1,200 (INV-1002); over 60 days 1,100 (INV-1003 and INV-1005); total 3,250; check YES. Cash movement closing month 3 = 10,600. (Expected values are calculated by hand.)
 
-**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: B5, B7, B8, the bucket totals, D13 and E4 match the expected values (pass). Deposit in transit blank: B8 = INCOMPLETE INPUT (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md. SUMIF was exercised by that recalculation in LibreOffice only.
+**7. Tested output.** The worksheet was recalculated with these synthetic inputs in LibreOffice. The results matched the expected values above for the normal case, and a blank deposit-in-transit input correctly shows INCOMPLETE INPUT. Test the worksheet again in your own spreadsheet program before relying on it.
 
 **8. Common errors and edge cases.** Entering outstanding payments as negative makes B5 wrong: enter them as positive. A difference that is not zero must be explained item by item with its document, not forced to zero. Dates typed as text give 0 days overdue for every invoice.
 
 **9. Business implementation guidance.** Reconcile on the same date each month. Keep the statement and the ledger export with the sheet. Ask an accountant to review the method before it is used for tax or for any filing.
 
-**10. Limitations and unverified points.** No accountant or finance specialist has reviewed this method. This is a finance-specialist gate: publication is blocked until one reviews it. Excel and Google Sheets not tested directly. Google's SUMIF and ROUND were not confirmed on the function list in this review.
+**10. Limitations.** This method is a general bookkeeping check, not tax or accounting advice. The worksheet uses hypothetical figures and was tested in LibreOffice; check it in Excel or Google Sheets before use. Whether the method satisfies the record-keeping rules in your country is a question for your accountant. A tolerance for small differences (the worksheet uses none) is a policy for you and your accountant to set.
 
 
 # Appendix B: Case Studies (Hypothetical)
@@ -1348,7 +1345,7 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 **Original problem and existing process.** A hypothetical café reconciled each bank account in the first two days and cleared its unknown category weekly. The example is hypothetical.
 
-**Result (hypothetical, in the example's own record).** Close took three days instead of nine in the owner's log over four months.
+**Result (hypothetical, in the example's own record).** Close time fell over four months, in the owner's own log (hypothetical).
 
 **Risks and limitations.** Tax questions still went to the accountant; the close does not replace advice.
 
@@ -1368,7 +1365,7 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 # References
 
-Accessed 28 November 2026. This book contains no market statistics and no tax, legal or accounting-standard citations. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Tax rules, invoicing rules, record-keeping periods and reporting obligations differ by jurisdiction; obtain them from a qualified professional or the official tax authority for your country before acting on them.
+Accessed 28 November 2026. This book contains no market statistics and no tax, legal or accounting-standard citations. Tax rules, invoicing rules, record-keeping periods and reporting obligations differ by jurisdiction; obtain them from a qualified professional or the official tax authority for your country before acting on them.
 
 # Glossary
 

@@ -1,6 +1,6 @@
 # EB006 V2 Prompt Library (extracted from the book)
 
-Every prompt was copied from the book. None has been run against a live AI service in this environment. Record your own test results. Before pasting any prompt, follow its input-safety line.
+Every prompt was copied from the book. None has been run against a live AI service. Record your own test results. Before pasting any prompt, follow its input-safety line.
 
 ## Prompt 1 (source: ch02-ai-tools-and-limits.md)
 
@@ -10,7 +10,7 @@ Chart of accounts (use only these categories): [paste list with definitions]. Fo
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 2 (source: ch02-ai-tools-and-limits.md)
 
@@ -19,7 +19,7 @@ Here are two totals from my records: bank statement total [amount] and ledger to
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 3 (source: ch03-document-capture-and-review.md)
 
@@ -29,7 +29,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 4 (source: ch04-bank-reconciliation.md)
 
@@ -39,7 +39,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 5 (source: ch05-receivables-and-collections.md)
 
@@ -48,7 +48,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Write a reminder for invoice [number], amount [amount and currency], due [date], [days] days overdue. Under 80 words. Use only these facts. Do not add late fees or interest unless these terms say so: [paste terms or NONE]. Use a polite, firm tone.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 6 (source: ch06-payables-and-expenses.md)
 
@@ -58,7 +58,7 @@ Compare these three documents. Purchase order: [paste lines]. Confirmation: [pas
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 7 (source: ch07-month-end-close.md)
 
@@ -68,7 +68,7 @@ From these reconciled figures for [month], write a one-page management summary: 
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 8 (source: ch08-reporting-and-cash-view.md)
 
@@ -79,13 +79,4 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
-
-## Prompt 9 (source: ch10-controls-audit-trail-and-privacy.md)
-
-```
-Scan the text below for: bank account numbers, card numbers, national identification numbers, email addresses, phone numbers, and salary figures. For each, show the line number and the type of data, and replace the value with [REDACTED]. Return the redacted text. Text: [paste]
-Mark any statement you cannot match to the input above as NOT IN INPUT.
-```
-
-Status: UNTESTED in this environment.
+Status: UNTESTED.

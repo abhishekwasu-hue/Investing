@@ -34,3 +34,4 @@ Next exact action: owner decisions QUESTIONS 14–20 and Razorpay test keys.
 19. [x] Complete visual review delivered (docs/VISUAL_REVIEW.md). [ ] Owner decision: fix B1–B3 (library overflow, favicon, /admin shell for non-staff) before staging?
 20. [x] B1–B3 fixed (library overflow, favicon, /admin for non-staff).
 21. [x] AI reviews EB006/EB010, legal texts, translation review. [ ] Apply book fixes + rebuild + rerun workbook tests + update release manifests (needs go-ahead). [B] Razorpay live (owner).
+22. [x] EB006/EB010 fixes applied + rebuilt. [ ] EPUBCheck on both EPUBs; [ ] decide on the 100-page minimum (49 pages now); [B] publication blockers (owner).

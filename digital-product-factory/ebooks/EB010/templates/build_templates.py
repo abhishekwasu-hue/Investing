@@ -16,7 +16,7 @@ rows = [
  ("Extra units", "=MAX(0,B5-B4)", "Expected minus included, not below zero"),
  ("Subscription with tax (INR)", "=B2*(1+B3/100)", "Plan price plus tax"),
  ("Extra units cost with tax (INR)", "=B7*B6*(1+B3/100)", "Extra units x charge x (1 + tax)"),
- ("Estimated monthly cost (INR)", "=B8+B9", "Subscription plus extra units"),
+ ("Estimated monthly cost (INR)", '=IF(COUNT(B2,B3,B4,B5,B6)<5,"INCOMPLETE INPUT",B8+B9)', "Subscription plus extra units"),
 ]
 for r in rows: ws.append(list(r))
 ws.append([]); ws.append(["Note: example values are not prices. Replace every input with the figure you read on the vendor's page (with date) and confirm tax with your accountant."])

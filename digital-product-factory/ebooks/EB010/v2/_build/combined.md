@@ -1,10 +1,10 @@
 # About this edition
 
-This guide is for owners and managers of micro, small and medium enterprises in India. It shows how to introduce AI tools in a way that fits Indian business practice: multilingual customers, WhatsApp and phone-led sales, UPI and bank payments, GST-compliant documents prepared with your professional, shift-based teams, and the data-protection duties the Digital Personal Data Protection Act, 2023 places on businesses.
+This guide is for owners and managers of micro, small and medium enterprises in India. It shows how to introduce AI tools in a way that fits Indian business practice: multilingual customers, WhatsApp and phone-led sales, UPI and bank payments, GST-ready document routines prepared with your professional, shift-based teams, and practical steps for the data-protection duties of the Digital Personal Data Protection Act, 2023.
 
 It is not a general AI guide (see EB001) and does not repeat the functional tasks in EB003 or EB005. It is about implementation in an Indian setting, and it treats every legal, tax and scheme question as one for a qualified professional.
 
-**Important.** Statements about rule dates, thresholds and scheme eligibility are deliberately absent where they could not be verified from a primary source. Check the official Gazette, the GST portal and the relevant ministry pages on the day you act.
+**Important.** This book gives no GST rates, thresholds, due dates or scheme terms, because they change. Check the GST portal, the official Gazette and the relevant ministry or bank pages on the day you act, and confirm everything with your accountant or lawyer.
 
 ## How to read the colour system
 
@@ -42,15 +42,13 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results in a simple table: prompt, tool, date, result, corrections made.
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted. Author: Sharayu Gaigole.
 
-General educational guidance. This book is not legal, tax, accounting, insurance, financial or investment advice. Statutory dates, GST invoicing requirements, e-invoicing applicability, data-protection obligations and government scheme terms change; verify them on official sources and with a qualified professional before acting.
-
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+General educational guidance. This book is not legal, tax, accounting, insurance, financial or investment advice. Statutory dates, GST invoicing requirements, e-invoicing applicability, data-protection obligations and government scheme terms change; verify them on official sources and with a qualified professional before acting. This book was written with the help of AI tools and edited by the publisher. It has not been reviewed by a lawyer, accountant or other licensed professional. Nothing in it creates a professional relationship. Laws, rules and tax treatments change; check the official source and take professional advice before you act.
 
 
 ::: {.part-royal}
@@ -87,7 +85,7 @@ Write the answers on one page. Any question you cannot answer is the first task.
 
 ## The readiness score
 
-Score each of the five questions from 1 (not in place) to 3 (in place and written down). A total of 12 or more suggests you can start with one process. A total below 8 suggests starting with records and written procedures first, which AI can help you draft, but which must be settled by you and your accountant.
+Score each of the five questions from 1 (not in place) to 3 (in place and written down). A total of 12 or more suggests you can start with one process. A total of 8 to 11 suggests starting with one process, but first fix the questions you scored 1. A total below 8 suggests starting with records and written procedures first, which AI can help you draft, but which must be settled by you and your accountant.
 
 ## Start with one process
 
@@ -299,7 +297,7 @@ GST, the goods and services tax in India, requires specific information on invoi
 
 - Your business name, address and identifiers exactly as registered.
 - The customer's identifiers, where the invoice type requires them.
-- The invoice number sequence, with no gaps or duplicates.
+- The invoice number: consecutive, unique for the financial year, no duplicates; explain any gap.
 - Place of supply and any state details as your accountant advises.
 - Tax lines: rate, amount and total, checked by recalculation.
 
@@ -321,7 +319,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 
 ## Invoice sequence
 
-Keep one invoice sequence per registration, with no reuse of numbers. A cancelled invoice is recorded as cancelled, not deleted. Changes to an issued invoice follow the procedure your accountant gives you, such as a credit note.
+Give every invoice a number that is consecutive and unique within the financial year, with no reuse. The rules allow one or more series; ask your accountant which series your business should use. A cancelled invoice is recorded as cancelled, not deleted. Changes to an issued invoice follow the procedure your accountant gives you, such as a credit note.
 
 
 ::: {.example}
@@ -356,7 +354,7 @@ Warning: common mistakes
 
 
 - **Taking tax rates from an AI tool or a blog.**
-- **Two invoice sequences from two tools.**
+- **The same invoice number issued from two different tools.**
 - **Deleting cancelled invoices.**
 
 :::
@@ -369,7 +367,7 @@ Key takeaways
 
 - Net plus tax must equal the total for every document.
 - Never take a tax rate from an AI tool or a blog.
-- Keep one invoice sequence per registration.
+- Never reuse an invoice number within a financial year.
 :::
 
 ::: {.assignment}
@@ -730,26 +728,26 @@ India's Digital Personal Data Protection Act, 2023 (the DPDP Act) sets duties fo
 
 ## What the Act is about, in practice
 
-The Act concerns personal data: information about an identifiable person that is processed in digital form, or collected in digital form. Practically, a small business processes personal data when it keeps a customer list, takes orders with names and addresses, records staff details, or runs a WhatsApp list of customers.
+The Act concerns digital personal data: information about an identifiable person that was collected in digital form, or collected on paper and then digitised. Practically, a small business processes personal data when it keeps a customer list, takes orders with names and addresses, records staff details, or runs a WhatsApp list of customers.
 
 Core ideas you should understand and confirm with your adviser:
 
 - **Notice:** telling people what data is collected and why.
-- **Consent or other lawful basis:** the Act sets out the grounds on which personal data may be processed.
+- **Consent or a legitimate use:** the Act allows personal data to be processed with the person's consent, or for certain uses it lists (for example, some uses connected with employment). Confirm which applies with your adviser.
 - **Purpose limitation and minimisation:** collect only what the stated purpose requires.
 - **Security safeguards:** reasonable steps to protect data.
-- **Rights of the individual:** to access, correction, erasure and grievance redress, through a channel the business provides.
-- **Breach response:** the duty to inform the authorities and the affected persons in the cases the Act sets out.
+- **Rights of the individual:** to access, correction, erasure and grievance redress, and to nominate another person to exercise these rights, through a channel the business provides.
+- **Breach response:** the duty to inform the Data Protection Board and each affected person when a personal data breach occurs; the Rules set what the notice must contain and the time limits.
 
 ## Practical steps for a small business
 
 1. **List your personal data:** every place names, phone numbers, addresses or identity details are kept (order sheet, WhatsApp groups, payroll, CCTV, the website).
-2. **Write the purpose** for each list, and delete what is not needed for that purpose.
+2. **Write the purpose** for each list. Delete copies you do not need, but do not delete records that the DPDP Rules or another law (for example, tax and accounts laws) require you to keep. Ask your accountant and lawyer how long each record must be kept, and write that period beside the list.
 3. **Limit access:** staff see only the data their job needs. Remove access when staff leave.
 4. **Secure the records:** strong passwords, two-factor authentication where offered, device locks, and no sharing of logins.
 5. **Set a channel for requests:** a published way for customers to ask for access, correction or deletion, with a response record.
 6. **Plan a breach response:** who is told, in what order, and how the facts are recorded.
-7. **Check your vendors:** for each tool that holds personal data, read its data terms and its security commitments on its own site, and record the date.
+7. **Check your vendors:** for each tool that holds personal data, read its data terms and its security commitments on its own site, and record the date. Where a tool processes personal data for you, the Act requires a valid contract with that processor, so keep the vendor's terms and any data-processing terms with the date.
 
 ## AI tools and personal data
 
@@ -777,7 +775,7 @@ Practical example (hypothetical)
 :::
 
 
-*A hypothetical coaching institute ("Learn Bright", a fictional name) kept student details in three places. It listed the personal data, wrote the purpose for each list, deleted two copies that were no longer needed, and set a single email address for access and correction requests. The owner asked a lawyer to confirm the notice wording before it was published.*
+*A hypothetical coaching institute ("Learn Bright", a fictional name) kept student details in three places. It listed the personal data, wrote the purpose for each list, checked with its adviser which records it had to keep, deleted two duplicate copies, and set a single email address for access and correction requests. The owner asked a lawyer to confirm the notice wording before it was published.*
 
 :::
 
@@ -789,7 +787,7 @@ Implementation checklist
 
 
 - [ ] Personal data is listed by place and purpose.
-- [ ] Unneeded copies are deleted.
+- [ ] Duplicate copies are deleted; required records are kept for the period my adviser gives.
 - [ ] Staff access is limited and removed when staff leave.
 - [ ] A request channel and a breach response exist, with the wording checked by a lawyer.
 - [ ] Vendor data terms are recorded with the date.
@@ -815,7 +813,7 @@ Warning: common mistakes
 Key takeaways
 :::
 
-- Delete copies that serve no purpose.
+- Delete duplicate copies you do not need; keep records the law requires.
 - Have a lawyer check notices and wording before publication.
 - Redact before any AI use.
 :::
@@ -825,7 +823,7 @@ Key takeaways
 Practical assignment
 :::
 
-List the personal data your business holds, delete one unneeded copy, and write the request channel with a lawyer's review noted.
+List the personal data your business holds, delete one duplicate copy (not a required record), and write the request channel with a lawyer's review noted.
 :::
 :::
 :::
@@ -959,7 +957,7 @@ Learning objectives
 :::
 
 
-Many Indian MSMEs look for government schemes, subsidies, credit lines and training programmes to support digital adoption. Terms, eligibility and amounts change, and many offers are made through intermediaries. This chapter explains how to find, check and record such offers. It does not list any scheme, because no scheme was verified in this production run, and it does not advise on borrowing or investment.
+Many Indian MSMEs look for government schemes, subsidies, credit lines and training programmes to support digital adoption. Terms, eligibility and amounts change, and many offers are made through intermediaries. This chapter explains how to find, check and record such offers. It does not list any scheme, because scheme terms change and must be read on the official portal on the day you apply, and it does not advise on borrowing or investment.
 
 ## How to check a scheme
 
@@ -1180,9 +1178,9 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB010_rupee_cost_worksheet.xlsx (sheet Rupee cost); a chat assistant for the reply step, with the data setting checked first
+**Tool:** Excel or Google Sheets, the file worksheets/EB010_rupee_cost_worksheet.xlsx in your package (sheet Rupee cost); a chat assistant for the reply step, with the data setting checked first
 
-**Functions used and their verification:** Multiplication, MAX, IF, COUNT (IF confirmed on Google's function list; MAX and COUNT not confirmed there in this review)
+**Functions used:** multiplication, MAX, IF, COUNT.
 
 **1. Business objective.** Estimate the monthly cost of a vendor plan in rupees with tax and extra units, and draft a rate-card reply that uses only the approved card.
 
@@ -1211,13 +1209,13 @@ Output: the reply, then one line per price quoted, with the card line it comes f
 
 **6. Expected output.** B7 = 150; B8 = 1,180; B9 = 265.50; B10 = 1,445.50 (example values). If B2 is blank, B10 shows INCOMPLETE INPUT. If expected units are 400, B7 = 0 and B10 = 1,180. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test (worksheet only): LibreOffice headless recalculation, 29 Nov 2026. Normal case: B7, B8, B9 and B10 match (pass). Plan price blank: B10 = INCOMPLETE INPUT (pass). Expected units 400: B7 = 0, B10 = 1,180 (pass). The reply step was NOT run: no model was accessed in this environment.
+**7. Actual tested output.** Tested on the packaged worksheet by recalculating it in LibreOffice (not in Excel or Google Sheets). Normal case: B7, B8, B9 and B10 match (pass). Plan price blank: B10 = INCOMPLETE INPUT (pass). Expected units 400: B7 = 0, B10 = 1,180 (pass). The reply step has not been tested with a live AI tool.
 
-**8. Common errors and edge cases.** Tax applied twice (once in the plan price and again in the formula) is a common error: B2 must be before tax. A blank input must not produce a cost: the COUNT guard blocks this. The data setting of the assistant: the page read for this review (Anthropic's Model Improvement help page) returned HTTP 404, so this review has NOT verified any Claude setting; check your own account's privacy settings and record what you see.
+**8. Common errors and edge cases.** Tax applied twice (once in the plan price and again in the formula) is a common error: B2 must be before tax. A blank input must not produce a cost: the COUNT guard blocks this. Data setting of the assistant: this book does not describe any vendor's data settings, which change. Check your own account's privacy settings before pasting anything, and record what you see.
 
 **9. Business implementation guidance.** Keep the vendor page and its date next to the sheet. Re-check prices before each renewal.
 
-**10. Limitations and unverified points.** No vendor price, tax rate or plan limit was verified in this review; all rupee values are examples. The reply step is a static specification, untested. Team and Enterprise data terms for any assistant were not verified.
+**10. Limitations and unverified points.** All rupee values are examples, not vendor prices, tax rates or plan limits. The reply step has not been tested with a live AI tool. Read the data terms of your plan, including business plans, before use.
 
 
 # Appendix B: Case Studies (Hypothetical)
@@ -1248,11 +1246,11 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 # References
 
-Accessed 28 November 2026 unless stated. Statistics on Indian MSME AI adoption from the CII–ISB study and the OECD were NOT used: the primary pages could not be read in this production run (HTTP 403). Dates of DPDP Rules commencement were NOT verified at primary level and are not stated in this book. Check the official Gazette, the GST portal and the relevant ministry or public-sector bank pages on the day you act.
+This book uses no statistics on Indian MSME AI adoption. Check the sources below, the official Gazette, the GST portal and the relevant ministry or public-sector bank pages on the day you act.
 
 1. Digital Personal Data Protection Act, 2023 (India). Verify the text and its commencement notifications on the official Gazette.
-2. Digital Personal Data Protection Rules, 2025 (India). Secondary coverage reports notification in November 2025; the commencement schedule must be confirmed from the notification itself.
-3. World Economic Forum, *Transforming Small Businesses: An AI Playbook for India's MSMEs* (free report). Listed as further reading; no figures from it are used in this book.
+2. Digital Personal Data Protection Rules, 2025 (India), notified 13 November 2025 (G.S.R. 846(E)); see Rule 1 for the commencement schedule and check for later amendments.
+3. World Economic Forum with IndiaAI (MeitY), the Office of the Principal Scientific Adviser to the Government of India and BCG X, *Transforming Small Businesses: An AI Playbook for India's SMEs* (Insight Report, August 2025; the WEF web page uses "MSMEs" in the title). Free report; listed as further reading; no figures from it are used in this book.
 
 # Glossary
 

@@ -1,10 +1,10 @@
 # References
 
-Accessed 28 November 2026 unless stated. Statistics on Indian MSME AI adoption from the CII–ISB study and the OECD were NOT used: the primary pages could not be read in this production run (HTTP 403). Dates of DPDP Rules commencement were NOT verified at primary level and are not stated in this book. Check the official Gazette, the GST portal and the relevant ministry or public-sector bank pages on the day you act.
+This book uses no statistics on Indian MSME AI adoption. Check the sources below, the official Gazette, the GST portal and the relevant ministry or public-sector bank pages on the day you act.
 
 1. Digital Personal Data Protection Act, 2023 (India). Verify the text and its commencement notifications on the official Gazette.
-2. Digital Personal Data Protection Rules, 2025 (India). Secondary coverage reports notification in November 2025; the commencement schedule must be confirmed from the notification itself.
-3. World Economic Forum, *Transforming Small Businesses: An AI Playbook for India's MSMEs* (free report). Listed as further reading; no figures from it are used in this book.
+2. Digital Personal Data Protection Rules, 2025 (India), notified 13 November 2025 (G.S.R. 846(E)); see Rule 1 for the commencement schedule and check for later amendments.
+3. World Economic Forum with IndiaAI (MeitY), the Office of the Principal Scientific Adviser to the Government of India and BCG X, *Transforming Small Businesses: An AI Playbook for India's SMEs* (Insight Report, August 2025; the WEF web page uses "MSMEs" in the title). Free report; listed as further reading; no figures from it are used in this book.
 
 # Glossary
 

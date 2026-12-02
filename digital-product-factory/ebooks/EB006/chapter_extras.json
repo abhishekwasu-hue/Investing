@@ -72,7 +72,7 @@
   "takeaways": [
    "Reminders state only facts from the invoice.",
    "Write-offs are the owner's decision and are recorded.",
-   "Late fees only if the written terms state them."
+   "State late fees in the written terms, and check local late-payment law."
   ],
   "assignment": "Build an aging report for ten synthetic invoices and check that the buckets add up to the open total."
  },
@@ -91,7 +91,7 @@
  },
  "7": {
   "objectives": [
-   "Run the month-end close in three working days.",
+   "Run the month-end close in two to three working days.",
    "Use a close checklist with owners and sign-off.",
    "Apply controls for separation of duties and locked periods."
   ],

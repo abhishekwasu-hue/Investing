@@ -13,6 +13,8 @@ Start from the bank statement closing balance and the ledger closing balance for
 
 The reconciled balance is the adjusted bank balance. It must equal the adjusted ledger balance.
 
+Items that the bank has recorded but your ledger has not (for example bank charges, interest or a bank error) are entered in the ledger, with their documents, until both sides agree; the worksheet in this package covers only the bank-side adjustments, so record ledger-side adjustments separately.
+
 ## The worksheet arithmetic
 
 The reconciliation is a sum. For example, with hypothetical figures in no currency:

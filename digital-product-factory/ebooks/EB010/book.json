@@ -5,20 +5,20 @@
   "accent": "#c2571a",
   "kicker": "INDIA MSME IMPLEMENTATION GUIDE",
   "about": [
-    "This guide is for owners and managers of micro, small and medium enterprises in India. It shows how to introduce AI tools in a way that fits Indian business practice: multilingual customers, WhatsApp and phone-led sales, UPI and bank payments, GST-compliant documents prepared with your professional, shift-based teams, and the data-protection duties the Digital Personal Data Protection Act, 2023 places on businesses.",
+    "This guide is for owners and managers of micro, small and medium enterprises in India. It shows how to introduce AI tools in a way that fits Indian business practice: multilingual customers, WhatsApp and phone-led sales, UPI and bank payments, GST-ready document routines prepared with your professional, shift-based teams, and practical steps for the data-protection duties of the Digital Personal Data Protection Act, 2023.",
     "It is not a general AI guide (see EB001) and does not repeat the functional tasks in EB003 or EB005. It is about implementation in an Indian setting, and it treats every legal, tax and scheme question as one for a qualified professional.",
-    "**Important.** Statements about rule dates, thresholds and scheme eligibility are deliberately absent where they could not be verified from a primary source. Check the official Gazette, the GST portal and the relevant ministry pages on the day you act."
+    "**Important.** This book gives no GST rates, thresholds, due dates or scheme terms, because they change. Check the GST portal, the official Gazette and the relevant ministry or bank pages on the day you act, and confirm everything with your accountant or lawyer."
   ],
   "cover_bullets": [
     "Language and channel plan for customers and staff",
     "GST-ready document routines, prepared with your professional",
     "UPI and bank reconciliation with recalculated totals",
-    "DPDP-aligned data handling for a small business",
+    "Practical data-handling steps for the DPDP Act, 2023",
     "Vendor checks in rupee terms and a 90-day rollout"
   ],
   "cover_box": "A plan for an Indian business owner: start with one process, in the language your team uses, with records your accountant can check.",
   "cover_title_px": 80,
   "cover_sub_top": 900,
   "cover_foot": "Language · Channels · Records · Data · Rollout",
-  "disclaimer": "General educational guidance. This book is not legal, tax, accounting, insurance, financial or investment advice. Statutory dates, GST invoicing requirements, e-invoicing applicability, data-protection obligations and government scheme terms change; verify them on official sources and with a qualified professional before acting."
+  "disclaimer": "General educational guidance. This book is not legal, tax, accounting, insurance, financial or investment advice. Statutory dates, GST invoicing requirements, e-invoicing applicability, data-protection obligations and government scheme terms change; verify them on official sources and with a qualified professional before acting. This book was written with the help of AI tools and edited by the publisher. It has not been reviewed by a lawyer, accountant or other licensed professional. Nothing in it creates a professional relationship. Laws, rules and tax treatments change; check the official source and take professional advice before you act."
 }

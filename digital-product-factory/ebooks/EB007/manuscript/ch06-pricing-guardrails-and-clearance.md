@@ -64,15 +64,23 @@ A clearance markdown should still be checked against cost. For the same item at 
 | Normal | 30.00 | 58.3% |
 | 20% markdown | 24.00 | 47.9% |
 
-*Hypothetical figures.* Margin = (price − cost) ÷ price. The 20% markdown still clears the 35% floor. Record every clearance price with its start and end date in the price change record, and check that the end date is applied on both channels.
+*Hypothetical figures.* Margin = (price − cost) ÷ price. The 20% markdown still clears the 35% floor. Record every clearance price with its start and end date in the price change record, and check that the end date is applied on every channel listed in the record.
 
 
 ## A price change record, filled in
 
-| Item | Old price | New price | Reason | Effective date | End date (if temporary) | Approved by | Channels updated |
-|---|---|---|---|---|---|---|---|
-| HM-101 | 29.00 | 30.00 | Supplier cost increase | (date) | — | Owner | Shop, website, marketplace |
-| HM-205 | 9.00 | 7.20 | Clearance, 20% | (date) | (date) | Owner | Shop, website |
+Each change is one record. Two hypothetical records, shown side by side:
+
+| Field | Change 1 | Change 2 |
+|---|---|---|
+| Item | HM-101 | HM-205 |
+| Old price | 29.00 | 9.00 |
+| New price | 30.00 | 7.20 |
+| Reason | Supplier cost increase | Clearance, 20% |
+| Effective date | (date) | (date) |
+| End date (if temporary) | — | (date) |
+| Approved by | Owner | Owner |
+| Channels updated | Shop, website, marketplace | Shop, website |
 
 *Hypothetical rows.* Every change has a reason, an approver and the channels updated. Temporary prices carry an end date, and someone is named to restore the price on that date.
 

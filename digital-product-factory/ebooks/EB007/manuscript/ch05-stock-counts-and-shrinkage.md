@@ -36,16 +36,16 @@ Compare the total variance value with your stock value at cost each month. Do no
 
 ## The variance worksheet, worked through
 
-The count-variance sheet in the workbook compares counted with system quantities and values the difference at unit cost:
+The count-variance sheet in the workbook compares counted with system quantities and values the difference at unit cost. In this example the investigation threshold is 50, and the last column shows whether the value of the variance is above it:
 
-| Item | System | Counted | Variance | Unit cost | Value of variance | Investigate? (threshold 50) |
+| Item | System | Counted | Variance | Unit cost | Value | Above 50? |
 |---|---|---|---|---|---|---|
 | HM-101 | 20 | 19 | −1 | 12.50 | −12.50 | No |
 | HM-205 | 8 | 8 | 0 | 4.00 | 0.00 | No |
 | HM-310 | 40 | 36 | −4 | 6.00 | −24.00 | No |
 | **Total** | | | | | **−36.50** | |
 
-The worksheet compares the absolute value of each variance with the threshold, so shortages and gains are treated alike and do not cancel each other out. *Fixture-tested examples:* a count of 15 against a system quantity of 20 at 12.50 gives −62.50, which is flagged at a threshold of 50; a count of 25 gives +62.50, also flagged; at a threshold of exactly 62.50, neither is flagged, because the rule is 'above' the threshold.
+The worksheet compares the absolute value of each variance with the threshold, so shortages and gains are treated alike and do not cancel each other out. *Examples checked in the worksheet:* a count of 15 against a system quantity of 20 at 12.50 gives −62.50, which is flagged at a threshold of 50; a count of 25 gives +62.50, also flagged; at a threshold of exactly 62.50, neither is flagged, because the rule is 'above' the threshold.
 
 *Synthetic data from the workbook.* No single line exceeds the threshold, so no line needs a formal investigation, but the total is still recorded. If the same item shows a shortfall in several counts, investigate it even if each shortfall is below the threshold.
 

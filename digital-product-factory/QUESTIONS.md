@@ -161,3 +161,23 @@ Evidence and implementation instructions: reviews/2026-11-29_CHECKPOINT4_EVIDENC
 | LEG-23 | Trademark sentence added to the EB010 disclaimer. The rights-holder name for the copyright line is not set: it depends on the owner's imprint decision. | OPEN (owner: imprint and rights holder) |
 | EB010-gate | 119 rendered pages; 112 confirmed (strict 104); eight short pages re-adjudicated on the new hash; EPUBCheck 0/0; ZIP and manifest OK; fixtures 118/118. Arithmetic unchanged (62/62). | IMPLEMENTED |
 | Note | Points resting only on secondary sources (TAX-07, TAX-09, part of TAX-13; TRAI) carry no legal figure and direct the reader to the accountant or the official text. | RECORDED |
+
+## Q32 — title research complete (2 Dec 2026): owner decision needed
+Research: ebooks/TITLE_RESEARCH_2026-12-02.md, with 5–6 dated competitor titles per book (India and global), a recommended title and subtitle, and one alternative.
+Current titles are kept until the owner decides; renaming affects the cover, book.json, cross-references and the bundle listing together.
+Recommended titles in short:
+- EB001: Using AI in Your Small Business
+- EB002: Running a Business Alone with AI (in India, "One Person Company" is a legal company type)
+- EB003: 100 AI Workflows for Small Business (the subtitle "Tested" was already corrected to "Step-by-Step", because the prompts are untested)
+- EB004: Small Business Marketing with AI
+- EB005: Sales and Customer Service with AI for Small Teams
+- EB006: Small Business Bookkeeping with AI
+- EB007: Small Shop Operations with AI
+- EB008: The Entrepreneur's Working Day with AI
+- EB009: No-Code AI Automation for Small Business
+- EB010: AI for Indian MSMEs
+
+| ID | Question | Provisional default | Status |
+|---|---|---|---|
+| Q32-OWNER | Adopt the recommended titles (all, some or none)? | Keep current titles until the owner answers (EB003 subtitle correction stays because it fixes a false claim) | OPEN (owner) |
+| Q-XREF | Cross-references between books by code ("EB001") vs by title | Use full titles in reader-facing text (applied centrally after the reviews) | PROVISIONAL DEFAULT |

@@ -1,0 +1,347 @@
+[
+  {
+    "match": "IF appears in both Google's Sheets function list and Microsoft's",
+    "status": "VERIFIED",
+    "source": "Google lists IF(logical_expression, value_if_true, value_if_false): https://support.google.com/docs/table/25273 (accessed 2 Dec 2026); Microsoft gives IF(logical_test, value_if_true, [value_if_false]): https://support.microsoft.com/en-us/office/if-function-69aed7c9-4e8a-4755-a9bc-aa8bbff73be2 (accessed 2 Dec 2026)"
+  },
+  {
+    "match": "it has not been run in Excel or Google Sheets, so check the four cases",
+    "status": "METHOD",
+    "source": "Honest disclosure of the book's own test scope (LibreOffice recalculation recorded in the fixture report); no external fact asserted"
+  },
+  {
+    "match": "A bookkeeper billed by the hour and kept 30% of time in reserve.",
+    "status": "HYPOTHETICAL",
+    "source": "Appendix B is labelled hypothetical throughout"
+  },
+  {
+    "match": "pricing, cash, tax registration and records, with professional help",
+    "status": "METHOD",
+    "source": "Scope statement that refers the reader to professionals; no factual claim"
+  },
+  {
+    "match": "She first measured her working week for a month: 32 billable hours",
+    "status": "HYPOTHETICAL",
+    "source": "Labelled hypothetical example (\"Marta Lin\", a fictional name)"
+  },
+  {
+    "match": "measure your own share for a month rather than guessing",
+    "status": "QUALIFIED",
+    "source": "Unsupported range 'usually 30-40%' removed; reader now measures own share"
+  },
+  {
+    "match": "how you would handle a 50% increase in demand",
+    "status": "METHOD",
+    "source": "Planning question for the reader, not a statistic"
+  },
+  {
+    "match": "A designer plans a brand-starter package priced at 1,200",
+    "status": "HYPOTHETICAL",
+    "source": "Labelled practical example (hypothetical); arithmetic in WORKED_ARITHMETIC_CHECK"
+  },
+  {
+    "match": "If each client takes one extra revision round of 4 hours",
+    "status": "HYPOTHETICAL",
+    "source": "Same labelled hypothetical example; 51.82 recomputed"
+  },
+  {
+    "match": "I have chosen one primary model for the next 12 months.",
+    "status": "METHOD",
+    "source": "Reader checklist item"
+  },
+  {
+    "match": "*Purpose:* tax, legal, insurance and other regulated advice.",
+    "status": "METHOD",
+    "source": "Job-card description directing regulated matters to a qualified person"
+  },
+  {
+    "match": "Plan only about 70% of your sellable hours.",
+    "status": "METHOD",
+    "source": "The book's own planning rule, not a factual claim"
+  },
+  {
+    "match": "Reserve to keep: 30%.",
+    "status": "METHOD",
+    "source": "Input line inside an untested prompt template; reader supplies own figure"
+  },
+  {
+    "match": "15 planned delivery hours (about 70%; 22 × 0.7 = 15.4)",
+    "status": "HYPOTHETICAL",
+    "source": "Hypothetical schedule; sums recomputed (15 + 7 = 22) in WORKED_ARITHMETIC_CHECK"
+  },
+  {
+    "match": "I plan no more than 70% of sellable hours.",
+    "status": "METHOD",
+    "source": "Reader checklist item applying the book's rule"
+  },
+  {
+    "match": "**Planning 100% of your hours.** Any surprise breaks the week.",
+    "status": "METHOD",
+    "source": "Advice in the common-mistakes list"
+  },
+  {
+    "match": "account for 7 of the 10 errors (70%)",
+    "status": "HYPOTHETICAL",
+    "source": "Labelled hypothetical log; 7/10 recomputed"
+  },
+  {
+    "match": "It does not give tax, accounting, legal or investment advice.",
+    "status": "METHOD",
+    "source": "Disclaimer"
+  },
+  {
+    "match": "Registration, invoicing rules, tax treatment, insurance and any retirement",
+    "status": "METHOD",
+    "source": "Disclaimer directing the reader to a qualified professional"
+  },
+  {
+    "match": "money for running costs in the next 30 days.",
+    "status": "METHOD",
+    "source": "The book's own pool definition"
+  },
+  {
+    "match": "to be confirmed by your professional adviser.",
+    "status": "METHOD",
+    "source": "Directs to professional adviser"
+  },
+  {
+    "match": "Do not recalculate tax.",
+    "status": "METHOD",
+    "source": "Instruction inside an untested prompt template"
+  },
+  {
+    "match": "Registration for tax or sales tax, and what you must charge and report",
+    "status": "METHOD",
+    "source": "List of matters to take to a professional; no rule asserted"
+  },
+  {
+    "match": "With a 15% margin chosen by the owner, the price becomes",
+    "status": "HYPOTHETICAL",
+    "source": "Labelled practical example (hypothetical); 1,237.93 recomputed"
+  },
+  {
+    "match": "The 25% is used only to show the arithmetic.",
+    "status": "HYPOTHETICAL",
+    "source": "Labelled hypothetical figures, explicitly not a tax rate"
+  },
+  {
+    "match": "It is not a tax rate and must not be copied",
+    "status": "METHOD",
+    "source": "Warning that directs to the reader's own obligations and adviser"
+  },
+  {
+    "match": "If 10% of average monthly receipts of 3,500 goes to the buffer",
+    "status": "HYPOTHETICAL",
+    "source": "Conditional worked example with stated inputs; 9,300 / 350 = 26.57 recomputed"
+  },
+  {
+    "match": "I have named a qualified adviser for tax and contract questions.",
+    "status": "METHOD",
+    "source": "Reader checklist item"
+  },
+  {
+    "match": "Planned capacity = sellable hours × (1 − reserve share).",
+    "status": "METHOD",
+    "source": "The book's own formula; 22 × 0.7 = 15.4 recomputed"
+  },
+  {
+    "match": "Load = 16 ÷ 15.4 = 104% of planned capacity.",
+    "status": "HYPOTHETICAL",
+    "source": "Labelled hypothetical week; 103.9% recomputed"
+  },
+  {
+    "match": "Anything above 100% means the reserve is already being spent",
+    "status": "METHOD",
+    "source": "Follows by definition from the book's formula"
+  },
+  {
+    "match": "Three weeks in a row above 100% is a signal that capacity",
+    "status": "METHOD",
+    "source": "The book's own decision rule"
+  },
+  {
+    "match": "The periods depend on your country's rules and your contracts",
+    "status": "METHOD",
+    "source": "Directs reader to accountant or lawyer; no period asserted"
+  },
+  {
+    "match": "Employment has legal and tax obligations that differ by country.",
+    "status": "VERIFIED",
+    "source": "UK employer duties (PAYE, minimum wage, employers' liability insurance): https://www.gov.uk/employing-staff (accessed 2 Dec 2026); US federal and state employer taxes and filings: https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees (accessed 2 Dec 2026)"
+  },
+  {
+    "match": "A solo marketer spends 5 hours a week on social-media scheduling.",
+    "status": "HYPOTHETICAL",
+    "source": "Labelled practical example (hypothetical)"
+  },
+  {
+    "match": "A contractor quotes 4 hours a week at 30 an hour, so 120 a week.",
+    "status": "HYPOTHETICAL",
+    "source": "Same labelled example; figures invented, no currency"
+  },
+  {
+    "match": "so the net time freed is 5 − 1 = 4 hours.",
+    "status": "HYPOTHETICAL",
+    "source": "Same labelled example"
+  },
+  {
+    "match": "they are worth 225.88 a week, and the net gain is 225.88 − 120",
+    "status": "HYPOTHETICAL",
+    "source": "Same labelled example; 225.88 and 105.88 recomputed"
+  },
+  {
+    "match": "Stop one low-value service that used about 3 hours a week.",
+    "status": "HYPOTHETICAL",
+    "source": "Worked annual review with values stated as hypothetical"
+  },
+  {
+    "match": "then every entry in Proposal sent for more than 14 days",
+    "status": "METHOD",
+    "source": "Instruction inside an untested prompt template"
+  },
+  {
+    "match": "A sole trader or sole proprietor is generally personally responsible",
+    "status": "VERIFIED",
+    "source": "SBA: sole proprietors 'can be held personally liable for the debts and obligations of the business'; LLCs and corporations offer protection: https://www.sba.gov/business-guide/launch-your-business/choose-business-structure (accessed 2 Dec 2026); GOV.UK: sole trader owners are 'personally responsible for all of the debts of the business': https://www.gov.uk/set-up-sole-trader (accessed 2 Dec 2026). Sentence keeps the caveats and refers to a lawyer or accountant"
+  },
+  {
+    "match": "Ask your lawyer or accountant which applies to you.",
+    "status": "METHOD",
+    "source": "Directs to professional"
+  },
+  {
+    "match": "gives you the questions to take to a qualified lawyer, accountant",
+    "status": "METHOD",
+    "source": "Describes the chapter's content"
+  },
+  {
+    "match": "It is general educational guidance, not legal, tax or insurance advice.",
+    "status": "METHOD",
+    "source": "Disclaimer"
+  },
+  {
+    "match": "Ask your lawyer to help you prepare a standard agreement for your main",
+    "status": "METHOD",
+    "source": "Advice directing to a lawyer"
+  },
+  {
+    "match": "The right-hand column gives questions to raise with your lawyer",
+    "status": "METHOD",
+    "source": "Describes the table"
+  },
+  {
+    "match": "Three practices reduce it, subject to what your contract and local law allow",
+    "status": "METHOD",
+    "source": "The book's own practices, explicitly subject to contract and local law"
+  },
+  {
+    "match": "Tariq asked a lawyer to review a standard agreement",
+    "status": "HYPOTHETICAL",
+    "source": "Labelled practical example (hypothetical); character renamed from duplicate 'Kofi'"
+  },
+  {
+    "match": "My main offer uses a standard agreement reviewed by a qualified lawyer.",
+    "status": "METHOD",
+    "source": "Reader checklist item"
+  },
+  {
+    "match": "VAT on many cross-border sales to consumers is due in the buyer's country",
+    "status": "VERIFIED",
+    "source": "EU VAT One Stop Shop: place of supply for cross-border B2C services 'is in the Member State where the customer is established, has his permanent address or usually resides'; for distance sales of goods, where transport ends: https://vat-one-stop-shop.ec.europa.eu/one-stop-shop_en (accessed 2 Dec 2026). Rest of sentence lists obligation types and directs to advice"
+  },
+  {
+    "match": "Prepare a standard agreement with a lawyer, based on the offer",
+    "status": "METHOD",
+    "source": "Setup task directing to a lawyer"
+  },
+  {
+    "match": "A routine administrative task may take much less of your time",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported 'an hour becomes fifteen minutes'; reader measures own time"
+  },
+  {
+    "match": "Scope creep is a direct way for a one-person business to lose margin",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported ranking 'the most common reason'"
+  },
+  {
+    "match": "It is tempting to describe your AI tools as",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported observation 'often describe'"
+  },
+  {
+    "match": "can struggle from disorganisation even when the owner's skill is sound",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported comparison 'fails more often from disorganisation than from lack of skill'"
+  },
+  {
+    "match": "This book uses three levels of offer, which is enough for most of",
+    "status": "METHOD",
+    "source": "Reframed from 'Most service owners can work with' to the book's own method"
+  },
+  {
+    "match": "Look for root causes that repeat; fixing a repeated cause is worth more",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported 'Most errors repeat in a small number of root causes'"
+  },
+  {
+    "match": "Communication can take a larger share of a one-person company's hours",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported 'than most owners expect'"
+  },
+  {
+    "match": "Misunderstandings that start in the first two weeks can shape the whole",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported 'Most misunderstandings start in the first two weeks'"
+  },
+  {
+    "match": "Warning signs can show in the quality of your work before you notice",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported absolute health claim"
+  },
+  {
+    "match": "Look for at least one task that nobody would notice if it stopped",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported 'Most solo operators find'"
+  },
+  {
+    "match": "A starting list to discuss with your adviser:",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported 'most owners keep'"
+  },
+  {
+    "match": "which can be a useful result:",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported 'a common result'"
+  },
+  {
+    "match": "Time spent on new visibility is wasted if enquiries and proposals go",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported 'Many solo operators spend...'"
+  },
+  {
+    "match": "Past clients who were well served already know your work and can vouch",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported ranking 'cheapest source of new work for most service businesses'"
+  },
+  {
+    "match": "Keeping a client needs no qualifying, proposal or onboarding",
+    "status": "QUALIFIED",
+    "source": "Replaced unsupported cost claim with reasoning from the book's own steps"
+  },
+  {
+    "match": "A dispute is hard to settle when the point in question was never written",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported 'Many disputes in small service work start with'"
+  },
+  {
+    "match": "Late or missing payment hits a solo operator's cash directly",
+    "status": "QUALIFIED",
+    "source": "Removed unsupported 'a frequent financial problem for solo operators'"
+  },
+  {
+    "match": "This book recommends building in that order.",
+    "status": "METHOD",
+    "source": "Reframed from 'Most solo operators should' to the book's recommendation"
+  }
+]

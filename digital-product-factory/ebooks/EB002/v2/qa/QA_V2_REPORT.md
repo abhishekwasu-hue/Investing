@@ -1,6 +1,6 @@
 # EB002 V2 QA report (regenerated 2026-12-02 from the current build)
 
-PDF checked: EB002_V2_Premium_Ebook.pdf · SHA-256 0301ceab35a0a7f39dd81ef83dbf29b1cbc330bf157c64c217149f038eac4ed0
+PDF checked: EB002_V2_Premium_Ebook.pdf · SHA-256 023f399e0f66edaf5088f17a95853634ad970ed2eaf839783dea228e590cb04e
 Test dates: validation table and EPUBCheck as recorded in ebooks/business_v2_validation_2026-11-29.md (latest run 2026-12-02); workbook fixtures in ebooks/business_workbook_fixture_results_2026-11-29.md; page gate in ebooks/PAGE_AUDIT_2026-12-01.md.
 
 Reviews addressed: BUSINESS_V2_TUTORIAL_REVIEW, BUSINESS_FIXTURE_FOLLOWUP, FINAL_GATE_EVIDENCE_REVIEW (see reviews/).
@@ -13,7 +13,7 @@ Status: build complete from the validated business template; NOT approved for sa
 | Check | Result |
 |---|---|
 | PDF pages | 109 |
-| Words (PDF text) | 20365 |
+| Words (PDF text) | 20599 |
 | 'undefined' text in PDF | False |
 | Orphaned labels (rule-based, end of page) | 0 |
 | Stray ':::' artefacts in PDF text | 0 |
@@ -30,9 +30,9 @@ Status: build complete from the validated business template; NOT approved for sa
 - Tutorial spreadsheet tests: LibreOffice recalculation of the packaged template with synthetic inputs (ebooks/business_workbook_fixture_results_2026-11-29.md). Excel and Google Sheets were not tested directly.
 - Vendor claims: only text verified in this review is stated. Google Sheets IF, COUNTIF, ARRAYFORMULA and ABS are confirmed on Google's function list; other functions were not confirmed there.
 - Physical device review: not performed.
-- Commercial title and imprint checks: not performed for this book (see series notes for children's titles only).
-- Prices: the owner set the INR price for the ten-book set (list ₹2,000; ₹499 after discount), 1 Dec 2026. USD and per-book prices are not set.
-- Author: Sharayu Gaigole, printed in the front matter (owner decision, 1 Dec 2026). Publishing imprint: not printed (owner decision pending). Publication: not authorised.
+- Title: adopted by the owner on 2 Dec 2026 from the dated competitor research (ebooks/TITLE_RESEARCH_2026-12-02.md); exact-match store checks are done at upload.
+- Prices: the owner set the INR price for the ten-book set (list ₹2,000; ₹499 after discount), 1 Dec 2026. USD price for the set: $29.99 list, $9.99 offer (owner, 2 Dec 2026). Per-book prices are not set.
+- Author: Sharayu Gaigole, printed in the front matter (owner decision, 1 Dec 2026). Copyright © 2026 Sharayu Gaigole; published by the author (owner, 2 Dec 2026). Publication: authorised by the owner on 2 Dec 2026; upload needs the owner's store accounts.
 
 ## Files
 See final/RELEASE_MANIFEST.sha256 for hashes of every release file in ebooks/EB002/v2/final/ (the manifest excludes itself).

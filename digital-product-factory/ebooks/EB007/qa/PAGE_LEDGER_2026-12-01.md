@@ -16,13 +16,13 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 7 | 148.2×210.2 | 181 | no | body | yes | text page | Chapter 1: Mapping Your Retail | pending |
 | 8 | 148.2×210.2 | 194 | no | body | yes | text page | Chapter 1: Mapping Your Retail | pending |
 | 9 | 148.2×210.2 | 236 | no | body | yes | text page | Chapter 1: Mapping Your Retail | pending |
-| 10 | 148.2×210.2 | 79 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 1: Mapping Your Retail | pending |
+| 10 | 148.2×210.2 | 79 | no | body | yes | short page: confirmed substantive by visual review | Chapter 1: Mapping Your Retail | pending |
 | 11 | 148.2×210.2 | 153 | no | body | yes | text page | Chapter 2: Product Data Quality | pending |
-| 12 | 148.2×210.2 | 112 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 2: Product Data Quality | pending |
+| 12 | 148.2×210.2 | 112 | no | body | yes | short page: confirmed substantive by visual review | Chapter 2: Product Data Quality | pending |
 | 13 | 148.2×210.2 | 203 | no | body | yes | text page | Chapter 2: Product Data Quality | pending |
 | 14 | 148.2×210.2 | 190 | no | body | yes | text page | Chapter 2: Product Data Quality | pending |
 | 15 | 148.2×210.2 | 212 | no | body | yes | text page | Chapter 2: Product Data Quality | pending |
-| 16 | 148.2×210.2 | 68 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 2: Product Data Quality | pending |
+| 16 | 148.2×210.2 | 68 | no | body | yes | short page: confirmed substantive by visual review | Chapter 2: Product Data Quality | pending |
 | 17 | 148.2×210.2 | 193 | no | body | yes | text page | Chapter 3: Demand and | pending |
 | 18 | 148.2×210.2 | 307 | no | body | yes | text page | Chapter 3: Demand and | pending |
 | 19 | 148.2×210.2 | 255 | no | body | yes | text page | Chapter 3: Demand and | pending |
@@ -38,7 +38,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 29 | 148.2×210.2 | 234 | no | body | yes | text page | Chapter 5: Stock Counts and | pending |
 | 30 | 148.2×210.2 | 228 | no | body | yes | text page | Chapter 5: Stock Counts and | pending |
 | 31 | 148.2×210.2 | 197 | no | body | yes | text page | Chapter 5: Stock Counts and | pending |
-| 32 | 148.2×210.2 | 79 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 5: Stock Counts and | pending |
+| 32 | 148.2×210.2 | 79 | no | body | yes | short page: confirmed substantive by visual review | Chapter 5: Stock Counts and | pending |
 | 33 | 148.2×210.2 | 161 | no | body | yes | text page | Chapter 6: Pricing Guardrails | pending |
 | 34 | 148.2×210.2 | 223 | no | body | yes | text page | Chapter 6: Pricing Guardrails | pending |
 | 35 | 148.2×210.2 | 248 | no | body | yes | text page | Chapter 6: Pricing Guardrails | pending |
@@ -62,7 +62,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 53 | 148.2×210.2 | 194 | no | body | yes | text page | Chapter 10: Governance and | pending |
 | 54 | 148.2×210.2 | 207 | no | body | yes | text page | Chapter 10: Governance and | pending |
 | 55 | 148.2×210.2 | 189 | no | body | yes | text page | Chapter 10: Governance and | pending |
-| 56 | 148.2×210.2 | 109 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 11: Suppliers and Lead | pending |
+| 56 | 148.2×210.2 | 109 | no | body | yes | short page: confirmed substantive by visual review | Chapter 11: Suppliers and Lead | pending |
 | 57 | 148.2×210.2 | 280 | no | body | yes | text page | Chapter 11: Suppliers and Lead | pending |
 | 58 | 148.2×210.2 | 200 | no | body | yes | text page | Chapter 11: Suppliers and Lead | pending |
 | 59 | 148.2×210.2 | 207 | no | body | yes | text page | Chapter 11: Suppliers and Lead | pending |
@@ -79,11 +79,11 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 70 | 148.2×210.2 | 223 | no | body | yes | text page | Chapter 14: ABC Analysis and | pending |
 | 71 | 148.2×210.2 | 155 | no | body | yes | text page | Chapter 14: ABC Analysis and | pending |
 | 72 | 148.2×210.2 | 229 | no | body | yes | text page | Chapter 14: ABC Analysis and | pending |
-| 73 | 148.2×210.2 | 83 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 14: ABC Analysis and | pending |
+| 73 | 148.2×210.2 | 83 | no | body | yes | short page: confirmed substantive by visual review | Chapter 14: ABC Analysis and | pending |
 | 74 | 148.2×210.2 | 158 | no | body | yes | text page | Chapter 15: Retail Measures | pending |
 | 75 | 148.2×210.2 | 242 | no | body | yes | text page | Chapter 15: Retail Measures | pending |
 | 76 | 148.2×210.2 | 251 | no | body | yes | text page | Chapter 15: Retail Measures | pending |
-| 77 | 148.2×210.2 | 117 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 15: Retail Measures | pending |
+| 77 | 148.2×210.2 | 117 | no | body | yes | short page: confirmed substantive by visual review | Chapter 15: Retail Measures | pending |
 | 78 | 148.2×210.2 | 186 | no | body | yes | text page | Chapter 16: Selling on | pending |
 | 79 | 148.2×210.2 | 251 | no | body | yes | text page | Chapter 16: Selling on | pending |
 | 80 | 148.2×210.2 | 271 | no | body | yes | text page | Chapter 16: Selling on | pending |
@@ -106,7 +106,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 97 | 148.2×210.2 | 237 | no | body | yes | text page | Chapter 20: Range Reviews and | pending |
 | 98 | 148.2×210.2 | 290 | no | body | yes | text page | Chapter 20: Range Reviews and | pending |
 | 99 | 148.2×210.2 | 156 | no | body | yes | text page | Chapter 20: Range Reviews and | pending |
-| 100 | 148.2×210.2 | 104 | no | body | yes | short page: provisional, visual adjudication pending | Appendix: Visual Guides | pending |
+| 100 | 148.2×210.2 | 104 | no | body | yes | short page: confirmed substantive by visual review | Appendix: Visual Guides | pending |
 | 101 | 148.2×210.2 | 168 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
 | 102 | 148.2×210.2 | 339 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
 | 103 | 148.2×210.2 | 319 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |

@@ -53,7 +53,7 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 32 | ch09-ai-financial-management.md | Finance is a less common AI use in the Bookipi survey (16.4%, against 36.2% for marketing and 36.1% for customer service). | VERIFIED (https://bookipi.com/ai-adoption/ (accessed 2026-12-02); CORRECTED: old text called finance 'the least common' use, but inventory (10.9%) and HR (6.4%) are lower; unsupported inference about owner caution remove |
 | 33 | ch09-ai-financial-management.md | Money decisions carry legal and tax consequences. | METHOD (General caution; chapter directs reader to a qualified accountant) |
 | 34 | ch09-ai-financial-management.md | It is not tax, accounting, legal or investment advice. | METHOD (Disclaimer) |
-| 35 | ch09-ai-financial-management.md | Bookkeeping, tax and accounting automation are covered in more depth in the companion title *AI for Accounting & Business Finance*, and you should involve a qua... | METHOD (Directs the reader to a qualified professional) |
+| 35 | ch09-ai-financial-management.md | Bookkeeping, tax and accounting automation are covered in more depth in the companion title *Small Business Bookkeeping with AI*, and you should involve a quali... | METHOD (Directs the reader to a qualified professional) |
 | 36 | ch09-ai-financial-management.md | - Tax treatment of any expense, or which tax rate applies | METHOD (List of decisions AI must not make; book's own rule) |
 | 37 | ch09-ai-financial-management.md | Do not decide tax treatment. | METHOD (Prompt instruction (ch09 and bonus pack); keeps tax decisions with a qualified professional) |
 | 38 | ch09-ai-financial-management.md | Do not state whether it is tax deductible. | METHOD (Prompt instruction; book's own rule) |

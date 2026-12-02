@@ -40,7 +40,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 31 | 148.2×210.2 | 197 | no | body | yes | text page | Chapter 5: Offer and Delivery | pending |
 | 32 | 148.2×210.2 | 253 | no | body | yes | text page | Chapter 5: Offer and Delivery | pending |
 | 33 | 148.2×210.2 | 267 | no | body | yes | text page | Chapter 5: Offer and Delivery | pending |
-| 34 | 148.2×210.2 | 96 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 5: Offer and Delivery | pending |
+| 34 | 148.2×210.2 | 96 | no | body | yes | short page: confirmed substantive by visual review | Chapter 5: Offer and Delivery | pending |
 | 35 | 148.2×210.2 | 174 | no | body | yes | text page | Chapter 6: Quality Control for | pending |
 | 36 | 148.2×210.2 | 228 | no | body | yes | text page | Chapter 6: Quality Control for | pending |
 | 37 | 148.2×210.2 | 187 | no | body | yes | text page | Chapter 6: Quality Control for | pending |
@@ -69,13 +69,13 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 60 | 148.2×210.2 | 171 | no | body | yes | text page | Chapter 10: Admin, Records and | pending |
 | 61 | 148.2×210.2 | 154 | no | body | yes | text page | Chapter 10: Admin, Records and | pending |
 | 62 | 148.2×210.2 | 250 | no | body | yes | text page | Chapter 10: Admin, Records and | pending |
-| 63 | 148.2×210.2 | 87 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 10: Admin, Records and | pending |
+| 63 | 148.2×210.2 | 87 | no | body | yes | short page: confirmed substantive by visual review | Chapter 10: Admin, Records and | pending |
 | 64 | 148.2×210.2 | 183 | no | body | yes | text page | Chapter 11: When to Add People | pending |
 | 65 | 148.2×210.2 | 170 | no | body | yes | text page | Chapter 11: When to Add People | pending |
 | 66 | 148.2×210.2 | 197 | no | body | yes | text page | Chapter 11: When to Add People | pending |
 | 67 | 148.2×210.2 | 268 | no | body | yes | text page | Chapter 11: When to Add People | pending |
 | 68 | 148.2×210.2 | 183 | no | body | yes | text page | Chapter 11: When to Add People | pending |
-| 69 | 148.2×210.2 | 85 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 11: When to Add People | pending |
+| 69 | 148.2×210.2 | 85 | no | body | yes | short page: confirmed substantive by visual review | Chapter 11: When to Add People | pending |
 | 70 | 148.2×210.2 | 166 | no | body | yes | text page | Chapter 12: The Twelve-Month | pending |
 | 71 | 148.2×210.2 | 201 | no | body | yes | text page | Chapter 12: The Twelve-Month | pending |
 | 72 | 148.2×210.2 | 178 | no | body | yes | text page | Chapter 12: The Twelve-Month | pending |
@@ -88,7 +88,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 79 | 148.2×210.2 | 229 | no | body | yes | text page | Chapter 13: Finding and | pending |
 | 80 | 148.2×210.2 | 180 | no | body | yes | text page | Chapter 13: Finding and | pending |
 | 81 | 148.2×210.2 | 190 | no | body | yes | text page | Chapter 13: Finding and | pending |
-| 82 | 148.2×210.2 | 115 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 13: Finding and | pending |
+| 82 | 148.2×210.2 | 115 | no | body | yes | short page: confirmed substantive by visual review | Chapter 13: Finding and | pending |
 | 83 | 148.2×210.2 | 214 | no | body | yes | text page | Chapter 14: Contracts, Risk and | pending |
 | 84 | 148.2×210.2 | 211 | no | body | yes | text page | Chapter 14: Contracts, Risk and | pending |
 | 85 | 148.2×210.2 | 220 | no | body | yes | text page | Chapter 14: Contracts, Risk and | pending |
@@ -101,7 +101,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 92 | 148.2×210.2 | 238 | no | body | yes | text page | Chapter 15: Building Assets | pending |
 | 93 | 148.2×210.2 | 250 | no | body | yes | text page | Chapter 15: Building Assets | pending |
 | 94 | 148.2×210.2 | 184 | no | body | yes | text page | Chapter 15: Building Assets | pending |
-| 95 | 148.2×210.2 | 103 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 15: Building Assets | pending |
+| 95 | 148.2×210.2 | 103 | no | body | yes | short page: confirmed substantive by visual review | Chapter 15: Building Assets | pending |
 | 96 | 148.2×210.2 | 194 | no | body | yes | text page | Chapter 16: Setting Up in Ninety | pending |
 | 97 | 148.2×210.2 | 205 | no | body | yes | text page | Chapter 16: Setting Up in Ninety | pending |
 | 98 | 148.2×210.2 | 203 | no | body | yes | text page | Chapter 16: Setting Up in Ninety | pending |

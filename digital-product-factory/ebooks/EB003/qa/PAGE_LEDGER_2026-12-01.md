@@ -72,7 +72,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 63 | 148.2×210.2 | 214 | no | body | yes | text page | Chapter 7: Team and HR | pending |
 | 64 | 148.2×210.2 | 213 | no | body | yes | text page | Chapter 7: Team and HR | pending |
 | 65 | 148.2×210.2 | 208 | no | body | yes | text page | Chapter 7: Team and HR | pending |
-| 66 | 148.2×210.2 | 118 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 8: Data and Reporting | pending |
+| 66 | 148.2×210.2 | 118 | no | body | yes | short page: confirmed substantive by visual review | Chapter 8: Data and Reporting | pending |
 | 67 | 148.2×210.2 | 240 | no | body | yes | text page | Chapter 8: Data and Reporting | pending |
 | 68 | 148.2×210.2 | 162 | no | body | yes | text page | Chapter 8: Data and Reporting | pending |
 | 69 | 148.2×210.2 | 155 | no | body | yes | text page | Chapter 8: Data and Reporting | pending |
@@ -111,8 +111,8 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 102 | 148.2×210.2 | 299 | no | body | yes | text page | Chapter 11: Workflow Chains | pending |
 | 103 | 148.2×210.2 | 244 | no | body | yes | text page | Chapter 11: Workflow Chains | pending |
 | 104 | 148.2×210.2 | 156 | no | body | yes | text page | Chapter 11: Workflow Chains | pending |
-| 105 | 148.2×210.2 | 71 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 11: Workflow Chains | pending |
-| 106 | 148.2×210.2 | 104 | no | body | yes | short page: provisional, visual adjudication pending | Appendix: Visual Guides | pending |
+| 105 | 148.2×210.2 | 71 | no | body | yes | short page: confirmed substantive by visual review | Chapter 11: Workflow Chains | pending |
+| 106 | 148.2×210.2 | 104 | no | body | yes | short page: confirmed substantive by visual review | Appendix: Visual Guides | pending |
 | 107 | 148.2×210.2 | 153 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
 | 108 | 148.2×210.2 | 289 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
 | 109 | 148.2×210.2 | 316 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |

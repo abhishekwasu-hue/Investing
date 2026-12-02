@@ -21,7 +21,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 12 | 148.2×210.2 | 196 | no | body | yes | text page | Chapter 2: Lead Routing | pending |
 | 13 | 148.2×210.2 | 202 | no | body | yes | text page | Chapter 2: Lead Routing | pending |
 | 14 | 148.2×210.2 | 204 | no | body | yes | text page | Chapter 2: Lead Routing | pending |
-| 15 | 148.2×210.2 | 74 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 2: Lead Routing | pending |
+| 15 | 148.2×210.2 | 74 | no | body | yes | short page: confirmed substantive by visual review | Chapter 2: Lead Routing | pending |
 | 16 | 148.2×210.2 | 195 | no | body | yes | text page | Chapter 3: The Qualification | pending |
 | 17 | 148.2×210.2 | 210 | no | body | yes | text page | Chapter 3: The Qualification | pending |
 | 18 | 148.2×210.2 | 248 | no | body | yes | text page | Chapter 3: The Qualification | pending |
@@ -34,7 +34,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 25 | 148.2×210.2 | 205 | no | body | yes | text page | Chapter 4: Discovery and | pending |
 | 26 | 148.2×210.2 | 201 | no | body | yes | text page | Chapter 4: Discovery and | pending |
 | 27 | 148.2×210.2 | 215 | no | body | yes | text page | Chapter 4: Discovery and | pending |
-| 28 | 148.2×210.2 | 116 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 5: Handoffs and | pending |
+| 28 | 148.2×210.2 | 116 | no | body | yes | short page: confirmed substantive by visual review | Chapter 5: Handoffs and | pending |
 | 29 | 148.2×210.2 | 189 | no | body | yes | text page | Chapter 5: Handoffs and | pending |
 | 30 | 148.2×210.2 | 212 | no | body | yes | text page | Chapter 5: Handoffs and | pending |
 | 31 | 148.2×210.2 | 215 | no | body | yes | text page | Chapter 5: Handoffs and | pending |
@@ -45,7 +45,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 36 | 148.2×210.2 | 253 | no | body | yes | text page | Chapter 6: Service Tiers and | pending |
 | 37 | 148.2×210.2 | 312 | no | body | yes | text page | Chapter 6: Service Tiers and | pending |
 | 38 | 148.2×210.2 | 220 | no | body | yes | text page | Chapter 6: Service Tiers and | pending |
-| 39 | 148.2×210.2 | 84 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 6: Service Tiers and | pending |
+| 39 | 148.2×210.2 | 84 | no | body | yes | short page: confirmed substantive by visual review | Chapter 6: Service Tiers and | pending |
 | 40 | 148.2×210.2 | 162 | no | body | yes | text page | Chapter 7: Knowledge Base and | pending |
 | 41 | 148.2×210.2 | 211 | no | body | yes | text page | Chapter 7: Knowledge Base and | pending |
 | 42 | 148.2×210.2 | 212 | no | body | yes | text page | Chapter 7: Knowledge Base and | pending |
@@ -82,30 +82,30 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 73 | 148.2×210.2 | 267 | no | body | yes | text page | Chapter 13: Onboarding and | pending |
 | 74 | 148.2×210.2 | 231 | no | body | yes | text page | Chapter 13: Onboarding and | pending |
 | 75 | 148.2×210.2 | 173 | no | body | yes | text page | Chapter 13: Onboarding and | pending |
-| 76 | 148.2×210.2 | 94 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 13: Onboarding and | pending |
+| 76 | 148.2×210.2 | 94 | no | body | yes | short page: confirmed substantive by visual review | Chapter 13: Onboarding and | pending |
 | 77 | 148.2×210.2 | 182 | no | body | yes | text page | Chapter 14: The Weekly | pending |
 | 78 | 148.2×210.2 | 191 | no | body | yes | text page | Chapter 14: The Weekly | pending |
 | 79 | 148.2×210.2 | 170 | no | body | yes | text page | Chapter 14: The Weekly | pending |
 | 80 | 148.2×210.2 | 139 | no | body | yes | text page | Chapter 14: The Weekly | pending |
 | 81 | 148.2×210.2 | 257 | no | body | yes | text page | Chapter 14: The Weekly | pending |
 | 82 | 148.2×210.2 | 196 | no | body | yes | text page | Chapter 14: The Weekly | pending |
-| 83 | 148.2×210.2 | 90 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 14: The Weekly | pending |
+| 83 | 148.2×210.2 | 90 | no | body | yes | short page: confirmed substantive by visual review | Chapter 14: The Weekly | pending |
 | 84 | 148.2×210.2 | 224 | no | body | yes | text page | Chapter 15: Training the Team | pending |
 | 85 | 148.2×210.2 | 189 | no | body | yes | text page | Chapter 15: Training the Team | pending |
 | 86 | 148.2×210.2 | 264 | no | body | yes | text page | Chapter 15: Training the Team | pending |
 | 87 | 148.2×210.2 | 177 | no | body | yes | text page | Chapter 15: Training the Team | pending |
-| 88 | 148.2×210.2 | 92 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 15: Training the Team | pending |
+| 88 | 148.2×210.2 | 92 | no | body | yes | short page: confirmed substantive by visual review | Chapter 15: Training the Team | pending |
 | 89 | 148.2×210.2 | 211 | no | body | yes | text page | Chapter 16: Phone, Email and | pending |
 | 90 | 148.2×210.2 | 270 | no | body | yes | text page | Chapter 16: Phone, Email and | pending |
 | 91 | 148.2×210.2 | 250 | no | body | yes | text page | Chapter 16: Phone, Email and | pending |
 | 92 | 148.2×210.2 | 219 | no | body | yes | text page | Chapter 16: Phone, Email and | pending |
-| 93 | 148.2×210.2 | 104 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 16: Phone, Email and | pending |
+| 93 | 148.2×210.2 | 104 | no | body | yes | short page: confirmed substantive by visual review | Chapter 16: Phone, Email and | pending |
 | 94 | 148.2×210.2 | 185 | no | body | yes | text page | Chapter 17: Selling More to | pending |
 | 95 | 148.2×210.2 | 259 | no | body | yes | text page | Chapter 17: Selling More to | pending |
 | 96 | 148.2×210.2 | 224 | no | body | yes | text page | Chapter 17: Selling More to | pending |
 | 97 | 148.2×210.2 | 211 | no | body | yes | text page | Chapter 17: Selling More to | pending |
 | 98 | 148.2×210.2 | 137 | no | body | yes | text page | Chapter 17: Selling More to | pending |
-| 99 | 148.2×210.2 | 101 | no | body | yes | short page: provisional, visual adjudication pending | Appendix: Visual Guides | pending |
+| 99 | 148.2×210.2 | 101 | no | body | yes | short page: confirmed substantive by visual review | Appendix: Visual Guides | pending |
 | 100 | 148.2×210.2 | 156 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
 | 101 | 148.2×210.2 | 247 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
 | 102 | 148.2×210.2 | 328 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |

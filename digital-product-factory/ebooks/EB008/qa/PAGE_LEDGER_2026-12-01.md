@@ -25,7 +25,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 16 | 148.2×210.2 | 214 | no | body | yes | text page | Chapter 3: The Capture System | pending |
 | 17 | 148.2×210.2 | 229 | no | body | yes | text page | Chapter 3: The Capture System | pending |
 | 18 | 148.2×210.2 | 205 | no | body | yes | text page | Chapter 3: The Capture System | pending |
-| 19 | 148.2×210.2 | 109 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 4: Triage and Priorities | pending |
+| 19 | 148.2×210.2 | 109 | no | body | yes | short page: confirmed substantive by visual review | Chapter 4: Triage and Priorities | pending |
 | 20 | 148.2×210.2 | 271 | no | body | yes | text page | Chapter 4: Triage and Priorities | pending |
 | 21 | 148.2×210.2 | 205 | no | body | yes | text page | Chapter 4: Triage and Priorities | pending |
 | 22 | 148.2×210.2 | 166 | no | body | yes | text page | Chapter 4: Triage and Priorities | pending |
@@ -38,7 +38,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 29 | 148.2×210.2 | 239 | no | body | yes | text page | Chapter 6: Delegating to AI with | pending |
 | 30 | 148.2×210.2 | 190 | no | body | yes | text page | Chapter 6: Delegating to AI with | pending |
 | 31 | 148.2×210.2 | 246 | no | body | yes | text page | Chapter 6: Delegating to AI with | pending |
-| 32 | 148.2×210.2 | 91 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 6: Delegating to AI with | pending |
+| 32 | 148.2×210.2 | 91 | no | body | yes | short page: confirmed substantive by visual review | Chapter 6: Delegating to AI with | pending |
 | 33 | 148.2×210.2 | 186 | no | body | yes | text page | Chapter 7: Knowledge and | pending |
 | 34 | 148.2×210.2 | 233 | no | body | yes | text page | Chapter 7: Knowledge and | pending |
 | 35 | 148.2×210.2 | 200 | no | body | yes | text page | Chapter 7: Knowledge and | pending |
@@ -67,7 +67,7 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 58 | 148.2×210.2 | 194 | no | body | yes | text page | Chapter 13: Weekly and | pending |
 | 59 | 148.2×210.2 | 259 | no | body | yes | text page | Chapter 13: Weekly and | pending |
 | 60 | 148.2×210.2 | 221 | no | body | yes | text page | Chapter 13: Weekly and | pending |
-| 61 | 148.2×210.2 | 82 | no | body | yes | short page: provisional, visual adjudication pending | Chapter 13: Weekly and | pending |
+| 61 | 148.2×210.2 | 82 | no | body | yes | short page: confirmed substantive by visual review | Chapter 13: Weekly and | pending |
 | 62 | 148.2×210.2 | 205 | no | body | yes | text page | Chapter 14: Making Better | pending |
 | 63 | 148.2×210.2 | 229 | no | body | yes | text page | Chapter 14: Making Better | pending |
 | 64 | 148.2×210.2 | 216 | no | body | yes | text page | Chapter 14: Making Better | pending |

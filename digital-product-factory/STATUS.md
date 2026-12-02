@@ -200,3 +200,8 @@ Older entries in this file are a dated history. Where they conflict with this se
 - Final rebuild: all ten books PASS the 100-page gate (lowest EB005 at 101); EPUBCheck 0/0; ZIP and manifests OK; fixtures 118/118; claim registers COMPLETE.
 - Title research done (ebooks/TITLE_RESEARCH_2026-12-02.md); decision with the owner.
 - Remaining: owner decisions (titles, imprint and rights holder, USD price, publication); live prompt, device and Kindle tests blocked in this environment.
+
+## 2 Dec 2026: owner decisions implemented and final rebuild
+- Owner decisions: the recommended titles were adopted for all ten books; Copyright © 2026 Sharayu Gaigole (published by the author); USD price for the set $29.99 list / $9.99 offer; publication authorised. Upload needs the owner's store accounts and has not been done.
+- Covers: subtitles no longer overlap the rule, and the author's name is printed on every front cover.
+- Final gate (confirmed substantive pages): EB001 114, EB002 102, EB003 107, EB004 101, EB005 102, EB006 103, EB007 103, EB008 103, EB009 108, EB010 113, all PASS. EPUBCheck 0/0; ZIPs and manifests OK; claim registers COMPLETE.

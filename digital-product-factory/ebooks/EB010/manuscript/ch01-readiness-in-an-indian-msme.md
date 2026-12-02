@@ -16,7 +16,7 @@ Write the answers on one page. Any question you cannot answer is the first task.
 
 ## The readiness score
 
-Score each of the five questions from 1 (not in place) to 3 (in place and written down). A total of 12 or more suggests you can start with one process. A total below 8 suggests starting with records and written procedures first, which AI can help you draft, but which must be settled by you and your accountant.
+Score each of the five questions from 1 (not in place) to 3 (in place and written down). A total of 12 or more suggests you can start with one process. A total of 8 to 11 suggests starting with one process, but first fix the questions you scored 1. A total below 8 suggests starting with records and written procedures first, which AI can help you draft, but which must be settled by you and your accountant.
 
 ## Start with one process
 

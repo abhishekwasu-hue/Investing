@@ -46,7 +46,7 @@
   "takeaways": [
    "Net plus tax must equal the total for every document.",
    "Never take a tax rate from an AI tool or a blog.",
-   "Keep one invoice sequence per registration."
+   "Never reuse an invoice number within a financial year."
   ],
   "assignment": "Check five synthetic documents against their drafted fields and confirm with your accountant the fields your invoices must show."
  },
@@ -96,11 +96,11 @@
    "Limit access and remove leavers."
   ],
   "takeaways": [
-   "Delete copies that serve no purpose.",
+   "Delete duplicate copies you do not need; keep records the law requires.",
    "Have a lawyer check notices and wording before publication.",
    "Redact before any AI use."
   ],
-  "assignment": "List the personal data your business holds, delete one unneeded copy, and write the request channel with a lawyer's review noted."
+  "assignment": "List the personal data your business holds, delete one duplicate copy (not a required record), and write the request channel with a lawyer's review noted."
  },
  "8": {
   "objectives": [

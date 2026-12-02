@@ -1,6 +1,6 @@
 # Chapter 9: Schemes, Finance and Advice
 
-Many Indian MSMEs look for government schemes, subsidies, credit lines and training programmes to support digital adoption. Terms, eligibility and amounts change, and many offers are made through intermediaries. This chapter explains how to find, check and record such offers. It does not list any scheme, because no scheme was verified in this production run, and it does not advise on borrowing or investment.
+Many Indian MSMEs look for government schemes, subsidies, credit lines and training programmes to support digital adoption. Terms, eligibility and amounts change, and many offers are made through intermediaries. This chapter explains how to find, check and record such offers. It does not list any scheme, because scheme terms change and must be read on the official portal on the day you apply, and it does not advise on borrowing or investment.
 
 ## How to check a scheme
 

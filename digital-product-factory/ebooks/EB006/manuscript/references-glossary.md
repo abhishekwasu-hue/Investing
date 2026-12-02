@@ -1,6 +1,6 @@
 # References
 
-Accessed 28 November 2026. This book contains no market statistics and no tax, legal or accounting-standard citations. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Tax rules, invoicing rules, record-keeping periods and reporting obligations differ by jurisdiction; obtain them from a qualified professional or the official tax authority for your country before acting on them.
+Accessed 28 November 2026. This book contains no market statistics and no tax, legal or accounting-standard citations. Tax rules, invoicing rules, record-keeping periods and reporting obligations differ by jurisdiction; obtain them from a qualified professional or the official tax authority for your country before acting on them.
 
 # Glossary
 

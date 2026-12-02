@@ -34,18 +34,14 @@ Financial data is sensitive. Decide:
 - who may see bank and payroll details (name the roles);
 - how documents are shared with the accountant and by what secure method;
 - how long records are kept, as your accountant advises;
-- what is removed from documents before they go into any AI tool.
+- what is removed from documents before they go into any AI tool;
+- which data-protection law applies to the personal data you hold (in India, the Digital Personal Data Protection Act 2023 and its Rules); ask a qualified adviser what it requires of your business.
 
 Redact account numbers, card numbers, personal identifiers and any health or payroll details that are not needed for the task. Keep an original copy of unredacted documents where your records rules require it, stored securely.
 
-**Prompt (untested in this environment):**
+Redaction is best done manually or with a tool that runs on your own device, BEFORE any text reaches a cloud AI tool. If you use an AI tool to help, test it only on synthetic text containing fake numbers, never on real documents.
 
-```
-Scan the text below for: bank account numbers, card numbers, national identification numbers, email addresses, phone numbers, and salary figures. For each, show the line number and the type of data, and replace the value with [REDACTED]. Return the redacted text. Text: [paste]
-Mark any statement you cannot match to the input above as NOT IN INPUT.
-```
-
-Check the redaction yourself, because automated scanning can miss items.
+Manual redaction checklist: remove bank account numbers, card numbers, national identification numbers, email addresses, phone numbers and salary figures. Re-read the redacted text yourself, because any automated scanning can miss items.
 
 ## Review of the controls
 

@@ -18,3 +18,6 @@ Date: 2026-11-28. Status: build complete; NOT approved for sale. Requires review
 2. Human editorial review (owner decision: after all ten books).
 3. Selling price pending India and Global pricing research.
 4. Live tests of any AI bookkeeping feature the owner intends to use (method in Chapter 2).
+
+## Update 2026-12-02 (history above is kept unchanged)
+An AI editorial and finance-accuracy review was carried out (docs/ai-review/EB006_AI_REVIEW.md in the marketplace repo) and its text fixes F1-F14 were applied in the V2 manuscript and release files (see docs/ai-review/EB006_FIXES_APPLIED.md). This AI review is NOT a qualified accountant review and does not make the book "accountant reviewed". The statement above that a qualified accountant review is required before publication stands as history; whether to sell with the AI review in its place is the owner's separate decision. The book must not be described as professionally reviewed.

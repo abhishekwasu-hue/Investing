@@ -12,6 +12,8 @@ Before paying a supplier invoice, check three documents against each other:
 
 The item, quantity, price and total must agree. If one differs, the invoice is queried before payment, not after.
 
+Payment timing can have legal and tax effects. For example, in India, dues to micro and small enterprise suppliers have statutory time limits and consequences for late payment. Ask your accountant which payment-term rules apply before agreeing terms with suppliers.
+
 **Prompt (untested in this environment):**
 
 ```

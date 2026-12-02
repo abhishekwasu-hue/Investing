@@ -6,7 +6,7 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 **Original problem and existing process.** A hypothetical café reconciled each bank account in the first two days and cleared its unknown category weekly. The example is hypothetical.
 
-**Result (hypothetical, in the example's own record).** Close took three days instead of nine in the owner's log over four months.
+**Result (hypothetical, in the example's own record).** Close time fell over four months, in the owner's own log (hypothetical).
 
 **Risks and limitations.** Tax questions still went to the accountant; the close does not replace advice.
 

@@ -35,3 +35,6 @@ Resolved: 16 (Factory merge — done, `3b22c14`), 30 (merge decision — done). 
 
 ## After AI reviews (2026-12-02)
 (a) Approve rebuilding EB006/EB010 with the listed fixes. (b) Supply legal fields (entity name, address, CIN/GSTIN, support e-mail/phone, grievance officer, governing-law city, retention periods, seller economics). (c) Confirm the strict grievance clock (24h acknowledge / 7 days resolve). (d) EB010 F2: add primary-verified DPDP dates or keep no-dates wording. (e) Razorpay account + KYC + live keys (owner only).
+
+## After book rebuild (2026-12-02)
+Both books are 49 pages against your 100-page minimum: extend the content (real new material) or relax the minimum? Run EPUBCheck on EB006/EB010 EPUBs (or allow me a way to run it). Clear publication blockers only after you decide.

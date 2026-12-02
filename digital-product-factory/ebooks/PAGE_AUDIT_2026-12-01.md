@@ -8,13 +8,13 @@ Per-page detail: ebooks/EBxxx/qa/PAGE_LEDGER_2026-12-01.md.
 
 | Book | Rendered pages | Confirmed substantive | Provisional (short pages not yet adjudicated) | Strict (≥120 words) | Gate (≥100 confirmed; fails closed) |
 |---|---|---|---|---|---|
-| EB001 | 125 | 114 | 0 | 98 | PASS |
-| EB002 | 106 | 101 | 0 | 94 | PASS |
-| EB003 | 113 | 108 | 0 | 105 | PASS |
-| EB004 | 106 | 101 | 0 | 87 | PASS |
-| EB005 | 105 | 100 | 0 | 97 | PASS |
-| EB006 | 109 | 103 | 0 | 96 | PASS |
-| EB007 | 108 | 103 | 0 | 93 | PASS |
-| EB008 | 108 | 103 | 0 | 97 | PASS |
-| EB009 | 112 | 107 | 0 | 95 | PASS |
-| EB010 | 119 | 112 | 0 | 104 | PASS |
+| EB001 | 127 | 114 | 0 | 98 | PASS |
+| EB002 | 109 | 104 | 0 | 98 | PASS |
+| EB003 | 113 | 107 | 0 | 104 | PASS |
+| EB004 | 107 | 103 | 0 | 89 | PASS |
+| EB005 | 107 | 101 | 0 | 96 | PASS |
+| EB006 | 110 | 103 | 0 | 96 | PASS |
+| EB007 | 109 | 103 | 0 | 95 | PASS |
+| EB008 | 109 | 103 | 0 | 97 | PASS |
+| EB009 | 114 | 108 | 0 | 95 | PASS |
+| EB010 | 122 | 113 | 0 | 104 | PASS |

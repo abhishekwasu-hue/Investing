@@ -96,3 +96,16 @@ Evidence and implementation instructions: reviews/2026-11-29_CHECKPOINT4_EVIDENC
 | Q36 | Keep coherent chapter opening blocks; accept natural whitespace only after readable-page review. No padding or smaller type. | REVIEWER_DECIDED | reviews/2026-12-02_CORRECTION_REVIEW_4f96c936.md |
 | Q37 | Full readable-page review remains mandatory and open. | OPEN | same review |
 | Q33 | Report confirmed and provisional counts separately; fail closed below 100 confirmed. | REVIEWER_DECIDED | same review |
+
+## Producer implementation — 2 Dec 2026, after review 4bfd397 (CORRECTION_REVIEW_4f96c936)
+| ID | Implementation and evidence | Status |
+|---|---|---|
+| R-4f96-EB001 | Appendix C roles table reconciled with the prose: self-check allowed only for routine low-risk replies from approved answers with redacted data and a monthly sample reviewed by another person; payments, legal documents, personal data and significant commitments need another person or deferral. Incident restart now requires a written fix, synthetic regression cases and owner approval. QA report heading dated and bound to the PDF SHA-256. | IMPLEMENTED |
+| R-4f96-EB007-price | Minimum price now rounds up to the next price step: 19.24 (19.23 gave 34.997%); guards for margin ≥100% and zero cost. Arithmetic record corrected. | IMPLEMENTED |
+| R-4f96-EB007-variance | Prompt and text use the absolute variance; fixtures added: −62.50 and +62.50 flagged at 50; exactly 62.50 not flagged. Harness 118/118. 'Most common' ranking removed. | IMPLEMENTED |
+| R-4f96-EB007-sellthrough | Sell-through uses units available (opening + received), N/A at zero; worked examples 60% and 75%; count-variance rate uses absolute values on the same scope and costs; chapter 20 aligned. | IMPLEMENTED |
+| R-4f96-EB007-marketplace | 'Profit per unit' relabelled contribution before other costs; own-channel payment fees, packaging, shipping and returns listed; fee basis recorded; guard 1 − fee rate − target ≤ 0; universal platform-penalty claim replaced by 'check each platform's terms'. Floor 25.60 verified (contribution 8.96 = 35%). | IMPLEMENTED |
+| R-4f96-QA | QA generator regenerated for all nine business books: current edition, author printed, owner INR bundle terms, PDF SHA-256 and test dates. Fact inventory regex uses word boundaries. | IMPLEMENTED |
+| Q33 | Audit reports confirmed and provisional pages separately and fails closed below 100 confirmed. tools/record_adjudication.py records adjudications against the current PDF hash. EB001 and EB007 re-adjudicated after rebuild. | IMPLEMENTED |
+| Q36 | Coherent chapter openings kept; whitespace accepted only after readable review (open under Q37). | IMPLEMENTED (pending Q37) |
+

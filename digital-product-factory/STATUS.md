@@ -173,3 +173,7 @@ Older entries in this file are a dated history. Where they conflict with this se
 - Page gate (owner definition, after adjudication): EB001 114, EB002 101, EB003 108, EB004 101, EB005 100, EB006 101, EB007 102 — PASS. EB008 39, EB009 42, EB010 42 — FAIL.
 - Still open: full readable review of every page (Q37); claim verification; EB008–EB010 expansion; specialist and owner gates.
 
+## 2 Dec 2026 checkpoint: review 4bfd397 corrections
+- EB001 Appendix C consistency and restart rule; QA heading and hashes. EB007 price floor rounded up (19.24), absolute variance threshold with fixtures (harness 118/118), sell-through on units available, contribution relabelled with guards. QA reports regenerated for current metadata.
+- Page gate (confirmed only, fails closed): EB001 114, EB002 101, EB003 108, EB004 101, EB005 100, EB006 101, EB007 103 PASS; EB008 33, EB009 36, EB010 39 FAIL.
+

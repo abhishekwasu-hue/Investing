@@ -8,8 +8,8 @@ The previous chapters each add a routine. This chapter adds the measures that sh
 |---|---|---|
 | Stock-out rate | Items out of stock at a check ÷ items checked | 3 of 120 checked items out of stock = 2.5% |
 | Weeks of cover | Stock on hand ÷ average weekly sales | 40 units ÷ 12.5 a week = 3.2 weeks |
-| Sell-through | Units sold ÷ units received, over a period | 60 sold of 80 received = 75% |
-| Count variance | Value of count differences ÷ value of stock counted | From the count sheet (Chapter 5) |
+| Sell-through | Units sold ÷ units available (opening stock + units received) in the period; N/A when nothing was available | Opening 20, received 80, sold 60: 60 ÷ 100 = 60%. A new item with no opening stock, 24 received and 18 sold: 75% |
+| Count variance | Sum of the absolute values of count differences ÷ value of the stock counted, at the same unit costs and for the same items | From the count sheet: (12.50 + 0 + 24.00) ÷ value counted |
 | Oversells | Orders accepted online that could not be fulfilled from stock | Count per month (Chapter 7) |
 
 Write each definition down, with the period and the source of each number, and use the same definition every month.
@@ -18,8 +18,8 @@ Write each definition down, with the period and the source of each number, and u
 
 - **Stock-out rate.** Watch it especially for group A items (Chapter 14). A rising rate points to lead times, safety stock or a demand change.
 - **Weeks of cover.** Compare it with the lead time and order cycle. Cover much higher than lead time plus order cycle suggests too much stock; cover lower than the lead time means an order is urgent.
-- **Sell-through.** Useful for seasonal and new items: a low sell-through near the end of a season is a signal to plan clearance (Chapter 6) before the stock ages.
-- **Count variance.** A rising value points at receiving, till or shrinkage problems (Chapters 4, 5 and 13).
+- **Sell-through.** Using units available (not only units received) keeps the figure between 0% and 100% even when opening stock was sold. Useful for seasonal and new items: a low sell-through near the end of a season is a signal to plan clearance (Chapter 6) before the stock ages.
+- **Count variance.** Absolute values stop gains from hiding shortages. Report the signed net total separately if you need it. A rising value points at receiving, till or shrinkage problems (Chapters 4, 5 and 13).
 - **Oversells.** Any oversell is a customer let down; a rising count points at buffers or sync problems (Chapter 7).
 
 ## The monthly operations page

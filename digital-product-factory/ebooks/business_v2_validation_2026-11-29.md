@@ -5,7 +5,7 @@
 | EB004 | 106 | 19472 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
 | EB005 | 105 | 19377 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
 | EB006 | 108 | 19236 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
-| EB007 | 107 | 19632 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
+| EB007 | 108 | 20051 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
 | EB008 | 44 | 7359 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
 | EB009 | 47 | 7924 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |
 | EB010 | 48 | 8481 | False | 0 | 0 | 0 errors/0 warnings (fatal 0) | OK (13 entries) | OK (10 checked) |

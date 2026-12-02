@@ -1,4 +1,7 @@
-# EB001 V2.1 — QA Report (29 Nov 2026, supersedes the V2.0 report; V2.0 remains in git history)
+# EB001 V2.1 — QA Report (first issued 29 Nov 2026; updated 2 Dec 2026)
+
+PDF checked: EB001_V2_Premium_Multicolour_Ebook.pdf · SHA-256 bc65b1a20a698bf39be5ec6e7786f5c3c1f23208cae0f4d0510e7c72a8e4b789
+Test dates: EPUBCheck 2 Dec 2026 (0 errors, 0 warnings); ZIP testzip 2 Dec 2026; page gate 2 Dec 2026 (114 confirmed pages, ebooks/PAGE_AUDIT_2026-12-01.md). Earlier sections keep their original dates.
 
 Status: **build complete; NOT approved for publication or sale.** Human editorial review, live AI prompt tests and physical device tests remain open.
 

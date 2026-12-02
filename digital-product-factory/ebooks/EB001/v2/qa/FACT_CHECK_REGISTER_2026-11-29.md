@@ -9,8 +9,8 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 - Claim-bearing sentences: 49
 - Hypothetical (labelled): 2
 - Calculation-tested (tutorial figures): 5
-- Vendor or legal statements, partly checked: 31
-- Unverified: 11
+- Vendor or legal statements, partly checked: 26
+- Unverified: 16
 
 ## Register
 
@@ -31,11 +31,11 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 13 | ap-A-tutorials.md | Required tools.** Microsoft Excel and the toolkit workbook. | VENDOR-PARTLY (see note) |
 | 14 | ap-A-tutorials.md | Check the function's syntax in Microsoft's own function reference for your version. | VENDOR-PARTLY (see note) |
 | 15 | ap-A-tutorials.md | I use Microsoft Excel. | VENDOR-PARTLY (see note) |
-| 16 | ap-B-case-studies.md | Test the grouping with fifty synthetic notes. | VENDOR-PARTLY (see note) |
+| 16 | ap-B-case-studies.md | Test the grouping with fifty synthetic notes. | UNVERIFIED |
 | 17 | bonus-prompts.md | Do not decide tax treatment. | VENDOR-PARTLY (see note) |
 | 18 | bonus-prompts.md | List leads with no contact in the last 7 days. | UNVERIFIED |
 | 19 | ch01-understanding-ai.md | - **Chat assistants** (for example ChatGPT, Claude, Gemini, Microsoft Copilot), which take text or files as input and return text. | HYPOTHETICAL |
-| 20 | ch01-understanding-ai.md | - **Your private context.** The tool does not know last quarter's sales unless you supply them, and you must decide what data is safe to share (see Chapter 13). | VENDOR-PARTLY (see note) |
+| 20 | ch01-understanding-ai.md | - **Your private context.** The tool does not know last quarter's sales unless you supply them, and you must decide what data is safe to share (see Chapter 13). | UNVERIFIED |
 | 21 | ch01-understanding-ai.md | - The Federal Reserve Bank of San Francisco's 2026 brief on its 2024 Small Business Credit Survey reports that **nearly 40% of respondents** said they were usin... | UNVERIFIED |
 | 22 | ch01-understanding-ai.md | - A 2026 survey by Bookipi of 2,121 small business owners in 17 industries, collected in October 2025, found the highest use in marketing (36.2%) and customer s... | UNVERIFIED |
 | 23 | ch03-choosing-ai-tools.md | Read on 28 November 2026 from the official pages, the figures below are the most recent snapshot. | UNVERIFIED |
@@ -54,13 +54,13 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 36 | ch09-ai-financial-management.md | Do not decide tax treatment. | VENDOR-PARTLY (see note) |
 | 37 | ch09-ai-financial-management.md | Do not state whether it is tax deductible. | VENDOR-PARTLY (see note) |
 | 38 | ch09-ai-financial-management.md | - [ ] Tax and legal questions go to a qualified professional. | VENDOR-PARTLY (see note) |
-| 39 | ch10-ai-business-operations.md | Here are my notes from three observations of how we [task] (below). | VENDOR-PARTLY (see note) |
+| 39 | ch10-ai-business-operations.md | Here are my notes from three observations of how we [task] (below). | UNVERIFIED |
 | 40 | ch10-ai-business-operations.md | The thresholds (5% here) are examples. | HYPOTHETICAL |
 | 41 | ch10-ai-business-operations.md | Six needed a correction within seven days, so its correction rate was 6 ÷ 40 = 15%. | UNVERIFIED |
 | 42 | ch10-ai-business-operations.md | Over the next month the same measure was 3 ÷ 42, which is 7.1%. | UNVERIFIED |
-| 43 | ch10-ai-business-operations.md | - [ ] The procedure was written from three observations, not from memory. | VENDOR-PARTLY (see note) |
+| 43 | ch10-ai-business-operations.md | - [ ] The procedure was written from three observations, not from memory. | UNVERIFIED |
 | 44 | ch13-data-privacy-security.md | Privacy law differs by country and by sector, and it changes; take advice from a qualified professional for your jurisdiction, especially for health, financial ... | VENDOR-PARTLY (see note) |
-| 45 | ch13-data-privacy-security.md | - **Assuming "private" mode means no data is kept.** Read the vendor's definition. | VENDOR-PARTLY (see note) |
+| 45 | ch13-data-privacy-security.md | - **Assuming "private" mode means no data is kept.** Read the vendor's definition. | UNVERIFIED |
 | 46 | ch14-measuring-ai-roi.md | - Tax on the subscription, where applicable | VENDOR-PARTLY (see note) |
 | 47 | ch14-measuring-ai-roi.md | The result is only as reliable as the timed log behind the 5 hours. | UNVERIFIED |
 | 48 | ch15-implementation-roadmap.md | Plan the budget before the pilot: subscriptions, usage charges, your time for setup and review, and professional fees for any tax, legal or privacy question. | VENDOR-PARTLY (see note) |

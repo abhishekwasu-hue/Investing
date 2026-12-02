@@ -23,7 +23,7 @@ New products are the main way the range improves, and the main way slow movers a
 4. **Give it a fair chance:** a visible position, accurate labelling and, online, a complete listing.
 5. **Review on the date,** using the rule, and record the decision.
 
-*Worked example (hypothetical):* a shop orders 24 units of a new item as a trial. After eight weeks, 18 have sold, a sell-through of 75%, and its margin is above the floor, so it meets the rule and moves into the normal replenishment routine. Had it sold 10, it would have been cleared and recorded as a trial that did not succeed.
+*Worked example (hypothetical):* a shop orders 24 units of a new item as a trial. After eight weeks, 18 have sold. With no opening stock, 24 units were available, so sell-through is 18 ÷ 24 = 75% (Chapter 15), and its margin is above the floor, so it meets the rule and moves into the normal replenishment routine. Had it sold 10, it would have been cleared and recorded as a trial that did not succeed.
 
 ## Saying no to products
 

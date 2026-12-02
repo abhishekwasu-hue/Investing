@@ -9,8 +9,8 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 - Claim-bearing sentences: 26
 - Hypothetical (labelled): 4
 - Calculation-tested (tutorial figures): 6
-- Vendor or legal statements, partly checked: 9
-- Unverified: 7
+- Vendor or legal statements, partly checked: 6
+- Unverified: 10
 
 ## Register
 
@@ -38,7 +38,7 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 20 | ch11-quotes-and-pricing-conversations.md | The calculation in EB004 Chapter 12 applies: at a 40% gross margin, a 10% discount requires about a third more sales to keep the same gross profit. | UNVERIFIED |
 | 21 | ch12-complaints-and-recovery.md | *Hypothetical allocation.* Consumer rights to refunds, repairs and replacements are set by law in many countries and cannot be reduced by your policy. | HYPOTHETICAL |
 | 22 | ch12-complaints-and-recovery.md | - [ ] Remedies follow the authority table and are consistent with consumer law. | VENDOR-PARTLY (see note) |
-| 23 | ch14-the-weekly-dashboard.md | **Separate observed from caused.** A measure moving after a change is an observation. | VENDOR-PARTLY (see note) |
-| 24 | ch15-training-the-team.md | Use them for coaching privately and constructively: show the reply, the score and the approved answer or rule it missed, and agree one change. | VENDOR-PARTLY (see note) |
+| 23 | ch14-the-weekly-dashboard.md | **Separate observed from caused.** A measure moving after a change is an observation. | UNVERIFIED |
+| 24 | ch15-training-the-team.md | Use them for coaching privately and constructively: show the reply, the score and the approved answer or rule it missed, and agree one change. | UNVERIFIED |
 | 25 | ch15-training-the-team.md | - [ ] Coaching uses specific examples, privately; system changes are logged and trained. | HYPOTHETICAL |
-| 26 | ch16-phone-email-and-messaging.md | - **Shared inboxes, not personal ones.** Customer email should arrive in a shared inbox that the team can see, not in one person's private account. | VENDOR-PARTLY (see note) |
+| 26 | ch16-phone-email-and-messaging.md | - **Shared inboxes, not personal ones.** Customer email should arrive in a shared inbox that the team can see, not in one person's private account. | UNVERIFIED |

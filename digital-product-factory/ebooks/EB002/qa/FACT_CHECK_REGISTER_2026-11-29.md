@@ -9,8 +9,8 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 - Claim-bearing sentences: 55
 - Hypothetical (labelled): 4
 - Calculation-tested (tutorial figures): 3
-- Vendor or legal statements, partly checked: 24
-- Unverified: 24
+- Vendor or legal statements, partly checked: 16
+- Unverified: 32
 
 ## Register
 
@@ -52,7 +52,7 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 34 | ch09-boundaries-workload-and-burnout.md | *Hypothetical week.* Load = 16 ÷ 15.4 = 104% of planned capacity. | HYPOTHETICAL |
 | 35 | ch09-boundaries-workload-and-burnout.md | Anything above 100% means the reserve is already being spent before the week starts. | UNVERIFIED |
 | 36 | ch09-boundaries-workload-and-burnout.md | Three weeks in a row above 100% is a signal that capacity, price or scope needs to change, not that you should work longer evenings. | UNVERIFIED |
-| 37 | ch10-admin-records-and-continuity.md | The periods depend on your country's rules and your contracts; confirm them with your accountant or lawyer. | VENDOR-PARTLY (see note) |
+| 37 | ch10-admin-records-and-continuity.md | The periods depend on your country's rules and your contracts; confirm them with your accountant or lawyer. | UNVERIFIED |
 | 38 | ch11-when-to-add-people-or-tools.md | Employment has legal and tax obligations that differ by country. | VENDOR-PARTLY (see note) |
 | 39 | ch11-when-to-add-people-or-tools.md | *A solo marketer spends 5 hours a week on social-media scheduling. | UNVERIFIED |
 | 40 | ch11-when-to-add-people-or-tools.md | A contractor quotes 4 hours a week at 30 an hour, so 120 a week. | UNVERIFIED |
@@ -61,13 +61,13 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 43 | ch12-the-twelve-month-review.md | (3) Stop one low-value service that used about 3 hours a week. | UNVERIFIED |
 | 44 | ch13-finding-and-keeping-clients.md | List every entry whose next-action date has passed or is missing, then every entry in Proposal sent for more than 14 days. | UNVERIFIED |
 | 45 | ch14-contracts-risk-and-protection.md | A sole trader or sole proprietor is generally personally responsible for the business's debts; an incorporated company owned by one person may limit that respon... | VENDOR-PARTLY (see note) |
-| 46 | ch14-contracts-risk-and-protection.md | Ask your lawyer or accountant which applies to you. | VENDOR-PARTLY (see note) |
-| 47 | ch14-contracts-risk-and-protection.md | This chapter explains the main areas of risk in plain terms and gives you the questions to take to a qualified lawyer, accountant or insurance adviser. | VENDOR-PARTLY (see note) |
+| 46 | ch14-contracts-risk-and-protection.md | Ask your lawyer or accountant which applies to you. | UNVERIFIED |
+| 47 | ch14-contracts-risk-and-protection.md | This chapter explains the main areas of risk in plain terms and gives you the questions to take to a qualified lawyer, accountant or insurance adviser. | UNVERIFIED |
 | 48 | ch14-contracts-risk-and-protection.md | It is general educational guidance, not legal, tax or insurance advice. | VENDOR-PARTLY (see note) |
-| 49 | ch14-contracts-risk-and-protection.md | Ask your lawyer to help you prepare a standard agreement for your main offer, then reuse it. | VENDOR-PARTLY (see note) |
-| 50 | ch14-contracts-risk-and-protection.md | The right-hand column gives questions to raise with your lawyer; it does not say what the answers should be. | VENDOR-PARTLY (see note) |
+| 49 | ch14-contracts-risk-and-protection.md | Ask your lawyer to help you prepare a standard agreement for your main offer, then reuse it. | UNVERIFIED |
+| 50 | ch14-contracts-risk-and-protection.md | The right-hand column gives questions to raise with your lawyer; it does not say what the answers should be. | UNVERIFIED |
 | 51 | ch14-contracts-risk-and-protection.md | Three practices reduce it, subject to what your contract and local law allow: take a deposit before starting new work; invoice on the day a milestone is accepte... | VENDOR-PARTLY (see note) |
-| 52 | ch14-contracts-risk-and-protection.md | Kofi asked a lawyer to review a standard agreement based on his offer specification, added a change-approval clause and a deposit, and recorded his insurance re... | VENDOR-PARTLY (see note) |
-| 53 | ch14-contracts-risk-and-protection.md | - [ ] My main offer uses a standard agreement reviewed by a qualified lawyer. | VENDOR-PARTLY (see note) |
+| 52 | ch14-contracts-risk-and-protection.md | Kofi asked a lawyer to review a standard agreement based on his offer specification, added a change-approval clause and a deposit, and recorded his insurance re... | UNVERIFIED |
+| 53 | ch14-contracts-risk-and-protection.md | - [ ] My main offer uses a standard agreement reviewed by a qualified lawyer. | UNVERIFIED |
 | 54 | ch15-building-assets-that-work-without-you.md | Products bring new obligations: consumer-protection rules for digital goods, tax on digital sales, platform terms and refund policies all vary by country. | VENDOR-PARTLY (see note) |
-| 55 | ch16-setting-up-in-ninety-days.md | - Prepare a standard agreement with a lawyer, based on the offer specification (Chapter 14). | VENDOR-PARTLY (see note) |
+| 55 | ch16-setting-up-in-ninety-days.md | - Prepare a standard agreement with a lawyer, based on the offer specification (Chapter 14). | UNVERIFIED |

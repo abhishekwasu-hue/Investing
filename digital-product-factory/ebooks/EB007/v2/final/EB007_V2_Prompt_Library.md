@@ -36,7 +36,7 @@ Status: UNTESTED in this environment.
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
-From this count sheet (item, system quantity, counted quantity, unit cost), calculate each variance (counted minus system), the value of each variance (variance times unit cost), and the total. List items with a value above [threshold]. Do not assign a cause. Count sheet: [paste]
+From this count sheet (item, system quantity, counted quantity, unit cost), calculate each variance (counted minus system), the value of each variance (variance times unit cost), and the total. List items whose variance value, ignoring its sign, is above [threshold]: a shortage of −60 and a gain of +60 both count at a threshold of 50; a value exactly equal to the threshold does not. Do not assign a cause. Count sheet: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 

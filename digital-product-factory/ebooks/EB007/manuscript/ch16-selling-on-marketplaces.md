@@ -14,10 +14,12 @@ A sale on a marketplace usually costs more than a sale in your own shop, because
 | Platform fees | — | 4.50 + 0.30 = 4.80 |
 | Net received | 30.00 | 25.20 |
 | Cost | 12.50 | 12.50 |
-| Profit per unit | 17.50 | 12.70 |
-| Margin on price | 58.3% | 42.3% |
+| Contribution before other costs | 17.50 | 12.70 |
+| Contribution as share of price | 58.3% | 42.3% |
 
-*The fee structure is invented to show the arithmetic; real fees vary by platform, category and time, and may include payment, shipping or advertising charges.* If the owner's minimum margin is 35% after fees, the lowest acceptable price under this example structure is (12.50 + 0.30) ÷ (0.85 − 0.35) = 25.60.
+*The fee structure is invented to show the arithmetic; real fees vary by platform, category and time, and may include payment, shipping or advertising charges.* "Contribution before other costs" is not net profit: it is what is left after the product cost and the platform's fees only. Before comparing channels, also subtract the costs that differ by channel: payment fees on your own shop, packaging, shipping you pay, and the cost of returns. Record the basis of each fee (share of price, fixed amount, or share of price plus shipping), as platforms calculate them differently.
+
+If the owner's minimum contribution is 35% of price after fees, the lowest acceptable price under this example structure is (12.50 + 0.30) ÷ (0.85 − 0.35) = 25.60, rounded up to your next price step if needed. At 25.60 the contribution is 25.60 × 0.85 − 0.30 − 12.50 = 8.96, exactly 35%. The formula fails when the percentage fee plus the target share is 100% or more (1 − fee rate − target ≤ 0): no price can then reach the target, and the item should not be listed at that target.
 
 Record the actual fee terms for each platform, with the date you read them, and recalculate when they change.
 
@@ -27,7 +29,7 @@ Marketplace listings need the same product data as your own systems (Chapter 2),
 
 ## Stock and the marketplace
 
-A marketplace is one more channel drawing on the same stock (Chapter 7). Keep one stock source, apply a buffer for marketplace availability, and check mismatches daily. Many platforms penalise sellers who cancel orders for lack of stock, so oversells cost more than a disappointed customer. Remove or pause listings for items that are out of stock rather than relying on a quick restock.
+A marketplace is one more channel drawing on the same stock (Chapter 7). Keep one stock source, apply a buffer for marketplace availability, and check mismatches daily. Some platforms' terms treat seller cancellations as a performance issue, so check the terms of each platform you use; an oversell can cost more than a disappointed customer. Remove or pause listings for items that are out of stock rather than relying on a quick restock.
 
 ## Returns and customer service on a platform
 

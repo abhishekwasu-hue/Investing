@@ -691,7 +691,7 @@ Copy-ready prompt — untested in this environment
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
-From this count sheet (item, system quantity, counted quantity, unit cost), calculate each variance (counted minus system), the value of each variance (variance times unit cost), and the total. List items with a value above [threshold]. Do not assign a cause. Count sheet: [paste]
+From this count sheet (item, system quantity, counted quantity, unit cost), calculate each variance (counted minus system), the value of each variance (variance times unit cost), and the total. List items whose variance value, ignoring its sign, is above [threshold]: a shortage of −60 and a gain of +60 both count at a threshold of 50; a value exactly equal to the threshold does not. Do not assign a cause. Count sheet: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 :::
@@ -713,6 +713,8 @@ The count-variance sheet in the workbook compares counted with system quantities
 | HM-310 | 40 | 36 | −4 | 6.00 | −24.00 | No |
 | **Total** | | | | | **−36.50** | |
 
+The worksheet compares the absolute value of each variance with the threshold, so shortages and gains are treated alike and do not cancel each other out. *Fixture-tested examples:* a count of 15 against a system quantity of 20 at 12.50 gives −62.50, which is flagged at a threshold of 50; a count of 25 gives +62.50, also flagged; at a threshold of exactly 62.50, neither is flagged, because the rule is 'above' the threshold.
+
 *Synthetic data from the workbook.* No single line exceeds the threshold, so no line needs a formal investigation, but the total is still recorded. If the same item shows a shortfall in several counts, investigate it even if each shortfall is below the threshold.
 
 ## A cycle-count schedule
@@ -732,7 +734,7 @@ Count differences have several possible causes, each with a different fix:
 | Returns not restocked or restocked twice | Gains or losses on returned items | Return records and grading (Chapter 8) |
 | Theft | Repeated shortfalls on small, valuable items | Display position, access, counting frequency |
 
-Investigate the process causes first; they are the most common and the easiest to fix.
+Investigate the process causes first: they can be checked from your own records, and fixing them improves every later count.
 
 
 ::: {.example}
@@ -877,9 +879,11 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 A pricing guardrail is easiest to apply as a minimum price per item. If the owner sets a minimum gross margin of 35% on an item that costs 12.50:
 
-**Minimum price = cost ÷ (1 − minimum margin) = 12.50 ÷ 0.65 = 19.23.**
+**Minimum price = cost ÷ (1 − minimum margin), rounded up to your next price step = 12.50 ÷ 0.65 = 19.2308, rounded up to 19.24.**
 
-Any proposed price below 19.23 breaks the guardrail and needs the owner's written approval with a reason. The margin floor is the owner's decision; 35% here is only an example.
+Round up, never to the nearest: 19.23 would give a margin of 34.997%, just below the 35% floor, while 19.24 gives 35.03%. The formula only works when the minimum margin is below 100% and the cost is above zero; a margin of 100% or more has no valid price.
+
+Any proposed price below 19.24 breaks the guardrail and needs the owner's written approval with a reason. The margin floor is the owner's decision; 35% here is only an example.
 
 ## Clearance, worked
 
@@ -2026,8 +2030,8 @@ The previous chapters each add a routine. This chapter adds the measures that sh
 |---|---|---|
 | Stock-out rate | Items out of stock at a check ÷ items checked | 3 of 120 checked items out of stock = 2.5% |
 | Weeks of cover | Stock on hand ÷ average weekly sales | 40 units ÷ 12.5 a week = 3.2 weeks |
-| Sell-through | Units sold ÷ units received, over a period | 60 sold of 80 received = 75% |
-| Count variance | Value of count differences ÷ value of stock counted | From the count sheet (Chapter 5) |
+| Sell-through | Units sold ÷ units available (opening stock + units received) in the period; N/A when nothing was available | Opening 20, received 80, sold 60: 60 ÷ 100 = 60%. A new item with no opening stock, 24 received and 18 sold: 75% |
+| Count variance | Sum of the absolute values of count differences ÷ value of the stock counted, at the same unit costs and for the same items | From the count sheet: (12.50 + 0 + 24.00) ÷ value counted |
 | Oversells | Orders accepted online that could not be fulfilled from stock | Count per month (Chapter 7) |
 
 Write each definition down, with the period and the source of each number, and use the same definition every month.
@@ -2036,8 +2040,8 @@ Write each definition down, with the period and the source of each number, and u
 
 - **Stock-out rate.** Watch it especially for group A items (Chapter 14). A rising rate points to lead times, safety stock or a demand change.
 - **Weeks of cover.** Compare it with the lead time and order cycle. Cover much higher than lead time plus order cycle suggests too much stock; cover lower than the lead time means an order is urgent.
-- **Sell-through.** Useful for seasonal and new items: a low sell-through near the end of a season is a signal to plan clearance (Chapter 6) before the stock ages.
-- **Count variance.** A rising value points at receiving, till or shrinkage problems (Chapters 4, 5 and 13).
+- **Sell-through.** Using units available (not only units received) keeps the figure between 0% and 100% even when opening stock was sold. Useful for seasonal and new items: a low sell-through near the end of a season is a signal to plan clearance (Chapter 6) before the stock ages.
+- **Count variance.** Absolute values stop gains from hiding shortages. Report the signed net total separately if you need it. A rising value points at receiving, till or shrinkage problems (Chapters 4, 5 and 13).
 - **Oversells.** Any oversell is a customer let down; a rising count points at buffers or sync problems (Chapter 7).
 
 ## The monthly operations page
@@ -2142,10 +2146,12 @@ A sale on a marketplace usually costs more than a sale in your own shop, because
 | Platform fees | — | 4.50 + 0.30 = 4.80 |
 | Net received | 30.00 | 25.20 |
 | Cost | 12.50 | 12.50 |
-| Profit per unit | 17.50 | 12.70 |
-| Margin on price | 58.3% | 42.3% |
+| Contribution before other costs | 17.50 | 12.70 |
+| Contribution as share of price | 58.3% | 42.3% |
 
-*The fee structure is invented to show the arithmetic; real fees vary by platform, category and time, and may include payment, shipping or advertising charges.* If the owner's minimum margin is 35% after fees, the lowest acceptable price under this example structure is (12.50 + 0.30) ÷ (0.85 − 0.35) = 25.60.
+*The fee structure is invented to show the arithmetic; real fees vary by platform, category and time, and may include payment, shipping or advertising charges.* "Contribution before other costs" is not net profit: it is what is left after the product cost and the platform's fees only. Before comparing channels, also subtract the costs that differ by channel: payment fees on your own shop, packaging, shipping you pay, and the cost of returns. Record the basis of each fee (share of price, fixed amount, or share of price plus shipping), as platforms calculate them differently.
+
+If the owner's minimum contribution is 35% of price after fees, the lowest acceptable price under this example structure is (12.50 + 0.30) ÷ (0.85 − 0.35) = 25.60, rounded up to your next price step if needed. At 25.60 the contribution is 25.60 × 0.85 − 0.30 − 12.50 = 8.96, exactly 35%. The formula fails when the percentage fee plus the target share is 100% or more (1 − fee rate − target ≤ 0): no price can then reach the target, and the item should not be listed at that target.
 
 Record the actual fee terms for each platform, with the date you read them, and recalculate when they change.
 
@@ -2155,7 +2161,7 @@ Marketplace listings need the same product data as your own systems (Chapter 2),
 
 ## Stock and the marketplace
 
-A marketplace is one more channel drawing on the same stock (Chapter 7). Keep one stock source, apply a buffer for marketplace availability, and check mismatches daily. Many platforms penalise sellers who cancel orders for lack of stock, so oversells cost more than a disappointed customer. Remove or pause listings for items that are out of stock rather than relying on a quick restock.
+A marketplace is one more channel drawing on the same stock (Chapter 7). Keep one stock source, apply a buffer for marketplace availability, and check mismatches daily. Some platforms' terms treat seller cancellations as a performance issue, so check the terms of each platform you use; an oversell can cost more than a disappointed customer. Remove or pause listings for items that are out of stock rather than relying on a quick restock.
 
 ## Returns and customer service on a platform
 
@@ -2666,7 +2672,7 @@ New products are the main way the range improves, and the main way slow movers a
 4. **Give it a fair chance:** a visible position, accurate labelling and, online, a complete listing.
 5. **Review on the date,** using the rule, and record the decision.
 
-*Worked example (hypothetical):* a shop orders 24 units of a new item as a trial. After eight weeks, 18 have sold, a sell-through of 75%, and its margin is above the floor, so it meets the rule and moves into the normal replenishment routine. Had it sold 10, it would have been cleared and recorded as a trial that did not succeed.
+*Worked example (hypothetical):* a shop orders 24 units of a new item as a trial. After eight weeks, 18 have sold. With no opening stock, 24 units were available, so sell-through is 18 ÷ 24 = 75% (Chapter 15), and its margin is above the floor, so it meets the rule and moves into the normal replenishment routine. Had it sold 10, it would have been cleared and recorded as a trial that did not succeed.
 
 ## Saying no to products
 

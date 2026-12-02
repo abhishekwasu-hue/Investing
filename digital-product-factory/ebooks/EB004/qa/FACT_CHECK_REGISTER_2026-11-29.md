@@ -9,8 +9,8 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 - Claim-bearing sentences: 27
 - Hypothetical (labelled): 5
 - Calculation-tested (tutorial figures): 3
-- Vendor or legal statements, partly checked: 6
-- Unverified: 13
+- Vendor or legal statements, partly checked: 4
+- Unverified: 15
 
 ## Register
 
@@ -38,8 +38,8 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 20 | ch12-promotions-without-eroding-margin.md | *A hypothetical independent tea shop with an estimated 40% gross margin planned a 20% discount for a month. | HYPOTHETICAL |
 | 21 | ch12-promotions-without-eroding-margin.md | Instead she offered a free tasting sample with any purchase over a set amount, which cost her about 3% of the qualifying sales, and limited it to two quiet week... | UNVERIFIED |
 | 22 | ch13-marketing-budget-and-annual-plan.md | *Worked example (hypothetical):* average order 60, four orders a year, three years, gross margin 40%: 60 × 4 × 3 × 0.40 = 288 of gross profit over the customer'... | HYPOTHETICAL |
-| 23 | ch13-marketing-budget-and-annual-plan.md | Use your own records for each number, and be conservative where you are unsure. | VENDOR-PARTLY (see note) |
+| 23 | ch13-marketing-budget-and-annual-plan.md | Use your own records for each number, and be conservative where you are unsure. | UNVERIFIED |
 | 24 | ch15-retention-and-repeat-business.md | The repeat rate is 84 ÷ 240 = 35%. | UNVERIFIED |
 | 25 | ch15-retention-and-repeat-business.md | **What a small change is worth.** If the repeat rate rose from 35% to 40% for the same 240 customers, that would be 12 more repeat customers (0.05 × 240). | UNVERIFIED |
 | 26 | ch15-retention-and-repeat-business.md | *A hypothetical independent bike shop calculated its twelve-month repeat rate at 35% from its sales records. | HYPOTHETICAL |
-| 27 | ch15-retention-and-repeat-business.md | Grouping customers showed a sizeable number of lapsed regulars: people who had serviced their bikes twice or more and then stopped. | VENDOR-PARTLY (see note) |
+| 27 | ch15-retention-and-repeat-business.md | Grouping customers showed a sizeable number of lapsed regulars: people who had serviced their bikes twice or more and then stopped. | UNVERIFIED |

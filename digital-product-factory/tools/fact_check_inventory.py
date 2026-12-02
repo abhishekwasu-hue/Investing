@@ -7,7 +7,7 @@ Status is assigned by rule, not by source checking:
 usage: python3 tools/fact_check_inventory.py"""
 import glob, re, os
 PAT = re.compile(r"(\d[\d,.]*\s?(%|per cent|percent|days|hours|weeks|months|years|INR|USD|\$|₹|rupees|pp|pages)|\$\d|₹\d|https?://|\b20\d\d\b|ChatGPT|Claude|Gemini|Copilot|Zapier|Make\.com|n8n|Google|Microsoft|OpenAI|Anthropic|WhatsApp|UPI|GST|DPDP|GDPR|tax|VAT|law|regulation)", re.I)
-VENDOR = re.compile(r"ChatGPT|Claude|Gemini|Copilot|Zapier|Make\.com|n8n|Google|Microsoft|OpenAI|Anthropic|WhatsApp|UPI|GST|DPDP|GDPR|tax|VAT|law|regulation", re.I)
+VENDOR = re.compile(r"\b(ChatGPT|Claude|Gemini|Copilot|Zapier|Make\.com|n8n|Google|Microsoft|OpenAI|Anthropic|WhatsApp|UPI|GST|DPDP|GDPR|tax|taxes|VAT|law|laws|regulation|regulations|regulated)\b", re.I)
 def base(b): return f"ebooks/{b}/v2/manuscript" if b == "EB001" else f"ebooks/{b}/manuscript"
 def outdir(b): return f"ebooks/{b}/v2/qa" if b == "EB001" else f"ebooks/{b}/qa"
 os.makedirs("ebooks", exist_ok=True)

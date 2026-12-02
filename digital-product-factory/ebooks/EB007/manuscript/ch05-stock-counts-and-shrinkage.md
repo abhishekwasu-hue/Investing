@@ -25,7 +25,7 @@ Set a threshold, in value, above which every variance is investigated. Investiga
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
-From this count sheet (item, system quantity, counted quantity, unit cost), calculate each variance (counted minus system), the value of each variance (variance times unit cost), and the total. List items with a value above [threshold]. Do not assign a cause. Count sheet: [paste]
+From this count sheet (item, system quantity, counted quantity, unit cost), calculate each variance (counted minus system), the value of each variance (variance times unit cost), and the total. List items whose variance value, ignoring its sign, is above [threshold]: a shortage of −60 and a gain of +60 both count at a threshold of 50; a value exactly equal to the threshold does not. Do not assign a cause. Count sheet: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
@@ -44,6 +44,8 @@ The count-variance sheet in the workbook compares counted with system quantities
 | HM-205 | 8 | 8 | 0 | 4.00 | 0.00 | No |
 | HM-310 | 40 | 36 | −4 | 6.00 | −24.00 | No |
 | **Total** | | | | | **−36.50** | |
+
+The worksheet compares the absolute value of each variance with the threshold, so shortages and gains are treated alike and do not cancel each other out. *Fixture-tested examples:* a count of 15 against a system quantity of 20 at 12.50 gives −62.50, which is flagged at a threshold of 50; a count of 25 gives +62.50, also flagged; at a threshold of exactly 62.50, neither is flagged, because the rule is 'above' the threshold.
 
 *Synthetic data from the workbook.* No single line exceeds the threshold, so no line needs a formal investigation, but the total is still recorded. If the same item shows a shortfall in several counts, investigate it even if each shortfall is below the threshold.
 
@@ -64,7 +66,7 @@ Count differences have several possible causes, each with a different fix:
 | Returns not restocked or restocked twice | Gains or losses on returned items | Return records and grading (Chapter 8) |
 | Theft | Repeated shortfalls on small, valuable items | Display position, access, counting frequency |
 
-Investigate the process causes first; they are the most common and the easiest to fix.
+Investigate the process causes first: they can be checked from your own records, and fixing them improves every later count.
 
 ## Hypothetical example
 

@@ -14,7 +14,7 @@ Each figure in the EB007 worked examples was recomputed in Python. Ch 3 now uses
 | Ch 4 draft | 14×4.00 | 56.0000 | 56 | PASS |
 | Ch 4 draft | 300+56 | 356.0000 | 356 | PASS |
 | Ch 5 variance | −1×12.50 + 0 + −4×6 | -36.5000 | -36.5 | PASS |
-| Ch 6 floor | 12.50/0.65 | 19.2308 | 19.23 | PASS |
+| Ch 6 floor | ROUNDUP(12.50/0.65, 2 decimals) | 19.2400 | 19.24 | PASS (corrected 2 Dec 2026: 19.23 rounded down and broke the 35% floor, margin 34.997%) |
 | Ch 6 markdown | 30×0.8 | 24.0000 | 24 | PASS |
 | Ch 6 margin | (24−12.5)/24×100 | 47.9167 | 47.92 | PASS |
 | Ch 6 margin | (30−12.5)/30×100 | 58.3333 | 58.33 | PASS |
@@ -36,4 +36,12 @@ Each figure in the EB007 worked examples was recomputed in Python. Ch 3 now uses
 | Ch 19 budget to buy | 6,000+9,000−8,500−1,500 | 5000.0000 | 5000 | PASS |
 | Ch 20 trial | 18/24×100 | 75.0000 | 75 | PASS |
 
-Result: 31/31 PASS.
+| Ch 6 floor margin check | (19.24−12.50)/19.24×100 | 35.0312 | ≥35 | PASS |
+| Ch 15 sell-through | 60/(20+80)×100 | 60.0000 | 60 | PASS |
+| Ch 15 sell-through (new item) | 18/(0+24)×100 | 75.0000 | 75 | PASS |
+| Ch 15 count variance numerator | |−12.50|+0+|−24.00| | 36.5000 | 36.50 | PASS |
+| Ch 16 contribution at floor | 25.60×0.85−0.30−12.50 | 8.9600 | 8.96 | PASS |
+| Ch 16 contribution share | 8.96/25.60×100 | 35.0000 | 35 | PASS |
+| Ch 5 fixture | (15−20)×12.50 | −62.5000 | −62.50 | PASS (workbook fixture) |
+
+Result: 38/38 PASS (31 original rows, 1 corrected, 7 added on 2 Dec 2026).

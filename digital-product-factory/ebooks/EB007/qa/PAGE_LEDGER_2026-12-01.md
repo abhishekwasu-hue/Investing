@@ -1,7 +1,7 @@
 # EB007 page ledger (1 Dec 2026)
 
-PDF: EB007_V2_Premium_Ebook.pdf · SHA-256 3d5a679743d865a107674c076d58fa921638c8d3359dea8694589cc3d60657a8
-Pages: 107 · Included (owner definition): 102
+PDF: EB007_V2_Premium_Ebook.pdf · SHA-256 264c53e40447d83928ad1623796d251782feadb62a6d7176aefc7f4545c53a72
+Pages: 108 · Included (owner definition): 103
 
 Extraction screening only. 'Visual review' records a readable-size check of the rendered page; 'pending' means not yet done.
 
@@ -34,18 +34,18 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 25 | 148.2×210.2 | 154 | no | body | yes | text page | Chapter 4: Purchase Orders and | pending |
 | 26 | 148.2×210.2 | 148 | no | body | yes | text page | Chapter 5: Stock Counts and | pending |
 | 27 | 148.2×210.2 | 147 | no | body | yes | text page | Chapter 5: Stock Counts and | pending |
-| 28 | 148.2×210.2 | 195 | no | body | yes | text page | Chapter 5: Stock Counts and | pending |
-| 29 | 148.2×210.2 | 191 | no | body | yes | text page | Chapter 5: Stock Counts and | pending |
-| 30 | 148.2×210.2 | 175 | no | body | yes | text page | Chapter 5: Stock Counts and | pending |
-| 31 | 148.2×210.2 | 126 | no | body | yes | text page | Chapter 6: Pricing Guardrails | pending |
-| 32 | 148.2×210.2 | 178 | no | body | yes | text page | Chapter 6: Pricing Guardrails | pending |
-| 33 | 148.2×210.2 | 183 | no | body | yes | text page | Chapter 6: Pricing Guardrails | pending |
-| 34 | 148.2×210.2 | 205 | no | body | yes | text page | Chapter 6: Pricing Guardrails | pending |
-| 35 | 148.2×210.2 | 184 | no | body | yes | text page | Chapter 6: Pricing Guardrails | pending |
-| 36 | 148.2×210.2 | 120 | no | body | yes | text page | Chapter 6: Pricing Guardrails | pending |
-| 37 | 148.2×210.2 | 196 | no | body | yes | text page | Chapter 7: Omnichannel Stock | pending |
-| 38 | 148.2×210.2 | 243 | no | body | yes | text page | Chapter 7: Omnichannel Stock | pending |
-| 39 | 148.2×210.2 | 235 | no | body | yes | text page | Chapter 7: Omnichannel Stock | pending |
+| 28 | 148.2×210.2 | 217 | no | body | yes | text page | Chapter 5: Stock Counts and | pending |
+| 29 | 148.2×210.2 | 214 | no | body | yes | text page | Chapter 5: Stock Counts and | pending |
+| 30 | 148.2×210.2 | 174 | no | body | yes | text page | Chapter 5: Stock Counts and | pending |
+| 31 | 148.2×210.2 | 112 | no | body | yes | short page: confirmed substantive by visual review | Chapter 5: Stock Counts and | pending |
+| 32 | 148.2×210.2 | 161 | no | body | yes | text page | Chapter 6: Pricing Guardrails | pending |
+| 33 | 148.2×210.2 | 223 | no | body | yes | text page | Chapter 6: Pricing Guardrails | pending |
+| 34 | 148.2×210.2 | 248 | no | body | yes | text page | Chapter 6: Pricing Guardrails | pending |
+| 35 | 148.2×210.2 | 194 | no | body | yes | text page | Chapter 6: Pricing Guardrails | pending |
+| 36 | 148.2×210.2 | 153 | no | body | yes | text page | Chapter 6: Pricing Guardrails | pending |
+| 37 | 148.2×210.2 | 167 | no | body | yes | text page | Chapter 7: Omnichannel Stock | pending |
+| 38 | 148.2×210.2 | 233 | no | body | yes | text page | Chapter 7: Omnichannel Stock | pending |
+| 39 | 148.2×210.2 | 297 | no | body | yes | text page | Chapter 7: Omnichannel Stock | pending |
 | 40 | 148.2×210.2 | 150 | no | body | yes | text page | Chapter 7: Omnichannel Stock | pending |
 | 41 | 148.2×210.2 | 138 | no | body | yes | text page | Chapter 8: Returns and | pending |
 | 42 | 148.2×210.2 | 213 | no | body | yes | text page | Chapter 8: Returns and | pending |
@@ -80,37 +80,38 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 71 | 148.2×210.2 | 229 | no | body | yes | text page | Chapter 14: ABC Analysis and | pending |
 | 72 | 148.2×210.2 | 83 | no | body | yes | short page: confirmed substantive by visual review | Chapter 14: ABC Analysis and | pending |
 | 73 | 148.2×210.2 | 158 | no | body | yes | text page | Chapter 15: Retail Measures | pending |
-| 74 | 148.2×210.2 | 210 | no | body | yes | text page | Chapter 15: Retail Measures | pending |
-| 75 | 148.2×210.2 | 242 | no | body | yes | text page | Chapter 15: Retail Measures | pending |
-| 76 | 148.2×210.2 | 73 | no | body | yes | short page: confirmed substantive by visual review | Chapter 15: Retail Measures | pending |
+| 74 | 148.2×210.2 | 242 | no | body | yes | text page | Chapter 15: Retail Measures | pending |
+| 75 | 148.2×210.2 | 251 | no | body | yes | text page | Chapter 15: Retail Measures | pending |
+| 76 | 148.2×210.2 | 117 | no | body | yes | short page: confirmed substantive by visual review | Chapter 15: Retail Measures | pending |
 | 77 | 148.2×210.2 | 186 | no | body | yes | text page | Chapter 16: Selling on | pending |
-| 78 | 148.2×210.2 | 205 | no | body | yes | text page | Chapter 16: Selling on | pending |
-| 79 | 148.2×210.2 | 243 | no | body | yes | text page | Chapter 16: Selling on | pending |
-| 80 | 148.2×210.2 | 143 | no | body | yes | text page | Chapter 16: Selling on | pending |
-| 81 | 148.2×210.2 | 151 | no | body | yes | text page | Chapter 16: Selling on | pending |
-| 82 | 148.2×210.2 | 205 | no | body | yes | text page | Chapter 17: Merchandising and | pending |
-| 83 | 148.2×210.2 | 260 | no | body | yes | text page | Chapter 17: Merchandising and | pending |
-| 84 | 148.2×210.2 | 251 | no | body | yes | text page | Chapter 17: Merchandising and | pending |
-| 85 | 148.2×210.2 | 114 | no | body | yes | short page: confirmed substantive by visual review | Chapter 18: Shop Staff Routines | pending |
-| 86 | 148.2×210.2 | 282 | no | body | yes | text page | Chapter 18: Shop Staff Routines | pending |
-| 87 | 148.2×210.2 | 180 | no | body | yes | text page | Chapter 18: Shop Staff Routines | pending |
-| 88 | 148.2×210.2 | 254 | no | body | yes | text page | Chapter 18: Shop Staff Routines | pending |
-| 89 | 148.2×210.2 | 133 | no | body | yes | text page | Chapter 18: Shop Staff Routines | pending |
-| 90 | 148.2×210.2 | 198 | no | body | yes | text page | Chapter 19: Planning the Retail | pending |
-| 91 | 148.2×210.2 | 213 | no | body | yes | text page | Chapter 19: Planning the Retail | pending |
-| 92 | 148.2×210.2 | 142 | no | body | yes | text page | Chapter 19: Planning the Retail | pending |
-| 93 | 148.2×210.2 | 194 | no | body | yes | text page | Chapter 19: Planning the Retail | pending |
-| 94 | 148.2×210.2 | 136 | no | body | yes | text page | Chapter 20: Range Reviews and | pending |
-| 95 | 148.2×210.2 | 237 | no | body | yes | text page | Chapter 20: Range Reviews and | pending |
-| 96 | 148.2×210.2 | 276 | no | body | yes | text page | Chapter 20: Range Reviews and | pending |
-| 97 | 148.2×210.2 | 156 | no | body | yes | text page | Chapter 20: Range Reviews and | pending |
-| 98 | 148.2×210.2 | 104 | no | body | yes | short page: confirmed substantive by visual review | Appendix: Visual Guides | pending |
-| 99 | 148.2×210.2 | 153 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
-| 100 | 148.2×210.2 | 327 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
-| 101 | 148.2×210.2 | 381 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
-| 102 | 148.2×210.2 | 224 | no | body | yes | text page | Appendix B: Case Studies | pending |
-| 103 | 148.2×210.2 | 237 | no | body | yes | text page | Appendix B: Case Studies | pending |
-| 104 | 148.2×210.2 | 252 | no | body | yes | text page | Appendix B: Case Studies | pending |
-| 105 | 148.2×210.2 | 165 | no | body | yes | text page | Appendix B: Case Studies | pending |
-| 106 | 148.2×210.2 | 87 | no | references/glossary | no | back matter excluded |  | pending |
-| 107 | 148.2×210.2 | 0 | yes | cover | no | cover excluded |  | pending |
+| 78 | 148.2×210.2 | 251 | no | body | yes | text page | Chapter 16: Selling on | pending |
+| 79 | 148.2×210.2 | 271 | no | body | yes | text page | Chapter 16: Selling on | pending |
+| 80 | 148.2×210.2 | 137 | no | body | yes | text page | Chapter 16: Selling on | pending |
+| 81 | 148.2×210.2 | 184 | no | body | yes | text page | Chapter 16: Selling on | pending |
+| 82 | 148.2×210.2 | 132 | no | body | yes | text page | Chapter 17: Merchandising and | pending |
+| 83 | 148.2×210.2 | 276 | no | body | yes | text page | Chapter 17: Merchandising and | pending |
+| 84 | 148.2×210.2 | 206 | no | body | yes | text page | Chapter 17: Merchandising and | pending |
+| 85 | 148.2×210.2 | 186 | no | body | yes | text page | Chapter 17: Merchandising and | pending |
+| 86 | 148.2×210.2 | 153 | no | body | yes | text page | Chapter 18: Shop Staff Routines | pending |
+| 87 | 148.2×210.2 | 245 | no | body | yes | text page | Chapter 18: Shop Staff Routines | pending |
+| 88 | 148.2×210.2 | 217 | no | body | yes | text page | Chapter 18: Shop Staff Routines | pending |
+| 89 | 148.2×210.2 | 188 | no | body | yes | text page | Chapter 18: Shop Staff Routines | pending |
+| 90 | 148.2×210.2 | 133 | no | body | yes | text page | Chapter 18: Shop Staff Routines | pending |
+| 91 | 148.2×210.2 | 198 | no | body | yes | text page | Chapter 19: Planning the Retail | pending |
+| 92 | 148.2×210.2 | 213 | no | body | yes | text page | Chapter 19: Planning the Retail | pending |
+| 93 | 148.2×210.2 | 142 | no | body | yes | text page | Chapter 19: Planning the Retail | pending |
+| 94 | 148.2×210.2 | 194 | no | body | yes | text page | Chapter 19: Planning the Retail | pending |
+| 95 | 148.2×210.2 | 136 | no | body | yes | text page | Chapter 20: Range Reviews and | pending |
+| 96 | 148.2×210.2 | 237 | no | body | yes | text page | Chapter 20: Range Reviews and | pending |
+| 97 | 148.2×210.2 | 290 | no | body | yes | text page | Chapter 20: Range Reviews and | pending |
+| 98 | 148.2×210.2 | 156 | no | body | yes | text page | Chapter 20: Range Reviews and | pending |
+| 99 | 148.2×210.2 | 104 | no | body | yes | short page: confirmed substantive by visual review | Appendix: Visual Guides | pending |
+| 100 | 148.2×210.2 | 153 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
+| 101 | 148.2×210.2 | 327 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
+| 102 | 148.2×210.2 | 381 | no | body | yes | text page | Appendix A: Practical Tutorial | pending |
+| 103 | 148.2×210.2 | 224 | no | body | yes | text page | Appendix B: Case Studies | pending |
+| 104 | 148.2×210.2 | 237 | no | body | yes | text page | Appendix B: Case Studies | pending |
+| 105 | 148.2×210.2 | 252 | no | body | yes | text page | Appendix B: Case Studies | pending |
+| 106 | 148.2×210.2 | 165 | no | body | yes | text page | Appendix B: Case Studies | pending |
+| 107 | 148.2×210.2 | 87 | no | references/glossary | no | back matter excluded |  | pending |
+| 108 | 148.2×210.2 | 0 | yes | cover | no | cover excluded |  | pending |

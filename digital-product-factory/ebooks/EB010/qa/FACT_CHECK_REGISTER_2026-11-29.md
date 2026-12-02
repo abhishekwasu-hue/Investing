@@ -9,8 +9,8 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 - Claim-bearing sentences: 57
 - Hypothetical (labelled): 6
 - Calculation-tested (tutorial figures): 6
-- Vendor or legal statements, partly checked: 44
-- Unverified: 1
+- Vendor or legal statements, partly checked: 39
+- Unverified: 6
 
 ## Register
 
@@ -61,15 +61,15 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 43 | ch06-choosing-tools-in-rupees.md | Calculate the monthly cost before and after tax, and the cost with extra units. | VENDOR-PARTLY (see note) |
 | 44 | ch06-choosing-tools-in-rupees.md | - [ ] Tax treatment is confirmed with my accountant. | VENDOR-PARTLY (see note) |
 | 45 | ch07-data-protection-under-dpdp.md | India's Digital Personal Data Protection Act, 2023 (the DPDP Act) sets duties for businesses that process digital personal data, including customer and employee... | VENDOR-PARTLY (see note) |
-| 46 | ch07-data-protection-under-dpdp.md | Commencement dates, the scope of obligations for your business, and any exemption that applies must be confirmed from the official Gazette notifications and wit... | VENDOR-PARTLY (see note) |
+| 46 | ch07-data-protection-under-dpdp.md | Commencement dates, the scope of obligations for your business, and any exemption that applies must be confirmed from the official Gazette notifications and wit... | UNVERIFIED |
 | 47 | ch07-data-protection-under-dpdp.md | Practically, a small business processes personal data when it keeps a customer list, takes orders with names and addresses, records staff details, or runs a Wha... | VENDOR-PARTLY (see note) |
-| 48 | ch07-data-protection-under-dpdp.md | - **Consent or other lawful basis:** the Act sets out the grounds on which personal data may be processed. | VENDOR-PARTLY (see note) |
+| 48 | ch07-data-protection-under-dpdp.md | - **Consent or other lawful basis:** the Act sets out the grounds on which personal data may be processed. | UNVERIFIED |
 | 49 | ch07-data-protection-under-dpdp.md | **List your personal data:** every place names, phone numbers, addresses or identity details are kept (order sheet, WhatsApp groups, payroll, CCTV, the website)... | VENDOR-PARTLY (see note) |
-| 50 | ch07-data-protection-under-dpdp.md | The owner asked a lawyer to confirm the notice wording before it was published.* | VENDOR-PARTLY (see note) |
-| 51 | ch07-data-protection-under-dpdp.md | - [ ] A request channel and a breach response exist, with the wording checked by a lawyer. | VENDOR-PARTLY (see note) |
+| 50 | ch07-data-protection-under-dpdp.md | The owner asked a lawyer to confirm the notice wording before it was published.* | UNVERIFIED |
+| 51 | ch07-data-protection-under-dpdp.md | - [ ] A request channel and a breach response exist, with the wording checked by a lawyer. | UNVERIFIED |
 | 52 | ch07-data-protection-under-dpdp.md | - **Treating a WhatsApp group as outside the rules.** Check with your adviser. | VENDOR-PARTLY (see note) |
 | 53 | ch09-schemes-finance-and-advice.md | **Ask your accountant** whether the scheme affects your tax or accounts. | VENDOR-PARTLY (see note) |
-| 54 | ch09-schemes-finance-and-advice.md | List: eligibility conditions, documents required, all costs and fees, deadlines, and any statement that needs a lawyer's or accountant's check. | VENDOR-PARTLY (see note) |
+| 54 | ch09-schemes-finance-and-advice.md | List: eligibility conditions, documents required, all costs and fees, deadlines, and any statement that needs a lawyer's or accountant's check. | UNVERIFIED |
 | 55 | ch10-the-90-day-rollout.md | - Confirm with your accountant the document routine, GST-related fields and reconciliation approach (Chapters 3 and 4). | VENDOR-PARTLY (see note) |
 | 56 | ch10-the-90-day-rollout.md | After 90 days, its own records showed fewer price disputes and a shorter time per quote. | UNVERIFIED |
 | 57 | ch10-the-90-day-rollout.md | The owner kept the pilot, extended it to WhatsApp enquiries, and chose the next process, reconciling UPI payments, with a named owner and a monthly check.* | VENDOR-PARTLY (see note) |

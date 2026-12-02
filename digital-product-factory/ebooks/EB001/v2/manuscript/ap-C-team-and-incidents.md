@@ -11,7 +11,7 @@ Even in a business of two people, separate three roles for every AI-assisted tas
 | Role | What the role does | What the role must not do |
 |---|---|---|
 | User | Runs the prompt, using approved inputs only, and records the output. | Send, pay or change a record on the strength of an unchecked draft. |
-| Checker | Compares the draft with its source and approves, corrects or rejects it. | Check their own draft for anything that reaches a customer, a payment or a legal document. |
+| Checker | Compares the draft with its source and approves, corrects or rejects it. | Check their own draft for payments, legal documents, personal data or significant customer commitments. Routine low-risk replies built only from approved answers, with redacted data, may be self-checked if another person reviews a sample each month. |
 | Owner of the task | Decides whether the task uses AI at all, sets the rules and reviews the results monthly. | Delegate the decision to keep or stop the task. |
 
 The rule that a person should not check their own draft matters most where an error is costly. In a one-person business it is not always possible. A delay between drafting and checking, and reading the output against the source line by line, is an optional practice for low-risk work only; it is not equivalent to an independent check. For anything that reaches a payment, a legal document, personal data or a significant customer commitment, either arrange a check by another person (a trusted colleague, your bookkeeper or adviser) or defer the step until such a check is possible.
@@ -82,7 +82,7 @@ Sooner or later a draft with an error will be sent, paid or recorded. The aim is
 3. **Correct.** Put the record right and tell the affected customer or supplier what was wrong and what you have done, in plain words.
 4. **Check obligations.** If personal data was involved, check with your adviser whether you must notify anyone. Notification rules differ between countries and change over time; this book does not state them.
 5. **Record.** Write the incident in the log below, the same day.
-6. **Fix the rule.** Change the prompt, the check, the inputs or the decision list so that the same error is caught next time. Restart the task only when the fix is written down.
+6. **Fix the rule.** Change the prompt, the check, the inputs or the decision list so that the same error is caught next time. Restart the task only when the fix is written down, tested on synthetic cases that reproduce the original error, and approved by the task owner.
 
 **The incident log.**
 
@@ -134,5 +134,5 @@ Once a month, spend twenty minutes with everyone who uses the tool. Keep the age
 - **Giving everyone access on the same day without training.** Errors arrive before rules do.
 - **Checking your own draft for costly work.** The same blind spot that made the error misses it.
 - **Treating an incident as one person's fault.** The process failed; fix the rule.
-- **Restarting a paused task before the fix is written.** The same error returns.
+- **Restarting a paused task before the fix is written, tested and approved.** The same error returns.
 - **Skipping the review in a busy month.** That is when near misses are most likely.

@@ -49,9 +49,11 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 A pricing guardrail is easiest to apply as a minimum price per item. If the owner sets a minimum gross margin of 35% on an item that costs 12.50:
 
-**Minimum price = cost ÷ (1 − minimum margin) = 12.50 ÷ 0.65 = 19.23.**
+**Minimum price = cost ÷ (1 − minimum margin), rounded up to your next price step = 12.50 ÷ 0.65 = 19.2308, rounded up to 19.24.**
 
-Any proposed price below 19.23 breaks the guardrail and needs the owner's written approval with a reason. The margin floor is the owner's decision; 35% here is only an example.
+Round up, never to the nearest: 19.23 would give a margin of 34.997%, just below the 35% floor, while 19.24 gives 35.03%. The formula only works when the minimum margin is below 100% and the cost is above zero; a margin of 100% or more has no valid price.
+
+Any proposed price below 19.24 breaks the guardrail and needs the owner's written approval with a reason. The margin floor is the owner's decision; 35% here is only an example.
 
 ## Clearance, worked
 

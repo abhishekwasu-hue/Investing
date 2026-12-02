@@ -1134,7 +1134,7 @@ shortage, damage, return not recorded, other, unknown.</p>
 <p>Copy-ready prompt — untested in this environment</p>
 </div>
 <pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
-From this count sheet (item, system quantity, counted quantity, unit cost), calculate each variance (counted minus system), the value of each variance (variance times unit cost), and the total. List items with a value above [threshold]. Do not assign a cause. Count sheet: [paste]
+From this count sheet (item, system quantity, counted quantity, unit cost), calculate each variance (counted minus system), the value of each variance (variance times unit cost), and the total. List items whose variance value, ignoring its sign, is above [threshold]: a shortage of −60 and a gain of +60 both count at a threshold of 50; a value exactly equal to the threshold does not. Do not assign a cause. Count sheet: [paste]
 Mark any statement you cannot match to the input above as NOT IN INPUT.</code></pre>
 </div>
 <h2 id="keeping-shrinkage-in-proportion">Keeping shrinkage in
@@ -1207,6 +1207,13 @@ quantities and values the difference at unit cost:</p>
 </tr>
 </tbody>
 </table>
+<p>The worksheet compares the absolute value of each variance with the
+threshold, so shortages and gains are treated alike and do not cancel
+each other out. <em>Fixture-tested examples:</em> a count of 15 against
+a system quantity of 20 at 12.50 gives −62.50, which is flagged at a
+threshold of 50; a count of 25 gives +62.50, also flagged; at a
+threshold of exactly 62.50, neither is flagged, because the rule is
+‘above’ the threshold.</p>
 <p><em>Synthetic data from the workbook.</em> No single line exceeds the
 threshold, so no line needs a formal investigation, but the total is
 still recorded. If the same item shows a shortfall in several counts,
@@ -1260,8 +1267,8 @@ fix:</p>
 </tr>
 </tbody>
 </table>
-<p>Investigate the process causes first; they are the most common and
-the easiest to fix.</p>
+<p>Investigate the process causes first: they can be checked from your
+own records, and fixing them improves every later count.</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -1397,9 +1404,14 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.</code></
 <p>A pricing guardrail is easiest to apply as a minimum price per item.
 If the owner sets a minimum gross margin of 35% on an item that costs
 12.50:</p>
-<p><strong>Minimum price = cost ÷ (1 − minimum margin) = 12.50 ÷ 0.65 =
-19.23.</strong></p>
-<p>Any proposed price below 19.23 breaks the guardrail and needs the
+<p><strong>Minimum price = cost ÷ (1 − minimum margin), rounded up to
+your next price step = 12.50 ÷ 0.65 = 19.2308, rounded up to
+19.24.</strong></p>
+<p>Round up, never to the nearest: 19.23 would give a margin of 34.997%,
+just below the 35% floor, while 19.24 gives 35.03%. The formula only
+works when the minimum margin is below 100% and the cost is above zero;
+a margin of 100% or more has no valid price.</p>
+<p>Any proposed price below 19.24 breaks the guardrail and needs the
 owner’s written approval with a reason. The margin floor is the owner’s
 decision; 35% here is only an example.</p>
 <h2 id="clearance-worked">Clearance, worked</h2>
@@ -3026,13 +3038,16 @@ under control?</p>
 </tr>
 <tr class="odd">
 <td>Sell-through</td>
-<td>Units sold ÷ units received, over a period</td>
-<td>60 sold of 80 received = 75%</td>
+<td>Units sold ÷ units available (opening stock + units received) in the
+period; N/A when nothing was available</td>
+<td>Opening 20, received 80, sold 60: 60 ÷ 100 = 60%. A new item with no
+opening stock, 24 received and 18 sold: 75%</td>
 </tr>
 <tr class="even">
 <td>Count variance</td>
-<td>Value of count differences ÷ value of stock counted</td>
-<td>From the count sheet (Chapter 5)</td>
+<td>Sum of the absolute values of count differences ÷ value of the stock
+counted, at the same unit costs and for the same items</td>
+<td>From the count sheet: (12.50 + 0 + 24.00) ÷ value counted</td>
 </tr>
 <tr class="odd">
 <td>Oversells</td>
@@ -3052,11 +3067,15 @@ a demand change.</li>
 order cycle. Cover much higher than lead time plus order cycle suggests
 too much stock; cover lower than the lead time means an order is
 urgent.</li>
-<li><strong>Sell-through.</strong> Useful for seasonal and new items: a
-low sell-through near the end of a season is a signal to plan clearance
-(Chapter 6) before the stock ages.</li>
-<li><strong>Count variance.</strong> A rising value points at receiving,
-till or shrinkage problems (Chapters 4, 5 and 13).</li>
+<li><strong>Sell-through.</strong> Using units available (not only units
+received) keeps the figure between 0% and 100% even when opening stock
+was sold. Useful for seasonal and new items: a low sell-through near the
+end of a season is a signal to plan clearance (Chapter 6) before the
+stock ages.</li>
+<li><strong>Count variance.</strong> Absolute values stop gains from
+hiding shortages. Report the signed net total separately if you need it.
+A rising value points at receiving, till or shrinkage problems (Chapters
+4, 5 and 13).</li>
 <li><strong>Oversells.</strong> Any oversell is a customer let down; a
 rising count points at buffers or sync problems (Chapter 7).</li>
 </ul>
@@ -3192,12 +3211,12 @@ price plus a fixed 0.30 per sale.</p>
 <td>12.50</td>
 </tr>
 <tr class="odd">
-<td>Profit per unit</td>
+<td>Contribution before other costs</td>
 <td>17.50</td>
 <td>12.70</td>
 </tr>
 <tr class="even">
-<td>Margin on price</td>
+<td>Contribution as share of price</td>
 <td>58.3%</td>
 <td>42.3%</td>
 </tr>
@@ -3205,9 +3224,20 @@ price plus a fixed 0.30 per sale.</p>
 </table>
 <p><em>The fee structure is invented to show the arithmetic; real fees
 vary by platform, category and time, and may include payment, shipping
-or advertising charges.</em> If the owner’s minimum margin is 35% after
-fees, the lowest acceptable price under this example structure is (12.50
-+ 0.30) ÷ (0.85 − 0.35) = 25.60.</p>
+or advertising charges.</em> “Contribution before other costs” is not
+net profit: it is what is left after the product cost and the platform’s
+fees only. Before comparing channels, also subtract the costs that
+differ by channel: payment fees on your own shop, packaging, shipping
+you pay, and the cost of returns. Record the basis of each fee (share of
+price, fixed amount, or share of price plus shipping), as platforms
+calculate them differently.</p>
+<p>If the owner’s minimum contribution is 35% of price after fees, the
+lowest acceptable price under this example structure is (12.50 + 0.30) ÷
+(0.85 − 0.35) = 25.60, rounded up to your next price step if needed. At
+25.60 the contribution is 25.60 × 0.85 − 0.30 − 12.50 = 8.96, exactly
+35%. The formula fails when the percentage fee plus the target share is
+100% or more (1 − fee rate − target ≤ 0): no price can then reach the
+target, and the item should not be listed at that target.</p>
 <p>Record the actual fee terms for each platform, with the date you read
 them, and recalculate when they change.</p>
 <h2 id="listing-data-from-the-product-standard">Listing data from the
@@ -3224,8 +3254,9 @@ publishing.</p>
 <h2 id="stock-and-the-marketplace">Stock and the marketplace</h2>
 <p>A marketplace is one more channel drawing on the same stock (Chapter
 7). Keep one stock source, apply a buffer for marketplace availability,
-and check mismatches daily. Many platforms penalise sellers who cancel
-orders for lack of stock, so oversells cost more than a disappointed
+and check mismatches daily. Some platforms’ terms treat seller
+cancellations as a performance issue, so check the terms of each
+platform you use; an oversell can cost more than a disappointed
 customer. Remove or pause listings for items that are out of stock
 rather than relying on a quick restock.</p>
 <h2 id="returns-and-customer-service-on-a-platform">Returns and customer
@@ -3960,10 +3991,12 @@ labelling and, online, a complete listing.</li>
 decision.</li>
 </ol>
 <p><em>Worked example (hypothetical):</em> a shop orders 24 units of a
-new item as a trial. After eight weeks, 18 have sold, a sell-through of
-75%, and its margin is above the floor, so it meets the rule and moves
-into the normal replenishment routine. Had it sold 10, it would have
-been cleared and recorded as a trial that did not succeed.</p>
+new item as a trial. After eight weeks, 18 have sold. With no opening
+stock, 24 units were available, so sell-through is 18 ÷ 24 = 75%
+(Chapter 15), and its margin is above the floor, so it meets the rule
+and moves into the normal replenishment routine. Had it sold 10, it
+would have been cleared and recorded as a trial that did not
+succeed.</p>
 <h2 id="saying-no-to-products">Saying no to products</h2>
 <p>Suppliers and representatives often propose new products. A written
 trial process makes it easier to decline politely or to agree to a small

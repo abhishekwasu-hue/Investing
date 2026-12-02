@@ -1,6 +1,6 @@
 # EB001 page ledger (1 Dec 2026)
 
-PDF: EB001_V2_Premium_Multicolour_Ebook.pdf · SHA-256 c888d5e06254e24c90c7b7fffec753f147bc69705d9b8d92acc2eb6968a4eb57
+PDF: EB001_V2_Premium_Multicolour_Ebook.pdf · SHA-256 bc65b1a20a698bf39be5ec6e7786f5c3c1f23208cae0f4d0510e7c72a8e4b789
 Pages: 125 · Included (owner definition): 114
 
 Extraction screening only. 'Visual review' records a readable-size check of the rendered page; 'pending' means not yet done.
@@ -118,15 +118,15 @@ Extraction screening only. 'Visual review' records a readable-size check of the 
 | 109 | 148.2×210.2 | 227 | no | body | yes | text page | Appendix B: Case Studies | pending |
 | 110 | 148.2×210.2 | 230 | no | body | yes | text page | Appendix B: Case Studies | pending |
 | 111 | 148.2×210.2 | 51 | no | short page | no | visual review: too little content to count |  | pending |
-| 112 | 148.2×210.2 | 254 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
-| 113 | 148.2×210.2 | 291 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
-| 114 | 148.2×210.2 | 198 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
-| 115 | 148.2×210.2 | 280 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
-| 116 | 148.2×210.2 | 292 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
-| 117 | 148.2×210.2 | 232 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
-| 118 | 148.2×210.2 | 202 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
-| 119 | 148.2×210.2 | 271 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
-| 120 | 148.2×210.2 | 105 | no | body | yes | short page: confirmed substantive by visual review | Appendix C: Leading Your Team | pending |
+| 112 | 148.2×210.2 | 225 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
+| 113 | 148.2×210.2 | 253 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
+| 114 | 148.2×210.2 | 230 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
+| 115 | 148.2×210.2 | 237 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
+| 116 | 148.2×210.2 | 321 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
+| 117 | 148.2×210.2 | 257 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
+| 118 | 148.2×210.2 | 132 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
+| 119 | 148.2×210.2 | 248 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
+| 120 | 148.2×210.2 | 252 | no | body | yes | text page | Appendix C: Leading Your Team | pending |
 | 121 | 148.2×210.2 | 225 | no | references/glossary | no | back matter excluded |  | pending |
 | 122 | 148.2×210.2 | 209 | no | references/glossary | no | back matter excluded |  | pending |
 | 123 | 148.2×210.2 | 177 | no | references/glossary | no | back matter excluded |  | pending |

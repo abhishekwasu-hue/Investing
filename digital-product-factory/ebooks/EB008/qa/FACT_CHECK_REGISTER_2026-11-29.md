@@ -9,8 +9,8 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 - Claim-bearing sentences: 17
 - Hypothetical (labelled): 2
 - Calculation-tested (tutorial figures): 6
-- Vendor or legal statements, partly checked: 3
-- Unverified: 6
+- Vendor or legal statements, partly checked: 2
+- Unverified: 7
 
 ## Register
 
@@ -27,7 +27,7 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 9 | ap-A-tutorial.md | Excel and Google Sheets not tested directly (LibreOffice only). | VENDOR-PARTLY (see note) |
 | 10 | ch02-time-audit.md | *A hypothetical web developer ("Tomas Lindqvist", a fictional name) logged a week and found that email and messages took 18 percent of his logged time, with int... | HYPOTHETICAL |
 | 11 | ch02-time-audit.md | Client development was 41 percent. | UNVERIFIED |
-| 12 | ch03-the-capture-system.md | - [ ] AI grouping is done on a copy, and checked. | VENDOR-PARTLY (see note) |
+| 12 | ch03-the-capture-system.md | - [ ] AI grouping is done on a copy, and checked. | UNVERIFIED |
 | 13 | ch09-learning-and-skills.md | Pick one skill for the next 30 days, from a need you can name: a tool you must use, a method a client expects, or a gap you noticed in a project. | UNVERIFIED |
 | 14 | ch09-learning-and-skills.md | At the end of the 30 days, test yourself on the goal. | UNVERIFIED |
 | 15 | ch10-the-monthly-review-and-the-90-day-system.md | Exit check at day 90: the capture inbox is used every day, triage happens on at least 80 percent of working days, at least one focus block a day is recorded, an... | UNVERIFIED |

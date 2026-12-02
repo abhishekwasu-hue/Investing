@@ -9,8 +9,8 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 - Claim-bearing sentences: 59
 - Hypothetical (labelled): 6
 - Calculation-tested (tutorial figures): 6
-- Vendor or legal statements, partly checked: 33
-- Unverified: 14
+- Vendor or legal statements, partly checked: 32
+- Unverified: 15
 
 ## Register
 
@@ -60,7 +60,7 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 42 | ch09-working-with-your-accountant.md | An accountant or tax adviser does what this book cannot: they interpret the rules that apply to your business, prepare filings, and advise on decisions with leg... | VENDOR-PARTLY (see note) |
 | 43 | ch09-working-with-your-accountant.md | - complete tax returns or filings; | VENDOR-PARTLY (see note) |
 | 44 | ch09-working-with-your-accountant.md | When an AI tool and your accountant disagree, the accountant's advice prevails for tax and accounting matters. | VENDOR-PARTLY (see note) |
-| 45 | ch11-budgets-and-variance.md | If you have no history, build the budget from known commitments (rent, subscriptions, insurance) and conservative estimates for income, and mark the estimates c... | VENDOR-PARTLY (see note) |
+| 45 | ch11-budgets-and-variance.md | If you have no history, build the budget from known commitments (rent, subscriptions, insurance) and conservative estimates for income, and mark the estimates c... | UNVERIFIED |
 | 46 | ch11-budgets-and-variance.md | Decide a threshold in advance — for example, any line more than 10% over budget — and explain every line that crosses it. | HYPOTHETICAL |
 | 47 | ch11-budgets-and-variance.md | Do not suggest tax treatment. | VENDOR-PARTLY (see note) |
 | 48 | ch11-budgets-and-variance.md | In the first quarter, software subscriptions ran 15% over budget. | UNVERIFIED |

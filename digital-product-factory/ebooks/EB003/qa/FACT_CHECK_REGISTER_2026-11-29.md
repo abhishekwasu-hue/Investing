@@ -9,8 +9,8 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 - Claim-bearing sentences: 30
 - Hypothetical (labelled): 1
 - Calculation-tested (tutorial figures): 6
-- Vendor or legal statements, partly checked: 15
-- Unverified: 8
+- Vendor or legal statements, partly checked: 13
+- Unverified: 10
 
 ## Register
 
@@ -24,7 +24,7 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 6 | ap-A-tutorial.md | Expected output.** Test 1 (first enquiry): the reply uses the 24-hour and 50% facts, and the checklist cites both sentences. | CALC-TESTED (see fixture report) |
 | 7 | ch01-admin-and-office.md | Every one ends with a human check, because administrative errors often reach a client, a supplier or a tax file before anyone notices. | VENDOR-PARTLY (see note) |
 | 8 | ch01-admin-and-office.md | **Measure:** number of open issues older than 30 days. | UNVERIFIED |
-| 9 | ch01-admin-and-office.md | **Measure:** minutes to locate clauses before a lawyer review. | VENDOR-PARTLY (see note) |
+| 9 | ch01-admin-and-office.md | **Measure:** minutes to locate clauses before a lawyer review. | UNVERIFIED |
 | 10 | ch01-admin-and-office.md | In the contract text below, find clauses about: payment terms, termination, liability limits, and governing law. | VENDOR-PARTLY (see note) |
 | 11 | ch02-sales.md | **Measure:** share of calls with a recorded next step within 24 hours. | UNVERIFIED |
 | 12 | ch04-customer-service.md | **Measure:** share of reschedules confirmed within 24 hours. | UNVERIFIED |
@@ -39,7 +39,7 @@ Vendor notes (sources actually read on 29 Nov 2026): OpenAI ChatGPT Business ove
 | 21 | ch05-finance.md | Extract from each receipt: date, supplier name, net amount, tax amount, total. | VENDOR-PARTLY (see note) |
 | 22 | ch05-finance.md | Add a column "Check" showing YES if net + tax = total, otherwise NO. | VENDOR-PARTLY (see note) |
 | 23 | ch05-finance.md | Name any line where actual exceeds budget by more than 10%. | UNVERIFIED |
-| 24 | ch06-operations-and-inventory.md | **Steps:** 1) Write the steps yourself from observation. | VENDOR-PARTLY (see note) |
+| 24 | ch06-operations-and-inventory.md | **Steps:** 1) Write the steps yourself from observation. | UNVERIFIED |
 | 25 | ch10-strategy-and-planning.md | **Steps:** 1) Ask for a checklist covering the questions to answer before entry: legal, tax, payments, language, delivery, support. | VENDOR-PARTLY (see note) |
 | 26 | ch10-strategy-and-planning.md | **Check:** the checklist is a list of questions, not answers; no legal or tax answer is taken from the tool. | VENDOR-PARTLY (see note) |
 | 27 | ch10-strategy-and-planning.md | List the questions to answer in these areas: legal, tax, payments, language, delivery, support. | VENDOR-PARTLY (see note) |

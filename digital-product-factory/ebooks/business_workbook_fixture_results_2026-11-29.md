@@ -1,8 +1,8 @@
 # Business workbook fixture tests (LibreOffice recalculation)
 
-Run: 01 Dec 2026. Actual local recalculation of copies of the packaged templates with synthetic inputs. Expected values are computed independently in Python. Not a test of any live service.
+Run: 02 Dec 2026. Actual local recalculation of copies of the packaged templates with synthetic inputs. Expected values are computed independently in Python. Not a test of any live service.
 
-Result: 113/113 checks passed.
+Result: 118/118 checks passed.
 
 | Book | Case | Check | Cell | Expected | Recalculated | Result |
 |---|---|---|---|---|---|---|
@@ -119,3 +119,8 @@ Result: 113/113 checks passed.
 | EB007 | missing lead time | no flag on incomplete input | Replenishment!R2 | 'CHECK INPUTS' | 'CHECK INPUTS' | PASS |
 | EB007 | valid rows show OK | complete valid row | Replenishment!V2 | 'OK' | 'OK' | PASS |
 | EB007 | valid rows show OK | HM-310 complete | Replenishment!V4 | 'OK' | 'OK' | PASS |
+| EB007 | shortage above threshold | value of variance = -5 x 12.50 | Count variance!F3 | -62.5 | -62.5 | PASS |
+| EB007 | shortage above threshold | shortage of 62.50 flagged at threshold 50 | Count variance!G3 | 'YES' | 'YES' | PASS |
+| EB007 | gain above threshold | value of variance = +5 x 12.50 | Count variance!F3 | 62.5 | 62.5 | PASS |
+| EB007 | gain above threshold | gain of 62.50 flagged at threshold 50 | Count variance!G3 | 'YES' | 'YES' | PASS |
+| EB007 | shortage exactly at threshold | 62.50 is not above a threshold of 62.50 | Count variance!G3 | 'NO' | 'NO' | PASS |

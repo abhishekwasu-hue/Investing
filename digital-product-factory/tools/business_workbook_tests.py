@@ -205,6 +205,16 @@ case("EB007","EB007_replenishment_worksheet.xlsx","valid rows show OK",{},[
  ("Replenishment","V2","OK","complete valid row"),
  ("Replenishment","V4","OK","HM-310 complete")])
 
+# ---- review 2026-12-02 (4f96c936): EB007 count variance uses absolute value; boundary is strict
+case("EB007","EB007_replenishment_worksheet.xlsx","shortage above threshold",{("Count variance","C3"):15},[
+ ("Count variance","F3",-62.5,"value of variance = -5 x 12.50"),
+ ("Count variance","G3","YES","shortage of 62.50 flagged at threshold 50")])
+case("EB007","EB007_replenishment_worksheet.xlsx","gain above threshold",{("Count variance","C3"):25},[
+ ("Count variance","F3",62.5,"value of variance = +5 x 12.50"),
+ ("Count variance","G3","YES","gain of 62.50 flagged at threshold 50")])
+case("EB007","EB007_replenishment_worksheet.xlsx","shortage exactly at threshold",{("Count variance","C3"):15,("Count variance","F2"):62.5},[
+ ("Count variance","G3","NO","62.50 is not above a threshold of 62.50")])
+
 def main(out):
     tmp = tempfile.mkdtemp(prefix="wbtest_")
     rows = []; n = 0; passed = 0

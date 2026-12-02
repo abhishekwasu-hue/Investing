@@ -89,13 +89,15 @@ with AI-assisted tools, which must keep a person’s approval, and how to
 check each result by hand.</p>
 <p>The focus is operations: product data, stock counts, replenishment,
 purchase orders, returns, pricing guardrails and omnichannel stock.
-Single-task recipes are in EB003, and general business operations are in
-EB001 Chapter 10. This book is about retail-specific routines and the
-controls that make automation safe. Later chapters cover suppliers and
-lead times, seasonal and promotional demand, the till and daily close,
-ABC analysis and slow movers, the measures that show whether the
-routines work, selling on marketplaces, merchandising and shelf space,
-shop staff routines, planning the retail year, and range reviews.</p>
+Single-task recipes are in <em>100 Practical AI Workflows for
+Business</em>, and general business operations are in <em>AI for Small
+Business Owners</em>, Chapter 10. This book is about retail-specific
+routines and the controls that make automation safe. Later chapters
+cover suppliers and lead times, seasonal and promotional demand, the
+till and daily close, ABC analysis and slow movers, the measures that
+show whether the routines work, selling on marketplaces, merchandising
+and shelf space, shop staff routines, planning the retail year, and
+range reviews.</p>
 <p><strong>How to use it.</strong> Map your current routines in Chapter
 1, fix your product data (Chapter 2), then add one automation at a time
 using the rollout in Chapter 10.</p>
@@ -180,12 +182,12 @@ automate and which carry risk that needs a person.</p>
 <thead>
 <tr class="header">
 <th>Routine</th>
-<th>Frequency</th>
+<th>How often</th>
 <th>Owner</th>
-<th>Systems used</th>
-<th>Time per cycle</th>
+<th>Tools</th>
+<th>Time</th>
 <th>Main error</th>
-<th>Risk if wrong</th>
+<th>Risk</th>
 </tr>
 </thead>
 <tbody>
@@ -193,7 +195,7 @@ automate and which carry risk that needs a person.</p>
 <td>Receive delivery</td>
 <td>Weekly</td>
 <td>Stock lead</td>
-<td>Paper note, spreadsheet</td>
+<td>Paper note, sheet</td>
 <td>45 min</td>
 <td>Quantity mismatch</td>
 <td>Low</td>
@@ -211,7 +213,7 @@ automate and which carry risk that needs a person.</p>
 <td>Reorder</td>
 <td>Weekly</td>
 <td>Owner</td>
-<td>Stock sheet, supplier email</td>
+<td>Stock sheet, email</td>
 <td>30 min</td>
 <td>Stock-out</td>
 <td>High</td>
@@ -236,6 +238,8 @@ automate and which carry risk that needs a person.</p>
 </tr>
 </tbody>
 </table>
+<p><em>Time</em> is the time per cycle; <em>risk</em> is the risk if the
+routine goes wrong.</p>
 <p>Fill the table with your own figures. The time column should come
 from a timer over at least two cycles, not from memory.</p>
 <h2 id="what-to-automate-first">What to automate first</h2>
@@ -245,13 +249,14 @@ from a timer over at least two cycles, not from memory.</p>
 <li><strong>Structure:</strong> whether inputs and outputs are
 predictable.</li>
 <li><strong>Error cost:</strong> what a mistake costs in money or
-customer trust (low scores are better to automate).</li>
+customer trust (score 3 when a mistake is cheap and caught quickly, 1
+when it is costly).</li>
 <li><strong>Data readiness:</strong> whether the data needed exists in
 one place.</li>
 </ol>
-<p>Automate first where repetition and structure are high and error cost
-is low. Routines with high error cost (pricing, refunds) keep an
-approval gate even when AI assists.</p>
+<p>Automate first where the total is highest: repetition and structure
+are high and a mistake is cheap. Routines with high error cost (pricing,
+refunds) keep an approval gate even when AI assists.</p>
 <h2 id="three-kinds-of-task">Three kinds of task</h2>
 <ul>
 <li><strong>Draft and check tasks:</strong> the tool drafts; a person
@@ -278,11 +283,11 @@ small homeware shop with one physical store and an online shop.</p>
 <thead>
 <tr class="header">
 <th>Routine</th>
-<th>Frequency</th>
-<th>Time each time</th>
+<th>How often</th>
+<th>Time</th>
 <th>Owner</th>
 <th>Kind of task</th>
-<th>Candidate for automation?</th>
+<th>Automate?</th>
 </tr>
 </thead>
 <tbody>
@@ -357,20 +362,22 @@ task in this chapter: rule-based tasks are candidates; decisions are
 not; physical checks stay with people, with the tool helping only to
 record and compare.</p>
 <h2 id="scoring-candidates">Scoring candidates</h2>
-<p>Rank candidates by three questions, scored 1 to 3: how often the task
-runs, how long it takes, and how costly an error would be (score 3 for
-low cost). Start with the highest total. In the example, “update stock
-after deliveries” and “check reorder levels” score highest: frequent,
+<p>For a quick ranking, score three questions from 1 to 3, in the same
+direction as above: how often the task runs, how long it takes, and how
+cheap an error would be (3 when a mistake is cheap and caught quickly).
+Start with the highest total. In the example, “update stock after
+deliveries” and “check reorder levels” score highest: frequent,
 time-consuming, and errors are caught at the next count. Price changes
-score low on error cost, which is why they stay manual.</p>
+score 1 on error cost, because a wrong price is costly, which is why
+they stay manual.</p>
 <h2 id="measuring-the-time-actually-saved">Measuring the time actually
 saved</h2>
 <p>Before automating a routine, record how long it takes for two weeks.
-After the change, record the time again, including the new checking
-time. Net time saved = time before − (time after + checking time). If
-the net figure is not positive after a month, change or stop the
-automation. Record the figures in the automation register (Chapter 10),
-so that the decision rests on evidence rather than impressions.</p>
+After the change, record the time again, and record the new checking
+time separately. Net time saved = time before − (time after + checking
+time). If the net figure is not positive after a month, change or stop
+the automation. Record the figures in the automation register (Chapter
+10), so that the decision rests on evidence rather than impressions.</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>
@@ -378,10 +385,11 @@ so that the decision rests on evidence rather than impressions.</p>
 <p><em>A hypothetical independent homeware shop (“Hearth &amp; Home”, a
 fictional name) mapped eight routines. Replenishment and count variance
 were scored as high-repetition and well-structured, so they were
-automated first. Price changes were scored high on error cost, so they
-stayed manual with an approval step. The owner’s timer showed that
-counting took four hours a month before the change; the measure is kept
-in Chapter 10.</em></p>
+automated first. Price changes scored 1 on error cost, because a wrong
+price is costly, so they stayed manual with an approval step. The
+owner’s timer showed that counting took four hours a month before the
+change; that figure is kept in the automation register (Chapter 10) for
+the later comparison.</em></p>
 </div>
 <div class="checklist">
 <div class="box-title">
@@ -475,8 +483,8 @@ these fields, each with a rule:</p>
 </tr>
 <tr class="even">
 <td>Name</td>
-<td>Follows the naming pattern: type, attribute, size (for example, “Oak
-Shelf 80 cm”)</td>
+<td>Follows the naming pattern: type, attribute, size (for example,
+“Shelf, oak, 80 cm”)</td>
 </tr>
 <tr class="odd">
 <td>Attributes</td>
@@ -554,8 +562,8 @@ hypothetical standard for a small shop:</p>
 </tr>
 <tr class="even">
 <td>Name</td>
-<td>Brand, product, key attribute; no abbreviations</td>
-<td>Linen cushion cover, 45 cm, sage</td>
+<td>Type, key attributes, size; no abbreviations</td>
+<td>Cushion cover, linen, sage, 45 cm</td>
 </tr>
 <tr class="odd">
 <td>Unit</td>
@@ -600,7 +608,7 @@ inconsistencies.</p>
 <h2 id="a-data-clean-up-worked">A data clean-up, worked</h2>
 <p>Take an export of all items and check each field against its rule.
 Typical findings: the same item entered twice with different names
-(“Cushion 45 sage” and “Linen cushion cover, 45 cm, sage”); costs not
+(“Cushion 45 sage” and “Cushion cover, linen, sage, 45 cm”); costs not
 updated after a supplier price rise; discontinued items still marked
 active. An AI tool can list possible duplicates and fields that break a
 rule; a person confirms each change. Fix the data in small batches, and
@@ -622,10 +630,10 @@ every channel uses the same text.</p>
 </div>
 <p><em>A hypothetical stationery shop (“Paper Lantern”, a fictional
 name) found 41 products with prices that differed between the till and
-the price list. The owner checked the price list against the most recent
-supplier invoices, corrected 36 entries, and recorded the four others as
-queries for the supplier. After the import, a sample of ten products
-matched the invoices.</em></p>
+the price list. The owner checked each one against the dated price
+change record, corrected 36 entries, and recorded the five others as
+queries for her own decision, because they had no dated record. After
+the import, a sample of ten products matched the price list.</em></p>
 </div>
 <div class="checklist">
 <div class="box-title">

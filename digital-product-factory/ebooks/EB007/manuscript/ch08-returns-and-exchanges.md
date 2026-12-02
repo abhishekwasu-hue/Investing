@@ -48,9 +48,9 @@ Grade every returned item before it goes back into stock. A simple scale:
 | C | Used or slightly damaged | Clearance or repair, decided by a person |
 | D | Faulty or unsaleable | Supplier return or write-off with an approved note |
 
-*Hypothetical scale.* Grading is done by a person who has seen the item. A tool may record the grade and update stock for grade A only.
+*Hypothetical scale.* Grading is done by a person who has seen the item. A tool may record the grade, but it may update stock automatically for grade A only; a grade B item goes back to stock only after a person sets its price, and grades C and D stay out of the sellable count.
 
-Customers' rights to return and refund are set by law in many countries and may differ for online and in-store purchases. Your published policy and messages must be consistent with those rights; check the rules that apply to you.
+Customers' rights to return and refund are set by law in many countries and may differ for online and in-store purchases. In the European Union and the United Kingdom, for example, a customer who buys online generally has 14 days to cancel, while a customer who simply changes their mind about an item bought in a shop has no such general right. Your published policy and messages must be consistent with those rights; check the rules that apply to you with an official source or a qualified adviser.
 
 
 ## Reading the reasons for returns

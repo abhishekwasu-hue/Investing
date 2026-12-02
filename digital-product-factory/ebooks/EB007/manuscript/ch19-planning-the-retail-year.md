@@ -45,7 +45,7 @@ Place the year's larger tasks on a calendar, with owners, using your own seasons
 | November | Peak season routines; daily mismatch checks reinforced |
 | December | Peak trading; planning notes for next year |
 
-*Hypothetical calendar.* Shift it to your seasons, and add reminders two weeks before each task.
+*Hypothetical calendar.* Shift it to your seasons, and add reminders two weeks before each task. The counts named here are full counts of a whole group; the rotating cycle counts from Chapter 5 continue alongside them every month.
 
 ## Hypothetical example
 

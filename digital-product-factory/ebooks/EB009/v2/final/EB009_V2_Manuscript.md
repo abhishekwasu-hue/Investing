@@ -693,7 +693,7 @@ Test an AI step with at least twenty real examples, including unclear ones, and 
 
 ## Reading the test results
 
-*Hypothetical example.* A car-repair garage tested an AI step that labels service requests (the full case is at the end of this chapter). Its 30 test requests, recorded by the label the person expected and the label the AI step returned:
+*Hypothetical example* (the garage case that closes this chapter). The garage's 30 test requests, by the label expected and the label the AI step returned:
 
 | Expected label | Tested | Correct | Incorrect | Unclear |
 |---|---|---|---|---|
@@ -2374,7 +2374,7 @@ Decide how long each kind of data is kept, with your adviser, and write it on th
 
 ## When something goes wrong
 
-If personal data is sent to the wrong person or system, or an account is compromised, act quickly: stop the automation, record what happened and which data was involved, and take advice on whether you must tell the people affected or an authority. Some laws set short time limits for notification: in the UK, for example, a notifiable breach must be reported to the regulator within 72 hours of becoming aware of it (see References). Then fix the cause and add a matrix case so it cannot recur unnoticed.
+If personal data is sent to the wrong person or system, or an account is compromised, act quickly: stop the automation, record what happened and which data was involved, and take advice on whether you must tell the people affected or an authority. Some laws set short time limits for notification: in the UK, for example, a notifiable breach must be reported to the regulator without undue delay and not later than 72 hours after becoming aware of it (see References). Then fix the cause and add a matrix case so it cannot recur unnoticed.
 
 
 ::: {.example}

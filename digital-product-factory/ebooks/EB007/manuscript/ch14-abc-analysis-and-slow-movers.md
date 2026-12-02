@@ -39,7 +39,7 @@ Two items produce 61.5% of sales; five C items together produce under 10%.
 | B | Quarterly | Normal worksheet routine | Standard positions |
 | C | Twice a year | Ordered only when flagged; candidates for smaller order cycles | Reviewed for continued range |
 
-Sales value is not the only consideration. An item in group C may be essential to customers who buy group A items, or may carry a high margin. Before acting on the grouping, check margin (EB006 Chapter 12) and whether the item supports other sales.
+Sales value is not the only consideration. An item in group C may be essential to customers who buy group A items, or may carry a high margin. Before acting on the grouping, check margin (see *AI for Accounting & Business Finance*, Chapter 12, on margin) and whether the item supports other sales.
 
 ## Slow movers
 

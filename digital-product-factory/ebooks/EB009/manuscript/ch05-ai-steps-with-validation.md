@@ -51,7 +51,7 @@ Test an AI step with at least twenty real examples, including unclear ones, and 
 
 ## Reading the test results
 
-*Hypothetical example.* A car-repair garage tested an AI step that labels service requests (the full case is at the end of this chapter). Its 30 test requests, recorded by the label the person expected and the label the AI step returned:
+*Hypothetical example* (the garage case that closes this chapter). The garage's 30 test requests, by the label expected and the label the AI step returned:
 
 | Expected label | Tested | Correct | Incorrect | Unclear |
 |---|---|---|---|---|

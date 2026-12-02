@@ -40,7 +40,7 @@ Automate first where the total is highest: repetition and structure are high and
 
 The routine map lists every recurring operations task with its frequency, time and owner. The example below is hypothetical, for a small homeware shop with one physical store and an online shop.
 
-| Routine | How often | Time | Owner | Kind of task | Automate? |
+| Routine | How often | Time | Owner | Kind of task | Verdict |
 |---|---|---|---|---|---|
 | Update stock after deliveries | Twice a week | 45 min | Assistant | Rule-based data entry | Yes, from the delivery note |
 | Check reorder levels | Weekly | 60 min | Owner | Calculation | Yes, worksheet flags |
@@ -51,7 +51,7 @@ The routine map lists every recurring operations task with its frequency, time a
 | Process returns | Daily | 20 min | Assistant | Rule-based with judgement | Partly; grading stays with a person |
 | Reply to stock questions | Daily | 30 min | Assistant | Drafting | Draft from the stock record |
 
-*Hypothetical map.* The last column applies the three kinds of task in this chapter: rule-based tasks are candidates; decisions are not; physical checks stay with people, with the tool helping only to record and compare.
+*Hypothetical map.* The last column (the verdict on automation) applies the three kinds of task in this chapter: rule-based tasks are candidates; decisions are not; physical checks stay with people, with the tool helping only to record and compare.
 
 ## Scoring candidates
 

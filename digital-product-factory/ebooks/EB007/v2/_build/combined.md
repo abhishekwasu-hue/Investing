@@ -2,7 +2,7 @@
 
 This guide is for owners and managers of small shops, including physical stores, online shops and businesses selling through marketplaces. It shows which retail operations tasks can be automated with AI-assisted tools, which must keep a person's approval, and how to check each result by hand.
 
-The focus is operations: product data, stock counts, replenishment, purchase orders, returns, pricing guardrails and omnichannel stock. Single-task recipes are in EB003, and general business operations are in EB001 Chapter 10. This book is about retail-specific routines and the controls that make automation safe. Later chapters cover suppliers and lead times, seasonal and promotional demand, the till and daily close, ABC analysis and slow movers, the measures that show whether the routines work, selling on marketplaces, merchandising and shelf space, shop staff routines, planning the retail year, and range reviews.
+The focus is operations: product data, stock counts, replenishment, purchase orders, returns, pricing guardrails and omnichannel stock. Single-task recipes are in *100 Practical AI Workflows for Business*, and general business operations are in *AI for Small Business Owners*, Chapter 10. This book is about retail-specific routines and the controls that make automation safe. Later chapters cover suppliers and lead times, seasonal and promotional demand, the till and daily close, ABC analysis and slow movers, the measures that show whether the routines work, selling on marketplaces, merchandising and shelf space, shop staff routines, planning the retail year, and range reviews.
 
 **How to use it.** Map your current routines in Chapter 1, fix your product data (Chapter 2), then add one automation at a time using the rollout in Chapter 10.
 
@@ -79,13 +79,15 @@ Retail is a set of repeating routines: receiving stock, pricing, selling, counti
 
 For each routine, record one line in a table:
 
-| Routine | Frequency | Owner | Systems used | Time per cycle | Main error | Risk if wrong |
+| Routine | How often | Owner | Tools | Time | Main error | Risk |
 |---|---|---|---|---|---|---|
-| Receive delivery | Weekly | Stock lead | Paper note, spreadsheet | 45 min | Quantity mismatch | Low |
+| Receive delivery | Weekly | Stock lead | Paper note, sheet | 45 min | Quantity mismatch | Low |
 | Update prices | Monthly | Owner | Price list, till | 60 min | Old price on shelf | High |
-| Reorder | Weekly | Owner | Stock sheet, supplier email | 30 min | Stock-out | High |
+| Reorder | Weekly | Owner | Stock sheet, email | 30 min | Stock-out | High |
 | Count stock | Monthly | Stock lead | Count sheet | 4 h | Counting error | Medium |
 | Handle returns | Daily | Any staff | Till, return note | 5 min each | Refund error | High |
+
+*Time* is the time per cycle; *risk* is the risk if the routine goes wrong.
 
 Fill the table with your own figures. The time column should come from a timer over at least two cycles, not from memory.
 
@@ -95,10 +97,10 @@ Score each routine on four criteria from 1 to 3:
 
 1. **Repetition:** how often the same steps happen.
 2. **Structure:** whether inputs and outputs are predictable.
-3. **Error cost:** what a mistake costs in money or customer trust (low scores are better to automate).
+3. **Error cost:** what a mistake costs in money or customer trust (score 3 when a mistake is cheap and caught quickly, 1 when it is costly).
 4. **Data readiness:** whether the data needed exists in one place.
 
-Automate first where repetition and structure are high and error cost is low. Routines with high error cost (pricing, refunds) keep an approval gate even when AI assists.
+Automate first where the total is highest: repetition and structure are high and a mistake is cheap. Routines with high error cost (pricing, refunds) keep an approval gate even when AI assists.
 
 ## Three kinds of task
 
@@ -111,7 +113,7 @@ Automate first where repetition and structure are high and error cost is low. Ro
 
 The routine map lists every recurring operations task with its frequency, time and owner. The example below is hypothetical, for a small homeware shop with one physical store and an online shop.
 
-| Routine | Frequency | Time each time | Owner | Kind of task | Candidate for automation? |
+| Routine | How often | Time | Owner | Kind of task | Automate? |
 |---|---|---|---|---|---|
 | Update stock after deliveries | Twice a week | 45 min | Assistant | Rule-based data entry | Yes, from the delivery note |
 | Check reorder levels | Weekly | 60 min | Owner | Calculation | Yes, worksheet flags |
@@ -126,12 +128,12 @@ The routine map lists every recurring operations task with its frequency, time a
 
 ## Scoring candidates
 
-Rank candidates by three questions, scored 1 to 3: how often the task runs, how long it takes, and how costly an error would be (score 3 for low cost). Start with the highest total. In the example, "update stock after deliveries" and "check reorder levels" score highest: frequent, time-consuming, and errors are caught at the next count. Price changes score low on error cost, which is why they stay manual.
+For a quick ranking, score three questions from 1 to 3, in the same direction as above: how often the task runs, how long it takes, and how cheap an error would be (3 when a mistake is cheap and caught quickly). Start with the highest total. In the example, "update stock after deliveries" and "check reorder levels" score highest: frequent, time-consuming, and errors are caught at the next count. Price changes score 1 on error cost, because a wrong price is costly, which is why they stay manual.
 
 
 ## Measuring the time actually saved
 
-Before automating a routine, record how long it takes for two weeks. After the change, record the time again, including the new checking time. Net time saved = time before − (time after + checking time). If the net figure is not positive after a month, change or stop the automation. Record the figures in the automation register (Chapter 10), so that the decision rests on evidence rather than impressions.
+Before automating a routine, record how long it takes for two weeks. After the change, record the time again, and record the new checking time separately. Net time saved = time before − (time after + checking time). If the net figure is not positive after a month, change or stop the automation. Record the figures in the automation register (Chapter 10), so that the decision rests on evidence rather than impressions.
 
 
 ::: {.example}
@@ -140,7 +142,7 @@ Practical example (hypothetical)
 :::
 
 
-*A hypothetical independent homeware shop ("Hearth & Home", a fictional name) mapped eight routines. Replenishment and count variance were scored as high-repetition and well-structured, so they were automated first. Price changes were scored high on error cost, so they stayed manual with an approval step. The owner's timer showed that counting took four hours a month before the change; the measure is kept in Chapter 10.*
+*A hypothetical independent homeware shop ("Hearth & Home", a fictional name) mapped eight routines. Replenishment and count variance were scored as high-repetition and well-structured, so they were automated first. Price changes scored 1 on error cost, because a wrong price is costly, so they stayed manual with an approval step. The owner's timer showed that counting took four hours a month before the change; that figure is kept in the automation register (Chapter 10) for the later comparison.*
 
 :::
 
@@ -222,7 +224,7 @@ Write one standard for each product record. A simple version has these fields, e
 | Field | Rule |
 |---|---|
 | SKU | Unique; never reused after a product is discontinued |
-| Name | Follows the naming pattern: type, attribute, size (for example, "Oak Shelf 80 cm") |
+| Name | Follows the naming pattern: type, attribute, size (for example, "Shelf, oak, 80 cm") |
 | Attributes | Colour, size and material from fixed lists |
 | Cost price | The supplier price excluding tax, dated |
 | Selling price | The current price, dated, matching the price list |
@@ -269,7 +271,7 @@ Every item record should have the same fields, filled the same way. A hypothetic
 | Field | Rule | Example |
 |---|---|---|
 | Item code | Unique; letters and numbers only; never reused | HM-101 |
-| Name | Brand, product, key attribute; no abbreviations | Linen cushion cover, 45 cm, sage |
+| Name | Type, key attributes, size; no abbreviations | Cushion cover, linen, sage, 45 cm |
 | Unit | The unit you sell and count in | Each |
 | Supplier and supplier code | As on the supplier's invoice | Supplier code LC45-SG |
 | Cost | Latest invoice cost per unit, with date | 12.50 (date) |
@@ -282,7 +284,7 @@ Every item record should have the same fields, filled the same way. A hypothetic
 
 ## A data clean-up, worked
 
-Take an export of all items and check each field against its rule. Typical findings: the same item entered twice with different names ("Cushion 45 sage" and "Linen cushion cover, 45 cm, sage"); costs not updated after a supplier price rise; discontinued items still marked active. An AI tool can list possible duplicates and fields that break a rule; a person confirms each change. Fix the data in small batches, and keep the export from before the clean-up so that any mistake can be reversed.
+Take an export of all items and check each field against its rule. Typical findings: the same item entered twice with different names ("Cushion 45 sage" and "Cushion cover, linen, sage, 45 cm"); costs not updated after a supplier price rise; discontinued items still marked active. An AI tool can list possible duplicates and fields that break a rule; a person confirms each change. Fix the data in small batches, and keep the export from before the clean-up so that any mistake can be reversed.
 
 
 ## Drafting descriptions from the record
@@ -296,7 +298,7 @@ Practical example (hypothetical)
 :::
 
 
-*A hypothetical stationery shop ("Paper Lantern", a fictional name) found 41 products with prices that differed between the till and the price list. The owner checked the price list against the most recent supplier invoices, corrected 36 entries, and recorded the four others as queries for the supplier. After the import, a sample of ten products matched the invoices.*
+*A hypothetical stationery shop ("Paper Lantern", a fictional name) found 41 products with prices that differed between the till and the price list. The owner checked each one against the dated price change record, corrected 36 entries, and recorded the five others as queries for her own decision, because they had no dated record. After the import, a sample of ten products matched the price list.*
 
 :::
 
@@ -379,7 +381,7 @@ Replenishment answers two questions: when to order, and how much. Small shops of
 4. **Reorder point (the trigger).** The reorder point is lead time demand plus safety stock. An order is considered when stock on hand plus on order (the position) is at or below that point.
 5. **Order-up-to level and quantity.** The target is the reorder point plus average weekly demand × your order cycle in weeks (how often you normally order). The order quantity is the target minus the position, rounded up to whole units. No minimum order quantity is added by the worksheet; a supplier's own minimum is checked at approval (Chapter 4).
 
-The worksheet in this package (EB007_replenishment_worksheet.xlsx) performs these steps with formulas, and an input-check column refuses rows with missing or negative values. Recalculate one item by hand before using the worksheet. Appendix A and the policy note in the QA folder explain the rule and its boundaries.
+The worksheet in this package (EB007_replenishment_worksheet.xlsx) performs these steps with formulas, and an input-check column refuses rows with missing or negative values. Recalculate one item by hand before using the worksheet. Appendix A explains the rule, the formulas and their boundaries.
 
 ## An example calculation (hypothetical)
 
@@ -389,7 +391,7 @@ Suppose a shop sold these units in the last four weeks: 12, 15, 9 and 14. The mo
 
 A moving average reacts slowly to change and cannot see promotions, weather, seasonality or a new competitor. Use it to set a baseline and to flag items for review. For seasonal lines, compare with the same period last year, and record the reason for any unusual week (a promotion, a closure) so that it is not treated as normal demand.
 
-## Prompt: Explain a reorder flag (untested in this environment)
+## Prompt: Explain a reorder flag
 
 
 
@@ -551,7 +553,7 @@ The approval record holds the name, date, the total approved, and any change mad
 
 ## Three-way check on receipt
 
-When goods arrive, compare the delivery note with the purchase order and the supplier invoice before the invoice is paid (see EB006, Chapter 6). Record any shortage or damage the same day.
+When goods arrive, compare the delivery note with the purchase order and the supplier invoice before the invoice is paid (see *AI for Accounting & Business Finance*, Chapter 6, on payables). Record any shortage or damage the same day.
 
 
 ## Checking a draft order, line by line
@@ -568,16 +570,24 @@ Before approving, the approver checks each line of the draft against four source
 
 ## When the delivery does not match
 
-On receipt, compare the delivery note and the goods with the order (the three-way check). Record any difference in the receiving log: short delivery, wrong item, damaged goods. Do not update stock for goods not received, and hold the supplier invoice until the difference is resolved (EB006 Chapter 6 covers the payment side).
+On receipt, compare the goods and the delivery note with the order; the supplier invoice is the third part of the three-way check. Record any difference in the receiving log: short delivery, wrong item, damaged goods. Do not update stock for goods not received, and hold the supplier invoice until the difference is resolved (*AI for Accounting & Business Finance*, Chapter 6, covers the payment side).
 
 
 ## The receiving log
 
-Record every delivery in one log, so that differences are visible and suppliers can be scored (Chapter 11). A hypothetical layout:
+Record every delivery in one log, so that differences are visible and suppliers can be scored (Chapter 11). Each delivery is one entry with these fields; a hypothetical entry:
 
-| Date | Supplier | Order ref. | Delivery note ref. | Lines ordered | Lines received complete | Differences | Action | Received by |
-|---|---|---|---|---|---|---|---|---|
-| (date) | Supplier A | PO-0142 | DN-8831 | 6 | 5 | 2 units short on one line | Supplier queried; invoice held | Initials |
+| Field | Example entry |
+|---|---|
+| Date | (date of delivery) |
+| Supplier | Supplier A |
+| Order reference | PO-0142 |
+| Delivery note reference | DN-8831 |
+| Lines ordered | 6 |
+| Lines received complete | 5 |
+| Differences | 2 units short on one line |
+| Action | Supplier queried; invoice held |
+| Received by | Initials of the person who checked the goods |
 
 Stock is updated only for goods actually received. The log, the delivery note and the order are kept together as the record of the delivery.
 
@@ -704,16 +714,16 @@ Compare the total variance value with your stock value at cost each month. Do no
 
 ## The variance worksheet, worked through
 
-The count-variance sheet in the workbook compares counted with system quantities and values the difference at unit cost:
+The count-variance sheet in the workbook compares counted with system quantities and values the difference at unit cost. In this example the investigation threshold is 50, and the last column shows whether the value of the variance is above it:
 
-| Item | System | Counted | Variance | Unit cost | Value of variance | Investigate? (threshold 50) |
+| Item | System | Counted | Variance | Unit cost | Value | Above 50? |
 |---|---|---|---|---|---|---|
 | HM-101 | 20 | 19 | −1 | 12.50 | −12.50 | No |
 | HM-205 | 8 | 8 | 0 | 4.00 | 0.00 | No |
 | HM-310 | 40 | 36 | −4 | 6.00 | −24.00 | No |
 | **Total** | | | | | **−36.50** | |
 
-The worksheet compares the absolute value of each variance with the threshold, so shortages and gains are treated alike and do not cancel each other out. *Fixture-tested examples:* a count of 15 against a system quantity of 20 at 12.50 gives −62.50, which is flagged at a threshold of 50; a count of 25 gives +62.50, also flagged; at a threshold of exactly 62.50, neither is flagged, because the rule is 'above' the threshold.
+The worksheet compares the absolute value of each variance with the threshold, so shortages and gains are treated alike and do not cancel each other out. *Examples checked in the worksheet:* a count of 15 against a system quantity of 20 at 12.50 gives −62.50, which is flagged at a threshold of 50; a count of 25 gives +62.50, also flagged; at a threshold of exactly 62.50, neither is flagged, because the rule is 'above' the threshold.
 
 *Synthetic data from the workbook.* No single line exceeds the threshold, so no line needs a formal investigation, but the total is still recorded. If the same item shows a shortfall in several counts, investigate it even if each shortfall is below the threshold.
 
@@ -894,15 +904,23 @@ A clearance markdown should still be checked against cost. For the same item at 
 | Normal | 30.00 | 58.3% |
 | 20% markdown | 24.00 | 47.9% |
 
-*Hypothetical figures.* Margin = (price − cost) ÷ price. The 20% markdown still clears the 35% floor. Record every clearance price with its start and end date in the price change record, and check that the end date is applied on both channels.
+*Hypothetical figures.* Margin = (price − cost) ÷ price. The 20% markdown still clears the 35% floor. Record every clearance price with its start and end date in the price change record, and check that the end date is applied on every channel listed in the record.
 
 
 ## A price change record, filled in
 
-| Item | Old price | New price | Reason | Effective date | End date (if temporary) | Approved by | Channels updated |
-|---|---|---|---|---|---|---|---|
-| HM-101 | 29.00 | 30.00 | Supplier cost increase | (date) | — | Owner | Shop, website, marketplace |
-| HM-205 | 9.00 | 7.20 | Clearance, 20% | (date) | (date) | Owner | Shop, website |
+Each change is one record. Two hypothetical records, shown side by side:
+
+| Field | Change 1 | Change 2 |
+|---|---|---|
+| Item | HM-101 | HM-205 |
+| Old price | 29.00 | 9.00 |
+| New price | 30.00 | 7.20 |
+| Reason | Supplier cost increase | Clearance, 20% |
+| Effective date | (date) | (date) |
+| End date (if temporary) | — | (date) |
+| Approved by | Owner | Owner |
+| Channels updated | Shop, website, marketplace | Shop, website |
 
 *Hypothetical rows.* Every change has a reason, an approver and the channels updated. Temporary prices carry an end date, and someone is named to restore the price on that date.
 
@@ -1178,9 +1196,9 @@ Grade every returned item before it goes back into stock. A simple scale:
 | C | Used or slightly damaged | Clearance or repair, decided by a person |
 | D | Faulty or unsaleable | Supplier return or write-off with an approved note |
 
-*Hypothetical scale.* Grading is done by a person who has seen the item. A tool may record the grade and update stock for grade A only.
+*Hypothetical scale.* Grading is done by a person who has seen the item. A tool may record the grade, but it may update stock automatically for grade A only; a grade B item goes back to stock only after a person sets its price, and grades C and D stay out of the sellable count.
 
-Customers' rights to return and refund are set by law in many countries and may differ for online and in-store purchases. Your published policy and messages must be consistent with those rights; check the rules that apply to you.
+Customers' rights to return and refund are set by law in many countries and may differ for online and in-store purchases. In the European Union and the United Kingdom, for example, a customer who buys online generally has 14 days to cancel, while a customer who simply changes their mind about an item bought in a shop has no such general right. Your published policy and messages must be consistent with those rights; check the rules that apply to you with an official source or a qualified adviser.
 
 
 ## Reading the reasons for returns
@@ -1322,7 +1340,7 @@ For each customer who receives marketing messages, record the consent details. A
 | Date | Date of consent |
 | Withdrawn? | No |
 
-Service messages (order confirmations, delivery updates) are different from marketing; customers usually receive them because of the purchase. Keep the two types separate in your tools, and never add marketing content to a service message. The rules on consent and on what counts as marketing differ by country; check those that apply to you.
+Service messages (order confirmations, delivery updates) are different from marketing; customers usually receive them because of the purchase. Keep the two types separate in your tools, and never add marketing content to a service message. The rules on consent and on what counts as marketing differ by country; check those that apply to you, with a qualified adviser where you are unsure.
 
 
 ## Templates for retail service messages
@@ -1416,16 +1434,13 @@ Learning objectives
 
 :::
 
-Automation in a shop changes what happens to stock, prices and customers. It needs the same discipline as any other change: written rules, tests, owners, logs and a way to switch it off. This final chapter sets out the governance layer and a 90-day rollout. Add one automation at a time, and keep the previous manual process available until the new one has passed its checks.
+Automation in a shop changes what happens to stock, prices and customers. It needs the same discipline as any other change: written rules, tests, owners, logs and a way to switch it off. This chapter sets out the governance layer and a 90-day rollout. Add one automation at a time, and keep the previous manual process available until the new one has passed its checks.
 
 ## The automation register
 
-Keep one register with a line for each automation:
+Keep one register with an entry for each automation. Each entry records the automation's name, its purpose, its owner, the point where a person approves, the test record, where its log is kept, and the switch-off step.
 
-| Automation | Purpose | Owner | Approval point | Test record | Log location | Switch-off step |
-|---|---|---|---|---|---|---|
-
-Each automation is added to the register only after its tests are recorded (see the method in EB001, Chapter 12, and EB003, Chapter 9).
+Each automation is added to the register only after its tests are recorded (see the method in *AI for Small Business Owners*, Chapter 12, and *100 Practical AI Workflows for Business*, Chapter 9).
 
 ## Testing before use
 
@@ -1469,13 +1484,16 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 ## An automation register, filled in
 
-Every automation in the shop appears in one register. A hypothetical example:
+Every automation in the shop appears in one register. A hypothetical example with three entries, shown side by side:
 
-| Automation | Owner | Inputs | Output | Human approval point | Tested (date) | Switch-off step |
-|---|---|---|---|---|---|---|
-| Reorder flags | Owner | Sales history, stock, lead times | Flags and quantities | Owner approves every order | Date | Stop using the worksheet flags |
-| Online stock sync | Assistant | Stock source | Online availability | Weekly mismatch review | Date | Set items to manual availability |
-| Return confirmation message | Assistant | Return record | Customer email | Grade C and D handled by a person | Date | Disable template; send manually |
+| Field | Reorder flags | Online stock sync | Return message |
+|---|---|---|---|
+| Owner | Owner | Assistant | Assistant |
+| Inputs | Sales history, stock, lead times | Stock source | Return record |
+| Output | Flags and quantities | Online availability | Customer email |
+| Human approval point | Owner approves every order | Weekly mismatch review | Grades C and D handled by a person |
+| Tested | (date) | (date) | (date) |
+| Switch-off step | Stop using the worksheet flags | Set items to manual availability | Disable template; send manually |
 
 The register is reviewed monthly. An automation without an owner, a test date or a switch-off step is paused until they are added.
 
@@ -1936,7 +1954,7 @@ Two items produce 61.5% of sales; five C items together produce under 10%.
 | B | Quarterly | Normal worksheet routine | Standard positions |
 | C | Twice a year | Ordered only when flagged; candidates for smaller order cycles | Reviewed for continued range |
 
-Sales value is not the only consideration. An item in group C may be essential to customers who buy group A items, or may carry a high margin. Before acting on the grouping, check margin (EB006 Chapter 12) and whether the item supports other sales.
+Sales value is not the only consideration. An item in group C may be essential to customers who buy group A items, or may carry a high margin. Before acting on the grouping, check margin (see *AI for Accounting & Business Finance*, Chapter 12, on margin) and whether the item supports other sales.
 
 ## Slow movers
 
@@ -2566,7 +2584,7 @@ Place the year's larger tasks on a calendar, with owners, using your own seasons
 | November | Peak season routines; daily mismatch checks reinforced |
 | December | Peak trading; planning notes for next year |
 
-*Hypothetical calendar.* Shift it to your seasons, and add reminders two weeks before each task.
+*Hypothetical calendar.* Shift it to your seasons, and add reminders two weeks before each task. The counts named here are full counts of a whole group; the rotating cycle counts from Chapter 5 continue alongside them every month.
 
 
 ::: {.example}
@@ -2757,9 +2775,9 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB007_replenishment_worksheet.xlsx, sheets Replenishment and Count variance
+**Tool:** Excel or Google Sheets, with the worksheet supplied in this package (EB007_replenishment_worksheet.xlsx, in the worksheets folder), sheets Replenishment and Count variance.
 
-**Functions used and their verification:** AVERAGE, IF, AND, ABS, ROUNDUP. Google's function list (verified verbatim in this review): IF, ABS. AVERAGE, AND and ROUNDUP are NOT confirmed on that list in this review; check them there before use in Google Sheets.
+**Functions used:** AVERAGE, IF, AND, ABS and ROUNDUP in the calculation; COUNT, MIN and OR in the input check; SUM for the count total. Each appears on Google's published Google Sheets function list and on Microsoft's alphabetical list of Excel functions.
 
 **1. Business objective.** Set a reorder trigger for one item from its last eight weeks of sales, then calculate how much to order to bring stock up to a target. Flag count variances above a value threshold.
 
@@ -2774,13 +2792,14 @@ Original diagrams for this edition. They show process logic only and contain no 
 3. Lead-time demand L: `=J2*K2`. Reorder point N (the trigger): `=L2+M2`.
 4. Position Q (stock on hand plus on order): `=O2+P2`.
 5. Order-up-to level T (the target): `=N2+J2*U2`. This adds one order cycle of average demand to the trigger.
-6. Trigger flag R: `=IF(AND(Q2<=N2,T2>Q2),"YES","NO")`. An order is raised only when the position is at or below the trigger and the target is above the position.
+6. Trigger flag R: `=IF(V2<>"OK","CHECK INPUTS",IF(AND(Q2<=N2,T2>Q2),"YES","NO"))`. An order is raised only when the inputs pass the check, the position is at or below the trigger and the target is above the position. The input check in column V shows INCOMPLETE if any of the 13 inputs is blank and INVALID if any is negative or the order cycle is not above zero (Chapter 3).
 7. Order quantity S: `=IF(R2="YES",ROUNDUP(T2-Q2,0),0)`. The quantity brings the position up to the target. No minimum order quantity is applied.
 8. Count variance: in sheet Count variance, D3 = counted minus system; F3 = D3 times unit cost; G3 `=IF(ABS(F3)>$F$2,"YES","NO")`.
 
 **5. Copy-ready prompt.** Not applicable. This tutorial uses no AI step.
 
 **6. Expected output (calculated by hand from the synthetic values).**
+
 - HM-101: J2 = 12.5; L2 = 25; N2 = 31; T2 = 43.5; Q2 = 20; R2 = YES; S2 = 24 (ROUNDUP of 43.5 - 20).
 - HM-205: J3 = 4.75; N3 = 17.25; T3 = 22.0; Q3 = 8; R3 = YES; S3 = 14.
 - HM-310: J4 = 21.25; N4 = 31.25; T4 = 52.5; Q4 = 40; R4 = NO; S4 = 0 (position above the trigger).
@@ -2789,13 +2808,13 @@ Original diagrams for this edition. They show process logic only and contain no 
 - Zero demand (B2:I2 = 0, O2 = 6): J2 = 0; T2 = N2 = 6; R2 = NO; S2 = 0. Equal values give no order.
 - Count variance: F3 = -12.50; G3 = NO against threshold 50.
 
-**7. Actual tested output.** LibreOffice headless recalculation of the packaged template, 29 Nov 2026. Normal case: J2, N2, R2, S2 = 24 and S3 = 14 match the expected values (pass). Boundary at the trigger: S2 = 13 (pass). Position at target: R2 = NO (pass). Zero demand: S2 = 0 (pass). HM-310: T4 = 52.5, R4 = NO (pass). Count threshold 5: G3 = YES, G4 = NO, G5 = YES (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md. Excel and Google Sheets were not tested directly.
+**7. Actual tested output.** Before publication the packaged worksheet was recalculated in LibreOffice Calc with these inputs. Normal case: J2, N2, R2, S2 = 24 and S3 = 14 matched the expected values (pass). Boundary at the trigger: S2 = 13 (pass). Position at target: R2 = NO (pass). Zero demand: S2 = 0 (pass). HM-310: T4 = 52.5, R4 = NO (pass). Count threshold set to 5: G3 = YES, G4 = NO, G5 = YES (pass). The worksheet has not been recalculated in Excel or Google Sheets themselves, so repeat the normal case in your own spreadsheet before relying on it.
 
-**8. Common errors and edge cases.** Before this correction the quantity was ROUNDUP(N - Q) with a minimum of one unit. That brought the position only to the trigger, so the next check raised another order. The order-up-to rule fixes this. Mixing units (lead time in days with weekly sales) gives a wrong trigger: keep every time value in weeks. A count variance can be negative; the threshold uses the absolute value.
+**8. Common errors and edge cases.** A common error is to order ROUNDUP(N - Q) with a minimum of one unit. That brings the position only to the trigger, so the next check raises another order. The order-up-to rule avoids this. Mixing units (lead time in days with weekly sales) gives a wrong trigger: keep every time value in weeks. A count variance can be negative; the threshold uses the absolute value.
 
 **9. Business implementation guidance.** Recalculate the trigger after each lead-time change. Review the safety stock and the order cycle with the supplier's actual delivery pattern. Keep the count sheet with a date and the name of the counter.
 
-**10. Limitations and unverified points.** The policy is a standard order-up-to rule (see ebooks/EB007/qa/REORDER_POLICY_RESEARCH_2026-11-29.md for the sources). The choice of order cycle, safety stock and service level is the owner's decision; the workbook shows them as inputs. Demand is treated as stable over the four-week window; seasonal or promotional demand is not modelled. ROUNDUP, AND and AVERAGE are not confirmed on Google's function list in this review.
+**10. Limitations and unverified points.** The policy is a standard order-up-to rule: a reorder point (lead-time demand plus safety stock) with an order that tops the position up to a target level. The choice of order cycle, safety stock and service level is the owner's decision; the workbook shows them as inputs. Demand is treated as stable over the four-week window; seasonal or promotional demand is not modelled. The worksheet does not forecast; it applies the rule to the figures you enter.
 
 
 # Appendix B: Case Studies (Hypothetical)
@@ -2865,7 +2884,14 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 # References
 
-Accessed 28 November 2026. This book contains no market statistics. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Pricing, product-safety, labelling, consumer-protection, marketing-consent and data-protection rules differ by country and platform. Check them for your market before automating any price or customer communication.
+This book contains no market statistics. Its worked examples are hypothetical and are labelled as such. Sources checked on 2 December 2026:
+
+- Google Docs Editors Help, Google Sheets function list: https://support.google.com/docs/table/25273 (AVERAGE, IF, AND, OR, ABS, ROUNDUP, COUNT, MIN and SUM are listed).
+- Microsoft Support, Excel functions (alphabetical): https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (the same functions are listed).
+- Your Europe (European Union), returns and the 14-day right to cancel online and distance purchases: https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm
+- GOV.UK, accepting returns and giving refunds: https://www.gov.uk/accepting-returns-and-giving-refunds
+
+Pricing, product-safety, labelling, consumer-protection, marketing-consent and data-protection rules differ by country and platform. Check them for your market before automating any price or customer communication.
 
 # Glossary
 

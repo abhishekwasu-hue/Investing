@@ -28,7 +28,10 @@ Each figure in the EB008 worked examples, including the expansion (Chapters 1–
 | Ch 6 delegation | 45−25 | 20.0000 | 20 | PASS |
 | Ch 6 delegation | 20×4 | 80.0000 | 80 | PASS |
 | Ch 13 capacity | 8×12 | 96.0000 | 96 | PASS |
-| Ch 13 capacity | 60+40+30 | 130.0000 | 130 | PASS |
+| Ch 13 capacity | 50+40+30 (corrected 2 Dec) | 120.0000 | 120 | PASS |
+| Ch 13 capacity | 50+40 planned after deferring 30 | 90.0000 | 90 | PASS |
+| Ch 13 capacity | 96−90 margin | 6.0000 | 6 | PASS |
+| Ch 1 example | 58−22−19 done or delegated (corrected 2 Dec) | 17.0000 | (not stated) | PASS |
 | Ch 18 money view | 4200+3100−2600 | 4700.0000 | 4700 | PASS |
 | Ch 18 money view | 4700−1800 | 2900.0000 | 2900 | PASS |
 | Ch 19 milestones | 4+12+6+5+3 | 30.0000 | 30 | PASS |
@@ -46,4 +49,6 @@ Each figure in the EB008 worked examples, including the expansion (Chapters 1–
 | App B4 | 40+25 | 65.0000 | 65 | PASS |
 | App B4 | 84−65 | 19.0000 | 19 | PASS |
 
-Result: 41/41 PASS.
+Result: 44/44 PASS.
+
+**2 December 2026 page review correction.** The previous Ch 13 figures (60, 40 and 30 hours) summed correctly, but the two projects kept (60 + 40 = 100 hours) exceeded the stated 96-hour capacity, which contradicted "leaving a small margin". The first estimate is now 50 hours, so the kept projects total 90 hours with a 6-hour margin. The Ch 1 example now counts 58 items (was 67) so that it no longer duplicates the Appendix B1 translator case with different figures; no arithmetic depended on it. The Ch 4 priority example swapped orders 1 and 2 so that the nearest deadline (Thursday) comes first, as rule 1 states.

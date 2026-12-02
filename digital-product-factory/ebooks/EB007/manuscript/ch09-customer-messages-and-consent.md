@@ -48,7 +48,7 @@ For each customer who receives marketing messages, record the consent details. A
 | Date | Date of consent |
 | Withdrawn? | No |
 
-Service messages (order confirmations, delivery updates) are different from marketing; customers usually receive them because of the purchase. Keep the two types separate in your tools, and never add marketing content to a service message. The rules on consent and on what counts as marketing differ by country; check those that apply to you.
+Service messages (order confirmations, delivery updates) are different from marketing; customers usually receive them because of the purchase. Keep the two types separate in your tools, and never add marketing content to a service message. The rules on consent and on what counts as marketing differ by country; check those that apply to you, with a qualified adviser where you are unsure.
 
 
 ## Templates for retail service messages

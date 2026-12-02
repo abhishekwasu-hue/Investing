@@ -1,15 +1,12 @@
 # Chapter 10: Governance and the 90-Day Rollout
 
-Automation in a shop changes what happens to stock, prices and customers. It needs the same discipline as any other change: written rules, tests, owners, logs and a way to switch it off. This final chapter sets out the governance layer and a 90-day rollout. Add one automation at a time, and keep the previous manual process available until the new one has passed its checks.
+Automation in a shop changes what happens to stock, prices and customers. It needs the same discipline as any other change: written rules, tests, owners, logs and a way to switch it off. This chapter sets out the governance layer and a 90-day rollout. Add one automation at a time, and keep the previous manual process available until the new one has passed its checks.
 
 ## The automation register
 
-Keep one register with a line for each automation:
+Keep one register with an entry for each automation. Each entry records the automation's name, its purpose, its owner, the point where a person approves, the test record, where its log is kept, and the switch-off step.
 
-| Automation | Purpose | Owner | Approval point | Test record | Log location | Switch-off step |
-|---|---|---|---|---|---|---|
-
-Each automation is added to the register only after its tests are recorded (see the method in EB001, Chapter 12, and EB003, Chapter 9).
+Each automation is added to the register only after its tests are recorded (see the method in *AI for Small Business Owners*, Chapter 12, and *100 Practical AI Workflows for Business*, Chapter 9).
 
 ## Testing before use
 
@@ -46,13 +43,16 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 ## An automation register, filled in
 
-Every automation in the shop appears in one register. A hypothetical example:
+Every automation in the shop appears in one register. A hypothetical example with three entries, shown side by side:
 
-| Automation | Owner | Inputs | Output | Human approval point | Tested (date) | Switch-off step |
-|---|---|---|---|---|---|---|
-| Reorder flags | Owner | Sales history, stock, lead times | Flags and quantities | Owner approves every order | Date | Stop using the worksheet flags |
-| Online stock sync | Assistant | Stock source | Online availability | Weekly mismatch review | Date | Set items to manual availability |
-| Return confirmation message | Assistant | Return record | Customer email | Grade C and D handled by a person | Date | Disable template; send manually |
+| Field | Reorder flags | Online stock sync | Return message |
+|---|---|---|---|
+| Owner | Owner | Assistant | Assistant |
+| Inputs | Sales history, stock, lead times | Stock source | Return record |
+| Output | Flags and quantities | Online availability | Customer email |
+| Human approval point | Owner approves every order | Weekly mismatch review | Grades C and D handled by a person |
+| Tested | (date) | (date) | (date) |
+| Switch-off step | Stop using the worksheet flags | Set items to manual availability | Disable template; send manually |
 
 The register is reviewed monthly. An automation without an owner, a test date or a switch-off step is paused until they are added.
 

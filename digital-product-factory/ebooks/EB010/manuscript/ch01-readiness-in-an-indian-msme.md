@@ -1,6 +1,6 @@
 # Chapter 1: Readiness in an Indian MSME
 
-An Indian micro, small or medium business is often run by an owner who also handles customers, suppliers, money and staff. Teams may be small, shifts may vary, and much of the work happens by phone, WhatsApp and in person. AI can help with that work, but only if the implementation fits how the business actually runs. This chapter sets out a readiness check suited to that context, before any tool is bought.
+An Indian micro, small or medium business is often run by an owner who also handles customers, suppliers, money and staff. Teams may be small, shifts may vary, and much of the work may happen by phone, WhatsApp and in person. AI can help with that work, but only if the implementation fits how the business actually runs. This chapter sets out a readiness check suited to that context, before any tool is bought.
 
 ## What readiness means here
 

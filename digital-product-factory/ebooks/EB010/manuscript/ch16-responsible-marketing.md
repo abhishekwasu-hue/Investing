@@ -1,6 +1,6 @@
 # Chapter 16: Marketing on WhatsApp and Social Media, Responsibly
 
-WhatsApp, social media and marketplaces let a small Indian business reach customers cheaply and in their own language. AI tools make it easy to produce posts, captions, images and offers in volume. That ease brings risks: messages to people who did not agree to receive them, claims that cannot be supported, and images that mislead. This chapter sets out a simple, responsible marketing routine.
+WhatsApp, social media and marketplaces can help a small Indian business reach customers in their own language. AI tools make it easy to produce posts, captions, images and offers in volume. That ease brings risks: messages to people who did not agree to receive them, claims that cannot be supported, and images that mislead. This chapter sets out a simple, responsible marketing routine.
 
 ## Permission first
 

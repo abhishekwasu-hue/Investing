@@ -114,7 +114,7 @@ Automate first where the total is highest: repetition and structure are high and
 
 The routine map lists every recurring operations task with its frequency, time and owner. The example below is hypothetical, for a small homeware shop with one physical store and an online shop.
 
-| Routine | How often | Time | Owner | Kind of task | Automate? |
+| Routine | How often | Time | Owner | Kind of task | Verdict |
 |---|---|---|---|---|---|
 | Update stock after deliveries | Twice a week | 45 min | Assistant | Rule-based data entry | Yes, from the delivery note |
 | Check reorder levels | Weekly | 60 min | Owner | Calculation | Yes, worksheet flags |
@@ -125,7 +125,7 @@ The routine map lists every recurring operations task with its frequency, time a
 | Process returns | Daily | 20 min | Assistant | Rule-based with judgement | Partly; grading stays with a person |
 | Reply to stock questions | Daily | 30 min | Assistant | Drafting | Draft from the stock record |
 
-*Hypothetical map.* The last column applies the three kinds of task in this chapter: rule-based tasks are candidates; decisions are not; physical checks stay with people, with the tool helping only to record and compare.
+*Hypothetical map.* The last column (the verdict on automation) applies the three kinds of task in this chapter: rule-based tasks are candidates; decisions are not; physical checks stay with people, with the tool helping only to record and compare.
 
 ## Scoring candidates
 
@@ -2419,6 +2419,7 @@ The routines in this book are carried out by people: the owner, assistants, part
 A short checklist for opening and one for closing make sure the routine tasks happen every day, whoever is on shift. A hypothetical example:
 
 **Opening**
+
 1. Check alarms and premises; note anything unusual.
 2. Count the till float and record it.
 3. Check the handover note from the last shift.
@@ -2427,6 +2428,7 @@ A short checklist for opening and one for closing make sure the routine tasks ha
 6. Check the online channel's order queue and any marketplace messages.
 
 **Closing**
+
 1. Run the daily close (Chapter 13) and sign it.
 2. Record any stock movement not yet entered: damages, samples, returns.
 3. Write the handover note.
@@ -2834,7 +2836,7 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 **9. Business implementation guidance.** Recalculate the trigger after each lead-time change. Review the safety stock and the order cycle with the supplier's actual delivery pattern. Keep the count sheet with a date and the name of the counter.
 
-**10. Limitations and unverified points.** The policy is a standard order-up-to rule: a reorder point (lead-time demand plus safety stock) with an order that tops the position up to a target level. The choice of order cycle, safety stock and service level is the owner's decision; the workbook shows them as inputs. Demand is treated as stable over the four-week window; seasonal or promotional demand is not modelled. The worksheet does not forecast; it applies the rule to the figures you enter.
+**10. Limitations.** The policy is a standard order-up-to rule: a reorder point (lead-time demand plus safety stock) with an order that tops the position up to a target level. The choice of order cycle, safety stock and service level is the owner's decision; the workbook shows them as inputs. Demand is treated as stable over the four-week window; seasonal or promotional demand is not modelled. The worksheet does not forecast; it applies the rule to the figures you enter.
 
 
 # Appendix B: Case Studies (Hypothetical)
@@ -2910,8 +2912,6 @@ This book contains no market statistics. Its worked examples are hypothetical an
 - Microsoft Support, Excel functions (alphabetical): https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188 (the same functions are listed).
 - Your Europe (European Union), returns and the 14-day right to cancel online and distance purchases: https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm
 - GOV.UK, accepting returns and giving refunds: https://www.gov.uk/accepting-returns-and-giving-refunds
-
-Pricing, product-safety, labelling, consumer-protection, marketing-consent and data-protection rules differ by country and platform. Check them for your market before automating any price or customer communication.
 
 # Glossary
 

@@ -1,6 +1,6 @@
 # Chapter 19: Working with Your Accountant
 
-For most Indian MSMEs, the accountant or chartered accountant is the most important outside adviser: for GST, income tax, payroll and the accounts themselves. AI tools can make the business's side of that relationship much more organised, by preparing clean records and clear questions. They cannot replace the professional's judgement on tax and law, and they should not be used to second-guess it. This chapter sets out a working routine that saves both sides time.
+Your accountant or chartered accountant is the outside adviser for GST, income tax, payroll and the accounts themselves. AI tools can make the business's side of that relationship much more organised, by preparing clean records and clear questions. They cannot replace the professional's judgement on tax and law, and they should not be used to second-guess it. This chapter sets out a working routine that saves both sides time.
 
 ## Agree the division of work
 

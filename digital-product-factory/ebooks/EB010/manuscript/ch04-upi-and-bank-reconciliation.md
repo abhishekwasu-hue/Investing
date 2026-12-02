@@ -1,6 +1,6 @@
 # Chapter 4: UPI and Bank Reconciliation
 
-Many Indian small businesses receive payments through UPI, bank transfers, cards and cash, often into more than one account. Each payment must match an invoice or sale, or be explained. Without that matching, cash appears to be missing, and disputes with customers take longer to resolve. This chapter applies the reconciliation method from *AI for Accounting & Business Finance* (Chapter 4) to the payment mix common in Indian businesses, with checks that keep a person in control.
+A small business in India may receive payments through UPI, bank transfers, cards and cash, sometimes into more than one account. Each payment must match an invoice or sale, or be explained. Without that matching, cash appears to be missing, and disputes with customers take longer to resolve. This chapter applies the reconciliation method from *AI for Accounting & Business Finance* (Chapter 4) to the payment mix common in Indian businesses, with checks that keep a person in control.
 
 ## The payment record
 

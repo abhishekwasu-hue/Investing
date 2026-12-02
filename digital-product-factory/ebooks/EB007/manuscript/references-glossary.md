@@ -7,8 +7,6 @@ This book contains no market statistics. Its worked examples are hypothetical an
 - Your Europe (European Union), returns and the 14-day right to cancel online and distance purchases: https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_en.htm
 - GOV.UK, accepting returns and giving refunds: https://www.gov.uk/accepting-returns-and-giving-refunds
 
-Pricing, product-safety, labelling, consumer-protection, marketing-consent and data-protection rules differ by country and platform. Check them for your market before automating any price or customer communication.
-
 # Glossary
 
 **Buffer (channel).** Stock held back from an online or marketplace channel to avoid overselling while updates run.

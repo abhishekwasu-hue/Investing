@@ -1,6 +1,6 @@
 # Chapter 5: Sales by Phone and WhatsApp
 
-Phone calls and WhatsApp conversations are how many Indian MSMEs win and keep customers. They are fast and personal, and they are hard to measure. AI can help prepare replies, quotes and follow-ups, and summarise conversations, but the owner must keep the promises, the prices and the relationship. This chapter sets out a simple sales routine for phone and WhatsApp that fits a small team.
+If your business wins and keeps customers through phone calls and WhatsApp conversations, you will know that they are fast and personal, and hard to measure. AI can help prepare replies, quotes and follow-ups, and summarise conversations, but the owner must keep the promises, the prices and the relationship. This chapter sets out a simple sales routine for phone and WhatsApp that fits a small team.
 
 ## The enquiry routine
 

@@ -1,6 +1,6 @@
 # Chapter 11: Customer Records in One Place
 
-Many Indian MSMEs know their customers well but keep the knowledge in many places: a notebook at the counter, contacts on two phones, WhatsApp chats, and the billing software. When a customer calls, nobody can see their past orders, payments or complaints in one view. AI tools can help draft replies and summaries, but only if there is one reliable customer record to draw from. This chapter shows how to build that record in a simple sheet before considering any customer-management software.
+A small business may know its customers well but keep the knowledge in many places: a notebook at the counter, contacts on two phones, WhatsApp chats, and the billing software. When a customer calls, nobody can see their past orders, payments or complaints in one view. AI tools can help draft replies and summaries, but only if there is one reliable customer record to draw from. This chapter shows how to build that record in a simple sheet before considering any customer-management software.
 
 ## The customer master
 

@@ -1,6 +1,6 @@
 # Chapter 15: Complaints and Customer Service
 
-A complaint handled well often keeps a customer; one ignored or argued over loses that customer and others who hear about it. In a small business, complaints arrive by phone, WhatsApp, at the counter and in online reviews, and are often handled by whoever happens to be there. This chapter sets out a complaint log, response standards, a fair resolution routine, and careful use of AI tools for drafting replies.
+A complaint handled well can keep a customer; one ignored or argued over can lose that customer, and others who hear about it. In a small business, complaints can arrive by phone, WhatsApp, at the counter and in online reviews, and may be handled by whoever happens to be there. This chapter sets out a complaint log, response standards, a fair resolution routine, and careful use of AI tools for drafting replies.
 
 ## The complaint log
 

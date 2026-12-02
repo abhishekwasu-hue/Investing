@@ -136,3 +136,8 @@ Evidence and implementation instructions: reviews/2026-11-29_CHECKPOINT4_EVIDENC
 | EB010-arith | 62/62 worked figures recomputed (ebooks/EB010/qa/WORKED_ARITHMETIC_CHECK_2026-12-01.md). | IMPLEMENTED |
 | EB010-gate | 116 rendered pages; 110 confirmed substantive (strict 97); thirteen short pages visually adjudicated against the current PDF hash; no stranded headings; EPUBCheck 0/0; ZIP and manifest OK; fixtures 118/118. | IMPLEMENTED |
 | Q37 | Readable-page review of every page in EB001–EB010 remains open; it is the next task. | OPEN |
+
+## Owner decision — 2 Dec 2026 (specialist gates)
+| ID | Decision | Status | Source |
+|---|---|---|---|
+| Q-SPEC-OWNER | Owner instruction (Marathi, translated): "Get the review done by AI itself; that is our expert." The specialist gates for EB006 (finance) and EB010 (tax, GST, legal, privacy) are to be closed by an AI specialist review instead of a paid professional review. Each review is recorded separately in reviews/ and labelled as an AI specialist review, not a review by a licensed chartered accountant or lawyer. The books' disclaimers (general educational guidance; verify with a qualified professional) stay unchanged. | OWNER_DECIDED | Owner message in session, 2 Dec 2026 |

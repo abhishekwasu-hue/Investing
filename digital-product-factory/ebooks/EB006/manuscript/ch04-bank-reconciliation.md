@@ -11,7 +11,7 @@ Start from the bank statement closing balance and the ledger closing balance for
 3. **Compare the result with the ledger balance.** They must agree.
 4. **If they do not agree,** list each difference with its cause and the document that proves it. Differences that cannot be explained are investigated before the period closes.
 
-The reconciled balance is the adjusted bank balance. It must equal the adjusted ledger balance.
+The reconciled balance is the adjusted bank balance. The adjusted bank balance must equal the ledger balance once any bank-only items (such as bank charges or interest) have been entered in the ledger, each with the statement as its document.
 
 ## The worksheet arithmetic
 
@@ -86,7 +86,7 @@ List every account on one page with its owner and reconciliation day, so that no
 
 ## Hypothetical example
 
-*A hypothetical landscaping business ("Green Row", a fictional name) reconciled its account and found a difference of 90. The owner checked the supplier invoice and found the amount was recorded as 1,890 in the ledger and 1,980 on the bank line. The ledger entry was corrected with a dated adjustment and the document reference added.*
+*A hypothetical landscaping business ("Green Row", a fictional name) reconciled its account and found a difference of 90. The owner checked the supplier invoice, which was for 1,980; the ledger had recorded 1,890. The ledger entry was corrected with a dated adjustment and the document reference added.*
 
 ## Checklist
 
@@ -94,6 +94,8 @@ List every account on one page with its owner and reconciliation day, so that no
 - [ ] Each reconciling item has a document.
 - [ ] The arithmetic is checked by a person.
 - [ ] Any difference is explained before the period closes.
+- [ ] The statement's opening balance agrees with last month's reconciled closing balance, and last month's outstanding items have cleared or been investigated.
+- [ ] The reconciliation is reviewed, signed and dated by someone other than the person who prepared it.
 
 ## Common mistakes
 

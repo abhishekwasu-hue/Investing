@@ -12,7 +12,7 @@ Before confirming an order, check the stock register or, for made-to-order goods
 
 ## A simple stock register
 
-For each item: opening quantity, received, sold or used, closing quantity, and a physical count at a set interval. *Hypothetical example:* an item shows opening 240, received 500, sold 610, so the records say 240 + 500 − 610 = 130 should remain. The weekly count finds 124. The difference of 6 is investigated (an unrecorded sample, damage or a counting error) and the cause recorded before the register is adjusted.
+For each item: opening quantity, received, sold or used, closing quantity, and a physical count at a set interval. *Hypothetical example:* an item shows opening 240, received 500, sold 610, so the records say 240 + 500 − 610 = 130 should remain. The weekly count finds 124. The difference of 6 is investigated (an unrecorded sample, damage or a counting error) and the cause recorded before the register is adjusted. Tell your accountant about stock that is lost, damaged, written off or given as samples, because it can change your tax records.
 
 ## Reorder levels
 
@@ -24,7 +24,7 @@ Before any parcel leaves:
 
 1. Items and quantities match the order.
 2. The delivery address was confirmed with the customer for this order.
-3. The invoice or delivery document is in the parcel or sent, as your accountant advises.
+3. The invoice, bill of supply or delivery challan that must travel with the goods goes with them, and any e-way bill needed for this movement has been generated before the goods leave. Your accountant tells you which document to use and when an e-way bill is needed.
 4. The tracking or vehicle reference is recorded on the order sheet.
 5. The customer is told, in their language, with the reference and expected date.
 

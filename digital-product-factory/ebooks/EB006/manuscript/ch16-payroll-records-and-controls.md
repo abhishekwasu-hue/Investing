@@ -39,7 +39,7 @@ Payroll records contain some of the most sensitive personal data a business hold
 
 ## Recording payroll in the books
 
-Post payroll to the books from the provider's report, using the accounts your accountant has advised. Reconcile the payroll bank payments with the report each run. Keep the report, the approval record and the bank confirmation together as the source documents for the entries.
+Post payroll to the books from the provider's report, using the accounts your accountant has advised. Reconcile the payroll bank payments with the report each run. Keep the report, the approval record and the bank confirmation together as the source documents for the entries. Also check that the deductions and employer amounts on the report are recorded as owed, and that each is paid to the right body by the date your provider gives you; the amount owed should clear after each payment.
 
 ## Hypothetical example
 

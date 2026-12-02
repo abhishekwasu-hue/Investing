@@ -57,7 +57,7 @@ The categorisation prompt in this chapter asks for a suggested account and a con
 |---|---|---|---|---|
 | 03 | Monthly design software | Software subscriptions | High | Spot-check against the invoice |
 | 05 | Card payment, hardware store | Materials | Medium | Check the receipt: materials or equipment? |
-| 08 | Transfer to owner | Owner's drawings | High | Confirm with the owner; never a business expense |
+| 08 | Transfer to owner | Owner's drawings | High | Ask the owner what it was (drawings, pay, a loan or a refund of expenses); the accountant confirms the account |
 | 11 | Payment, unknown name | Not matched | Low | Find the document before categorising |
 | 14 | Refund from supplier | Materials (refund) | Medium | Match to the original purchase |
 

@@ -4,10 +4,12 @@ GST, the goods and services tax in India, requires specific information on invoi
 
 ## The routine
 
-1. **Capture:** every sales invoice, purchase bill and expense receipt is captured within a set time (for example, weekly) with a file name and a status (Captured, Drafted, Checked, Filed).
+1. **Capture:** every sales invoice, purchase bill and expense receipt is captured within a set time (for example, weekly) with a file name and a status (Captured, Drafted, Checked, Sent to accountant).
 2. **Draft:** an AI tool may extract fields from a bill or draft an invoice from the order record. The fields are: supplier or customer name and identifiers as they appear on the document, invoice number and date, description, quantities, values, and any tax amounts shown.
 3. **Check:** a person compares each drafted field to the original document. Where net, tax and total do not add up, the document is queried.
-4. **Hand over:** the checked documents go to your accountant in the monthly pack (EB006, Chapter 9), with the query list.
+4. **Hand over:** the checked documents go to your accountant in the monthly pack (Chapter 19), with the query list.
+
+Tax law requires invoices, bills and records to be kept for a period it sets, and longer in some cases. Ask your accountant for your retention period and do not delete any tax document before it ends.
 
 ## Fields to check by hand
 
@@ -16,19 +18,21 @@ GST, the goods and services tax in India, requires specific information on invoi
 - The invoice number sequence, with no gaps or duplicates.
 - Place of supply and any state details as your accountant advises.
 - Tax lines: rate, amount and total, checked by recalculation.
+- The HSN code for goods or the service code, with the number of digits your accountant tells you to show.
+- Whether tax is payable on reverse charge, where your accountant says this applies.
 
-The arithmetic check is simple: net amount plus tax amount must equal the total. The tax rate must be confirmed by your accountant for each product or service, not taken from a tool.
+The arithmetic check is simple: net amount plus tax amount should equal the total, apart from any rounding or other lines printed on the document. A difference you cannot explain goes on the query list. The tax rate must be confirmed by your accountant for each product or service, not taken from a tool.
 
 **Prompt (untested in this environment):**
 
 ```
-From the document text below, extract these fields exactly as printed: seller name, seller identifier, buyer name, buyer identifier, invoice number, invoice date, description lines, quantity, unit price, taxable value, tax lines (name, rate, amount), total. If a field is not printed, write "NOT PRINTED". Check that taxable value plus tax equals total and write YES or NO. Do not decide any tax rate or treatment. Document: [paste]
+From the document text below, extract these fields exactly as printed: seller name, seller identifier, buyer name, buyer identifier, invoice number, invoice date, description lines, HSN or service code, place of supply, reverse charge (yes/no as printed), quantity, unit price, taxable value, tax lines (name, rate, amount), total. If a field is not printed, write "NOT PRINTED". Check that taxable value plus tax equals total and write YES or NO. Do not decide any tax rate or treatment. Document: [paste]
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
 ## Invoice sequence
 
-Keep one invoice sequence per registration, with no reuse of numbers. A cancelled invoice is recorded as cancelled, not deleted. Changes to an issued invoice follow the procedure your accountant gives you, such as a credit note.
+Keep as few invoice series as you can (one is simplest), as your accountant advises. Each invoice number must be used only once, and the law sets rules on how numbers run and when a new series starts; ask your accountant for yours. A cancelled invoice is recorded as cancelled, not deleted. Changes to an issued invoice follow the procedure your accountant gives you, such as a credit note or a debit note.
 
 ## A document status tracker
 
@@ -39,7 +43,7 @@ Keep a simple tracker with one row per document and its status. At the month end
 | Captured | 0 | 3 | 5 | 8 |
 | Drafted | 0 | 2 | 0 | 2 |
 | Checked | 142 | 61 | 38 | 241 |
-| Filed (sent to accountant) | 0 | 0 | 0 | 0 |
+| Sent to accountant | 0 | 0 | 0 | 0 |
 | **Total** | **142** | **66** | **43** | **251** |
 
 Ten documents are not yet checked (8 captured and 2 drafted). The pack can go to the accountant with those ten listed as pending, or after they are checked; the accountant decides which.
@@ -70,5 +74,5 @@ Each query has: the document, the field, what is wrong or unclear, and the quest
 ## Common mistakes
 
 - **Taking tax rates from an AI tool or a blog.**
-- **Two invoice sequences from two tools.**
+- **Two billing tools issuing numbers without control, so the same number is used twice.**
 - **Deleting cancelled invoices.**

@@ -13,7 +13,7 @@ Per-page detail: ebooks/EBxxx/qa/PAGE_LEDGER_2026-12-01.md.
 | EB003 | 113 | 108 | 0 | 105 | PASS |
 | EB004 | 106 | 101 | 0 | 87 | PASS |
 | EB005 | 105 | 100 | 0 | 97 | PASS |
-| EB006 | 108 | 101 | 0 | 94 | PASS |
+| EB006 | 109 | 103 | 0 | 96 | PASS |
 | EB007 | 108 | 103 | 0 | 93 | PASS |
 | EB008 | 108 | 103 | 0 | 97 | PASS |
 | EB009 | 112 | 107 | 0 | 95 | PASS |

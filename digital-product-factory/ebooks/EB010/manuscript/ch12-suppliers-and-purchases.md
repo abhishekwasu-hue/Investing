@@ -4,7 +4,7 @@ Purchases are where much of an MSME's money goes, and where small errors add up:
 
 ## The supplier list
 
-Keep one supplier list with: supplier ID, name as on bills, contact person, items supplied, agreed rates and validity, payment terms, bank details as verified (see below), the date of verification, and the person who verified them. Billing and registration details are recorded as the supplier's documents show them; your accountant tells you which details your records need.
+Keep one supplier list with: supplier ID, name as on bills, contact person, items supplied, agreed rates and validity, payment terms, bank details as verified (see below), the date of verification, and the person who verified them. Billing and registration details are recorded as the supplier's documents show them; your accountant tells you which details your records need. Record whether each supplier says it is a registered micro or small enterprise. Ask your accountant how this affects when you must pay it, because late payment to such suppliers can have legal and income-tax effects for your business.
 
 ## Comparing quotes
 
@@ -27,6 +27,8 @@ For purchases above an amount you set, ask for at least three quotes, or record 
 3. **Match the bill** to the order and the delivery note: quantity, rate and arithmetic (Chapter 3).
 4. **Approve for payment** only when all three agree, or the difference is resolved in writing.
 5. **Pay** by the agreed method, record the reference, and file the documents.
+
+Two points for your accountant: input tax credit on a purchase depends on the supplier having reported the bill and paid the tax, which your accountant checks on the GST portal; and the credit can be reversed if you do not pay the supplier within the period the law sets. Keep the list of unpaid supplier bills up to date so your accountant can check both.
 
 ## Bank details changes
 

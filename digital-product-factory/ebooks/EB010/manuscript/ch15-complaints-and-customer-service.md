@@ -25,7 +25,7 @@ Write your own standards to suit your business, tell staff, and keep to them. Wh
 4. **Act and confirm** in writing, in the customer's language.
 5. **Fix the cause:** at the monthly review, group complaints by cause and change one thing.
 
-Refunds follow the payment routine in Chapter 4, recorded against the original invoice.
+Refunds follow the payment routine in Chapter 4, recorded against the original invoice, with a credit note where your accountant says one is needed.
 
 ## AI drafts for complaint replies
 

@@ -16,7 +16,7 @@ r.append(["Less: outstanding payments", 1150, "Recorded in ledger, not yet clear
 r.append(["Adjusted bank balance", "=B2+B3-B4", "Bank + deposits in transit - outstanding payments"])
 r.append(["Ledger closing balance", 12050, "From ledger, same date"])
 r.append(["Difference (must be 0)", "=B5-B6", "If not zero, explain each item with its document"])
-r.append([]); r.append(["Note: hypothetical figures in no currency. Replace with your own."])
+r.append(["Reconciliation status", '=IF(COUNT(B2:B4,B6)<4,"INCOMPLETE INPUT",IF(ROUND(B7,2)=0,"Reconciled","Explain differences"))', "Reconciled only when all four inputs are entered and the difference is zero"]); r.append(["Note: hypothetical figures in no currency. Replace with your own."])
 r.column_dimensions["A"].width = 36; r.column_dimensions["B"].width = 14; r.column_dimensions["C"].width = 52
 # Aging
 a = wb.create_sheet("Receivables aging")

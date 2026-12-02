@@ -1,6 +1,6 @@
 # Chapter 7: The Month-End Close
 
-The month-end close is the routine that turns a month's transactions into a reliable set of books. Without a close routine, errors accumulate, and each month's reports disagree with the last. This chapter sets out a close checklist that a small business can run in two to three working days, with clear owners, controls and a sign-off.
+The month-end close is the routine that turns a month's transactions into a reliable set of books. Without a close routine, errors accumulate, and each month's reports disagree with the last. This chapter sets out a close checklist that a small business can run within the first few working days of the next month, with clear owners, controls and a sign-off.
 
 ## The close calendar
 
@@ -14,6 +14,7 @@ Set the calendar in advance and assign one owner per task.
 
 - [ ] All bank and card accounts reconciled to the statement, with differences explained.
 - [ ] Receivables aging report reviewed; reminders issued per the routine.
+- [ ] Other balances checked: aged receivables and payables totals agree with the ledger, and loan, tax and payroll balances agree with the lender's statement or the provider's report; any difference is explained.
 - [ ] Payables: all approved invoices recorded; no unrecorded bills known.
 - [ ] Unknown category cleared, or each remaining item has a documented query.
 - [ ] Accruals and prepayments considered with the accountant, where relevant.
@@ -67,7 +68,7 @@ The summary is one page with four parts: cash at month end and the movement in t
 The owner does not need to redo the bookkeeper's work, but does need a fixed review before signing the close. Fifteen minutes is enough if the pack is complete.
 
 1. **Reconciliations:** every account shows a difference of zero, or each difference is explained with a document.
-2. **Cash:** the closing cash agrees with the bank, and the movement is explained in the summary.
+2. **Cash:** the cash balance in the books agrees with the reconciled bank balance (the statement balance adjusted for items in transit, Chapter 4), and the movement is explained in the summary.
 3. **Receivables:** look at the two oldest unpaid invoices and confirm the next action and date.
 4. **Payables:** confirm nothing on the hold list has been waiting more than a month without a query.
 5. **Adjustments:** read every adjustment note; approve or ask.

@@ -16,10 +16,10 @@ The worksheet in this package (EB006_reconciliation_and_aging.xlsx) calculates d
 
 ## Collection routine
 
-1. Send the invoice on the day it is issued.
-2. Send a friendly reminder on the due date plus one day.
-3. Send a firm reminder at 14 days overdue.
-4. At 30 days overdue, stop automated reminders and review the account personally.
+1. Send the invoice on the day the work or milestone is accepted.
+2. Send a friendly reminder one day after the due date.
+3. Send a firm reminder at 7 days overdue, and phone at 14 days.
+4. At 30 days overdue, stop automated reminders, send a final written notice and review the account personally.
 5. Record every contact in the account's notes.
 
 Reminders should state only facts from the invoice: number, amount, due date and payment method. Late fees or interest may be charged only if your written terms state them, and the rules on them vary by jurisdiction.
@@ -82,7 +82,7 @@ Send invoices on the day the work or milestone is accepted. Each day an invoice 
 ## Checklist
 
 - [ ] Each invoice is checked against the agreed quote before it is sent.
-- [ ] The aging report total equals the sum of open invoices.
+- [ ] The aging report total equals the sum of open invoices and the receivables balance in the ledger on the same date.
 - [ ] The reminder routine is written and followed.
 - [ ] Write-off decisions are made by the owner and recorded.
 

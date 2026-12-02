@@ -8,6 +8,8 @@ For every payment received, record: date, amount, payer name as shown, payment m
 
 Cash must be recorded at the time it is received, and banked on a fixed schedule. Keep the cash book separate from the bank reconciliation, and reconcile the cash book to the amount banked.
 
+Income-tax law restricts some large cash receipts and some cash payments. Ask your accountant which limits apply to your business before you accept or pay a large amount in cash.
+
 ## Matching payments to invoices
 
 Matching is the first step, and AI can suggest matches, but the rule is the same as in EB006: the amount must agree, the date must fall within a set window, and the reference should be checked. A payer name that differs from the customer name is a query, not an automatic match, because a family member or an employer may pay on someone else's behalf.
@@ -26,7 +28,7 @@ Reconcile each bank account monthly as in EB006, Chapter 4: bank statement balan
 
 ## Refunds and reversals
 
-A refund sent back by UPI or transfer is a payment out, recorded against the original invoice. Do not net a refund against a new sale without a record. Failed or reversed payments must be recorded, not left unexplained.
+A refund sent back by UPI or transfer is a payment out, recorded against the original invoice. Do not net a refund against a new sale without a record. Failed or reversed payments must be recorded, not left unexplained. If the refund is for returned goods, a price reduction or a deficient service, ask your accountant whether a credit note must be issued; the refund and the credit note are then recorded together.
 
 ## Matching, worked
 
@@ -42,6 +44,8 @@ A refund sent back by UPI or transfer is a payment out, recorded against the ori
 | P6 | 3,540 | UPI | Unknown | None | No match |
 
 Two payments match outright. P4 probably belongs to invoice 1302, but the date is outside the window, so a person confirms it with the customer before marking it paid. P6 is held as unidentified until the payer is traced.
+
+A short payment from a business customer, such as P2, may be tax deducted at source by the customer. Ask the customer for the deduction details, record it separately from the unpaid balance, and give it to your accountant, who checks it against your tax credit statement.
 
 ## Reconciliation, worked
 

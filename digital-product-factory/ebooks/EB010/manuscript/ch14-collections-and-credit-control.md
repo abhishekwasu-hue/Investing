@@ -44,7 +44,7 @@ If your business is a micro or small enterprise registered under the government'
 
 ## When a customer cannot pay
 
-Sometimes a good customer is in difficulty. A written payment plan, with dates and amounts, often recovers more than pressure does. Record the plan, follow it, and do not extend new credit until it is complete, unless you decide otherwise for a stated reason.
+Sometimes a good customer is in difficulty. A written payment plan, with dates and amounts, often recovers more than pressure does. Record the plan, follow it, and do not extend new credit until it is complete, unless you decide otherwise for a stated reason. Before you agree a reduced settlement or a discount after the sale, or write off a debt, ask your accountant how to record it, because a credit note or another tax adjustment may be needed.
 
 ## Hypothetical example
 

@@ -42,7 +42,7 @@ Keep the scheme's documents, the application, the approval letter, and the condi
 
 ## Reading a loan quote
 
-Before borrowing, write the full cost from the lender's written quote. *Hypothetical example:* a quote for ₹2,40,000 over 36 months states an instalment of ₹7,800 a month. The total repaid is 36 × 7,800 = ₹2,80,800, so the cost of borrowing is 2,80,800 − 2,40,000 = ₹40,800, before any fees stated separately. Compare the monthly instalment with the monthly benefit you have measured (Chapter 20), not the benefit you hope for. Discuss the decision with your banker or accountant.
+Before borrowing, write the full cost from the lender's written quote. *Hypothetical example:* a quote for ₹2,40,000 over 36 months states an instalment of ₹7,800 a month. The total repaid is 36 × 7,800 = ₹2,80,800, so the cost of borrowing is 2,80,800 − 2,40,000 = ₹40,800, before any fees stated separately. Ask the lender for its Key Facts Statement, which shows the annual percentage rate including all charges, and compare lenders on that figure with your banker or accountant. Compare the monthly instalment with the monthly benefit you have measured (Chapter 20), not the benefit you hope for. Discuss the decision with your banker or accountant.
 
 ## A hypothetical example
 

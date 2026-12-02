@@ -4,12 +4,13 @@ Reports turn bookkeeping into decisions. A profit figure tells you whether the b
 
 ## The reporting pack
 
-Keep the pack to four pages:
+Keep the pack to five pages or fewer:
 
 1. **Profit and loss for the month and year to date**, compared with the same period last year or the budget.
 2. **Cash movement:** cash in, cash out and closing cash by month.
 3. **Receivables and payables:** totals and aging.
 4. **Key notes:** the three items that changed most, with the reason, and any open queries.
+5. **Balance sheet:** what the business owns and owes at month end, compared with the previous month.
 
 Define each figure once and keep the definition in the pack. Changing a definition without a note breaks the comparison.
 
@@ -55,7 +56,7 @@ The cash-movement sheet in the workbook shows three synthetic months:
 
 ## A simple forward look
 
-Extend the same table forward: for each of the next three months, enter expected cash in from invoices already issued and regular customers, and expected cash out from known bills, payroll and regular costs. Mark every forecast figure as an estimate, with its basis. Update it monthly with actual figures. A forward look does not predict the future; it shows early where a gap may appear, while there is still time to act — by chasing receivables, delaying a purchase or talking to your adviser.
+Extend the same table forward: for each of the next three months, enter expected cash in from invoices already issued and regular customers, and expected cash out from known bills, payroll, loan repayments, tax payments and regular costs. Mark every forecast figure as an estimate, with its basis. Update it monthly with actual figures. A forward look does not predict the future; it shows early where a gap may appear, while there is still time to act — by chasing receivables, delaying a purchase or talking to your adviser.
 
 
 ## Commentary that answers the questions
@@ -64,7 +65,7 @@ A short commentary turns figures into decisions. Compare two versions for the sa
 
 **Weak:** "Cash went down this month. Costs were higher."
 
-**Useful:** "Cash fell by 2,200, from 10,500 to 8,300, because cash out (13,200) exceeded cash in (11,000). Two causes: a quarterly insurance payment of [amount] fell in this month (timing), and receipts were lower because two large invoices are now over 30 days overdue (see aged receivables). Action: personal calls on both invoices this week; no change to spending."
+**Useful:** "Cash fell by 2,200, from 10,500 to 8,300, because cash out (13,200) exceeded cash in (11,000). Two causes: a quarterly insurance payment of 1,500 fell in this month (timing), and receipts were lower because two large invoices are now over 30 days overdue (see aged receivables). Action: personal calls on both invoices this week; no change to spending."
 
 The useful version states the movement with its arithmetic, names causes that can be checked, separates timing from trend, and ends with an action and an owner. An AI tool can draft the first part from the figures; the causes and the action come from people who know the business.
 
@@ -74,9 +75,9 @@ The useful version states the movement with its arithmetic, names causes that ca
 
 ## Checklist
 
-- [ ] The reporting pack has four pages with defined figures.
+- [ ] The reporting pack has five pages or fewer, with defined figures.
 - [ ] Profit and cash are both reported each month.
-- [ ] Commentary quotes its figures and does not state causes.
+- [ ] Commentary quotes its figures and states only causes that the records show.
 - [ ] Figures in the pack come from the reconciled close.
 
 ## Common mistakes

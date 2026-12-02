@@ -14,8 +14,11 @@ Write down, with your accountant, who does what:
 | Prepare and file returns | Provides records | Yes |
 | Keep the compliance calendar | Keeps a copy | Provides and updates the dates |
 | Payroll records | Provides attendance and changes | Advises and prepares as agreed |
+| Tax deducted at source on payments the business makes | Deducts and pays as advised | Advises which payments need it; prepares and files the statements |
 
 The calendar of filing dates comes from your accountant, who tracks changes; do not rely on dates from AI tools or old articles.
+
+This division of work does not move legal responsibility. The business remains responsible for the returns filed in its name and for the tax shown in them, even when the accountant prepares and files them. Ask to see each return before it is filed, and keep the accountant's confirmation in the decisions file.
 
 ## The monthly pack
 

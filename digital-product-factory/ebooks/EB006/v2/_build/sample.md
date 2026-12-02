@@ -98,6 +98,12 @@ A chart of accounts is the list of categories used to group transactions. A simp
 
 Write the chart in one table with a short definition of each category. The definitions prevent the same cost being placed in different categories by different people.
 
+## Two things to agree with your accountant
+
+**Cash or accruals basis.** On a cash basis, income and costs are recorded when money is received or paid. On an accruals basis, they are recorded when they are earned or incurred, so a sale is recorded when it is invoiced and a bill when it is received, even if nothing has been paid yet. Which basis you may or must use depends on your business and the rules where you trade; agree it with your accountant and use it consistently.
+
+**Double entry.** Accounting software records every transaction in two accounts so that the two sides always balance. A supplier bill, for example, raises a cost and raises the amount owed to the supplier; paying it lowers the amount owed and lowers the bank balance. You rarely make these entries by hand, but an error in one account usually has a matching error in another.
+
 ## Control rules for a small business
 
 1. One person records transactions; a different person (or you) reviews them.
@@ -117,8 +123,8 @@ The chart below is a simple, generic starting point for a small service business
 | Direct costs | Materials; Subcontractors | Costs that rise and fall with each sale |
 | Overheads | Rent; Software subscriptions; Insurance; Phone and internet; Professional fees; Travel | Running costs that do not depend on each sale |
 | Assets | Bank account; Cash; Money owed by customers; Equipment | What the business owns or is owed |
-| Liabilities | Money owed to suppliers; Loans; Amounts set aside for obligations | What the business owes |
-| Equity | Owner's capital; Owner's drawings | The owner's stake in the business |
+| Liabilities | Money owed to suppliers; Loans; Taxes and other amounts owed | What the business owes |
+| Equity | Owner's capital; Owner's drawings (for a company, share capital and retained profits instead) | The owner's stake in the business |
 
 *Generic structure for illustration.* Write a one-line definition for every account, with two or three examples of what belongs in it. The definitions are what make categorisation consistent, whether a person or a tool suggests the category.
 
@@ -288,7 +294,7 @@ The categorisation prompt in this chapter asks for a suggested account and a con
 |---|---|---|---|---|
 | 03 | Monthly design software | Software subscriptions | High | Spot-check against the invoice |
 | 05 | Card payment, hardware store | Materials | Medium | Check the receipt: materials or equipment? |
-| 08 | Transfer to owner | Owner's drawings | High | Confirm with the owner; never a business expense |
+| 08 | Transfer to owner | Owner's drawings | High | Ask the owner what it was (drawings, pay, a loan or a refund of expenses); the accountant confirms the account |
 | 11 | Payment, unknown name | Not matched | Low | Find the document before categorising |
 | 14 | Refund from supplier | Materials (refund) | Medium | Match to the original purchase |
 

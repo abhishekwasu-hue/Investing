@@ -1,6 +1,6 @@
 # EB006 specialist review package (finance / bookkeeping), 2026-11-29
 
-**Status: BLOCKED. This is an AI-prepared list of passages for a qualified accountant. It is not professional review and must not be presented as one.**
+**Status: CLOSED by owner decision (QUESTIONS.md, Q-SPEC-OWNER, 2 Dec 2026) through an AI specialist review: reviews/2026-12-02_AI_SPECIALIST_REVIEW_EB006_FINANCE.md. Verdict PASS WITH CORRECTIONS; all 29 findings (3 must-fix, 16 should-fix, 10 optional) implemented on 2 Dec 2026. This is not a review by a licensed accountant and must not be presented as one; the book's disclaimer stays.**
 
 ## Passages to review
 1. ch01 (opening paragraph) and ch02 (tax-treatment bullet): AI does not decide whether a cost is allowable for tax. Reviewer to confirm the wording matches the jurisdiction the book assumes (none is stated).

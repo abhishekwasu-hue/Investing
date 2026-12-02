@@ -2,11 +2,11 @@
 
 **Tool:** Excel or Google Sheets, file templates/EB006_reconciliation_and_aging.xlsx, sheets Reconciliation, Receivables aging, Cash movement
 
-**Functions used and their verification:** Addition, subtraction, IF, COUNT, ROUND, MAX, COUNTIF-style sums. SUMIF and ROUND are not confirmed on the Google function list in this review.
+**Functions used and their verification:** Addition, subtraction, IF, COUNT, ROUND, MAX and SUMIF. All five named functions appear in Google Sheets' official function list, and SUMIF is documented for current versions of Excel.
 
 **1. Business objective.** Reconcile the bank statement to the ledger for one date, age receivables, and check the monthly cash movement.
 
-**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
+**2. Required tools.** The tool above, and the workbook EB006_reconciliation_and_aging.xlsx supplied with this book.
 
 **3. Synthetic input preparation.** Synthetic (one currency, no symbol): B2 bank closing 12400; B3 deposits in transit 800; B4 outstanding payments 1150 (enter as positive); B6 ledger closing 12050. Aging as-of date H2 = 30 Nov 2026. Five invoices INV-1001 to INV-1005 (see the sheet). Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
@@ -26,8 +26,8 @@
 
 **7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: B5, B7, B8, the bucket totals, D13 and E4 match the expected values (pass). Deposit in transit blank: B8 = INCOMPLETE INPUT (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md. SUMIF was exercised by that recalculation in LibreOffice only.
 
-**8. Common errors and edge cases.** Entering outstanding payments as negative makes B5 wrong: enter them as positive. A difference that is not zero must be explained item by item with its document, not forced to zero. Dates typed as text give 0 days overdue for every invoice.
+**8. Common errors and edge cases.** Entering outstanding payments as negative makes B5 wrong: enter them as positive. A difference that is not zero must be explained item by item with its document, not forced to zero. Dates typed as text are not reliable: depending on the spreadsheet and its regional settings, a text date may be read as a date or may show #VALUE! in Days overdue and Bucket. An invoice with an error drops out of the bucket totals, and the check in D13 shows NO. Enter every due date and the as-of date as real dates, and do not use the totals until D13 shows YES. The status rounds the difference to two decimals. If your currency uses a different number of decimal places, change the 2 in ROUND(B7,2) to match.
 
 **9. Business implementation guidance.** Reconcile on the same date each month. Keep the statement and the ledger export with the sheet. Ask an accountant to review the method before it is used for tax or for any filing.
 
-**10. Limitations and unverified points.** No accountant or finance specialist has reviewed this method. This is a finance-specialist gate: publication is blocked until one reviews it. Excel and Google Sheets not tested directly. Google's SUMIF and ROUND were not confirmed on the function list in this review.
+**10. Limitations and unverified points.** This method was checked in an AI specialist review against standard bookkeeping practice; it has not been reviewed by a licensed accountant. Ask your own accountant to confirm it before you rely on it for tax or any filing. The workbook was tested in LibreOffice only. Excel and Google Sheets were not tested directly, although every function it uses (IF, COUNT, ROUND, MAX and SUMIF) appears in Google Sheets' official function list, and SUMIF is documented for current versions of Excel.

@@ -7,7 +7,7 @@ Choosing an AI or business tool for an Indian MSME involves more than the headli
 For each candidate tool, record:
 
 - **Price in rupees** from the vendor's page, with the date and the plan name.
-- **Tax:** whether the displayed price includes tax, and what your invoice will show. Confirm with your accountant.
+- **Tax:** whether the displayed price includes tax, and what your invoice will show. If the vendor bills from outside India, your business may have to pay the GST itself even though the invoice shows no Indian tax. Confirm both with your accountant.
 - **Usage charges:** any charge per message, per document, per user or per transaction.
 - **Currency of billing:** whether you pay in rupees or in another currency, and any conversion charge on your card.
 - **Data:** where data is stored, whether it is used for model training by default, and how to opt out, from the vendor's own terms.
@@ -50,7 +50,7 @@ The worksheet uses example values only, not any vendor's prices: plan price ₹1
 | 650 | (1,000 + 150 × 1.50) × 1.18 = 1,445.50 | 1,400 × 1.18 = 1,652.00 | A |
 | 900 | (1,000 + 400 × 1.50) × 1.18 = 1,888.00 | 1,652.00 | B |
 
-The plans cost the same before tax when 1,000 + 1.50 × (units − 500) = 1,400, that is, at about 767 units. Below that, Plan A is cheaper; above it, up to Plan B's 1,000 included units, Plan B is cheaper. Estimate your volume honestly, including growth, and recalculate when the vendor changes its prices.
+The plans cost the same before tax when 1,000 + 1.50 × (units − 500) = 1,400, that is, at about 767 units. Below that, Plan A is cheaper; above it, up to Plan B's 1,000 included units, Plan B is cheaper. Estimate your volume honestly, including growth, and recalculate when the vendor changes its prices. If your business can claim the tax as input tax credit, your accountant may tell you to compare and budget on the price before tax.
 
 ## The trial record
 

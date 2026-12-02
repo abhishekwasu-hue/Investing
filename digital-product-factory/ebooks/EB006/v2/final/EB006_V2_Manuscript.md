@@ -98,6 +98,12 @@ A chart of accounts is the list of categories used to group transactions. A simp
 
 Write the chart in one table with a short definition of each category. The definitions prevent the same cost being placed in different categories by different people.
 
+## Two things to agree with your accountant
+
+**Cash or accruals basis.** On a cash basis, income and costs are recorded when money is received or paid. On an accruals basis, they are recorded when they are earned or incurred, so a sale is recorded when it is invoiced and a bill when it is received, even if nothing has been paid yet. Which basis you may or must use depends on your business and the rules where you trade; agree it with your accountant and use it consistently.
+
+**Double entry.** Accounting software records every transaction in two accounts so that the two sides always balance. A supplier bill, for example, raises a cost and raises the amount owed to the supplier; paying it lowers the amount owed and lowers the bank balance. You rarely make these entries by hand, but an error in one account usually has a matching error in another.
+
 ## Control rules for a small business
 
 1. One person records transactions; a different person (or you) reviews them.
@@ -117,8 +123,8 @@ The chart below is a simple, generic starting point for a small service business
 | Direct costs | Materials; Subcontractors | Costs that rise and fall with each sale |
 | Overheads | Rent; Software subscriptions; Insurance; Phone and internet; Professional fees; Travel | Running costs that do not depend on each sale |
 | Assets | Bank account; Cash; Money owed by customers; Equipment | What the business owns or is owed |
-| Liabilities | Money owed to suppliers; Loans; Amounts set aside for obligations | What the business owes |
-| Equity | Owner's capital; Owner's drawings | The owner's stake in the business |
+| Liabilities | Money owed to suppliers; Loans; Taxes and other amounts owed | What the business owes |
+| Equity | Owner's capital; Owner's drawings (for a company, share capital and retained profits instead) | The owner's stake in the business |
 
 *Generic structure for illustration.* Write a one-line definition for every account, with two or three examples of what belongs in it. The definitions are what make categorisation consistent, whether a person or a tool suggests the category.
 
@@ -288,7 +294,7 @@ The categorisation prompt in this chapter asks for a suggested account and a con
 |---|---|---|---|---|
 | 03 | Monthly design software | Software subscriptions | High | Spot-check against the invoice |
 | 05 | Card payment, hardware store | Materials | Medium | Check the receipt: materials or equipment? |
-| 08 | Transfer to owner | Owner's drawings | High | Confirm with the owner; never a business expense |
+| 08 | Transfer to owner | Owner's drawings | High | Ask the owner what it was (drawings, pay, a loan or a refund of expenses); the accountant confirms the account |
 | 11 | Payment, unknown name | Not matched | Low | Find the document before categorising |
 | 14 | Refund from supplier | Materials (refund) | Medium | Match to the original purchase |
 
@@ -573,7 +579,7 @@ Start from the bank statement closing balance and the ledger closing balance for
 3. **Compare the result with the ledger balance.** They must agree.
 4. **If they do not agree,** list each difference with its cause and the document that proves it. Differences that cannot be explained are investigated before the period closes.
 
-The reconciled balance is the adjusted bank balance. It must equal the adjusted ledger balance.
+The reconciled balance is the adjusted bank balance. The adjusted bank balance must equal the ledger balance once any bank-only items (such as bank charges or interest) have been entered in the ledger, each with the statement as its document.
 
 ## The worksheet arithmetic
 
@@ -660,7 +666,7 @@ Practical example (hypothetical)
 :::
 
 
-*A hypothetical landscaping business ("Green Row", a fictional name) reconciled its account and found a difference of 90. The owner checked the supplier invoice and found the amount was recorded as 1,890 in the ledger and 1,980 on the bank line. The ledger entry was corrected with a dated adjustment and the document reference added.*
+*A hypothetical landscaping business ("Green Row", a fictional name) reconciled its account and found a difference of 90. The owner checked the supplier invoice, which was for 1,980; the ledger had recorded 1,890. The ledger entry was corrected with a dated adjustment and the document reference added.*
 
 :::
 
@@ -675,6 +681,8 @@ Implementation checklist
 - [ ] Each reconciling item has a document.
 - [ ] The arithmetic is checked by a person.
 - [ ] Any difference is explained before the period closes.
+- [ ] The statement's opening balance agrees with last month's reconciled closing balance, and last month's outstanding items have cleared or been investigated.
+- [ ] The reconciliation is reviewed, signed and dated by someone other than the person who prepared it.
 
 :::
 
@@ -749,10 +757,10 @@ The worksheet in this package (EB006_reconciliation_and_aging.xlsx) calculates d
 
 ## Collection routine
 
-1. Send the invoice on the day it is issued.
-2. Send a friendly reminder on the due date plus one day.
-3. Send a firm reminder at 14 days overdue.
-4. At 30 days overdue, stop automated reminders and review the account personally.
+1. Send the invoice on the day the work or milestone is accepted.
+2. Send a friendly reminder one day after the due date.
+3. Send a firm reminder at 7 days overdue, and phone at 14 days.
+4. At 30 days overdue, stop automated reminders, send a final written notice and review the account personally.
 5. Record every contact in the account's notes.
 
 Reminders should state only facts from the invoice: number, amount, due date and payment method. Late fees or interest may be charged only if your written terms state them, and the rules on them vary by jurisdiction.
@@ -834,7 +842,7 @@ Implementation checklist
 
 
 - [ ] Each invoice is checked against the agreed quote before it is sent.
-- [ ] The aging report total equals the sum of open invoices.
+- [ ] The aging report total equals the sum of open invoices and the receivables balance in the ledger on the same date.
 - [ ] The reminder routine is written and followed.
 - [ ] Write-off decisions are made by the owner and recorded.
 
@@ -1050,7 +1058,7 @@ Learning objectives
 
 :::
 
-The month-end close is the routine that turns a month's transactions into a reliable set of books. Without a close routine, errors accumulate, and each month's reports disagree with the last. This chapter sets out a close checklist that a small business can run in two to three working days, with clear owners, controls and a sign-off.
+The month-end close is the routine that turns a month's transactions into a reliable set of books. Without a close routine, errors accumulate, and each month's reports disagree with the last. This chapter sets out a close checklist that a small business can run within the first few working days of the next month, with clear owners, controls and a sign-off.
 
 ## The close calendar
 
@@ -1064,6 +1072,7 @@ Set the calendar in advance and assign one owner per task.
 
 - [ ] All bank and card accounts reconciled to the statement, with differences explained.
 - [ ] Receivables aging report reviewed; reminders issued per the routine.
+- [ ] Other balances checked: aged receivables and payables totals agree with the ledger, and loan, tax and payroll balances agree with the lender's statement or the provider's report; any difference is explained.
 - [ ] Payables: all approved invoices recorded; no unrecorded bills known.
 - [ ] Unknown category cleared, or each remaining item has a documented query.
 - [ ] Accruals and prepayments considered with the accountant, where relevant.
@@ -1124,7 +1133,7 @@ The summary is one page with four parts: cash at month end and the movement in t
 The owner does not need to redo the bookkeeper's work, but does need a fixed review before signing the close. Fifteen minutes is enough if the pack is complete.
 
 1. **Reconciliations:** every account shows a difference of zero, or each difference is explained with a document.
-2. **Cash:** the closing cash agrees with the bank, and the movement is explained in the summary.
+2. **Cash:** the cash balance in the books agrees with the reconciled bank balance (the statement balance adjusted for items in transit, Chapter 4), and the movement is explained in the summary.
 3. **Receivables:** look at the two oldest unpaid invoices and confirm the next action and date.
 4. **Payables:** confirm nothing on the hold list has been waiting more than a month without a query.
 5. **Adjustments:** read every adjustment note; approve or ask.
@@ -1217,12 +1226,13 @@ Reports turn bookkeeping into decisions. A profit figure tells you whether the b
 
 ## The reporting pack
 
-Keep the pack to four pages:
+Keep the pack to five pages or fewer:
 
 1. **Profit and loss for the month and year to date**, compared with the same period last year or the budget.
 2. **Cash movement:** cash in, cash out and closing cash by month.
 3. **Receivables and payables:** totals and aging.
 4. **Key notes:** the three items that changed most, with the reason, and any open queries.
+5. **Balance sheet:** what the business owns and owes at month end, compared with the previous month.
 
 Define each figure once and keep the definition in the pack. Changing a definition without a note breaks the comparison.
 
@@ -1275,7 +1285,7 @@ The cash-movement sheet in the workbook shows three synthetic months:
 
 ## A simple forward look
 
-Extend the same table forward: for each of the next three months, enter expected cash in from invoices already issued and regular customers, and expected cash out from known bills, payroll and regular costs. Mark every forecast figure as an estimate, with its basis. Update it monthly with actual figures. A forward look does not predict the future; it shows early where a gap may appear, while there is still time to act — by chasing receivables, delaying a purchase or talking to your adviser.
+Extend the same table forward: for each of the next three months, enter expected cash in from invoices already issued and regular customers, and expected cash out from known bills, payroll, loan repayments, tax payments and regular costs. Mark every forecast figure as an estimate, with its basis. Update it monthly with actual figures. A forward look does not predict the future; it shows early where a gap may appear, while there is still time to act — by chasing receivables, delaying a purchase or talking to your adviser.
 
 
 ## Commentary that answers the questions
@@ -1284,7 +1294,7 @@ A short commentary turns figures into decisions. Compare two versions for the sa
 
 **Weak:** "Cash went down this month. Costs were higher."
 
-**Useful:** "Cash fell by 2,200, from 10,500 to 8,300, because cash out (13,200) exceeded cash in (11,000). Two causes: a quarterly insurance payment of [amount] fell in this month (timing), and receipts were lower because two large invoices are now over 30 days overdue (see aged receivables). Action: personal calls on both invoices this week; no change to spending."
+**Useful:** "Cash fell by 2,200, from 10,500 to 8,300, because cash out (13,200) exceeded cash in (11,000). Two causes: a quarterly insurance payment of 1,500 fell in this month (timing), and receipts were lower because two large invoices are now over 30 days overdue (see aged receivables). Action: personal calls on both invoices this week; no change to spending."
 
 The useful version states the movement with its arithmetic, names causes that can be checked, separates timing from trend, and ends with an action and an owner. An AI tool can draft the first part from the figures; the causes and the action come from people who know the business.
 
@@ -1306,9 +1316,9 @@ Implementation checklist
 :::
 
 
-- [ ] The reporting pack has four pages with defined figures.
+- [ ] The reporting pack has five pages or fewer, with defined figures.
 - [ ] Profit and cash are both reported each month.
-- [ ] Commentary quotes its figures and does not state causes.
+- [ ] Commentary quotes its figures and states only causes that the records show.
 - [ ] Figures in the pack come from the reconciled close.
 
 :::
@@ -1711,13 +1721,13 @@ Variance = actual − budget. Express it both as an amount and as a percentage o
 | Software subscriptions | 2,600 | 3,000 | +400 | +15.4% | Yes (above 10%) |
 | Travel | 2,000 | 1,800 | −200 | −10.0% | No (a saving, at the threshold) |
 
-*Synthetic figures for one quarter.* For costs, a positive variance means you spent more than planned. Decide a threshold in advance — for example, any line more than 10% over budget — and explain every line that crosses it. The budget-variance worksheet supplied with EB003 uses this layout, if you want a ready template.
+*Synthetic figures for one quarter.* For costs, a positive variance means you spent more than planned. Decide a threshold in advance — for example, any line more than 10% above or below budget — and explain every line that crosses it. A large under-spend needs an explanation too: it may be a saving, or a bill that has not been recorded yet. If you want a ready template, any spreadsheet with budget, actual, variance and variance % columns will do.
 
 ## Explaining variances honestly
 
 Every explanation should name a cause you can evidence: a document, a decision, a timing difference. Common causes are:
 
-- **Timing.** A cost budgeted for one month was paid in another. The variance reverses later.
+- **Timing.** A cost budgeted for one month arose or was recorded in another. The variance reverses later.
 - **Volume.** More or less activity than planned (more customers served, more materials used).
 - **Price.** The same activity cost more or less per unit.
 - **A decision.** Something was bought or stopped that the budget did not include.
@@ -1846,12 +1856,13 @@ This is a simplified management view. Statutory accounts, tax calculations and t
 
 ## Break-even
 
-Break-even is the level of sales at which the money left from each sale after its variable costs exactly covers the fixed costs, so operating profit is zero. The standard calculation uses the contribution margin:
+Break-even is the level of sales at which the money left from each sale after its variable costs exactly covers the fixed costs, so operating profit is zero. The standard calculation uses the contribution margin ratio:
 
-**Contribution margin = (sales − variable costs) ÷ sales.**
-**Break-even sales = fixed costs ÷ contribution margin.**
+**Contribution margin = sales − variable costs.**
+**Contribution margin ratio = contribution margin ÷ sales.**
+**Break-even sales = fixed costs ÷ contribution margin ratio.**
 
-In this book's simple example, the direct costs (materials and subcontractors) are treated as fully variable and the overheads as fully fixed, so the contribution margin equals the gross margin of 40%, and break-even sales are 12,000 ÷ 0.40 = 30,000 a year. That equality holds only under those assumptions. In a real business some direct costs are partly fixed (a salaried production worker), some overheads rise with sales (card fees, delivery), and the mix of products changes the margin. Separate fixed and variable costs before calculating, ideally with your accountant, and recalculate when the mix changes. If the contribution margin is zero or negative, there is no break-even level of sales: each sale adds to the loss, and pricing or costs must change first.
+In this book's simple example, the direct costs (materials and subcontractors) are treated as fully variable and the overheads as fully fixed, so the contribution margin ratio equals the gross margin of 40%, and break-even sales are 12,000 ÷ 0.40 = 30,000 a year. That equality holds only under those assumptions. In a real business some direct costs are partly fixed (a salaried production worker), some overheads rise with sales (card fees, delivery), and the mix of products changes the margin. Separate fixed and variable costs before calculating, ideally with your accountant, and recalculate when the mix changes. If the contribution margin ratio is zero or negative, there is no break-even level of sales: each sale adds to the loss, and pricing or costs must change first.
 
 | Measure | Value | Calculation |
 |---|---|---|
@@ -1867,7 +1878,7 @@ In this book's simple example, the direct costs (materials and subcontractors) a
 
 ## Margin by product or service
 
-The overall margin can hide differences. If your records allow, calculate gross margin for each main product or service, using the direct costs that belong to it. The results often surprise owners: the service that feels busiest may have the lowest margin. Use the results to question pricing (EB004 Chapter 12 shows how discounts affect margin) and to decide where to focus, not to drop a line without considering what it contributes to overheads and customer relationships.
+The overall margin can hide differences. If your records allow, calculate gross margin for each main product or service, using the direct costs that belong to it. The results often surprise owners: the service that feels busiest may have the lowest margin. Use the results to question pricing (the companion book *AI Marketing Playbook* in this set shows how discounts affect margin) and to decide where to focus, not to drop a line without considering what it contributes to overheads and customer relationships.
 
 ## Limits of these calculations
 
@@ -2240,7 +2251,7 @@ A migration has five steps. Do not compress them.
 1. **Choose the switch-over date.** The start of a month, or better a quarter or year, after a completed close. Discuss it with your accountant.
 2. **Decide what history moves.** Usually opening balances at the switch-over date, open receivables and payables, and the chart of accounts. Detailed history often stays in the old system, kept readable for as long as your record-keeping rules require.
 3. **Map the chart of accounts.** Every old account maps to one new account. Write the map and have your accountant review it.
-4. **Load and check opening balances.** The new system's trial balance at the switch-over date must agree with the old system's closing figures, line by line.
+4. **Load and check opening balances.** The new system's trial balance at the switch-over date must agree with the old system's closing figures, line by line after applying the account map.
 5. **Run in parallel for one month.** Record the first month in both systems and compare the results before relying on the new one alone.
 
 ## Checks after the move
@@ -2368,7 +2379,7 @@ Payroll records contain some of the most sensitive personal data a business hold
 
 ## Recording payroll in the books
 
-Post payroll to the books from the provider's report, using the accounts your accountant has advised. Reconcile the payroll bank payments with the report each run. Keep the report, the approval record and the bank confirmation together as the source documents for the entries.
+Post payroll to the books from the provider's report, using the accounts your accountant has advised. Reconcile the payroll bank payments with the report each run. Keep the report, the approval record and the bank confirmation together as the source documents for the entries. Also check that the deductions and employer amounts on the report are recorded as owed, and that each is paid to the right body by the date your provider gives you; the amount owed should clear after each payment.
 
 
 ::: {.example}
@@ -2452,7 +2463,7 @@ Learning objectives
 
 :::
 
-The earlier chapters work for any business. A business that buys or makes goods to sell has an extra set of records to keep: what stock it holds, what that stock cost, and what happened to it. Without these records, the books cannot show the true cost of what was sold, and the margin (Chapter 12) is unreliable. This chapter covers the records and controls. How stock is valued and reported in your accounts follows rules your accountant applies; EB007 covers stock operations, such as reorder points, in depth.
+The earlier chapters work for any business. A business that buys or makes goods to sell has an extra set of records to keep: what stock it holds, what that stock cost, and what happened to it. Without these records, the books cannot show the true cost of what was sold, and the margin (Chapter 12) is unreliable. This chapter covers the records and controls. How stock is valued and reported in your accounts follows rules your accountant applies; the companion book *AI Automation for Retail Businesses* in this set covers stock operations, such as reorder points, in depth.
 
 ## The stock records you need
 
@@ -2476,7 +2487,7 @@ A count compares what the records say you hold with what is physically there. Sm
 4. **Investigate** differences above a value threshold before adjusting: a miscount, an unrecorded sale, a return not entered, or loss.
 5. **Adjust** the records only with an approved note, and keep the count sheet as the document.
 
-The count-variance sheet in the EB007 workbook uses this method with a value threshold.
+The count-variance sheet in the workbook supplied with *AI Automation for Retail Businesses* uses this method with a value threshold.
 
 ## Cost of goods sold, in principle
 
@@ -2663,11 +2674,11 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 **Tool:** Excel or Google Sheets, file templates/EB006_reconciliation_and_aging.xlsx, sheets Reconciliation, Receivables aging, Cash movement
 
-**Functions used and their verification:** Addition, subtraction, IF, COUNT, ROUND, MAX, COUNTIF-style sums. SUMIF and ROUND are not confirmed on the Google function list in this review.
+**Functions used and their verification:** Addition, subtraction, IF, COUNT, ROUND, MAX and SUMIF. All five named functions appear in Google Sheets' official function list, and SUMIF is documented for current versions of Excel.
 
 **1. Business objective.** Reconcile the bank statement to the ledger for one date, age receivables, and check the monthly cash movement.
 
-**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
+**2. Required tools.** The tool above, and the workbook EB006_reconciliation_and_aging.xlsx supplied with this book.
 
 **3. Synthetic input preparation.** Synthetic (one currency, no symbol): B2 bank closing 12400; B3 deposits in transit 800; B4 outstanding payments 1150 (enter as positive); B6 ledger closing 12050. Aging as-of date H2 = 30 Nov 2026. Five invoices INV-1001 to INV-1005 (see the sheet). Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
@@ -2687,11 +2698,11 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 **7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: B5, B7, B8, the bucket totals, D13 and E4 match the expected values (pass). Deposit in transit blank: B8 = INCOMPLETE INPUT (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md. SUMIF was exercised by that recalculation in LibreOffice only.
 
-**8. Common errors and edge cases.** Entering outstanding payments as negative makes B5 wrong: enter them as positive. A difference that is not zero must be explained item by item with its document, not forced to zero. Dates typed as text give 0 days overdue for every invoice.
+**8. Common errors and edge cases.** Entering outstanding payments as negative makes B5 wrong: enter them as positive. A difference that is not zero must be explained item by item with its document, not forced to zero. Dates typed as text are not reliable: depending on the spreadsheet and its regional settings, a text date may be read as a date or may show #VALUE! in Days overdue and Bucket. An invoice with an error drops out of the bucket totals, and the check in D13 shows NO. Enter every due date and the as-of date as real dates, and do not use the totals until D13 shows YES. The status rounds the difference to two decimals. If your currency uses a different number of decimal places, change the 2 in ROUND(B7,2) to match.
 
 **9. Business implementation guidance.** Reconcile on the same date each month. Keep the statement and the ledger export with the sheet. Ask an accountant to review the method before it is used for tax or for any filing.
 
-**10. Limitations and unverified points.** No accountant or finance specialist has reviewed this method. This is a finance-specialist gate: publication is blocked until one reviews it. Excel and Google Sheets not tested directly. Google's SUMIF and ROUND were not confirmed on the function list in this review.
+**10. Limitations and unverified points.** This method was checked in an AI specialist review against standard bookkeeping practice; it has not been reviewed by a licensed accountant. Ask your own accountant to confirm it before you rely on it for tax or any filing. The workbook was tested in LibreOffice only. Excel and Google Sheets were not tested directly, although every function it uses (IF, COUNT, ROUND, MAX and SUMIF) appears in Google Sheets' official function list, and SUMIF is documented for current versions of Excel.
 
 
 # Appendix B: Case Studies (Hypothetical)
@@ -2773,12 +2784,22 @@ Accessed 28 November 2026. This book contains no market statistics and no tax, l
 
 **Bank reconciliation.** A comparison of the bank statement balance and the ledger balance for the same date, with each difference explained.
 
+**Cash basis and accruals basis.** Two ways of recording income and costs: when money moves (cash basis) or when they are earned or incurred (accruals basis). Agree which to use with your accountant.
+
 **Chart of accounts.** The list of categories used to group transactions, with a definition for each.
+
+**Contribution margin ratio.** Sales minus variable costs, divided by sales.
+
+**Credit note.** A document that cancels or reduces an invoice already issued.
+
+**Cut-off.** Deciding whether a sale or cost belongs to this period or the next.
 
 **Deposits in transit.** Money recorded in the ledger but not yet credited by the bank on the statement date.
 
 **Outstanding payments.** Payments recorded in the ledger but not yet cleared by the bank on the statement date.
 
 **Three-way match.** A check that a supplier invoice agrees with the purchase order and the confirmation of goods or services.
+
+**Trial balance.** A list of every account's balance at a date; the debit and credit totals must agree.
 
 **Unknown category.** A temporary holding category for transactions whose purpose is not yet documented; it must be cleared before month-end close.

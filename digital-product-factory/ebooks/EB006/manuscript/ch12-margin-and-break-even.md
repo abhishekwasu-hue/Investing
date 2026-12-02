@@ -21,12 +21,13 @@ This is a simplified management view. Statutory accounts, tax calculations and t
 
 ## Break-even
 
-Break-even is the level of sales at which the money left from each sale after its variable costs exactly covers the fixed costs, so operating profit is zero. The standard calculation uses the contribution margin:
+Break-even is the level of sales at which the money left from each sale after its variable costs exactly covers the fixed costs, so operating profit is zero. The standard calculation uses the contribution margin ratio:
 
-**Contribution margin = (sales − variable costs) ÷ sales.**
-**Break-even sales = fixed costs ÷ contribution margin.**
+**Contribution margin = sales − variable costs.**
+**Contribution margin ratio = contribution margin ÷ sales.**
+**Break-even sales = fixed costs ÷ contribution margin ratio.**
 
-In this book's simple example, the direct costs (materials and subcontractors) are treated as fully variable and the overheads as fully fixed, so the contribution margin equals the gross margin of 40%, and break-even sales are 12,000 ÷ 0.40 = 30,000 a year. That equality holds only under those assumptions. In a real business some direct costs are partly fixed (a salaried production worker), some overheads rise with sales (card fees, delivery), and the mix of products changes the margin. Separate fixed and variable costs before calculating, ideally with your accountant, and recalculate when the mix changes. If the contribution margin is zero or negative, there is no break-even level of sales: each sale adds to the loss, and pricing or costs must change first.
+In this book's simple example, the direct costs (materials and subcontractors) are treated as fully variable and the overheads as fully fixed, so the contribution margin ratio equals the gross margin of 40%, and break-even sales are 12,000 ÷ 0.40 = 30,000 a year. That equality holds only under those assumptions. In a real business some direct costs are partly fixed (a salaried production worker), some overheads rise with sales (card fees, delivery), and the mix of products changes the margin. Separate fixed and variable costs before calculating, ideally with your accountant, and recalculate when the mix changes. If the contribution margin ratio is zero or negative, there is no break-even level of sales: each sale adds to the loss, and pricing or costs must change first.
 
 | Measure | Value | Calculation |
 |---|---|---|
@@ -42,7 +43,7 @@ In this book's simple example, the direct costs (materials and subcontractors) a
 
 ## Margin by product or service
 
-The overall margin can hide differences. If your records allow, calculate gross margin for each main product or service, using the direct costs that belong to it. The results often surprise owners: the service that feels busiest may have the lowest margin. Use the results to question pricing (EB004 Chapter 12 shows how discounts affect margin) and to decide where to focus, not to drop a line without considering what it contributes to overheads and customer relationships.
+The overall margin can hide differences. If your records allow, calculate gross margin for each main product or service, using the direct costs that belong to it. The results often surprise owners: the service that feels busiest may have the lowest margin. Use the results to question pricing (the companion book *AI Marketing Playbook* in this set shows how discounts affect margin) and to decide where to focus, not to drop a line without considering what it contributes to overheads and customer relationships.
 
 ## Limits of these calculations
 

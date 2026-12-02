@@ -17,13 +17,13 @@ Variance = actual − budget. Express it both as an amount and as a percentage o
 | Software subscriptions | 2,600 | 3,000 | +400 | +15.4% | Yes (above 10%) |
 | Travel | 2,000 | 1,800 | −200 | −10.0% | No (a saving, at the threshold) |
 
-*Synthetic figures for one quarter.* For costs, a positive variance means you spent more than planned. Decide a threshold in advance — for example, any line more than 10% over budget — and explain every line that crosses it. The budget-variance worksheet supplied with EB003 uses this layout, if you want a ready template.
+*Synthetic figures for one quarter.* For costs, a positive variance means you spent more than planned. Decide a threshold in advance — for example, any line more than 10% above or below budget — and explain every line that crosses it. A large under-spend needs an explanation too: it may be a saving, or a bill that has not been recorded yet. If you want a ready template, any spreadsheet with budget, actual, variance and variance % columns will do.
 
 ## Explaining variances honestly
 
 Every explanation should name a cause you can evidence: a document, a decision, a timing difference. Common causes are:
 
-- **Timing.** A cost budgeted for one month was paid in another. The variance reverses later.
+- **Timing.** A cost budgeted for one month arose or was recorded in another. The variance reverses later.
 - **Volume.** More or less activity than planned (more customers served, more materials used).
 - **Price.** The same activity cost more or less per unit.
 - **A decision.** Something was bought or stopped that the budget did not include.

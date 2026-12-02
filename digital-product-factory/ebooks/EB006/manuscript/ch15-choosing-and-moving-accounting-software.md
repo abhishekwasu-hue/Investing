@@ -31,7 +31,7 @@ A migration has five steps. Do not compress them.
 1. **Choose the switch-over date.** The start of a month, or better a quarter or year, after a completed close. Discuss it with your accountant.
 2. **Decide what history moves.** Usually opening balances at the switch-over date, open receivables and payables, and the chart of accounts. Detailed history often stays in the old system, kept readable for as long as your record-keeping rules require.
 3. **Map the chart of accounts.** Every old account maps to one new account. Write the map and have your accountant review it.
-4. **Load and check opening balances.** The new system's trial balance at the switch-over date must agree with the old system's closing figures, line by line.
+4. **Load and check opening balances.** The new system's trial balance at the switch-over date must agree with the old system's closing figures, line by line after applying the account map.
 5. **Run in parallel for one month.** Record the first month in both systems and compare the results before relying on the new one alone.
 
 ## Checks after the move

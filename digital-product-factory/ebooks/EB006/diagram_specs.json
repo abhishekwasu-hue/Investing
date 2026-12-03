@@ -2,7 +2,7 @@
  {
   "id": "eb006-month-end-close",
   "title": "The month-end close",
-  "subtitle": "Three working days; owner signs (Chapter 7)",
+  "subtitle": "Three working days; owner signs (Chapter 11)",
   "steps": [
    {
     "title": "Collect",
@@ -34,7 +34,7 @@
  {
   "id": "eb006-three-way-match",
   "title": "Three-way match before payment",
-  "subtitle": "Purchase order, confirmation, invoice (Chapter 6)",
+  "subtitle": "Purchase order, confirmation, invoice (Chapter 7)",
   "steps": [
    {
     "title": "Purchase order",
@@ -61,7 +61,7 @@
  {
   "id": "eb006-capture-routine",
   "title": "Document capture routine",
-  "subtitle": "Status for every document (Chapter 3)",
+  "subtitle": "Status for every document (Chapter 4)",
   "steps": [
    {
     "title": "Collect",

@@ -23,7 +23,7 @@ for d in (OUT, TMP): d.mkdir(parents=True, exist_ok=True)
 NAMES = {"pdf": "Premium_Ebook.pdf", "epub": "Ebook.epub", "docx": "Editable_Manuscript.docx", "md": "Manuscript.md",
          "front": "Front_Cover.png", "back": "Back_Cover.png", "sample": "Sample_Preview.pdf", "zip": "Complete_Product_Package.zip"}
 def out(k): return OUT / f"{PREFIX}_{NAMES[k]}"
-PART_CLASS = {"I": "part-royal", "II": "part-emerald", "III": "part-orange", "IV": "part-navy"}
+PART_CLASS = {"I": "part-royal", "II": "part-emerald", "III": "part-orange", "IV": "part-navy", "V": "part-emerald", "VI": "part-orange"}  # V and VI added for the expansion (reuse existing colours)
 
 def box(kind, title, body):
     return f"::: {{.{kind}}}\n::: {{.box-title}}\n{title}\n:::\n\n{body.strip()}\n:::\n"
@@ -137,6 +137,10 @@ def assemble():
     absolute = re.sub(r"\(diagrams/([^)\s]+\.svg)\)", lambda m: "(" + str((DIAG / m.group(1)).resolve()) + ")", rel)
     (TMP / "combined.md").write_text(absolute)
     shutil.copy(THEME, TMP / "theme.css")
+    # EB010 expansion: per-book layout guard appended to this book's copy of the theme (shared theme.css is untouched):
+    # keep an introductory line ("Steps:", "When:", a table lead-in) on the same page as the list or table it introduces.
+    with open(TMP / "theme.css", "a") as _f:
+        _f.write("\np:has(+ ol),p:has(+ ul),p:has(+ table){break-after:avoid;page-break-after:avoid}\nh1,.chapter-tag{break-after:avoid;page-break-after:avoid}\nh1{break-inside:avoid;page-break-inside:avoid}\n.chapter-tag{display:block;width:max-content}\ntable:has(tbody tr:nth-child(-n+6):last-child){break-inside:avoid;page-break-inside:avoid}\n")
     out("md").write_text(rel)
     return TMP / "combined.md"
 

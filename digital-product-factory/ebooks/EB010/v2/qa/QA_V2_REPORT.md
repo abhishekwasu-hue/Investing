@@ -13,15 +13,15 @@ Status: build complete from the validated business template; NOT approved for sa
 ## Measured results
 | Check | Result |
 |---|---|
-| PDF pages | 49 (2 cover pages, 1 TOC page, 2 reference/glossary pages; ~44 substantive) |
-| Words (PDF text) | 8634 |
+| PDF pages | 144 after the expansion (was 49). 1 front cover, 1 back cover, 2 TOC pages, 2 front-matter pages, 2 reference/glossary pages; 136 substantive pages (134 if the two-page diagram appendix is also excluded). Was 42 on the same method. See digital-marketplace/docs/ai-review/EB010_EXPANSION_REPORT.md |
+| Words (PDF text) | 28643 (after the expansion; was 8634) |
 | 'undefined' text in PDF | False |
 | Orphaned labels (rule-based, end of page) | 0 |
 | Stray ':::' artefacts in PDF text | 0 |
 | EPUBCheck | NOT re-run after the 2 Dec 2026 fixes (no EPUBCheck jar available offline; running a downloaded jar was refused by the environment). Earlier build: 0 errors/0 warnings (EPUBCheck 5.4.0). Structural check after fixes: zip OK, all 30 XML/XHTML/SVG entries well-formed. |
 | ZIP integrity (testzip) | OK (13 entries; only the guarded V2 worksheet is packaged) |
 | Release manifest hashes | OK (10 checked, sha256sum -c) |
-| Static prompt check (rule-based, NOT live model tests) | Total prompts checked (static): 9; pass (static): 9; review: 0 |
+| Static prompt check (rule-based, NOT live model tests) | Static check was run on the original 9 prompts only; the expansion adds 12 more prompts (21 in the prompt library), which were NOT re-run through the static check |
 
 ## Not done for this book
 - Page-by-page visual review at readable size: not performed for this book in this pass (EB001 V2.1 had a dedicated review).

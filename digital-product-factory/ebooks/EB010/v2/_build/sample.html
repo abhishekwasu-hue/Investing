@@ -69,6 +69,11 @@ nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-si
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
 
 p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+p:has(+ ol),p:has(+ ul),p:has(+ table){break-after:avoid;page-break-after:avoid}
+h1,.chapter-tag{break-after:avoid;page-break-after:avoid}
+h1{break-inside:avoid;page-break-inside:avoid}
+.chapter-tag{display:block;width:max-content}
+table:has(tbody tr:nth-child(-n+6):last-child){break-inside:avoid;page-break-inside:avoid}
 </style>
 </head>
 <body>
@@ -97,7 +102,9 @@ Act, 2023.</p>
 <p>It is not a general AI guide (see EB001) and does not repeat the
 functional tasks in EB003 or EB005. It is about implementation in an
 Indian setting, and it treats every legal, tax and scheme question as
-one for a qualified professional.</p>
+one for a qualified professional. Parts V and VI add working playbooks
+with computed examples, scenarios and exercises with answer keys; every
+figure in them is an invented example.</p>
 <p><strong>Important.</strong> This book gives no GST rates, thresholds,
 due dates or scheme terms, because they change. Check the GST portal,
 the official Gazette and the relevant ministry or bank pages on the day

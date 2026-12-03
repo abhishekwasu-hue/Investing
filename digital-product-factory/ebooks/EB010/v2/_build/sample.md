@@ -2,7 +2,7 @@
 
 This guide is for owners and managers of micro, small and medium enterprises in India. It shows how to introduce AI tools in a way that fits Indian business practice: multilingual customers, WhatsApp and phone-led sales, UPI and bank payments, GST-ready document routines prepared with your professional, shift-based teams, and practical steps for the data-protection duties of the Digital Personal Data Protection Act, 2023.
 
-It is not a general AI guide (see EB001) and does not repeat the functional tasks in EB003 or EB005. It is about implementation in an Indian setting, and it treats every legal, tax and scheme question as one for a qualified professional.
+It is not a general AI guide (see EB001) and does not repeat the functional tasks in EB003 or EB005. It is about implementation in an Indian setting, and it treats every legal, tax and scheme question as one for a qualified professional. Parts V and VI add working playbooks with computed examples, scenarios and exercises with answer keys; every figure in them is an invented example.
 
 **Important.** This book gives no GST rates, thresholds, due dates or scheme terms, because they change. Check the GST portal, the official Gazette and the relevant ministry or bank pages on the day you act, and confirm everything with your accountant or lawyer.
 

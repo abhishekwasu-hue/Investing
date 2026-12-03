@@ -9,7 +9,21 @@
   "7": "III",
   "8": "III",
   "9": "III",
-  "10": "IV"
+  "10": "IV",
+  "11": "V",
+  "12": "V",
+  "13": "V",
+  "14": "V",
+  "15": "V",
+  "16": "V",
+  "17": "V",
+  "18": "V",
+  "19": "V",
+  "20": "V",
+  "21": "V",
+  "22": "VI",
+  "23": "VI",
+  "24": "VI"
  },
  "1": {
   "objectives": [
@@ -140,5 +154,187 @@
    "Decide keep, change or stop in writing."
   ],
   "assignment": "Write the 90-day plan for your pilot with an exit check for each phase, and the measures you will track."
+ },
+ "11": {
+  "objectives": [
+   "Score tasks on volume, repetition, error cost and sensitivity.",
+   "Apply a written verdict rule before seeing the scores.",
+   "Assign a check level to each pilot task."
+  ],
+  "takeaways": [
+   "Choose the frequent, low-damage task first.",
+   "Start every pilot at Level 2 checking.",
+   "Some duties never leave a named person."
+  ],
+  "assignment": "Score ten tasks in your business with the person who does each, apply the rule, and write the list of tasks that stay with a person."
+ },
+ "12": {
+  "objectives": [
+   "Run an order through nine status codes from enquiry to delivery.",
+   "Compute and recompute a quote, advance and balance.",
+   "Mark payment received only on a bank-record match."
+  ],
+  "takeaways": [
+   "A status changes only when its condition is met and written down.",
+   "Advance plus balance must equal the quote total.",
+   "A screenshot is not proof of payment."
+  ],
+  "assignment": "Map your last five orders to the nine stages, find where each waited longest, and write the one rule that would have helped most."
+ },
+ "13": {
+  "objectives": [
+   "Build an approved phrase bank for each customer language.",
+   "Check numbers, Indian digit grouping and amounts in words.",
+   "Test a language with ten messages before trusting it."
+  ],
+  "takeaways": [
+   "Money and promise sentences are fixed phrases, not fresh translations.",
+   "Any critical failure keeps a language at Level 2.",
+   "A reader of the language approves every new sentence."
+  ],
+  "assignment": "Write a ten-sentence phrase bank for one language with a named reviewer, and run a ten-message test with invented data."
+ },
+ "14": {
+  "objectives": [
+   "Match credits to invoices and classify each finding.",
+   "Prepare a reconciliation and explain the difference item by item.",
+   "Hold unknown credits in suspense."
+  ],
+  "takeaways": [
+   "The explained items must equal the difference to the paisa.",
+   "A duplicate payment is refunded against the original invoice.",
+   "Fees and charges need supporting documents."
+  ],
+  "assignment": "Reconcile the invented month in this chapter on paper, then repeat the steps on one week of your own statements."
+ },
+ "15": {
+  "objectives": [
+   "Build an ageing table with bucket totals that agree to the ledger.",
+   "Use a written reminder ladder.",
+   "Keep disputes apart from late payment."
+  ],
+  "takeaways": [
+   "Look for concentration among the largest overdue items.",
+   "Reminders state facts, never invented deadlines or consequences.",
+   "Plan payables by week and talk to suppliers early."
+  ],
+  "assignment": "Build the ageing table for your open invoices, write the reminder ladder, and list your payables for the next four weeks."
+ },
+ "16": {
+  "objectives": [
+   "List the fields your routine extracts and how each is checked.",
+   "Recompute before-tax plus tax against the total.",
+   "Check a fixed sample and widen it by a written rule."
+  ],
+  "takeaways": [
+   "Recompute totals; do not copy them.",
+   "A sample result is a warning light, not a measurement.",
+   "Fix the cause of an error, not only the field."
+  ],
+  "assignment": "Write the field list for your documents with your accountant, and run the arithmetic check on five invented documents."
+ },
+ "17": {
+  "objectives": [
+   "Weight criteria before scoring tools.",
+   "Apply a gate on data terms.",
+   "Test whether the ranking survives different weights."
+  ],
+  "takeaways": [
+   "Write weights and the gate before scoring.",
+   "A cheap tool with weak data terms should not win on the total.",
+   "Keep a dated decision note and re-read terms at renewal."
+  ],
+  "assignment": "Build a scorecard for two tools you might use, send the due-diligence questions to one vendor, and write the decision note."
+ },
+ "18": {
+  "objectives": [
+   "Write a one-page pilot plan before starting.",
+   "Measure a baseline on ordinary cases.",
+   "Write stop rules and a decision."
+  ],
+  "takeaways": [
+   "Include the checker's time in pilot time.",
+   "Small samples vary; repeat the measure.",
+   "Time saved is value only if it is used."
+  ],
+  "assignment": "Write the pilot plan for your first process on one page, with measures and stop rules, and time 15 ordinary cases for the baseline."
+ },
+ "19": {
+  "objectives": [
+   "Compute the full monthly cost including one-off costs.",
+   "Value hours saved only where they will be used.",
+   "Test the answer at lower volume."
+  ],
+  "takeaways": [
+   "One net figure is not an answer until it is tested.",
+   "Counting saved hours that are never used inflates the benefit.",
+   "Re-run the worksheet at each renewal."
+  ],
+  "assignment": "Fill the worksheet with your own figures, then test it at half the volume and at higher usage charges."
+ },
+ "20": {
+  "objectives": [
+   "Sort information into green, amber and red.",
+   "Redact before pasting and keep the key offline.",
+   "Follow a one-page incident plan."
+  ],
+  "takeaways": [
+   "Red-list data never goes into a chat tool.",
+   "Tell the owner at once; do not wait for the end of the shift.",
+   "Ask your lawyer which notices you owe; do not guess deadlines."
+  ],
+  "assignment": "Print the three-light card and the incident one-pager, add the owner's phone number, and hold a ten-minute drill."
+ },
+ "21": {
+  "objectives": [
+   "Run a four-week training plan for one task.",
+   "Score a competency check with a written pass rule.",
+   "Use a signed handover note."
+  ],
+  "takeaways": [
+   "Train one task at a time in the trainee's best language.",
+   "A person who cannot check must not work unsupervised.",
+   "Never assume the last shift checked a draft."
+  ],
+  "assignment": "Write the four-week plan for your first task and a handover form for your busiest shift change."
+ },
+ "22": {
+  "objectives": [
+   "Follow a six-week mini-rollout for a shop and a wholesaler.",
+   "Separate planning inputs from measured results.",
+   "List what stays with a person."
+  ],
+  "takeaways": [
+   "Fix the records before any tool.",
+   "Choose a frequent, low-risk task that is checked.",
+   "End with a written decision."
+  ],
+  "assignment": "Write your own scenario in the same outline and name a person for each of the six steps."
+ },
+ "23": {
+  "objectives": [
+   "Follow mini-rollouts for a manufacturer and a service business.",
+   "Compare rates, not counts.",
+   "Write your own scenario."
+  ],
+  "takeaways": [
+   "Compare rates against the same base over enough weeks.",
+   "Do not credit the tool for a seasonal change.",
+   "Keep price, refund and safety decisions with a person."
+  ],
+  "assignment": "Write the six-week plan for the process you chose in Chapter 11 and list what stays with a person."
+ },
+ "24": {
+  "objectives": [
+   "Practise the book's calculations on invented data.",
+   "Check answers against computed keys.",
+   "Redo the weakest exercise with your own data."
+  ],
+  "takeaways": [
+   "Work the exercise before reading the answer.",
+   "Where answers differ, find the cause.",
+   "Check your own work the way you would check a tool's."
+  ],
+  "assignment": "Work all ten exercises and redo the weakest one with one week of your own records."
  }
 }

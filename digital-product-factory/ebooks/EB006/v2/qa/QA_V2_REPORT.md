@@ -38,3 +38,6 @@ See final/RELEASE_MANIFEST.sha256 for hashes of every release file in ebooks/EB0
 
 ## Update 2026-12-02 (history above is kept unchanged)
 Rebuilt after the AI editorial and finance-accuracy review (fixes F1-F14 applied; see docs/ai-review/EB006_FIXES_APPLIED.md in the marketplace repo). This AI review is not an accountant review; the book must not be described as professionally reviewed. The "NOT approved for sale" line above is history: the owner decides whether the AI review replaces external review. Reader-facing text no longer contains internal status wording or the imprint placeholder; the author name is printed. EPUBCheck was not re-run in this pass (no EPUBCheck available offline); EPUB XML well-formedness checked only. PDF pages: 49 (the 100-page owner minimum is not met; not padded).
+
+## Update 2026-12-03 (expansion; history above is kept unchanged)
+Rebuilt V2 with 17 chapters and Appendices A to D: 160 pages, A5, body font unchanged (shared theme.css not modified). Static prompt check: 25 of 25 pass (static only; no live model was run). Workbook tests 113/113. EPUB: 33 XML parts well-formed (xmllint), mimetype correct; EPUBCheck not run. Marketplace importer tests: 10 passed. This is not an accountant review.

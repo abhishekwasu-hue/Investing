@@ -3,13 +3,20 @@
   "1": "I",
   "2": "I",
   "3": "I",
-  "4": "II",
+  "4": "I",
   "5": "II",
   "6": "II",
-  "7": "III",
-  "8": "III",
-  "9": "III",
-  "10": "IV"
+  "7": "II",
+  "8": "II",
+  "9": "II",
+  "10": "II",
+  "11": "III",
+  "12": "III",
+  "13": "III",
+  "14": "III",
+  "15": "IV",
+  "16": "IV",
+  "17": "IV"
  },
  "1": {
   "objectives": [
@@ -39,6 +46,19 @@
  },
  "3": {
   "objectives": [
+   "Explain double entry and which side each routine event uses.",
+   "Run a trial balance and find a transposition from its difference.",
+   "Calculate a prepayment release and an accrual with a stated working."
+  ],
+  "takeaways": [
+   "Every entry has equal debits and credits; an agreeing trial balance proves consistency, not accuracy.",
+   "A prepayment moves a paid cost into later months; an accrual records a cost used but not billed.",
+   "Keep the working for every estimate beside its entry."
+  ],
+  "assignment": "Take a fictional annual cost of 3,600 paid in month 1 and write its twelve-month prepayment schedule; then compute an accrual for 12 unbilled days of a service estimated at 450 a month, showing each division."
+ },
+ "4": {
+  "objectives": [
    "Run a weekly capture routine with a status for each document.",
    "Check drafted fields against the original document.",
    "Query missing evidence instead of guessing."
@@ -50,7 +70,7 @@
   ],
   "assignment": "Capture ten synthetic documents, draft the fields, and check each draft against its document, recording every correction."
  },
- "4": {
+ "5": {
   "objectives": [
    "Reconcile a bank account from statement to ledger.",
    "Check the reconciliation arithmetic by hand.",
@@ -63,7 +83,7 @@
   ],
   "assignment": "Reconcile one synthetic statement with two timing items and one bank charge. Show every adjustment."
  },
- "5": {
+ "6": {
   "objectives": [
    "Run the collection routine by stage.",
    "Build an aging report and check its total.",
@@ -76,7 +96,7 @@
   ],
   "assignment": "Build an aging report for ten synthetic invoices and check that the buckets add up to the open total."
  },
- "6": {
+ "7": {
   "objectives": [
    "Run the three-way check before paying.",
    "Control payments and bank detail changes.",
@@ -89,7 +109,46 @@
   ],
   "assignment": "Run the three-way match on five synthetic invoices and check each payment record for duplicates by invoice number."
  },
- "7": {
+ "8": {
+  "objectives": [
+   "Run a petty cash box on a fixed float and reconcile it before each top-up.",
+   "Reconcile a till count and a card settlement by arithmetic.",
+   "Set rules for cash differences and for banking takings."
+  ],
+  "takeaways": [
+   "Count, record, bank: every cash movement has a document and takings are banked in full.",
+   "Vouchers plus cash must equal the float; record any shortage, never hide it.",
+   "Record gross card sales, refunds and fees separately from the payout."
+  ],
+  "assignment": "Reconcile a synthetic petty cash box with a 250.00 float and eight vouchers you invent, then reconcile a till with an opening float, cash sales, one refund and a counted amount."
+ },
+ "9": {
+  "objectives": [
+   "Calculate cost of sales from opening stock, purchases and closing stock.",
+   "Compare first in, first out and weighted average costing on one data set.",
+   "Run and value a stock count and investigate differences."
+  ],
+  "takeaways": [
+   "Cost of sales is what was used, not what was bought.",
+   "Cost of sales plus closing stock always equals the cost of units available.",
+   "Choose the costing method with your accountant and apply it consistently."
+  ],
+  "assignment": "Using two purchase batches at different prices and a quantity sold, compute cost of sales and closing stock under both methods, then check that each method's figures add up to the total cost of units bought."
+ },
+ "10": {
+  "objectives": [
+   "Describe how gross pay, deductions withheld and employer costs enter the books.",
+   "Reconcile the ledger to a payroll provider's summary.",
+   "Keep payroll data out of general AI tools."
+  ],
+  "takeaways": [
+   "Payroll calculation belongs to a qualified provider; the books record and check it.",
+   "The payroll liabilities account must return to zero after payment to the authorities.",
+   "Compare the payroll summary with your staff list every period."
+  ],
+  "assignment": "From a synthetic payroll summary (gross, deductions withheld, employer costs) write the entry, show that it balances, and list the five checks you would run against the ledger and bank."
+ },
+ "11": {
   "objectives": [
    "Run the month-end close in two to three working days.",
    "Use a close checklist with owners and sign-off.",
@@ -102,7 +161,7 @@
   ],
   "assignment": "Run a close on a synthetic month using the checklist and record the day each task was completed."
  },
- "8": {
+ "12": {
   "objectives": [
    "Build a four-page reporting pack with defined figures.",
    "Report cash movement as well as profit.",
@@ -115,7 +174,20 @@
   ],
   "assignment": "Build a four-page synthetic pack from two months of figures and write three sentences of commentary with the arithmetic shown."
  },
- "9": {
+ "13": {
+  "objectives": [
+   "Set a simple monthly budget with a recorded assumption per line.",
+   "Read a variance with a fixed sign convention and flex it for volume.",
+   "Build a three-month cash forecast from stated drivers and test a slower case."
+  ],
+  "takeaways": [
+   "A budget without assumptions cannot be learned from.",
+   "A favourable or adverse variance is a question, not an answer.",
+   "Forecast drivers, not totals, and compare the forecast with what happened."
+  ],
+  "assignment": "Build a three-line budget and actual comparison with the sign convention stated, flex one cost line for volume, and write a six-line cash forecast with drivers and one tight case."
+ },
+ "14": {
   "objectives": [
    "Send the accountant a consistent monthly pack.",
    "Write questions and record the answers.",
@@ -128,7 +200,7 @@
   ],
   "assignment": "Write the monthly pack structure and five questions for your accountant, then record the answers in your procedures."
  },
- "10": {
+ "15": {
   "objectives": [
    "Write a control set with evidence for each control.",
    "Keep an audit trail with reasons.",
@@ -140,5 +212,31 @@
    "Redaction happens before any document reaches a tool."
   ],
   "assignment": "Write the control set for your business, with evidence for each control, and redact one synthetic document before any AI use."
+ },
+ "16": {
+  "objectives": [
+   "Build a records index and roll-forwards for receivables and payables.",
+   "Test your own records by sampling with a fixed interval.",
+   "Prepare records for a lender or reviewer without overstating their status."
+  ],
+  "takeaways": [
+   "Records are ready when a stranger can trace a figure to its document.",
+   "A roll-forward that does not land on the ledger balance means an entry is missing or misposted.",
+   "Never describe unreviewed figures as audited or reviewed."
+  ],
+  "assignment": "Write a records index for your business, build a roll-forward for one balance from synthetic figures, and select a twelve-item sample from a synthetic list of 240 payments."
+ },
+ "17": {
+  "objectives": [
+   "Class data as synthetic, redacted or restricted before any prompt is used.",
+   "Adapt a recipe with an input safety line, an output rule and a verification step.",
+   "Test a prompt on synthetic cases and keep a dated test record."
+  ],
+  "takeaways": [
+   "Restricted data never goes into a general AI tool.",
+   "Verify every output against its source before it touches the books.",
+   "A prompt is trusted by evidence: a dated test record and a use rule."
+  ],
+  "assignment": "Choose one recipe, build a 12-row synthetic test set with a known answer, run it, score the result and complete the test record template."
  }
 }

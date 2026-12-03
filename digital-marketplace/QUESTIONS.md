@@ -38,3 +38,6 @@ Resolved: 16 (Factory merge — done, `3b22c14`), 30 (merge decision — done). 
 
 ## After book rebuild (2026-12-02)
 Both books are 49 pages against your 100-page minimum: extend the content (real new material) or relax the minimum? Run EPUBCheck on EB006/EB010 EPUBs (or allow me a way to run it). Clear publication blockers only after you decide.
+
+## After expansion (2026-12-03)
+Resolved: 100-page minimum (EB006 137, EB010 136 substantive pages). Open: EPUBCheck on both EPUBs; whether to run the independent Opus 5.5 review required by your instruction (needs the model to be available/authorised — I cannot confirm); native-speaker check of the Hindi/Marathi sample phrases; release authorisation.

@@ -62,6 +62,10 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 *A hypothetical electrical-goods shop in a mid-sized city ("Circuit Bazaar", a fictional name) ran the first pilot on quotes from the rate card. After 90 days, its own records showed fewer price disputes and a shorter time per quote. The owner kept the pilot, extended it to WhatsApp enquiries, and chose the next process, reconciling UPI payments, with a named owner and a monthly check.*
 
+## Where to go next
+
+Parts V and VI turn this plan into working routines: Chapter 11 helps you choose and check tasks, Chapters 12 to 21 are step-by-step playbooks with worked numbers, Chapters 22 and 23 are fictional scenarios, and Chapter 24 has exercises with answer keys.
+
 ## Closing note
 
 AI implementation in an Indian MSME works when the owner starts with a real process, keeps records that an accountant can check, uses the languages and channels the team already uses, respects personal data, and decides with the people who do the work. The tools will change; this sequence will still apply.

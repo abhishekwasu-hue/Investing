@@ -36,6 +36,8 @@ A reply for each outcome should state the decision, the amount or the exchange i
 Write a reply under 80 words for this return outcome: [outcome, amount or exchange item, next step, date]. Use only these facts. Do not add any term not listed.
 ```
 
+Chapter 18 adds return-rate and grading arithmetic and a note on statutory return rights, which differ by market.
+
 ## Hypothetical example
 
 *A hypothetical stationery and art shop ("Easel Corner", a fictional name) found that returned items were being put back on the shelf before inspection. A grading step was added, and returns graded as repair were moved to a separate bin. The next stock count showed fewer variances on the sellable range, and the owner recorded the change in the log.*

@@ -1,12 +1,16 @@
 # Chapter 9: Customer Messages and Consent
 
-Retail customers hear from shops through receipts, order updates, newsletters and promotions. Each type of message has different rules: order messages are part of the service, while promotions usually require consent and an easy way to opt out. Automating messages without a clear map of these rules is a common source of complaints and legal risk. This chapter sets out the message types, the consent record, and the rules for automation.
+Retail customers hear from shops through receipts, order updates, newsletters and promotions. Each type of message has different rules: order messages are part of the service, while promotions often carry rules about consent and opt-out that differ by market. Automating messages without a clear map of these rules is a common source of complaints and legal risk. This chapter sets out the message types, the consent record, and the rules for automation.
 
 ## Three message types
 
 1. **Service messages:** order confirmation, dispatch, return outcome. These relate to a transaction the customer made.
 2. **Relationship messages:** loyalty points, reminders of a product bought before, a personal thank-you. Rules differ by market; check them.
-3. **Promotional messages:** offers and newsletters. These normally require the customer's consent and a working opt-out.
+3. **Promotional messages:** offers and newsletters. Depending on the market and the channel, these may need the customer's prior consent, a working opt-out, or both.
+
+Rules differ by market and by channel. As one example, the United States Federal Trade Commission's business guide to its CAN-SPAM rules (checked on 8 December 2026) describes an opt-out system for commercial email rather than a prior-consent system: each message must give a clear way to opt out, and an opt-out request must be honoured within 10 business days. That is one country's rule for one channel. Text messages, other countries and other channels have different rules, which this book does not state. This book is general guidance prepared with AI assistance and not reviewed by a lawyer, so check the rules for your market with the official source or a professional adviser.
+
+The consent record below is a stricter practice than some markets require. It is recommended because it is simple to apply and easy to audit, and you may choose it even where the law allows less.
 
 Automate service messages first, using the order record as the source of every fact. Automate promotional messages only after the consent record is complete.
 

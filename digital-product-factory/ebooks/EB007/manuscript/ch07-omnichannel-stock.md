@@ -27,6 +27,8 @@ Compare these stock counts by SKU: source count, shop channel, online channel, m
 
 When a customer buys an item that is not in stock, the order is held, not cancelled automatically. The owner decides: find the item, offer a substitute the customer accepts in writing, or refund. Log the incident and its cause. A pattern of oversells in one channel points to a sync or buffer problem.
 
+Chapter 18 shows how to size a channel buffer from the update gap and the other channels' peak sales.
+
 ## Hypothetical example
 
 *A hypothetical outdoor-gear shop ("Trailhead Supply", a fictional name) sold through its shop, website and one marketplace. Over a month, the weekly mismatch routine found three oversell incidents, all on the marketplace, all caused by the marketplace's update running once a day. The owner increased the marketplace buffer for the three fastest-moving items and changed the update time. No oversells were recorded in the following month.*

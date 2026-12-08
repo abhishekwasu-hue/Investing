@@ -11,6 +11,8 @@ Replenishment answers two questions: when to order, and how much. Small shops of
 
 The worksheet in this package (EB007_replenishment_worksheet.xlsx) performs steps 1 to 4 with formulas. Order quantities are rounded up to whole units, because a fractional unit cannot be ordered. Recalculate one item by hand before using the worksheet.
 
+The worksheet also calculates the quantity: an order-up-to level (the reorder point plus one order cycle of average demand) minus the position. Chapter 12 works this through for three items, including pack sizes and minimum orders, and Chapter 11 shows how to read the sales history before it goes into the average.
+
 ## An example calculation (hypothetical)
 
 Suppose a shop sold these units in the last four weeks: 12, 15, 9 and 14. The moving average is (12 + 15 + 9 + 14) ÷ 4 = 12.5 units a week. With a supplier lead time of 2 weeks, lead time demand is 12.5 × 2 = 25 units. With a safety stock of 6 units, the reorder point is 31 units. If 28 units are on hand and none are on order, the item is below the reorder point and should be ordered.

@@ -44,6 +44,8 @@ For SKU [code], unit cost [amount], proposed clearance prices [list]. For each p
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
+Chapter 16 supplies the arithmetic: margin and markup, tax-inclusive prices, markdown ladders and the extra volume a promotion needs.
+
 ## Hypothetical example
 
 *A hypothetical kitchen-goods shop ("Pan & Pantry", a fictional name) found that three online listings showed prices different from the shelf labels for two weeks. The price-consistency check caught them. The owner corrected the listings through the change record and added the consistency check to the weekly routine.*

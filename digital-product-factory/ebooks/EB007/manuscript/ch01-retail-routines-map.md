@@ -7,7 +7,7 @@ Retail is a set of repeating routines: receiving stock, pricing, selling, counti
 For each routine, record one line in a table:
 
 | Routine | Frequency | Owner | Systems used | Time per cycle | Main error | Risk if wrong |
-|---|---|---|---|---|---|---|
+|--------------------------------------------------------------|--------------------------------------------------------|-----------------------------------|---------------------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|
 | Receive delivery | Weekly | Stock lead | Paper note, spreadsheet | 45 min | Quantity mismatch | Low |
 | Update prices | Monthly | Owner | Price list, till | 60 min | Old price on shelf | High |
 | Reorder | Weekly | Owner | Stock sheet, supplier email | 30 min | Stock-out | High |

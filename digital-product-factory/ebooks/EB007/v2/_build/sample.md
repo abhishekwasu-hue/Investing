@@ -2,9 +2,9 @@
 
 This guide is for owners and managers of small shops, including physical stores, online shops and businesses selling through marketplaces. It shows which retail operations tasks can be automated with AI-assisted tools, which must keep a person's approval, and how to check each result by hand.
 
-The focus is operations: product data, stock counts, replenishment, purchase orders, returns, pricing guardrails and omnichannel stock. Single-task recipes are in EB003, and general business operations are in EB001 Chapter 10. This book is about retail-specific routines and the controls that make automation safe.
+The focus is operations: product data, stock counts, replenishment, purchase orders, returns, pricing guardrails and omnichannel stock. Parts I to IV set out the method. Part V (Chapters 11 to 19) adds worked playbooks with computed examples for sales data, reorder arithmetic, ABC classes, count day, supplier scorecards, pricing and markdowns, product data and barcodes, returns and channel buffers, and daily routines. Part VI (Chapters 20 to 22) adds AI prompt recipes, three fictional stores, and exercises with answer keys. Single-task recipes are in EB003, and general business operations are in EB001 Chapter 10.
 
-**How to use it.** Map your current routines in Chapter 1, fix your product data (Chapter 2), then add one automation at a time using the rollout in Chapter 10.
+**How to use it.** Map your current routines in Chapter 1, fix your product data (Chapters 2 and 17), then add one automation at a time using the rollout in Chapter 10. All shops, names and figures in the worked examples are invented, and amounts carry no currency symbol.
 
 ## How to read the colour system
 
@@ -42,15 +42,13 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results in a simple table: prompt, tool, date, result, corrections made.
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted. Author: Sharayu Gaigole.
 
-General educational guidance. Consumer-protection, pricing, product-safety, labelling, data-protection and marketplace rules differ by country and platform and change over time. Check the rules that apply to your products and market before automating any price or customer communication.
-
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+General educational guidance. Consumer-protection, pricing, product-safety, labelling, data-protection and marketplace rules differ by country and platform and change over time. Check the rules that apply to your products and market before automating any price or customer communication. This book was prepared with AI assistance and has not been reviewed by a lawyer, accountant or other licensed professional. It is not legal, tax, accounting or financial advice.
 
 
 ::: {.part-royal}
@@ -78,7 +76,7 @@ Retail is a set of repeating routines: receiving stock, pricing, selling, counti
 For each routine, record one line in a table:
 
 | Routine | Frequency | Owner | Systems used | Time per cycle | Main error | Risk if wrong |
-|---|---|---|---|---|---|---|
+|--------------------------------------------------------------|--------------------------------------------------------|-----------------------------------|---------------------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|
 | Receive delivery | Weekly | Stock lead | Paper note, spreadsheet | 45 min | Quantity mismatch | Low |
 | Update prices | Monthly | Owner | Price list, till | 60 min | Old price on shelf | High |
 | Reorder | Weekly | Owner | Stock sheet, supplier email | 30 min | Stock-out | High |
@@ -189,7 +187,7 @@ Every retail automation depends on product data: SKUs, names, sizes, colours, pr
 Write one standard for each product record. A simple version has these fields, each with a rule:
 
 | Field | Rule |
-|---|---|
+|------------------------------------------------------------------------------------|----------------------------------------------------|
 | SKU | Unique; never reused after a product is discontinued |
 | Name | Follows the naming pattern: type, attribute, size (for example, "Oak Shelf 80 cm") |
 | Attributes | Colour, size and material from fixed lists |

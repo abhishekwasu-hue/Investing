@@ -9,7 +9,19 @@
   "7": "III",
   "8": "III",
   "9": "III",
-  "10": "IV"
+  "10": "IV",
+  "11": "V",
+  "12": "V",
+  "13": "V",
+  "14": "V",
+  "15": "V",
+  "16": "V",
+  "17": "V",
+  "18": "V",
+  "19": "V",
+  "20": "VI",
+  "21": "VI",
+  "22": "VI"
  },
  "1": {
   "objectives": [
@@ -140,5 +152,182 @@
    "Add one automation at a time."
   ],
   "assignment": "Write the register entry for one synthetic automation, including its tests and switch-off step."
+ },
+ "11": {
+  "objectives": [
+   "Flag promotion, stock-out and closure weeks before averaging.",
+   "Compare a plain and an adjusted average and explain the difference.",
+   "Test a forecasting window with error and bias.",
+   "Read a seasonal index."
+  ],
+  "takeaways": [
+   "Sales are not demand: flag the weeks that distort them.",
+   "Flag before you look at the number.",
+   "A test on four weeks shows how a method behaved, not that it is better.",
+   "Plan a seasonal peak from an index or last year, not the weeks before it."
+  ],
+  "assignment": "Add a flag column to twelve weeks of one item's sales, calculate the plain and adjusted four-week averages, and record every exclusion with its reason."
+ },
+ "12": {
+  "objectives": [
+   "Choose safety stock by two methods and compare them.",
+   "Calculate the reorder point, order-up-to level and order quantity.",
+   "Apply pack sizes and minimum orders in the draft order.",
+   "Show the effect of a longer lead time."
+  ],
+  "takeaways": [
+   "Order from the position, not from stock on hand.",
+   "Order up to the level, not just to the reorder point.",
+   "Safety stock is a decision, and two methods can give two answers.",
+   "Record every lead-time change and recalculate the same day."
+  ],
+  "assignment": "Work one of your own items through every step of this chapter, compare two safety-stock methods, and record the one you choose and why."
+ },
+ "13": {
+  "objectives": [
+   "Rank items by annual cost value with a written cut-off rule.",
+   "Turn classes into a count schedule.",
+   "Calculate weeks of cover.",
+   "Set a review rule for slow stock."
+  ],
+  "takeaways": [
+   "There are no fixed ABC thresholds; write down yours.",
+   "Count valuable items more often and the tail less often.",
+   "Weeks of cover screens; the owner decides.",
+   "Record the reason for any manual change of class."
+  ],
+  "assignment": "Rank your twenty highest-selling items by annual cost value, assign classes with your cut-offs, and write a count schedule."
+ },
+ "14": {
+  "objectives": [
+   "Prepare and run a blind count.",
+   "Value variances and report net and gross totals.",
+   "Record causes from a fixed list.",
+   "Read a six-month trend."
+  ],
+  "takeaways": [
+   "Show counters a blank sheet, not the system quantity.",
+   "Gross variance shows accuracy; net variance shows value effect.",
+   "Unknown is an honest cause.",
+   "Adjust the system only with a recorded cause and approval."
+  ],
+  "assignment": "Run a blind count of twelve items, value the variances, and record the cause of every variance above your threshold."
+ },
+ "15": {
+  "objectives": [
+   "Keep a delivery log.",
+   "Calculate on time, in full and on time and in full.",
+   "Use measured lead time in the reorder point.",
+   "Raise a shortage and damage claim."
+  ],
+  "takeaways": [
+   "A scorecard built from memory is an opinion.",
+   "Decide the grace period before scoring.",
+   "Use actual lead time, not quoted.",
+   "Record only accepted quantities in stock."
+  ],
+  "assignment": "Log ten deliveries from one supplier, calculate the four measures, and compare the average lead time with the quoted one."
+ },
+ "16": {
+  "objectives": [
+   "Separate margin from markup.",
+   "Work back from a tax-inclusive price.",
+   "Calculate the volume a promotion needs.",
+   "Compare a markdown ladder with a single cut."
+  ],
+  "takeaways": [
+   "Say whether a percentage is margin or markup.",
+   "Calculate margin before tax.",
+   "A price cut needs extra volume just to stand still.",
+   "Check rules on reduced-price claims for your market."
+  ],
+  "assignment": "Choose one slow item, calculate the price and margin at three markdown steps with your own assumptions, and write the stop rule."
+ },
+ "17": {
+  "objectives": [
+   "Check a product export against a written standard.",
+   "Calculate a barcode check digit.",
+   "Explain what a check digit does not catch.",
+   "Set location codes and a label check."
+  ],
+  "takeaways": [
+   "List problems; do not auto-fix them.",
+   "A person decides duplicates.",
+   "A valid check digit means the number is consistent, not that it is the right product.",
+   "Check ten labels a week."
+  ],
+  "assignment": "Export twenty products, list every breach of your standard by row and field, and calculate the check digit of three barcodes by hand."
+ },
+ "18": {
+  "objectives": [
+   "Calculate return rate and reasons per 100 orders.",
+   "Value graded returns.",
+   "Size a channel buffer.",
+   "Walk through an oversell."
+  ],
+  "takeaways": [
+   "State the base of every rate.",
+   "Grade before restocking.",
+   "Return rights differ by market; check yours.",
+   "Buffers reduce oversells at the price of showing fewer units."
+  ],
+  "assignment": "Log a month of returns with reasons and grades, and calculate buffers for your five fastest items on your slowest channel."
+ },
+ "19": {
+  "objectives": [
+   "Write a one-page routine calendar.",
+   "Use opening, closing and handover checklists.",
+   "Count five weekly measures by one method.",
+   "Write what a tool may and may not do for each routine."
+  ],
+  "takeaways": [
+   "Stable routines come before automation.",
+   "A handover note says what is known, not known and who acts.",
+   "Keep the counting method constant.",
+   "Four weeks show a direction, not a cause."
+  ],
+  "assignment": "Write your routine calendar on one page and complete a handover note for one shift."
+ },
+ "20": {
+  "objectives": [
+   "Classify data as green, amber or red before pasting.",
+   "Write a prompt with input, task, limits, format and check.",
+   "Test a prompt on twenty invented cases.",
+   "Keep a test record."
+  ],
+  "takeaways": [
+   "Never paste red data.",
+   "Every prompt needs a limit and a check.",
+   "A pass on twenty cases is not a guarantee.",
+   "Must-go-to-person cases always reach a person."
+  ],
+  "assignment": "Choose one recipe, write twenty invented test cases with expected results first, run it, and fill in the test record."
+ },
+ "21": {
+  "objectives": [
+   "See how the chapters combine in three different shops.",
+   "Separate what a tool does from what a person decides.",
+   "Choose a measure with a starting value."
+  ],
+  "takeaways": [
+   "Start from a record, not a tool.",
+   "Check each calculation by hand once.",
+   "Keep money and customer decisions with a person.",
+   "Write down the starting value."
+  ],
+  "assignment": "Write a half-page case for your own shop in the same format: shop, problem, what you did, what stayed with a person, what you measured."
+ },
+ "22": {
+  "objectives": [
+   "Practise the arithmetic of Chapters 3 and 11 to 19.",
+   "Trace a wrong answer to the step.",
+   "Apply one exercise to your own numbers."
+  ],
+  "takeaways": [
+   "Work before reading the key.",
+   "Keep units and definitions straight.",
+   "An exercise result is not a recommendation."
+  ],
+  "assignment": "Work all eighteen exercises, trace every difference from the key, and redo one with your own shop's numbers."
  }
 }

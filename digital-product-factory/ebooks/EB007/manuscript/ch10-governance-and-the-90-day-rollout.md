@@ -1,15 +1,15 @@
 # Chapter 10: Governance and the 90-Day Rollout
 
-Automation in a shop changes what happens to stock, prices and customers. It needs the same discipline as any other change: written rules, tests, owners, logs and a way to switch it off. This final chapter sets out the governance layer and a 90-day rollout. Add one automation at a time, and keep the previous manual process available until the new one has passed its checks.
+Automation in a shop changes what happens to stock, prices and customers. It needs the same discipline as any other change: written rules, tests, owners, logs and a way to switch it off. This chapter closes the core method (Parts I to IV): it sets out the governance layer and a 90-day rollout. Parts V and VI that follow add worked playbooks, prompt recipes, case studies and exercises. Add one automation at a time, and keep the previous manual process available until the new one has passed its checks.
 
 ## The automation register
 
 Keep one register with a line for each automation:
 
 | Automation | Purpose | Owner | Approval point | Test record | Log location | Switch-off step |
-|---|---|---|---|---|---|---|
+|------------------------------------------------------------------------------------|---------------------------------------------|-----------------------------------|---------------------------------------------------|----------------------------------------|---------------------------------------------------|-------------------------------------------------------------|
 
-Each automation is added to the register only after its tests are recorded (see the method in EB001, Chapter 12, and EB003, Chapter 9).
+Each automation is added to the register only after its tests are recorded (see the testing method in the companion books EB001 and EB003).
 
 ## Testing before use
 
@@ -47,6 +47,6 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 *A hypothetical toy shop ("Playhouse Market", a fictional name) ran its stock-mismatch routine alongside the manual count for four weeks. The automation found all the variances the manual count found, plus one the manual count had missed. The owner then made the automation the primary routine, kept the manual count for the high-value items, and recorded the switch-off steps in the register.*
 
-## Closing note
+## Closing note for the core method
 
-Retail automation works when the shop knows its routines, its data is clean, every money or customer decision has an owner, and every automation can be checked and stopped. The tools change quickly; this discipline does not.
+Retail automation works when the shop knows its routines, its data is clean, every money or customer decision has an owner, and every automation can be checked and stopped. The tools change quickly; this discipline does not. The chapters that follow (11 to 22) put numbers on each routine so that you can practise them before you apply them.

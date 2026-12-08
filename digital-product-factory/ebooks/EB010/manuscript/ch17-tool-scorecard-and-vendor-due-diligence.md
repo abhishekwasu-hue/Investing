@@ -95,7 +95,7 @@ Write a half-page note for the file: the tools compared, the scorecard, the gate
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
-Below are my criteria with weights (summing to 100) and my scores for each tool (1 to 5). Compute each tool's weighted total out of 500 and its percentage, showing the arithmetic. Then apply this gate: any tool with a data-terms score below 3 is marked EXCLUDED. Do not change any score or weight, and do not recommend a tool. Criteria, weights and scores: [paste]
+Below are my criteria with weights (summing to 100) and my scores for each tool (1 to 5). Compute each tool's weighted total out of 500 and its percentage, showing the arithmetic. Then apply this gate: any tool with a data-terms score below 3 is marked EXCLUDED. Do not change any score or weight, and do not recommend a tool. Criteria, weights and scores: [paste] Return a table with the columns tool, weighted total, percentage and status (INCLUDED or EXCLUDED), then the arithmetic for each tool as a list.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 

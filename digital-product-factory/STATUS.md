@@ -1,3 +1,9 @@
+# CURRENT STATUS — 8 Dec 2026 (supersedes every older entry below)
+
+- EB006 and EB010 were reviewed by an AI (not by an accountant or lawyer): reports in digital-marketplace/docs/ai-review/. All listed text fixes were applied, then both books were expanded with new chapters and rebuilt: EB006 160 A5 pages (137 substantive), EB010 145 A5 pages (about 136 substantive); the 100-page owner minimum is met for these two. Release manifests verified; workbook tests 113/113; static prompt checks pass (EB006 25/25, EB010 20/20).
+- The older lines below that say "EB006 finance specialist (BLOCKED)" / "EB010 legal and tax specialist (BLOCKED)" remain TRUE in the sense that no human specialist has reviewed them; the owner decided on 2 Dec 2026 that AI review replaces external specialists. The books state that they are AI-assisted and not professionally reviewed and must not be marketed otherwise.
+- Not done: EPUBCheck on the rebuilt EPUBs (cannot run in the sandbox), live prompt tests, native-speaker check of the Hindi/Marathi sample phrases in EB010 (Roman script drafts), publication authorisation, price for USD, imprint. Other books (EB001–EB005, EB007–EB009) are unchanged by this work and several are still under 100 pages (see page counts below).
+
 # Project status — 2026-11-28
 
 # CURRENT STATUS — 29 Nov 2026, checkpoint 3 (supersedes all older entries below)

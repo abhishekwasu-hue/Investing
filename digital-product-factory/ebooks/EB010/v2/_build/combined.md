@@ -1563,7 +1563,7 @@ Copy-ready prompt — untested in this environment
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
-Write a customer reply in [language, script]. Use only the phrases in the phrase bank below, joined with the facts given. Do not paraphrase the phrases that contain money, dates or promises. If a needed phrase is not in the bank, write NEW PHRASE NEEDED: and the purpose, in English. Write numbers exactly as given. Phrase bank: [paste] Facts: [paste]
+Write a customer reply in [language, script]. Use only the phrases in the phrase bank below, joined with the facts given. Do not paraphrase the phrases that contain money, dates or promises. If a needed phrase is not in the bank, write NEW PHRASE NEEDED: and the purpose, in English. Write numbers exactly as given. Phrase bank: [paste] Facts: [paste] Return the reply as plain text of no more than 80 words, followed by a list of any NEW PHRASE NEEDED items (or the words NONE).
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 :::
@@ -2323,7 +2323,7 @@ Copy-ready prompt — untested in this environment
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
-Below are my criteria with weights (summing to 100) and my scores for each tool (1 to 5). Compute each tool's weighted total out of 500 and its percentage, showing the arithmetic. Then apply this gate: any tool with a data-terms score below 3 is marked EXCLUDED. Do not change any score or weight, and do not recommend a tool. Criteria, weights and scores: [paste]
+Below are my criteria with weights (summing to 100) and my scores for each tool (1 to 5). Compute each tool's weighted total out of 500 and its percentage, showing the arithmetic. Then apply this gate: any tool with a data-terms score below 3 is marked EXCLUDED. Do not change any score or weight, and do not recommend a tool. Criteria, weights and scores: [paste] Return a table with the columns tool, weighted total, percentage and status (INCLUDED or EXCLUDED), then the arithmetic for each tool as a list.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 :::
@@ -2488,7 +2488,7 @@ Copy-ready prompt — untested in this environment
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
-From the two lists of minutes below (baseline, pilot) compute for each: count, total, mean (to one decimal), median, minimum and maximum. Then compute the difference in the means and as a percentage of the baseline mean. Show the arithmetic. Do not draw conclusions or recommend a decision. Baseline: [paste] Pilot: [paste]
+From the two lists of minutes below (baseline, pilot) compute for each: count, total, mean (to one decimal), median, minimum and maximum. Then compute the difference in the means and as a percentage of the baseline mean. Show the arithmetic. Do not draw conclusions or recommend a decision. Baseline: [paste] Pilot: [paste] Return a table with one row per list and the columns count, total, mean, median, minimum and maximum, then one line with the difference in the means and the percentage, then the arithmetic.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 :::
@@ -2641,7 +2641,7 @@ Copy-ready prompt — untested in this environment
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
-Using only the figures below, compute: one-off total, one-off cost per month over 12 months, monthly cost, monthly benefit (hours saved times value per hour), net per month, and payback months (one-off total divided by monthly benefit minus monthly tool cost). Show every step of the arithmetic and round money to two decimals. Do not add any figure I have not given. Figures: [paste]
+Using only the figures below, compute: one-off total, one-off cost per month over 12 months, monthly cost, monthly benefit (hours saved times value per hour), net per month, and payback months (one-off total divided by monthly benefit minus monthly tool cost). Show every step of the arithmetic and round money to two decimals. Do not add any figure I have not given. Figures: [paste] Return a table with one row per computed value (label and value in INR), then the arithmetic as a numbered list.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 :::
@@ -2768,7 +2768,7 @@ Copy-ready prompt — untested in this environment
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
-Draft a short reply to this message in [language]. Keep every placeholder in square brackets exactly as written; do not invent names, numbers or dates to replace them. Message: [redacted text] Facts available: [redacted facts]
+Draft a short reply to this message in [language]. Keep every placeholder in square brackets exactly as written; do not invent names, numbers or dates to replace them. Message: [redacted text] Facts available: [redacted facts] Return the reply as plain text of no more than 80 words with every placeholder unchanged.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 :::

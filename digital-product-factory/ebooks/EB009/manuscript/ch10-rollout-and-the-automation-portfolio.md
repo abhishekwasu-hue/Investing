@@ -38,6 +38,10 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 *A hypothetical events-hire business ("Stage Crew", a fictional name) completed the 90-day rollout with two live automations: enquiry intake and availability confirmation. The first portfolio review found that the availability confirmation had a higher exception rate than the intake, because one calendar field used free text. The owner changed the field to a fixed list, re-ran the matrix, and kept the automation.*
 
+## Where to go next
+
+Chapters 11 to 22 add working tools for each stage: choosing what to automate (Chapter 11), mapping a process (12), trigger and action patterns (13), validation rules (14), errors and alerts (15), test plans (16), permissions and secrets (17), rollback and logs (18), the weekly review (19), cost and payback (20), four worked designs (21) and exercises (22). Appendix C holds blank templates.
+
 ## Closing note
 
 No-code automation is a set of ordinary business disciplines applied to workflows: clear purpose, clean data, tests, controls, costs and review. The tools will change. The method in this book is designed to outlast any single product.

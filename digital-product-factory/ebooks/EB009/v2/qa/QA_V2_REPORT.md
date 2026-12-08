@@ -9,15 +9,15 @@ Status: build complete from the validated business template; NOT approved for sa
 ## Measured results
 | Check | Result |
 |---|---|
-| PDF pages | 47 |
-| Words (PDF text) | 7924 |
+| PDF pages | 134 (was 47; expansion 8 Dec 2026, see docs/ai-review/EB009_EXPANSION_REPORT.md) |
+| Words (PDF text) | 25786 |
 | 'undefined' text in PDF | False |
 | Orphaned labels (rule-based, end of page) | 0 |
 | Stray ':::' artefacts in PDF text | 0 |
-| EPUBCheck 5.4.0 | 0 errors/0 warnings (fatal 0) |
+| EPUB | Zip valid; 37 XML parts well-formed after the 8 Dec 2026 rebuild. EPUBCheck was NOT re-run on the rebuilt EPUB (not available in this sandbox); the earlier 0 errors result applies to the 47-page build only |
 | ZIP integrity (testzip) | OK (13 entries) |
 | Release manifest hashes | OK (10 checked) |
-| Static prompt check (rule-based, NOT live model tests) | Total prompts checked (static): 9; pass (static): 9; review: 0 |
+| Static prompt check (rule-based, NOT live model tests) | Total prompts checked (static): 20; pass (static): 20; review: 0 |
 
 ## Not done for this book
 - Page-by-page visual review at readable size: not performed for this book in this pass (EB001 V2.1 had a dedicated review).

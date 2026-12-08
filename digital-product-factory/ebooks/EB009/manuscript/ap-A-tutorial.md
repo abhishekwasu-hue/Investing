@@ -1,8 +1,8 @@
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB009_cost_and_test_log.xlsx. The expected-versus-actual test matrix is a text template in this tutorial, not a live automation.
+**Tool:** Excel or Google Sheets, with the cost-and-test-log worksheet supplied in the package's worksheets folder. The expected-versus-actual test matrix is a text template in this tutorial, not a live automation.
 
-**Functions used and their verification:** Division, IF, MAX, SUM (IF confirmed on Google's function list; MAX and SUM not confirmed there in this review)
+**Functions used and their verification:** Division, IF, MAX, SUM, COUNT, MIN, INT, OR, COUNTIF. Each of IF, MAX, SUM, COUNT, MIN, INT, OR and COUNTIF was found with a one-line description on Google's published function list when checked on 8 December 2026.
 
 **1. Business objective.** Check run-log arithmetic and cost estimates, and record each automation test as expected result, actual result and evidence before go-live.
 
@@ -22,10 +22,10 @@
 
 **6. Expected output.** B5 = 1,760; B7 = 0; B11 = 20 (example values). Enquiry intake failure rate = 1.11%; availability exception rate = 11.67%; H4 = YES. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: B5, B11, G2, H3 and H4 match (pass). 120 runs per day: B7 = 8,560, B10 = 85.60, B11 = 105.60 (pass). Zero runs for Enquiry intake: G2 blank and H4 = NO, which correctly flags that the outcomes no longer add up to the runs (pass). The automation test matrix was NOT run: no automation exists in this environment. Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
+**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: B5, B11, G2, H3 and H4 match (pass). 120 runs per day: B7 = 8,560, B10 = 85.60, B11 = 105.60 (pass). Zero runs for Enquiry intake: G2 blank and H4 = NO, which correctly flags that the outcomes no longer add up to the runs (pass). The automation test matrix was NOT run on a live automation: none was built for this book.
 
 **8. Common errors and edge cases.** A test marked PASS without its evidence (a screenshot, a log line, or a row export) is not a test record. Testing only the case that was changed misses breaks elsewhere: always re-run the full matrix. The plan price and overage rate are example values and must be replaced from the vendor's page with its date.
 
 **9. Business implementation guidance.** Keep the matrix with the design card. Attach evidence for each FAIL and re-run it after the fix. Record the date and the tester.
 
-**10. Limitations and unverified points.** No live automation was tested. Platform billing rules and prices were not verified; the cost sheet holds example values only. Google's MAX and SUM were not confirmed on the function list in this review.
+**10. Limitations and unverified points.** No live automation was tested. Platform billing rules and prices were not verified; the cost sheet holds example values only.

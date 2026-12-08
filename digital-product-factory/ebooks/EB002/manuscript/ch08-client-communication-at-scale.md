@@ -1,6 +1,6 @@
 # Chapter 8: Client Communication at Scale
 
-Communication takes a larger share of a one-person company's hours than most owners expect. Replies, updates, scheduling and handovers accumulate across every client. The goal is not to answer faster at any cost, but to set response standards you can keep, and to hand off the right items to yourself at the right time. EB005 covers sales and service workflows for teams; this chapter covers the standards that let one person sustain them.
+Communication takes a larger share of a one-person company's hours than most owners expect. Replies, updates, scheduling and handovers accumulate across every client. The goal is not to answer faster at any cost, but to set response standards you can keep, and to hand off the right items to yourself at the right time. The book "AI-Powered Sales & Customer Service" covers sales and service workflows for teams; this chapter covers the standards that let one person sustain them.
 
 ## Set response standards
 

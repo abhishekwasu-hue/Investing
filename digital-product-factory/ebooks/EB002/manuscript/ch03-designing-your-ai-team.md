@@ -26,11 +26,11 @@ For each role, write a job card:
 - **Rules:** what it must not do (for example, "do not invent figures").
 - **Escalation:** what it must flag for you.
 
-A job card becomes the prompt template for the role (see Chapter 4 for prompt structure). Keeping job cards in one document means you can change a rule once and every task inherits it.
+A job card becomes the prompt template for the role (Chapter 17 gives filled-in job cards and a prompt structure). Keeping job cards in one document means you can change a rule once and every task inherits it.
 
 ## Separate the drafter from the checker
 
-Use different prompts, and ideally different tools or sessions, for drafting and checking. A checker that receives the same context as the drafter tends to repeat its errors. Give the checker the source documents and the checklist, not the draft's reasoning.
+Use different prompts, and ideally different tools or sessions, for drafting and checking. A checker that receives the same context as the drafter may repeat its errors. Give the checker the source documents and the checklist, not the draft's reasoning.
 
 ## Logging who did what
 

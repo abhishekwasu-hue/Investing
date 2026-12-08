@@ -13,7 +13,7 @@ Build your week around four blocks. The exact times depend on your life; the ord
 
 ## The unplanned reserve
 
-Plan only about 70% of your sellable hours. Keep the rest as a reserve for urgent requests, rework and errors. A reserve that is never used is still worth keeping; the alternative is a week that collapses at the first surprise.
+Plan only about 70% of your sellable hours. This is a working rule, not a law. Chapter 13 shows why waiting grows quickly as you approach full booking, and Chapter 15 shows how to test the figure against your own ledger. Keep the rest as a reserve for urgent requests, rework and errors. A reserve that is never used is still worth keeping; the alternative is a week that collapses at the first surprise.
 
 ## Weekly planning prompt
 

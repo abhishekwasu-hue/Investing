@@ -20,7 +20,7 @@ A checklist is a list of yes-or-no questions drawn from your past errors. Begin 
 - Is the tone right for this client?
 - Does the file open and print correctly?
 
-Add a question each time an error reaches a client. Remove a question only after it has caught nothing for twenty deliveries.
+Add a question each time an error reaches a client. Remove a question only after a long clean run that you have chosen in advance. Chapter 18 shows that a clean run gives an upper limit on the error rate, not proof that the rate is zero.
 
 ## Error log and root cause
 

@@ -12,9 +12,9 @@ Set three limits and keep them where you see them every day:
 
 Writing the limit is the first step. Enforcing it means telling a prospective client, in advance, that you are at capacity.
 
-## Reduce decision fatigue
+## Reduce the number of decisions
 
-Each small decision uses attention. Reduce them by:
+Each decision takes time, and a day full of small decisions leaves less time for delivery. This is a practical observation about your calendar, not a claim about psychology. Reduce them by:
 
 - Standardising recurring choices, such as the file format you deliver and the reply template you use.
 - Batching similar decisions into one session per week.

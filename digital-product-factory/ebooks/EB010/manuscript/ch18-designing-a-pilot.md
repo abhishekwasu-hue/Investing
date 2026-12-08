@@ -73,7 +73,7 @@ On the review day, put the baseline and pilot numbers on one page, with the type
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
-From the two lists of minutes below (baseline, pilot) compute for each: count, total, mean (to one decimal), median, minimum and maximum. Then compute the difference in the means and as a percentage of the baseline mean. Show the arithmetic. Do not draw conclusions or recommend a decision. Baseline: [paste] Pilot: [paste]
+From the two lists of minutes below (baseline, pilot) compute for each: count, total, mean (to one decimal), median, minimum and maximum. Then compute the difference in the means and as a percentage of the baseline mean. Show the arithmetic. Do not draw conclusions or recommend a decision. Baseline: [paste] Pilot: [paste] Return a table with one row per list and the columns count, total, mean, median, minimum and maximum, then one line with the difference in the means and the percentage, then the arithmetic.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 

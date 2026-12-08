@@ -1,8 +1,8 @@
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB007_replenishment_worksheet.xlsx, sheets Replenishment and Count variance
+**Tool:** Excel or Google Sheets, the file EB007_replenishment_worksheet.xlsx in your package (folder worksheets), sheets Replenishment and Count variance
 
-**Functions used and their verification:** AVERAGE, IF, AND, ABS, ROUNDUP. Google's function list (verified verbatim in this review): IF, ABS. AVERAGE, AND and ROUNDUP are NOT confirmed on that list in this review; check them there before use in Google Sheets.
+**Functions used and their verification:** AVERAGE, IF, AND, ABS, ROUNDUP. Google's published function list (checked on 8 December 2026) includes AVERAGE, AND, IF, ABS and ROUNDUP.
 
 **1. Business objective.** Set a reorder trigger for one item from its last eight weeks of sales, then calculate how much to order to bring stock up to a target. Flag count variances above a value threshold.
 
@@ -32,10 +32,10 @@
 - Zero demand (B2:I2 = 0, O2 = 6): J2 = 0; T2 = N2 = 6; R2 = NO; S2 = 0. Equal values give no order.
 - Count variance: F3 = -12.50; G3 = NO against threshold 50.
 
-**7. Actual tested output.** LibreOffice headless recalculation of the packaged template, 29 Nov 2026. Normal case: J2, N2, R2, S2 = 24 and S3 = 14 match the expected values (pass). Boundary at the trigger: S2 = 13 (pass). Position at target: R2 = NO (pass). Zero demand: S2 = 0 (pass). HM-310: T4 = 52.5, R4 = NO (pass). Count threshold 5: G3 = YES, G4 = NO, G5 = YES (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md. Excel and Google Sheets were not tested directly.
+**7. Actual tested output.** LibreOffice headless recalculation of the packaged template, 29 Nov 2026. Normal case: J2, N2, R2, S2 = 24 and S3 = 14 match the expected values (pass). Boundary at the trigger: S2 = 13 (pass). Position at target: R2 = NO (pass). Zero demand: S2 = 0 (pass). HM-310: T4 = 52.5, R4 = NO (pass). Count threshold 5: G3 = YES, G4 = NO, G5 = YES (pass). Excel and Google Sheets were not tested directly; check the results in your own program.
 
 **8. Common errors and edge cases.** Before this correction the quantity was ROUNDUP(N - Q) with a minimum of one unit. That brought the position only to the trigger, so the next check raised another order. The order-up-to rule fixes this. Mixing units (lead time in days with weekly sales) gives a wrong trigger: keep every time value in weeks. A count variance can be negative; the threshold uses the absolute value.
 
 **9. Business implementation guidance.** Recalculate the trigger after each lead-time change. Review the safety stock and the order cycle with the supplier's actual delivery pattern. Keep the count sheet with a date and the name of the counter.
 
-**10. Limitations and unverified points.** The policy is a standard order-up-to rule (see ebooks/EB007/qa/REORDER_POLICY_RESEARCH_2026-11-29.md for the sources). The choice of order cycle, safety stock and service level is the owner's decision; the workbook shows them as inputs. Demand is treated as stable over the four-week window; seasonal or promotional demand is not modelled. ROUNDUP, AND and AVERAGE are not confirmed on Google's function list in this review.
+**10. Limitations and unverified points.** The policy is a standard order-up-to rule; the reorder-point definition is checked against the references listed at the end of this book. The choice of order cycle, safety stock and service level is the owner's decision; the workbook shows them as inputs. Demand is treated as stable over the four-week window; seasonal or promotional demand is not modelled. Function behaviour should still be checked in your own program.

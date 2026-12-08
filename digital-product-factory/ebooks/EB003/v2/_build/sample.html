@@ -69,6 +69,12 @@ nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-si
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
 
 p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+p:has(+ ol),p:has(+ ul),p:has(+ table){break-after:avoid;page-break-after:avoid}
+h1,.chapter-tag{break-after:avoid;page-break-after:avoid}
+h1{break-inside:avoid;page-break-inside:avoid}
+.chapter-tag{display:block;width:max-content}
+table:has(tbody tr:nth-child(-n+6):last-child){break-inside:avoid;page-break-inside:avoid}
+.example{break-inside:auto;page-break-inside:auto}
 </style>
 </head>
 <body>
@@ -90,13 +96,20 @@ Office Workflows</a></li>
 a short, repeatable recipe: when to use it, the steps, the human check,
 one measure, and a prompt you can adapt.</p>
 <p>It is organised by business function so you can go straight to the
-area that matters. It does not repeat the general method of EB001 (how
-to choose and use AI in a small business); it assumes you have that
-basis, or that you can judge the examples for yourself.</p>
+area that matters. Parts V and VI add what you need to run the recipes
+safely: choosing and sequencing workflows, testing, measuring time
+saved, data hygiene, failure modes, maintenance, writing your own cards,
+chaining workflows, and exercises with answer keys. It does not repeat
+the general method of EB001; it assumes you have that basis, or that you
+can judge the examples for yourself.</p>
 <p><strong>How to use it.</strong> Pick one workflow from the chapter
 that matches your work. Run it on three real examples, check every
 output, record the time taken, and only then add it to your routine. Do
 not run several workflows at the same time.</p>
+<p><strong>About this edition.</strong> The text was written with the
+help of AI and has not been reviewed by a lawyer, accountant or other
+licensed professional. The prompts have not been run against live AI
+tools. Examples, names and figures are invented.</p>
 <h2 id="how-to-read-the-colour-system">How to read the colour
 system</h2>
 <div class="objectives">
@@ -127,17 +140,18 @@ record is given.</p>
 <h2 id="testing-status-of-this-edition">Testing status of this
 edition</h2>
 <p>Prompts in this edition have <strong>not</strong> been run against
-live AI services. Each is marked untested. Record your own results on
-the test-tracking sheet supplied with the book.</p>
+live AI services. Each is marked untested. Record your own results in a
+simple table: prompt, tool, date, result, corrections made.</p>
 <h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
 <p>Copyright © 2026. All rights reserved. No part of this publication
 may be reproduced for resale. Personal use of the templates in this book
-is permitted.</p>
-<p>This book provides general educational guidance. Workflows touching
-money, employment, customer data or legal documents require the human
-review and professional advice described in each workflow.</p>
-<p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
-decision.</em></p>
+is permitted. Author: Sharayu Gaigole.</p>
+<p>This book provides general educational guidance. It was written with
+the help of AI and has not been reviewed by a lawyer, accountant or
+other licensed professional. It is not legal, tax, accounting, financial
+or employment advice. Workflows touching money, employment, customer
+data or legal documents require the human review and professional advice
+described in each workflow.</p>
 <section id="chapter-1-admin-and-office-workflows" class="part-royal">
 <h1>Chapter 1: Admin and Office Workflows</h1>
 <div class="chapter-tag">

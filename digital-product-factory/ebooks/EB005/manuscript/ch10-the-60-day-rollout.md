@@ -45,6 +45,29 @@ This chapter turns the operating system into a sequence of steps for a small tea
 | 3 Assistant and handoffs | Assistant job, handoff notes, quality samples | 20 reviewed; handoffs used | |
 | 4 Review | Measures vs baseline; decisions | Written decisions with owners | |
 
+## Where the later chapters fit
+
+Chapters 11 to 23 give the working detail for each phase. Take them in the order your own gaps suggest, not all at once.
+
+| Phase | Core chapters | Worked detail |
+|---|---|---|
+| 1 Map and agree | 1, 2, 3 | Chapter 12 (clock rules), Chapter 15 (ticket fields) |
+| 2 Standards and knowledge | 6, 7 | Chapters 12, 15 and 17 (response arithmetic, triage, knowledge base) |
+| 3 Assistant and handoffs | 5, 8 | Chapters 11, 14 and 21 (cadence, quotes, assistant launch); Chapter 20 (customer data) before any customer text goes into a tool |
+| 4 Review | 9 | Chapters 18 and 19 (quality and pipeline measures) |
+
+## A weekly rhythm for the 60 days
+
+| Day of the week | Task | Time (example) |
+|---|---|---|
+| Monday | Pipeline review: next steps due, stale items, handoffs not accepted (Chapter 5) | 15 minutes |
+| Tuesday to Thursday | Triage queue checked at the fixed times (Chapter 2); follow-up touches due (Chapter 11) | As set |
+| Thursday | Sample and score conversations (Chapter 18) | 30 minutes |
+| Friday | Outside-standard cases and their causes (Chapter 12); knowledge-base gaps (Chapter 17) | 20 minutes |
+| Last Friday of the month | Articles due for review; retention list (Chapters 17 and 20) | 20 minutes |
+
+The times are examples. Replace them with times recorded in your own log after the first two weeks.
+
 ## Prompt: Summarise the rollout measures
 
 **Prompt (untested in this environment):**

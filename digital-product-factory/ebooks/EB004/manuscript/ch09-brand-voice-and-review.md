@@ -36,7 +36,7 @@ Voice card (follow it): [paste]. Brief: [paste pillar, question, facts list]. Wr
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-The last instruction gives the editor a starting point, but the editor still decides.
+The last instruction gives the editor a starting point, but the editor still decides. Chapter 19 gives a filled-in voice card, before-and-after edits and a counted drift review.
 
 ## Hypothetical example
 

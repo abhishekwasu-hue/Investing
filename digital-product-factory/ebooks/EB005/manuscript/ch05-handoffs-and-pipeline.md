@@ -1,6 +1,6 @@
 # Chapter 5: Handoffs and Pipeline Discipline
 
-A handoff is the moment work or a customer passes from one person or stage to another: from enquiry to seller, from seller to service, from marketing to sales. Most lost information is lost at handoffs. The pipeline is the record of where every opportunity stands. Pipeline discipline means keeping that record accurate enough to act on, without spending the week updating it.
+A handoff is the moment work or a customer passes from one person or stage to another: from enquiry to seller, from seller to service, from marketing to sales. Information is often lost at handoffs. The pipeline is the record of where every opportunity stands. Pipeline discipline means keeping that record accurate enough to act on, without spending the week updating it.
 
 ## Stages with exit criteria
 

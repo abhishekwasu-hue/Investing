@@ -1,6 +1,6 @@
 # Chapter 12: The Twelve-Month Review
 
-A one-person company improves only when the owner looks at it as a whole, on a regular schedule, against written measures. This chapter sets up an annual review built on the routines from earlier chapters, and gives a decision framework for continue, change, or stop. It closes the book's operating model.
+A one-person company improves only when the owner looks at it as a whole, on a regular schedule, against written measures. This chapter sets up an annual review built on the routines from earlier chapters, and gives a decision framework for continue, change, or stop. It closes the book's operating model; Chapters 13 to 22 add the working playbooks that feed the measures.
 
 ## Measures to review
 

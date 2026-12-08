@@ -36,3 +36,4 @@ Next exact action: owner decisions QUESTIONS 14–20 and Razorpay test keys.
 21. [x] AI reviews EB006/EB010, legal texts, translation review. [ ] Apply book fixes + rebuild + rerun workbook tests + update release manifests (needs go-ahead). [B] Razorpay live (owner).
 22. [x] EB006/EB010 fixes applied + rebuilt. [ ] EPUBCheck on both EPUBs; [ ] decide on the 100-page minimum (49 pages now); [B] publication blockers (owner).
 23. [x] EB006/EB010 expanded past 100 pages. [ ] EPUBCheck both EPUBs; [ ] Opus review decision; [B] publication blockers (owner).
+24. [x] All ten books >= 100 pages, rebuilt and verified together. [ ] EPUBCheck all ten EPUBs (owner machine); [B] publication blockers (owner).

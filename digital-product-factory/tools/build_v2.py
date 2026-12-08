@@ -144,7 +144,7 @@ Copyright © 2026. All rights reserved. No part of this publication may be repro
 
 This book provides general educational guidance. It is not legal, tax, accounting, financial or investment advice. Prices and tool features are dated snapshots that must be checked on vendor websites. Trademarks belong to their owners; mention of a tool does not imply endorsement.
 
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+*Author: Sharayu Gaigole.*
 """
 
 def assemble_markdown():

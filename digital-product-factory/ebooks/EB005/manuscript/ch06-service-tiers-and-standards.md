@@ -1,6 +1,6 @@
 # Chapter 6: Service Tiers and Response Standards
 
-Customers judge service by two things: how long they wait and whether the answer is right. A written service standard makes both explicit. Service tiers set different standards for different kinds of customer or request, so a small team does not promise the same thing to everyone and then fail to keep it.
+Two things a small team can measure and promise are how long a customer waits and whether the answer is right. A written service standard makes both explicit. Service tiers set different standards for different kinds of customer or request, so a small team does not promise the same thing to everyone and then fail to keep it.
 
 ## Three tiers
 
@@ -14,7 +14,7 @@ Write the tier criteria as rules. "Customers on a paid plan are Priority" is a r
 
 Measure your current performance for two weeks before setting standards. Set a target you have achieved at least 80% of the time in that baseline. Publish the standard only when the team has agreed it.
 
-Record each response time in the shared record: time received, time acknowledged, time answered. Calculate the median rather than the average for response times, because a few very long cases distort an average.
+Record each response time in the shared record: time received, time acknowledged, time answered. Calculate the median rather than the average for response times, because a few very long cases distort an average. Chapter 12 shows the arithmetic on a worked log.
 
 ## The acknowledgement
 

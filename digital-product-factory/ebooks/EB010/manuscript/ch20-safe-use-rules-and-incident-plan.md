@@ -35,7 +35,7 @@ Ask the tool to draft with the placeholders, and then replace them yourself. Che
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
-Draft a short reply to this message in [language]. Keep every placeholder in square brackets exactly as written; do not invent names, numbers or dates to replace them. Message: [redacted text] Facts available: [redacted facts]
+Draft a short reply to this message in [language]. Keep every placeholder in square brackets exactly as written; do not invent names, numbers or dates to replace them. Message: [redacted text] Facts available: [redacted facts] Return the reply as plain text of no more than 80 words with every placeholder unchanged.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 

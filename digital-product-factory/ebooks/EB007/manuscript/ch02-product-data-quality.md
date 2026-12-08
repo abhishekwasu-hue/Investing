@@ -7,7 +7,7 @@ Every retail automation depends on product data: SKUs, names, sizes, colours, pr
 Write one standard for each product record. A simple version has these fields, each with a rule:
 
 | Field | Rule |
-|---|---|
+|------------------------------------------------------------------------------------|----------------------------------------------------|
 | SKU | Unique; never reused after a product is discontinued |
 | Name | Follows the naming pattern: type, attribute, size (for example, "Oak Shelf 80 cm") |
 | Attributes | Colour, size and material from fixed lists |

@@ -2,9 +2,11 @@
 
 This book is a catalogue of 100 business workflows. Each workflow is a short, repeatable recipe: when to use it, the steps, the human check, one measure, and a prompt you can adapt.
 
-It is organised by business function so you can go straight to the area that matters. It does not repeat the general method of EB001 (how to choose and use AI in a small business); it assumes you have that basis, or that you can judge the examples for yourself.
+It is organised by business function so you can go straight to the area that matters. Parts V and VI add what you need to run the recipes safely: choosing and sequencing workflows, testing, measuring time saved, data hygiene, failure modes, maintenance, writing your own cards, chaining workflows, and exercises with answer keys. It does not repeat the general method of EB001; it assumes you have that basis, or that you can judge the examples for yourself.
 
 **How to use it.** Pick one workflow from the chapter that matches your work. Run it on three real examples, check every output, record the time taken, and only then add it to your routine. Do not run several workflows at the same time.
+
+**About this edition.** The text was written with the help of AI and has not been reviewed by a lawyer, accountant or other licensed professional. The prompts have not been run against live AI tools. Examples, names and figures are invented.
 
 ## How to read the colour system
 
@@ -42,15 +44,13 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results in a simple table: prompt, tool, date, result, corrections made.
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted. Author: Sharayu Gaigole.
 
-This book provides general educational guidance. Workflows touching money, employment, customer data or legal documents require the human review and professional advice described in each workflow.
-
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+This book provides general educational guidance. It was written with the help of AI and has not been reviewed by a lawyer, accountant or other licensed professional. It is not legal, tax, accounting, financial or employment advice. Workflows touching money, employment, customer data or legal documents require the human review and professional advice described in each workflow.
 
 
 ::: {.part-royal}

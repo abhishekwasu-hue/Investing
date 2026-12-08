@@ -11,15 +11,15 @@ Status: build complete from the validated business template; NOT approved for sa
 ## Measured results
 | Check | Result |
 |---|---|
-| PDF pages | 48 |
-| Words (PDF text) | 7984 |
+| PDF pages | 154 (was 48); substantive 144 (pp 6-149), chapters only 135; method in docs/ai-review/EB007_EXPANSION_REPORT.md |
+| Words (PDF text) | 27828 |
 | 'undefined' text in PDF | False |
 | Orphaned labels (rule-based, end of page) | 0 |
 | Stray ':::' artefacts in PDF text | 0 |
-| EPUBCheck 5.4.0 | 0 errors/0 warnings (fatal 0) |
+| EPUBCheck | NOT run after the 8 Dec 2026 expansion (not available in the sandbox); EPUB zip valid and all 37 XML parts well-formed |
 | ZIP integrity (testzip) | OK (13 entries) |
 | Release manifest hashes | OK (10 checked) |
-| Static prompt check (rule-based, NOT live model tests) | Total prompts checked (static): 11; pass (static): 11; review: 0 |
+| Static prompt check (rule-based, NOT live model tests) | Total prompts checked (static): 27; pass (static): 27; review: 0 |
 
 ## Not done for this book
 - Page-by-page visual review at readable size: not performed for this book in this pass (EB001 V2.1 had a dedicated review).
@@ -35,3 +35,7 @@ Status: build complete from the validated business template; NOT approved for sa
 
 ## Files
 See final/RELEASE_MANIFEST.sha256 for hashes of every release file in ebooks/EB007/v2/final/ (the manifest excludes itself).
+
+
+## Expansion update (8 Dec 2026)
+The book was expanded with Chapters 11 to 22 and Appendix C (see docs/ai-review/EB007_EXPANSION_REPORT.md). Built with the per-book copies build_eb007.py and build_extras_eb007.py; every new number comes from qa/eb007_expansion_calcs.py (assertions). Workbook unchanged; business_workbook_tests 113/113. AI-assisted, not reviewed by a lawyer, accountant or other licensed professional. Superseded earlier lines above: the author line is now printed (Author: Sharayu Gaigole.), and the imprint placeholder and tracking-sheet sentence are removed by the per-book builder.

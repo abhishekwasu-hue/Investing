@@ -17,7 +17,7 @@ Review the manual every quarter. An outdated manual is worse than none because i
 
 ## Records you must keep
 
-Confirm with a qualified adviser which records your jurisdiction requires you to keep, and for how long. At minimum, most owners keep: invoices issued, payments received, contracts, client correspondence for each engagement, and a log of significant decisions. Store them in one place with a consistent naming pattern.
+Confirm with a qualified adviser which records your jurisdiction requires you to keep, and for how long. Records commonly kept include: invoices issued, payments received, contracts, client correspondence for each engagement, and a log of significant decisions. Store them in one place with a consistent naming pattern.
 
 ## The continuity plan
 
@@ -28,7 +28,7 @@ Write a one-page continuity plan:
 - **Critical deadlines:** a list of dates that cannot slip, with the person who will handle each.
 - **Access:** how the trusted contact can reach key accounts, using an approved method.
 
-Test the plan once a year by asking your trusted contact to handle one routine task from the manual.
+Appendix D10 gives a one-page continuity sheet. Test the plan once a year by asking your trusted contact to handle one routine task from the manual.
 
 ## Prompt: Turn notes into a manual section
 

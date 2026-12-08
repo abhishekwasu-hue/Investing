@@ -9,15 +9,15 @@ Status: build complete from the validated business template; NOT approved for sa
 ## Measured results
 | Check | Result |
 |---|---|
-| PDF pages | 44 |
-| Words (PDF text) | 7359 |
+| PDF pages | 134 (expanded edition; 116 substantive chapter pages, 125 incl. appendices) |
+| Words (PDF text) | 24740 |
 | 'undefined' text in PDF | False |
 | Orphaned labels (rule-based, end of page) | 0 |
 | Stray ':::' artefacts in PDF text | 0 |
-| EPUBCheck 5.4.0 | 0 errors/0 warnings (fatal 0) |
+| EPUB | XML well-formedness only after the expansion (37 parts, 0 errors); EPUBCheck not re-run |
 | ZIP integrity (testzip) | OK (13 entries) |
 | Release manifest hashes | OK (10 checked) |
-| Static prompt check (rule-based, NOT live model tests) | Total prompts checked (static): 9; pass (static): 9; review: 0 |
+| Static prompt check (rule-based, NOT live model tests) | Total prompts checked (static): 29; pass (static): 29; review: 0 |
 
 ## Not done for this book
 - Page-by-page visual review at readable size: not performed for this book in this pass (EB001 V2.1 had a dedicated review).

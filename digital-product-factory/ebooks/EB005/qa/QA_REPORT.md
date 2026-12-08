@@ -16,3 +16,6 @@ Date: 2026-11-28. Status: build complete; NOT approved for sale.
 2. Selling price pending India and Global pricing research.
 3. Assistant disclosure and data-protection wording needs local legal check before any deployment.
 4. Live tests of prompts.
+
+## 2026-12-08 expansion note
+Book expanded from 48 to 165 PDF pages (chapters 11-23, Appendix C, expanded chapters 1-4, 8, 10). Internal QA, not reader-facing. Static prompt check 21/21; workbook tests 113/113 (workbook unchanged); no live-tool prompt test; EPUBCheck not run. Still no human or professional review: the book states it was written with AI and not reviewed by a lawyer or other licensed professional.

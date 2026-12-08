@@ -1,6 +1,6 @@
 # Chapter 7: Money for a Solo Operator
 
-This chapter is general educational guidance on managing money in a one-person business. It does not give tax, accounting, legal or investment advice. Registration, invoicing rules, tax treatment, insurance and any retirement or investment decisions depend on your jurisdiction and your situation. Consult a qualified professional before acting on these matters. EB001 Chapter 9 and EB006 cover bookkeeping in more depth.
+This chapter is general educational guidance on managing money in a one-person business. It does not give tax, accounting, legal or investment advice. Registration, invoicing rules, tax treatment, insurance and any retirement or investment decisions depend on your jurisdiction and your situation. Consult a qualified professional before acting on these matters. The books "AI for Small Business Owners" and "AI for Accounting & Business Finance" cover bookkeeping in more depth. Chapter 14 of this book builds a quote from your floor rate, and Chapter 19 extends the cash view to a year with a late-payment test.
 
 ## Three money accounts, even if one bank
 

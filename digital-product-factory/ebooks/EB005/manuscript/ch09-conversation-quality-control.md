@@ -1,6 +1,6 @@
 # Chapter 9: Conversation Quality Control
 
-Quality control is how the team knows whether the standards are being kept in practice. It is not punishment. It is a regular, small sample of conversations checked against a written scorecard, with the results used to change the process, the knowledge base or the training. The same method applies to human replies and to AI-assisted replies.
+Quality control is how the team knows whether the standards are being kept in practice. It is not punishment. It is a regular, small sample of conversations checked against a written scorecard, with the results used to change the process, the knowledge base or the training. The same method applies to human replies and to AI-assisted replies. Chapter 18 works the sampling, scoring and calibration arithmetic through.
 
 ## The scorecard
 

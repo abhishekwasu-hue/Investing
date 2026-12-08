@@ -26,7 +26,7 @@ The EB008 time-audit worksheet records the shares for each category and the mont
 - **Days 46–75:** adopt the writing routine for one type of piece (Chapter 8). Start one learning goal (Chapter 9).
 - **Days 76–90:** run the second time audit, compare it with the first, and complete the first full monthly review.
 
-Exit check at day 90: the capture inbox is used every day, triage happens on at least 80 percent of working days, at least one focus block a day is recorded, and the decision log has entries with review dates.
+Suggested exit check at day 90 (the percentages are targets chosen for this book, not research findings): the capture inbox is used every day, triage happens on at least 80 percent of working days, at least one focus block a day is recorded, and the decision log has entries with review dates.
 
 **Prompt (untested in this environment):**
 

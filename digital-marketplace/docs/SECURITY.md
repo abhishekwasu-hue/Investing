@@ -13,5 +13,5 @@
 | Rate limiting | in-process sliding window on login/register/checkout/support (use Redis for multi-worker prod: **not done**) |
 | Audit | audit_logs on auth, moderation, refunds, settlements, imports, role changes |
 | Backups | `scripts/backup.sh` / `restore.sh` with checksums; roundtrip tested |
-| Not implemented | password reset/email verification, per-user personalised watermarking, license-key activation API, CAPTCHA, dependency/SAST scanning, penetration test |
+| Not implemented | license-key activation API (per-machine limits), CAPTCHA, SAST, independent penetration test. (Implemented since this table was written: password reset, e-mail verification, per-order PDF watermark, licence-key verification, Redis-shared rate limiting when `AMW_REDIS_URL` is set, dependency audits and a container vulnerability gate; see FINAL_SECURITY_AUDIT.md.) |
 Piracy cannot be fully prevented; controls above only limit casual sharing.

@@ -4,7 +4,7 @@ Entrepreneurs learn constantly: new software, new rules, new markets, new method
 
 ## Choose one skill at a time
 
-Pick one skill for the next 30 days, from a need you can name: a tool you must use, a method a client expects, or a gap you noticed in a project. Write the goal as an observable action ("produce a first-draft budget in the tool without help") rather than an intention ("learn spreadsheets").
+Pick one skill for a period you can hold, such as the next 30 days, from a need you can name: a tool you must use, a method a client expects, or a gap you noticed in a project. Write the goal as an observable action ("produce a first-draft budget in the tool without help") rather than an intention ("learn spreadsheets").
 
 ## A learning block
 

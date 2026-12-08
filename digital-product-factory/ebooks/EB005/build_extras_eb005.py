@@ -1,0 +1,23 @@
+"""EB005-only copy of tools/business_extras.py (workbook print PDF + prompt library). Run from digital-product-factory/."""
+import glob, os, re, subprocess
+from pypdf import PdfWriter
+b = "EB005"
+fin = f"ebooks/{b}/v2/final"; os.makedirs(fin, exist_ok=True)
+tmp = f"/tmp/wbpdf_{b}"; os.makedirs(tmp, exist_ok=True)
+for x in glob.glob(f"ebooks/{b}/templates/*.xlsx"):
+    subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", tmp, x], capture_output=True, timeout=180)
+pdfs = sorted(glob.glob(tmp + "/*.pdf"))
+if pdfs:
+    w = PdfWriter()
+    for f in pdfs: w.append(f)
+    w.write(f"{fin}/{b}_V2_Workbook_Print.pdf")
+out = [f"# {b} V2 Prompt Library (extracted from the book)\n\nEvery prompt was copied from the book. None has been run against a live AI service. Record your own test results. Before pasting any prompt, follow its input-safety line.\n"]
+n = 0
+for f in sorted(glob.glob(f"ebooks/{b}/manuscript/*.md")):
+    for m in re.finditer(r"```\n(.*?)```", open(f).read(), re.S):
+        body = m.group(1).strip()
+        if re.search(r"\[(paste|describe|enter|list)|Policy:|Enquiry:|Rate card:|Synthetic", body) or len(body) > 80:
+            n += 1
+            out.append(f"## Prompt {n} (source: {os.path.basename(f)})\n\n```\n{body}\n```\n\nStatus: UNTESTED.\n")
+open(f"{fin}/{b}_V2_Prompt_Library.md", "w").write("\n".join(out))
+print(b, "workbook PDF" if pdfs else "NO workbook", "prompts", n)

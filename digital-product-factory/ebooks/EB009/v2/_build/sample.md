@@ -4,7 +4,7 @@ This guide shows a non-programmer how to design, build, test and maintain busine
 
 It assumes you can use a spreadsheet and a few business apps. It does not teach programming. It covers the data map, the trigger and action design, the AI step with its validation, the error and log design, the test matrix, the credentials rule, the running cost, and change control.
 
-**How to use it.** Read Chapters 1–3 before building anything. Build your first automation using Chapter 4, test it with the matrix in Chapter 6, and then use Chapter 10 for the rollout.
+**How to use it.** Read Chapters 1–3 before building anything. Build your first automation using Chapter 4, test it with the matrix in Chapter 6, and then use Chapter 10 for the rollout. Part V (Chapters 11 to 14) adds design tools, Part VI (Chapters 15 to 20) covers errors, tests, access, rollback, monitoring and cost, and Part VII (Chapters 21 and 22) gives four worked designs and exercises with answer keys. All businesses and figures in the worked examples are invented, and no automation or AI tool was run live to produce them.
 
 ## How to read the colour system
 
@@ -42,15 +42,13 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results in a simple table: prompt, tool, date, result, corrections made.
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted. Author: Sharayu Gaigole.
 
-General educational guidance. Platform features, plans and prices change; check each vendor's current documentation and price page on the day you decide. Data-protection, security and sector rules apply to any automation that handles personal or financial data; take professional advice where needed.
-
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+General educational guidance. Platform features, plans and prices change; check each vendor's current documentation and price page on the day you decide. Data-protection, security and sector rules apply to any automation that handles personal or financial data; take professional advice where needed. This book was prepared with AI assistance and has not been reviewed by a security specialist, lawyer, accountant or other licensed professional; nothing in it is security, legal or data-protection advice.
 
 
 ::: {.part-royal}

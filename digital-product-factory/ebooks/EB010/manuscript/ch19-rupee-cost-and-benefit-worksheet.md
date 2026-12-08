@@ -58,7 +58,7 @@ At half the volume the net turns negative: a loss of Rs 278.00 a month, with the
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
-Using only the figures below, compute: one-off total, one-off cost per month over 12 months, monthly cost, monthly benefit (hours saved times value per hour), net per month, and payback months (one-off total divided by monthly benefit minus monthly tool cost). Show every step of the arithmetic and round money to two decimals. Do not add any figure I have not given. Figures: [paste]
+Using only the figures below, compute: one-off total, one-off cost per month over 12 months, monthly cost, monthly benefit (hours saved times value per hour), net per month, and payback months (one-off total divided by monthly benefit minus monthly tool cost). Show every step of the arithmetic and round money to two decimals. Do not add any figure I have not given. Figures: [paste] Return a table with one row per computed value (label and value in INR), then the arithmetic as a numbered list.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 

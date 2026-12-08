@@ -48,7 +48,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Here are my measures for eight weeks (table below), with each measure's definition. For each measure: the value for each week, the average over the eight weeks (show the arithmetic), and the direction of change between the first four and last four weeks. Do not state causes. Table: [paste]
 ```
 
-Recalculate the averages yourself, using the worksheet in this package.
+Recalculate the averages yourself, using the worksheet in this package. Chapter 13 shows the arithmetic behind the measures, including two ways to average a rate, cost per enquiry and break-even.
 
 ## Hypothetical example
 

@@ -33,6 +33,8 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 
 Compare the total variance value with your stock value at cost each month. Do not set a fixed percentage target until you have several months of reliable counts; early figures reflect the cleaning-up of the records, not the true rate.
 
+Chapter 13 shows how to rank items into classes and set count frequencies, and Chapter 14 is the working procedure for a count day, with a valued example.
+
 ## Hypothetical example
 
 *A hypothetical gift shop ("Ribbon Row", a fictional name) moved from one annual count to weekly cycle counts of about one-fifth of its range. In the first two months, most variances were under the threshold. Three variances above the threshold were investigated: two were unrecorded sales from a phone order and one was a supplier short delivery. The shop's process for phone orders was changed to record the sale at the time.*

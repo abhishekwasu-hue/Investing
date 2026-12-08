@@ -38,7 +38,7 @@ Keep the table in one shared file, with the reviewer's name and the date next to
 
 ```
 Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
-Write a customer reply in [language, script]. Use only the phrases in the phrase bank below, joined with the facts given. Do not paraphrase the phrases that contain money, dates or promises. If a needed phrase is not in the bank, write NEW PHRASE NEEDED: and the purpose, in English. Write numbers exactly as given. Phrase bank: [paste] Facts: [paste]
+Write a customer reply in [language, script]. Use only the phrases in the phrase bank below, joined with the facts given. Do not paraphrase the phrases that contain money, dates or promises. If a needed phrase is not in the bank, write NEW PHRASE NEEDED: and the purpose, in English. Write numbers exactly as given. Phrase bank: [paste] Facts: [paste] Return the reply as plain text of no more than 80 words, followed by a list of any NEW PHRASE NEEDED items (or the words NONE).
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 

@@ -1,35 +1,24 @@
-# EB004 V2 QA report (template edition, 29 Nov 2026)
+# EB004 V2 QA report (expanded edition, 8 Dec 2026)
 
-Reviews addressed: BUSINESS_V2_TUTORIAL_REVIEW, BUSINESS_FIXTURE_FOLLOWUP, FINAL_GATE_EVIDENCE_REVIEW (see reviews/).
-Fact-check register (claim level, INCOMPLETE): ebooks/EB004/qa/FACT_CHECK_REGISTER_2026-11-29.md.
- Corrections: tutorial rewritten against the packaged worksheet cells with synthetic fixtures; workbook guards for zero, blank and boundary inputs; unverified vendor statements removed.
-
-Status: build complete from the validated business template; NOT approved for sale or publication. Owner approval and human editorial review pending.
+Status: build complete. NOT approved for sale or publication. Owner approval pending. This edition was written with AI assistance and has not been reviewed by a lawyer, marketer or other licensed professional.
 
 ## Measured results
 | Check | Result |
 |---|---|
-| PDF pages | 50 |
-| Words (PDF text) | 8036 |
-| 'undefined' text in PDF | False |
-| Orphaned labels (rule-based, end of page) | 0 |
-| Stray ':::' artefacts in PDF text | 0 |
-| EPUBCheck 5.4.0 | 0 errors/0 warnings (fatal 0) |
-| ZIP integrity (testzip) | OK (13 entries) |
-| Release manifest hashes | OK (10 checked) |
-| Static prompt check (rule-based, NOT live model tests) | Total prompts checked (static): 8; pass (static): 8; review: 0 |
+| PDF pages (A5) | 139 (was 50) |
+| Substantive pages (chapters 1-21, pp. 6-125) | 120 (was 39); with appendices pp. 6-135: 130 (was 44) |
+| Words (manuscript source) | about 25,000 (was 6,754) |
+| Calculation script `qa/expansion_src/calcs.py` (python3 -I) | all assertions pass; `gen.py --check` confirms every computed table and figure in the 11 new chapters is generated from the script |
+| Workbook tests (`tools/business_workbook_tests.py`) | 113 of 113 pass (workbook unchanged) |
+| Static prompt check (rule-based, NOT live model tests) | 18 prompts; 18 pass |
+| Release manifest hashes | all files OK |
+| ZIP integrity | OK (13 entries) |
+| EPUB | zip valid, 36 XML parts well-formed. EPUBCheck was not run in this pass |
+| Forbidden-leftover grep (MD, PDF text, DOCX text, prompt library) | no repo paths, internal status notes or placeholders |
 
 ## Not done for this book
-- Page-by-page visual review at readable size: not performed for this book in this pass (EB001 V2.1 had a dedicated review).
-- Live prompt tests: no model endpoint available.
-- Content review by a subject specialist: not performed. Chapter text is the V1 manuscript. The V2 template adds objectives, takeaways, assignments, colour boxes, a visual-guide appendix (three original diagrams), Appendix A tutorial and Appendix B hypothetical case studies.
-- Live tests of any AI prompt in the tutorial: not run (no model access; no credential requested).
-- Tutorial spreadsheet tests: LibreOffice recalculation of the packaged template with synthetic inputs (ebooks/business_workbook_fixture_results_2026-11-29.md). Excel and Google Sheets were not tested directly.
-- Vendor claims: only text verified in this review is stated. Google Sheets IF, COUNTIF, ARRAYFORMULA and ABS are confirmed on Google's function list; other functions were not confirmed there.
+- Live prompt tests: no model endpoint available; all prompts are labelled untested.
+- Review by a lawyer or marketing professional: not performed. Platform and legal statements are limited to quotations from six pages read on 8 Dec 2026 (see References); everything else is process guidance.
+- Excel and Google Sheets were not tested directly (LibreOffice only).
 - Physical device review: not performed.
-- Commercial title and imprint checks: not performed for this book (see series notes for children's titles only).
-- Prices: not set (pending independent India and Global research).
-- Author name and publishing imprint: not printed (owner decision pending).
-
-## Files
-See final/RELEASE_MANIFEST.sha256 for hashes of every release file in ebooks/EB004/v2/final/ (the manifest excludes itself).
+- DOCX has no diagrams (SVG conversion unavailable in this environment); the PDF, EPUB and ZIP contain them.

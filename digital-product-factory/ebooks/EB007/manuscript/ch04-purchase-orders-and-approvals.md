@@ -39,7 +39,9 @@ The approval record holds the name, date, the total approved, and any change mad
 
 ## Three-way check on receipt
 
-When goods arrive, compare the delivery note with the purchase order and the supplier invoice before the invoice is paid (see EB006, Chapter 6). Record any shortage or damage the same day.
+When goods arrive, compare the delivery note with the purchase order and the supplier invoice before the invoice is paid (see the companion book EB006, which covers matching orders, receipts and invoices). Record any shortage or damage the same day.
+
+Chapter 15 adds a supplier scorecard and a receiving routine for this check.
 
 ## Hypothetical example
 

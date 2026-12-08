@@ -69,6 +69,11 @@ nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-si
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
 
 p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+p:has(+ ol),p:has(+ ul),p:has(+ table){break-after:avoid;page-break-after:avoid}
+h1,.chapter-tag{break-after:avoid;page-break-after:avoid}
+h1{break-inside:avoid;page-break-inside:avoid}
+.chapter-tag{display:block;width:max-content}
+table:has(tbody tr:nth-child(-n+6):last-child){break-inside:avoid;page-break-inside:avoid}
 </style>
 </head>
 <body>
@@ -94,12 +99,18 @@ with AI-assisted tools, which must keep a person’s approval, and how to
 check each result by hand.</p>
 <p>The focus is operations: product data, stock counts, replenishment,
 purchase orders, returns, pricing guardrails and omnichannel stock.
-Single-task recipes are in EB003, and general business operations are in
-EB001 Chapter 10. This book is about retail-specific routines and the
-controls that make automation safe.</p>
+Parts I to IV set out the method. Part V (Chapters 11 to 19) adds worked
+playbooks with computed examples for sales data, reorder arithmetic, ABC
+classes, count day, supplier scorecards, pricing and markdowns, product
+data and barcodes, returns and channel buffers, and daily routines. Part
+VI (Chapters 20 to 22) adds AI prompt recipes, three fictional stores,
+and exercises with answer keys. Single-task recipes are in EB003, and
+general business operations are in EB001 Chapter 10.</p>
 <p><strong>How to use it.</strong> Map your current routines in Chapter
-1, fix your product data (Chapter 2), then add one automation at a time
-using the rollout in Chapter 10.</p>
+1, fix your product data (Chapters 2 and 17), then add one automation at
+a time using the rollout in Chapter 10. All shops, names and figures in
+the worked examples are invented, and amounts carry no currency
+symbol.</p>
 <h2 id="how-to-read-the-colour-system">How to read the colour
 system</h2>
 <div class="objectives">
@@ -130,19 +141,19 @@ record is given.</p>
 <h2 id="testing-status-of-this-edition">Testing status of this
 edition</h2>
 <p>Prompts in this edition have <strong>not</strong> been run against
-live AI services. Each is marked untested. Record your own results on
-the test-tracking sheet supplied with the book.</p>
+live AI services. Each is marked untested. Record your own results in a
+simple table: prompt, tool, date, result, corrections made.</p>
 <h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
 <p>Copyright © 2026. All rights reserved. No part of this publication
 may be reproduced for resale. Personal use of the templates in this book
-is permitted.</p>
+is permitted. Author: Sharayu Gaigole.</p>
 <p>General educational guidance. Consumer-protection, pricing,
 product-safety, labelling, data-protection and marketplace rules differ
 by country and platform and change over time. Check the rules that apply
 to your products and market before automating any price or customer
-communication.</p>
-<p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
-decision.</em></p>
+communication. This book was prepared with AI assistance and has not
+been reviewed by a lawyer, accountant or other licensed professional. It
+is not legal, tax, accounting or financial advice.</p>
 <section id="chapter-1-mapping-your-retail-routines" class="part-royal">
 <h1>Chapter 1: Mapping Your Retail Routines</h1>
 <div class="chapter-tag">
@@ -168,13 +179,13 @@ automate and which carry risk that needs a person.</p>
 <p>For each routine, record one line in a table:</p>
 <table style="width:100%;">
 <colgroup>
+<col style="width: 20%" />
+<col style="width: 18%" />
+<col style="width: 11%" />
 <col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
-<col style="width: 14%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
+<col style="width: 11%" />
 </colgroup>
 <thead>
 <tr class="header">
@@ -347,8 +358,8 @@ inconsistencies quickly, as long as a person approves every change.</p>
 these fields, each with a rule:</p>
 <table>
 <colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
+<col style="width: 61%" />
+<col style="width: 38%" />
 </colgroup>
 <thead>
 <tr class="header">

@@ -4,7 +4,9 @@ This book is for small teams, from two to ten people, and for owners who have on
 
 EB001 introduces AI in sales and service, and EB003 gives single-task recipes. This book is about the structure around the tasks: who owns what, what the standards are, and how the team keeps them when AI drafts are part of the workflow.
 
-**How to use it.** Work through Chapters 1–3 as a team, then build the routing and standards in Chapters 4–7. Chapter 10 gives a 60-day implementation plan.
+**How to use it.** Work through Chapters 1–3 as a team, then build the routing and standards in Chapters 4–7. Chapter 10 gives a 60-day implementation plan. Chapters 11–23 add working detail you can take in any order: follow-up cadences, response-time arithmetic, an objection library, quotes and margins, ticket triage, tone, a knowledge base, quality sampling, pipeline measures, customer data, launching an assistant, three scenarios and exercises with answer keys.
+
+**About this edition.** This book was written with the help of AI. It has not been reviewed by a lawyer, accountant or other licensed professional. All business names and figures in examples are invented. Every calculation in the worked examples was checked with a script, and the prompts have not been run against live AI tools.
 
 ## How to read the colour system
 
@@ -42,15 +44,13 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results in a simple table: prompt, tool, date, result, corrections made.
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted. Author: Sharayu Gaigole.
 
-This book provides general educational guidance. Consumer-protection, data-protection, telemarketing and AI-disclosure rules differ by country and change over time. Check the rules that apply to your market, and take professional advice on contracts, refunds and regulated sales.
-
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+This book provides general educational guidance and is not legal, tax, accounting or financial advice. It was written with the help of AI and has not been reviewed by a lawyer or other licensed professional. Consumer-protection, data-protection, recording, marketing and AI-disclosure rules differ by country and change over time. Check the rules that apply to your market, and take professional advice on contracts, refunds and regulated sales.
 
 
 ::: {.part-royal}
@@ -105,7 +105,40 @@ Use one shared record, even if it is a spreadsheet, for every lead and every cus
 
 ## Where AI fits in the system
 
-AI can draft, summarise, classify and suggest. It must not set prices, approve refunds, change a record's owner, or make a promise the record does not contain. Chapters 3, 5 and 8 set these boundaries in detail.
+AI can draft, summarise, classify and suggest. It must not set prices, approve refunds, change a record's owner, or make a promise the record does not contain. Chapters 3, 5, 8 and 21 set these boundaries in detail.
+
+## Map your current flow in one page
+
+Before changing anything, draw what happens now. Take three real recent cases, one sale, one service request and one complaint, and trace each from first contact to the end. For each step write: who did it, which tool or inbox it was in, how long it waited, and where a record was made, if one was.
+
+| Step | Who | Where it was recorded | Waited how long |
+|---|---|---|---|
+| First contact | | | |
+| First reply | | | |
+| Decision or answer | | | |
+| Handover, if any | | | |
+| Follow-up | | | |
+| Close | | | |
+
+Mark every blank in the "recorded" column. The blanks are the places where a promise can disappear. Mark every long wait; those are candidates for a routing rule or a time limit (Chapter 2). Do this before reading the rest of the book, and again at day 60 (Chapter 10).
+
+## The shared record: fields and who updates them
+
+A shared record is only useful if each field has a rule. A starter specification:
+
+| Field | Format | Updated by | When |
+|---|---|---|---|
+| Case or lead ID | Unique number, never reused | Whoever logs it | At logging |
+| Received | Date and time the customer wrote | Whoever logs it | At logging |
+| Source and channel | Choose from a list | Whoever logs it | At logging |
+| Owner | One name | Triage owner | At routing, and on any change |
+| Status or stage | Choose from a list with exit criteria (Chapter 5) | Owner | When the exit criterion is met |
+| Last contact | Date | Owner | After every contact |
+| Next step and date | Text and date; never blank on an open case | Owner | After every contact |
+| Promises made | Quoted words and date | Owner | Immediately |
+| Closed reason | Choose from a list | Owner | At closing |
+
+Use drop-down lists wherever the answer is one of a few choices, so the weekly review can count them. A free-text status cannot be counted.
 
 ## A hypothetical example
 
@@ -178,7 +211,7 @@ Learning objectives
 :::
 
 
-Routing decides who sees a lead first. Poor routing causes the common failures: a lead waits a day for an answer, two people reply to the same person, or an enquiry about a service you do not offer sits in a queue. A routing rule is a short, written decision that anyone on the team can apply the same way.
+Routing decides who sees a lead first. Poor routing can cause familiar failures: a lead waits a day for an answer, two people reply to the same person, or an enquiry about a service you do not offer sits in a queue. A routing rule is a short, written decision that anyone on the team can apply the same way.
 
 ## Write the routing rules
 
@@ -216,6 +249,28 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 ## Fair distribution
 
 When several people can take the same type of lead, use a simple rule: round-robin for equal-value leads, or a fixed owner for an account that already has a relationship. Record which rule applied. Changing the rule without writing it down causes disputes.
+
+## Test the rules on twenty enquiries before you rely on them
+
+Before switching a routing rule on, test it. Take twenty past enquiries, and write down in advance, for each, which rule it should match. Then apply the rules as written and compare. A fictional test of six rules:
+
+| Rule | Enquiries that should match | Routed correctly | Routed wrongly |
+|--------------------------------------|------------------:|----------------:|----------------:|
+| A. Quote for product line A | 6 | 6 | 0 |
+| B. Quote for product line B | 4 | 3 | 1 |
+| C. Existing order | 4 | 4 | 0 |
+| D. Complaint | 2 | 1 | 1 |
+| E. Supplier or sales approach | 2 | 2 | 0 |
+| F. Matches no rule: triage | 2 | 1 | 1 |
+| **All** | **20** | **17** | **3** |
+
+85.0% (17 of 20) were routed as intended. The three that were not (one each under rules B, D and F) are the useful part. In this fictional test, an enquiry that named both product lines was sent to line A; a complaint that never used the word "complaint" fell through to triage; and an enquiry that should have gone to triage matched a quote rule on a single keyword. Each wrong route points to a change: say what happens when two lines are named, add the other words people use for a complaint, and require more than one keyword. Run the twenty again after the change.
+
+Twenty is small, so a result of 100% is not a guarantee. Use it to find faults, and keep adding real misroutes to the test list.
+
+## Fair distribution, worked through
+
+Chapter 2 suggests round-robin for equal-value leads and a fixed owner for an existing relationship. A fictional week of 12 leads and three sellers: leads 3 and 8 belong to existing accounts of Ben. The other ten are shared round-robin in order starting with Asha. The result: lead 1: Asha; lead 2: Ben; lead 3: Ben; lead 4: Chen; lead 5: Asha; lead 6: Ben; lead 7: Chen; lead 8: Ben; lead 9: Asha; lead 10: Ben; lead 11: Chen; lead 12: Asha. Asha ends with 4 leads, Ben with 5 (three from the rotation and the two fixed accounts) and Chen with 3. The totals are not equal, and they should not be: the fixed accounts are Ben's by relationship, and the rotation among the other ten is as even as ten leads allow among three people. If the rule were not written, Ben's extra leads would look like favouritism. Record the rule and the allocation in the shared record, as Chapter 2 says.
 
 
 ::: {.example}

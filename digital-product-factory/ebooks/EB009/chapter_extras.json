@@ -9,7 +9,19 @@
   "7": "III",
   "8": "III",
   "9": "III",
-  "10": "IV"
+  "10": "IV",
+  "11": "V",
+  "12": "V",
+  "13": "V",
+  "14": "V",
+  "15": "VI",
+  "16": "VI",
+  "17": "VI",
+  "18": "VI",
+  "19": "VI",
+  "20": "VI",
+  "21": "VII",
+  "22": "VII"
  },
  "1": {
   "objectives": [
@@ -140,5 +152,161 @@
    "Keep, change, pause or retire, with a reason."
   ],
   "assignment": "Create a portfolio register with one row per automation and record the quarter's decision for each."
+ },
+ "11": {
+  "objectives": [
+   "Score processes on frequency, rule clarity, data readiness, error safety and value.",
+   "Apply a written gate before building.",
+   "Explain why a score starts a discussion and does not end it."
+  ],
+  "takeaways": [
+   "Write the weights and the gate before scoring.",
+   "Safety gates come before scores.",
+   "Choose two or three processes at a time, not ten."
+  ],
+  "assignment": "Score ten of your own processes with the book's weights, apply the gate, and write one sentence of reason for every 1, 2 and 5."
+ },
+ "12": {
+  "objectives": [
+   "Record who, action, touch time and wait for each step of a real case.",
+   "Compute cycle time and touch share.",
+   "Redraw the process with the automation and keep human decisions."
+  ],
+  "takeaways": [
+   "Waiting is usually larger than working.",
+   "Map what happened, not the procedure.",
+   "Copies and handoffs mark where automation helps."
+  ],
+  "assignment": "Map one real process from its last case, add up touch and wait time, and draw the to-be map."
+ },
+ "13": {
+  "objectives": [
+   "Name the trigger and action patterns and their risks.",
+   "Prevent duplicates with a key and a lookup.",
+   "Write branches with an order and an otherwise path."
+  ],
+  "takeaways": [
+   "Every create step needs a key and a duplicate path.",
+   "Every branch needs an otherwise.",
+   "Test loops with none, one and too many items."
+  ],
+  "assignment": "Take one design card and list, for each step, what stops it harming anything if it runs twice."
+ },
+ "14": {
+  "objectives": [
+   "Write validation rules with a statement, reason and owner.",
+   "Apply the rules to a batch and route failures with reasons.",
+   "Check AI-extracted amounts against their lines."
+  ],
+  "takeaways": [
+   "A rule is a test with a yes or no answer.",
+   "Edge values belong in the test plan.",
+   "A shape check proves little; say so."
+  ],
+  "assignment": "Write rules for six fields of one form and apply them to twelve synthetic records."
+ },
+ "15": {
+  "objectives": [
+   "Choose a response for each kind of error.",
+   "Calculate a retry schedule with a cap.",
+   "Set an alert threshold from history and detect silent failures."
+  ],
+  "takeaways": [
+   "Never retry bad data.",
+   "Retry only where a repeat is safe.",
+   "Compare runs expected with runs logged."
+  ],
+  "assignment": "Write the error table, retry schedule and alert line for one automation, and the count of runs it should log each week."
+ },
+ "16": {
+  "objectives": [
+   "Write a test plan with a case for every rule and limit.",
+   "Log defects and re-run the whole plan.",
+   "Test an AI step with a count table and read a clean run honestly."
+  ],
+  "takeaways": [
+   "Expected results come first.",
+   "Re-run everything after a fix.",
+   "A clean test is not a guarantee."
+  ],
+  "assignment": "Write a 16-case plan for one automation, run it on a test copy, and complete the defect log."
+ },
+ "17": {
+  "objectives": [
+   "Apply least privilege to each connection.",
+   "Keep a connection register with a review rule.",
+   "Handle screenshots, prompts and leavers without exposing secrets."
+  ],
+  "takeaways": [
+   "Secrets live in one place only.",
+   "The forgotten connection is the risky one.",
+   "Ask a qualified person about personal or financial data."
+  ],
+  "assignment": "Make a connection register for your automations, compute days idle and decide what to remove."
+ },
+ "18": {
+  "objectives": [
+   "Name five ways to stop an automation and test the first.",
+   "Run a rollback drill and record its time.",
+   "Keep a change log and a run log that add up."
+  ],
+  "takeaways": [
+   "Test the switch before you need it.",
+   "Keep every working version.",
+   "Log failed and rolled-back changes too."
+  ],
+  "assignment": "Time a rollback drill on a test copy and write three change-log lines, one of them a rollback."
+ },
+ "19": {
+  "objectives": [
+   "Read a few numbers each week against written limits.",
+   "Do the row check before reading any rate.",
+   "Use the two-week rule to raise a change request."
+  ],
+  "takeaways": [
+   "Weekly rows explain what a monthly total hides.",
+   "Expected runs expose silent failures.",
+   "The oldest exception is the real backlog."
+  ],
+  "assignment": "Run the 20-minute routine on four weeks of your own or synthetic log and write the weekly lines."
+ },
+ "20": {
+  "objectives": [
+   "Compute running cost from volume and plan terms.",
+   "Value the time saved net of checking.",
+   "Find break-even runs and break-even minutes."
+  ],
+  "takeaways": [
+   "Measure minutes saved; the decision depends on them.",
+   "Cost is rarely a straight line.",
+   "Keep time and non-time benefits apart."
+  ],
+  "assignment": "Complete the cost and payback table for one automation at today's volume and at double."
+ },
+ "21": {
+  "objectives": [
+   "Read four filled design cards and compare them with your own.",
+   "Add up units for a portfolio.",
+   "Keep AI steps to bounded tasks."
+  ],
+  "takeaways": [
+   "The portfolio cost differs from the sum of impressions.",
+   "Reminders need a payment-status check.",
+   "A template can replace an AI step."
+  ],
+  "assignment": "Check one of your design cards against the nine fields and mark each PRESENT, VAGUE or MISSING."
+ },
+ "22": {
+  "objectives": [
+   "Apply the chapters' methods to new numbers.",
+   "Check each answer against a worked key.",
+   "Explain two judgement cases."
+  ],
+  "takeaways": [
+   "Show the arithmetic.",
+   "Check your working, not only the result.",
+   "Judgement exercises have reasons, not one number."
+  ],
+  "assignment": "Complete all twelve exercises on paper, then mark them against the key and note any you got wrong."
  }
 }

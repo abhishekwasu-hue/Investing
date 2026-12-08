@@ -7,7 +7,7 @@
   "about": [
     "This guide shows a non-programmer how to design, build, test and maintain business automations that use no-code workflow tools and AI steps. It is platform-neutral: the method stays the same when any particular product changes its screens, plans or prices.",
     "It assumes you can use a spreadsheet and a few business apps. It does not teach programming. It covers the data map, the trigger and action design, the AI step with its validation, the error and log design, the test matrix, the credentials rule, the running cost, and change control.",
-    "**How to use it.** Read Chapters 1–3 before building anything. Build your first automation using Chapter 4, test it with the matrix in Chapter 6, and then use Chapter 10 for the rollout."
+    "**How to use it.** Read Chapters 1\u20133 before building anything. Build your first automation using Chapter 4, test it with the matrix in Chapter 6, and then use Chapter 10 for the rollout. Part V (Chapters 11 to 14) adds design tools, Part VI (Chapters 15 to 20) covers errors, tests, access, rollback, monitoring and cost, and Part VII (Chapters 21 and 22) gives four worked designs and exercises with answer keys. All businesses and figures in the worked examples are invented, and no automation or AI tool was run live to produce them."
   ],
   "cover_bullets": [
     "A data map and a design card for every automation",
@@ -19,6 +19,6 @@
   "cover_box": "Automation you can explain, test and switch off. The tools change; the design, testing and control method in this book does not.",
   "cover_title_px": 84,
   "cover_sub_top": 900,
-  "cover_foot": "Map · Design · Test · Control",
-  "disclaimer": "General educational guidance. Platform features, plans and prices change; check each vendor's current documentation and price page on the day you decide. Data-protection, security and sector rules apply to any automation that handles personal or financial data; take professional advice where needed."
+  "cover_foot": "Map \u00b7 Design \u00b7 Test \u00b7 Control",
+  "disclaimer": "General educational guidance. Platform features, plans and prices change; check each vendor's current documentation and price page on the day you decide. Data-protection, security and sector rules apply to any automation that handles personal or financial data; take professional advice where needed. This book was prepared with AI assistance and has not been reviewed by a security specialist, lawyer, accountant or other licensed professional; nothing in it is security, legal or data-protection advice."
 }

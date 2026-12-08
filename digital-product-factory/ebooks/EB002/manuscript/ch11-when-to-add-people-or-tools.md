@@ -24,6 +24,8 @@ If one of the three is not true, the answer is to improve the process, raise pri
 
 Employment has legal and tax obligations that differ by country. Take advice before hiring anyone.
 
+Chapter 22 works through the arithmetic of a contractor (hours saved, not hours of the job) and gives a weighted scorecard for tools.
+
 ## Briefing a contractor
 
 A contractor needs the same job card you wrote in Chapter 3: purpose, inputs, outputs, rules and escalation. Give them the checklist from Chapter 6, and agree how you will check their work. Confidentiality and data-handling terms must be in writing.

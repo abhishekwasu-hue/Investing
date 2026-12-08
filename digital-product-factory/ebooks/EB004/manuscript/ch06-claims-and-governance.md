@@ -2,14 +2,14 @@
 
 Governance is the part of marketing most small businesses skip, and the part that causes the most damage when it fails. A wrong claim in an advertisement, a testimonial used without permission, or a statistic that cannot be traced can lead to complaints, platform rejections or legal action. This chapter sets up the claims register, the approval step, and the brand standards that keep AI-assisted output consistent and accountable.
 
-This is general guidance. Advertising standards, consumer-protection law and data-protection rules differ by country and sector. Take professional advice for regulated products or claims about health, finance, safety or environmental impact.
+This is general guidance. Advertising standards, consumer-protection law and data-protection rules differ by country and sector. Take professional advice for regulated products or claims about health, finance, safety or environmental impact. This book was written with AI assistance and has not been reviewed by a lawyer or other licensed professional; nothing in it is legal advice. Chapters 17 and 18 add a testimonial and disclosure workflow, claim tiers and an approval log.
 
 ## The claims register
 
 Keep one register for all marketing claims. Each row has:
 
 | Field | What to record |
-|---|---|
+|------------------------------------|----------------------------------------------------|
 | Claim (exact wording) | The sentence as published |
 | Type | Product fact, price, comparison, result, testimonial, third-party statistic |
 | Source | Document, record or page, with the date you read it |

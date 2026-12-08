@@ -1,6 +1,6 @@
 # Chapter 1: The One-Person Company
 
-A one-person company is a business where the owner does the selling, delivering, administering and deciding, and uses tools to extend their capacity. AI tools have made this model more practical for many people, but they have not removed the constraint that matters most: there is only one person's attention, judgement and working time.
+A one-person company is a business where the owner does the selling, delivering, administering and deciding, and uses tools to extend their capacity. AI tools may make this model more practical for some people, but they do not remove the constraint that matters most: there is only one person's attention, judgement and working time.
 
 This chapter defines the model, sets out what AI changes and what it does not, and establishes the owner's role. Everything in later chapters depends on that role being clear.
 
@@ -15,7 +15,7 @@ A one-person company has no employees. The owner may use contractors for specifi
 
 ## What AI changes
 
-AI tools can absorb work that used to require a second person: first drafts, summaries, research notes, reformatting, checklists, routine replies and data cleaning. For a one-person business, this changes the economics of small tasks. A task that used to take an hour of administration may take fifteen minutes plus checking.
+AI tools can absorb work that used to require a second person: first drafts, summaries, research notes, reformatting, checklists, routine replies and data cleaning. For a one-person business, this changes the economics of small tasks. A task that used to take an hour of administration may take less time with a draft, but only the total, including the time to check the draft, tells you whether it saved anything.
 
 ## What AI does not change
 
@@ -37,6 +37,24 @@ Write these three roles on one page and keep them visible:
 *A hypothetical freelance bookkeeper, "Marta Lin" (a fictional name), wanted to take on more clients. She first measured her working week for a month: 32 billable hours, 9 hours on client emails, 4 hours on invoices, and 6 hours of unplanned fixes. Using AI drafting cut the email and invoice time, but the unplanned fixes rose because a draft had carried a wrong account code into a client report. She added a check step, and the net gain was real only after the check time was counted.*
 
 The numbers in this example are illustrative and are not a benchmark.
+
+## Measure your week before you plan it
+
+Marta's month, set out as a table, shows what a measurement can reveal:
+
+| Activity | Hours | Share of the week |
+|-------------------------------------|--------------------------|--------------------------|
+| Billable delivery | 32 | 62.7% |
+| Client emails | 9 | 17.6% |
+| Invoices | 4 | 7.8% |
+| Unplanned fixes | 6 | 11.8% |
+| **Total** | 51 | 100.0% |
+
+Her 51 recorded hours were 62.7% billable and 37.3% everything else. Two of the four lines (client emails and unplanned fixes) are where AI drafting and checking both act, which is why the net effect had to be measured and not assumed. Chapter 15 gives a ledger you can use to collect the same data for your own business, and Chapter 13 explains why a reserve of hours is part of the plan.
+
+## Where this book goes next
+
+Parts I to III set out the operating model: the business model, the roles, the routine, the delivery system, quality control, money, communication, boundaries, continuity and review. Part IV (Chapters 13 to 18) adds the working playbooks: reserve hours, pricing, the time ledger, scope control, job cards and prompts, and how much to check. Part V (Chapters 19 to 22) covers cash, client lifecycle, four worked business cases, and contractors and tools. Appendices C and D hold exercises with answers and plain-table templates.
 
 ## Checklist: am I running a one-person company?
 

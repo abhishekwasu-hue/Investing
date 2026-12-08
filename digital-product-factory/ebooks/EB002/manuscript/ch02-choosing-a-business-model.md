@@ -18,7 +18,7 @@ No model is better in general. Choose the one that matches your capacity and the
 Use this calculation before choosing a model.
 
 1. Working weeks per year: weeks you can realistically work, after holidays and illness allowance.
-2. Hours per week you can sell: total working hours minus admin and planning time (usually 30–40%).
+2. Hours per week you can sell: total working hours minus admin and planning time. Many owners underestimate this share, so measure your own with the ledger in Chapter 15 instead of using a general figure.
 3. Billable capacity per year = working weeks × sellable hours per week.
 4. Target annual revenue ÷ billable capacity = required average rate per hour.
 

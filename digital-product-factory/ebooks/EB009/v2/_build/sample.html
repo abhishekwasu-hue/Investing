@@ -69,6 +69,11 @@ nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-si
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
 
 p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+p:has(+ ol),p:has(+ ul),p:has(+ table){break-after:avoid;page-break-after:avoid}
+h1,.chapter-tag{break-after:avoid;page-break-after:avoid}
+h1{break-inside:avoid;page-break-inside:avoid}
+.chapter-tag{display:block;width:max-content}
+table:has(tbody tr:nth-child(-n+6):last-child){break-inside:avoid;page-break-inside:avoid}
 </style>
 </head>
 <body>
@@ -97,7 +102,12 @@ test matrix, the credentials rule, the running cost, and change
 control.</p>
 <p><strong>How to use it.</strong> Read Chapters 1–3 before building
 anything. Build your first automation using Chapter 4, test it with the
-matrix in Chapter 6, and then use Chapter 10 for the rollout.</p>
+matrix in Chapter 6, and then use Chapter 10 for the rollout. Part V
+(Chapters 11 to 14) adds design tools, Part VI (Chapters 15 to 20)
+covers errors, tests, access, rollback, monitoring and cost, and Part
+VII (Chapters 21 and 22) gives four worked designs and exercises with
+answer keys. All businesses and figures in the worked examples are
+invented, and no automation or AI tool was run live to produce them.</p>
 <h2 id="how-to-read-the-colour-system">How to read the colour
 system</h2>
 <div class="objectives">
@@ -128,19 +138,20 @@ record is given.</p>
 <h2 id="testing-status-of-this-edition">Testing status of this
 edition</h2>
 <p>Prompts in this edition have <strong>not</strong> been run against
-live AI services. Each is marked untested. Record your own results on
-the test-tracking sheet supplied with the book.</p>
+live AI services. Each is marked untested. Record your own results in a
+simple table: prompt, tool, date, result, corrections made.</p>
 <h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
 <p>Copyright © 2026. All rights reserved. No part of this publication
 may be reproduced for resale. Personal use of the templates in this book
-is permitted.</p>
+is permitted. Author: Sharayu Gaigole.</p>
 <p>General educational guidance. Platform features, plans and prices
 change; check each vendor’s current documentation and price page on the
 day you decide. Data-protection, security and sector rules apply to any
 automation that handles personal or financial data; take professional
-advice where needed.</p>
-<p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
-decision.</em></p>
+advice where needed. This book was prepared with AI assistance and has
+not been reviewed by a security specialist, lawyer, accountant or other
+licensed professional; nothing in it is security, legal or
+data-protection advice.</p>
 <section id="chapter-1-what-no-code-automation-is" class="part-royal">
 <h1>Chapter 1: What No-Code Automation Is</h1>
 <div class="chapter-tag">

@@ -23,7 +23,7 @@ This final chapter puts the system together into a 90-day cycle. Each phase has 
 - Hold the weekly measurement review.
 - Run the first drift review at day 30 (Chapter 9).
 
-**Exit check:** at least 80% of the planned cadence was published, every published claim is in the register, and the log is complete.
+**Exit check:** at least 80% of the planned cadence was published (a threshold suggested here; set your own and write it down in phase 1), every published claim is in the register, and the log is complete.
 
 ## Phase 3: Days 46–75, Test and Learn
 
@@ -48,7 +48,7 @@ This final chapter puts the system together into a 90-day cycle. Each phase has 
 ## The 90-day summary sheet
 
 | Phase | Output | Exit check | Done (date) |
-|---|---|---|---|
+|------------------------------------|--------------------------------------------------------|----------------------------------------|------------------------------|
 | 1 Foundation | Audience card, offer, register, cadence, measures | Fields complete | |
 | 2 Production | Published pieces, log, weekly reviews | 80% of cadence; register complete | |
 | 3 Test | One test card, result | Result recorded with volume | |
@@ -75,6 +75,10 @@ Return the answer as short labelled sections, in plain text.
 - [ ] The 90-day summary sheet is updated at the end of each phase.
 - [ ] Every decision is written with its reason.
 - [ ] The next cycle's single test is planned before this cycle ends.
+
+## Where to go next
+
+Chapter 20 runs one full cycle with a fictional business, including the decision rule, the records at each exit check and the decision note. Chapter 21 has eleven exercises with answer keys, and Appendix C has copy-ready templates.
 
 ## Closing note
 

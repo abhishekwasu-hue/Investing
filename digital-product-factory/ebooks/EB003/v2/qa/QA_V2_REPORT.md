@@ -9,15 +9,15 @@ Status: build complete from the validated business template; NOT approved for sa
 ## Measured results
 | Check | Result |
 |---|---|
-| PDF pages | 99 |
-| Words (PDF text) | 17607 |
+| PDF pages | 156 (expanded 8 Dec 2026; was 99) |
+| Words (PDF text) | 29042 |
 | 'undefined' text in PDF | False |
 | Orphaned labels (rule-based, end of page) | 0 |
 | Stray ':::' artefacts in PDF text | 0 |
-| EPUBCheck 5.4.0 | 0 errors/0 warnings (fatal 0) |
+| EPUB | Well-formedness only (34 XML parts, 0 errors) after the 8 Dec 2026 rebuild; EPUBCheck not re-run (not available in this sandbox) |
 | ZIP integrity (testzip) | OK (13 entries) |
 | Release manifest hashes | OK (10 checked) |
-| Static prompt check (rule-based, NOT live model tests) | Total prompts checked (static): 100; pass (static): 100; review: 0 |
+| Static prompt check (rule-based, NOT live model tests) | Total prompts checked (static): 104; pass (static): 104; review: 0 |
 
 ## Not done for this book
 - Page-by-page visual review at readable size: not performed for this book in this pass (EB001 V2.1 had a dedicated review).
@@ -33,3 +33,7 @@ Status: build complete from the validated business template; NOT approved for sa
 
 ## Files
 See final/RELEASE_MANIFEST.sha256 for hashes of every release file in ebooks/EB003/v2/final/ (the manifest excludes itself).
+
+
+## 8 Dec 2026 expansion
+Parts V and VI (Chapters 11 to 19) and Appendix C were added; see the expansion report. The text is AI-assisted and has not been reviewed by a lawyer, accountant or other licensed professional.

@@ -1,12 +1,12 @@
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB004_measurement.xlsx, sheet Weekly measures
+**Tool:** Excel or Google Sheets, file worksheets/EB004_measurement.xlsx (in your download package), sheet Weekly measures
 
-**Functions used and their verification:** Division, IF, COUNT, AVERAGE, OR (IF and COUNT verified on Google's function list only for IF; AVERAGE is unverified)
+**Functions used:** division, IF, COUNT, AVERAGE and OR. These are long-standing spreadsheet functions; confirm them in your own version of Excel or Google Sheets before relying on the worksheet.
 
 **1. Business objective.** Measure the weekly enquiry rate (enquiries per visit) and compare weeks 1-4 with weeks 5-8, without reporting a comparison from incomplete data.
 
-**2. Required tools.** The tool above, and the worksheet in the package's worksheets folder.
+**2. Required tools.** The tool above, and the worksheet in the worksheets folder of your download package.
 
 **3. Synthetic input preparation.** Synthetic eight weeks: visits B2:B9 = 400, 420, 380, 410, 450, 440, 460, 430; enquiries C2:C9 = 20, 22, 18, 21, 25, 24, 26, 23. Use synthetic values first. Do not enter real personal, client or confidential data until you have checked your tool's data settings.
 
@@ -24,10 +24,10 @@
 
 **6. Expected output.** F2 = 5.00%; F12 (weeks 1-4) = 5.02%; F13 (weeks 5-8) = 5.50%; F14 = 0.48% (change in percentage points: 0.48). (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: F2 = 0.05, F12 and F13 equal the Python-computed averages, F14 equals their difference (pass). Week 8 missing (visits blank): F9 blank, F11 and F13 show INCOMPLETE, F12 still computed (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
+**7. Tested output.** The worksheet was recalculated with these synthetic inputs in LibreOffice. In the normal case F2 = 0.05, and F12 and F13 equal averages computed independently, with F14 equal to their difference. With week 8 visits left blank, F9 is blank, F11 and F13 show INCOMPLETE and F12 is still computed. Test the worksheet again in your own spreadsheet program before relying on it.
 
-**8. Common errors and edge cases.** A missing week silently lowers the average if the formula ignores blanks; the COUNT guard blocks this. A week with zero visits gives a blank rate, not an error. Averaging rates is not the same as dividing total enquiries by total visits: this workbook uses the average of weekly rates.
+**8. Common errors and edge cases.** A missing week silently lowers the average if the formula ignores blanks; the COUNT guard blocks this. A week with zero visits gives a blank rate, not an error. Averaging rates is not the same as dividing total enquiries by total visits: this workbook uses the average of weekly rates. Chapter 13 shows both figures side by side for the same data: 5.02 and 5.50 percent as the average of weekly rates, and 5.03 and 5.51 percent as total enquiries divided by total visits.
 
 **9. Business implementation guidance.** Enter the same definitions every week. Record any week that is missing and say why, instead of leaving it blank.
 
-**10. Limitations and unverified points.** Excel and Google Sheets not tested directly (LibreOffice only). Google's AVERAGE, COUNT and OR are not confirmed on the function list in this review; check them on the function list before relying on the formulas in Google Sheets.
+**10. Limitations.** This is a general measurement method, not marketing, legal or financial advice. The worksheet uses hypothetical figures and was tested in LibreOffice only; check it in Excel or Google Sheets before use. The enquiry rate here is the average of weekly rates; whether that or the pooled rate suits your decision is your choice, and Chapter 13 explains the difference.

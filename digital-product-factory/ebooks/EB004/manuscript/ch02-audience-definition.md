@@ -46,7 +46,7 @@ If you have several audiences, pick one for the 90-day cycle. Use these criteria
 - you can reach them through a channel you can sustain;
 - you already have evidence of their questions.
 
-Record the choice and the reason. Revisit it at the end of the cycle.
+Record the choice and the reason. Revisit it at the end of the cycle. Chapter 11 shows how to score candidate audiences, test the weights and run short customer conversations.
 
 ## Hypothetical example
 

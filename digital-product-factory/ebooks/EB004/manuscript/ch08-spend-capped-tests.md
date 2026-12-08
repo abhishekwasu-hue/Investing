@@ -42,7 +42,7 @@ Design a test card for this idea: [describe]. Audience: [describe]. Total spend 
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Check the minimum volume yourself; the tool does not know your conversion rate.
+Check the minimum volume yourself; the tool does not know your conversion rate. Chapter 14 shows how to calculate it and what to do when the budget cannot reach it.
 
 ## Hypothetical example
 

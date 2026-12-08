@@ -9,7 +9,18 @@
   "7": "III",
   "8": "III",
   "9": "III",
-  "10": "IV"
+  "10": "IV",
+  "11": "V",
+  "12": "V",
+  "13": "V",
+  "14": "V",
+  "15": "V",
+  "16": "V",
+  "17": "V",
+  "18": "V",
+  "19": "V",
+  "20": "VI",
+  "21": "VI"
  },
  "1": {
   "objectives": [
@@ -140,5 +151,148 @@
    "Plan the next test before the cycle ends."
   ],
   "assignment": "Complete the 90-day summary sheet for your business, including the exit check and the next test."
+ },
+ "11": {
+  "objectives": [
+   "Separate facts, inferences and assumptions about your audience.",
+   "Score candidate audiences with written weights and test whether the winner holds.",
+   "Run short customer conversations and turn the notes into a map of worries."
+  ],
+  "takeaways": [
+   "Counts describe the sample you read, so write the sample size beside them.",
+   "A score records your reasoning; test it against changed weights.",
+   "Every repeated worry needs a destination: content, offer change or register line."
+  ],
+  "assignment": "Score your candidate audiences, change one weight to see whether the winner changes, and hold three short customer conversations."
+ },
+ "12": {
+  "objectives": [
+   "Time every step of the production cycle for each format.",
+   "Check candidate cadences against the hours you really have.",
+   "Build a calendar that leaves unplanned time."
+  ],
+  "takeaways": [
+   "Checks and approvals take longer than drafting.",
+   "A plan that fits with no slack will break on the first late approval.",
+   "Record planned and published counts with a cause for each miss."
+  ],
+  "assignment": "Time three pieces from brief to log, fill in the capacity sheet in Appendix C and choose a cadence that fits."
+ },
+ "13": {
+  "objectives": [
+   "Write each funnel rate with its numerator and denominator.",
+   "Report both the average of weekly rates and the pooled rate.",
+   "Calculate cost per enquiry, cost per accepted quote and break-even."
+  ],
+  "takeaways": [
+   "Funnel steps multiply, so work on the step you can move most cheaply.",
+   "Look at the weekly values, not only the half averages.",
+   "Cost per sale is not proof that a campaign worked."
+  ],
+  "assignment": "Calculate both averages for your own eight weeks and your break-even number."
+ },
+ "14": {
+  "objectives": [
+   "Explain noise using your own weekly records.",
+   "Calculate the sample size per version for a chosen difference.",
+   "Move a test to a step where the rates are high enough to read."
+  ],
+  "takeaways": [
+   "Small gaps at small volumes appear by chance more often than not.",
+   "Decide the smallest difference that would change your action before the test.",
+   "An unclear result is a result."
+  ],
+  "assignment": "Fill in a test card with a sample-size calculation, then check whether your budget can reach it."
+ },
+ "15": {
+  "objectives": [
+   "Keep a consent log for every list or messaging contact.",
+   "Plan a four-message welcome sequence with one next step each.",
+   "Build email measures on clicks and replies, with volumes beside each rate."
+  ],
+  "takeaways": [
+   "Consent is a record, not a feeling.",
+   "Open counts can be unreliable; clicks and replies are firmer.",
+   "Clean the list on a schedule you set in advance."
+  ],
+  "assignment": "Write the sign-up wording and the consent log fields, then plan your welcome sequence on one page."
+ },
+ "16": {
+  "objectives": [
+   "Write titles and descriptions that are accurate and unique.",
+   "Brief and check a question page and a social post.",
+   "Set a policy for telling readers about AI assistance."
+  ],
+  "takeaways": [
+   "One checked page is worth more than ten generated ones.",
+   "Search results take time; judge over months, not weeks.",
+   "Show when each page's facts were last checked."
+  ],
+  "assignment": "Write one complete brief using the eight-field list and check the resulting draft against the register."
+ },
+ "17": {
+  "objectives": [
+   "Run a written permission workflow for testimonials.",
+   "Brief partners and affiliates with clear disclosure.",
+   "Tier claims and match the check to the tier."
+  ],
+  "takeaways": [
+   "Silence is not permission.",
+   "Never write, buy or generate reviews.",
+   "Make any connection visible before the claim."
+  ],
+  "assignment": "Draft your permission message and tier every claim in your last five published pieces."
+ },
+ "18": {
+  "objectives": [
+   "Separate roles in time, even in a team of one.",
+   "Estimate the lead time added by each tier.",
+   "Audit a sample of published pieces against the register."
+  ],
+  "takeaways": [
+   "Edits after the claims check go back through the check.",
+   "Fix the cause, not only the piece.",
+   "Classify what may go into an AI tool and never include sensitive data."
+  ],
+  "assignment": "Audit five published pieces against your register and write your AI-tool data rule."
+ },
+ "19": {
+  "objectives": [
+   "Complete a voice card with actions, not adjectives.",
+   "Edit AI drafts by replacing filler with registered detail.",
+   "Run a counted drift review."
+  ],
+  "takeaways": [
+   "Voice is stable across channels; tone adjusts a little.",
+   "If a phrase keeps appearing, check the drafting prompt as well as the post.",
+   "A count describes the sample, not the reader's feeling."
+  ],
+  "assignment": "Count your avoid-list phrases in your last five posts and fix the prompt that causes any repeats."
+ },
+ "20": {
+  "objectives": [
+   "See the records produced at each exit check of one cycle.",
+   "Apply a decision rule that was written first.",
+   "Write a decision note that says what is not concluded."
+  ],
+  "takeaways": [
+   "Write the rule before the data arrives.",
+   "An overlapping period is not a clean before and after.",
+   "Finish an unclear test to its volume before starting another."
+  ],
+  "assignment": "Write your decision rule and the decision-note template for your own 90-day cycle."
+ },
+ "21": {
+  "objectives": [
+   "Practise the calculations of Chapters 11 to 20.",
+   "Check answers against computed keys.",
+   "Find your own slip from the shown working."
+  ],
+  "takeaways": [
+   "Work on paper first, then check.",
+   "Report both averages when they differ.",
+   "State what a rule does not say."
+  ],
+  "assignment": "Complete at least six exercises and mark them against the key."
  }
 }

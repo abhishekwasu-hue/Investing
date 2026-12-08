@@ -15,7 +15,7 @@ Choose the channel with the highest total. Break ties with ownership: a channel 
 
 ## Cadence
 
-Set a cadence you can keep when you are busy. A realistic cadence is one core piece a week plus short supporting posts, or two core pieces a month with a newsletter. Write the cadence as a number and a day: "one checklist every Tuesday; one email every second Thursday".
+Set a cadence you can keep when you are busy. Two examples of cadences some small teams can keep are one core piece a week plus short supporting posts, or two core pieces a month with a newsletter. Check any cadence against your own hours with the capacity plan in Chapter 12. Write the cadence as a number and a day: "one checklist every Tuesday; one email every second Thursday".
 
 A missed cadence is information. Record it in the log and find the cause: too many steps, too little time, or unclear approval.
 
@@ -28,20 +28,20 @@ For most small businesses, a mailing list is the most reliable owned channel. Pr
 - Keep an address list separate from your other business files, with access limited to those who need it.
 - Check the data-protection rules that apply to your audience's country before collecting data.
 
-Email performance depends on the list you have. A small, engaged list is worth more than a large list of people who never open the messages. Measure opens and clicks as your email tool reports them, and compare over the same period.
+Email results depend on the list you have. A smaller list of people who want your messages is easier to look after, and its results are easier to read, than a large list of people who never respond. Measure clicks and replies as your email tool reports them and compare over the same period. Open counts can be unreliable, because some mail apps download images in the background whether or not the person reads the message (Chapter 15 gives the source and the details). Chapter 15 also covers consent records, welcome sequences and messaging apps.
 
 ## Search visibility
 
-Search visibility grows slowly and rewards pages that answer specific questions well. Basics:
+Search visibility usually takes time, and pages that answer specific questions clearly are the ones worth building. The search engine's own guidance, summarised in Chapter 16, says changes can take from a few hours to several months to show. Basics:
 
 - Use the questions from your audience card as page headings.
 - Write the answer near the top of the page, then the detail.
 - Keep page titles and descriptions accurate to the content.
-- Check the search engine's own guidance for current requirements; do not rely on any tool's claim about ranking factors.
+- Check the search engine's own guidance for current requirements; do not rely on any tool's claim about ranking factors. Chapter 16 gives page patterns.
 
 ## Paid channels
 
-Paid promotion can test an offer quickly, but it is covered in Chapter 7 with spend caps, test design and stop rules. Do not start paid promotion before the offer statement and the measurement plan are complete.
+Paid promotion can test an offer quickly, but it is covered in Chapter 8 with spend caps, test design and stop rules. Do not start paid promotion before the offer statement and the measurement plan are complete.
 
 ## Hypothetical example
 

@@ -4,7 +4,7 @@ This playbook is a system for small business marketing with AI support. It cover
 
 It goes beyond the function overview in EB001 (Chapter 6) and the workflow recipes in EB003. Where those show single tasks, this book shows how the tasks fit together into a repeatable marketing cycle with decisions and limits.
 
-**How to use it.** Read Chapters 1–3 before producing anything. Then run the 90-day plan in Chapter 10, one channel at a time, and make the keep, change or stop decision with the measures set up in Chapter 8.
+**How to use it.** Read Chapters 1–3 before producing anything. Then run the 90-day plan in Chapter 10, one channel at a time, and make the keep, change or stop decision with the measures set up in Chapter 7 and the tests in Chapter 8. Part V (Chapters 11–19) gives the working playbooks: audience scoring, a capacity plan, funnel arithmetic, sample-size intuition, email and messaging, search pages and social posts, testimonials and disclosures, approval workflows and a brand voice toolkit. Part VI (Chapters 20–21) runs one full cycle with a fictional business and offers eleven exercises with answer keys.
 
 ## How to read the colour system
 
@@ -42,15 +42,13 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results in a simple table: prompt, tool, date, result, corrections made.
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted. Author: Sharayu Gaigole.
 
-This book provides general educational guidance on marketing. Advertising rules, data-protection and consumer-protection requirements, and platform policies differ by country and change over time. Check the current rules and platform documentation before running any campaign, and take professional advice where needed.
-
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+This book provides general educational guidance on marketing. It was written with AI assistance and has not been reviewed by a lawyer or other licensed professional; it is not legal, financial or professional advice. Advertising rules, data-protection and consumer-protection requirements, and platform policies differ by country and change over time. Check the current rules and platform documentation before running any campaign, and take advice from a qualified person where needed. All businesses and figures in the worked examples are fictional.
 
 
 ::: {.part-royal}
@@ -223,7 +221,7 @@ If you have several audiences, pick one for the 90-day cycle. Use these criteria
 - you can reach them through a channel you can sustain;
 - you already have evidence of their questions.
 
-Record the choice and the reason. Revisit it at the end of the cycle.
+Record the choice and the reason. Revisit it at the end of the cycle. Chapter 11 shows how to score candidate audiences, test the weights and run short customer conversations.
 
 
 ::: {.example}

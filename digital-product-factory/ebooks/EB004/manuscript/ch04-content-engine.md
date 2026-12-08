@@ -22,7 +22,7 @@ Do not add a pillar until the existing ones have been published for a measured p
 5. **Approve.** The named approver signs off.
 6. **Publish and log.** The piece is published and its URL, date and pillar are logged.
 
-The log is what makes measurement possible in Chapter 8.
+The log is what makes measurement possible in Chapter 7. Chapter 12 turns the cycle into a time budget, and Chapter 16 gives page and post patterns.
 
 ## Prompt: Draft inside a format template
 

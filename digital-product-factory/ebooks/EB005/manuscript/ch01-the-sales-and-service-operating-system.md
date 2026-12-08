@@ -34,7 +34,40 @@ Use one shared record, even if it is a spreadsheet, for every lead and every cus
 
 ## Where AI fits in the system
 
-AI can draft, summarise, classify and suggest. It must not set prices, approve refunds, change a record's owner, or make a promise the record does not contain. Chapters 3, 5 and 8 set these boundaries in detail.
+AI can draft, summarise, classify and suggest. It must not set prices, approve refunds, change a record's owner, or make a promise the record does not contain. Chapters 3, 5, 8 and 21 set these boundaries in detail.
+
+## Map your current flow in one page
+
+Before changing anything, draw what happens now. Take three real recent cases, one sale, one service request and one complaint, and trace each from first contact to the end. For each step write: who did it, which tool or inbox it was in, how long it waited, and where a record was made, if one was.
+
+| Step | Who | Where it was recorded | Waited how long |
+|---|---|---|---|
+| First contact | | | |
+| First reply | | | |
+| Decision or answer | | | |
+| Handover, if any | | | |
+| Follow-up | | | |
+| Close | | | |
+
+Mark every blank in the "recorded" column. The blanks are the places where a promise can disappear. Mark every long wait; those are candidates for a routing rule or a time limit (Chapter 2). Do this before reading the rest of the book, and again at day 60 (Chapter 10).
+
+## The shared record: fields and who updates them
+
+A shared record is only useful if each field has a rule. A starter specification:
+
+| Field | Format | Updated by | When |
+|---|---|---|---|
+| Case or lead ID | Unique number, never reused | Whoever logs it | At logging |
+| Received | Date and time the customer wrote | Whoever logs it | At logging |
+| Source and channel | Choose from a list | Whoever logs it | At logging |
+| Owner | One name | Triage owner | At routing, and on any change |
+| Status or stage | Choose from a list with exit criteria (Chapter 5) | Owner | When the exit criterion is met |
+| Last contact | Date | Owner | After every contact |
+| Next step and date | Text and date; never blank on an open case | Owner | After every contact |
+| Promises made | Quoted words and date | Owner | Immediately |
+| Closed reason | Choose from a list | Owner | At closing |
+
+Use drop-down lists wherever the answer is one of a few choices, so the weekly review can count them. A free-text status cannot be counted.
 
 ## A hypothetical example
 

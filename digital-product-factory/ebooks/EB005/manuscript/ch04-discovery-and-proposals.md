@@ -1,6 +1,6 @@
 # Chapter 4: Discovery and Proposals
 
-Discovery is the conversation in which the seller learns what the lead needs, and the proposal is the written version of what the business will do. Most lost sales in small businesses are not lost on price. They are lost because the proposal answers a question the lead did not ask, or because the discovery did not find the real decision. This chapter gives a discovery guide and a proposal structure, and shows how AI can help prepare both without deciding what is promised.
+Discovery is the conversation in which the seller learns what the lead needs, and the proposal is the written version of what the business will do. Some sales are lost for reasons other than price: the proposal answers a question the lead did not ask, or the discovery did not find the real decision. This chapter gives a discovery guide and a proposal structure, and shows how AI can help prepare both without deciding what is promised.
 
 ## The discovery guide
 
@@ -49,7 +49,34 @@ Return the answer as short labelled sections, in plain text.
 
 ## Follow-up after the proposal
 
-Agree on a follow-up cadence in advance and record it. A common pattern is a check-in on the agreed date, then one further message at a set interval, then a close-out message. Each message refers to something the lead said.
+Agree on a follow-up cadence in advance and record it. One pattern is a check-in on the agreed date, then one further message at a set interval, then a close-out message. Chapter 11 works one through with calculated dates. Each message refers to something the lead said.
+
+## A discovery question bank
+
+Prepare more questions than you will ask, grouped by the five parts of the call. Ask the ones that fit, in the order that is natural, and record the answers or "unknown".
+
+| Part | Questions to choose from |
+|---|---|
+| Context | "You mentioned [item from the enquiry]. Is that still right?" "What prompted you to ask now?" |
+| Need | "What would you like to change?" "What happens if nothing changes?" "How do you handle this today?" "What have you already tried?" |
+| Constraints | "When do you need this in place?" "Is there a range you are working within?" "Does anyone need to approve it?" "Is there anything it must fit with?" |
+| Decision | "Who else is involved?" "What will you compare us with?" "How will you decide, and by when?" |
+| Next step | "Shall I send a written proposal by [date]?" "When can we speak again?" |
+
+Do not ask a question whose answer you already hold. It shows you did not read the record. Do not ask about budget as a demand: "Is there a range you are working within?" gives the lead room to say that there is not one yet.
+
+## A filled call note (fictional)
+
+| Part | Notes |
+|---|---|
+| Context | Enquiry asked for signs for two new windows; confirmed |
+| Need | "We want people to see us from the street." Currently no signs. |
+| Constraints | Opening on 14 March. Range not yet fixed. Landlord must approve any fixing: unknown |
+| Decision | Owner decides; partner to see the proposal. Comparing with one other supplier |
+| Next step | Proposal by Friday 23 October; call booked Tuesday 27 October |
+| Unknowns | Landlord approval; the other supplier's scope |
+
+Notice the notes record the lead's words for the need and mark unknowns. A proposal written from this note has an exclusion line ("landlord approval to be provided by the client") and a "what we need from you" item, which Chapter 14 turns into the quote.
 
 ## Hypothetical example
 

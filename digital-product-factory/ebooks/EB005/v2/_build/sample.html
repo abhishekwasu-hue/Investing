@@ -69,6 +69,11 @@ nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-si
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
 
 p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+p:has(+ ol),p:has(+ ul),p:has(+ table){break-after:avoid;page-break-after:avoid}
+h1,.chapter-tag{break-after:avoid;page-break-after:avoid}
+h1{break-inside:avoid;page-break-inside:avoid}
+.chapter-tag{display:block;width:max-content}
+table:has(tbody tr:nth-child(-n+6):last-child){break-inside:avoid;page-break-inside:avoid}
 </style>
 </head>
 <body>
@@ -97,7 +102,16 @@ what, what the standards are, and how the team keeps them when AI drafts
 are part of the workflow.</p>
 <p><strong>How to use it.</strong> Work through Chapters 1–3 as a team,
 then build the routing and standards in Chapters 4–7. Chapter 10 gives a
-60-day implementation plan.</p>
+60-day implementation plan. Chapters 11–23 add working detail you can
+take in any order: follow-up cadences, response-time arithmetic, an
+objection library, quotes and margins, ticket triage, tone, a knowledge
+base, quality sampling, pipeline measures, customer data, launching an
+assistant, three scenarios and exercises with answer keys.</p>
+<p><strong>About this edition.</strong> This book was written with the
+help of AI. It has not been reviewed by a lawyer, accountant or other
+licensed professional. All business names and figures in examples are
+invented. Every calculation in the worked examples was checked with a
+script, and the prompts have not been run against live AI tools.</p>
 <h2 id="how-to-read-the-colour-system">How to read the colour
 system</h2>
 <div class="objectives">
@@ -128,18 +142,19 @@ record is given.</p>
 <h2 id="testing-status-of-this-edition">Testing status of this
 edition</h2>
 <p>Prompts in this edition have <strong>not</strong> been run against
-live AI services. Each is marked untested. Record your own results on
-the test-tracking sheet supplied with the book.</p>
+live AI services. Each is marked untested. Record your own results in a
+simple table: prompt, tool, date, result, corrections made.</p>
 <h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
 <p>Copyright © 2026. All rights reserved. No part of this publication
 may be reproduced for resale. Personal use of the templates in this book
-is permitted.</p>
-<p>This book provides general educational guidance. Consumer-protection,
-data-protection, telemarketing and AI-disclosure rules differ by country
-and change over time. Check the rules that apply to your market, and
-take professional advice on contracts, refunds and regulated sales.</p>
-<p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
-decision.</em></p>
+is permitted. Author: Sharayu Gaigole.</p>
+<p>This book provides general educational guidance and is not legal,
+tax, accounting or financial advice. It was written with the help of AI
+and has not been reviewed by a lawyer or other licensed professional.
+Consumer-protection, data-protection, recording, marketing and
+AI-disclosure rules differ by country and change over time. Check the
+rules that apply to your market, and take professional advice on
+contracts, refunds and regulated sales.</p>
 <section id="chapter-1-the-sales-and-service-operating-system" class="part-royal">
 <h1>Chapter 1: The Sales and Service Operating System</h1>
 <div class="chapter-tag">
@@ -233,8 +248,147 @@ not in the record, it was not made.</p>
 <h2 id="where-ai-fits-in-the-system">Where AI fits in the system</h2>
 <p>AI can draft, summarise, classify and suggest. It must not set
 prices, approve refunds, change a record’s owner, or make a promise the
-record does not contain. Chapters 3, 5 and 8 set these boundaries in
+record does not contain. Chapters 3, 5, 8 and 21 set these boundaries in
 detail.</p>
+<h2 id="map-your-current-flow-in-one-page">Map your current flow in one
+page</h2>
+<p>Before changing anything, draw what happens now. Take three real
+recent cases, one sale, one service request and one complaint, and trace
+each from first contact to the end. For each step write: who did it,
+which tool or inbox it was in, how long it waited, and where a record
+was made, if one was.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>Who</th>
+<th>Where it was recorded</th>
+<th>Waited how long</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>First contact</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>First reply</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Decision or answer</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Handover, if any</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Follow-up</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Close</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Mark every blank in the “recorded” column. The blanks are the places
+where a promise can disappear. Mark every long wait; those are
+candidates for a routing rule or a time limit (Chapter 2). Do this
+before reading the rest of the book, and again at day 60 (Chapter
+10).</p>
+<h2 id="the-shared-record-fields-and-who-updates-them">The shared
+record: fields and who updates them</h2>
+<p>A shared record is only useful if each field has a rule. A starter
+specification:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Format</th>
+<th>Updated by</th>
+<th>When</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Case or lead ID</td>
+<td>Unique number, never reused</td>
+<td>Whoever logs it</td>
+<td>At logging</td>
+</tr>
+<tr class="even">
+<td>Received</td>
+<td>Date and time the customer wrote</td>
+<td>Whoever logs it</td>
+<td>At logging</td>
+</tr>
+<tr class="odd">
+<td>Source and channel</td>
+<td>Choose from a list</td>
+<td>Whoever logs it</td>
+<td>At logging</td>
+</tr>
+<tr class="even">
+<td>Owner</td>
+<td>One name</td>
+<td>Triage owner</td>
+<td>At routing, and on any change</td>
+</tr>
+<tr class="odd">
+<td>Status or stage</td>
+<td>Choose from a list with exit criteria (Chapter 5)</td>
+<td>Owner</td>
+<td>When the exit criterion is met</td>
+</tr>
+<tr class="even">
+<td>Last contact</td>
+<td>Date</td>
+<td>Owner</td>
+<td>After every contact</td>
+</tr>
+<tr class="odd">
+<td>Next step and date</td>
+<td>Text and date; never blank on an open case</td>
+<td>Owner</td>
+<td>After every contact</td>
+</tr>
+<tr class="even">
+<td>Promises made</td>
+<td>Quoted words and date</td>
+<td>Owner</td>
+<td>Immediately</td>
+</tr>
+<tr class="odd">
+<td>Closed reason</td>
+<td>Choose from a list</td>
+<td>Owner</td>
+<td>At closing</td>
+</tr>
+</tbody>
+</table>
+<p>Use drop-down lists wherever the answer is one of a few choices, so
+the weekly review can count them. A free-text status cannot be
+counted.</p>
 <h2 id="a-hypothetical-example">A hypothetical example</h2>
 <p><em>A hypothetical two-person home-renovation firm (“Brick &amp;
 Lintel”, a fictional name) found that three customers had been told
@@ -305,11 +459,11 @@ limit.</li>
 <li>Check AI classification on the first twenty results.</li>
 </ul>
 </div>
-<p>Routing decides who sees a lead first. Poor routing causes the common
-failures: a lead waits a day for an answer, two people reply to the same
-person, or an enquiry about a service you do not offer sits in a queue.
-A routing rule is a short, written decision that anyone on the team can
-apply the same way.</p>
+<p>Routing decides who sees a lead first. Poor routing can cause
+familiar failures: a lead waits a day for an answer, two people reply to
+the same person, or an enquiry about a service you do not offer sits in
+a queue. A routing rule is a short, written decision that anyone on the
+team can apply the same way.</p>
 <h2 id="write-the-routing-rules">Write the routing rules</h2>
 <p>A routing rule has three parts: a condition, a destination and a time
 limit. For example:</p>
@@ -349,6 +503,98 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.</code></
 rule: round-robin for equal-value leads, or a fixed owner for an account
 that already has a relationship. Record which rule applied. Changing the
 rule without writing it down causes disputes.</p>
+<h2 id="test-the-rules-on-twenty-enquiries-before-you-rely-on-them">Test
+the rules on twenty enquiries before you rely on them</h2>
+<p>Before switching a routing rule on, test it. Take twenty past
+enquiries, and write down in advance, for each, which rule it should
+match. Then apply the rules as written and compare. A fictional test of
+six rules:</p>
+<table>
+<colgroup>
+<col style="width: 41%" />
+<col style="width: 20%" />
+<col style="width: 18%" />
+<col style="width: 18%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Rule</th>
+<th style="text-align: right;">Enquiries that should match</th>
+<th style="text-align: right;">Routed correctly</th>
+<th style="text-align: right;">Routed wrongly</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A. Quote for product line A</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>B. Quote for product line B</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>C. Existing order</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>D. Complaint</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>E. Supplier or sales approach</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>F. Matches no rule: triage</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td><strong>All</strong></td>
+<td style="text-align: right;"><strong>20</strong></td>
+<td style="text-align: right;"><strong>17</strong></td>
+<td style="text-align: right;"><strong>3</strong></td>
+</tr>
+</tbody>
+</table>
+<p>85.0% (17 of 20) were routed as intended. The three that were not
+(one each under rules B, D and F) are the useful part. In this fictional
+test, an enquiry that named both product lines was sent to line A; a
+complaint that never used the word “complaint” fell through to triage;
+and an enquiry that should have gone to triage matched a quote rule on a
+single keyword. Each wrong route points to a change: say what happens
+when two lines are named, add the other words people use for a
+complaint, and require more than one keyword. Run the twenty again after
+the change.</p>
+<p>Twenty is small, so a result of 100% is not a guarantee. Use it to
+find faults, and keep adding real misroutes to the test list.</p>
+<h2 id="fair-distribution-worked-through">Fair distribution, worked
+through</h2>
+<p>Chapter 2 suggests round-robin for equal-value leads and a fixed
+owner for an existing relationship. A fictional week of 12 leads and
+three sellers: leads 3 and 8 belong to existing accounts of Ben. The
+other ten are shared round-robin in order starting with Asha. The
+result: lead 1: Asha; lead 2: Ben; lead 3: Ben; lead 4: Chen; lead 5:
+Asha; lead 6: Ben; lead 7: Chen; lead 8: Ben; lead 9: Asha; lead 10:
+Ben; lead 11: Chen; lead 12: Asha. Asha ends with 4 leads, Ben with 5
+(three from the rotation and the two fixed accounts) and Chen with 3.
+The totals are not equal, and they should not be: the fixed accounts are
+Ben’s by relationship, and the rotation among the other ten is as even
+as ten leads allow among three people. If the rule were not written,
+Ben’s extra leads would look like favouritism. Record the rule and the
+allocation in the shared record, as Chapter 2 says.</p>
 <div class="example">
 <div class="box-title">
 <p>Practical example (hypothetical)</p>

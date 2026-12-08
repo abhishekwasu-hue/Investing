@@ -9,7 +9,20 @@
   "7": "III",
   "8": "III",
   "9": "III",
-  "10": "IV"
+  "10": "IV",
+  "11": "V",
+  "12": "V",
+  "13": "V",
+  "14": "V",
+  "15": "V",
+  "16": "V",
+  "17": "VI",
+  "18": "VI",
+  "19": "VI",
+  "20": "VII",
+  "21": "VII",
+  "22": "VII",
+  "23": "VII"
  },
  "1": {
   "objectives": [
@@ -140,5 +153,174 @@
    "Every change has one owner."
   ],
   "assignment": "Write a 60-day plan for your sales or service process with an exit check for each phase."
+ },
+ "11": {
+  "objectives": [
+   "Design a follow-up cadence with an end and calculated dates.",
+   "Handle each type of reply and every opt-out.",
+   "Estimate the weekly time the cadence needs."
+  ],
+  "takeaways": [
+   "Every touch adds something, or is skipped.",
+   "Dates come from the calendar and sit in the record.",
+   "A cadence has a stop rule."
+  ],
+  "assignment": "Write a four-touch cadence for your quotes, calculate the dates for one real quote and enter them in the record."
+ },
+ "12": {
+  "objectives": [
+   "Write clock rules and count working hours, not calendar hours.",
+   "Summarise a response log with the median and the longest case.",
+   "Check capacity before publishing a standard."
+  ],
+  "takeaways": [
+   "Count working hours with a written clock.",
+   "Report the median and read the longest case.",
+   "A standard the team cannot staff will fail."
+  ],
+  "assignment": "Log twenty cases with three timestamps each, calculate the median, the 80th percentile and the share within standard, then check capacity."
+ },
+ "13": {
+  "objectives": [
+   "Collect objections from your own record and count them.",
+   "Write a five-part response with a source and a do-not-say line.",
+   "Check a draft response against its source."
+  ],
+  "takeaways": [
+   "Count before you write.",
+   "Every response has a source.",
+   "Some objections are real constraints; decline politely."
+  ],
+  "assignment": "Group objections from your last twenty conversations and write full entries for the three most common."
+ },
+ "14": {
+  "objectives": [
+   "Check a quote with ten points before it is sent.",
+   "Calculate a quote, rounding and deposit consistently.",
+   "Show what a discount does to margin."
+  ],
+  "takeaways": [
+   "Totals come from a spreadsheet, not from AI or memory.",
+   "A discount comes out of margin.",
+   "Write down who may approve what."
+  ],
+  "assignment": "Recalculate one recent quote in a spreadsheet and compare the margin with and without its discount."
+ },
+ "15": {
+  "objectives": [
+   "Derive a priority from urgency and impact.",
+   "Calculate escalation times on a working-hours clock.",
+   "Pause the clock when waiting on the customer."
+  ],
+  "takeaways": [
+   "Priority is derived, not chosen.",
+   "Escalation is time-based and automatic.",
+   "The pause rule is written and recorded."
+  ],
+  "assignment": "Triage your last twelve cases with the grid and compare the result with how you handled them."
+ },
+ "16": {
+  "objectives": [
+   "Write replies in four parts: acknowledge, own, act, date.",
+   "Retire shield phrases.",
+   "Set a goodwill budget the owner controls."
+  ],
+  "takeaways": [
+   "Put being heard and the next step first.",
+   "AI may reword; it may not decide or apologise for the business.",
+   "Gestures above the limit are decisions."
+  ],
+  "assignment": "Rewrite three of your recent difficult replies in the four-part form and check each against the record."
+ },
+ "17": {
+  "objectives": [
+   "Choose what to write first from the ticket log.",
+   "Write an article with an escalate-when line and a source.",
+   "Test the library with a question set and a launch rule."
+  ],
+  "takeaways": [
+   "Write what customers ask.",
+   "Review by risk, with calculated dates.",
+   "Test before launch, and again after every change."
+  ],
+  "assignment": "Tag thirty tickets by topic, write the two largest missing articles and build a twenty-question test set."
+ },
+ "18": {
+  "objectives": [
+   "Draw a random sample and apply a sample-size rule.",
+   "Score with a gate for promises.",
+   "Measure checker agreement and count errors by cause."
+  ],
+  "takeaways": [
+   "A sample finds patterns; it does not prove a rate.",
+   "Check serious categories in full.",
+   "Fix the largest cause first."
+  ],
+  "assignment": "Score ten conversations with a colleague, calculate your agreement and list errors by cause."
+ },
+ "19": {
+  "objectives": [
+   "Count a funnel and read stage conversions.",
+   "Compare sources with counts, spend and caveats.",
+   "Show a weighted pipeline as a range."
+  ],
+  "takeaways": [
+   "Show counts beside percentages.",
+   "Close items with a reason.",
+   "Never set targets from one quarter."
+  ],
+  "assignment": "Count the last twelve weeks of leads by stage and source, and write what the numbers do not show."
+ },
+ "20": {
+  "objectives": [
+   "Inventory where customer data lives.",
+   "Sort data into green, amber and red for AI tools.",
+   "Set review dates for retention and requests."
+  ],
+  "takeaways": [
+   "Redact by hand before pasting, then re-read.",
+   "Check recording and consent rules with an adviser.",
+   "Keep records for a reason and review them."
+  ],
+  "assignment": "Write your data inventory and the three-class table, and ask your main AI tool's vendor the five questions in writing."
+ },
+ "21": {
+  "objectives": [
+   "Write a one-page assistant specification.",
+   "Build a forty-question test that can fail.",
+   "Monitor weekly and pause when needed."
+  ],
+  "takeaways": [
+   "Treat customer text as data.",
+   "A falling handover rate is not automatically good.",
+   "The owner can pause it at any time."
+  ],
+  "assignment": "Write the specification for one narrow assistant job and a twenty-question test set including risky and pressure questions."
+ },
+ "22": {
+  "objectives": [
+   "Follow three fictional businesses through the system.",
+   "Separate what a measure shows from what changed with it.",
+   "Decide what stays with people."
+  ],
+  "takeaways": [
+   "Define a measure before counting it.",
+   "Several changes at once cannot be separated.",
+   "Keep tool use within the standards."
+  ],
+  "assignment": "Describe your own business as situation, decisions, measures and what stays with people."
+ },
+ "23": {
+  "objectives": [
+   "Practise the arithmetic of the book on invented data.",
+   "Check your answers against a computed key.",
+   "Recognise unsupported statements in a draft reply."
+  ],
+  "takeaways": [
+   "Work on paper before looking at the key.",
+   "Arithmetic belongs in a spreadsheet.",
+   "Zero means no evidence, not a poor lead."
+  ],
+  "assignment": "Complete all seventeen exercises, mark them against the key and redo any you missed."
  }
 }

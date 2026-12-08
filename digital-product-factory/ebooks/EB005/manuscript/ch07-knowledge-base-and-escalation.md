@@ -41,7 +41,7 @@ Write the matrix as a table: trigger, destination, time limit, and what the pers
 | Customer distress or threat | Owner | Immediately | Follow your safety procedure |
 | No approved answer | Service lead | Within the tier time | Add or confirm the answer |
 
-Keep the matrix to one page. Test it once a quarter by sending a test case to each destination.
+Keep the matrix to one page. Test it once a quarter by sending a test case to each destination. Chapter 15 adds priorities, clock rules and a time-based escalation ladder, and Chapter 17 shows how to build and test the knowledge base.
 
 ## Hypothetical example
 

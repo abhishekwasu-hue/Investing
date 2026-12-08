@@ -7,18 +7,20 @@
   "about": [
     "This book is for small teams, from two to ten people, and for owners who have one assistant. It treats sales and customer service as one operating system: how leads are routed and qualified, how the team hands over, how objections are answered, how service tiers and escalation work, and how conversations are checked for quality.",
     "EB001 introduces AI in sales and service, and EB003 gives single-task recipes. This book is about the structure around the tasks: who owns what, what the standards are, and how the team keeps them when AI drafts are part of the workflow.",
-    "**How to use it.** Work through Chapters 1–3 as a team, then build the routing and standards in Chapters 4–7. Chapter 10 gives a 60-day implementation plan."
+    "**How to use it.** Work through Chapters 1–3 as a team, then build the routing and standards in Chapters 4–7. Chapter 10 gives a 60-day implementation plan. Chapters 11–23 add working detail you can take in any order: follow-up cadences, response-time arithmetic, an objection library, quotes and margins, ticket triage, tone, a knowledge base, quality sampling, pipeline measures, customer data, launching an assistant, three scenarios and exercises with answer keys.",
+    "**About this edition.** This book was written with the help of AI. It has not been reviewed by a lawyer, accountant or other licensed professional. All business names and figures in examples are invented. Every calculation in the worked examples was checked with a script, and the prompts have not been run against live AI tools."
   ],
   "cover_bullets": [
     "Lead routing and a written qualification standard",
-    "Handoff rules between marketing, sales and service",
-    "A discovery guide and an objection library with sourced answers",
-    "Service tiers, response standards and an escalation matrix",
-    "Conversation quality control and a 60-day rollout plan"
+    "Follow-up cadences, quotes and an objection library with sourced answers",
+    "Service tiers, response-time arithmetic, ticket triage and escalation",
+    "A knowledge base, quality sampling and a launch test for an AI assistant",
+    "Worked examples, exercises with answer keys and a 60-day rollout plan"
   ],
   "cover_box": "A team's operating manual for selling and serving customers. AI drafts within the standards; people own the promises, the prices and the exceptions.",
   "cover_title_px": 88,
   "cover_sub_top": 900,
   "cover_foot": "Routing · Qualification · Service · Quality",
-  "disclaimer": "This book provides general educational guidance. Consumer-protection, data-protection, telemarketing and AI-disclosure rules differ by country and change over time. Check the rules that apply to your market, and take professional advice on contracts, refunds and regulated sales."
+  "disclaimer": "This book provides general educational guidance and is not legal, tax, accounting or financial advice. It was written with the help of AI and has not been reviewed by a lawyer or other licensed professional. Consumer-protection, data-protection, recording, marketing and AI-disclosure rules differ by country and change over time. Check the rules that apply to your market, and take professional advice on contracts, refunds and regulated sales.",
+  "cover_fine": "General educational guidance. Written with the help of AI; not reviewed by a lawyer or other licensed professional. Not legal, tax, accounting, financial or investment advice."
 }

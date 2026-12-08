@@ -12,7 +12,7 @@
 
 **4. Step-by-step instructions.**
 
-1. Data setting: OpenAI's ChatGPT Business overview (help.openai.com/en/articles/8792828-chatgpt-business-overview, read 29 Nov 2026) says: "OpenAI won't train on your workspace's data." The page names no data setting. Check your own workspace settings and record what you see, with the date.
+1. Data setting: OpenAI's ChatGPT Business overview (help.openai.com/en/articles/8792828-chatgpt-business-overview, read 29 Nov and again 8 Dec 2026) says: "OpenAI won't train on your workspace's data." The page names no data setting. Check your own workspace settings and record what you see, with the date.
 2. Use only the synthetic text above for the first tests. Do not paste real client data until step 1 is recorded.
 3. Paste the policy paragraph and the first enquiry into the prompt below.
 4. Check every fact in the reply against the policy sentence it comes from (see the checklist format in the prompt).

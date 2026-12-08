@@ -1,33 +1,270 @@
 {
- "part": {"1":"I","2":"I","3":"II","4":"II","5":"II","6":"III","7":"III","8":"III","9":"IV","10":"IV"},
- "1": {"objectives": ["Run ten admin workflows with a named human check.","Use the policy text as the only source for replies.","Measure minutes saved against a baseline."],
-  "takeaways": ["Every admin workflow ends with a check by a named person.","A reply may quote only the policy text supplied.","Contracts and tax questions are passed to a professional, never answered by a tool."],
-  "assignment": "Choose three admin workflows, run each on synthetic input, and record the time and the errors found by the check step."},
- "2": {"objectives": ["Apply sales workflows that keep the seller in the decision.","Quote evidence for every qualifying score.","Keep every promise to the approved terms."],
-  "takeaways": ["Qualification scores need quoted evidence; missing evidence scores zero.","Proposals take prices and dates only from the approved sheet.","Win and loss coding needs a quote from the notes."],
-  "assignment": "Run the lead-scoring workflow on ten synthetic enquiries and check every score against its quoted evidence."},
- "3": {"objectives": ["Produce marketing drafts from supplied facts only.","Flag any claim that is not in the facts.","Review every draft before publication."],
-  "takeaways": ["Drafts use only the facts supplied; anything else is marked MISSING.","Campaign rates are recalculated from supplied figures.","Alt text describes only what is visible."],
-  "assignment": "Create three drafts from one synthetic fact sheet, then list every claim and mark its source."},
- "4": {"objectives": ["Answer routine customer questions from approved answers.","Escalate anything outside the approved answers.","Summarise cases for managers with quoted facts."],
-  "takeaways": ["No approved answer means escalation, not invention.","Refund and eligibility decisions follow the written policy and go to a person.","Quote the customer's own words for any claim about them."],
-  "assignment": "Write five approved answers from a synthetic policy. Test ten synthetic messages and record which ones escalated and why."},
- "5": {"objectives": ["Match invoices to purchase orders line by line.","Recalculate every total and difference.","Keep payment approvals with a person."],
-  "takeaways": ["A line matches only when item, quantity and price agree.","Payment runs are checked by a person; the tool releases nothing.","Subscriptions are costed annually with arithmetic shown."],
-  "assignment": "Run the three-way match on ten synthetic invoice lines and recalculate every difference by hand."},
- "6": {"objectives": ["Calculate reorder points from documented lead times.","Reconcile stock counts to the system.","Track supplier performance from counts."],
-  "takeaways": ["Reorder points are recalculated, and missing values are listed, not estimated.","Count differences are valued at unit cost before any adjustment.","Small-sample supplier rates are marked as such."],
-  "assignment": "Calculate reorder points for five synthetic items and reconcile one synthetic count, showing the arithmetic."},
- "7": {"objectives": ["Support onboarding and handovers with written checklists.","Keep leave and policy answers tied to the handbook.","Keep people decisions with managers."],
-  "takeaways": ["Onboarding and handover checklists come from your own steps only.","Policy answers quote the handbook or say NOT COVERED.","Tools never draft performance judgements or pay decisions."],
-  "assignment": "Write an onboarding checklist for one role and test a handover note using a synthetic shift log."},
- "8": {"objectives": ["Recalculate every total the tool reports.","Use a locked formula structure for shared sheets.","Describe data and metrics with owners and definitions."],
-  "takeaways": ["Recalculate every total; tools misadd.","Blank cells are checked before a formula is trusted.","A KPI without a definition and an owner is not a KPI."],
-  "assignment": "Review a synthetic sheet's formulas, list each issue found, and fix one with a recalculated check."},
- "9": {"objectives": ["Map each automation to trigger, check, action and log.","Mark every human approval point.","Test each automation with the standard cases."],
-  "takeaways": ["An automation without a log and a switch-off step is not finished.","AI steps in automations always have a validation rule and a review queue.","Tests cover normal, missing, duplicate and human-route cases."],
-  "assignment": "Write a workflow card for one synthetic automation and list its test cases before any build."},
- "10": {"objectives": ["Compare options only from pages you have read.","Keep decision memos with sourced facts.","Plan a quarter with objectives that have measurable key results."],
-  "takeaways": ["Every competitor claim traces to a copied line with a date.","Recommendations are labelled as the owner's decision.","Targets not supported by data are marked TO CONFIRM."],
-  "assignment": "Write a one-page decision memo using three synthetic facts, each with a source, and mark the recommendation as the owner's decision."}
+ "part": {
+  "1": "I",
+  "2": "I",
+  "3": "II",
+  "4": "II",
+  "5": "II",
+  "6": "III",
+  "7": "III",
+  "8": "III",
+  "9": "IV",
+  "10": "IV",
+  "11": "V",
+  "12": "V",
+  "13": "V",
+  "14": "V",
+  "15": "V",
+  "16": "V",
+  "17": "VI",
+  "18": "VI",
+  "19": "VI"
+ },
+ "1": {
+  "objectives": [
+   "Run ten admin workflows with a named human check.",
+   "Use the policy text as the only source for replies.",
+   "Measure minutes saved against a baseline."
+  ],
+  "takeaways": [
+   "Every admin workflow ends with a check by a named person.",
+   "A reply may quote only the policy text supplied.",
+   "Contracts and tax questions are passed to a professional, never answered by a tool."
+  ],
+  "assignment": "Choose three admin workflows, run each on synthetic input, and record the time and the errors found by the check step."
+ },
+ "2": {
+  "objectives": [
+   "Apply sales workflows that keep the seller in the decision.",
+   "Quote evidence for every qualifying score.",
+   "Keep every promise to the approved terms."
+  ],
+  "takeaways": [
+   "Qualification scores need quoted evidence; missing evidence scores zero.",
+   "Proposals take prices and dates only from the approved sheet.",
+   "Win and loss coding needs a quote from the notes."
+  ],
+  "assignment": "Run the lead-scoring workflow on ten synthetic enquiries and check every score against its quoted evidence."
+ },
+ "3": {
+  "objectives": [
+   "Produce marketing drafts from supplied facts only.",
+   "Flag any claim that is not in the facts.",
+   "Review every draft before publication."
+  ],
+  "takeaways": [
+   "Drafts use only the facts supplied; anything else is marked MISSING.",
+   "Campaign rates are recalculated from supplied figures.",
+   "Alt text describes only what is visible."
+  ],
+  "assignment": "Create three drafts from one synthetic fact sheet, then list every claim and mark its source."
+ },
+ "4": {
+  "objectives": [
+   "Answer routine customer questions from approved answers.",
+   "Escalate anything outside the approved answers.",
+   "Summarise cases for managers with quoted facts."
+  ],
+  "takeaways": [
+   "No approved answer means escalation, not invention.",
+   "Refund and eligibility decisions follow the written policy and go to a person.",
+   "Quote the customer's own words for any claim about them."
+  ],
+  "assignment": "Write five approved answers from a synthetic policy. Test ten synthetic messages and record which ones escalated and why."
+ },
+ "5": {
+  "objectives": [
+   "Match invoices to purchase orders line by line.",
+   "Recalculate every total and difference.",
+   "Keep payment approvals with a person."
+  ],
+  "takeaways": [
+   "A line matches only when item, quantity and price agree.",
+   "Payment runs are checked by a person; the tool releases nothing.",
+   "Subscriptions are costed annually with arithmetic shown."
+  ],
+  "assignment": "Run the three-way match on ten synthetic invoice lines and recalculate every difference by hand."
+ },
+ "6": {
+  "objectives": [
+   "Calculate reorder points from documented lead times.",
+   "Reconcile stock counts to the system.",
+   "Track supplier performance from counts."
+  ],
+  "takeaways": [
+   "Reorder points are recalculated, and missing values are listed, not estimated.",
+   "Count differences are valued at unit cost before any adjustment.",
+   "Small-sample supplier rates are marked as such."
+  ],
+  "assignment": "Calculate reorder points for five synthetic items and reconcile one synthetic count, showing the arithmetic."
+ },
+ "7": {
+  "objectives": [
+   "Support onboarding and handovers with written checklists.",
+   "Keep leave and policy answers tied to the handbook.",
+   "Keep people decisions with managers."
+  ],
+  "takeaways": [
+   "Onboarding and handover checklists come from your own steps only.",
+   "Policy answers quote the handbook or say NOT COVERED.",
+   "Tools never draft performance judgements or pay decisions."
+  ],
+  "assignment": "Write an onboarding checklist for one role and test a handover note using a synthetic shift log."
+ },
+ "8": {
+  "objectives": [
+   "Recalculate every total the tool reports.",
+   "Use a locked formula structure for shared sheets.",
+   "Describe data and metrics with owners and definitions."
+  ],
+  "takeaways": [
+   "Recalculate every total; tools misadd.",
+   "Blank cells are checked before a formula is trusted.",
+   "A KPI without a definition and an owner is not a KPI."
+  ],
+  "assignment": "Review a synthetic sheet's formulas, list each issue found, and fix one with a recalculated check."
+ },
+ "9": {
+  "objectives": [
+   "Map each automation to trigger, check, action and log.",
+   "Mark every human approval point.",
+   "Test each automation with the standard cases."
+  ],
+  "takeaways": [
+   "An automation without a log and a switch-off step is not finished.",
+   "AI steps in automations always have a validation rule and a review queue.",
+   "Tests cover normal, missing, duplicate and human-route cases."
+  ],
+  "assignment": "Write a workflow card for one synthetic automation and list its test cases before any build."
+ },
+ "10": {
+  "objectives": [
+   "Compare options only from pages you have read.",
+   "Keep decision memos with sourced facts.",
+   "Plan a quarter with objectives that have measurable key results."
+  ],
+  "takeaways": [
+   "Every competitor claim traces to a copied line with a date.",
+   "Recommendations are labelled as the owner's decision.",
+   "Targets not supported by data are marked TO CONFIRM."
+  ],
+  "assignment": "Write a one-page decision memo using three synthetic facts, each with a source, and mark the recommendation as the owner's decision."
+ },
+ "11": {
+  "objectives": [
+   "Score candidate workflows by runs, minutes, error cost and data tier.",
+   "Place workflows into waves with a written rule.",
+   "Start one workflow at a time."
+  ],
+  "takeaways": [
+   "Hours a month is a ceiling, not a promised saving.",
+   "High volume does not cancel high data sensitivity or high error cost.",
+   "One new workflow at a time, four weeks each, with a written decision."
+  ],
+  "assignment": "Score five workflows from your own work using the four numbers and a rule you write first, then name the one you will start with."
+ },
+ "12": {
+  "objectives": [
+   "Build a 20-case test set with four case types.",
+   "Write the pass rule and the critical failures before the first run.",
+   "Read a clean run honestly."
+  ],
+  "takeaways": [
+   "Write expected results and the pass rule before running anything.",
+   "A critical failure outweighs a high pass rate.",
+   "A clean run of 20 lowers worry; it does not prove zero errors."
+  ],
+  "assignment": "Build a 20-case synthetic test set for one workflow, run it on your tool, and fill in the test record."
+ },
+ "13": {
+  "objectives": [
+   "Time manual and AI-assisted runs with the same start and finish.",
+   "Include checking time in the AI-assisted time.",
+   "Test the result against half volume and break-even."
+  ],
+  "takeaways": [
+   "Checking time belongs in the measure.",
+   "A small saving with a high error cost is a weak case.",
+   "Pair every time measure with an error measure."
+  ],
+  "assignment": "Time five manual and five AI-assisted runs of one workflow, then compute hours saved, net benefit and break-even hours."
+ },
+ "14": {
+  "objectives": [
+   "Label each workflow's input with a data tier.",
+   "Redact with placeholders and keep the table apart.",
+   "Record what your tool's data setting actually says."
+  ],
+  "takeaways": [
+   "Redaction needs a read-through as well as a pattern search.",
+   "One sentence on a vendor page is not a full privacy statement.",
+   "Save outputs only where the input could be saved."
+  ],
+  "assignment": "Redact one synthetic message with a placeholder table, run the pattern search, and record your tool's data setting with the date."
+ },
+ "15": {
+  "objectives": [
+   "Name ten failure modes and the workflows exposed to each.",
+   "Add hidden-instruction cases to test sets.",
+   "Test the checking routine with planted errors."
+  ],
+  "takeaways": [
+   "Fluent output is not evidence of correct output.",
+   "The tool drafts; a person sends, pays and files.",
+   "Improve the check when it misses planted errors."
+  ],
+  "assignment": "Map your live workflows to the failure modes and add one hidden-instruction case to a test set."
+ },
+ "16": {
+  "objectives": [
+   "Keep a register of live workflows with owners and sources.",
+   "Apply a written drift rule.",
+   "Count the cost of the review routine."
+  ],
+  "takeaways": [
+   "A workflow not on the register is not live.",
+   "A written drift rule saves argument on the day.",
+   "Review time is part of the cost of a workflow."
+  ],
+  "assignment": "Create the register for your live workflows and write your drift rule with its date."
+ },
+ "17": {
+  "objectives": [
+   "Write a full workflow card with ten fields.",
+   "Build a prompt from five parts.",
+   "Screen a new task before automating it."
+  ],
+  "takeaways": [
+   "A prompt that cannot fail cannot be tested.",
+   "Adapting a recipe starts with replacing its source.",
+   "Your own cards are not part of the numbered 100."
+  ],
+  "assignment": "Write a full card for one task of your own and have a colleague review it against the five prompt parts."
+ },
+ "18": {
+  "objectives": [
+   "Place a person check between every two chained workflows.",
+   "Mark decisions that stay with people.",
+   "Test a chain end to end with a planted error."
+  ],
+  "takeaways": [
+   "A step never reads the unchecked output of the step before it.",
+   "Checks stop errors multiplying along a chain.",
+   "Money, people and contract decisions are human arrows."
+  ],
+  "assignment": "Draw one chain from your own work with its checks and test it with one planted error."
+ },
+ "19": {
+  "objectives": [
+   "Apply the selection, testing and measuring methods to fresh numbers.",
+   "Check each answer by hand.",
+   "Judge small-sample results with care."
+  ],
+  "takeaways": [
+   "Work every exercise by hand before reading the key.",
+   "Small samples support cautious conclusions only.",
+   "The arithmetic is easy; the discipline is the point."
+  ],
+  "assignment": "Write three exercises of your own from your business data, with answer keys, and have someone else solve them."
+ }
 }

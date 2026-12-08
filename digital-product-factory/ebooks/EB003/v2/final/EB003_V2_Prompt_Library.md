@@ -1,6 +1,6 @@
 # EB003 V2 Prompt Library (extracted from the book)
 
-Every prompt was copied from the book. None has been run against a live AI service in this environment. Record your own test results. Before pasting any prompt, follow its input-safety line.
+Every prompt was copied from the book. None has been run against a live AI service. Record your own test results. Before pasting any prompt, follow its input-safety line.
 
 ## Prompt 1 (source: ap-A-tutorial.md)
 
@@ -15,7 +15,7 @@ Policy: [paste policy]
 Enquiry: [paste enquiry]
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 2 (source: ch01-admin-and-office.md)
 
@@ -25,7 +25,7 @@ Sort these email subject lines and first lines into five folders: Action today, 
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 3 (source: ch01-admin-and-office.md)
 
@@ -35,7 +35,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 4 (source: ch01-admin-and-office.md)
 
@@ -44,7 +44,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Here are my calendar events for the week (plain text below). List: 1) day-by-day summary, 2) overlapping events, 3) total hours in meetings per day. Show arithmetic for totals. Events: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 5 (source: ch01-admin-and-office.md)
 
@@ -54,7 +54,7 @@ Create a 45-minute meeting agenda from these open issues (owner and age given). 
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 6 (source: ch01-admin-and-office.md)
 
@@ -64,7 +64,7 @@ From the receipt list below, create a table: Date, Supplier, Amount, Purpose, Mi
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 7 (source: ch01-admin-and-office.md)
 
@@ -73,7 +73,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 In the contract text below, find clauses about: payment terms, termination, liability limits, and governing law. For each: clause number, a verbatim quote of up to 40 words, and the words "FOR PROFESSIONAL REVIEW". Do not interpret or advise. Contract: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 8 (source: ch01-admin-and-office.md)
 
@@ -82,7 +82,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Write a job description from this brief only: [paste five bullets]. Sections: Purpose, Responsibilities, Essential skills, Desirable skills, Working arrangement. Do not add requirements not in the brief. Use inclusive language and plain English.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 9 (source: ch01-admin-and-office.md)
 
@@ -91,7 +91,7 @@ Our convention: YYYY-MM-DD_Client_Document-type_vN. Check each file name below. 
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 10 (source: ch01-admin-and-office.md)
 
@@ -101,7 +101,7 @@ Create a monthly checklist for this task: [describe]. Each line: step, owner, du
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 11 (source: ch01-admin-and-office.md)
 
@@ -111,7 +111,7 @@ From the items below, produce a digest with three sections: Decisions needed, De
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 12 (source: ch02-sales.md)
 
@@ -120,7 +120,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Score this enquiry on four criteria from the rubric below (0, 1 or 2 each). For each score, quote the words from the enquiry that justify it. If there is no evidence, score 0 and write "no evidence". Rubric: [paste]. Enquiry: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 13 (source: ch02-sales.md)
 
@@ -129,7 +129,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Write a proposal from the scope template and client inputs below. Use only these. Keep the headings: Background, Scope, Exclusions, Timeline, Price (as given), Next step. If a field is missing, write "TO CONFIRM". Template: [paste] Inputs: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 14 (source: ch02-sales.md)
 
@@ -140,7 +140,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 15 (source: ch02-sales.md)
 
@@ -150,7 +150,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 16 (source: ch02-sales.md)
 
@@ -159,7 +159,7 @@ Compare these three quote options. Table: option name, included items, excluded 
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 17 (source: ch02-sales.md)
 
@@ -168,7 +168,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Code each deal's outcome reason using only this list: price, timing, fit, competitor, no response, other, unknown. For each, quote the note text that supports the code. Deals: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 18 (source: ch02-sales.md)
 
@@ -178,7 +178,7 @@ Write a re-engagement message under 70 words for this lead. Refer only to the or
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 19 (source: ch02-sales.md)
 
@@ -189,7 +189,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 20 (source: ch02-sales.md)
 
@@ -199,7 +199,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 21 (source: ch02-sales.md)
 
@@ -209,7 +209,7 @@ Create a case-study outline from this project record: Challenge, Approach, Work 
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 22 (source: ch03-marketing.md)
 
@@ -218,7 +218,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Create an article outline using these keywords and key points only: Keywords: [paste]. Key points: [paste]. Give 5–7 headings with two sub-points each. Do not add facts. Mark any heading that has no supplied point as "NEEDS POINT".
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 23 (source: ch03-marketing.md)
 
@@ -228,7 +228,7 @@ Write a product description of 60–90 words from this specification sheet only.
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 24 (source: ch03-marketing.md)
 
@@ -239,7 +239,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 25 (source: ch03-marketing.md)
 
@@ -249,7 +249,7 @@ Draft a newsletter with these sections in order: Opening (2 sentences), Updates 
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 26 (source: ch03-marketing.md)
 
@@ -259,7 +259,7 @@ Write 5 headlines (max 30 characters each) and 5 descriptions (max 90 characters
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 27 (source: ch03-marketing.md)
 
@@ -268,7 +268,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 I sell: [one-sentence description]. For each keyword below, mark RELEVANT, UNCLEAR or IRRELEVANT, with a one-line reason. Do not add search volumes or costs. Keywords: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 28 (source: ch03-marketing.md)
 
@@ -278,7 +278,7 @@ Write alt text of up to 125 characters for each image description below. Describ
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 29 (source: ch03-marketing.md)
 
@@ -288,7 +288,7 @@ Rewrite this section to half its length. List the facts in the original first, t
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 30 (source: ch03-marketing.md)
 
@@ -298,7 +298,7 @@ Write a reply to this review in under 80 words. Thank the reviewer. If a concern
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 31 (source: ch03-marketing.md)
 
@@ -308,7 +308,7 @@ From these campaign figures, produce: cost per click, click-through rate, cost p
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 32 (source: ch04-customer-service.md)
 
@@ -319,7 +319,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 33 (source: ch04-customer-service.md)
 
@@ -328,7 +328,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Write a reply under 80 words using only these order fields: [paste]. If expected date is blank, say it is not yet confirmed. Do not estimate any date.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 34 (source: ch04-customer-service.md)
 
@@ -338,7 +338,7 @@ Policy: [paste]. Request: [paste]. Classify as ELIGIBLE, NOT ELIGIBLE or NEEDS R
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 35 (source: ch04-customer-service.md)
 
@@ -348,7 +348,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 36 (source: ch04-customer-service.md)
 
@@ -357,7 +357,7 @@ Create a handoff note from this transcript with four lines: Issue, Tried so far,
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 37 (source: ch04-customer-service.md)
 
@@ -367,7 +367,7 @@ Code each comment with one code from this list only: delivery, product, price, s
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 38 (source: ch04-customer-service.md)
 
@@ -377,7 +377,7 @@ Explain this refund policy in plain English in under 150 words. List each condit
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 39 (source: ch04-customer-service.md)
 
@@ -387,7 +387,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 40 (source: ch04-customer-service.md)
 
@@ -397,7 +397,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 41 (source: ch04-customer-service.md)
 
@@ -406,7 +406,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Create a one-page setup guide with numbered steps from these manual sections only. Keep every safety warning exactly as written. Mark any step that is missing from the manual as "NOT IN MANUAL". Sections: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 42 (source: ch05-finance.md)
 
@@ -415,7 +415,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Compare these invoice lines with the purchase order lines. For each item: MATCHED, QUANTITY DIFFERS or PRICE DIFFERS, with both values and the difference (show arithmetic). Invoice: [paste] Purchase order: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 43 (source: ch05-finance.md)
 
@@ -424,7 +424,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Write three payment reminders for invoice [number], amount [amount and currency], due [date]. Stage 1 friendly (after 1 day), Stage 2 firm (after 7 days), Stage 3 final notice (after 14 days). Under 80 words each. Do not add late fees or interest unless these terms say so: [paste or NONE].
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 44 (source: ch05-finance.md)
 
@@ -434,7 +434,7 @@ Chart of accounts: [paste list]. For each supplier below, suggest one account fr
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 45 (source: ch05-finance.md)
 
@@ -444,7 +444,7 @@ Budget and actual by line (table below). List the three largest variances (actua
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 46 (source: ch05-finance.md)
 
@@ -454,7 +454,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 47 (source: ch05-finance.md)
 
@@ -463,7 +463,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Quoted price: [amount]. Direct costs: [list with amounts]. Calculate total direct cost, gross margin amount, and gross margin percentage (show arithmetic). State BELOW FLOOR if the margin is under [your floor]%. Do not suggest a price.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 48 (source: ch05-finance.md)
 
@@ -473,7 +473,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 49 (source: ch05-finance.md)
 
@@ -483,7 +483,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 50 (source: ch05-finance.md)
 
@@ -493,7 +493,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 51 (source: ch05-finance.md)
 
@@ -503,7 +503,7 @@ From these recurring charges, list each with monthly amount, annual amount (mont
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 52 (source: ch06-operations-and-inventory.md)
 
@@ -513,7 +513,7 @@ For each item, calculate reorder point = (average weekly use × lead time in wee
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 53 (source: ch06-operations-and-inventory.md)
 
@@ -523,7 +523,7 @@ Compare these supplier quotes for an order of [quantity] units. For each: unit p
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 54 (source: ch06-operations-and-inventory.md)
 
@@ -533,7 +533,7 @@ For each item: system quantity, counted quantity, difference (counted minus syst
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 55 (source: ch06-operations-and-inventory.md)
 
@@ -542,7 +542,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Schedule these orders on a line with capacity [units per day]. Keep each day within capacity. Meet each due date where possible; list any order that cannot be met with the reason. Orders: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 56 (source: ch06-operations-and-inventory.md)
 
@@ -552,7 +552,7 @@ Convert these delivery exception notes into a log with columns: Date, Order, Exc
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 57 (source: ch06-operations-and-inventory.md)
 
@@ -562,7 +562,7 @@ Turn these observed steps into a numbered work instruction. After each step, add
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 58 (source: ch06-operations-and-inventory.md)
 
@@ -571,7 +571,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Create a quality check sheet from these inspection points: [paste]. Columns: Point, Standard, Pass (tick), Fail (tick), Notes. Do not add points that are not in the list.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 59 (source: ch06-operations-and-inventory.md)
 
@@ -580,7 +580,7 @@ Check these shipping addresses for missing fields (street, city, postal code, co
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 60 (source: ch06-operations-and-inventory.md)
 
@@ -590,7 +590,7 @@ Route each returned item to RESALE, REPAIR or DISPOSE using only the condition n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 61 (source: ch06-operations-and-inventory.md)
 
@@ -600,7 +600,7 @@ For each supplier: on-time rate (on-time deliveries divided by total deliveries)
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 62 (source: ch07-team-and-hr.md)
 
@@ -609,7 +609,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Create an onboarding checklist for a new team member. Use only these steps: [paste]. Columns: Day, Step, Owner, Done (tick). Mark any legal or payroll step as "PROFESSIONAL REVIEW".
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 63 (source: ch07-team-and-hr.md)
 
@@ -620,7 +620,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 64 (source: ch07-team-and-hr.md)
 
@@ -630,7 +630,7 @@ From this shift log, write a handover note with three sections: Done, Open (with
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 65 (source: ch07-team-and-hr.md)
 
@@ -641,7 +641,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 66 (source: ch07-team-and-hr.md)
 
@@ -652,7 +652,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 67 (source: ch07-team-and-hr.md)
 
@@ -662,7 +662,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 68 (source: ch07-team-and-hr.md)
 
@@ -672,7 +672,7 @@ Answer this question using only the handbook section below. Quote the sentence y
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 69 (source: ch07-team-and-hr.md)
 
@@ -682,7 +682,7 @@ Write an internal announcement under 150 words. Sections: What changes, Why, Eff
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 70 (source: ch07-team-and-hr.md)
 
@@ -691,7 +691,7 @@ Write a recognition message under 60 words for this result. Name the action and 
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 71 (source: ch07-team-and-hr.md)
 
@@ -701,7 +701,7 @@ Build a skills matrix from this input: tasks in rows, people in columns, levels 
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 72 (source: ch08-data-and-reporting.md)
 
@@ -712,7 +712,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 73 (source: ch08-data-and-reporting.md)
 
@@ -721,7 +721,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Describe a pivot table with rows [field], columns [field], values [sum of field]. Add a check formula that compares the grand total with the raw column total and shows the difference. Headers and sample rows: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 74 (source: ch08-data-and-reporting.md)
 
@@ -731,7 +731,7 @@ From these metrics (current and previous), write three sentences: the largest pe
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 75 (source: ch08-data-and-reporting.md)
 
@@ -742,7 +742,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 76 (source: ch08-data-and-reporting.md)
 
@@ -752,7 +752,7 @@ From these response counts (per option, with total responses), calculate each pe
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 77 (source: ch08-data-and-reporting.md)
 
@@ -762,7 +762,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 78 (source: ch08-data-and-reporting.md)
 
@@ -772,7 +772,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 79 (source: ch08-data-and-reporting.md)
 
@@ -782,7 +782,7 @@ Calculate the average of these values. List each value that differs from the ave
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 80 (source: ch08-data-and-reporting.md)
 
@@ -792,7 +792,7 @@ Create a one-page monthly report from these approved figures. Sections: Headline
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 81 (source: ch08-data-and-reporting.md)
 
@@ -802,7 +802,7 @@ Review these spreadsheet formulas. List any that: reference a blank cell, contai
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 82 (source: ch09-automation-and-integration.md)
 
@@ -811,7 +811,7 @@ Design an automation card for a form-to-spreadsheet intake. Fields: [list]. Requ
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 83 (source: ch09-automation-and-integration.md)
 
@@ -821,7 +821,7 @@ Classify this message into one category from: [list]. If unsure, choose TRIAGE. 
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 84 (source: ch09-automation-and-integration.md)
 
@@ -830,7 +830,7 @@ Write a reminder message under 40 words for this deadline. Use only these facts:
 Use synthetic or redacted data only: remove names, contact details and account numbers first.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 85 (source: ch09-automation-and-integration.md)
 
@@ -840,7 +840,7 @@ List the placeholders in this template and the record field each should use. Fla
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 86 (source: ch09-automation-and-integration.md)
 
@@ -851,7 +851,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 87 (source: ch09-automation-and-integration.md)
 
@@ -861,7 +861,7 @@ Use synthetic or redacted data only: remove names, contact details and account n
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 88 (source: ch09-automation-and-integration.md)
 
@@ -870,7 +870,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Write an error alert design for this automation: [describe]. Include: failure conditions, alert recipient role, alert message template under 40 words, first action for the recipient. Do not invent failure conditions not described.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 89 (source: ch09-automation-and-integration.md)
 
@@ -880,7 +880,7 @@ For these systems and data: [list], create a backup checklist: system, data to b
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 90 (source: ch09-automation-and-integration.md)
 
@@ -890,7 +890,7 @@ For this workflow: [describe trigger and actions], write test cases in a table: 
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 91 (source: ch09-automation-and-integration.md)
 
@@ -899,7 +899,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Create a one-page workflow card from this description: [paste]. Headings: Purpose, Owner, Trigger, Steps, Approval points, Data used, Log location, How to switch off. Mark any unknown item as TO CONFIRM.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 92 (source: ch10-strategy-and-planning.md)
 
@@ -908,7 +908,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 Using only the copied lines below (with URLs and dates), build a comparison table: competitor, feature, what the page states. Mark anything not stated as NOT STATED. Do not add any information from memory. Copied lines: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 93 (source: ch10-strategy-and-planning.md)
 
@@ -917,7 +917,7 @@ Input safety: use synthetic or redacted text only. Remove names, contact details
 From these notes, build a SWOT. Each point must include the line number of the note it comes from. Do not add points without a note. Notes: [paste]
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 94 (source: ch10-strategy-and-planning.md)
 
@@ -927,7 +927,7 @@ Design a pricing test: current price [amount], test price [amount], sample rule 
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 95 (source: ch10-strategy-and-planning.md)
 
@@ -937,7 +937,7 @@ Draft three objectives from these priorities: [paste]. For each, two key results
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 96 (source: ch10-strategy-and-planning.md)
 
@@ -947,7 +947,7 @@ From these risks, create a register: risk, cause (from the description), likelih
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 97 (source: ch10-strategy-and-planning.md)
 
@@ -958,7 +958,7 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 98 (source: ch10-strategy-and-planning.md)
 
@@ -968,7 +968,7 @@ Write a decision memo with headings: Decision needed, Options, Facts (each with 
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 99 (source: ch10-strategy-and-planning.md)
 
@@ -978,7 +978,7 @@ Order this backlog into quarters with an effort limit of [number] per quarter. S
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 100 (source: ch10-strategy-and-planning.md)
 
@@ -987,7 +987,7 @@ Create a market-entry checklist for a small business selling to [market]. List t
 Mark any statement you cannot match to the input above as NOT IN INPUT.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
 
 ## Prompt 101 (source: ch10-strategy-and-planning.md)
 
@@ -998,4 +998,37 @@ Mark any statement you cannot match to the input above as NOT IN INPUT.
 Return the answer as short labelled sections, in plain text.
 ```
 
-Status: UNTESTED in this environment.
+Status: UNTESTED.
+
+## Prompt 102 (source: ch12-testing-a-workflow.md)
+
+```
+Use synthetic or redacted data only. Do not use real names, contact details or account numbers.
+I run this workflow: [describe the workflow in two sentences]. Write 20 invented test cases for it as a table with columns: Case number, Type, Input text, Expected result. Types and counts: 10 Normal, 4 Missing (the input does not contain the answer), 3 Edge, 3 Out of scope. Each input must be under 60 words. After the table, list any case where the expected result is a matter of judgement, so I can check it myself.
+```
+
+Status: UNTESTED.
+
+## Prompt 103 (source: ch14-data-hygiene.md)
+
+```
+Use synthetic or redacted data only. This text was meant to be redacted before pasting: [paste the redacted text]. List every item that could still identify a person, a business or an account: names, contact details, numbers, addresses, job titles, rare details. Return a table with columns: Item, Reason. If you find none, write NONE FOUND. Do not rewrite the text. If you cannot tell whether an item identifies someone, list it and write UNSURE.
+```
+
+Status: UNTESTED.
+
+## Prompt 104 (source: ch16-running-and-maintaining.md)
+
+```
+Use synthetic or redacted data only. From the workflow register below, list each workflow with its next test date, next spot-check date and owner. Return a table with columns: Workflow, Owner, Next test, Next spot check, Overdue (yes or no). Use only the dates in the register and today's date, [today's date]. If a date is missing, write MISSING and do not guess. Register: [paste]
+```
+
+Status: UNTESTED.
+
+## Prompt 105 (source: ch17-adapting-and-writing-cards.md)
+
+```
+Use synthetic or redacted data only. Review the workflow card below against this list: trigger stated, steps numbered, check stated in terms of a source, one measure, prompt contains an input-safety line, a task limit, a source boundary, an output format and a verification rule. Return a table with columns: Item, Present (yes or no), Quote from the card, Gap. Do not rewrite the card. If an item is missing, write MISSING in the Quote column. Card: [paste]
+```
+
+Status: UNTESTED.

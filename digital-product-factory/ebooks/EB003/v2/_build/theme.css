@@ -46,3 +46,10 @@ nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-si
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
 /* Allow long unbreakable tokens (file paths, formulas) to wrap so Chromium does not shrink the page. */
 p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+
+p:has(+ ol),p:has(+ ul),p:has(+ table){break-after:avoid;page-break-after:avoid}
+h1,.chapter-tag{break-after:avoid;page-break-after:avoid}
+h1{break-inside:avoid;page-break-inside:avoid}
+.chapter-tag{display:block;width:max-content}
+table:has(tbody tr:nth-child(-n+6):last-child){break-inside:avoid;page-break-inside:avoid}
+.example{break-inside:auto;page-break-inside:auto}

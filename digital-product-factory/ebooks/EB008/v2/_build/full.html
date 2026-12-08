@@ -69,6 +69,11 @@ nav#TOC>ul>li{margin:3pt 0;font-family:"Helvetica Neue",Arial,sans-serif;font-si
 nav#TOC ul ul{margin-left:12pt;font-size:8.6pt}
 
 p, li, td, th, h1, h2, h3, h4, blockquote, figcaption {overflow-wrap:anywhere}
+p:has(+ ol),p:has(+ ul),p:has(+ table){break-after:avoid;page-break-after:avoid}
+h1,.chapter-tag{break-after:avoid;page-break-after:avoid}
+h1{break-inside:avoid;page-break-inside:avoid}
+.chapter-tag{display:block;width:max-content}
+table:has(tbody tr:nth-child(-n+6):last-child){break-inside:avoid;page-break-inside:avoid}
 </style>
 </head>
 <body>
@@ -99,11 +104,36 @@ and Thinking with Tools</a></li>
 Skills</a></li>
 <li><a href="#chapter-10-the-monthly-review-and-the-90-day-system" id="toc-chapter-10-the-monthly-review-and-the-90-day-system">Chapter 10:
 The Monthly Review and the 90-Day System</a></li>
+<li><a href="#chapter-11-weekly-planning-with-a-capacity-budget" id="toc-chapter-11-weekly-planning-with-a-capacity-budget">Chapter 11:
+Weekly Planning with a Capacity Budget</a></li>
+<li><a href="#chapter-12-prioritisation-frameworks-with-worked-scoring" id="toc-chapter-12-prioritisation-frameworks-with-worked-scoring">Chapter
+12: Prioritisation Frameworks with Worked Scoring</a></li>
+<li><a href="#chapter-13-meetings-agendas-minutes-and-follow-up" id="toc-chapter-13-meetings-agendas-minutes-and-follow-up">Chapter 13:
+Meetings, Agendas, Minutes and Follow-Up</a></li>
+<li><a href="#chapter-14-inbox-email-and-document-triage" id="toc-chapter-14-inbox-email-and-document-triage">Chapter 14: Inbox,
+Email and Document Triage</a></li>
+<li><a href="#chapter-15-the-decision-journal" id="toc-chapter-15-the-decision-journal">Chapter 15: The Decision
+Journal</a></li>
+<li><a href="#chapter-16-research-and-reading-with-verification-habits" id="toc-chapter-16-research-and-reading-with-verification-habits">Chapter
+16: Research and Reading with Verification Habits</a></li>
+<li><a href="#chapter-17-delegation-and-handover-templates" id="toc-chapter-17-delegation-and-handover-templates">Chapter 17:
+Delegation and Handover Templates</a></li>
+<li><a href="#chapter-18-focus-time-budgeting" id="toc-chapter-18-focus-time-budgeting">Chapter 18: Focus-Time
+Budgeting</a></li>
+<li><a href="#chapter-19-review-rituals-and-a-scorecard" id="toc-chapter-19-review-rituals-and-a-scorecard">Chapter 19: Review
+Rituals and a Scorecard</a></li>
+<li><a href="#chapter-20-prompt-recipes-and-safe-data-rules" id="toc-chapter-20-prompt-recipes-and-safe-data-rules">Chapter 20:
+Prompt Recipes and Safe-Data Rules</a></li>
+<li><a href="#chapter-21-four-fictional-founders-worked-through" id="toc-chapter-21-four-fictional-founders-worked-through">Chapter 21:
+Four Fictional Founders, Worked Through</a></li>
+<li><a href="#chapter-22-exercises-with-answer-keys" id="toc-chapter-22-exercises-with-answer-keys">Chapter 22: Exercises
+with Answer Keys</a></li>
 <li><a href="#appendix-visual-guides" id="toc-appendix-visual-guides">Appendix: Visual Guides</a></li>
 <li><a href="#appendix-a-practical-tutorial" id="toc-appendix-a-practical-tutorial">Appendix A: Practical
 Tutorial</a></li>
 <li><a href="#appendix-b-case-studies-hypothetical" id="toc-appendix-b-case-studies-hypothetical">Appendix B: Case Studies
 (Hypothetical)</a></li>
+<li><a href="#appendix-c-plain-templates" id="toc-appendix-c-plain-templates">Appendix C: Plain Templates</a></li>
 <li><a href="#references" id="toc-references">References</a></li>
 <li><a href="#glossary" id="toc-glossary">Glossary</a></li>
 </ul>
@@ -120,6 +150,20 @@ structure.</p>
 <p><strong>How to use it.</strong> Start with the time audit in Chapter
 2, then build the capture and triage system in Chapters 3–4. Use the
 focus and review chapters to keep it running.</p>
+<p><strong>What the expanded edition adds.</strong> Part V (Chapters 11
+to 20) turns the system into weekly, monthly and quarterly working
+routines: a weekly capacity budget, prioritisation scoring, meetings,
+inbox and document triage, a decision journal, research with
+verification, delegation and handover, focus-time budgeting, review
+rituals and prompt recipes. Part VI (Chapters 21 and 22) works four
+fictional founders through the methods and gives twenty exercises with
+answer keys. Appendix C holds plain templates. All figures in examples
+are invented and were calculated and checked.</p>
+<p><strong>About this edition.</strong> This edition was written with AI
+assistance. It is general educational guidance, not legal, financial,
+health or other professional advice, and it has not been reviewed by a
+licensed professional. Check any rule, price or feature on the official
+source before you rely on it.</p>
 <h2 id="how-to-read-the-colour-system">How to read the colour
 system</h2>
 <div class="objectives">
@@ -150,18 +194,17 @@ record is given.</p>
 <h2 id="testing-status-of-this-edition">Testing status of this
 edition</h2>
 <p>Prompts in this edition have <strong>not</strong> been run against
-live AI services. Each is marked untested. Record your own results on
-the test-tracking sheet supplied with the book.</p>
+live AI services. Each is marked untested. Record your own results in a
+simple table: prompt, tool, date, result, corrections made.</p>
 <h1 id="copyright-and-disclaimer">Copyright and disclaimer</h1>
 <p>Copyright © 2026. All rights reserved. No part of this publication
 may be reproduced for resale. Personal use of the templates in this book
-is permitted.</p>
-<p>General educational guidance on personal productivity. This book is
-not medical, psychological or occupational health advice. If work
-pressure affects your health or wellbeing, speak to a qualified health
-professional.</p>
-<p><em>Author: Sharayu Gaigole. Publishing imprint: pending owner
-decision.</em></p>
+is permitted. Author: Sharayu Gaigole.</p>
+<p>General educational guidance on personal productivity, written with
+AI assistance. This book is not medical, psychological, occupational
+health, legal, financial or other professional advice, and it has not
+been reviewed by a licensed professional. If work pressure affects your
+health or wellbeing, speak to a qualified health professional.</p>
 <section id="chapter-1-why-productivity-systems-fail" class="part-royal">
 <h1>Chapter 1: Why Productivity Systems Fail</h1>
 <div class="chapter-tag">
@@ -177,7 +220,7 @@ decision.</em></p>
 <li>Use one capture inbox.</li>
 </ul>
 </div>
-<p>Most entrepreneurs who struggle with productivity do not lack tools.
+<p>Many entrepreneurs who struggle with productivity do not lack tools.
 They have a calendar, a task app, a notes app, a chat assistant and
 several inboxes, and still feel that every day is reactive. Adding
 another tool usually adds another place to look. This chapter explains
@@ -316,9 +359,9 @@ for a week, applying the four outcomes.</p>
 </div>
 <p>You cannot manage time you have not measured. A time audit records
 where your working hours actually go over a set period, usually one
-week. It usually surprises people: the time spent on email and messages
-is often larger than expected, and creative or strategic work is
-smaller. The audit gives you the baseline for every change in this
+week. Many people find a gap between the week they believe they had and
+the week they logged, but only your own log can tell you what yours
+looks like. The audit gives you the baseline for every change in this
 book.</p>
 <h2 id="how-to-run-a-one-week-audit">How to run a one-week audit</h2>
 <ol type="1">
@@ -664,12 +707,13 @@ each outcome.</p>
 <li>Write interruption rules and share them.</li>
 </ul>
 </div>
-<p>Focus is the ability to work on one thing without switching. Each
-switch costs attention, and the cost is hard to see because the work
-still gets done, slowly. This chapter shows how to protect focus blocks,
-plan energy across the day, and handle interruptions from messages and
-people. It is a method you can adapt to your own work, not a fixed
-schedule.</p>
+<p>Focus is the ability to work on one thing without switching. Many
+people find that switching between tasks slows their work, and the cost
+is hard to see because the work still gets done. Chapter 18 shows how to
+count switches in your own week and test this for yourself. This chapter
+shows how to protect focus blocks, plan energy across the day, and
+handle interruptions from messages and people. It is a method you can
+adapt to your own work, not a fixed schedule.</p>
 <h2 id="focus-blocks">Focus blocks</h2>
 <p>A focus block is a period of protected time for one task from your
 three must-finish items. During a block: notifications for messages are
@@ -1156,11 +1200,11 @@ time, and a measure of whether it changed what you do. AI tools can
 explain concepts and create practice exercises, but practice is still
 your own work.</p>
 <h2 id="choose-one-skill-at-a-time">Choose one skill at a time</h2>
-<p>Pick one skill for the next 30 days, from a need you can name: a tool
-you must use, a method a client expects, or a gap you noticed in a
-project. Write the goal as an observable action (“produce a first-draft
-budget in the tool without help”) rather than an intention (“learn
-spreadsheets”).</p>
+<p>Pick one skill for a period you can hold, such as the next 30 days,
+from a need you can name: a tool you must use, a method a client
+expects, or a gap you noticed in a project. Write the goal as an
+observable action (“produce a first-draft budget in the tool without
+help”) rather than an intention (“learn spreadsheets”).</p>
 <h2 id="a-learning-block">A learning block</h2>
 <p>Protect two or three learning blocks a week, of 30 to 45 minutes,
 placed in your higher-energy time if possible. A learning block has one
@@ -1299,10 +1343,11 @@ of piece (Chapter 8). Start one learning goal (Chapter 9).</li>
 <li><strong>Days 76–90:</strong> run the second time audit, compare it
 with the first, and complete the first full monthly review.</li>
 </ul>
-<p>Exit check at day 90: the capture inbox is used every day, triage
-happens on at least 80 percent of working days, at least one focus block
-a day is recorded, and the decision log has entries with review
-dates.</p>
+<p>Suggested exit check at day 90 (the percentages are targets chosen
+for this book, not research findings): the capture inbox is used every
+day, triage happens on at least 80 percent of working days, at least one
+focus block a day is recorded, and the decision log has entries with
+review dates.</p>
 <div class="prompt">
 <div class="box-title">
 <p>Copy-ready prompt — untested in this environment</p>
@@ -1346,6 +1391,3490 @@ choose one change for next month.</p>
 </div>
 </div>
 </section>
+<section id="chapter-11-weekly-planning-with-a-capacity-budget" class="part-emerald">
+<h1>Chapter 11: Weekly Planning with a Capacity Budget</h1>
+<div class="chapter-tag">
+<p>PART V · CHAPTER 11</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Build a weekly capacity budget from scheduled hours.</li>
+<li>Correct your estimates with a ratio from your own record.</li>
+<li>Commit tasks in priority order until the hours run out.</li>
+</ul>
+</div>
+<p>A daily list answers “what next?”. A weekly plan answers a harder
+question: “how much can I honestly promise?” Most plans fail on
+arithmetic before they fail on discipline. The tasks add up to more
+hours than the week contains, and the plan hides it. This chapter shows
+a capacity budget you can build in fifteen minutes, a way to correct
+your own estimates using your own record, and a rule for deciding what
+to defer. All numbers are from a fictional example and are worked out in
+full so you can repeat the method with your own figures.</p>
+<h2 id="step-1-count-the-hours-you-really-have">Step 1: Count the hours
+you really have</h2>
+<p>Start with the scheduled working hours, then subtract what is already
+fixed. Fixed items are the ones you will do whatever else happens:
+meetings on the calendar, a weekly admin slot, and your message windows
+(Chapter 5). What remains is the pool for project work.</p>
+<p>Then take a buffer. A buffer is not slack to be spent; it is the
+allowance for overruns and interruptions that your time audit (Chapter
+2) already shows exist. Twenty percent of the remaining pool is a
+starting value in this chapter, not a rule. Set your own after you have
+three weeks of data.</p>
+<h3 id="worked-example-a-solo-designers-week">Worked example: a solo
+designer’s week</h3>
+<p>A fictional solo designer, Kavya, works five days of eight scheduled
+hours.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Line</th>
+<th>Hours</th>
+<th>How it is worked out</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Scheduled working hours</td>
+<td>40.0</td>
+<td>5 days x 8 hours</td>
+</tr>
+<tr class="even">
+<td>Meetings and calls</td>
+<td>6.0</td>
+<td>From the calendar</td>
+</tr>
+<tr class="odd">
+<td>Admin and finance</td>
+<td>3.0</td>
+<td>Fixed weekly slot</td>
+</tr>
+<tr class="even">
+<td>Message windows</td>
+<td>5.0</td>
+<td>2 windows x 0.5 hour x 5 days</td>
+</tr>
+<tr class="odd">
+<td>Left after fixed items</td>
+<td>26.0</td>
+<td>40.0 - 14.0</td>
+</tr>
+<tr class="even">
+<td>Buffer (20%)</td>
+<td>5.2</td>
+<td>20% of 26.0</td>
+</tr>
+<tr class="odd">
+<td><strong>Plannable hours</strong></td>
+<td><strong>20.8</strong></td>
+<td>26.0 - 5.2</td>
+</tr>
+</tbody>
+</table>
+<p>Her real capacity for project work is 20.8 hours, not 40.</p>
+<h2 id="step-2-correct-your-estimates-with-your-own-record">Step 2:
+Correct your estimates with your own record</h2>
+<p>People tend to estimate the task as it would go if nothing went
+wrong. You can measure your own gap without any theory. For the last few
+finished tasks, write the estimate and the actual hours, then divide the
+total actual by the total estimated.</p>
+<p>Kavya’s last four tasks: estimates 2, 4, 3, 6 hours (total 15);
+actuals 3, 5, 4.5, 8 hours (total 20.5). The ratio is 20.5 divided by
+15, which is 1.37 when rounded to two places. Multiply each new estimate
+by 1.37 before planning.</p>
+<p>Four tasks is a very small sample. Treat the ratio as a working
+figure, update it every month, and do not apply it to a kind of work you
+have never done before. Use a separate ratio for each kind of task once
+you have enough records.</p>
+<h2 id="step-3-fit-the-tasks-in-priority-order">Step 3: Fit the tasks in
+priority order</h2>
+<p>List tasks in the order Chapter 4 and Chapter 12 give them. Add each
+one’s corrected hours to a running total. Commit the task if the total
+stays within the plannable hours; otherwise defer it. Do not skip ahead
+to a smaller task further down to fill the gap; that quietly reorders
+your priorities.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>Estimate (h)</th>
+<th>x 1.37 (h)</th>
+<th>Running total (h)</th>
+<th>Decision</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A. Client proposal</td>
+<td>4</td>
+<td>5.5</td>
+<td>5.5</td>
+<td>Commit</td>
+</tr>
+<tr class="even">
+<td>B. Website fix</td>
+<td>3</td>
+<td>4.1</td>
+<td>9.6</td>
+<td>Commit</td>
+</tr>
+<tr class="odd">
+<td>C. Invoice batch</td>
+<td>2</td>
+<td>2.7</td>
+<td>12.3</td>
+<td>Commit</td>
+</tr>
+<tr class="even">
+<td>D. Workshop slides</td>
+<td>6</td>
+<td>8.2</td>
+<td>20.5</td>
+<td>Commit</td>
+</tr>
+<tr class="odd">
+<td>E. Market research</td>
+<td>5</td>
+<td>6.9</td>
+<td>-</td>
+<td>Defer</td>
+</tr>
+<tr class="even">
+<td>F. Portfolio update</td>
+<td>3</td>
+<td>4.1</td>
+<td>-</td>
+<td>Defer</td>
+</tr>
+</tbody>
+</table>
+<p>She commits A to D for 20.5 hours, with 0.3 hours spare, and defers E
+and F to next week’s list. This is a decision made in advance, on paper,
+instead of a failure discovered on Friday.</p>
+<h3 id="what-the-raw-estimates-would-have-said">What the raw estimates
+would have said</h3>
+<p>With the unadjusted estimates the first five tasks total 20 hours,
+and 20.8 are available, so task E looks as if it fits. Corrected, tasks
+A to E need 27.4 hours. That is 6.6 hours more than the plannable total,
+an overcommitment of 31.7% of the week’s project capacity. The
+correction changes the decision, not only the numbers.</p>
+<h2 id="step-4-write-the-monday-plan">Step 4: Write the Monday plan</h2>
+<p>Write the plan on one page, in this order:</p>
+<ol type="1">
+<li>The plannable hours and the corrected total.</li>
+<li>The committed tasks, each with a day and a focus block (Chapter
+5).</li>
+<li>The deferred tasks, each with the reason, so nobody is
+surprised.</li>
+<li>One person (or one note to yourself) who must be told about any
+deferral that affects a promise.</li>
+</ol>
+<h2 id="step-5-friday-check">Step 5: Friday check</h2>
+<p>On Friday, write the actual hours beside each estimate. Add them to
+your estimate record. The record is the only thing that makes next
+week’s ratio better than a guess. If the actual total is within five
+percent of the plan, leave the buffer alone; if you used the whole
+buffer and more, raise it by five points next week and write the reason
+down.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Check the arithmetic of this weekly capacity plan. Scheduled hours: [number]. Fixed items with hours: [list]. Buffer percentage: [number]. Tasks with estimates and my estimate ratio: [list]. Return a table of plannable hours, each task&#39;s corrected hours, the running total and a commit or defer label. Show every calculation, and mark any number you cannot reproduce from my input as NOT IN INPUT. Do not add tasks or change my order.</code></pre>
+</div>
+<p>Check the table yourself with a calculator. The tool is useful for
+spotting a missed line, not as the source of the figures.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A fictional consultant (“Bram Visser”) planned 38 hours of
+project work every week and finished about 26 in his own log. After he
+built a capacity budget, his plannable hours came to far fewer than 38.
+He now promises clients at most the plannable number of hours per week
+and keeps a short deferred list. Numbers belong to the example
+only.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The plan starts from plannable
+hours, not from scheduled hours.</label></li>
+<li><label><input type="checkbox"></input>Estimates are multiplied by a ratio
+from my own recent tasks.</label></li>
+<li><label><input type="checkbox"></input>Tasks are committed in priority
+order until the hours run out.</label></li>
+<li><label><input type="checkbox"></input>Deferred tasks are written down with
+a reason.</label></li>
+<li><label><input type="checkbox"></input>Actual hours are recorded every
+Friday.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Using the same ratio for every kind of work.</strong></li>
+<li><strong>Filling the gap with a small task further down the
+list.</strong></li>
+<li><strong>Spending the buffer on planned tasks.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Plan from plannable hours, not scheduled hours.</li>
+<li>Your own estimate record is the only honest correction.</li>
+<li>Deferral decided in advance beats failure found on Friday.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Build next week’s capacity budget, correct three estimates with your
+own ratio, and write the commit and defer lists.</p>
+</div>
+</div>
+</section>
+<section id="chapter-12-prioritisation-frameworks-with-worked-scoring" class="part-emerald">
+<h1>Chapter 12: Prioritisation Frameworks with Worked Scoring</h1>
+<div class="chapter-tag">
+<p>PART V · CHAPTER 12</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Score tasks on value, urgency, risk and effort.</li>
+<li>Test the ranking under a second set of weights.</li>
+<li>Keep a not-doing list.</li>
+</ul>
+</div>
+<p>Chapter 4 gave three rules for ranking: deadline, then value, then
+effort. Those rules are enough when you have a handful of items. When
+twenty items compete, and several look equally important, a short
+scoring method makes the reasoning visible and repeatable. This chapter
+builds one from four plain inputs, applies it to nine fictional tasks,
+and shows how sensitive the ranking is to the weights you choose. The
+score is an aid for thinking, not an authority; you may override it, as
+long as you write down why.</p>
+<h2 id="four-inputs-each-on-a-small-scale">Four inputs, each on a small
+scale</h2>
+<p>Score each task on four things. Use whole numbers and keep the scales
+short, because a scale of 1 to 100 only adds false precision.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Input</th>
+<th>Scale</th>
+<th>Question</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Value (V)</strong></td>
+<td>1 to 5</td>
+<td>If this is done well, how much does it move the business?</td>
+</tr>
+<tr class="even">
+<td><strong>Urgency (U)</strong></td>
+<td>1 to 5</td>
+<td>How soon does a real, external deadline or cost arrive?</td>
+</tr>
+<tr class="odd">
+<td><strong>Risk of not doing (R)</strong></td>
+<td>1 to 5</td>
+<td>What goes wrong, and how badly, if it is left?</td>
+</tr>
+<tr class="even">
+<td><strong>Effort (E)</strong></td>
+<td>1, 2, 3 or 5 points</td>
+<td>Up to 1 hour is 1, up to 3 hours is 2, up to 8 hours is 3, more than
+8 is 5.</td>
+</tr>
+</tbody>
+</table>
+<p>Urgency is only about external deadlines and costs. A task is not
+urgent because someone is pressing you; Chapter 5’s urgent list covers
+that case.</p>
+<h2 id="the-score">The score</h2>
+<p><strong>Score = (weight V x V + weight U x U + weight R x R) divided
+by E</strong></p>
+<p>Dividing by effort asks what you get per unit of effort, so a quick,
+useful task rises above a large, useful one, which is what you want when
+choosing what to start. Weight set A, used in the first worked example,
+is V 3, U 2, R 1. The weights express what your business needs this
+month and should be stated before scoring, not adjusted afterwards to
+rescue a favourite.</p>
+<h3 id="worked-example-nine-tasks-two-weight-sets">Worked example: nine
+tasks, two weight sets</h3>
+<p>Weight set B is V 1, U 3, R 1, which you might use in a month where
+deadlines are the main danger. Ties are broken by higher urgency, then
+lower effort.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>V</th>
+<th>U</th>
+<th>R</th>
+<th>E</th>
+<th>Score A</th>
+<th>Rank A</th>
+<th>Score B</th>
+<th>Rank B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Send the overdue quote</td>
+<td>4</td>
+<td>5</td>
+<td>4</td>
+<td>1</td>
+<td>26.0</td>
+<td>1</td>
+<td>23.0</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td>Write a case study</td>
+<td>5</td>
+<td>2</td>
+<td>1</td>
+<td>5</td>
+<td>4.0</td>
+<td>7</td>
+<td>2.4</td>
+<td>8</td>
+</tr>
+<tr class="odd">
+<td>Renew the domain name</td>
+<td>2</td>
+<td>5</td>
+<td>5</td>
+<td>1</td>
+<td>21.0</td>
+<td>2</td>
+<td>22.0</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>Redesign the pricing page</td>
+<td>5</td>
+<td>2</td>
+<td>2</td>
+<td>3</td>
+<td>7.0</td>
+<td>5</td>
+<td>4.3</td>
+<td>5</td>
+</tr>
+<tr class="odd">
+<td>Tidy the shared folders</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>3.0</td>
+<td>9</td>
+<td>2.5</td>
+<td>7</td>
+</tr>
+<tr class="even">
+<td>Answer a supplier query</td>
+<td>2</td>
+<td>4</td>
+<td>2</td>
+<td>1</td>
+<td>16.0</td>
+<td>4</td>
+<td>16.0</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>Fix the broken contact form</td>
+<td>5</td>
+<td>1</td>
+<td>2</td>
+<td>1</td>
+<td>19.0</td>
+<td>3</td>
+<td>10.0</td>
+<td>4</td>
+</tr>
+<tr class="even">
+<td>Learn a new design tool</td>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td>3</td>
+<td>4.0</td>
+<td>8</td>
+<td>2.3</td>
+<td>9</td>
+</tr>
+<tr class="odd">
+<td>Write to ten past clients</td>
+<td>4</td>
+<td>2</td>
+<td>1</td>
+<td>3</td>
+<td>5.7</td>
+<td>6</td>
+<td>3.7</td>
+<td>6</td>
+</tr>
+</tbody>
+</table>
+<p>Under set A the order is: 1. Send the overdue quote, 2. Renew the
+domain name, 3. Fix the broken contact form, 4. Answer a supplier query,
+5. Redesign the pricing page, 6. Write to ten past clients, 7. Write a
+case study, 8. Learn a new design tool, 9. Tidy the shared folders.</p>
+<p>Under set B it becomes: 1. Send the overdue quote, 2. Renew the
+domain name, 3. Answer a supplier query, 4. Fix the broken contact form,
+5. Redesign the pricing page, 6. Write to ten past clients, 7. Tidy the
+shared folders, 8. Write a case study, 9. Learn a new design tool.</p>
+<p>5 of the 9 tasks change position between the two sets. The first
+three under set A are Send the overdue quote, Renew the domain name, Fix
+the broken contact form; under set B they are Send the overdue quote,
+Renew the domain name, Answer a supplier query.</p>
+<h2 id="what-the-sensitivity-test-tells-you">What the sensitivity test
+tells you</h2>
+<p>Check how stable the top of the list is. If the same three tasks lead
+under every sensible weight set, the decision is robust and the debate
+is over. If a task enters or leaves the top three when the weights move,
+the score alone cannot decide it, and you need a human reason. In the
+example, the top three under the two sets share 2 of 3 tasks. Under set
+B, ‘Answer a supplier query’ enters the top three and ‘Fix the broken
+contact form’ leaves it. That is the case where the score cannot decide
+alone: a high-value, low-urgency fix and a low-value, near-deadline
+reply swap places when you move the weight from value to urgency, so you
+need a human reason.</p>
+<p>Always keep the one-line reason. For each of the top five tasks write
+why you scored V, U and R as you did. If you cannot write the reason in
+one line, you do not know the score.</p>
+<h2 id="where-scoring-misleads">Where scoring misleads</h2>
+<ul>
+<li><strong>False precision.</strong> The scores come from judgement. A
+difference of one point in a total is not a difference you can trust;
+treat items within a point or two of each other as tied and choose by
+the Chapter 4 rules.</li>
+<li><strong>Effort inflation.</strong> A task given a large effort so it
+will not be started scores low. Check any task that has sat in the inbox
+for three reviews.</li>
+<li><strong>Missing dependencies.</strong> A task that blocks three
+others should be scored on what it unlocks. Add a note and raise V
+accordingly.</li>
+<li><strong>Scoring only the visible.</strong> Maintenance and
+relationships do not show up as urgent, so they never win a scoring
+round. Reserve a fixed number of hours in the weekly budget (Chapter 11)
+for them and keep them out of the competition.</li>
+</ul>
+<h2 id="the-not-doing-list">The not-doing list</h2>
+<p>A ranking has two ends. Items that score lowest and have scored low
+for three reviews in a row go to a not-doing list with the date and a
+reason. The list is evidence that you chose. Each quarter, scan it once;
+if an item has become urgent, restore it with a fresh score.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here are my tasks with scores for value, urgency, risk and effort, and the weights I chose: [list]. Check my scores for inconsistency only. Return a table of tasks whose scores seem to conflict with each other or with my one-line reasons, and say why in one sentence each. Do not re-score any task, do not change my weights, and mark any claim you cannot match to my input as NOT IN INPUT.</code></pre>
+</div>
+<p>The tool is used as a second reader of your reasoning. The scores
+remain yours.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A fictional bookkeeper (“Imani Okafor”) scored 14 open tasks and
+found that three tasks she had been avoiding all scored in the top five
+once the “risk of not doing” column was added. She started with the
+shortest of the three. The scores did not tell her what to feel; they
+showed her what she had been steering around.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Weights are written down before
+scoring.</label></li>
+<li><label><input type="checkbox"></input>Each of the top five scores has a
+one-line reason.</label></li>
+<li><label><input type="checkbox"></input>The top three were checked under a
+second weight set.</label></li>
+<li><label><input type="checkbox"></input>Items within a point or two are
+treated as tied.</label></li>
+<li><label><input type="checkbox"></input>The not-doing list is reviewed once
+a quarter.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Changing the weights after seeing the result.</strong></li>
+<li><strong>Scoring urgency from who is asking, not from the
+deadline.</strong></li>
+<li><strong>Treating a small score gap as a decision.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>A score is an aid to judgement, not an authority.</li>
+<li>Write the weights before you score.</li>
+<li>Items within a point or two are tied.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Score your ten largest open tasks under two weight sets, write a
+one-line reason for the top five, and start a not-doing list.</p>
+</div>
+</div>
+</section>
+<section id="chapter-13-meetings-agendas-minutes-and-follow-up" class="part-emerald">
+<h1>Chapter 13: Meetings, Agendas, Minutes and Follow-Up</h1>
+<div class="chapter-tag">
+<p>PART V · CHAPTER 13</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Decide whether a topic needs a meeting.</li>
+<li>Write a one-page agenda and minutes that produce actions.</li>
+<li>Cost a recurring meeting in person-hours per decision.</li>
+</ul>
+</div>
+<p>A meeting is a tool for a small number of purposes: making a
+decision, resolving a disagreement, sharing something that needs
+discussion, or building a working relationship. Most other purposes can
+be served by a written message. This chapter gives you a test for
+whether to hold a meeting, a one-page agenda, a minutes format that
+produces actions rather than text, a way to measure what your recurring
+meetings cost, and a safe way to use AI to tidy notes.</p>
+<h2 id="meeting-or-message">Meeting or message?</h2>
+<p>Ask these questions in order. Stop at the first “yes”.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Question</th>
+<th>If yes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Can the topic be settled by one written message and a reply?</td>
+<td>Write the message</td>
+</tr>
+<tr class="even">
+<td>Is it only information going one way?</td>
+<td>Send a short note or recording</td>
+</tr>
+<tr class="odd">
+<td>Does the topic need real-time back and forth, or is there a
+disagreement?</td>
+<td>Hold a meeting</td>
+</tr>
+<tr class="even">
+<td>Does it need a decision from more than one person?</td>
+<td>Hold a meeting, with a named decision-maker</td>
+</tr>
+</tbody>
+</table>
+<p>A meeting without a named decision-maker usually ends in “let’s think
+about it”. Name the person before the invitation goes out.</p>
+<h2 id="the-one-page-agenda">The one-page agenda</h2>
+<p>An agenda earns its place by changing what people prepare. Send it at
+least a day before, when possible, and include four things:</p>
+<ol type="1">
+<li><strong>Purpose in one sentence.</strong> “Decide whether to accept
+the new project.” Not “Discuss the project.”</li>
+<li><strong>Decision or output wanted.</strong> What exists at the end
+that did not exist at the start.</li>
+<li><strong>Items with minutes.</strong> The times add up to the meeting
+length, with a few minutes spare.</li>
+<li><strong>Preparation.</strong> What each person reads or brings, with
+a link.</li>
+</ol>
+<p>If you cannot write the purpose in one sentence, the meeting is not
+ready to be held.</p>
+<h2 id="minutes-that-produce-actions">Minutes that produce actions</h2>
+<p>Minutes are not a transcript. Keep them to one page with five
+headings:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Heading</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Decisions</strong></td>
+<td>What was decided, in one line each, and who decided</td>
+</tr>
+<tr class="even">
+<td><strong>Actions</strong></td>
+<td>Verb-first line, one owner, one due date</td>
+</tr>
+<tr class="odd">
+<td><strong>Open questions</strong></td>
+<td>What remains undecided, and who will bring what, by when</td>
+</tr>
+<tr class="even">
+<td><strong>Next meeting</strong></td>
+<td>Date, or “none needed”</td>
+</tr>
+<tr class="odd">
+<td><strong>Source</strong></td>
+<td>Where the notes came from (your handwritten notes, a shared
+document)</td>
+</tr>
+</tbody>
+</table>
+<p>Send the minutes within 24 hours while memory is fresh. An action
+with no owner or no date is not yet an action; add it to your capture
+inbox (Chapter 3) only after both are filled in.</p>
+<h3 id="worked-example-from-raw-notes-to-actions">Worked example: from
+raw notes to actions</h3>
+<p><em>Fictional raw notes:</em> “Ana to look at the logo files. Decided
+to go with option B for the brochure. Budget still not clear. Ravi sends
+proofs Friday. Maybe move the launch?”</p>
+<p><em>Minutes, as the reader would see them:</em></p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Line</th>
+<th>Owner</th>
+<th>Due</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Decision</td>
+<td>Use option B for the brochure</td>
+<td>Team</td>
+<td>Decided</td>
+</tr>
+<tr class="even">
+<td>Action</td>
+<td>Check the logo files for print resolution</td>
+<td>Ana</td>
+<td>Wednesday</td>
+</tr>
+<tr class="odd">
+<td>Action</td>
+<td>Send the brochure proofs</td>
+<td>Ravi</td>
+<td>Friday</td>
+</tr>
+<tr class="even">
+<td>Open question</td>
+<td>Is the budget confirmed?</td>
+<td>Owner to ask</td>
+<td>Before next meeting</td>
+</tr>
+<tr class="odd">
+<td>Open question</td>
+<td>Move the launch date?</td>
+<td>No owner yet; decide at next meeting</td>
+<td>Next meeting</td>
+</tr>
+</tbody>
+</table>
+<p>Notice what was added: a verb and a measurable check for Ana, a due
+day for the actions, and an owner for the budget question. Notice what
+was not added: any fact that the notes did not contain. “Look at the
+logo files” became “check … for print resolution” only because the
+person who took the notes knows that was the purpose; if you do not
+know, ask.</p>
+<h2 id="the-cost-of-a-recurring-meeting">The cost of a recurring
+meeting</h2>
+<p>The cost is attendance time, whatever hourly value you place on it.
+Multiply people by minutes by occurrences in a month, then divide by the
+decisions the meeting actually produced. Decisions are counted from the
+minutes, not remembered.</p>
+<h3 id="worked-example-a-fictional-four-person-studio">Worked example: a
+fictional four-person studio</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 10%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Meeting</th>
+<th>People</th>
+<th>Minutes</th>
+<th>Per month</th>
+<th>Person-hours</th>
+<th>Decisions</th>
+<th>Hours per decision</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Monday stand-up</td>
+<td>4</td>
+<td>30</td>
+<td>4</td>
+<td>8.0</td>
+<td>1</td>
+<td>8.0</td>
+</tr>
+<tr class="even">
+<td>Client status call</td>
+<td>3</td>
+<td>45</td>
+<td>4</td>
+<td>9.0</td>
+<td>3</td>
+<td>3.0</td>
+</tr>
+<tr class="odd">
+<td>Team catch-up</td>
+<td>4</td>
+<td>60</td>
+<td>4</td>
+<td>16.0</td>
+<td>3</td>
+<td>5.3</td>
+</tr>
+<tr class="even">
+<td>Supplier call</td>
+<td>2</td>
+<td>30</td>
+<td>2</td>
+<td>2.0</td>
+<td>2</td>
+<td>1.0</td>
+</tr>
+<tr class="odd">
+<td>Planning review</td>
+<td>4</td>
+<td>90</td>
+<td>1</td>
+<td>6.0</td>
+<td>5</td>
+<td>1.2</td>
+</tr>
+</tbody>
+</table>
+<p>The meetings use 41.0 person-hours a month for 14 recorded decisions,
+or 2.9 person-hours per decision on average. The Monday stand-up costs
+the most per decision (8.0 person-hours) and the supplier call the least
+(1.0). That does not mean the stand-up is worthless; it exists to share
+information. It does mean the stand-up should be tested: if it is cut
+from 30 to 15 minutes, its monthly cost falls from 8.0 to 4.0
+person-hours, a saving of 4.0 person-hours. If you attend all five
+meetings yourself, they take 11.5 hours a month, which is 7.2% of 160
+scheduled hours.</p>
+<p>Use this table to decide, not to punish. Shorten, merge or move to
+writing the meeting with the highest cost per decision, then measure
+again in a month.</p>
+<h2 id="recording-and-ai-note-takers">Recording and AI note-takers</h2>
+<p>If you record a meeting or use a transcription tool, tell the
+participants first and get their agreement. Rules on recording differ by
+place and by situation, and this book cannot tell you what applies to
+you; ask a qualified professional if the meeting involves clients,
+employees or sensitive topics. Do not paste a transcript with names,
+health or financial details into a tool without checking the tool’s data
+settings and removing what is not needed (Chapter 20).</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Turn these meeting notes into minutes with five headings: Decisions, Actions, Open questions, Next meeting, Source. Each action must have an owner and a due date from the notes; if either is missing, write MISSING and do not guess it. Do not add any fact, name or number that is not in the notes, and mark any line you cannot match to the notes as NOT IN NOTES. Notes: [paste]</code></pre>
+</div>
+<p>Read the output against your own notes line by line before sending
+it. A tool that fills a missing owner with a plausible name has just
+created a false commitment.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A fictional coach (“Tariq Nasser”) added the question “what will
+exist at the end?” to every invitation. Within a month he cancelled two
+recurring calls whose answer was “nothing”, and moved a third to a
+monthly written update.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each meeting passes the
+meeting-or-message test.</label></li>
+<li><label><input type="checkbox"></input>The invitation carries a
+one-sentence purpose and a named decision-maker.</label></li>
+<li><label><input type="checkbox"></input>Minutes go out within 24 hours with
+an owner and a due date for every action.</label></li>
+<li><label><input type="checkbox"></input>Recurring meetings are costed once a
+quarter.</label></li>
+<li><label><input type="checkbox"></input>Participants are told before any
+recording or transcription.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Inviting people to be informed rather than to
+decide.</strong></li>
+<li><strong>Minutes that record talk instead of decisions and
+actions.</strong></li>
+<li><strong>Letting a tool assign owners.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Name the decision-maker before the invitation goes out.</li>
+<li>Every action has one owner and one date.</li>
+<li>Tell people before you record.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>List your recurring meetings, calculate person-hours per decision for
+each, and shorten or replace the most costly one.</p>
+</div>
+</div>
+</section>
+<section id="chapter-14-inbox-email-and-document-triage" class="part-emerald">
+<h1>Chapter 14: Inbox, Email and Document Triage</h1>
+<div class="chapter-tag">
+<p>PART V · CHAPTER 14</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Measure arrivals, handling time and window minutes.</li>
+<li>Test whether your handling capacity covers your arrivals.</li>
+<li>Triage documents with a naming pattern and a check on AI
+summaries.</li>
+</ul>
+</div>
+<p>Chapter 3 made email a source rather than the inbox, and Chapter 4
+set the four outcomes. This chapter applies them to the two streams that
+fill most working days: messages and documents. It adds the arithmetic
+of a backlog, which explains why a pile keeps growing even when you work
+hard, and a safe routine for using AI to summarise what arrives.</p>
+<h2 id="why-the-pile-grows-arrivals-against-handling-capacity">Why the
+pile grows: arrivals against handling capacity</h2>
+<p>An inbox is a queue. If items arrive faster than you handle them, the
+backlog grows by the difference every day, however well you triage.
+Three numbers decide it: arrivals per day, handling time per item, and
+the minutes you give to the queue each day. Measure them for one week by
+counting, not guessing.</p>
+<h3 id="worked-example-a-fictional-shop-owners-message-queue">Worked
+example: a fictional shop owner’s message queue</h3>
+<p>Fictional figures: 55 messages arrive a day. She handles messages in
+two 30-minute windows and takes 1.5 minutes per message, so she can
+handle 40 a day. Each day the backlog grows by 15, and after five
+working days it is 75 messages. Hard work does not fix this; only a
+change to one of the three numbers does.</p>
+<table>
+<colgroup>
+<col style="width: 40%" />
+<col style="width: 13%" />
+<col style="width: 13%" />
+<col style="width: 13%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Scenario</th>
+<th>Arrivals a day</th>
+<th>Handled a day</th>
+<th>Surplus a day</th>
+<th>Days to clear 75</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Today: 2 windows, 1.5 min each, 55 a day</td>
+<td>55</td>
+<td>40</td>
+<td>-15</td>
+<td>never (it keeps growing)</td>
+</tr>
+<tr class="even">
+<td>Add a third 20-minute window</td>
+<td>55</td>
+<td>53</td>
+<td>-2</td>
+<td>never (it keeps growing)</td>
+</tr>
+<tr class="odd">
+<td>Reply templates: 1.0 min each</td>
+<td>55</td>
+<td>60</td>
+<td>5</td>
+<td>15 days</td>
+</tr>
+<tr class="even">
+<td>Filters: 20% fewer arrivals (44 a day)</td>
+<td>44</td>
+<td>40</td>
+<td>-4</td>
+<td>never (it keeps growing)</td>
+</tr>
+<tr class="odd">
+<td>Filters and templates together</td>
+<td>44</td>
+<td>60</td>
+<td>16</td>
+<td>5 days</td>
+</tr>
+</tbody>
+</table>
+<p>The third window, which looks like the natural answer, still leaves a
+daily shortfall of 2. The faster handling route (templates for the
+recurring replies) closes the gap and clears the backlog in 15 days.
+Reducing arrivals alone does not clear it, because 44 a day is still
+more than 40. Doing both clears it in 5 days. The lesson is to look at
+the arithmetic before adding hours.</p>
+<h2 id="message-triage-rules">Message triage rules</h2>
+<ul>
+<li><strong>Process in the windows only.</strong> Outside them the inbox
+stays closed (Chapter 5).</li>
+<li><strong>One touch where possible.</strong> Open an item only when
+you can give it an outcome: reply now (if the reply takes under two
+minutes), schedule, delegate, or file or delete.</li>
+<li><strong>Sort by sender class, not by feeling.</strong> Keep a short
+list of senders whose messages are always read in the next window
+(clients with live work, family, one or two suppliers). Everything else
+waits for the end of the window.</li>
+<li><strong>Filters and folders are a one-time cost.</strong> Spend 30
+minutes once to move newsletters and automatic notices out of the inbox.
+Review the filters each quarter, because a filter can hide something you
+need.</li>
+<li><strong>Templates for repeat replies.</strong> Write the five
+replies you send most often once. Edit them when facts change.</li>
+</ul>
+<h2 id="reply-templates">Reply templates</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Situation</th>
+<th>Template skeleton</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Request needing time</td>
+<td>“Thank you. I can do this by [date]. If the date does not work, tell
+me by [date].”</td>
+</tr>
+<tr class="even">
+<td>Not now</td>
+<td>“I cannot take this on at the moment. [One-line reason or
+none.]”</td>
+</tr>
+<tr class="odd">
+<td>Need information</td>
+<td>“To do this I need: 1. [item] 2. [item]. I will start when I have
+both.”</td>
+</tr>
+<tr class="even">
+<td>Handing over</td>
+<td>“[Name] will handle this from now on. I have copied them with the
+background.”</td>
+</tr>
+<tr class="odd">
+<td>Confirming a decision</td>
+<td>“To confirm: we decided [decision], [owner] will [action] by
+[date].”</td>
+</tr>
+</tbody>
+</table>
+<p>Keep the tone of your own writing. A template is a starting point you
+can edit, not a script.</p>
+<h2 id="document-triage">Document triage</h2>
+<p>Documents arrive as attachments, downloads, photographs and forwarded
+files. They need a decision on arrival, or they become a folder nobody
+opens.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Outcome</th>
+<th>Where it goes</th>
+<th>Action to record</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Needs a decision or signature</td>
+<td>Schedule</td>
+<td>Capture inbox, with the due date</td>
+<td>What exactly must be decided</td>
+</tr>
+<tr class="even">
+<td>Reference you will search for later</td>
+<td>File</td>
+<td>Project or client folder</td>
+<td>Name using the pattern below</td>
+</tr>
+<tr class="odd">
+<td>Needs payment or a response by a date</td>
+<td>Schedule</td>
+<td>Capture inbox with the date</td>
+<td>Date and amount</td>
+</tr>
+<tr class="even">
+<td>Duplicate or superseded</td>
+<td>Drop</td>
+<td>Delete after checking the newer one is complete</td>
+<td>None</td>
+</tr>
+<tr class="odd">
+<td>Contains sensitive personal or financial data</td>
+<td>File carefully</td>
+<td>Restricted folder</td>
+<td>Who may open it</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A naming pattern.</strong> Use the date written
+year-month-day first, then the project, then a short description, then a
+version: <code>2026-11-04_brochure_proof_v2</code>. Date-first names
+sort in order without a tool. Do not put personal identifiers or account
+numbers in a file name.</p>
+<p><strong>A retention note.</strong> How long you must keep a record
+depends on the kind of record and on where you operate, and this book
+cannot tell you. Do not delete business records on a schedule you made
+up; ask your accountant or adviser what applies to you, and write the
+answer in your filing note.</p>
+<h2 id="summarising-a-document-with-ai-safely">Summarising a document
+with AI, safely</h2>
+<p>A summary is useful for deciding whether to read a document, and not
+for replacing it. Never rely on a summary of a contract, an invoice, a
+medical or legal document or anything with figures that you will act on.
+Read the original.</p>
+<p>For ordinary working documents, use this routine:</p>
+<ol type="1">
+<li>Remove names, contact details and numbers you do not need to share,
+or use a synthetic copy.</li>
+<li>Ask for a summary in a fixed shape, with quotes from the
+document.</li>
+<li>Open the original and check every date, amount, name and commitment
+in the summary.</li>
+<li>Record the check in your capture note, with the date.</li>
+</ol>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Summarise the document below in at most 120 words as a list of: what it asks of me, any date, any amount, any deadline. Quote the exact words from the document for each date and amount. If something is not stated in the document, write NOT IN DOCUMENT. Do not infer, calculate or advise. Document: [paste]</code></pre>
+</div>
+<p>Check each quoted date and amount against the original before you
+act.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A fictional photographer (“Lucia Ortega”) counted 55 messages a
+day for a week and handled 40. She wrote five reply templates, moved two
+newsletters and a booking-system notice out of the inbox with filters,
+and kept the two windows. In week two her backlog stopped
+growing.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I counted arrivals, handling time
+and window minutes for one week.</label></li>
+<li><label><input type="checkbox"></input>My handling capacity is at least my
+arrivals.</label></li>
+<li><label><input type="checkbox"></input>Repeat replies are written as
+templates.</label></li>
+<li><label><input type="checkbox"></input>Filters are reviewed every
+quarter.</label></li>
+<li><label><input type="checkbox"></input>Any AI summary is checked against
+the original before I act.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Adding hours to a queue whose arithmetic does not
+close.</strong></li>
+<li><strong>Filing documents under names that only make sense
+today.</strong></li>
+<li><strong>Acting on a summary of a contract or invoice.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>A queue grows by the difference between arrivals and capacity.</li>
+<li>Templates and filters change the arithmetic; extra hours may
+not.</li>
+<li>Read the original before you act on a summary.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Count your message arrivals and handling time for five days,
+calculate the daily surplus or shortfall, and write five reply
+templates.</p>
+</div>
+</div>
+</section>
+<section id="chapter-15-the-decision-journal" class="part-emerald">
+<h1>Chapter 15: The Decision Journal</h1>
+<div class="chapter-tag">
+<p>PART V · CHAPTER 15</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Record a decision with what you knew, an expected result and a
+confidence.</li>
+<li>Judge the reasoning and the result separately.</li>
+<li>Check stated confidence against outcomes without over-reading small
+samples.</li>
+</ul>
+</div>
+<p>Chapter 7 introduced the decision log: the decision, the options, the
+reason and a review date. This chapter turns it into a working tool. A
+decision journal does three jobs. It records what you knew when you
+decided, so you cannot rewrite history. It separates the quality of a
+decision from the luck of its outcome. And, if you add a stated
+confidence, it shows over time whether your confidence is calibrated. It
+is not a diary and should take five minutes per entry.</p>
+<h2 id="what-to-record-and-when">What to record, and when</h2>
+<p>Record at the moment of the decision, not afterwards. Use these
+fields:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>What goes in it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Decision</strong></td>
+<td>One sentence: “I will do X.”</td>
+</tr>
+<tr class="even">
+<td><strong>Options considered</strong></td>
+<td>The alternatives, including “do nothing”</td>
+</tr>
+<tr class="odd">
+<td><strong>What I know</strong></td>
+<td>Facts, with where each came from</td>
+</tr>
+<tr class="even">
+<td><strong>What I do not know</strong></td>
+<td>The gaps that would change the decision</td>
+</tr>
+<tr class="odd">
+<td><strong>Reason</strong></td>
+<td>Why this option, in two lines</td>
+</tr>
+<tr class="even">
+<td><strong>Expected result</strong></td>
+<td>What you expect to see, measurable if possible</td>
+</tr>
+<tr class="odd">
+<td><strong>Confidence</strong></td>
+<td>Your chance, as a percentage, that the expected result happens</td>
+</tr>
+<tr class="even">
+<td><strong>Reversible?</strong></td>
+<td>Yes, partly, or no, and the cost of reversing</td>
+</tr>
+<tr class="odd">
+<td><strong>Review date</strong></td>
+<td>When you will compare the result to the expectation</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-much-care-a-decision-deserves">How much care a decision
+deserves</h2>
+<p>Match effort to the cost of being wrong and the cost of reversing. A
+decision you can undo cheaply, such as testing a subject line, deserves
+a short entry and a quick start. A decision that is expensive to
+reverse, such as signing a year-long contract or hiring, deserves the
+full entry, a night’s delay where possible, and a second reader. The
+test is one sentence: “If this is wrong, what does it cost me to undo
+it?”</p>
+<h2 id="the-pre-mortem">The pre-mortem</h2>
+<p>Before an important decision, imagine that it is a year later and the
+decision has failed. Write down three reasons why it failed. Then ask
+whether the decision still stands as written, or needs a safeguard. The
+exercise forces you to look for weaknesses you might otherwise skip.
+Record the three reasons in the journal; at review time, check which
+actually occurred.</p>
+<h2 id="judging-the-decision-not-only-the-result">Judging the decision,
+not only the result</h2>
+<p>When you review, ask two separate questions: was the decision
+reasonable given what I knew? and did the result match? These give four
+cases.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>Result as expected</th>
+<th>Result not as expected</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Reasoning sound</strong></td>
+<td>Repeat the method</td>
+<td>Bad luck or missing information; add what you learned to the “do not
+know” list</td>
+</tr>
+<tr class="even">
+<td><strong>Reasoning weak</strong></td>
+<td>Lucky; do not copy it</td>
+<td>Fix the method</td>
+</tr>
+</tbody>
+</table>
+<p>Judging only the result teaches you to repeat lucky guesses and
+abandon sound ones.</p>
+<h2 id="checking-your-confidence">Checking your confidence</h2>
+<p>If you write a percentage for each expected result, you can later
+check whether it means anything. Count, for each confidence level, how
+many predictions came true.</p>
+<h3 id="worked-example-twenty-fictional-entries">Worked example: twenty
+fictional entries</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 18%" />
+<col style="width: 18%" />
+<col style="width: 18%" />
+<col style="width: 18%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Stated confidence</th>
+<th>Predictions</th>
+<th>Came true</th>
+<th>Actual rate</th>
+<th>Gap (points)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>60%</td>
+<td>5</td>
+<td>3</td>
+<td>60.0%</td>
+<td>0.0</td>
+</tr>
+<tr class="even">
+<td>70%</td>
+<td>5</td>
+<td>4</td>
+<td>80.0%</td>
+<td>10.0</td>
+</tr>
+<tr class="odd">
+<td>80%</td>
+<td>6</td>
+<td>5</td>
+<td>83.3%</td>
+<td>3.3</td>
+</tr>
+<tr class="even">
+<td>90%</td>
+<td>4</td>
+<td>3</td>
+<td>75.0%</td>
+<td>-15.0</td>
+</tr>
+</tbody>
+</table>
+<p>Fifteen of 20 came true, a 75% hit rate against an average stated
+confidence of 74.5%, so overall the confidence looks close to
+calibrated. But the bands tell a different story: the 90% band came true
+3 of 4 times, 15 points below its label. A simple score, the average of
+(stated chance minus outcome) squared, where the outcome is 1 if it came
+true and 0 if not, gives 0.187 here; saying 50% for everything would
+score 0.250, and lower is better. The sample is too small to conclude
+anything about your judgement. With four to six predictions in a band,
+one result moves the rate by 17 to 25 points. Treat it as a way of
+noticing a habit, and look for it again after you have many more entries
+before changing how you state confidence.</p>
+<h2 id="writing-a-good-expected-result">Writing a good expected
+result</h2>
+<p>An expected result you cannot check cannot be reviewed. Compare:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Weak</th>
+<th>Checkable</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>“The new service will do well.”</td>
+<td>“At least 4 of my 20 current clients will ask about it within 30
+days.”</td>
+</tr>
+<tr class="even">
+<td>“The tool will save time.”</td>
+<td>“My weekly admin hours will fall from 9 to 7 for three weeks in a
+row.”</td>
+</tr>
+<tr class="odd">
+<td>“The hire will work out.”</td>
+<td>“By week 8 she will complete the handover checklist with no more
+than two corrections.”</td>
+</tr>
+</tbody>
+</table>
+<h2 id="reviewing-the-journal">Reviewing the journal</h2>
+<p>Each month (the review in Chapter 10), take the entries that fell
+due. For each, write: result, hit or miss, and one line on what you
+would do differently. Count the misses where the cause was a fact you
+did not know; they feed your research habit (Chapter 16). Count the ones
+where you knew the fact and ignored it; those are habit, not
+information.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here are my decision journal entries that are due for review, with the expected result, stated confidence and actual result: [paste]. Return a table with columns: entry, hit or miss, my stated confidence. Then list any entry whose expected result is not checkable as written, with one sentence on why. Do not judge my decisions, do not infer causes, and mark any figure you cannot match to my input as NOT IN INPUT.</code></pre>
+</div>
+<p>Verify the hit and miss labels against your own records before you
+add them up.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A fictional agency owner (“Marta Silva”) added “what do I not
+know?” to every entry. Reading back six months later, she saw that the
+same gap, how long clients take to pay, appeared in seven entries. She
+then measured it for a quarter.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each important decision is written
+down before it is made.</label></li>
+<li><label><input type="checkbox"></input>Every entry has an expected result
+that can be checked.</label></li>
+<li><label><input type="checkbox"></input>The cost of reversing is
+stated.</label></li>
+<li><label><input type="checkbox"></input>The review date is in the
+calendar.</label></li>
+<li><label><input type="checkbox"></input>Reviews ask about the reasoning and
+the result separately.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Writing the entry after the outcome is known.</strong></li>
+<li><strong>Stating confidence without ever counting.</strong></li>
+<li><strong>Over-reading a score from a handful of
+entries.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Write the entry before the outcome is known.</li>
+<li>An expected result must be checkable.</li>
+<li>A handful of entries cannot calibrate you.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write three decision journal entries with checkable expected results
+and review dates in your calendar.</p>
+</div>
+</div>
+</section>
+<section id="chapter-16-research-and-reading-with-verification-habits" class="part-emerald">
+<h1>Chapter 16: Research and Reading with Verification Habits</h1>
+<div class="chapter-tag">
+<p>PART V · CHAPTER 16</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Write a research question with a use and a stopping rule.</li>
+<li>Grade sources on a four-level ladder.</li>
+<li>Keep a claim log and read numbers with a base.</li>
+</ul>
+</div>
+<p>Entrepreneurs make decisions on what they read: a competitor’s
+pricing, a rule that applies to their trade, a statistic that justifies
+a plan. Research is therefore part of the working day, and an unchecked
+claim is a risk. This chapter gives you a way to write a research
+question, grade the sources you find, keep a log of claims you rely on,
+and use AI as an assistant to the search without letting it supply the
+facts. None of this makes you an expert in a field. It makes you able to
+say what you checked.</p>
+<h2 id="start-with-a-question-and-a-use">Start with a question and a
+use</h2>
+<p>A research task needs two sentences before you open a browser: the
+question, and what you will do with the answer.</p>
+<ul>
+<li><strong>Question:</strong> “What do other small studios in my city
+charge for a half-day workshop?”</li>
+<li><strong>Use:</strong> “Set my own price for the next quote, due
+Friday.”</li>
+</ul>
+<p>The use decides how much checking is worth doing. A number going into
+a quote you will send to a client needs a source you can show. A number
+used for a brainstorm does not. Write the stopping rule as well: “three
+sources, or one hour, whichever comes first.”</p>
+<h2 id="a-source-ladder">A source ladder</h2>
+<p>Grade each source as you collect it. This is a working scale for your
+own notes, not an academic one.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Level</th>
+<th>What it is</th>
+<th>How to use it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Primary</strong></td>
+<td>The original: a law or regulation, an official statistic from the
+body that publishes it, a company’s own published terms, a data
+table</td>
+<td>Cite it; read the exact words</td>
+</tr>
+<tr class="even">
+<td><strong>2. Official summary</strong></td>
+<td>A public body’s own explainer or guidance page</td>
+<td>Good for orientation; check the primary text when money or
+compliance depends on it</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Informed secondary</strong></td>
+<td>A professional body, a specialist publication, a named expert who
+shows the sources</td>
+<td>Use for context; follow the links to level 1</td>
+</tr>
+<tr class="even">
+<td><strong>4. Unattributed</strong></td>
+<td>A post with no author, no date or no source</td>
+<td>A lead to follow up, never evidence</td>
+</tr>
+</tbody>
+</table>
+<p>If your decision depends on a level 4 claim, find the level 1 behind
+it or say plainly that you could not.</p>
+<h2 id="the-claim-log">The claim log</h2>
+<p>For every claim you rely on, keep one line. This is the most useful
+research habit in the book, because it makes your checking visible
+later.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>Example (fictional)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Claim</strong></td>
+<td>“Workshops in the region run half a day to a full day.”</td>
+</tr>
+<tr class="even">
+<td><strong>Source and level</strong></td>
+<td>Training provider’s public price page, level 1 for its own
+prices</td>
+</tr>
+<tr class="odd">
+<td><strong>Link and date accessed</strong></td>
+<td>[link], accessed on the day</td>
+</tr>
+<tr class="even">
+<td><strong>How I checked</strong></td>
+<td>Read the page; compared with two other providers</td>
+</tr>
+<tr class="odd">
+<td><strong>Status</strong></td>
+<td>Confirmed / partly confirmed / not confirmed / contradicted</td>
+</tr>
+<tr class="even">
+<td><strong>What I will say</strong></td>
+<td>“Providers I looked at list prices from X to Y” (and not “the market
+rate is X to Y”)</td>
+</tr>
+</tbody>
+</table>
+<p>The last column matters. It stops you from turning “three providers I
+looked at” into “the market”.</p>
+<h2 id="reading-numbers-three-questions">Reading numbers: three
+questions</h2>
+<p>Before you repeat a number, ask: from what base? over what period? is
+it a count, a share, or a change? A percentage with no base can describe
+a trivial change or a large one.</p>
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 23%" />
+<col style="width: 53%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Claim as written</th>
+<th>What to ask</th>
+<th>Worked check</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Sales rose 40%</td>
+<td>From what base?</td>
+<td>5 to 7 units is 40%; 500 to 700 is also 40%. Only the second is a
+large change in volume.</td>
+</tr>
+<tr class="even">
+<td>Share went from 20% to 25%</td>
+<td>Points or percent?</td>
+<td>It rose 5 percentage points, which is a 25% relative rise.</td>
+</tr>
+<tr class="odd">
+<td>Costs fell 5%</td>
+<td>Which costs, over which period?</td>
+<td>A fall from 40 to 38 is a 5% fall of 2 units; a 5% fall on a base of
+4,000 is 200 units.</td>
+</tr>
+</tbody>
+</table>
+<p>If an article gives a percentage and no count, write “base not
+stated” in your log and do not repeat the number in client work.</p>
+<h2 id="using-ai-in-research-what-it-may-and-may-not-do">Using AI in
+research: what it may and may not do</h2>
+<p>A national standards body lists the production of confidently stated
+but erroneous or false content, which it calls confabulation, as a
+recognised risk of generative AI systems (NIST AI 600-1, July 2024; page
+read 8 December 2026). For research that means one rule: <strong>a tool
+may help you find questions, terms and structure, but every fact,
+quotation, figure and reference it gives must be found and read by you
+in the original.</strong> A reference the tool names that you cannot
+open does not exist for your purposes.</p>
+<p>Good uses: listing search terms, drafting a set of questions for a
+supplier, explaining a term you then confirm elsewhere, summarising a
+document you pasted (checking the summary against it), comparing two
+texts you supplied.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+I am researching this question: [question]. I will use the answer for: [use]. List 10 search terms and 5 questions I should answer, in a table with the columns: term or question, why it matters. Do not state any fact, figure, quotation or source. If you are unsure whether a term is the standard one, mark it as CHECK and say what kind of source would confirm it.</code></pre>
+</div>
+<h2 id="sorting-a-reading-queue-by-arithmetic">Sorting a reading queue
+by arithmetic</h2>
+<p>A reading backlog of 286 pages is not a plan. Sort each item by one
+question: will reading it change something I will do in the next month?
+Then assign it read, skim or drop.</p>
+<h3 id="worked-example-a-fictional-queue-of-ten-items">Worked example: a
+fictional queue of ten items</h3>
+<p>Fictional queue: ten items, 286 pages in all. After sorting, 152
+pages are read in full, 83 skimmed and 51 dropped. Speeds are the
+writer’s invented figures (20 pages an hour read, 60 pages an hour
+skimmed); measure your own for one week and replace them.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Group</th>
+<th>Pages</th>
+<th>Speed (pages/hour)</th>
+<th>Hours</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Read in full</td>
+<td>152</td>
+<td>20</td>
+<td>7.6</td>
+</tr>
+<tr class="even">
+<td>Skim</td>
+<td>83</td>
+<td>60</td>
+<td>1.4</td>
+</tr>
+<tr class="odd">
+<td>Drop</td>
+<td>51</td>
+<td>-</td>
+<td>0.0</td>
+</tr>
+<tr class="even">
+<td><strong>After sorting</strong></td>
+<td><strong>235</strong></td>
+<td></td>
+<td><strong>9.0</strong></td>
+</tr>
+<tr class="odd">
+<td>Before sorting (all read in full)</td>
+<td>286</td>
+<td>20</td>
+<td>14.3</td>
+</tr>
+</tbody>
+</table>
+<p>Read in full, the queue would take 14.3 hours, or five weeks at three
+reading hours a week. After sorting it takes 9.0 hours, or three weeks.
+The sort did not make anyone read faster; it removed 51 pages that would
+not change a decision and sped up 83.</p>
+<h2 id="notes-in-your-own-words">Notes in your own words</h2>
+<p>When you save a source, write one sentence in your own words saying
+what it supports, and one sentence on what it does not. Copying the
+author’s phrases hides whether you understood them. For a quotation,
+copy the words exactly, mark them, and note the page or section.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A fictional caterer (“Femi Adeyemi”) read that “online orders
+rose 60% last year”. Her claim log asked for the base and found an
+industry blog with no source. She found the original table, which showed
+a rise from 25 to 40 orders in one small survey group, and she dropped
+the claim from her pitch deck.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Every research task starts with a
+question, a use and a stopping rule.</label></li>
+<li><label><input type="checkbox"></input>Each source is graded on the
+ladder.</label></li>
+<li><label><input type="checkbox"></input>Claims I rely on are in the log,
+with the date I read them.</label></li>
+<li><label><input type="checkbox"></input>Percentages are repeated only with a
+base.</label></li>
+<li><label><input type="checkbox"></input>Nothing a tool tells me is used
+until I have read it in the original.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Copying a figure from a secondary source without finding the
+original.</strong></li>
+<li><strong>Turning “three sources I found” into “the
+market”.</strong></li>
+<li><strong>Using a tool’s reference list as a source
+list.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>A tool may suggest terms and questions, but you read every fact in
+the original.</li>
+<li>Say what you checked, not what the market is.</li>
+<li>A percentage without a base is not evidence.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Run one small research task with a claim log of at least five claims,
+each graded, dated and marked confirmed or not.</p>
+</div>
+</div>
+</section>
+<section id="chapter-17-delegation-and-handover-templates" class="part-emerald">
+<h1>Chapter 17: Delegation and Handover Templates</h1>
+<div class="chapter-tag">
+<p>PART V · CHAPTER 17</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Write a seven-line brief with a level of authority.</li>
+<li>Count briefing and review time in the cost of delegating.</li>
+<li>Write a procedure and a handover note.</li>
+</ul>
+</div>
+<p>Chapter 6 covered delegating a task to a tool. Many entrepreneurs
+also delegate to people: an assistant, a freelancer, a partner, a family
+member who helps with the business. The same principles apply, with one
+addition: a person can ask questions and take responsibility, and you
+owe them a clear brief. This chapter gives you a brief, a way to count
+the cost of delegating honestly, a scale of how much authority to hand
+over, and a handover note for when you are away. Employment and
+contractor rules differ by place, and this book does not cover them; ask
+a qualified adviser before engaging someone on a continuing basis.</p>
+<h2 id="what-to-delegate-first">What to delegate first</h2>
+<p>Start with work that is repeatable, has a clear “done”, and where an
+error is cheap to find and fix. Keep, at least for now, work that
+depends on your judgement of a client, anything that commits you legally
+or financially, and anything involving data you are not permitted to
+share.</p>
+<h2 id="the-brief-seven-lines">The brief: seven lines</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Line</th>
+<th>What to write</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Outcome</strong></td>
+<td>What exists when the task is done, in one sentence</td>
+</tr>
+<tr class="even">
+<td><strong>Why</strong></td>
+<td>The purpose, so they can make small decisions</td>
+</tr>
+<tr class="odd">
+<td><strong>Inputs</strong></td>
+<td>The files and facts they may use, and what they may not see</td>
+</tr>
+<tr class="even">
+<td><strong>Done means</strong></td>
+<td>The checks the result must pass (format, length, accuracy)</td>
+</tr>
+<tr class="odd">
+<td><strong>Authority level</strong></td>
+<td>One of the levels below</td>
+</tr>
+<tr class="even">
+<td><strong>Check-ins</strong></td>
+<td>When you will look, and what you will look at</td>
+</tr>
+<tr class="odd">
+<td><strong>Deadline and budget</strong></td>
+<td>The date, and the hours or amount agreed</td>
+</tr>
+</tbody>
+</table>
+<p>A brief that does not fit on one page is two tasks.</p>
+<h2 id="four-levels-of-authority">Four levels of authority</h2>
+<p>Say which level applies. Most failures come from the person assuming
+a higher level than you intended.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Level</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Do exactly this</td>
+<td>“Send the attached invoice to the client.”</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Find options and recommend; I decide</td>
+<td>“Find three venues and tell me which you prefer and why.”</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Decide, then tell me</td>
+<td>“Reschedule the call if the client asks; tell me afterwards.”</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Decide; no report needed</td>
+<td>Routine items you have handed over completely</td>
+</tr>
+</tbody>
+</table>
+<p>Start at level 1 or 2 for a new person or a new kind of task. Move up
+after you have seen the work at the lower level.</p>
+<h2 id="counting-the-cost-of-delegating-honestly">Counting the cost of
+delegating honestly</h2>
+<p>Delegation has three costs that people forget: the time to write the
+brief, the time to review the result, and the fact that a newcomer is
+slower than you. The comparison below uses fictional numbers and your
+own hour valued at an assumed 60 units; the helper costs 25 units an
+hour. The task takes you 5 hours, the helper 7. The first brief takes 1
+hour; later runs need 15 minutes to update it. Review takes 20% of the
+helper’s time (1.4 hours).</p>
+<h3 id="worked-example-a-repeated-monthly-task">Worked example: a
+repeated monthly task</h3>
+<table>
+<colgroup>
+<col style="width: 6%" />
+<col style="width: 13%" />
+<col style="width: 13%" />
+<col style="width: 20%" />
+<col style="width: 13%" />
+<col style="width: 13%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Run</th>
+<th>Brief (h)</th>
+<th>My hours saved</th>
+<th>Value of those hours</th>
+<th>Helper cost</th>
+<th>Net</th>
+<th>Cumulative</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>1.00</td>
+<td>2.60</td>
+<td>156</td>
+<td>175</td>
+<td>-19</td>
+<td>-19</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>0.25</td>
+<td>3.35</td>
+<td>201</td>
+<td>175</td>
+<td>26</td>
+<td>7</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>0.25</td>
+<td>3.35</td>
+<td>201</td>
+<td>175</td>
+<td>26</td>
+<td>33</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>0.25</td>
+<td>3.35</td>
+<td>201</td>
+<td>175</td>
+<td>26</td>
+<td>59</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>0.25</td>
+<td>3.35</td>
+<td>201</td>
+<td>175</td>
+<td>26</td>
+<td>85</td>
+</tr>
+</tbody>
+</table>
+<p>The first run loses money (a net of -19), because the brief is
+written once. From run 2 the task earns 26 each time and the cumulative
+result turns positive. The helper’s cost per hour at which run 2 would
+just break even is 28.71 units. Above that, delegating that task costs
+more than it returns on these assumptions.</p>
+<p>Two cautions. “Value of my hour” is a planning convention, not
+income: the hours saved are worth that amount only if you use them on
+work you can sell or on rest you need. And a delegated task that comes
+back wrong costs more than the table shows. Track the number of
+corrections per run (Chapter 19) and revisit the numbers after three
+runs.</p>
+<h2 id="a-written-procedure-for-repeat-tasks">A written procedure for
+repeat tasks</h2>
+<p>When a task recurs, write it once as a procedure. Do it yourself
+while writing, so the steps are the real ones.</p>
+<ol type="1">
+<li><strong>Name and purpose</strong> in one line.</li>
+<li><strong>Trigger:</strong> what starts it (a date, an email, a
+form).</li>
+<li><strong>Steps,</strong> numbered, each starting with a verb and
+naming the tool or file.</li>
+<li><strong>Checks:</strong> what to confirm before sending or
+finishing.</li>
+<li><strong>If something is unusual:</strong> who to ask, and what not
+to decide alone.</li>
+<li><strong>Last updated</strong> and by whom.</li>
+</ol>
+<p>Never put passwords or access codes in a procedure. Use your password
+manager’s sharing feature or an equivalent method, and give each person
+their own access.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Turn these rough notes into a numbered procedure with the six headings: Name and purpose, Trigger, Steps, Checks, If something is unusual, Last updated. Use only the steps in my notes, keep my wording where possible, and mark any step you add or reorder as ADDED or REORDERED so that I can check it. Do not invent tools, names or deadlines; if a detail is missing, write MISSING. Notes: [paste]</code></pre>
+</div>
+<p>Walk through the procedure yourself, step by step, before handing it
+over. Any step you must fix is a step the tool changed or missed.</p>
+<h2 id="a-handover-note-for-when-you-are-away">A handover note for when
+you are away</h2>
+<p>Before a holiday or a period of illness, a short note lets someone
+keep the business running. Write it while well, keep it current, and
+tell the person where it is.</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Section</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Who covers what</strong></td>
+<td>Names and the level of authority for each area</td>
+</tr>
+<tr class="even">
+<td><strong>Calendar</strong></td>
+<td>Commitments in the next four weeks, with the person to contact</td>
+</tr>
+<tr class="odd">
+<td><strong>Recurring tasks</strong></td>
+<td>A list with the procedure for each</td>
+</tr>
+<tr class="even">
+<td><strong>Decisions that can wait</strong></td>
+<td>What must not be decided in your absence</td>
+</tr>
+<tr class="odd">
+<td><strong>Emergencies</strong></td>
+<td>What counts as one, and how to reach you or a back-up</td>
+</tr>
+<tr class="even">
+<td><strong>Access</strong></td>
+<td>How access is arranged, never the secrets themselves</td>
+</tr>
+</tbody>
+</table>
+<h3 id="worked-example-checking-coverage">Worked example: checking
+coverage</h3>
+<p>A fictional owner lists 18 recurring tasks and finds written
+procedures for 14. Coverage is 14 divided by 18, or 77.8%. The four
+uncovered tasks go to the top of the next week’s plan, and she does not
+go on leave until they have a procedure or an explicit “can wait” note.
+Coverage is a useful number only if every procedure has been tried by
+someone other than its author.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A fictional translator (“Yuki Tanaka”) hired a freelancer for
+formatting. Her first brief had no “done means” line, and the files came
+back in the wrong layout. She added a one-page checklist of the layout
+rules and a level-2 limit (the freelancer asks before changing a style).
+The next three deliveries needed no corrections.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>Each delegated task has a seven-line
+brief.</label></li>
+<li><label><input type="checkbox"></input>The authority level is
+stated.</label></li>
+<li><label><input type="checkbox"></input>Review time is counted in the
+cost.</label></li>
+<li><label><input type="checkbox"></input>Repeat tasks have a written
+procedure that someone else has tried.</label></li>
+<li><label><input type="checkbox"></input>The handover note is current and
+contains no secrets.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Handing over a task without a “done means”
+line.</strong></li>
+<li><strong>Counting the helper’s hours but not the briefing and
+review.</strong></li>
+<li><strong>Writing passwords into a procedure.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>A brief without a ‘done means’ line invites rework.</li>
+<li>Review time is part of the cost.</li>
+<li>Handover notes hold no secrets.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Write one brief and one procedure for a repeat task, and test the
+procedure with someone else.</p>
+</div>
+</div>
+</section>
+<section id="chapter-18-focus-time-budgeting" class="part-emerald">
+<h1>Chapter 18: Focus-Time Budgeting</h1>
+<div class="chapter-tag">
+<p>PART V · CHAPTER 18</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Convert audit shares into target minutes and blocks.</li>
+<li>Check that targets fit the calendar.</li>
+<li>Count task switches in your own week.</li>
+</ul>
+</div>
+<p>Chapter 2 measured where your time went. Chapter 5 protected blocks.
+This chapter connects the two with a budget: a deliberate target for how
+your logged time should be shared, converted into minutes and blocks,
+with a way to count task switching in your own work. It uses the
+synthetic week from Appendix A, so every figure can be reproduced in the
+audit worksheet.</p>
+<h2 id="why-a-budget-not-a-wish">Why a budget, not a wish</h2>
+<p>“I should spend less time on messages” cannot be checked. “Messages
+take 14% of my logged time, down from 19%” can. A budget is a set of
+shares that add to 100%, stated before the week starts, compared with
+what the log shows at the end of it. It is not a promise to be perfect.
+It is the reference you measure the gap against.</p>
+<h2 id="from-shares-to-minutes">From shares to minutes</h2>
+<p>Take your audit’s total logged minutes. Multiply each target share by
+the total. The result is the minutes each category should receive in a
+week of the same length.</p>
+<h3 id="worked-example-the-appendix-a-week">Worked example: the Appendix
+A week</h3>
+<p>The audit week logged 2670 minutes (44.5 hours). The fictional owner
+set targets by asking what the business needs: more time for client work
+and learning, less for messages and admin.</p>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 27%" />
+<col style="width: 15%" />
+<col style="width: 10%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+<col style="width: 15%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>Logged minutes</th>
+<th>Share</th>
+<th>Target share</th>
+<th>Target minutes</th>
+<th>Change (min)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Client work</td>
+<td>1230</td>
+<td>46.1%</td>
+<td>50%</td>
+<td>1335</td>
+<td>+105</td>
+</tr>
+<tr class="even">
+<td>Business admin</td>
+<td>360</td>
+<td>13.5%</td>
+<td>12%</td>
+<td>320</td>
+<td>-40</td>
+</tr>
+<tr class="odd">
+<td>Sales and marketing</td>
+<td>420</td>
+<td>15.7%</td>
+<td>16%</td>
+<td>427</td>
+<td>+7</td>
+</tr>
+<tr class="even">
+<td>Learning</td>
+<td>90</td>
+<td>3.4%</td>
+<td>5%</td>
+<td>134</td>
+<td>+44</td>
+</tr>
+<tr class="odd">
+<td>Messages and email</td>
+<td>510</td>
+<td>19.1%</td>
+<td>14%</td>
+<td>374</td>
+<td>-136</td>
+</tr>
+<tr class="even">
+<td>Personal</td>
+<td>60</td>
+<td>2.2%</td>
+<td>3%</td>
+<td>80</td>
+<td>+20</td>
+</tr>
+</tbody>
+</table>
+<p>Client work gains 105 minutes and messages lose 136 minutes. The
+target minutes add up to the same 2670. The targets must be reachable:
+this owner did not set messages at 5%, because her fictional clients
+expect replies within hours.</p>
+<h2 id="from-minutes-to-blocks">From minutes to blocks</h2>
+<p>Client work needs 1335 minutes. In 90-minute blocks that is 14.8
+blocks, so plan 15 blocks, or 3 a day. If your calendar cannot hold 3
+blocks a day, the target is not a budget; it is a hope. Return to
+Chapter 11 and test the plan against your capacity before you commit to
+it.</p>
+<p>Messages fall from 102 minutes a day to about 75 minutes a day. That
+is a cut of 27 minutes a day, and it will not happen by willpower; it
+needs the changes in Chapter 14 (windows, templates, filters).</p>
+<p>Do not change all six shares in one month. Chapter 10 limits the
+monthly review to one change. Pick the target that matters most this
+quarter, hold the others where they are, and update the budget at the
+next audit.</p>
+<h2 id="counting-task-switches-in-your-own-work">Counting task switches
+in your own work</h2>
+<p>Many people find that moving between tasks costs them something. You
+do not need a study to test it for your own work. For one week, make a
+tally mark each time you stop one task and start another before
+finishing, and write the total each evening. Measure also how long you
+take to get back to the previous task; take a typical number from a few
+observations.</p>
+<h3 id="worked-example-a-week-of-tallies">Worked example: a week of
+tallies</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Day</th>
+<th>Switches before</th>
+<th>Switches after</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mon</td>
+<td>14</td>
+<td>9</td>
+</tr>
+<tr class="even">
+<td>Tue</td>
+<td>11</td>
+<td>8</td>
+</tr>
+<tr class="odd">
+<td>Wed</td>
+<td>16</td>
+<td>10</td>
+</tr>
+<tr class="even">
+<td>Thu</td>
+<td>9</td>
+<td>7</td>
+</tr>
+<tr class="odd">
+<td>Fri</td>
+<td>12</td>
+<td>8</td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td><strong>62</strong></td>
+<td><strong>42</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The weekly count fell from 62 to 42, a drop of 32.3%. If returning to
+a task takes about 5 minutes (a fictional value; measure yours),
+switching cost 310 minutes before and 210 minutes after, and the earlier
+figure equals 11.6% of the 2670 logged minutes. Neither figure proves
+that switching caused the difference between the weeks: the weeks had
+other differences too. Treat the tally as a trend you track for
+yourself, and look for the change in your own log over several
+weeks.</p>
+<h2 id="setting-the-shape-of-the-day">Setting the shape of the day</h2>
+<p>With blocks and windows counted, draw the day on one page: the focus
+blocks first, the message windows next, then admin and meetings in the
+remaining time. Put the most demanding block where your own energy log
+(Chapter 5) says your best hours are. If you cannot say where those are,
+guess once, record how each block goes for two weeks, and adjust.</p>
+<h2 id="what-the-budget-cannot-do">What the budget cannot do</h2>
+<p>It cannot create hours. If every target is reasonable and the week
+still does not fit, the answer is a smaller load (Chapter 12’s not-doing
+list), not a tighter schedule. If your work leaves you exhausted or
+unwell, a budget is the wrong tool; speak to a qualified health
+professional, and do not use this chapter’s figures as a standard for
+how much anyone should work.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here are my logged minutes per category and my target shares: [paste]. Return a table with columns: category, logged minutes, share of total, target minutes, change in minutes. Show every calculation, round shares to one decimal place, and check that the shares add to 100 percent. Do not suggest targets and do not comment on whether they are suitable. Mark any number you cannot reproduce as NOT IN INPUT.</code></pre>
+</div>
+<p>Recompute two rows by hand before you rely on the table.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A fictional landscape designer (“Pieter Jansen”) budgeted three
+90-minute design blocks a day and discovered in week one that his
+calendar could hold only two. He moved a recurring call, cut a standing
+meeting to half its length, and reached three on four days out of five
+by week three.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The budget uses the shares from my
+own audit.</label></li>
+<li><label><input type="checkbox"></input>Target shares add to
+100%.</label></li>
+<li><label><input type="checkbox"></input>Targets are converted to minutes and
+blocks that fit the calendar.</label></li>
+<li><label><input type="checkbox"></input>Only one share is changed this
+month.</label></li>
+<li><label><input type="checkbox"></input>I count task switches for one week,
+and record how long I need to resume.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Setting targets that no calendar could hold.</strong></li>
+<li><strong>Changing every category at once.</strong></li>
+<li><strong>Reading one week’s tally as proof of cause.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Targets must add to 100% and fit the calendar.</li>
+<li>Change one share at a time.</li>
+<li>A tally is a trend for you, not proof of cause.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Set target shares from your audit, convert them to minutes and
+blocks, and tally task switches for one week.</p>
+</div>
+</div>
+</section>
+<section id="chapter-19-review-rituals-and-a-scorecard" class="part-emerald">
+<h1>Chapter 19: Review Rituals and a Scorecard</h1>
+<div class="chapter-tag">
+<p>PART V · CHAPTER 19</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Run a ten-minute daily shutdown and a 45-minute weekly review.</li>
+<li>Use a four-measure scorecard.</li>
+<li>Recognise when a measure has become the goal.</li>
+</ul>
+</div>
+<p>A system decays when nobody looks at it. Chapter 10 set a monthly
+review. This chapter adds the two shorter rituals that feed it, a daily
+shutdown and a weekly review, and a four-measure scorecard to read over
+a quarter. Rituals are short on purpose. A ritual that takes an hour a
+day will be abandoned by the second week.</p>
+<h2 id="the-daily-shutdown-10-minutes">The daily shutdown (10
+minutes)</h2>
+<p>Do it at the end of the working day. The aim is to leave work with an
+empty head and a plan for tomorrow.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>Minutes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mark finished items and move unfinished ones with a reason</td>
+<td>3</td>
+</tr>
+<tr class="even">
+<td>Empty the capture inbox to outcomes</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td>Write tomorrow’s three</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td>Close the work tools</td>
+<td>2</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td><strong>10</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-weekly-review-45-minutes">The weekly review (45
+minutes)</h2>
+<p>Do it at a fixed time, with the calendar and the capture inbox open.
+The first three steps look back; the last three look forward.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>Minutes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Clear the week’s loose ends: capture inbox to zero outcomes</td>
+<td>5</td>
+</tr>
+<tr class="even">
+<td>Look back: actual hours against the plan (Chapter 11)</td>
+<td>10</td>
+</tr>
+<tr class="odd">
+<td>Check commitments: open delegated tasks, waiting-for list</td>
+<td>10</td>
+</tr>
+<tr class="even">
+<td>Look ahead: calendar for the next two weeks</td>
+<td>10</td>
+</tr>
+<tr class="odd">
+<td>Choose and score next week’s tasks (Chapter 12)</td>
+<td>5</td>
+</tr>
+<tr class="even">
+<td>Write the plan on one page</td>
+<td>5</td>
+</tr>
+<tr class="odd">
+<td><strong>Total</strong></td>
+<td><strong>45</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The weekly review is where the capacity budget (Chapter 11), the
+scored list (Chapter 12), the decision journal (Chapter 15) and the
+delegated tasks (Chapter 17) meet. If it regularly runs over, one of
+those parts has grown too large and should be simplified.</p>
+<h2 id="the-quarterly-review-about-two-hours">The quarterly review
+(about two hours)</h2>
+<p>Once a quarter, repeat the time audit (Chapter 2) and compare it with
+the last one. Then answer five questions in writing:</p>
+<ol type="1">
+<li>Which of the targets in my budget (Chapter 18) did I reach, and
+which did I not?</li>
+<li>Which recurring tasks cost more than they return (Chapter 17)?</li>
+<li>What is on the not-doing list, and has anything on it become
+urgent?</li>
+<li>Which decisions from the journal fell due, and what did I
+learn?</li>
+<li>What one change will I make next quarter?</li>
+</ol>
+<h2 id="a-four-measure-scorecard">A four-measure scorecard</h2>
+<p>Choose a few measures you can collect in under a minute a day.
+Measures that need analysis will not be kept up. Four that follow from
+this book:</p>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Measure</th>
+<th>How to collect it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Triage rate</strong></td>
+<td>Days the triage session happened, divided by working days</td>
+</tr>
+<tr class="even">
+<td><strong>Focus-day rate</strong></td>
+<td>Days with at least one recorded focus block, divided by working
+days</td>
+</tr>
+<tr class="odd">
+<td><strong>Must-finish completion</strong></td>
+<td>Must-finish items completed, divided by 3 per working day</td>
+</tr>
+<tr class="even">
+<td><strong>Stale inbox</strong></td>
+<td>Items in the capture inbox older than 14 days, counted at month
+end</td>
+</tr>
+</tbody>
+</table>
+<h3 id="worked-example-four-months-of-a-fictional-scorecard">Worked
+example: four months of a fictional scorecard</h3>
+<table>
+<colgroup>
+<col style="width: 13%" />
+<col style="width: 18%" />
+<col style="width: 13%" />
+<col style="width: 18%" />
+<col style="width: 18%" />
+<col style="width: 18%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Month</th>
+<th>Days with triage</th>
+<th>Triage rate</th>
+<th>Days with a focus block</th>
+<th>Must-finish completed</th>
+<th>Inbox items older than 14 days</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Month 1</td>
+<td>14 of 21</td>
+<td>66.7%</td>
+<td>57.1%</td>
+<td>65.1%</td>
+<td>38</td>
+</tr>
+<tr class="even">
+<td>Month 2</td>
+<td>15 of 20</td>
+<td>75.0%</td>
+<td>70.0%</td>
+<td>73.3%</td>
+<td>27</td>
+</tr>
+<tr class="odd">
+<td>Month 3</td>
+<td>18 of 22</td>
+<td>81.8%</td>
+<td>77.3%</td>
+<td>78.8%</td>
+<td>19</td>
+</tr>
+<tr class="even">
+<td>Month 4</td>
+<td>19 of 21</td>
+<td>90.5%</td>
+<td>85.7%</td>
+<td>87.3%</td>
+<td>11</td>
+</tr>
+</tbody>
+</table>
+<p>Triage reaches the book’s suggested 80% mark in Month 3 (81.8%). The
+stale count falls from 38 to 11. Read the table by direction, not by
+single cells: all four measures moved the right way over four months.
+The table does not say why. The owner changed her routine and, in month
+3, took on one fewer client, and either could have helped.</p>
+<h2 id="when-a-measure-becomes-the-goal">When a measure becomes the
+goal</h2>
+<p>A measure is a signal. If you start completing easy tasks to lift
+“must-finish completion”, or marking a focus block when you only sat at
+the desk, the number improves and the work does not. Protect against
+this in two ways. Choose measures you collect honestly for yourself
+rather than ones you report to anyone else. And once a quarter ask one
+question about each number: what would I do differently if I wanted this
+number up without the work improving? If the answer is easy to think of,
+add a check or replace the measure.</p>
+<h2 id="rest-is-part-of-the-system">Rest is part of the system</h2>
+<p>A review that shows 100% on every line is a warning, not a prize.
+Schedule rest, a day off in the week and time away in the year, in the
+plan itself, before work is added. If you are unable to rest, or work is
+affecting your health, the system will not fix it. Speak to a qualified
+health professional. This book gives general guidance on planning and is
+not health or wellbeing advice.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From my weekly review notes below, return a list with three headings: Done, Carried over (with the reason I wrote), Decisions needed. Use only my wording. Do not add tasks, reasons or judgements, and mark any line you cannot match to my notes as NOT IN NOTES. Notes: [paste]</code></pre>
+</div>
+<p>Compare the list with your notes line by line before you use it as
+the next week’s start.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A fictional accountant-turned-consultant (“Chidi Eze”) kept the
+scorecard for a quarter. In month two he noticed that the weekly review
+kept running to 90 minutes. He found that his decision journal had 31
+entries past their review date. He cleared them in one session, and the
+weekly review returned to 45 minutes.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>The daily shutdown takes ten minutes
+or less.</label></li>
+<li><label><input type="checkbox"></input>The weekly review has a fixed time
+and an agenda.</label></li>
+<li><label><input type="checkbox"></input>The quarterly review repeats the
+time audit.</label></li>
+<li><label><input type="checkbox"></input>The scorecard has four measures I
+can collect in under a minute a day.</label></li>
+<li><label><input type="checkbox"></input>Rest days and time away are in the
+plan.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Skipping the weekly review when the week was
+bad.</strong></li>
+<li><strong>Adding measures until the scorecard needs its own
+review.</strong></li>
+<li><strong>Reading a trend as proof of cause.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Short rituals survive; long ones are dropped.</li>
+<li>Read scorecards by direction over months.</li>
+<li>Plan rest first.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Run the daily shutdown for ten days and the weekly review for two
+weeks, and fill in one month of the scorecard.</p>
+</div>
+</div>
+</section>
+<section id="chapter-20-prompt-recipes-and-safe-data-rules" class="part-emerald">
+<h1>Chapter 20: Prompt Recipes and Safe-Data Rules</h1>
+<div class="chapter-tag">
+<p>PART V · CHAPTER 20</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Classify data as green, amber or red before pasting.</li>
+<li>Build a prompt with the five-part anatomy.</li>
+<li>Test a prompt several times and record errors.</li>
+</ul>
+</div>
+<p>Earlier chapters each carried one prompt. This chapter collects the
+working method behind them: what you may paste into a tool, how a prompt
+is built, ten recipes you can adapt, and a way to test a prompt on
+synthetic data and keep the result. None of the prompts has been run
+against a live AI service by the author, and each is marked untested. A
+prompt is a draft until you have tested it yourself.</p>
+<h2 id="three-data-classes">Three data classes</h2>
+<p>Decide before you paste. Tools differ in what they store and how they
+use what you send. Read the current data terms of the specific tool and
+plan you use, on the vendor’s own site, and do not assume that a paid
+plan or a setting protects you.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Class</th>
+<th>Examples</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Green</strong></td>
+<td>Synthetic text you invented, public information, your own text with
+nothing sensitive</td>
+<td>May be pasted, after you have read the tool’s terms once</td>
+</tr>
+<tr class="even">
+<td><strong>Amber</strong></td>
+<td>Your own business plans, prices, internal notes, drafts</td>
+<td>Paste only what the task needs; check the tool’s data settings
+first</td>
+</tr>
+<tr class="odd">
+<td><strong>Red</strong></td>
+<td>Other people’s personal data, client-confidential material,
+passwords and access codes, account and card numbers, health or legal
+records</td>
+<td>Do not paste. Use a synthetic copy that keeps the structure but
+changes every identifier</td>
+</tr>
+</tbody>
+</table>
+<p>A prompt that asks you to paste “the full email thread” is asking you
+to decide. Make that decision on purpose, every time. These rules are a
+habit, not legal advice, and the book has not been reviewed by a lawyer;
+if you handle personal data for a business, ask a qualified adviser what
+your obligations are.</p>
+<h2 id="the-anatomy-of-a-safe-prompt">The anatomy of a safe prompt</h2>
+<p>Five parts, in this order:</p>
+<ol type="1">
+<li><strong>Input safety line:</strong> a reminder to you to use
+synthetic or redacted text.</li>
+<li><strong>Task:</strong> one sentence, with a verb.</li>
+<li><strong>Inputs:</strong> only what the tool may use, in square
+brackets for you to fill in.</li>
+<li><strong>Output format:</strong> headings, columns or word
+limits.</li>
+<li><strong>Verification instruction:</strong> what the tool must mark
+(for example NOT IN INPUT) and what it must not do (invent, calculate
+beyond what is shown, add sources).</li>
+</ol>
+<p>The fifth part does not make the output correct. It makes errors
+easier for you to find.</p>
+<h2 id="ten-recipes">Ten recipes</h2>
+<p>Each recipe has the prompt, a <strong>Verify</strong> line (what you
+check before using the result) and a <strong>Limit</strong> (what the
+recipe is not for).</p>
+<h3 id="recipe-1-an-email-from-facts">Recipe 1: An email from facts</h3>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write an email of at most 120 words to [recipient role] about [purpose]. Use only these facts: [list of facts]. Return the subject line and the body as two labelled parts. Do not add any fact, date or promise that is not in the list, and mark any sentence that goes beyond the list as NOT IN FACTS.</code></pre>
+</div>
+<p><strong>Verify:</strong> each date, amount and promise against your
+facts. <strong>Limit:</strong> not for contracts, complaints with legal
+weight or anything you could not defend to the recipient.</p>
+<h3 id="recipe-2-an-agenda-from-a-purpose">Recipe 2: An agenda from a
+purpose</h3>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Draft a meeting agenda for a meeting of [number] minutes with this purpose: [purpose]. Items to cover: [list]. Return a table with the columns: item, minutes, who leads. The minutes must add up to at most [number]; show the sum. Do not add items, and mark any item you cannot match to my list as NOT IN LIST.</code></pre>
+</div>
+<p><strong>Verify:</strong> the minutes sum. <strong>Limit:</strong> the
+tool does not know who should attend or decide.</p>
+<h3 id="recipe-3-dates-and-commitments-from-a-thread">Recipe 3: Dates
+and commitments from a thread</h3>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From the message thread below, return a table with the columns: commitment, who made it, date mentioned, exact quote. Include only commitments and dates that appear in the text. If a person or a date is not stated, write NOT STATED. Do not guess and do not infer. Thread: [paste]</code></pre>
+</div>
+<p><strong>Verify:</strong> each row against the original, especially
+who made the commitment. <strong>Limit:</strong> not a record you can
+rely on in a dispute without reading the thread.</p>
+<h3 id="recipe-4-differences-between-two-texts">Recipe 4: Differences
+between two texts</h3>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Compare text A and text B below. Return a table with the columns: location, text A wording, text B wording, kind of change (wording, number, date, added, removed). Quote both versions exactly. Do not comment on which text is preferable. If the texts are identical in a section, omit it. Text A: [paste] Text B: [paste]</code></pre>
+</div>
+<p><strong>Verify:</strong> open both texts side by side; check that no
+change was missed. <strong>Limit:</strong> a missed change is likely in
+long texts; use your word processor’s compare function for anything
+important.</p>
+<h3 id="recipe-5-voice-note-transcript-to-capture-lines">Recipe 5:
+Voice-note transcript to capture lines</h3>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Turn this transcript of my own voice note into capture lines for my inbox: one verb-first line per task, one line per question, one line per idea. Keep my wording where possible. Return a list under the headings Tasks, Questions, Ideas. Do not add tasks I did not mention, and mark anything unclear as UNCLEAR with the sentence it came from. Transcript: [paste]</code></pre>
+</div>
+<p><strong>Verify:</strong> that nothing was added or lost; compare the
+count of tasks you remember with the list. <strong>Limit:</strong> not
+for recordings of other people.</p>
+<h3 id="recipe-6-questions-for-a-discovery-call">Recipe 6: Questions for
+a discovery call</h3>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+I will talk to a possible client about [topic]. Draft 12 open questions in a numbered list, grouped under: situation, problem, constraints, decision. Do not state any fact about the client or the market, and mark any question that assumes such a fact as ASSUMES FACT. After the list, name two questions that might feel intrusive and say why.</code></pre>
+</div>
+<p><strong>Verify:</strong> that each question is one you are
+comfortable asking. <strong>Limit:</strong> questions only; the answers
+are not for the tool.</p>
+<h3 id="recipe-7-a-checklist-from-a-procedure">Recipe 7: A checklist
+from a procedure</h3>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Convert the procedure below into a checklist of at most 12 items, each starting with a verb. Keep the order. Return the checklist as a list, then list any step you merged or split. Do not add a step that is not in the procedure; mark any step you believe is missing as POSSIBLY MISSING, without adding it. Procedure: [paste]</code></pre>
+</div>
+<p><strong>Verify:</strong> the checklist step by step against the
+procedure. <strong>Limit:</strong> for routines, not for safety-critical
+procedures.</p>
+<h3 id="recipe-8-plain-language-rewrite-that-keeps-numbers">Recipe 8:
+Plain-language rewrite that keeps numbers</h3>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Rewrite the text below in plain language at a reading level suitable for a general adult audience. Keep every number, date and name exactly as written. After the rewrite, return a list of every number and date in the original and in the rewrite, side by side, in a table. Do not add or remove any claim. Text: [paste]</code></pre>
+</div>
+<p><strong>Verify:</strong> the number table, then read both versions.
+<strong>Limit:</strong> not for legal, medical or financial wording,
+where small changes alter meaning.</p>
+<h3 id="recipe-9-a-formula-explained-for-you-to-test">Recipe 9: A
+formula explained, for you to test</h3>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Explain the spreadsheet formula below step by step, in a numbered list. Then give a small table of three example inputs and the result you expect for each. Say which spreadsheet program your explanation assumes. Do not claim that the formula works until I have tested it, and mark any step you are unsure about as UNSURE. Formula: [paste]</code></pre>
+</div>
+<p><strong>Verify:</strong> type the three examples into your own sheet
+and compare. Check function names in the program’s own help pages.
+<strong>Limit:</strong> explanations differ between programs.</p>
+<h3 id="recipe-10-weaknesses-in-my-plan">Recipe 10: Weaknesses in my
+plan</h3>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Read my plan below. List up to 8 weaknesses or missing information, in a table with the columns: weakness, which part of the plan, what I would need to check. Label every line as OPINION. Do not state any fact about my market or customers, and do not rewrite the plan. Plan: [paste]</code></pre>
+</div>
+<p><strong>Verify:</strong> treat each line as a question to research
+(Chapter 16), not as a finding. <strong>Limit:</strong> a tool that has
+not seen your market cannot know what is missing from it.</p>
+<h2 id="testing-a-prompt">Testing a prompt</h2>
+<p>Test each prompt you intend to reuse, on synthetic input where you
+know the right answer. Run it five times, because the same prompt can
+give different output on different runs. For each run, check the output
+against the verify line and count the errors you find. Record the prompt
+name, the tool and version you used, the date, the number of runs and
+the errors.</p>
+<h3 id="worked-example-a-fictional-test-record">Worked example: a
+fictional test record</h3>
+<table>
+<colgroup>
+<col style="width: 29%" />
+<col style="width: 11%" />
+<col style="width: 22%" />
+<col style="width: 18%" />
+<col style="width: 18%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Prompt</th>
+<th>Runs</th>
+<th>Runs with at least one error</th>
+<th>Errors in total</th>
+<th>Errors per run</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Email from facts</td>
+<td>5</td>
+<td>2</td>
+<td>3</td>
+<td>0.6</td>
+</tr>
+<tr class="even">
+<td>Dates and commitments table</td>
+<td>5</td>
+<td>3</td>
+<td>5</td>
+<td>1.0</td>
+</tr>
+<tr class="odd">
+<td>Plain-language rewrite</td>
+<td>5</td>
+<td>5</td>
+<td>10</td>
+<td>2.0</td>
+</tr>
+</tbody>
+</table>
+<p>Three of the five runs of the plain-language rewrite had at least one
+error and the total errors were 10 over five runs, an average of 2.0 per
+run. Because all errors were found by the number table, the check works;
+but the prompt still needs a different wording or a human second pass
+before routine use. The email prompt found errors in two runs of five
+and the check caught them too. Five runs is a small sample. A clean test
+shows that the check can catch these errors, and not that the tool will
+never make a new one.</p>
+<h2 id="keeping-a-prompt-library">Keeping a prompt library</h2>
+<p>Keep a single document with each prompt, the date it was last tested,
+the tool, the errors found, and a “do not use for” line. Revisit a
+prompt when the tool changes, since tools change without notice. Remove
+prompts you have not used in a quarter.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A fictional events planner (“Naledi Dube”) saved her ten
+most-used prompts with test records. When her tool changed its
+interface, she re-ran the three dates-and-commitments tests and found
+that one prompt now skipped relative dates (“next Friday”). She added a
+line asking for any relative date to be marked and kept the
+check.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I know which of the three data
+classes my input belongs to.</label></li>
+<li><label><input type="checkbox"></input>Every prompt has the five parts in
+the anatomy.</label></li>
+<li><label><input type="checkbox"></input>Every prompt has a verify line I
+actually use.</label></li>
+<li><label><input type="checkbox"></input>Each reused prompt was tested on
+synthetic input at least five times.</label></li>
+<li><label><input type="checkbox"></input>The prompt library records date,
+tool and errors.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Pasting an email thread without deciding who is in
+it.</strong></li>
+<li><strong>Treating a clean test as a guarantee.</strong></li>
+<li><strong>Letting a tool supply a source or a figure.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Decide what to paste, every time.</li>
+<li>A verification line makes errors easier to find, not rarer.</li>
+<li>A clean test is not a guarantee.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Test one prompt five times on synthetic input and record the errors
+in a test table.</p>
+</div>
+</div>
+</section>
+<section id="chapter-21-four-fictional-founders-worked-through" class="part-orange">
+<h1>Chapter 21: Four Fictional Founders, Worked Through</h1>
+<div class="chapter-tag">
+<p>PART VI · CHAPTER 21</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Follow four worked cases that use the book’s methods.</li>
+<li>State what a process measure does and does not show.</li>
+<li>Learn from a first attempt that failed.</li>
+</ul>
+</div>
+<p>These four cases are invented. Names, businesses and figures belong
+to the examples only; they are not results from real people, and they do
+not predict what any method will do for you. Each case follows the
+method of a different part of the book, with the arithmetic shown so you
+can repeat it with your own numbers. The fourth case is one in which the
+first attempt failed, because that is a common experience.</p>
+<h2 id="case-1-amara-a-solo-marketing-consultant-the-audit-and-the-budget">Case
+1: Amara, a solo marketing consultant (the audit and the budget)</h2>
+<p><strong>Situation.</strong> Amara works alone for six clients. She
+suspected that messages ate her week but had no figure. She ran the
+one-week audit from Chapter 2 with six categories. The week logged 2400
+minutes, and messages and email were 24% of it, which is 576
+minutes.</p>
+<p><strong>Action.</strong> She followed the rules in Chapters 5 and 14:
+two message windows, five reply templates, two filters. She repeated the
+audit 12 weeks later. That week logged 2250 minutes and messages were
+15%, or 337.5 minutes.</p>
+<p><strong>Arithmetic.</strong> The difference is 576 minus 337.5, which
+is 238.5 minutes, or 3.98 hours, in the week. Over a 12-week quarter at
+that rate the figure would be 47.7 hours. The calculation assumes the
+week was typical, which two audit weeks cannot show.</p>
+<p><strong>What she did with the time.</strong> She booked the hours
+into two 90-minute outreach blocks (Chapter 18). She changed nothing
+outside the message routine that quarter, in line with the one-change
+rule from Chapter 10.</p>
+<p><strong>What the case does not show.</strong> It does not show that
+outreach brought clients, and it does not show that the change will
+last. It shows how to put the measured hours in a form you can plan
+with.</p>
+<h2 id="case-2-jonas-and-lee-a-two-person-product-studio-meetings-and-delegation">Case
+2: Jonas and Lee, a two-person product studio (meetings and
+delegation)</h2>
+<p><strong>Situation.</strong> Jonas and Lee met for 60 minutes each
+weekday morning, a stand-up that had grown into a work session. That is
+2 people times 60 minutes times 5 days, or 600 person-minutes (10 hours)
+a week.</p>
+<p><strong>Action.</strong> They applied the meeting-or-message test
+(Chapter 13). They kept a 30-minute stand-up on four days and replaced
+the fifth with one 60-minute planning meeting with a written agenda and
+minutes. The new week is 2 x 30 x 4 plus 2 x 60 x 1, which is 420
+person-minutes.</p>
+<p><strong>Arithmetic.</strong> 600 minus 420 is 180 person-minutes, or
+3 hours a week, 30% of the earlier meeting time. They also delegated the
+monthly stock count to a part-time helper using the brief and authority
+levels of Chapter 17, starting at level 1.</p>
+<p><strong>What the case does not show.</strong> The meeting time fell.
+Whether the work improved is a different question, and they chose to
+track missed deadlines for a quarter rather than assume it.</p>
+<h2 id="case-3-sasha-a-freelance-writer-research-and-verification">Case
+3: Sasha, a freelance writer (research and verification)</h2>
+<p><strong>Situation.</strong> Sasha writes market briefs for small
+firms. Using the claim log from Chapter 16, she logged every factual
+claim in a 3,000-word draft. There were 14.</p>
+<p><strong>Action.</strong> She checked each one against its original
+source. Nine were confirmed, three were confirmed only in part (the
+source gave a narrower figure than the draft), and two could not be
+found at all.</p>
+<p><strong>Arithmetic.</strong> The confirmed share was 9 of 14, or
+64.3%. She corrected the three partial claims to match their sources and
+removed the two she could not find. Separately, she tested a summarising
+prompt on six numbers she knew; two came back wrong, a 33.3% error rate
+on that small test. She kept the prompt, and added the rule that every
+number in a summary is checked in the original before it enters a
+draft.</p>
+<p><strong>What the case does not show.</strong> Six numbers is far too
+small a test to describe how the tool will behave on other documents. It
+shows why the check step exists.</p>
+<h2 id="case-4-omar-who-started-everything-at-once-a-first-attempt-that-failed">Case
+4: Omar, who started everything at once (a first attempt that
+failed)</h2>
+<p><strong>Situation.</strong> Omar started the 90-day plan from Chapter
+10 on a Monday. In the first two weeks he set up a capture inbox, a task
+app, a decision journal, a weekly review, a scorecard and four AI
+prompts. He recorded triage on 26 of 50 working days over the first 10
+weeks, a rate of 52%, below the book’s suggested 80% mark.</p>
+<p><strong>Review.</strong> At the first monthly review he counted what
+he had set up and compared it to what he used. He used the inbox and
+nothing else regularly. The review gave him a single change for the next
+month: drop everything but the inbox and the daily triage.</p>
+<p><strong>Action.</strong> For 20 working days he ran only that. He
+recorded triage on 17 of 20 days, 85%. He then added one more element,
+the focus block, and kept the rest off the list until the next
+review.</p>
+<p><strong>Arithmetic.</strong> 26 of 50 is 52%; 17 of 20 is 85%. All
+numbers are fictional. The point is that the book’s own rule, one change
+at a time, is the rule that rescued the plan.</p>
+<h2 id="reading-across-the-cases">Reading across the cases</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Case</th>
+<th>Method used</th>
+<th>Measure</th>
+<th>Limit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1. Amara</td>
+<td>Audit and message rules</td>
+<td>Minutes per week</td>
+<td>Two weeks only</td>
+</tr>
+<tr class="even">
+<td>2. Jonas and Lee</td>
+<td>Meeting test, delegation brief</td>
+<td>Person-minutes per week</td>
+<td>Output not measured</td>
+</tr>
+<tr class="odd">
+<td>3. Sasha</td>
+<td>Claim log, number check</td>
+<td>Share confirmed</td>
+<td>Tiny AI test</td>
+</tr>
+<tr class="even">
+<td>4. Omar</td>
+<td>One change at a time</td>
+<td>Triage rate</td>
+<td>Self-recorded</td>
+</tr>
+</tbody>
+</table>
+<p>None of these measures is an outcome in money or satisfaction. They
+are process measures you control. Add an outcome measure only when you
+can collect it without distorting the work.</p>
+<div class="prompt">
+<div class="box-title">
+<p>Copy-ready prompt — untested in this environment</p>
+</div>
+<pre><code>Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here are my two audits, with categories and minutes for each: [paste]. Return a table with the columns: category, first audit minutes, second audit minutes, change in minutes, change in hours. Show the arithmetic and check that each audit&#39;s column adds to its stated total. Do not give a reason for any change, and mark any figure you cannot reproduce as NOT IN INPUT.</code></pre>
+</div>
+<p>Recalculate two lines with a calculator before using the table.</p>
+<div class="example">
+<div class="box-title">
+<p>Practical example (hypothetical)</p>
+</div>
+<p><em>A fictional reader (“Esi Boateng”) ran Case 1’s method on her own
+log. Her first audit showed 31% for messages. She set one change, a
+second message window instead of four, and repeated the audit after a
+month rather than after twelve weeks. Her number moved less than
+Amara’s, and she wrote “month two” in her decision journal rather than
+drop the change.</em></p>
+</div>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I can state my own baseline in
+minutes, not only in feelings.</label></li>
+<li><label><input type="checkbox"></input>I choose one change at a
+time.</label></li>
+<li><label><input type="checkbox"></input>I state what my measure does not
+show.</label></li>
+<li><label><input type="checkbox"></input>I repeat a measurement before I
+believe a difference.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Copying a case’s numbers as a target.</strong></li>
+<li><strong>Starting everything at once.</strong></li>
+<li><strong>Calling a process measure an outcome.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Process measures are not outcomes.</li>
+<li>One change at a time rescued the plan that tried everything.</li>
+<li>Do not copy a case’s numbers as your targets.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Pick the case closest to your situation and repeat its arithmetic
+with your own figures.</p>
+</div>
+</div>
+</section>
+<section id="chapter-22-exercises-with-answer-keys" class="part-orange">
+<h1>Chapter 22: Exercises with Answer Keys</h1>
+<div class="chapter-tag">
+<p>PART VI · CHAPTER 22</p>
+</div>
+<div class="objectives">
+<div class="box-title">
+<p>Learning objectives</p>
+</div>
+<ul>
+<li>Practise the calculations of Chapters 11 to 20.</li>
+<li>Compare your working with the answer key.</li>
+<li>Practise judgement on data classes and summaries.</li>
+</ul>
+</div>
+<p>These twenty exercises let you practise the methods in Chapters 11 to
+21. Try each on paper before you read the answer. All figures are
+fictional and every answer was recalculated and checked. Where an
+exercise has a judgement in it, the answer key explains the reasoning
+and does not give the only possible answer.</p>
+<h2 id="exercises">Exercises</h2>
+<p><strong>Exercise 1.</strong> A log shows these minutes: Client work
+900, Business admin 300, Sales and marketing 450, Learning 120, Messages
+and email 480, Personal 90. Find the total and each share to one decimal
+place. Do the rounded shares add to 100? Why or why not?</p>
+<p><strong>Exercise 2.</strong> A person works 5 days of 8 scheduled
+hours. Meetings take 5 hours, admin 2.5 hours, and there are two
+15-minute message windows a day. The buffer is 25% of what remains after
+the fixed items. How many hours are plannable?</p>
+<p><strong>Exercise 3.</strong> Four finished tasks had estimates of 3,
+5, 2 and 8 hours, and actuals of 4, 6, 3 and 11. What is the ratio, to
+two decimal places? What is the corrected value of a new 6-hour
+estimate?</p>
+<p><strong>Exercise 4.</strong> Plannable hours are 14.0. Corrected task
+hours, in priority order, are 4.0, 5.5, 3.0, 2.5 and 3.5. Which tasks
+are committed, and how many hours are spare?</p>
+<p><strong>Exercise 5.</strong> Score three tasks with (3 x V + 2 x U +
+R) / E. Reply to a client: V 3, U 4, R 3, E 1. Plan the autumn offer: V
+5, U 2, R 2, E 2. File the receipts: V 2, U 3, R 3, E 2. Give the
+order.</p>
+<p><strong>Exercise 6.</strong> Score the same three tasks with (V + 3 x
+U + R) / E. What changes from Exercise 5, and what should you do about
+it?</p>
+<p><strong>Exercise 7.</strong> A weekly 50-minute meeting has 6
+attendees and ran for 4 weeks. It produced 2 recorded decisions. How
+many person-hours did it use, and how many per decision?</p>
+<p><strong>Exercise 8.</strong> 70 messages arrive a day. You handle
+them in three 20-minute windows at 1.2 minutes each. (a) How fast does
+the backlog grow, and what is it after five days? (b) If templates cut
+handling to 0.8 minutes, how many working days to clear that
+backlog?</p>
+<p><strong>Exercise 9.</strong> (a) A figure rises from 80 to 100. What
+is the percentage rise? (b) A share rises from 20% to 22%. State the
+rise in percentage points and as a relative percentage.</p>
+<p><strong>Exercise 10.</strong> A reading queue has 120 pages to read
+in full at 24 pages an hour, 60 pages to skim at 60 an hour and 40 pages
+to drop. How many hours, and how many weeks at 2 hours a week? How many
+hours if all 220 pages were read in full?</p>
+<p><strong>Exercise 11.</strong> Ten entries stated 70% confidence and 6
+came true. Five stated 90% and 4 came true. Give the rate and the gap
+for each band, and say what you would do with the result.</p>
+<p><strong>Exercise 12.</strong> You value your hour at 50 and a helper
+costs 20 an hour. The task takes you 4 hours and the helper 6. The first
+brief takes 1 hour and later ones 0.5. Review takes 25% of the helper’s
+time. Work out the net in runs 1 and 2, and the break-even helper rate
+for run 2.</p>
+<p><strong>Exercise 13.</strong> An owner has 21 recurring tasks and
+written procedures for 15. What is the coverage, and what should happen
+before leave?</p>
+<p><strong>Exercise 14.</strong> In 18 working days, triage happened on
+15, a focus block was recorded on 12, and 40 must-finish items were
+completed (three possible a day). Give the three rates. Which meet the
+80% mark?</p>
+<p><strong>Exercise 15.</strong> Daily switch tallies were 10, 12, 9, 15
+and 8 before a change, and 7, 8, 6, 9 and 8 after. Give the totals, the
+percentage fall, and the minutes at 4 minutes per resumption. What does
+the result not show?</p>
+<p><strong>Exercise 16.</strong> A prompt was run five times, with 0, 2,
+1, 0 and 3 errors found by your check. How many runs had an error, how
+many errors in all, and how many per run? What can you conclude?</p>
+<p><strong>Exercise 17.</strong> A week of 2,000 logged minutes has
+target shares of 45, 15, 20, 5, 12 and 3 percent. Give the minutes, and
+the number of 90-minute blocks for the 45% category.</p>
+<p><strong>Exercise 18.</strong> Name the data class (green, amber or
+red) for each of these, and say whether to paste it: (a) a paragraph you
+invented; (b) a client’s invoice with their account number; (c) your own
+draft price list; (d) the text of a public web page; (e) a spreadsheet
+of staff names and salaries.</p>
+<p><strong>Exercise 19.</strong> A blog says ‘sales grew 150%’. (a) If
+the earlier figure was 200, what is the later one? (b) Which two
+questions should you ask before repeating it?</p>
+<p><strong>Exercise 20.</strong> A tool’s summary says a supplier agreed
+to deliver ‘by the end of the month for 500 units’. Your original says
+‘we hope to deliver around month end; quantity to be confirmed’. List
+what is wrong, and say what you do next.</p>
+<h2 id="answer-key">Answer key</h2>
+<p><strong>Answer 1.</strong> Total 2340 minutes (39.0 hours). Shares:
+Client work 38.5%, Business admin 12.8%, Sales and marketing 19.2%,
+Learning 5.1%, Messages and email 20.5%, Personal 3.8%. The rounded
+shares add to 99.9%, because of rounding, which is acceptable; the
+unrounded shares add to 100%. Messages (20.5%) are the second-largest
+category.</p>
+<p><strong>Answer 2.</strong> Message windows: 2 x 0.25 x 5 = 2.5 hours.
+Fixed items: 5 + 2.5 + 2.5 = 10.0 hours. Left: 40 - 10 = 30.0. Buffer:
+25% of 30.0 = 7.5. Plannable: 22.5 hours.</p>
+<p><strong>Answer 3.</strong> Totals: estimates 18, actuals 24. Ratio =
+24 / 18 = 1.33 (two places). A 6-hour estimate becomes 6 x 1.33 = 7.98,
+or 8.0 hours.</p>
+<p><strong>Answer 4.</strong> Running totals: 4.0, 9.5, 12.5. The fourth
+task would make 15.0 (over 14.0) and the fifth would make 16.0, so both
+are deferred, even though a smaller task could fit if you skipped ahead:
+the rule is to commit in priority order. Spare hours: 1.5.</p>
+<p><strong>Answer 5.</strong> (3 x V + 2 x U + R) / E: Reply to a client
+= (9+8+3)/1 = 20.0; Plan the autumn offer = (15+4+2)/2 = 10.5; File the
+receipts = (6+6+3)/2 = 7.5. Order: reply, plan, file.</p>
+<p><strong>Answer 6.</strong> (V + 3 x U + R) / E: Reply = (3+12+3)/1 =
+18.0; Plan = (5+6+2)/2 = 6.5; File = (2+9+3)/2 = 7.0. Order: reply,
+file, plan. The last two swap places, so the choice between them needs a
+human reason, not the score.</p>
+<p><strong>Answer 7.</strong> 6 people x 50 minutes = 300 person-minutes
+= 5 person-hours a meeting; x 4 = 20 person-hours; / 2 decisions = 10
+person-hours per decision. The number is a prompt to test whether the
+meeting should be shorter or written, not a verdict.</p>
+<p><strong>Answer 8.</strong> (a) Capacity is 3 x 20 / 1.2 = 50 a day;
+the backlog grows by 20 a day, to 100 after five days. (b) With 0.8
+minutes per message capacity is 3 x 20 / 0.8 = 75, a surplus of 5 a day,
+and clearing 100 takes 20 working days.</p>
+<p><strong>Answer 9.</strong> (a) (100 - 80) / 80 = 25%. (b) 20% to 22%
+is a rise of 2 percentage points, and a relative rise of 2 / 20 =
+10%.</p>
+<p><strong>Answer 10.</strong> Read: 120 / 24 = 5.0 hours. Skim: 60 / 60
+= 1.0 hour. Dropped pages cost nothing. Total 6.0 hours; at 2 hours a
+week that is 3 weeks. Without the sort, 220 pages at 24 an hour would be
+9.2 hours (220 / 24 = 9.17).</p>
+<p><strong>Answer 11.</strong> 70% band: 6 of 10 = 60%, a gap of 10
+points below the label. 90% band: 4 of 5 = 80%, a gap of 10 points
+below. Both bands are small samples, so note the pattern and watch it;
+do not change your confidence on this evidence.</p>
+<p><strong>Answer 12.</strong> Run 1: hours saved 4 - 1 - 1.5 = 1.5;
+value 75; cost 120; net -45. Run 2: 4 - 0.5 - 1.5 = 2.0; value 100; cost
+120; net -20. On these assumptions delegating does not pay in run 2
+either: the helper would have to cost 16.67 an hour or less to break
+even. The decision may still be right for other reasons (a task you
+dislike, or a skill you lack), but the numbers do not support it on cost
+alone.</p>
+<p><strong>Answer 13.</strong> 15 / 21 = 71.4%. Six tasks need a
+procedure or an explicit ‘can wait’ note before leave begins.</p>
+<p><strong>Answer 14.</strong> Triage rate 15 / 18 = 83.3%. Focus-day
+rate 12 / 18 = 66.7%. Must-finish: 18 x 3 = 54 possible; 40 / 54 =
+74.1%. Triage meets the 80% mark and focus days do not.</p>
+<p><strong>Answer 15.</strong> Before 54, after 38; a fall of 16, or
+29.6%. At 4 minutes per resumption that is 16 x 4 = 64 minutes in the
+week. This is a tally of one person, not proof of cause.</p>
+<p><strong>Answer 16.</strong> 3 of 5 runs had at least one error; 6
+errors in total; 1.2 errors per run. The check found them all, which
+shows the check works; it does not show the next run will be clean.</p>
+<p><strong>Answer 17.</strong> Minutes: 900, 300, 400, 100, 240, 60
+(total 2,000). Client work is 900 / 90 = 10 blocks, or 2 a day.</p>
+<p><strong>Answer 18.</strong> (a) Green: paste is fine after you have
+read the tool’s terms. (b) Red: do not paste; use a synthetic copy with
+the same layout. (c) Amber: paste only what the task needs, after
+checking the tool’s data settings. (d) Green: public text, but the
+claims in it still need checking. (e) Red: personal data about other
+people; do not paste.</p>
+<p><strong>Answer 19.</strong> (a) (500 - 200) / 200 = 150%. (b) Ask:
+200 and 500 of what, over which period, from which source? A 150% rise
+from 2 to 5 sales is a different statement from 200 to 500.</p>
+<p><strong>Answer 20.</strong> Three differences: ‘hope to’ became
+‘agreed’; ‘around month end’ became ‘by the end of the month’; ‘quantity
+to be confirmed’ became ‘500 units’. The summary turned a hope into a
+commitment. Do not use the summary. Quote the original in your own
+notes, ask the supplier to confirm date and quantity in writing, and
+record the confirmed terms.</p>
+<h2 id="how-to-use-this-chapter">How to use this chapter</h2>
+<p>Do the exercises in order across a week, three or four a day. If an
+answer differs from yours, find the line where the two diverge. Most
+differences are a rounding choice or a misread number. If you find that
+the method itself is unclear, return to the chapter named in the
+exercise’s topic and read its worked example again.</p>
+<div class="checklist">
+<div class="box-title">
+<p>Implementation checklist</p>
+</div>
+<ul class="task-list">
+<li><label><input type="checkbox"></input>I attempted every exercise before
+reading its answer.</label></li>
+<li><label><input type="checkbox"></input>I found the line where my answer
+diverged.</label></li>
+<li><label><input type="checkbox"></input>I repeated one exercise with my own
+numbers.</label></li>
+</ul>
+</div>
+<div class="warning">
+<div class="box-title">
+<p>Warning: common mistakes</p>
+</div>
+<ul>
+<li><strong>Reading the answer before trying the exercise.</strong></li>
+<li><strong>Treating a rounding difference as an error of
+method.</strong></li>
+<li><strong>Skipping the judgement exercises because they have no single
+number.</strong></li>
+</ul>
+</div>
+<div class="endmatter">
+<div class="takeaway">
+<div class="box-title">
+<p>Key takeaways</p>
+</div>
+<ul>
+<li>Try before you read the answer.</li>
+<li>Find the line where your answer diverged.</li>
+<li>Judgement exercises have reasoning, not one number.</li>
+</ul>
+</div>
+<div class="assignment">
+<div class="box-title">
+<p>Practical assignment</p>
+</div>
+<p>Complete ten of the twenty exercises across a week and note which
+method you need to reread.</p>
+</div>
+</div>
+</section>
 <h1 id="appendix-visual-guides">Appendix: Visual Guides</h1>
 <p>Original diagrams for this edition. They show process logic only and
 contain no data.</p>
@@ -1364,12 +4893,12 @@ system</figcaption>
 </figure>
 <h1 id="appendix-a-practical-tutorial">Appendix A: Practical
 Tutorial</h1>
-<p><strong>Tool:</strong> Excel or Google Sheets, file
-templates/EB008_time_audit.xlsx, sheets Time audit and Audit
+<p><strong>Tool:</strong> Excel or Google Sheets, the file
+EB008_time_audit.xlsx from the package, sheets Time audit and Audit
 comparison</p>
-<p><strong>Functions used and their verification:</strong> Division,
-SUM, IF (IF confirmed on Google’s function list); SUM is not confirmed
-there in this review</p>
+<p><strong>Functions used:</strong> division, SUM and IF. Both SUM and
+IF appear on Google’s published list of Sheets functions (read 8
+December 2026)</p>
 <p><strong>1. Business objective.</strong> Calculate each category’s
 share of one logged week, and compare two audits by share in percentage
 points.</p>
@@ -1399,11 +4928,11 @@ uses no AI step.</p>
 D8 = 100%. Comparison: Client work +3.0 points; Interruptions (unlogged)
 +6.0 points; both audits total 1.00. (Expected values are calculated by
 hand or independently; they are not measured output.)</p>
-<p><strong>7. Actual tested output.</strong> Actual local test:
-LibreOffice headless recalculation, 29 Nov 2026. Normal case: B8, D2,
-D8, comparison D2 and D8 match (pass). All minutes zero: D2 blank, D8 =
-0, no #DIV/0! (pass). Results:
-ebooks/business_workbook_fixture_results_2026-11-29.md.</p>
+<p><strong>7. Actual tested output.</strong> The worksheet was
+recalculated in LibreOffice (headless) with the synthetic values above.
+Normal case: B8, D2, D8 and the comparison cells match the expected
+output. All minutes zero: D2 is blank, D8 = 0 and no #DIV/0! error
+appears.</p>
 <p><strong>8. Common errors and edge cases.</strong> Shares are only as
 good as the logged minutes: unlogged interruptions appear only in the
 comparison sheet, not in the log. A share column that uses the wrong
@@ -1444,21 +4973,575 @@ draft.</p>
 marketer counted it in the time saving.</p>
 <p><strong>Human verification.</strong> A named person checks each
 output against its source before use.</p>
+<h1 id="appendix-c-plain-templates">Appendix C: Plain Templates</h1>
+<p>Copy these tables into your notes app or a spreadsheet. They are
+plain tables, not tested worksheets. Fill them in with your own
+information, and keep the examples in the chapters as guides to what a
+good entry looks like. Do not put passwords, account numbers or other
+people’s personal details in any of them.</p>
+<h2 id="c1.-weekly-capacity-budget-chapter-11">C1. Weekly capacity
+budget (Chapter 11)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Line</th>
+<th>Hours</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Scheduled working hours</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Meetings and calls</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Admin and finance</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Message windows</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Left after fixed items</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Buffer (percentage: ……)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td><strong>Plannable hours</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>Estimate</th>
+<th>Estimate x my ratio</th>
+<th>Running total</th>
+<th>Commit or defer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="c2.-priority-scoring-sheet-chapter-12">C2. Priority scoring
+sheet (Chapter 12)</h2>
+<p>Weights chosen before scoring: V = ( ), U = ( ), R = ( ).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Task</th>
+<th>V</th>
+<th>U</th>
+<th>R</th>
+<th>E</th>
+<th>Score</th>
+<th>Rank</th>
+<th>One-line reason</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="c3.-meeting-agenda-and-minutes-chapter-13">C3. Meeting agenda
+and minutes (Chapter 13)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Agenda</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Purpose, in one sentence</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Decision or output wanted</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Decision-maker</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Preparation</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Minutes</th>
+<th>Who leads</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Minutes</th>
+<th>Line</th>
+<th>Owner</th>
+<th>Due</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Decision</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Action</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Open question</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="c4.-inbox-measurement-chapter-14">C4. Inbox measurement (Chapter
+14)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Measure</th>
+<th>Day 1</th>
+<th>Day 2</th>
+<th>Day 3</th>
+<th>Day 4</th>
+<th>Day 5</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Messages arriving</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Messages handled</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Minutes in windows</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Backlog at end of day</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="c5.-decision-journal-entry-chapter-15">C5. Decision journal
+entry (Chapter 15)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Field</th>
+<th>Entry</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Decision</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Options considered</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>What I know, with sources</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>What I do not know</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Reason</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Expected result (checkable)</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Confidence (percent)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Reversible? Cost to reverse</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Three ways it could fail</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Review date</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Result and lesson (at review)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="c6.-claim-log-chapter-16">C6. Claim log (Chapter 16)</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Claim</th>
+<th>Source and level</th>
+<th>Link</th>
+<th>Date read</th>
+<th>How I checked</th>
+<th>Status</th>
+<th>What I will say</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="c7.-delegation-brief-chapter-17">C7. Delegation brief (Chapter
+17)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Line</th>
+<th>Entry</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Outcome</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Why</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Inputs, and what may not be seen</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Done means</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Authority level (1 to 4)</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Check-ins</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Deadline and budget</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="c8.-handover-note-chapter-17">C8. Handover note (Chapter
+17)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Section</th>
+<th>Entry</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Who covers what</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Calendar for the next four weeks</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Recurring tasks and where the procedure is</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Decisions that can wait</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Emergencies and who to call</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Access arrangements (no secrets written here)</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="c9.-daily-and-weekly-review-chapter-19">C9. Daily and weekly
+review (Chapter 19)</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Daily shutdown</th>
+<th>Done</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Finished items marked, unfinished items moved with a reason</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Capture inbox emptied to outcomes</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Tomorrow’s three written</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Work tools closed</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr class="header">
+<th>Weekly review</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Loose ends cleared</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Actual hours against plan</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Open delegated tasks and waiting-for list</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Calendar, next two weeks</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Next week’s tasks scored</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>Plan written on one page</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="c10.-monthly-scorecard-chapter-19">C10. Monthly scorecard
+(Chapter 19)</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+<col style="width: 16%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Month</th>
+<th>Days with triage</th>
+<th>Triage rate</th>
+<th>Days with a focus block</th>
+<th>Must-finish completed</th>
+<th>Inbox items older than 14 days</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="c11.-prompt-test-record-chapter-20">C11. Prompt test record
+(Chapter 20)</h2>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Prompt name</th>
+<th>Tool and version</th>
+<th>Date</th>
+<th>Runs</th>
+<th>Runs with an error</th>
+<th>Errors in total</th>
+<th>Do not use for</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 <h1 id="references">References</h1>
-<p>Accessed 28 November 2026. This book contains no market statistics.
-Competitor listings are recorded in research/COMPETITOR_SCAN.md as
-search-snippet observations only. Productivity tool features and prices
-change; check the vendor’s current documentation before relying on any
-feature.</p>
+<p>This book contains no market statistics and no research findings. All
+figures in examples are invented and labelled as such. Productivity tool
+features and prices change; check the vendor’s current documentation
+before relying on any feature.</p>
+<ul>
+<li>National Institute of Standards and Technology. <em>Artificial
+Intelligence Risk Management Framework: Generative Artificial
+Intelligence Profile</em> (NIST AI 600-1), July 2024.
+https://doi.org/10.6028/NIST.AI.600-1. Read on 8 December 2026. Used for
+one statement in Chapter 16: that confidently stated but erroneous or
+false content (confabulation) is a recognised risk of generative
+AI.</li>
+<li>Google. <em>Google Sheets function list.</em>
+https://support.google.com/docs/table/25273. Read on 8 December 2026.
+Used to confirm that SUM, IF, SUMPRODUCT, ROUND, AVERAGE, MEDIAN,
+COUNTIF, ABS, MAX and MIN are listed Sheets functions.</li>
+</ul>
 <h1 id="glossary">Glossary</h1>
+<p><strong>Capacity budget.</strong> The hours actually available for
+project work in a week, after fixed items and a buffer are taken out of
+the scheduled hours.</p>
 <p><strong>Capture inbox.</strong> The single place where every item
 that may need attention is written down, once.</p>
+<p><strong>Claim log.</strong> A table of each factual claim you rely
+on, with its source, the date you read it and how you checked it.</p>
+<p><strong>Confabulation.</strong> Confidently stated but erroneous or
+false content produced by a generative AI tool, also called a
+hallucination.</p>
+<p><strong>Decision journal.</strong> A dated record of a decision, what
+you knew, your expected result and your confidence, reviewed on a set
+date.</p>
 <p><strong>Delegation card.</strong> A short written brief for a
 recurring delegated task: task, inputs, format, checks and owner.</p>
 <p><strong>Focus block.</strong> A period of protected time for one
 must-finish task, with interruptions switched off.</p>
+<p><strong>Level of authority.</strong> One of four statements of how
+much a delegate may decide: do exactly this, recommend, decide and tell
+me, or decide.</p>
 <p><strong>Must-finish items.</strong> No more than three tasks chosen
 each day as the ones that must be completed.</p>
+<p><strong>Percentage points.</strong> The arithmetic difference between
+two percentages; a rise from 20% to 25% is 5 percentage points.</p>
+<p><strong>Plannable hours.</strong> Scheduled hours minus fixed items
+and the buffer.</p>
+<p><strong>Priority score.</strong> A weighted total of value, urgency
+and risk divided by effort, used to compare tasks; an aid to judgement,
+not a decision.</p>
+<p><strong>Source ladder.</strong> A four-level grading of sources, from
+primary to unattributed.</p>
 <p><strong>Time audit.</strong> A log of where working time goes over a
 set period, summarised as shares by category.</p>
 <p><strong>Triage.</strong> The fixed session in which each captured

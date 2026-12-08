@@ -9,7 +9,19 @@
   "7": "III",
   "8": "III",
   "9": "III",
-  "10": "IV"
+  "10": "IV",
+  "11": "V",
+  "12": "V",
+  "13": "V",
+  "14": "V",
+  "15": "V",
+  "16": "V",
+  "17": "V",
+  "18": "V",
+  "19": "V",
+  "20": "V",
+  "21": "VI",
+  "22": "VI"
  },
  "1": {
   "objectives": [
@@ -140,5 +152,161 @@
    "The exit check decides whether the system is working."
   ],
   "assignment": "Complete your first monthly review and the 90-day exit check, and choose one change for next month."
+ },
+ "11": {
+  "objectives": [
+   "Build a weekly capacity budget from scheduled hours.",
+   "Correct your estimates with a ratio from your own record.",
+   "Commit tasks in priority order until the hours run out."
+  ],
+  "takeaways": [
+   "Plan from plannable hours, not scheduled hours.",
+   "Your own estimate record is the only honest correction.",
+   "Deferral decided in advance beats failure found on Friday."
+  ],
+  "assignment": "Build next week's capacity budget, correct three estimates with your own ratio, and write the commit and defer lists."
+ },
+ "12": {
+  "objectives": [
+   "Score tasks on value, urgency, risk and effort.",
+   "Test the ranking under a second set of weights.",
+   "Keep a not-doing list."
+  ],
+  "takeaways": [
+   "A score is an aid to judgement, not an authority.",
+   "Write the weights before you score.",
+   "Items within a point or two are tied."
+  ],
+  "assignment": "Score your ten largest open tasks under two weight sets, write a one-line reason for the top five, and start a not-doing list."
+ },
+ "13": {
+  "objectives": [
+   "Decide whether a topic needs a meeting.",
+   "Write a one-page agenda and minutes that produce actions.",
+   "Cost a recurring meeting in person-hours per decision."
+  ],
+  "takeaways": [
+   "Name the decision-maker before the invitation goes out.",
+   "Every action has one owner and one date.",
+   "Tell people before you record."
+  ],
+  "assignment": "List your recurring meetings, calculate person-hours per decision for each, and shorten or replace the most costly one."
+ },
+ "14": {
+  "objectives": [
+   "Measure arrivals, handling time and window minutes.",
+   "Test whether your handling capacity covers your arrivals.",
+   "Triage documents with a naming pattern and a check on AI summaries."
+  ],
+  "takeaways": [
+   "A queue grows by the difference between arrivals and capacity.",
+   "Templates and filters change the arithmetic; extra hours may not.",
+   "Read the original before you act on a summary."
+  ],
+  "assignment": "Count your message arrivals and handling time for five days, calculate the daily surplus or shortfall, and write five reply templates."
+ },
+ "15": {
+  "objectives": [
+   "Record a decision with what you knew, an expected result and a confidence.",
+   "Judge the reasoning and the result separately.",
+   "Check stated confidence against outcomes without over-reading small samples."
+  ],
+  "takeaways": [
+   "Write the entry before the outcome is known.",
+   "An expected result must be checkable.",
+   "A handful of entries cannot calibrate you."
+  ],
+  "assignment": "Write three decision journal entries with checkable expected results and review dates in your calendar."
+ },
+ "16": {
+  "objectives": [
+   "Write a research question with a use and a stopping rule.",
+   "Grade sources on a four-level ladder.",
+   "Keep a claim log and read numbers with a base."
+  ],
+  "takeaways": [
+   "A tool may suggest terms and questions, but you read every fact in the original.",
+   "Say what you checked, not what the market is.",
+   "A percentage without a base is not evidence."
+  ],
+  "assignment": "Run one small research task with a claim log of at least five claims, each graded, dated and marked confirmed or not."
+ },
+ "17": {
+  "objectives": [
+   "Write a seven-line brief with a level of authority.",
+   "Count briefing and review time in the cost of delegating.",
+   "Write a procedure and a handover note."
+  ],
+  "takeaways": [
+   "A brief without a 'done means' line invites rework.",
+   "Review time is part of the cost.",
+   "Handover notes hold no secrets."
+  ],
+  "assignment": "Write one brief and one procedure for a repeat task, and test the procedure with someone else."
+ },
+ "18": {
+  "objectives": [
+   "Convert audit shares into target minutes and blocks.",
+   "Check that targets fit the calendar.",
+   "Count task switches in your own week."
+  ],
+  "takeaways": [
+   "Targets must add to 100% and fit the calendar.",
+   "Change one share at a time.",
+   "A tally is a trend for you, not proof of cause."
+  ],
+  "assignment": "Set target shares from your audit, convert them to minutes and blocks, and tally task switches for one week."
+ },
+ "19": {
+  "objectives": [
+   "Run a ten-minute daily shutdown and a 45-minute weekly review.",
+   "Use a four-measure scorecard.",
+   "Recognise when a measure has become the goal."
+  ],
+  "takeaways": [
+   "Short rituals survive; long ones are dropped.",
+   "Read scorecards by direction over months.",
+   "Plan rest first."
+  ],
+  "assignment": "Run the daily shutdown for ten days and the weekly review for two weeks, and fill in one month of the scorecard."
+ },
+ "20": {
+  "objectives": [
+   "Classify data as green, amber or red before pasting.",
+   "Build a prompt with the five-part anatomy.",
+   "Test a prompt several times and record errors."
+  ],
+  "takeaways": [
+   "Decide what to paste, every time.",
+   "A verification line makes errors easier to find, not rarer.",
+   "A clean test is not a guarantee."
+  ],
+  "assignment": "Test one prompt five times on synthetic input and record the errors in a test table."
+ },
+ "21": {
+  "objectives": [
+   "Follow four worked cases that use the book's methods.",
+   "State what a process measure does and does not show.",
+   "Learn from a first attempt that failed."
+  ],
+  "takeaways": [
+   "Process measures are not outcomes.",
+   "One change at a time rescued the plan that tried everything.",
+   "Do not copy a case's numbers as your targets."
+  ],
+  "assignment": "Pick the case closest to your situation and repeat its arithmetic with your own figures."
+ },
+ "22": {
+  "objectives": [
+   "Practise the calculations of Chapters 11 to 20.",
+   "Compare your working with the answer key.",
+   "Practise judgement on data classes and summaries."
+  ],
+  "takeaways": [
+   "Try before you read the answer.",
+   "Find the line where your answer diverged.",
+   "Judgement exercises have reasoning, not one number."
+  ],
+  "assignment": "Complete ten of the twenty exercises across a week and note which method you need to reread."
  }
 }

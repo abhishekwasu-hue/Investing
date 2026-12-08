@@ -1,6 +1,6 @@
 # Chapter 5: Focus and Interruptions
 
-Focus is the ability to work on one thing without switching. Each switch costs attention, and the cost is hard to see because the work still gets done, slowly. This chapter shows how to protect focus blocks, plan energy across the day, and handle interruptions from messages and people. It is a method you can adapt to your own work, not a fixed schedule.
+Focus is the ability to work on one thing without switching. Many people find that switching between tasks slows their work, and the cost is hard to see because the work still gets done. Chapter 18 shows how to count switches in your own week and test this for yourself. This chapter shows how to protect focus blocks, plan energy across the day, and handle interruptions from messages and people. It is a method you can adapt to your own work, not a fixed schedule.
 
 ## Focus blocks
 

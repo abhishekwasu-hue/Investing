@@ -1,6 +1,6 @@
 # Chapter 2: The Time Audit
 
-You cannot manage time you have not measured. A time audit records where your working hours actually go over a set period, usually one week. It usually surprises people: the time spent on email and messages is often larger than expected, and creative or strategic work is smaller. The audit gives you the baseline for every change in this book.
+You cannot manage time you have not measured. A time audit records where your working hours actually go over a set period, usually one week. Many people find a gap between the week they believe they had and the week they logged, but only your own log can tell you what yours looks like. The audit gives you the baseline for every change in this book.
 
 ## How to run a one-week audit
 

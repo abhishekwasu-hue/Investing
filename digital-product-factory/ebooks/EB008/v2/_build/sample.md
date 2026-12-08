@@ -6,6 +6,10 @@ It is not the business operating model (EB002) or the functions of a business (E
 
 **How to use it.** Start with the time audit in Chapter 2, then build the capture and triage system in Chapters 3–4. Use the focus and review chapters to keep it running.
 
+**What the expanded edition adds.** Part V (Chapters 11 to 20) turns the system into weekly, monthly and quarterly working routines: a weekly capacity budget, prioritisation scoring, meetings, inbox and document triage, a decision journal, research with verification, delegation and handover, focus-time budgeting, review rituals and prompt recipes. Part VI (Chapters 21 and 22) works four fictional founders through the methods and gives twenty exercises with answer keys. Appendix C holds plain templates. All figures in examples are invented and were calculated and checked.
+
+**About this edition.** This edition was written with AI assistance. It is general educational guidance, not legal, financial, health or other professional advice, and it has not been reviewed by a licensed professional. Check any rule, price or feature on the official source before you rely on it.
+
 ## How to read the colour system
 
 ::: {.objectives}
@@ -42,15 +46,13 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results in a simple table: prompt, tool, date, result, corrections made.
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted. Author: Sharayu Gaigole.
 
-General educational guidance on personal productivity. This book is not medical, psychological or occupational health advice. If work pressure affects your health or wellbeing, speak to a qualified health professional.
-
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+General educational guidance on personal productivity, written with AI assistance. This book is not medical, psychological, occupational health, legal, financial or other professional advice, and it has not been reviewed by a licensed professional. If work pressure affects your health or wellbeing, speak to a qualified health professional.
 
 
 ::: {.part-royal}
@@ -71,7 +73,7 @@ Learning objectives
 :::
 
 
-Most entrepreneurs who struggle with productivity do not lack tools. They have a calendar, a task app, a notes app, a chat assistant and several inboxes, and still feel that every day is reactive. Adding another tool usually adds another place to look. This chapter explains the common failure patterns, and sets the principle the rest of the book follows: a system works when it has one place to capture, one rule to decide, protected time to act, and a regular review.
+Many entrepreneurs who struggle with productivity do not lack tools. They have a calendar, a task app, a notes app, a chat assistant and several inboxes, and still feel that every day is reactive. Adding another tool usually adds another place to look. This chapter explains the common failure patterns, and sets the principle the rest of the book follows: a system works when it has one place to capture, one rule to decide, protected time to act, and a regular review.
 
 ## Four common failure patterns
 
@@ -173,7 +175,7 @@ Learning objectives
 :::
 
 
-You cannot manage time you have not measured. A time audit records where your working hours actually go over a set period, usually one week. It usually surprises people: the time spent on email and messages is often larger than expected, and creative or strategic work is smaller. The audit gives you the baseline for every change in this book.
+You cannot manage time you have not measured. A time audit records where your working hours actually go over a set period, usually one week. Many people find a gap between the week they believe they had and the week they logged, but only your own log can tell you what yours looks like. The audit gives you the baseline for every change in this book.
 
 ## How to run a one-week audit
 

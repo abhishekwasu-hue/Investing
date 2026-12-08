@@ -6,6 +6,10 @@ It is not the business operating model (EB002) or the functions of a business (E
 
 **How to use it.** Start with the time audit in Chapter 2, then build the capture and triage system in Chapters 3–4. Use the focus and review chapters to keep it running.
 
+**What the expanded edition adds.** Part V (Chapters 11 to 20) turns the system into weekly, monthly and quarterly working routines: a weekly capacity budget, prioritisation scoring, meetings, inbox and document triage, a decision journal, research with verification, delegation and handover, focus-time budgeting, review rituals and prompt recipes. Part VI (Chapters 21 and 22) works four fictional founders through the methods and gives twenty exercises with answer keys. Appendix C holds plain templates. All figures in examples are invented and were calculated and checked.
+
+**About this edition.** This edition was written with AI assistance. It is general educational guidance, not legal, financial, health or other professional advice, and it has not been reviewed by a licensed professional. Check any rule, price or feature on the official source before you rely on it.
+
 ## How to read the colour system
 
 ::: {.objectives}
@@ -42,15 +46,13 @@ Red: risks, warnings and common mistakes.
 
 ## Testing status of this edition
 
-Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results on the test-tracking sheet supplied with the book.
+Prompts in this edition have **not** been run against live AI services. Each is marked untested. Record your own results in a simple table: prompt, tool, date, result, corrections made.
 
 # Copyright and disclaimer
 
-Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted.
+Copyright © 2026. All rights reserved. No part of this publication may be reproduced for resale. Personal use of the templates in this book is permitted. Author: Sharayu Gaigole.
 
-General educational guidance on personal productivity. This book is not medical, psychological or occupational health advice. If work pressure affects your health or wellbeing, speak to a qualified health professional.
-
-*Author: Sharayu Gaigole. Publishing imprint: pending owner decision.*
+General educational guidance on personal productivity, written with AI assistance. This book is not medical, psychological, occupational health, legal, financial or other professional advice, and it has not been reviewed by a licensed professional. If work pressure affects your health or wellbeing, speak to a qualified health professional.
 
 
 ::: {.part-royal}
@@ -71,7 +73,7 @@ Learning objectives
 :::
 
 
-Most entrepreneurs who struggle with productivity do not lack tools. They have a calendar, a task app, a notes app, a chat assistant and several inboxes, and still feel that every day is reactive. Adding another tool usually adds another place to look. This chapter explains the common failure patterns, and sets the principle the rest of the book follows: a system works when it has one place to capture, one rule to decide, protected time to act, and a regular review.
+Many entrepreneurs who struggle with productivity do not lack tools. They have a calendar, a task app, a notes app, a chat assistant and several inboxes, and still feel that every day is reactive. Adding another tool usually adds another place to look. This chapter explains the common failure patterns, and sets the principle the rest of the book follows: a system works when it has one place to capture, one rule to decide, protected time to act, and a regular review.
 
 ## Four common failure patterns
 
@@ -173,7 +175,7 @@ Learning objectives
 :::
 
 
-You cannot manage time you have not measured. A time audit records where your working hours actually go over a set period, usually one week. It usually surprises people: the time spent on email and messages is often larger than expected, and creative or strategic work is smaller. The audit gives you the baseline for every change in this book.
+You cannot manage time you have not measured. A time audit records where your working hours actually go over a set period, usually one week. Many people find a gap between the week they believe they had and the week they logged, but only your own log can tell you what yours looks like. The audit gives you the baseline for every change in this book.
 
 ## How to run a one-week audit
 
@@ -528,7 +530,7 @@ Learning objectives
 :::
 
 
-Focus is the ability to work on one thing without switching. Each switch costs attention, and the cost is hard to see because the work still gets done, slowly. This chapter shows how to protect focus blocks, plan energy across the day, and handle interruptions from messages and people. It is a method you can adapt to your own work, not a fixed schedule.
+Focus is the ability to work on one thing without switching. Many people find that switching between tasks slows their work, and the cost is hard to see because the work still gets done. Chapter 18 shows how to count switches in your own week and test this for yourself. This chapter shows how to protect focus blocks, plan energy across the day, and handle interruptions from messages and people. It is a method you can adapt to your own work, not a fixed schedule.
 
 ## Focus blocks
 
@@ -1015,7 +1017,7 @@ Entrepreneurs learn constantly: new software, new rules, new markets, new method
 
 ## Choose one skill at a time
 
-Pick one skill for the next 30 days, from a need you can name: a tool you must use, a method a client expects, or a gap you noticed in a project. Write the goal as an observable action ("produce a first-draft budget in the tool without help") rather than an intention ("learn spreadsheets").
+Pick one skill for a period you can hold, such as the next 30 days, from a need you can name: a tool you must use, a method a client expects, or a gap you noticed in a project. Write the goal as an observable action ("produce a first-draft budget in the tool without help") rather than an intention ("learn spreadsheets").
 
 ## A learning block
 
@@ -1148,7 +1150,7 @@ The EB008 time-audit worksheet records the shares for each category and the mont
 - **Days 46–75:** adopt the writing routine for one type of piece (Chapter 8). Start one learning goal (Chapter 9).
 - **Days 76–90:** run the second time audit, compare it with the first, and complete the first full monthly review.
 
-Exit check at day 90: the capture inbox is used every day, triage happens on at least 80 percent of working days, at least one focus block a day is recorded, and the decision log has entries with review dates.
+Suggested exit check at day 90 (the percentages are targets chosen for this book, not research findings): the capture inbox is used every day, triage happens on at least 80 percent of working days, at least one focus block a day is recorded, and the decision log has entries with review dates.
 
 
 
@@ -1201,6 +1203,2094 @@ Complete your first monthly review and the 90-day exit check, and choose one cha
 :::
 
 
+::: {.part-emerald}
+# Chapter 11: Weekly Planning with a Capacity Budget
+
+::: {.chapter-tag}
+PART V · CHAPTER 11
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Build a weekly capacity budget from scheduled hours.
+- Correct your estimates with a ratio from your own record.
+- Commit tasks in priority order until the hours run out.
+:::
+
+
+A daily list answers "what next?". A weekly plan answers a harder question: "how much can I honestly promise?" Most plans fail on arithmetic before they fail on discipline. The tasks add up to more hours than the week contains, and the plan hides it. This chapter shows a capacity budget you can build in fifteen minutes, a way to correct your own estimates using your own record, and a rule for deciding what to defer. All numbers are from a fictional example and are worked out in full so you can repeat the method with your own figures.
+
+## Step 1: Count the hours you really have
+
+Start with the scheduled working hours, then subtract what is already fixed. Fixed items are the ones you will do whatever else happens: meetings on the calendar, a weekly admin slot, and your message windows (Chapter 5). What remains is the pool for project work.
+
+Then take a buffer. A buffer is not slack to be spent; it is the allowance for overruns and interruptions that your time audit (Chapter 2) already shows exist. Twenty percent of the remaining pool is a starting value in this chapter, not a rule. Set your own after you have three weeks of data.
+
+### Worked example: a solo designer's week
+
+A fictional solo designer, Kavya, works five days of eight scheduled hours.
+
+| Line | Hours | How it is worked out |
+|-------------------------|----------|-------------------------|
+| Scheduled working hours | 40.0 | 5 days x 8 hours |
+| Meetings and calls | 6.0 | From the calendar |
+| Admin and finance | 3.0 | Fixed weekly slot |
+| Message windows | 5.0 | 2 windows x 0.5 hour x 5 days |
+| Left after fixed items | 26.0 | 40.0 - 14.0 |
+| Buffer (20%) | 5.2 | 20% of 26.0 |
+| **Plannable hours** | **20.8** | 26.0 - 5.2 |
+
+Her real capacity for project work is 20.8 hours, not 40.
+
+## Step 2: Correct your estimates with your own record
+
+People tend to estimate the task as it would go if nothing went wrong. You can measure your own gap without any theory. For the last few finished tasks, write the estimate and the actual hours, then divide the total actual by the total estimated.
+
+Kavya's last four tasks: estimates 2, 4, 3, 6 hours (total 15); actuals 3, 5, 4.5, 8 hours (total 20.5). The ratio is 20.5 divided by 15, which is 1.37 when rounded to two places. Multiply each new estimate by 1.37 before planning.
+
+Four tasks is a very small sample. Treat the ratio as a working figure, update it every month, and do not apply it to a kind of work you have never done before. Use a separate ratio for each kind of task once you have enough records.
+
+## Step 3: Fit the tasks in priority order
+
+List tasks in the order Chapter 4 and Chapter 12 give them. Add each one's corrected hours to a running total. Commit the task if the total stays within the plannable hours; otherwise defer it. Do not skip ahead to a smaller task further down to fill the gap; that quietly reorders your priorities.
+
+| Task | Estimate (h) | x 1.37 (h) | Running total (h) | Decision |
+|-----------------|----------|----------|-------------|----------|
+| A. Client proposal | 4 | 5.5 | 5.5 | Commit |
+| B. Website fix | 3 | 4.1 | 9.6 | Commit |
+| C. Invoice batch | 2 | 2.7 | 12.3 | Commit |
+| D. Workshop slides | 6 | 8.2 | 20.5 | Commit |
+| E. Market research | 5 | 6.9 | - | Defer |
+| F. Portfolio update | 3 | 4.1 | - | Defer |
+
+She commits A to D for 20.5 hours, with 0.3 hours spare, and defers E and F to next week's list. This is a decision made in advance, on paper, instead of a failure discovered on Friday.
+
+### What the raw estimates would have said
+
+With the unadjusted estimates the first five tasks total 20 hours, and 20.8 are available, so task E looks as if it fits. Corrected, tasks A to E need 27.4 hours. That is 6.6 hours more than the plannable total, an overcommitment of 31.7% of the week's project capacity. The correction changes the decision, not only the numbers.
+
+## Step 4: Write the Monday plan
+
+Write the plan on one page, in this order:
+
+1. The plannable hours and the corrected total.
+2. The committed tasks, each with a day and a focus block (Chapter 5).
+3. The deferred tasks, each with the reason, so nobody is surprised.
+4. One person (or one note to yourself) who must be told about any deferral that affects a promise.
+
+## Step 5: Friday check
+
+On Friday, write the actual hours beside each estimate. Add them to your estimate record. The record is the only thing that makes next week's ratio better than a guess. If the actual total is within five percent of the plan, leave the buffer alone; if you used the whole buffer and more, raise it by five points next week and write the reason down.
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Check the arithmetic of this weekly capacity plan. Scheduled hours: [number]. Fixed items with hours: [list]. Buffer percentage: [number]. Tasks with estimates and my estimate ratio: [list]. Return a table of plannable hours, each task's corrected hours, the running total and a commit or defer label. Show every calculation, and mark any number you cannot reproduce from my input as NOT IN INPUT. Do not add tasks or change my order.
+```
+:::
+
+
+Check the table yourself with a calculator. The tool is useful for spotting a missed line, not as the source of the figures.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A fictional consultant ("Bram Visser") planned 38 hours of project work every week and finished about 26 in his own log. After he built a capacity budget, his plannable hours came to far fewer than 38. He now promises clients at most the plannable number of hours per week and keeps a short deferred list. Numbers belong to the example only.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] The plan starts from plannable hours, not from scheduled hours.
+- [ ] Estimates are multiplied by a ratio from my own recent tasks.
+- [ ] Tasks are committed in priority order until the hours run out.
+- [ ] Deferred tasks are written down with a reason.
+- [ ] Actual hours are recorded every Friday.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Using the same ratio for every kind of work.**
+- **Filling the gap with a small task further down the list.**
+- **Spending the buffer on planned tasks.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Plan from plannable hours, not scheduled hours.
+- Your own estimate record is the only honest correction.
+- Deferral decided in advance beats failure found on Friday.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Build next week's capacity budget, correct three estimates with your own ratio, and write the commit and defer lists.
+:::
+:::
+:::
+
+
+::: {.part-emerald}
+# Chapter 12: Prioritisation Frameworks with Worked Scoring
+
+::: {.chapter-tag}
+PART V · CHAPTER 12
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Score tasks on value, urgency, risk and effort.
+- Test the ranking under a second set of weights.
+- Keep a not-doing list.
+:::
+
+
+Chapter 4 gave three rules for ranking: deadline, then value, then effort. Those rules are enough when you have a handful of items. When twenty items compete, and several look equally important, a short scoring method makes the reasoning visible and repeatable. This chapter builds one from four plain inputs, applies it to nine fictional tasks, and shows how sensitive the ranking is to the weights you choose. The score is an aid for thinking, not an authority; you may override it, as long as you write down why.
+
+## Four inputs, each on a small scale
+
+Score each task on four things. Use whole numbers and keep the scales short, because a scale of 1 to 100 only adds false precision.
+
+| Input | Scale | Question |
+|---|---|---|
+| **Value (V)** | 1 to 5 | If this is done well, how much does it move the business? |
+| **Urgency (U)** | 1 to 5 | How soon does a real, external deadline or cost arrive? |
+| **Risk of not doing (R)** | 1 to 5 | What goes wrong, and how badly, if it is left? |
+| **Effort (E)** | 1, 2, 3 or 5 points | Up to 1 hour is 1, up to 3 hours is 2, up to 8 hours is 3, more than 8 is 5. |
+
+Urgency is only about external deadlines and costs. A task is not urgent because someone is pressing you; Chapter 5's urgent list covers that case.
+
+## The score
+
+**Score = (weight V x V + weight U x U + weight R x R) divided by E**
+
+Dividing by effort asks what you get per unit of effort, so a quick, useful task rises above a large, useful one, which is what you want when choosing what to start. Weight set A, used in the first worked example, is V 3, U 2, R 1. The weights express what your business needs this month and should be stated before scoring, not adjusted afterwards to rescue a favourite.
+
+### Worked example: nine tasks, two weight sets
+
+Weight set B is V 1, U 3, R 1, which you might use in a month where deadlines are the main danger. Ties are broken by higher urgency, then lower effort.
+
+| Task | V | U | R | E | Score A | Rank A | Score B | Rank B |
+|----------------------|---|---|---|---|------|------|------|------|
+| Send the overdue quote | 4 | 5 | 4 | 1 | 26.0 | 1 | 23.0 | 1 |
+| Write a case study | 5 | 2 | 1 | 5 | 4.0 | 7 | 2.4 | 8 |
+| Renew the domain name | 2 | 5 | 5 | 1 | 21.0 | 2 | 22.0 | 2 |
+| Redesign the pricing page | 5 | 2 | 2 | 3 | 7.0 | 5 | 4.3 | 5 |
+| Tidy the shared folders | 1 | 1 | 1 | 2 | 3.0 | 9 | 2.5 | 7 |
+| Answer a supplier query | 2 | 4 | 2 | 1 | 16.0 | 4 | 16.0 | 3 |
+| Fix the broken contact form | 5 | 1 | 2 | 1 | 19.0 | 3 | 10.0 | 4 |
+| Learn a new design tool | 3 | 1 | 1 | 3 | 4.0 | 8 | 2.3 | 9 |
+| Write to ten past clients | 4 | 2 | 1 | 3 | 5.7 | 6 | 3.7 | 6 |
+
+Under set A the order is: 1. Send the overdue quote, 2. Renew the domain name, 3. Fix the broken contact form, 4. Answer a supplier query, 5. Redesign the pricing page, 6. Write to ten past clients, 7. Write a case study, 8. Learn a new design tool, 9. Tidy the shared folders.
+
+Under set B it becomes: 1. Send the overdue quote, 2. Renew the domain name, 3. Answer a supplier query, 4. Fix the broken contact form, 5. Redesign the pricing page, 6. Write to ten past clients, 7. Tidy the shared folders, 8. Write a case study, 9. Learn a new design tool.
+
+5 of the 9 tasks change position between the two sets. The first three under set A are Send the overdue quote, Renew the domain name, Fix the broken contact form; under set B they are Send the overdue quote, Renew the domain name, Answer a supplier query.
+
+## What the sensitivity test tells you
+
+Check how stable the top of the list is. If the same three tasks lead under every sensible weight set, the decision is robust and the debate is over. If a task enters or leaves the top three when the weights move, the score alone cannot decide it, and you need a human reason. In the example, the top three under the two sets share 2 of 3 tasks. Under set B, 'Answer a supplier query' enters the top three and 'Fix the broken contact form' leaves it. That is the case where the score cannot decide alone: a high-value, low-urgency fix and a low-value, near-deadline reply swap places when you move the weight from value to urgency, so you need a human reason.
+
+Always keep the one-line reason. For each of the top five tasks write why you scored V, U and R as you did. If you cannot write the reason in one line, you do not know the score.
+
+## Where scoring misleads
+
+- **False precision.** The scores come from judgement. A difference of one point in a total is not a difference you can trust; treat items within a point or two of each other as tied and choose by the Chapter 4 rules.
+- **Effort inflation.** A task given a large effort so it will not be started scores low. Check any task that has sat in the inbox for three reviews.
+- **Missing dependencies.** A task that blocks three others should be scored on what it unlocks. Add a note and raise V accordingly.
+- **Scoring only the visible.** Maintenance and relationships do not show up as urgent, so they never win a scoring round. Reserve a fixed number of hours in the weekly budget (Chapter 11) for them and keep them out of the competition.
+
+## The not-doing list
+
+A ranking has two ends. Items that score lowest and have scored low for three reviews in a row go to a not-doing list with the date and a reason. The list is evidence that you chose. Each quarter, scan it once; if an item has become urgent, restore it with a fresh score.
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here are my tasks with scores for value, urgency, risk and effort, and the weights I chose: [list]. Check my scores for inconsistency only. Return a table of tasks whose scores seem to conflict with each other or with my one-line reasons, and say why in one sentence each. Do not re-score any task, do not change my weights, and mark any claim you cannot match to my input as NOT IN INPUT.
+```
+:::
+
+
+The tool is used as a second reader of your reasoning. The scores remain yours.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A fictional bookkeeper ("Imani Okafor") scored 14 open tasks and found that three tasks she had been avoiding all scored in the top five once the "risk of not doing" column was added. She started with the shortest of the three. The scores did not tell her what to feel; they showed her what she had been steering around.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] Weights are written down before scoring.
+- [ ] Each of the top five scores has a one-line reason.
+- [ ] The top three were checked under a second weight set.
+- [ ] Items within a point or two are treated as tied.
+- [ ] The not-doing list is reviewed once a quarter.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Changing the weights after seeing the result.**
+- **Scoring urgency from who is asking, not from the deadline.**
+- **Treating a small score gap as a decision.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- A score is an aid to judgement, not an authority.
+- Write the weights before you score.
+- Items within a point or two are tied.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Score your ten largest open tasks under two weight sets, write a one-line reason for the top five, and start a not-doing list.
+:::
+:::
+:::
+
+
+::: {.part-emerald}
+# Chapter 13: Meetings, Agendas, Minutes and Follow-Up
+
+::: {.chapter-tag}
+PART V · CHAPTER 13
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Decide whether a topic needs a meeting.
+- Write a one-page agenda and minutes that produce actions.
+- Cost a recurring meeting in person-hours per decision.
+:::
+
+
+A meeting is a tool for a small number of purposes: making a decision, resolving a disagreement, sharing something that needs discussion, or building a working relationship. Most other purposes can be served by a written message. This chapter gives you a test for whether to hold a meeting, a one-page agenda, a minutes format that produces actions rather than text, a way to measure what your recurring meetings cost, and a safe way to use AI to tidy notes.
+
+## Meeting or message?
+
+Ask these questions in order. Stop at the first "yes".
+
+| Question | If yes |
+|---|---|
+| Can the topic be settled by one written message and a reply? | Write the message |
+| Is it only information going one way? | Send a short note or recording |
+| Does the topic need real-time back and forth, or is there a disagreement? | Hold a meeting |
+| Does it need a decision from more than one person? | Hold a meeting, with a named decision-maker |
+
+A meeting without a named decision-maker usually ends in "let's think about it". Name the person before the invitation goes out.
+
+## The one-page agenda
+
+An agenda earns its place by changing what people prepare. Send it at least a day before, when possible, and include four things:
+
+1. **Purpose in one sentence.** "Decide whether to accept the new project." Not "Discuss the project."
+2. **Decision or output wanted.** What exists at the end that did not exist at the start.
+3. **Items with minutes.** The times add up to the meeting length, with a few minutes spare.
+4. **Preparation.** What each person reads or brings, with a link.
+
+If you cannot write the purpose in one sentence, the meeting is not ready to be held.
+
+## Minutes that produce actions
+
+Minutes are not a transcript. Keep them to one page with five headings:
+
+| Heading | Content |
+|---|---|
+| **Decisions** | What was decided, in one line each, and who decided |
+| **Actions** | Verb-first line, one owner, one due date |
+| **Open questions** | What remains undecided, and who will bring what, by when |
+| **Next meeting** | Date, or "none needed" |
+| **Source** | Where the notes came from (your handwritten notes, a shared document) |
+
+Send the minutes within 24 hours while memory is fresh. An action with no owner or no date is not yet an action; add it to your capture inbox (Chapter 3) only after both are filled in.
+
+### Worked example: from raw notes to actions
+
+*Fictional raw notes:* "Ana to look at the logo files. Decided to go with option B for the brochure. Budget still not clear. Ravi sends proofs Friday. Maybe move the launch?"
+
+*Minutes, as the reader would see them:*
+
+| Type | Line | Owner | Due |
+|---|---|---|---|
+| Decision | Use option B for the brochure | Team | Decided |
+| Action | Check the logo files for print resolution | Ana | Wednesday |
+| Action | Send the brochure proofs | Ravi | Friday |
+| Open question | Is the budget confirmed? | Owner to ask | Before next meeting |
+| Open question | Move the launch date? | No owner yet; decide at next meeting | Next meeting |
+
+Notice what was added: a verb and a measurable check for Ana, a due day for the actions, and an owner for the budget question. Notice what was not added: any fact that the notes did not contain. "Look at the logo files" became "check ... for print resolution" only because the person who took the notes knows that was the purpose; if you do not know, ask.
+
+## The cost of a recurring meeting
+
+The cost is attendance time, whatever hourly value you place on it. Multiply people by minutes by occurrences in a month, then divide by the decisions the meeting actually produced. Decisions are counted from the minutes, not remembered.
+
+### Worked example: a fictional four-person studio
+
+| Meeting | People | Minutes | Per month | Person-hours | Decisions | Hours per decision |
+|---------------|------|------|------|---------|---------|---------|
+| Monday stand-up | 4 | 30 | 4 | 8.0 | 1 | 8.0 |
+| Client status call | 3 | 45 | 4 | 9.0 | 3 | 3.0 |
+| Team catch-up | 4 | 60 | 4 | 16.0 | 3 | 5.3 |
+| Supplier call | 2 | 30 | 2 | 2.0 | 2 | 1.0 |
+| Planning review | 4 | 90 | 1 | 6.0 | 5 | 1.2 |
+
+The meetings use 41.0 person-hours a month for 14 recorded decisions, or 2.9 person-hours per decision on average. The Monday stand-up costs the most per decision (8.0 person-hours) and the supplier call the least (1.0). That does not mean the stand-up is worthless; it exists to share information. It does mean the stand-up should be tested: if it is cut from 30 to 15 minutes, its monthly cost falls from 8.0 to 4.0 person-hours, a saving of 4.0 person-hours. If you attend all five meetings yourself, they take 11.5 hours a month, which is 7.2% of 160 scheduled hours.
+
+Use this table to decide, not to punish. Shorten, merge or move to writing the meeting with the highest cost per decision, then measure again in a month.
+
+## Recording and AI note-takers
+
+If you record a meeting or use a transcription tool, tell the participants first and get their agreement. Rules on recording differ by place and by situation, and this book cannot tell you what applies to you; ask a qualified professional if the meeting involves clients, employees or sensitive topics. Do not paste a transcript with names, health or financial details into a tool without checking the tool's data settings and removing what is not needed (Chapter 20).
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Turn these meeting notes into minutes with five headings: Decisions, Actions, Open questions, Next meeting, Source. Each action must have an owner and a due date from the notes; if either is missing, write MISSING and do not guess it. Do not add any fact, name or number that is not in the notes, and mark any line you cannot match to the notes as NOT IN NOTES. Notes: [paste]
+```
+:::
+
+
+Read the output against your own notes line by line before sending it. A tool that fills a missing owner with a plausible name has just created a false commitment.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A fictional coach ("Tariq Nasser") added the question "what will exist at the end?" to every invitation. Within a month he cancelled two recurring calls whose answer was "nothing", and moved a third to a monthly written update.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] Each meeting passes the meeting-or-message test.
+- [ ] The invitation carries a one-sentence purpose and a named decision-maker.
+- [ ] Minutes go out within 24 hours with an owner and a due date for every action.
+- [ ] Recurring meetings are costed once a quarter.
+- [ ] Participants are told before any recording or transcription.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Inviting people to be informed rather than to decide.**
+- **Minutes that record talk instead of decisions and actions.**
+- **Letting a tool assign owners.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Name the decision-maker before the invitation goes out.
+- Every action has one owner and one date.
+- Tell people before you record.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+List your recurring meetings, calculate person-hours per decision for each, and shorten or replace the most costly one.
+:::
+:::
+:::
+
+
+::: {.part-emerald}
+# Chapter 14: Inbox, Email and Document Triage
+
+::: {.chapter-tag}
+PART V · CHAPTER 14
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Measure arrivals, handling time and window minutes.
+- Test whether your handling capacity covers your arrivals.
+- Triage documents with a naming pattern and a check on AI summaries.
+:::
+
+
+Chapter 3 made email a source rather than the inbox, and Chapter 4 set the four outcomes. This chapter applies them to the two streams that fill most working days: messages and documents. It adds the arithmetic of a backlog, which explains why a pile keeps growing even when you work hard, and a safe routine for using AI to summarise what arrives.
+
+## Why the pile grows: arrivals against handling capacity
+
+An inbox is a queue. If items arrive faster than you handle them, the backlog grows by the difference every day, however well you triage. Three numbers decide it: arrivals per day, handling time per item, and the minutes you give to the queue each day. Measure them for one week by counting, not guessing.
+
+### Worked example: a fictional shop owner's message queue
+
+Fictional figures: 55 messages arrive a day. She handles messages in two 30-minute windows and takes 1.5 minutes per message, so she can handle 40 a day. Each day the backlog grows by 15, and after five working days it is 75 messages. Hard work does not fix this; only a change to one of the three numbers does.
+
+| Scenario | Arrivals a day | Handled a day | Surplus a day | Days to clear 75 |
+|------------------------|--------|--------|--------|------------|
+| Today: 2 windows, 1.5 min each, 55 a day | 55 | 40 | -15 | never (it keeps growing) |
+| Add a third 20-minute window | 55 | 53 | -2 | never (it keeps growing) |
+| Reply templates: 1.0 min each | 55 | 60 | 5 | 15 days |
+| Filters: 20% fewer arrivals (44 a day) | 44 | 40 | -4 | never (it keeps growing) |
+| Filters and templates together | 44 | 60 | 16 | 5 days |
+
+The third window, which looks like the natural answer, still leaves a daily shortfall of 2. The faster handling route (templates for the recurring replies) closes the gap and clears the backlog in 15 days. Reducing arrivals alone does not clear it, because 44 a day is still more than 40. Doing both clears it in 5 days. The lesson is to look at the arithmetic before adding hours.
+
+## Message triage rules
+
+- **Process in the windows only.** Outside them the inbox stays closed (Chapter 5).
+- **One touch where possible.** Open an item only when you can give it an outcome: reply now (if the reply takes under two minutes), schedule, delegate, or file or delete.
+- **Sort by sender class, not by feeling.** Keep a short list of senders whose messages are always read in the next window (clients with live work, family, one or two suppliers). Everything else waits for the end of the window.
+- **Filters and folders are a one-time cost.** Spend 30 minutes once to move newsletters and automatic notices out of the inbox. Review the filters each quarter, because a filter can hide something you need.
+- **Templates for repeat replies.** Write the five replies you send most often once. Edit them when facts change.
+
+## Reply templates
+
+| Situation | Template skeleton |
+|---|---|
+| Request needing time | "Thank you. I can do this by [date]. If the date does not work, tell me by [date]." |
+| Not now | "I cannot take this on at the moment. [One-line reason or none.]" |
+| Need information | "To do this I need: 1. [item] 2. [item]. I will start when I have both." |
+| Handing over | "[Name] will handle this from now on. I have copied them with the background." |
+| Confirming a decision | "To confirm: we decided [decision], [owner] will [action] by [date]." |
+
+Keep the tone of your own writing. A template is a starting point you can edit, not a script.
+
+## Document triage
+
+Documents arrive as attachments, downloads, photographs and forwarded files. They need a decision on arrival, or they become a folder nobody opens.
+
+| Type | Outcome | Where it goes | Action to record |
+|---|---|---|---|
+| Needs a decision or signature | Schedule | Capture inbox, with the due date | What exactly must be decided |
+| Reference you will search for later | File | Project or client folder | Name using the pattern below |
+| Needs payment or a response by a date | Schedule | Capture inbox with the date | Date and amount |
+| Duplicate or superseded | Drop | Delete after checking the newer one is complete | None |
+| Contains sensitive personal or financial data | File carefully | Restricted folder | Who may open it |
+
+**A naming pattern.** Use the date written year-month-day first, then the project, then a short description, then a version: `2026-11-04_brochure_proof_v2`. Date-first names sort in order without a tool. Do not put personal identifiers or account numbers in a file name.
+
+**A retention note.** How long you must keep a record depends on the kind of record and on where you operate, and this book cannot tell you. Do not delete business records on a schedule you made up; ask your accountant or adviser what applies to you, and write the answer in your filing note.
+
+## Summarising a document with AI, safely
+
+A summary is useful for deciding whether to read a document, and not for replacing it. Never rely on a summary of a contract, an invoice, a medical or legal document or anything with figures that you will act on. Read the original.
+
+For ordinary working documents, use this routine:
+
+1. Remove names, contact details and numbers you do not need to share, or use a synthetic copy.
+2. Ask for a summary in a fixed shape, with quotes from the document.
+3. Open the original and check every date, amount, name and commitment in the summary.
+4. Record the check in your capture note, with the date.
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Summarise the document below in at most 120 words as a list of: what it asks of me, any date, any amount, any deadline. Quote the exact words from the document for each date and amount. If something is not stated in the document, write NOT IN DOCUMENT. Do not infer, calculate or advise. Document: [paste]
+```
+:::
+
+
+Check each quoted date and amount against the original before you act.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A fictional photographer ("Lucia Ortega") counted 55 messages a day for a week and handled 40. She wrote five reply templates, moved two newsletters and a booking-system notice out of the inbox with filters, and kept the two windows. In week two her backlog stopped growing.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] I counted arrivals, handling time and window minutes for one week.
+- [ ] My handling capacity is at least my arrivals.
+- [ ] Repeat replies are written as templates.
+- [ ] Filters are reviewed every quarter.
+- [ ] Any AI summary is checked against the original before I act.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Adding hours to a queue whose arithmetic does not close.**
+- **Filing documents under names that only make sense today.**
+- **Acting on a summary of a contract or invoice.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- A queue grows by the difference between arrivals and capacity.
+- Templates and filters change the arithmetic; extra hours may not.
+- Read the original before you act on a summary.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Count your message arrivals and handling time for five days, calculate the daily surplus or shortfall, and write five reply templates.
+:::
+:::
+:::
+
+
+::: {.part-emerald}
+# Chapter 15: The Decision Journal
+
+::: {.chapter-tag}
+PART V · CHAPTER 15
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Record a decision with what you knew, an expected result and a confidence.
+- Judge the reasoning and the result separately.
+- Check stated confidence against outcomes without over-reading small samples.
+:::
+
+
+Chapter 7 introduced the decision log: the decision, the options, the reason and a review date. This chapter turns it into a working tool. A decision journal does three jobs. It records what you knew when you decided, so you cannot rewrite history. It separates the quality of a decision from the luck of its outcome. And, if you add a stated confidence, it shows over time whether your confidence is calibrated. It is not a diary and should take five minutes per entry.
+
+## What to record, and when
+
+Record at the moment of the decision, not afterwards. Use these fields:
+
+| Field | What goes in it |
+|---|---|
+| **Decision** | One sentence: "I will do X." |
+| **Options considered** | The alternatives, including "do nothing" |
+| **What I know** | Facts, with where each came from |
+| **What I do not know** | The gaps that would change the decision |
+| **Reason** | Why this option, in two lines |
+| **Expected result** | What you expect to see, measurable if possible |
+| **Confidence** | Your chance, as a percentage, that the expected result happens |
+| **Reversible?** | Yes, partly, or no, and the cost of reversing |
+| **Review date** | When you will compare the result to the expectation |
+
+## How much care a decision deserves
+
+Match effort to the cost of being wrong and the cost of reversing. A decision you can undo cheaply, such as testing a subject line, deserves a short entry and a quick start. A decision that is expensive to reverse, such as signing a year-long contract or hiring, deserves the full entry, a night's delay where possible, and a second reader. The test is one sentence: "If this is wrong, what does it cost me to undo it?"
+
+## The pre-mortem
+
+Before an important decision, imagine that it is a year later and the decision has failed. Write down three reasons why it failed. Then ask whether the decision still stands as written, or needs a safeguard. The exercise forces you to look for weaknesses you might otherwise skip. Record the three reasons in the journal; at review time, check which actually occurred.
+
+## Judging the decision, not only the result
+
+When you review, ask two separate questions: was the decision reasonable given what I knew? and did the result match? These give four cases.
+
+| | Result as expected | Result not as expected |
+|---|---|---|
+| **Reasoning sound** | Repeat the method | Bad luck or missing information; add what you learned to the "do not know" list |
+| **Reasoning weak** | Lucky; do not copy it | Fix the method |
+
+Judging only the result teaches you to repeat lucky guesses and abandon sound ones.
+
+## Checking your confidence
+
+If you write a percentage for each expected result, you can later check whether it means anything. Count, for each confidence level, how many predictions came true.
+
+### Worked example: twenty fictional entries
+
+| Stated confidence | Predictions | Came true | Actual rate | Gap (points) |
+|---------------|-----------|-----------|-----------|-----------|
+| 60% | 5 | 3 | 60.0% | 0.0 |
+| 70% | 5 | 4 | 80.0% | 10.0 |
+| 80% | 6 | 5 | 83.3% | 3.3 |
+| 90% | 4 | 3 | 75.0% | -15.0 |
+
+Fifteen of 20 came true, a 75% hit rate against an average stated confidence of 74.5%, so overall the confidence looks close to calibrated. But the bands tell a different story: the 90% band came true 3 of 4 times, 15 points below its label. A simple score, the average of (stated chance minus outcome) squared, where the outcome is 1 if it came true and 0 if not, gives 0.187 here; saying 50% for everything would score 0.250, and lower is better. The sample is too small to conclude anything about your judgement. With four to six predictions in a band, one result moves the rate by 17 to 25 points. Treat it as a way of noticing a habit, and look for it again after you have many more entries before changing how you state confidence.
+
+## Writing a good expected result
+
+An expected result you cannot check cannot be reviewed. Compare:
+
+| Weak | Checkable |
+|---|---|
+| "The new service will do well." | "At least 4 of my 20 current clients will ask about it within 30 days." |
+| "The tool will save time." | "My weekly admin hours will fall from 9 to 7 for three weeks in a row." |
+| "The hire will work out." | "By week 8 she will complete the handover checklist with no more than two corrections." |
+
+## Reviewing the journal
+
+Each month (the review in Chapter 10), take the entries that fell due. For each, write: result, hit or miss, and one line on what you would do differently. Count the misses where the cause was a fact you did not know; they feed your research habit (Chapter 16). Count the ones where you knew the fact and ignored it; those are habit, not information.
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here are my decision journal entries that are due for review, with the expected result, stated confidence and actual result: [paste]. Return a table with columns: entry, hit or miss, my stated confidence. Then list any entry whose expected result is not checkable as written, with one sentence on why. Do not judge my decisions, do not infer causes, and mark any figure you cannot match to my input as NOT IN INPUT.
+```
+:::
+
+
+Verify the hit and miss labels against your own records before you add them up.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A fictional agency owner ("Marta Silva") added "what do I not know?" to every entry. Reading back six months later, she saw that the same gap, how long clients take to pay, appeared in seven entries. She then measured it for a quarter.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] Each important decision is written down before it is made.
+- [ ] Every entry has an expected result that can be checked.
+- [ ] The cost of reversing is stated.
+- [ ] The review date is in the calendar.
+- [ ] Reviews ask about the reasoning and the result separately.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Writing the entry after the outcome is known.**
+- **Stating confidence without ever counting.**
+- **Over-reading a score from a handful of entries.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Write the entry before the outcome is known.
+- An expected result must be checkable.
+- A handful of entries cannot calibrate you.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Write three decision journal entries with checkable expected results and review dates in your calendar.
+:::
+:::
+:::
+
+
+::: {.part-emerald}
+# Chapter 16: Research and Reading with Verification Habits
+
+::: {.chapter-tag}
+PART V · CHAPTER 16
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Write a research question with a use and a stopping rule.
+- Grade sources on a four-level ladder.
+- Keep a claim log and read numbers with a base.
+:::
+
+
+Entrepreneurs make decisions on what they read: a competitor's pricing, a rule that applies to their trade, a statistic that justifies a plan. Research is therefore part of the working day, and an unchecked claim is a risk. This chapter gives you a way to write a research question, grade the sources you find, keep a log of claims you rely on, and use AI as an assistant to the search without letting it supply the facts. None of this makes you an expert in a field. It makes you able to say what you checked.
+
+## Start with a question and a use
+
+A research task needs two sentences before you open a browser: the question, and what you will do with the answer.
+
+- **Question:** "What do other small studios in my city charge for a half-day workshop?"
+- **Use:** "Set my own price for the next quote, due Friday."
+
+The use decides how much checking is worth doing. A number going into a quote you will send to a client needs a source you can show. A number used for a brainstorm does not. Write the stopping rule as well: "three sources, or one hour, whichever comes first."
+
+## A source ladder
+
+Grade each source as you collect it. This is a working scale for your own notes, not an academic one.
+
+| Level | What it is | How to use it |
+|---|---|---|
+| **1. Primary** | The original: a law or regulation, an official statistic from the body that publishes it, a company's own published terms, a data table | Cite it; read the exact words |
+| **2. Official summary** | A public body's own explainer or guidance page | Good for orientation; check the primary text when money or compliance depends on it |
+| **3. Informed secondary** | A professional body, a specialist publication, a named expert who shows the sources | Use for context; follow the links to level 1 |
+| **4. Unattributed** | A post with no author, no date or no source | A lead to follow up, never evidence |
+
+If your decision depends on a level 4 claim, find the level 1 behind it or say plainly that you could not.
+
+## The claim log
+
+For every claim you rely on, keep one line. This is the most useful research habit in the book, because it makes your checking visible later.
+
+| Column | Example (fictional) |
+|---|---|
+| **Claim** | "Workshops in the region run half a day to a full day." |
+| **Source and level** | Training provider's public price page, level 1 for its own prices |
+| **Link and date accessed** | [link], accessed on the day |
+| **How I checked** | Read the page; compared with two other providers |
+| **Status** | Confirmed / partly confirmed / not confirmed / contradicted |
+| **What I will say** | "Providers I looked at list prices from X to Y" (and not "the market rate is X to Y") |
+
+The last column matters. It stops you from turning "three providers I looked at" into "the market".
+
+## Reading numbers: three questions
+
+Before you repeat a number, ask: from what base? over what period? is it a count, a share, or a change? A percentage with no base can describe a trivial change or a large one.
+
+| Claim as written | What to ask | Worked check |
+|--------------|--------------|--------------------------------|
+| Sales rose 40% | From what base? | 5 to 7 units is 40%; 500 to 700 is also 40%. Only the second is a large change in volume. |
+| Share went from 20% to 25% | Points or percent? | It rose 5 percentage points, which is a 25% relative rise. |
+| Costs fell 5% | Which costs, over which period? | A fall from 40 to 38 is a 5% fall of 2 units; a 5% fall on a base of 4,000 is 200 units. |
+
+If an article gives a percentage and no count, write "base not stated" in your log and do not repeat the number in client work.
+
+## Using AI in research: what it may and may not do
+
+A national standards body lists the production of confidently stated but erroneous or false content, which it calls confabulation, as a recognised risk of generative AI systems (NIST AI 600-1, July 2024; page read 8 December 2026). For research that means one rule: **a tool may help you find questions, terms and structure, but every fact, quotation, figure and reference it gives must be found and read by you in the original.** A reference the tool names that you cannot open does not exist for your purposes.
+
+Good uses: listing search terms, drafting a set of questions for a supplier, explaining a term you then confirm elsewhere, summarising a document you pasted (checking the summary against it), comparing two texts you supplied.
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+I am researching this question: [question]. I will use the answer for: [use]. List 10 search terms and 5 questions I should answer, in a table with the columns: term or question, why it matters. Do not state any fact, figure, quotation or source. If you are unsure whether a term is the standard one, mark it as CHECK and say what kind of source would confirm it.
+```
+:::
+
+
+## Sorting a reading queue by arithmetic
+
+A reading backlog of 286 pages is not a plan. Sort each item by one question: will reading it change something I will do in the next month? Then assign it read, skim or drop.
+
+### Worked example: a fictional queue of ten items
+
+Fictional queue: ten items, 286 pages in all. After sorting, 152 pages are read in full, 83 skimmed and 51 dropped. Speeds are the writer's invented figures (20 pages an hour read, 60 pages an hour skimmed); measure your own for one week and replace them.
+
+| Group | Pages | Speed (pages/hour) | Hours |
+|-------------------------|----------|---------------|----------|
+| Read in full | 152 | 20 | 7.6 |
+| Skim | 83 | 60 | 1.4 |
+| Drop | 51 | - | 0.0 |
+| **After sorting** | **235** |  | **9.0** |
+| Before sorting (all read in full) | 286 | 20 | 14.3 |
+
+Read in full, the queue would take 14.3 hours, or five weeks at three reading hours a week. After sorting it takes 9.0 hours, or three weeks. The sort did not make anyone read faster; it removed 51 pages that would not change a decision and sped up 83.
+
+## Notes in your own words
+
+When you save a source, write one sentence in your own words saying what it supports, and one sentence on what it does not. Copying the author's phrases hides whether you understood them. For a quotation, copy the words exactly, mark them, and note the page or section.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A fictional caterer ("Femi Adeyemi") read that "online orders rose 60% last year". Her claim log asked for the base and found an industry blog with no source. She found the original table, which showed a rise from 25 to 40 orders in one small survey group, and she dropped the claim from her pitch deck.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] Every research task starts with a question, a use and a stopping rule.
+- [ ] Each source is graded on the ladder.
+- [ ] Claims I rely on are in the log, with the date I read them.
+- [ ] Percentages are repeated only with a base.
+- [ ] Nothing a tool tells me is used until I have read it in the original.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Copying a figure from a secondary source without finding the original.**
+- **Turning "three sources I found" into "the market".**
+- **Using a tool's reference list as a source list.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- A tool may suggest terms and questions, but you read every fact in the original.
+- Say what you checked, not what the market is.
+- A percentage without a base is not evidence.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Run one small research task with a claim log of at least five claims, each graded, dated and marked confirmed or not.
+:::
+:::
+:::
+
+
+::: {.part-emerald}
+# Chapter 17: Delegation and Handover Templates
+
+::: {.chapter-tag}
+PART V · CHAPTER 17
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Write a seven-line brief with a level of authority.
+- Count briefing and review time in the cost of delegating.
+- Write a procedure and a handover note.
+:::
+
+
+Chapter 6 covered delegating a task to a tool. Many entrepreneurs also delegate to people: an assistant, a freelancer, a partner, a family member who helps with the business. The same principles apply, with one addition: a person can ask questions and take responsibility, and you owe them a clear brief. This chapter gives you a brief, a way to count the cost of delegating honestly, a scale of how much authority to hand over, and a handover note for when you are away. Employment and contractor rules differ by place, and this book does not cover them; ask a qualified adviser before engaging someone on a continuing basis.
+
+## What to delegate first
+
+Start with work that is repeatable, has a clear "done", and where an error is cheap to find and fix. Keep, at least for now, work that depends on your judgement of a client, anything that commits you legally or financially, and anything involving data you are not permitted to share.
+
+## The brief: seven lines
+
+| Line | What to write |
+|---|---|
+| **Outcome** | What exists when the task is done, in one sentence |
+| **Why** | The purpose, so they can make small decisions |
+| **Inputs** | The files and facts they may use, and what they may not see |
+| **Done means** | The checks the result must pass (format, length, accuracy) |
+| **Authority level** | One of the levels below |
+| **Check-ins** | When you will look, and what you will look at |
+| **Deadline and budget** | The date, and the hours or amount agreed |
+
+A brief that does not fit on one page is two tasks.
+
+## Four levels of authority
+
+Say which level applies. Most failures come from the person assuming a higher level than you intended.
+
+| Level | Meaning | Example |
+|---|---|---|
+| 1 | Do exactly this | "Send the attached invoice to the client." |
+| 2 | Find options and recommend; I decide | "Find three venues and tell me which you prefer and why." |
+| 3 | Decide, then tell me | "Reschedule the call if the client asks; tell me afterwards." |
+| 4 | Decide; no report needed | Routine items you have handed over completely |
+
+Start at level 1 or 2 for a new person or a new kind of task. Move up after you have seen the work at the lower level.
+
+## Counting the cost of delegating honestly
+
+Delegation has three costs that people forget: the time to write the brief, the time to review the result, and the fact that a newcomer is slower than you. The comparison below uses fictional numbers and your own hour valued at an assumed 60 units; the helper costs 25 units an hour. The task takes you 5 hours, the helper 7. The first brief takes 1 hour; later runs need 15 minutes to update it. Review takes 20% of the helper's time (1.4 hours).
+
+### Worked example: a repeated monthly task
+
+| Run | Brief (h) | My hours saved | Value of those hours | Helper cost | Net | Cumulative |
+|----|--------|--------|------------|--------|--------|------------|
+| 1 | 1.00 | 2.60 | 156 | 175 | -19 | -19 |
+| 2 | 0.25 | 3.35 | 201 | 175 | 26 | 7 |
+| 3 | 0.25 | 3.35 | 201 | 175 | 26 | 33 |
+| 4 | 0.25 | 3.35 | 201 | 175 | 26 | 59 |
+| 5 | 0.25 | 3.35 | 201 | 175 | 26 | 85 |
+
+The first run loses money (a net of -19), because the brief is written once. From run 2 the task earns 26 each time and the cumulative result turns positive. The helper's cost per hour at which run 2 would just break even is 28.71 units. Above that, delegating that task costs more than it returns on these assumptions.
+
+Two cautions. "Value of my hour" is a planning convention, not income: the hours saved are worth that amount only if you use them on work you can sell or on rest you need. And a delegated task that comes back wrong costs more than the table shows. Track the number of corrections per run (Chapter 19) and revisit the numbers after three runs.
+
+## A written procedure for repeat tasks
+
+When a task recurs, write it once as a procedure. Do it yourself while writing, so the steps are the real ones.
+
+1. **Name and purpose** in one line.
+2. **Trigger:** what starts it (a date, an email, a form).
+3. **Steps,** numbered, each starting with a verb and naming the tool or file.
+4. **Checks:** what to confirm before sending or finishing.
+5. **If something is unusual:** who to ask, and what not to decide alone.
+6. **Last updated** and by whom.
+
+Never put passwords or access codes in a procedure. Use your password manager's sharing feature or an equivalent method, and give each person their own access.
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Turn these rough notes into a numbered procedure with the six headings: Name and purpose, Trigger, Steps, Checks, If something is unusual, Last updated. Use only the steps in my notes, keep my wording where possible, and mark any step you add or reorder as ADDED or REORDERED so that I can check it. Do not invent tools, names or deadlines; if a detail is missing, write MISSING. Notes: [paste]
+```
+:::
+
+
+Walk through the procedure yourself, step by step, before handing it over. Any step you must fix is a step the tool changed or missed.
+
+## A handover note for when you are away
+
+Before a holiday or a period of illness, a short note lets someone keep the business running. Write it while well, keep it current, and tell the person where it is.
+
+| Section | Content |
+|---|---|
+| **Who covers what** | Names and the level of authority for each area |
+| **Calendar** | Commitments in the next four weeks, with the person to contact |
+| **Recurring tasks** | A list with the procedure for each |
+| **Decisions that can wait** | What must not be decided in your absence |
+| **Emergencies** | What counts as one, and how to reach you or a back-up |
+| **Access** | How access is arranged, never the secrets themselves |
+
+### Worked example: checking coverage
+
+A fictional owner lists 18 recurring tasks and finds written procedures for 14. Coverage is 14 divided by 18, or 77.8%. The four uncovered tasks go to the top of the next week's plan, and she does not go on leave until they have a procedure or an explicit "can wait" note. Coverage is a useful number only if every procedure has been tried by someone other than its author.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A fictional translator ("Yuki Tanaka") hired a freelancer for formatting. Her first brief had no "done means" line, and the files came back in the wrong layout. She added a one-page checklist of the layout rules and a level-2 limit (the freelancer asks before changing a style). The next three deliveries needed no corrections.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] Each delegated task has a seven-line brief.
+- [ ] The authority level is stated.
+- [ ] Review time is counted in the cost.
+- [ ] Repeat tasks have a written procedure that someone else has tried.
+- [ ] The handover note is current and contains no secrets.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Handing over a task without a "done means" line.**
+- **Counting the helper's hours but not the briefing and review.**
+- **Writing passwords into a procedure.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- A brief without a 'done means' line invites rework.
+- Review time is part of the cost.
+- Handover notes hold no secrets.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Write one brief and one procedure for a repeat task, and test the procedure with someone else.
+:::
+:::
+:::
+
+
+::: {.part-emerald}
+# Chapter 18: Focus-Time Budgeting
+
+::: {.chapter-tag}
+PART V · CHAPTER 18
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Convert audit shares into target minutes and blocks.
+- Check that targets fit the calendar.
+- Count task switches in your own week.
+:::
+
+
+Chapter 2 measured where your time went. Chapter 5 protected blocks. This chapter connects the two with a budget: a deliberate target for how your logged time should be shared, converted into minutes and blocks, with a way to count task switching in your own work. It uses the synthetic week from Appendix A, so every figure can be reproduced in the audit worksheet.
+
+## Why a budget, not a wish
+
+"I should spend less time on messages" cannot be checked. "Messages take 14% of my logged time, down from 19%" can. A budget is a set of shares that add to 100%, stated before the week starts, compared with what the log shows at the end of it. It is not a promise to be perfect. It is the reference you measure the gap against.
+
+## From shares to minutes
+
+Take your audit's total logged minutes. Multiply each target share by the total. The result is the minutes each category should receive in a week of the same length.
+
+### Worked example: the Appendix A week
+
+The audit week logged 2670 minutes (44.5 hours). The fictional owner set targets by asking what the business needs: more time for client work and learning, less for messages and admin.
+
+| Category | Logged minutes | Share | Target share | Target minutes | Change (min) |
+|----------------|---------|------|---------|---------|---------|
+| Client work | 1230 | 46.1% | 50% | 1335 | +105 |
+| Business admin | 360 | 13.5% | 12% | 320 | -40 |
+| Sales and marketing | 420 | 15.7% | 16% | 427 | +7 |
+| Learning | 90 | 3.4% | 5% | 134 | +44 |
+| Messages and email | 510 | 19.1% | 14% | 374 | -136 |
+| Personal | 60 | 2.2% | 3% | 80 | +20 |
+
+Client work gains 105 minutes and messages lose 136 minutes. The target minutes add up to the same 2670. The targets must be reachable: this owner did not set messages at 5%, because her fictional clients expect replies within hours.
+
+## From minutes to blocks
+
+Client work needs 1335 minutes. In 90-minute blocks that is 14.8 blocks, so plan 15 blocks, or 3 a day. If your calendar cannot hold 3 blocks a day, the target is not a budget; it is a hope. Return to Chapter 11 and test the plan against your capacity before you commit to it.
+
+Messages fall from 102 minutes a day to about 75 minutes a day. That is a cut of 27 minutes a day, and it will not happen by willpower; it needs the changes in Chapter 14 (windows, templates, filters).
+
+Do not change all six shares in one month. Chapter 10 limits the monthly review to one change. Pick the target that matters most this quarter, hold the others where they are, and update the budget at the next audit.
+
+## Counting task switches in your own work
+
+Many people find that moving between tasks costs them something. You do not need a study to test it for your own work. For one week, make a tally mark each time you stop one task and start another before finishing, and write the total each evening. Measure also how long you take to get back to the previous task; take a typical number from a few observations.
+
+### Worked example: a week of tallies
+
+| Day | Switches before | Switches after |
+|--------------------|--------------------|--------------------|
+| Mon | 14 | 9 |
+| Tue | 11 | 8 |
+| Wed | 16 | 10 |
+| Thu | 9 | 7 |
+| Fri | 12 | 8 |
+| **Total** | **62** | **42** |
+
+The weekly count fell from 62 to 42, a drop of 32.3%. If returning to a task takes about 5 minutes (a fictional value; measure yours), switching cost 310 minutes before and 210 minutes after, and the earlier figure equals 11.6% of the 2670 logged minutes. Neither figure proves that switching caused the difference between the weeks: the weeks had other differences too. Treat the tally as a trend you track for yourself, and look for the change in your own log over several weeks.
+
+## Setting the shape of the day
+
+With blocks and windows counted, draw the day on one page: the focus blocks first, the message windows next, then admin and meetings in the remaining time. Put the most demanding block where your own energy log (Chapter 5) says your best hours are. If you cannot say where those are, guess once, record how each block goes for two weeks, and adjust.
+
+## What the budget cannot do
+
+It cannot create hours. If every target is reasonable and the week still does not fit, the answer is a smaller load (Chapter 12's not-doing list), not a tighter schedule. If your work leaves you exhausted or unwell, a budget is the wrong tool; speak to a qualified health professional, and do not use this chapter's figures as a standard for how much anyone should work.
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here are my logged minutes per category and my target shares: [paste]. Return a table with columns: category, logged minutes, share of total, target minutes, change in minutes. Show every calculation, round shares to one decimal place, and check that the shares add to 100 percent. Do not suggest targets and do not comment on whether they are suitable. Mark any number you cannot reproduce as NOT IN INPUT.
+```
+:::
+
+
+Recompute two rows by hand before you rely on the table.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A fictional landscape designer ("Pieter Jansen") budgeted three 90-minute design blocks a day and discovered in week one that his calendar could hold only two. He moved a recurring call, cut a standing meeting to half its length, and reached three on four days out of five by week three.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] The budget uses the shares from my own audit.
+- [ ] Target shares add to 100%.
+- [ ] Targets are converted to minutes and blocks that fit the calendar.
+- [ ] Only one share is changed this month.
+- [ ] I count task switches for one week, and record how long I need to resume.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Setting targets that no calendar could hold.**
+- **Changing every category at once.**
+- **Reading one week's tally as proof of cause.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Targets must add to 100% and fit the calendar.
+- Change one share at a time.
+- A tally is a trend for you, not proof of cause.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Set target shares from your audit, convert them to minutes and blocks, and tally task switches for one week.
+:::
+:::
+:::
+
+
+::: {.part-emerald}
+# Chapter 19: Review Rituals and a Scorecard
+
+::: {.chapter-tag}
+PART V · CHAPTER 19
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Run a ten-minute daily shutdown and a 45-minute weekly review.
+- Use a four-measure scorecard.
+- Recognise when a measure has become the goal.
+:::
+
+
+A system decays when nobody looks at it. Chapter 10 set a monthly review. This chapter adds the two shorter rituals that feed it, a daily shutdown and a weekly review, and a four-measure scorecard to read over a quarter. Rituals are short on purpose. A ritual that takes an hour a day will be abandoned by the second week.
+
+## The daily shutdown (10 minutes)
+
+Do it at the end of the working day. The aim is to leave work with an empty head and a plan for tomorrow.
+
+| Step | Minutes |
+|--------------------------------------------------|----------|
+| Mark finished items and move unfinished ones with a reason | 3 |
+| Empty the capture inbox to outcomes | 3 |
+| Write tomorrow's three | 2 |
+| Close the work tools | 2 |
+| **Total** | **10** |
+
+## The weekly review (45 minutes)
+
+Do it at a fixed time, with the calendar and the capture inbox open. The first three steps look back; the last three look forward.
+
+| Step | Minutes |
+|--------------------------------------------------|----------|
+| Clear the week's loose ends: capture inbox to zero outcomes | 5 |
+| Look back: actual hours against the plan (Chapter 11) | 10 |
+| Check commitments: open delegated tasks, waiting-for list | 10 |
+| Look ahead: calendar for the next two weeks | 10 |
+| Choose and score next week's tasks (Chapter 12) | 5 |
+| Write the plan on one page | 5 |
+| **Total** | **45** |
+
+The weekly review is where the capacity budget (Chapter 11), the scored list (Chapter 12), the decision journal (Chapter 15) and the delegated tasks (Chapter 17) meet. If it regularly runs over, one of those parts has grown too large and should be simplified.
+
+## The quarterly review (about two hours)
+
+Once a quarter, repeat the time audit (Chapter 2) and compare it with the last one. Then answer five questions in writing:
+
+1. Which of the targets in my budget (Chapter 18) did I reach, and which did I not?
+2. Which recurring tasks cost more than they return (Chapter 17)?
+3. What is on the not-doing list, and has anything on it become urgent?
+4. Which decisions from the journal fell due, and what did I learn?
+5. What one change will I make next quarter?
+
+## A four-measure scorecard
+
+Choose a few measures you can collect in under a minute a day. Measures that need analysis will not be kept up. Four that follow from this book:
+
+| Measure | How to collect it |
+|---|---|
+| **Triage rate** | Days the triage session happened, divided by working days |
+| **Focus-day rate** | Days with at least one recorded focus block, divided by working days |
+| **Must-finish completion** | Must-finish items completed, divided by 3 per working day |
+| **Stale inbox** | Items in the capture inbox older than 14 days, counted at month end |
+
+### Worked example: four months of a fictional scorecard
+
+| Month | Days with triage | Triage rate | Days with a focus block | Must-finish completed | Inbox items older than 14 days |
+|--------|-----------|--------|-----------|-----------|-----------|
+| Month 1 | 14 of 21 | 66.7% | 57.1% | 65.1% | 38 |
+| Month 2 | 15 of 20 | 75.0% | 70.0% | 73.3% | 27 |
+| Month 3 | 18 of 22 | 81.8% | 77.3% | 78.8% | 19 |
+| Month 4 | 19 of 21 | 90.5% | 85.7% | 87.3% | 11 |
+
+Triage reaches the book's suggested 80% mark in Month 3 (81.8%). The stale count falls from 38 to 11. Read the table by direction, not by single cells: all four measures moved the right way over four months. The table does not say why. The owner changed her routine and, in month 3, took on one fewer client, and either could have helped.
+
+## When a measure becomes the goal
+
+A measure is a signal. If you start completing easy tasks to lift "must-finish completion", or marking a focus block when you only sat at the desk, the number improves and the work does not. Protect against this in two ways. Choose measures you collect honestly for yourself rather than ones you report to anyone else. And once a quarter ask one question about each number: what would I do differently if I wanted this number up without the work improving? If the answer is easy to think of, add a check or replace the measure.
+
+## Rest is part of the system
+
+A review that shows 100% on every line is a warning, not a prize. Schedule rest, a day off in the week and time away in the year, in the plan itself, before work is added. If you are unable to rest, or work is affecting your health, the system will not fix it. Speak to a qualified health professional. This book gives general guidance on planning and is not health or wellbeing advice.
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From my weekly review notes below, return a list with three headings: Done, Carried over (with the reason I wrote), Decisions needed. Use only my wording. Do not add tasks, reasons or judgements, and mark any line you cannot match to my notes as NOT IN NOTES. Notes: [paste]
+```
+:::
+
+
+Compare the list with your notes line by line before you use it as the next week's start.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A fictional accountant-turned-consultant ("Chidi Eze") kept the scorecard for a quarter. In month two he noticed that the weekly review kept running to 90 minutes. He found that his decision journal had 31 entries past their review date. He cleared them in one session, and the weekly review returned to 45 minutes.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] The daily shutdown takes ten minutes or less.
+- [ ] The weekly review has a fixed time and an agenda.
+- [ ] The quarterly review repeats the time audit.
+- [ ] The scorecard has four measures I can collect in under a minute a day.
+- [ ] Rest days and time away are in the plan.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Skipping the weekly review when the week was bad.**
+- **Adding measures until the scorecard needs its own review.**
+- **Reading a trend as proof of cause.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Short rituals survive; long ones are dropped.
+- Read scorecards by direction over months.
+- Plan rest first.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Run the daily shutdown for ten days and the weekly review for two weeks, and fill in one month of the scorecard.
+:::
+:::
+:::
+
+
+::: {.part-emerald}
+# Chapter 20: Prompt Recipes and Safe-Data Rules
+
+::: {.chapter-tag}
+PART V · CHAPTER 20
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Classify data as green, amber or red before pasting.
+- Build a prompt with the five-part anatomy.
+- Test a prompt several times and record errors.
+:::
+
+
+Earlier chapters each carried one prompt. This chapter collects the working method behind them: what you may paste into a tool, how a prompt is built, ten recipes you can adapt, and a way to test a prompt on synthetic data and keep the result. None of the prompts has been run against a live AI service by the author, and each is marked untested. A prompt is a draft until you have tested it yourself.
+
+## Three data classes
+
+Decide before you paste. Tools differ in what they store and how they use what you send. Read the current data terms of the specific tool and plan you use, on the vendor's own site, and do not assume that a paid plan or a setting protects you.
+
+| Class | Examples | Rule |
+|---|---|---|
+| **Green** | Synthetic text you invented, public information, your own text with nothing sensitive | May be pasted, after you have read the tool's terms once |
+| **Amber** | Your own business plans, prices, internal notes, drafts | Paste only what the task needs; check the tool's data settings first |
+| **Red** | Other people's personal data, client-confidential material, passwords and access codes, account and card numbers, health or legal records | Do not paste. Use a synthetic copy that keeps the structure but changes every identifier |
+
+A prompt that asks you to paste "the full email thread" is asking you to decide. Make that decision on purpose, every time. These rules are a habit, not legal advice, and the book has not been reviewed by a lawyer; if you handle personal data for a business, ask a qualified adviser what your obligations are.
+
+## The anatomy of a safe prompt
+
+Five parts, in this order:
+
+1. **Input safety line:** a reminder to you to use synthetic or redacted text.
+2. **Task:** one sentence, with a verb.
+3. **Inputs:** only what the tool may use, in square brackets for you to fill in.
+4. **Output format:** headings, columns or word limits.
+5. **Verification instruction:** what the tool must mark (for example NOT IN INPUT) and what it must not do (invent, calculate beyond what is shown, add sources).
+
+The fifth part does not make the output correct. It makes errors easier for you to find.
+
+## Ten recipes
+
+Each recipe has the prompt, a **Verify** line (what you check before using the result) and a **Limit** (what the recipe is not for).
+
+### Recipe 1: An email from facts
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Write an email of at most 120 words to [recipient role] about [purpose]. Use only these facts: [list of facts]. Return the subject line and the body as two labelled parts. Do not add any fact, date or promise that is not in the list, and mark any sentence that goes beyond the list as NOT IN FACTS.
+```
+:::
+
+
+**Verify:** each date, amount and promise against your facts. **Limit:** not for contracts, complaints with legal weight or anything you could not defend to the recipient.
+
+### Recipe 2: An agenda from a purpose
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Draft a meeting agenda for a meeting of [number] minutes with this purpose: [purpose]. Items to cover: [list]. Return a table with the columns: item, minutes, who leads. The minutes must add up to at most [number]; show the sum. Do not add items, and mark any item you cannot match to my list as NOT IN LIST.
+```
+:::
+
+
+**Verify:** the minutes sum. **Limit:** the tool does not know who should attend or decide.
+
+### Recipe 3: Dates and commitments from a thread
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+From the message thread below, return a table with the columns: commitment, who made it, date mentioned, exact quote. Include only commitments and dates that appear in the text. If a person or a date is not stated, write NOT STATED. Do not guess and do not infer. Thread: [paste]
+```
+:::
+
+
+**Verify:** each row against the original, especially who made the commitment. **Limit:** not a record you can rely on in a dispute without reading the thread.
+
+### Recipe 4: Differences between two texts
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Compare text A and text B below. Return a table with the columns: location, text A wording, text B wording, kind of change (wording, number, date, added, removed). Quote both versions exactly. Do not comment on which text is preferable. If the texts are identical in a section, omit it. Text A: [paste] Text B: [paste]
+```
+:::
+
+
+**Verify:** open both texts side by side; check that no change was missed. **Limit:** a missed change is likely in long texts; use your word processor's compare function for anything important.
+
+### Recipe 5: Voice-note transcript to capture lines
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Turn this transcript of my own voice note into capture lines for my inbox: one verb-first line per task, one line per question, one line per idea. Keep my wording where possible. Return a list under the headings Tasks, Questions, Ideas. Do not add tasks I did not mention, and mark anything unclear as UNCLEAR with the sentence it came from. Transcript: [paste]
+```
+:::
+
+
+**Verify:** that nothing was added or lost; compare the count of tasks you remember with the list. **Limit:** not for recordings of other people.
+
+### Recipe 6: Questions for a discovery call
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+I will talk to a possible client about [topic]. Draft 12 open questions in a numbered list, grouped under: situation, problem, constraints, decision. Do not state any fact about the client or the market, and mark any question that assumes such a fact as ASSUMES FACT. After the list, name two questions that might feel intrusive and say why.
+```
+:::
+
+
+**Verify:** that each question is one you are comfortable asking. **Limit:** questions only; the answers are not for the tool.
+
+### Recipe 7: A checklist from a procedure
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Convert the procedure below into a checklist of at most 12 items, each starting with a verb. Keep the order. Return the checklist as a list, then list any step you merged or split. Do not add a step that is not in the procedure; mark any step you believe is missing as POSSIBLY MISSING, without adding it. Procedure: [paste]
+```
+:::
+
+
+**Verify:** the checklist step by step against the procedure. **Limit:** for routines, not for safety-critical procedures.
+
+### Recipe 8: Plain-language rewrite that keeps numbers
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Rewrite the text below in plain language at a reading level suitable for a general adult audience. Keep every number, date and name exactly as written. After the rewrite, return a list of every number and date in the original and in the rewrite, side by side, in a table. Do not add or remove any claim. Text: [paste]
+```
+:::
+
+
+**Verify:** the number table, then read both versions. **Limit:** not for legal, medical or financial wording, where small changes alter meaning.
+
+### Recipe 9: A formula explained, for you to test
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Explain the spreadsheet formula below step by step, in a numbered list. Then give a small table of three example inputs and the result you expect for each. Say which spreadsheet program your explanation assumes. Do not claim that the formula works until I have tested it, and mark any step you are unsure about as UNSURE. Formula: [paste]
+```
+:::
+
+
+**Verify:** type the three examples into your own sheet and compare. Check function names in the program's own help pages. **Limit:** explanations differ between programs.
+
+### Recipe 10: Weaknesses in my plan
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Read my plan below. List up to 8 weaknesses or missing information, in a table with the columns: weakness, which part of the plan, what I would need to check. Label every line as OPINION. Do not state any fact about my market or customers, and do not rewrite the plan. Plan: [paste]
+```
+:::
+
+
+**Verify:** treat each line as a question to research (Chapter 16), not as a finding. **Limit:** a tool that has not seen your market cannot know what is missing from it.
+
+## Testing a prompt
+
+Test each prompt you intend to reuse, on synthetic input where you know the right answer. Run it five times, because the same prompt can give different output on different runs. For each run, check the output against the verify line and count the errors you find. Record the prompt name, the tool and version you used, the date, the number of runs and the errors.
+
+### Worked example: a fictional test record
+
+| Prompt | Runs | Runs with at least one error | Errors in total | Errors per run |
+|------------------|-------|--------------|-----------|-----------|
+| Email from facts | 5 | 2 | 3 | 0.6 |
+| Dates and commitments table | 5 | 3 | 5 | 1.0 |
+| Plain-language rewrite | 5 | 5 | 10 | 2.0 |
+
+Three of the five runs of the plain-language rewrite had at least one error and the total errors were 10 over five runs, an average of 2.0 per run. Because all errors were found by the number table, the check works; but the prompt still needs a different wording or a human second pass before routine use. The email prompt found errors in two runs of five and the check caught them too. Five runs is a small sample. A clean test shows that the check can catch these errors, and not that the tool will never make a new one.
+
+## Keeping a prompt library
+
+Keep a single document with each prompt, the date it was last tested, the tool, the errors found, and a "do not use for" line. Revisit a prompt when the tool changes, since tools change without notice. Remove prompts you have not used in a quarter.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A fictional events planner ("Naledi Dube") saved her ten most-used prompts with test records. When her tool changed its interface, she re-ran the three dates-and-commitments tests and found that one prompt now skipped relative dates ("next Friday"). She added a line asking for any relative date to be marked and kept the check.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] I know which of the three data classes my input belongs to.
+- [ ] Every prompt has the five parts in the anatomy.
+- [ ] Every prompt has a verify line I actually use.
+- [ ] Each reused prompt was tested on synthetic input at least five times.
+- [ ] The prompt library records date, tool and errors.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Pasting an email thread without deciding who is in it.**
+- **Treating a clean test as a guarantee.**
+- **Letting a tool supply a source or a figure.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Decide what to paste, every time.
+- A verification line makes errors easier to find, not rarer.
+- A clean test is not a guarantee.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Test one prompt five times on synthetic input and record the errors in a test table.
+:::
+:::
+:::
+
+
+::: {.part-orange}
+# Chapter 21: Four Fictional Founders, Worked Through
+
+::: {.chapter-tag}
+PART VI · CHAPTER 21
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Follow four worked cases that use the book's methods.
+- State what a process measure does and does not show.
+- Learn from a first attempt that failed.
+:::
+
+
+These four cases are invented. Names, businesses and figures belong to the examples only; they are not results from real people, and they do not predict what any method will do for you. Each case follows the method of a different part of the book, with the arithmetic shown so you can repeat it with your own numbers. The fourth case is one in which the first attempt failed, because that is a common experience.
+
+## Case 1: Amara, a solo marketing consultant (the audit and the budget)
+
+**Situation.** Amara works alone for six clients. She suspected that messages ate her week but had no figure. She ran the one-week audit from Chapter 2 with six categories. The week logged 2400 minutes, and messages and email were 24% of it, which is 576 minutes.
+
+**Action.** She followed the rules in Chapters 5 and 14: two message windows, five reply templates, two filters. She repeated the audit 12 weeks later. That week logged 2250 minutes and messages were 15%, or 337.5 minutes.
+
+**Arithmetic.** The difference is 576 minus 337.5, which is 238.5 minutes, or 3.98 hours, in the week. Over a 12-week quarter at that rate the figure would be 47.7 hours. The calculation assumes the week was typical, which two audit weeks cannot show.
+
+**What she did with the time.** She booked the hours into two 90-minute outreach blocks (Chapter 18). She changed nothing outside the message routine that quarter, in line with the one-change rule from Chapter 10.
+
+**What the case does not show.** It does not show that outreach brought clients, and it does not show that the change will last. It shows how to put the measured hours in a form you can plan with.
+
+## Case 2: Jonas and Lee, a two-person product studio (meetings and delegation)
+
+**Situation.** Jonas and Lee met for 60 minutes each weekday morning, a stand-up that had grown into a work session. That is 2 people times 60 minutes times 5 days, or 600 person-minutes (10 hours) a week.
+
+**Action.** They applied the meeting-or-message test (Chapter 13). They kept a 30-minute stand-up on four days and replaced the fifth with one 60-minute planning meeting with a written agenda and minutes. The new week is 2 x 30 x 4 plus 2 x 60 x 1, which is 420 person-minutes.
+
+**Arithmetic.** 600 minus 420 is 180 person-minutes, or 3 hours a week, 30% of the earlier meeting time. They also delegated the monthly stock count to a part-time helper using the brief and authority levels of Chapter 17, starting at level 1.
+
+**What the case does not show.** The meeting time fell. Whether the work improved is a different question, and they chose to track missed deadlines for a quarter rather than assume it.
+
+## Case 3: Sasha, a freelance writer (research and verification)
+
+**Situation.** Sasha writes market briefs for small firms. Using the claim log from Chapter 16, she logged every factual claim in a 3,000-word draft. There were 14.
+
+**Action.** She checked each one against its original source. Nine were confirmed, three were confirmed only in part (the source gave a narrower figure than the draft), and two could not be found at all.
+
+**Arithmetic.** The confirmed share was 9 of 14, or 64.3%. She corrected the three partial claims to match their sources and removed the two she could not find. Separately, she tested a summarising prompt on six numbers she knew; two came back wrong, a 33.3% error rate on that small test. She kept the prompt, and added the rule that every number in a summary is checked in the original before it enters a draft.
+
+**What the case does not show.** Six numbers is far too small a test to describe how the tool will behave on other documents. It shows why the check step exists.
+
+## Case 4: Omar, who started everything at once (a first attempt that failed)
+
+**Situation.** Omar started the 90-day plan from Chapter 10 on a Monday. In the first two weeks he set up a capture inbox, a task app, a decision journal, a weekly review, a scorecard and four AI prompts. He recorded triage on 26 of 50 working days over the first 10 weeks, a rate of 52%, below the book's suggested 80% mark.
+
+**Review.** At the first monthly review he counted what he had set up and compared it to what he used. He used the inbox and nothing else regularly. The review gave him a single change for the next month: drop everything but the inbox and the daily triage.
+
+**Action.** For 20 working days he ran only that. He recorded triage on 17 of 20 days, 85%. He then added one more element, the focus block, and kept the rest off the list until the next review.
+
+**Arithmetic.** 26 of 50 is 52%; 17 of 20 is 85%. All numbers are fictional. The point is that the book's own rule, one change at a time, is the rule that rescued the plan.
+
+## Reading across the cases
+
+| Case | Method used | Measure | Limit |
+|---|---|---|---|
+| 1. Amara | Audit and message rules | Minutes per week | Two weeks only |
+| 2. Jonas and Lee | Meeting test, delegation brief | Person-minutes per week | Output not measured |
+| 3. Sasha | Claim log, number check | Share confirmed | Tiny AI test |
+| 4. Omar | One change at a time | Triage rate | Self-recorded |
+
+None of these measures is an outcome in money or satisfaction. They are process measures you control. Add an outcome measure only when you can collect it without distorting the work.
+
+
+
+::: {.prompt}
+::: {.box-title}
+Copy-ready prompt — untested in this environment
+:::
+
+```
+Input safety: use synthetic or redacted text only. Remove names, contact details and account or card numbers before pasting.
+Here are my two audits, with categories and minutes for each: [paste]. Return a table with the columns: category, first audit minutes, second audit minutes, change in minutes, change in hours. Show the arithmetic and check that each audit's column adds to its stated total. Do not give a reason for any change, and mark any figure you cannot reproduce as NOT IN INPUT.
+```
+:::
+
+
+Recalculate two lines with a calculator before using the table.
+
+
+::: {.example}
+::: {.box-title}
+Practical example (hypothetical)
+:::
+
+
+*A fictional reader ("Esi Boateng") ran Case 1's method on her own log. Her first audit showed 31% for messages. She set one change, a second message window instead of four, and repeated the audit after a month rather than after twelve weeks. Her number moved less than Amara's, and she wrote "month two" in her decision journal rather than drop the change.*
+
+:::
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] I can state my own baseline in minutes, not only in feelings.
+- [ ] I choose one change at a time.
+- [ ] I state what my measure does not show.
+- [ ] I repeat a measurement before I believe a difference.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Copying a case's numbers as a target.**
+- **Starting everything at once.**
+- **Calling a process measure an outcome.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Process measures are not outcomes.
+- One change at a time rescued the plan that tried everything.
+- Do not copy a case's numbers as your targets.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Pick the case closest to your situation and repeat its arithmetic with your own figures.
+:::
+:::
+:::
+
+
+::: {.part-orange}
+# Chapter 22: Exercises with Answer Keys
+
+::: {.chapter-tag}
+PART VI · CHAPTER 22
+:::
+
+::: {.objectives}
+::: {.box-title}
+Learning objectives
+:::
+
+- Practise the calculations of Chapters 11 to 20.
+- Compare your working with the answer key.
+- Practise judgement on data classes and summaries.
+:::
+
+
+These twenty exercises let you practise the methods in Chapters 11 to 21. Try each on paper before you read the answer. All figures are fictional and every answer was recalculated and checked. Where an exercise has a judgement in it, the answer key explains the reasoning and does not give the only possible answer.
+
+## Exercises
+
+**Exercise 1.** A log shows these minutes: Client work 900, Business admin 300, Sales and marketing 450, Learning 120, Messages and email 480, Personal 90. Find the total and each share to one decimal place. Do the rounded shares add to 100? Why or why not?
+
+**Exercise 2.** A person works 5 days of 8 scheduled hours. Meetings take 5 hours, admin 2.5 hours, and there are two 15-minute message windows a day. The buffer is 25% of what remains after the fixed items. How many hours are plannable?
+
+**Exercise 3.** Four finished tasks had estimates of 3, 5, 2 and 8 hours, and actuals of 4, 6, 3 and 11. What is the ratio, to two decimal places? What is the corrected value of a new 6-hour estimate?
+
+**Exercise 4.** Plannable hours are 14.0. Corrected task hours, in priority order, are 4.0, 5.5, 3.0, 2.5 and 3.5. Which tasks are committed, and how many hours are spare?
+
+**Exercise 5.** Score three tasks with (3 x V + 2 x U + R) / E. Reply to a client: V 3, U 4, R 3, E 1. Plan the autumn offer: V 5, U 2, R 2, E 2. File the receipts: V 2, U 3, R 3, E 2. Give the order.
+
+**Exercise 6.** Score the same three tasks with (V + 3 x U + R) / E. What changes from Exercise 5, and what should you do about it?
+
+**Exercise 7.** A weekly 50-minute meeting has 6 attendees and ran for 4 weeks. It produced 2 recorded decisions. How many person-hours did it use, and how many per decision?
+
+**Exercise 8.** 70 messages arrive a day. You handle them in three 20-minute windows at 1.2 minutes each. (a) How fast does the backlog grow, and what is it after five days? (b) If templates cut handling to 0.8 minutes, how many working days to clear that backlog?
+
+**Exercise 9.** (a) A figure rises from 80 to 100. What is the percentage rise? (b) A share rises from 20% to 22%. State the rise in percentage points and as a relative percentage.
+
+**Exercise 10.** A reading queue has 120 pages to read in full at 24 pages an hour, 60 pages to skim at 60 an hour and 40 pages to drop. How many hours, and how many weeks at 2 hours a week? How many hours if all 220 pages were read in full?
+
+**Exercise 11.** Ten entries stated 70% confidence and 6 came true. Five stated 90% and 4 came true. Give the rate and the gap for each band, and say what you would do with the result.
+
+**Exercise 12.** You value your hour at 50 and a helper costs 20 an hour. The task takes you 4 hours and the helper 6. The first brief takes 1 hour and later ones 0.5. Review takes 25% of the helper's time. Work out the net in runs 1 and 2, and the break-even helper rate for run 2.
+
+**Exercise 13.** An owner has 21 recurring tasks and written procedures for 15. What is the coverage, and what should happen before leave?
+
+**Exercise 14.** In 18 working days, triage happened on 15, a focus block was recorded on 12, and 40 must-finish items were completed (three possible a day). Give the three rates. Which meet the 80% mark?
+
+**Exercise 15.** Daily switch tallies were 10, 12, 9, 15 and 8 before a change, and 7, 8, 6, 9 and 8 after. Give the totals, the percentage fall, and the minutes at 4 minutes per resumption. What does the result not show?
+
+**Exercise 16.** A prompt was run five times, with 0, 2, 1, 0 and 3 errors found by your check. How many runs had an error, how many errors in all, and how many per run? What can you conclude?
+
+**Exercise 17.** A week of 2,000 logged minutes has target shares of 45, 15, 20, 5, 12 and 3 percent. Give the minutes, and the number of 90-minute blocks for the 45% category.
+
+**Exercise 18.** Name the data class (green, amber or red) for each of these, and say whether to paste it: (a) a paragraph you invented; (b) a client's invoice with their account number; (c) your own draft price list; (d) the text of a public web page; (e) a spreadsheet of staff names and salaries.
+
+**Exercise 19.** A blog says 'sales grew 150%'. (a) If the earlier figure was 200, what is the later one? (b) Which two questions should you ask before repeating it?
+
+**Exercise 20.** A tool's summary says a supplier agreed to deliver 'by the end of the month for 500 units'. Your original says 'we hope to deliver around month end; quantity to be confirmed'. List what is wrong, and say what you do next.
+
+## Answer key
+
+**Answer 1.** Total 2340 minutes (39.0 hours). Shares: Client work 38.5%, Business admin 12.8%, Sales and marketing 19.2%, Learning 5.1%, Messages and email 20.5%, Personal 3.8%. The rounded shares add to 99.9%, because of rounding, which is acceptable; the unrounded shares add to 100%. Messages (20.5%) are the second-largest category.
+
+**Answer 2.** Message windows: 2 x 0.25 x 5 = 2.5 hours. Fixed items: 5 + 2.5 + 2.5 = 10.0 hours. Left: 40 - 10 = 30.0. Buffer: 25% of 30.0 = 7.5. Plannable: 22.5 hours.
+
+**Answer 3.** Totals: estimates 18, actuals 24. Ratio = 24 / 18 = 1.33 (two places). A 6-hour estimate becomes 6 x 1.33 = 7.98, or 8.0 hours.
+
+**Answer 4.** Running totals: 4.0, 9.5, 12.5. The fourth task would make 15.0 (over 14.0) and the fifth would make 16.0, so both are deferred, even though a smaller task could fit if you skipped ahead: the rule is to commit in priority order. Spare hours: 1.5.
+
+**Answer 5.** (3 x V + 2 x U + R) / E: Reply to a client = (9+8+3)/1 = 20.0; Plan the autumn offer = (15+4+2)/2 = 10.5; File the receipts = (6+6+3)/2 = 7.5. Order: reply, plan, file.
+
+**Answer 6.** (V + 3 x U + R) / E: Reply = (3+12+3)/1 = 18.0; Plan = (5+6+2)/2 = 6.5; File = (2+9+3)/2 = 7.0. Order: reply, file, plan. The last two swap places, so the choice between them needs a human reason, not the score.
+
+**Answer 7.** 6 people x 50 minutes = 300 person-minutes = 5 person-hours a meeting; x 4 = 20 person-hours; / 2 decisions = 10 person-hours per decision. The number is a prompt to test whether the meeting should be shorter or written, not a verdict.
+
+**Answer 8.** (a) Capacity is 3 x 20 / 1.2 = 50 a day; the backlog grows by 20 a day, to 100 after five days. (b) With 0.8 minutes per message capacity is 3 x 20 / 0.8 = 75, a surplus of 5 a day, and clearing 100 takes 20 working days.
+
+**Answer 9.** (a) (100 - 80) / 80 = 25%. (b) 20% to 22% is a rise of 2 percentage points, and a relative rise of 2 / 20 = 10%.
+
+**Answer 10.** Read: 120 / 24 = 5.0 hours. Skim: 60 / 60 = 1.0 hour. Dropped pages cost nothing. Total 6.0 hours; at 2 hours a week that is 3 weeks. Without the sort, 220 pages at 24 an hour would be 9.2 hours (220 / 24 = 9.17).
+
+**Answer 11.** 70% band: 6 of 10 = 60%, a gap of 10 points below the label. 90% band: 4 of 5 = 80%, a gap of 10 points below. Both bands are small samples, so note the pattern and watch it; do not change your confidence on this evidence.
+
+**Answer 12.** Run 1: hours saved 4 - 1 - 1.5 = 1.5; value 75; cost 120; net -45. Run 2: 4 - 0.5 - 1.5 = 2.0; value 100; cost 120; net -20. On these assumptions delegating does not pay in run 2 either: the helper would have to cost 16.67 an hour or less to break even. The decision may still be right for other reasons (a task you dislike, or a skill you lack), but the numbers do not support it on cost alone.
+
+**Answer 13.** 15 / 21 = 71.4%. Six tasks need a procedure or an explicit 'can wait' note before leave begins.
+
+**Answer 14.** Triage rate 15 / 18 = 83.3%. Focus-day rate 12 / 18 = 66.7%. Must-finish: 18 x 3 = 54 possible; 40 / 54 = 74.1%. Triage meets the 80% mark and focus days do not.
+
+**Answer 15.** Before 54, after 38; a fall of 16, or 29.6%. At 4 minutes per resumption that is 16 x 4 = 64 minutes in the week. This is a tally of one person, not proof of cause.
+
+**Answer 16.** 3 of 5 runs had at least one error; 6 errors in total; 1.2 errors per run. The check found them all, which shows the check works; it does not show the next run will be clean.
+
+**Answer 17.** Minutes: 900, 300, 400, 100, 240, 60 (total 2,000). Client work is 900 / 90 = 10 blocks, or 2 a day.
+
+**Answer 18.** (a) Green: paste is fine after you have read the tool's terms. (b) Red: do not paste; use a synthetic copy with the same layout. (c) Amber: paste only what the task needs, after checking the tool's data settings. (d) Green: public text, but the claims in it still need checking. (e) Red: personal data about other people; do not paste.
+
+**Answer 19.** (a) (500 - 200) / 200 = 150%. (b) Ask: 200 and 500 of what, over which period, from which source? A 150% rise from 2 to 5 sales is a different statement from 200 to 500.
+
+**Answer 20.** Three differences: 'hope to' became 'agreed'; 'around month end' became 'by the end of the month'; 'quantity to be confirmed' became '500 units'. The summary turned a hope into a commitment. Do not use the summary. Quote the original in your own notes, ask the supplier to confirm date and quantity in writing, and record the confirmed terms.
+
+## How to use this chapter
+
+Do the exercises in order across a week, three or four a day. If an answer differs from yours, find the line where the two diverge. Most differences are a rounding choice or a misread number. If you find that the method itself is unclear, return to the chapter named in the exercise's topic and read its worked example again.
+
+
+::: {.checklist}
+::: {.box-title}
+Implementation checklist
+:::
+
+
+- [ ] I attempted every exercise before reading its answer.
+- [ ] I found the line where my answer diverged.
+- [ ] I repeated one exercise with my own numbers.
+
+:::
+
+
+::: {.warning}
+::: {.box-title}
+Warning: common mistakes
+:::
+
+
+- **Reading the answer before trying the exercise.**
+- **Treating a rounding difference as an error of method.**
+- **Skipping the judgement exercises because they have no single number.**
+
+:::
+
+::: {.endmatter}
+::: {.takeaway}
+::: {.box-title}
+Key takeaways
+:::
+
+- Try before you read the answer.
+- Find the line where your answer diverged.
+- Judgement exercises have reasoning, not one number.
+:::
+
+::: {.assignment}
+::: {.box-title}
+Practical assignment
+:::
+
+Complete ten of the twenty exercises across a week and note which method you need to reread.
+:::
+:::
+:::
+
+
 # Appendix: Visual Guides
 
 Original diagrams for this edition. They show process logic only and contain no data.
@@ -1214,9 +3304,9 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB008_time_audit.xlsx, sheets Time audit and Audit comparison
+**Tool:** Excel or Google Sheets, the file EB008_time_audit.xlsx from the package, sheets Time audit and Audit comparison
 
-**Functions used and their verification:** Division, SUM, IF (IF confirmed on Google's function list); SUM is not confirmed there in this review
+**Functions used:** division, SUM and IF. Both SUM and IF appear on Google's published list of Sheets functions (read 8 December 2026)
 
 **1. Business objective.** Calculate each category's share of one logged week, and compare two audits by share in percentage points.
 
@@ -1237,7 +3327,7 @@ Original diagrams for this edition. They show process logic only and contain no 
 
 **6. Expected output.** B8 = 2,670 minutes; D2 = 46.07%; D8 = 100%. Comparison: Client work +3.0 points; Interruptions (unlogged) +6.0 points; both audits total 1.00. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: B8, D2, D8, comparison D2 and D8 match (pass). All minutes zero: D2 blank, D8 = 0, no #DIV/0! (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
+**7. Actual tested output.** The worksheet was recalculated in LibreOffice (headless) with the synthetic values above. Normal case: B8, D2, D8 and the comparison cells match the expected output. All minutes zero: D2 is blank, D8 = 0 and no #DIV/0! error appears.
 
 **8. Common errors and edge cases.** Shares are only as good as the logged minutes: unlogged interruptions appear only in the comparison sheet, not in the log. A share column that uses the wrong total (for example B7 instead of $B$8) gives wrong shares that still look plausible.
 
@@ -1272,19 +3362,172 @@ All case studies are hypothetical. Names, businesses and figures are invented to
 
 
 
+# Appendix C: Plain Templates
+
+Copy these tables into your notes app or a spreadsheet. They are plain tables, not tested worksheets. Fill them in with your own information, and keep the examples in the chapters as guides to what a good entry looks like. Do not put passwords, account numbers or other people's personal details in any of them.
+
+## C1. Weekly capacity budget (Chapter 11)
+
+| Line | Hours |
+|---|---|
+| Scheduled working hours | |
+| Meetings and calls | |
+| Admin and finance | |
+| Message windows | |
+| Left after fixed items | |
+| Buffer (percentage: ......) | |
+| **Plannable hours** | |
+
+| Task | Estimate | Estimate x my ratio | Running total | Commit or defer |
+|---|---|---|---|---|
+| | | | | |
+
+## C2. Priority scoring sheet (Chapter 12)
+
+Weights chosen before scoring: V = ( ), U = ( ), R = ( ).
+
+| Task | V | U | R | E | Score | Rank | One-line reason |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+
+## C3. Meeting agenda and minutes (Chapter 13)
+
+| Agenda | |
+|---|---|
+| Purpose, in one sentence | |
+| Decision or output wanted | |
+| Decision-maker | |
+| Preparation | |
+
+| Item | Minutes | Who leads |
+|---|---|---|
+| | | |
+
+| Minutes | Line | Owner | Due |
+|---|---|---|---|
+| Decision | | | |
+| Action | | | |
+| Open question | | | |
+
+## C4. Inbox measurement (Chapter 14)
+
+| Measure | Day 1 | Day 2 | Day 3 | Day 4 | Day 5 |
+|---|---|---|---|---|---|
+| Messages arriving | | | | | |
+| Messages handled | | | | | |
+| Minutes in windows | | | | | |
+| Backlog at end of day | | | | | |
+
+## C5. Decision journal entry (Chapter 15)
+
+| Field | Entry |
+|---|---|
+| Decision | |
+| Options considered | |
+| What I know, with sources | |
+| What I do not know | |
+| Reason | |
+| Expected result (checkable) | |
+| Confidence (percent) | |
+| Reversible? Cost to reverse | |
+| Three ways it could fail | |
+| Review date | |
+| Result and lesson (at review) | |
+
+## C6. Claim log (Chapter 16)
+
+| Claim | Source and level | Link | Date read | How I checked | Status | What I will say |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+## C7. Delegation brief (Chapter 17)
+
+| Line | Entry |
+|---|---|
+| Outcome | |
+| Why | |
+| Inputs, and what may not be seen | |
+| Done means | |
+| Authority level (1 to 4) | |
+| Check-ins | |
+| Deadline and budget | |
+
+## C8. Handover note (Chapter 17)
+
+| Section | Entry |
+|---|---|
+| Who covers what | |
+| Calendar for the next four weeks | |
+| Recurring tasks and where the procedure is | |
+| Decisions that can wait | |
+| Emergencies and who to call | |
+| Access arrangements (no secrets written here) | |
+
+## C9. Daily and weekly review (Chapter 19)
+
+| Daily shutdown | Done |
+|---|---|
+| Finished items marked, unfinished items moved with a reason | |
+| Capture inbox emptied to outcomes | |
+| Tomorrow's three written | |
+| Work tools closed | |
+
+| Weekly review | Notes |
+|---|---|
+| Loose ends cleared | |
+| Actual hours against plan | |
+| Open delegated tasks and waiting-for list | |
+| Calendar, next two weeks | |
+| Next week's tasks scored | |
+| Plan written on one page | |
+
+## C10. Monthly scorecard (Chapter 19)
+
+| Month | Days with triage | Triage rate | Days with a focus block | Must-finish completed | Inbox items older than 14 days |
+|---|---|---|---|---|---|
+| | | | | | |
+
+## C11. Prompt test record (Chapter 20)
+
+| Prompt name | Tool and version | Date | Runs | Runs with an error | Errors in total | Do not use for |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+
 # References
 
-Accessed 28 November 2026. This book contains no market statistics. Competitor listings are recorded in research/COMPETITOR_SCAN.md as search-snippet observations only. Productivity tool features and prices change; check the vendor's current documentation before relying on any feature.
+This book contains no market statistics and no research findings. All figures in examples are invented and labelled as such. Productivity tool features and prices change; check the vendor's current documentation before relying on any feature.
+
+- National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile* (NIST AI 600-1), July 2024. https://doi.org/10.6028/NIST.AI.600-1. Read on 8 December 2026. Used for one statement in Chapter 16: that confidently stated but erroneous or false content (confabulation) is a recognised risk of generative AI.
+- Google. *Google Sheets function list.* https://support.google.com/docs/table/25273. Read on 8 December 2026. Used to confirm that SUM, IF, SUMPRODUCT, ROUND, AVERAGE, MEDIAN, COUNTIF, ABS, MAX and MIN are listed Sheets functions.
 
 # Glossary
 
+**Capacity budget.** The hours actually available for project work in a week, after fixed items and a buffer are taken out of the scheduled hours.
+
 **Capture inbox.** The single place where every item that may need attention is written down, once.
+
+**Claim log.** A table of each factual claim you rely on, with its source, the date you read it and how you checked it.
+
+**Confabulation.** Confidently stated but erroneous or false content produced by a generative AI tool, also called a hallucination.
+
+**Decision journal.** A dated record of a decision, what you knew, your expected result and your confidence, reviewed on a set date.
 
 **Delegation card.** A short written brief for a recurring delegated task: task, inputs, format, checks and owner.
 
 **Focus block.** A period of protected time for one must-finish task, with interruptions switched off.
 
+**Level of authority.** One of four statements of how much a delegate may decide: do exactly this, recommend, decide and tell me, or decide.
+
 **Must-finish items.** No more than three tasks chosen each day as the ones that must be completed.
+
+**Percentage points.** The arithmetic difference between two percentages; a rise from 20% to 25% is 5 percentage points.
+
+**Plannable hours.** Scheduled hours minus fixed items and the buffer.
+
+**Priority score.** A weighted total of value, urgency and risk divided by effort, used to compare tasks; an aid to judgement, not a decision.
+
+**Source ladder.** A four-level grading of sources, from primary to unattributed.
 
 **Time audit.** A log of where working time goes over a set period, summarised as shares by category.
 

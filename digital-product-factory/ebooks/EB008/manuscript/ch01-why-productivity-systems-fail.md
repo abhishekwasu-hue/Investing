@@ -1,6 +1,6 @@
 # Chapter 1: Why Productivity Systems Fail
 
-Most entrepreneurs who struggle with productivity do not lack tools. They have a calendar, a task app, a notes app, a chat assistant and several inboxes, and still feel that every day is reactive. Adding another tool usually adds another place to look. This chapter explains the common failure patterns, and sets the principle the rest of the book follows: a system works when it has one place to capture, one rule to decide, protected time to act, and a regular review.
+Many entrepreneurs who struggle with productivity do not lack tools. They have a calendar, a task app, a notes app, a chat assistant and several inboxes, and still feel that every day is reactive. Adding another tool usually adds another place to look. This chapter explains the common failure patterns, and sets the principle the rest of the book follows: a system works when it has one place to capture, one rule to decide, protected time to act, and a regular review.
 
 ## Four common failure patterns
 

@@ -1,8 +1,8 @@
 # Appendix A: Practical Tutorial
 
-**Tool:** Excel or Google Sheets, file templates/EB008_time_audit.xlsx, sheets Time audit and Audit comparison
+**Tool:** Excel or Google Sheets, the file EB008_time_audit.xlsx from the package, sheets Time audit and Audit comparison
 
-**Functions used and their verification:** Division, SUM, IF (IF confirmed on Google's function list); SUM is not confirmed there in this review
+**Functions used:** division, SUM and IF. Both SUM and IF appear on Google's published list of Sheets functions (read 8 December 2026)
 
 **1. Business objective.** Calculate each category's share of one logged week, and compare two audits by share in percentage points.
 
@@ -23,7 +23,7 @@
 
 **6. Expected output.** B8 = 2,670 minutes; D2 = 46.07%; D8 = 100%. Comparison: Client work +3.0 points; Interruptions (unlogged) +6.0 points; both audits total 1.00. (Expected values are calculated by hand or independently; they are not measured output.)
 
-**7. Actual tested output.** Actual local test: LibreOffice headless recalculation, 29 Nov 2026. Normal case: B8, D2, D8, comparison D2 and D8 match (pass). All minutes zero: D2 blank, D8 = 0, no #DIV/0! (pass). Results: ebooks/business_workbook_fixture_results_2026-11-29.md.
+**7. Actual tested output.** The worksheet was recalculated in LibreOffice (headless) with the synthetic values above. Normal case: B8, D2, D8 and the comparison cells match the expected output. All minutes zero: D2 is blank, D8 = 0 and no #DIV/0! error appears.
 
 **8. Common errors and edge cases.** Shares are only as good as the logged minutes: unlogged interruptions appear only in the comparison sheet, not in the log. A share column that uses the wrong total (for example B7 instead of $B$8) gives wrong shares that still look plausible.
 

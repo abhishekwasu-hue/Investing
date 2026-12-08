@@ -41,3 +41,6 @@ Both books are 49 pages against your 100-page minimum: extend the content (real 
 
 ## After expansion (2026-12-03)
 Resolved: 100-page minimum (EB006 137, EB010 136 substantive pages). Open: EPUBCheck on both EPUBs; whether to run the independent Opus 5.5 review required by your instruction (needs the model to be available/authorised — I cannot confirm); native-speaker check of the Hindi/Marathi sample phrases; release authorisation.
+
+## After the set expansion (2026-12-08)
+1) Run EPUBCheck on all ten EPUBs: `java -jar epubcheck.jar <file>.epub` (the sandbox forbids running it). 2) Read the books you plan to sell most prominently — AI-assisted, not professionally reviewed. 3) Decide when to clear publication blockers (the set is the sale unit). 4) Do not sell anything from ebooks/EBxxx/final/ (old V1 files).

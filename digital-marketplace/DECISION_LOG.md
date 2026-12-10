@@ -36,3 +36,6 @@
 - Mandatory scanning stays on (`AMW_REQUIRE_CLEAN_SCAN=true`); the stack carries its own ClamAV with `ConcurrentDatabaseReload no` (measured: avoids a 2 GiB reload peak).
 - Decompression-bomb protection is enforced by the application before the scanner because real clamd returned "clean" for an oversized member.
 - Factory branch: inspected and reported only; not merged.
+
+## 2026-12-10
+- Northbound Technologies Private Limited owns/operates the Marketplace; it is NOT named as publisher/imprint of any book (books: author only). Bank (current account) details to follow from the owner.

@@ -44,3 +44,6 @@ Resolved: 100-page minimum (EB006 137, EB010 136 substantive pages). Open: EPUBC
 
 ## After the set expansion (2026-12-08)
 1) Run EPUBCheck on all ten EPUBs: `java -jar epubcheck.jar <file>.epub` (the sandbox forbids running it). 2) Read the books you plan to sell most prominently — AI-assisted, not professionally reviewed. 3) Decide when to clear publication blockers (the set is the sale unit). 4) Do not sell anything from ebooks/EBxxx/final/ (old V1 files).
+
+## 2026-12-10 (company details)
+Resolved: imprint (none; author only), company as owner of the project only. Waiting: current-account details (owner, later). Still open from the previous list: registered-office address wording, GSTIN status, support e-mail/phone, grievance officer, governing-law city, brand name (AMW Digital Marketplace or new), domain/VPS for staging.

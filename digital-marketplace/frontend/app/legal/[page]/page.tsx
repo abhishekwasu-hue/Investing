@@ -23,7 +23,7 @@ const DOCS: Record<string, Doc> = {
       {
         "h": "Who we are",
         "items": [
-          "These terms are between you and [[LEGAL_ENTITY_NAME]] (\"we\", \"us\"), the operator of AMW Digital Marketplace, a website that sells digital products such as ebooks and other downloadable files from India.",
+          "These terms are between you and Northbound Technologies Private Limited (\"we\", \"us\"), the operator of AMW Digital Marketplace, a website that sells digital products such as ebooks and other downloadable files from India.",
           "Today the products on the Marketplace are owned by us and we are the seller. We may later allow independent sellers to list products (see the Seller agreement). For a product sold by an independent seller, the product page names the seller, and we act as the platform that hosts the listing and processes the order.",
           "Our registered address, customer-care contacts and Grievance Officer are listed at the end of this page."
         ]
@@ -138,7 +138,7 @@ const DOCS: Record<string, Doc> = {
       {
         "h": "Contact and grievance officer",
         "items": [
-          "Operator: [[LEGAL_ENTITY_NAME]], registered office [[REGISTERED_ADDRESS]]. CIN: [[CIN]]. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the \"Marketplace\").",
+          "Operator: Northbound Technologies Private Limited, registered office [[REGISTERED_ADDRESS]]. CIN: U62013ME2026PTC477968. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the \"Marketplace\").",
           "Customer care: e-mail [[SUPPORT_EMAIL]], telephone [[SUPPORT_PHONE]], or the contact form in the Help centre (/help).",
           "Grievance Officer: [[GRIEVANCE_OFFICER_NAME]], [[GRIEVANCE_OFFICER_DESIGNATION]], e-mail [[GRIEVANCE_OFFICER_EMAIL]], address [[GRIEVANCE_OFFICER_ADDRESS]]. See the Support and AI-content policy for how complaints are handled and the time limits we follow."
         ]
@@ -159,7 +159,7 @@ const DOCS: Record<string, Doc> = {
       {
         "h": "Who is responsible for your data",
         "items": [
-          "[[LEGAL_ENTITY_NAME]] (registered office [[REGISTERED_ADDRESS]]) decides why and how your personal data is processed on the Marketplace. In the language of the Digital Personal Data Protection Act, 2023 (DPDP Act) we are the data fiduciary. Contacts are at the end of this page.",
+          "Northbound Technologies Private Limited (registered office [[REGISTERED_ADDRESS]]) decides why and how your personal data is processed on the Marketplace. In the language of the Digital Personal Data Protection Act, 2023 (DPDP Act) we are the data fiduciary. Contacts are at the end of this page.",
           "We will comply with the DPDP Act and the rules made under it as and when their provisions apply to us, and we aim to follow its principles (clear notice, purpose limitation, data minimisation, accuracy, storage limitation and security) from the start."
         ]
       },
@@ -252,7 +252,7 @@ const DOCS: Record<string, Doc> = {
       {
         "h": "Contact and grievance officer",
         "items": [
-          "Operator: [[LEGAL_ENTITY_NAME]], registered office [[REGISTERED_ADDRESS]]. CIN: [[CIN]]. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the \"Marketplace\").",
+          "Operator: Northbound Technologies Private Limited, registered office [[REGISTERED_ADDRESS]]. CIN: U62013ME2026PTC477968. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the \"Marketplace\").",
           "Customer care: e-mail [[SUPPORT_EMAIL]], telephone [[SUPPORT_PHONE]], or the contact form in the Help centre (/help).",
           "Grievance Officer: [[GRIEVANCE_OFFICER_NAME]], [[GRIEVANCE_OFFICER_DESIGNATION]], e-mail [[GRIEVANCE_OFFICER_EMAIL]], address [[GRIEVANCE_OFFICER_ADDRESS]]. See the Support and AI-content policy for how complaints are handled and the time limits we follow."
         ]
@@ -335,7 +335,7 @@ const DOCS: Record<string, Doc> = {
       {
         "h": "Contact and grievance officer",
         "items": [
-          "Operator: [[LEGAL_ENTITY_NAME]], registered office [[REGISTERED_ADDRESS]]. CIN: [[CIN]]. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the \"Marketplace\").",
+          "Operator: Northbound Technologies Private Limited, registered office [[REGISTERED_ADDRESS]]. CIN: U62013ME2026PTC477968. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the \"Marketplace\").",
           "Customer care: e-mail [[SUPPORT_EMAIL]], telephone [[SUPPORT_PHONE]], or the contact form in the Help centre (/help).",
           "Grievance Officer: [[GRIEVANCE_OFFICER_NAME]], [[GRIEVANCE_OFFICER_DESIGNATION]], e-mail [[GRIEVANCE_OFFICER_EMAIL]], address [[GRIEVANCE_OFFICER_ADDRESS]]. See the Support and AI-content policy for how complaints are handled and the time limits we follow."
         ]
@@ -424,7 +424,7 @@ const DOCS: Record<string, Doc> = {
       {
         "h": "Contact and grievance officer",
         "items": [
-          "Operator: [[LEGAL_ENTITY_NAME]], registered office [[REGISTERED_ADDRESS]]. CIN: [[CIN]]. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the \"Marketplace\").",
+          "Operator: Northbound Technologies Private Limited, registered office [[REGISTERED_ADDRESS]]. CIN: U62013ME2026PTC477968. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the \"Marketplace\").",
           "Customer care: e-mail [[SUPPORT_EMAIL]], telephone [[SUPPORT_PHONE]], or the contact form in the Help centre (/help).",
           "Grievance Officer: [[GRIEVANCE_OFFICER_NAME]], [[GRIEVANCE_OFFICER_DESIGNATION]], e-mail [[GRIEVANCE_OFFICER_EMAIL]], address [[GRIEVANCE_OFFICER_ADDRESS]]. See the Support and AI-content policy for how complaints are handled and the time limits we follow."
         ]
@@ -492,7 +492,7 @@ const DOCS: Record<string, Doc> = {
       {
         "h": "Contact and grievance officer",
         "items": [
-          "Operator: [[LEGAL_ENTITY_NAME]], registered office [[REGISTERED_ADDRESS]]. CIN: [[CIN]]. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the \"Marketplace\").",
+          "Operator: Northbound Technologies Private Limited, registered office [[REGISTERED_ADDRESS]]. CIN: U62013ME2026PTC477968. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the \"Marketplace\").",
           "Customer care: e-mail [[SUPPORT_EMAIL]], telephone [[SUPPORT_PHONE]], or the contact form in the Help centre (/help).",
           "Grievance Officer: [[GRIEVANCE_OFFICER_NAME]], [[GRIEVANCE_OFFICER_DESIGNATION]], e-mail [[GRIEVANCE_OFFICER_EMAIL]], address [[GRIEVANCE_OFFICER_ADDRESS]]. See the Support and AI-content policy for how complaints are handled and the time limits we follow."
         ]
@@ -513,7 +513,7 @@ const DOCS: Record<string, Doc> = {
       {
         "h": "Scope and status",
         "items": [
-          "This agreement will apply between [[LEGAL_ENTITY_NAME]] (\"we\") and any person or business that registers as a seller (\"you\") once the seller programme opens. Today only products owned by us are sold. Applications may be received but no listing goes live and no real-money payout is made until we announce that the programme is open.",
+          "This agreement will apply between Northbound Technologies Private Limited (\"we\") and any person or business that registers as a seller (\"you\") once the seller programme opens. Today only products owned by us are sold. Applications may be received but no listing goes live and no real-money payout is made until we announce that the programme is open.",
           "No commission rate has been approved yet. Until it is, no sale of a seller's product can be completed. The rate that will apply is [[SELLER_COMMISSION_RATE]] (applied to the sale price after discounts), and it will be shown to you before you accept any listing.",
           "You must be at least 18 years old and legally able to contract, or a registered business. You must have a written contract with us before selling, and this agreement is that contract, as the Consumer Protection (E-Commerce) Rules, 2020 require of marketplace sellers."
         ]
@@ -593,7 +593,7 @@ const DOCS: Record<string, Doc> = {
       {
         "h": "Contact and grievance officer",
         "items": [
-          "Operator: [[LEGAL_ENTITY_NAME]], registered office [[REGISTERED_ADDRESS]]. CIN: [[CIN]]. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the \"Marketplace\").",
+          "Operator: Northbound Technologies Private Limited, registered office [[REGISTERED_ADDRESS]]. CIN: U62013ME2026PTC477968. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the \"Marketplace\").",
           "Customer care: e-mail [[SUPPORT_EMAIL]], telephone [[SUPPORT_PHONE]], or the contact form in the Help centre (/help).",
           "Grievance Officer: [[GRIEVANCE_OFFICER_NAME]], [[GRIEVANCE_OFFICER_DESIGNATION]], e-mail [[GRIEVANCE_OFFICER_EMAIL]], address [[GRIEVANCE_OFFICER_ADDRESS]]. See the Support and AI-content policy for how complaints are handled and the time limits we follow."
         ]
@@ -663,7 +663,7 @@ const DOCS: Record<string, Doc> = {
       {
         "h": "Contact and grievance officer",
         "items": [
-          "Operator: [[LEGAL_ENTITY_NAME]], registered office [[REGISTERED_ADDRESS]]. CIN: [[CIN]]. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the \"Marketplace\").",
+          "Operator: Northbound Technologies Private Limited, registered office [[REGISTERED_ADDRESS]]. CIN: U62013ME2026PTC477968. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the \"Marketplace\").",
           "Customer care: e-mail [[SUPPORT_EMAIL]], telephone [[SUPPORT_PHONE]], or the contact form in the Help centre (/help).",
           "Grievance Officer: [[GRIEVANCE_OFFICER_NAME]], [[GRIEVANCE_OFFICER_DESIGNATION]], e-mail [[GRIEVANCE_OFFICER_EMAIL]], address [[GRIEVANCE_OFFICER_ADDRESS]]. See the Support and AI-content policy for how complaints are handled and the time limits we follow."
         ]

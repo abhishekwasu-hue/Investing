@@ -62,3 +62,6 @@ EB006: 49 -> 160 A5 pages (137 substantive chapter pages; 7 new chapters, 2 new 
 
 ## All ten books at or above the 100-page minimum (2026-12-08)
 EB001 116 (unchanged except the imprint placeholder removed), EB002 134, EB003 156, EB004 139, EB005 165, EB006 160, EB007 154, EB008 134, EB009 134, EB010 145 A5 pages (substantive pages: 116–146 for the nine expanded books; counts and method in docs/ai-review/EBxxx_EXPANSION_REPORT.md). Verified together: manifest hashes OK for all ten, workbook tests 113/113, static prompt checks pass for every book, importer tests 13 passed, no internal text or compliance claims left in reader-facing manuscripts. Existing claims in EB002/003/004/005/007/008/009 were audited and softened/removed where unverifiable. Still open: EPUBCheck (cannot run in the sandbox), live prompt tests, professional review (none — AI-assisted, the books say so), visual check of every page, Hindi/Marathi sample phrases (Roman script drafts), publication blockers/authorisation, V1 files under ebooks/EBxxx/final/ are stale and must never be sold.
+
+## Operating company (2026-12-10)
+Northbound Technologies Private Limited (CIN U62013ME2026PTC477968, incorporated 8 Dec 2026) will operate the Marketplace. Name and CIN entered in the legal pages; address, GSTIN, grievance officer, support contacts and book imprint still open (docs/COMPANY_DETAILS.md).

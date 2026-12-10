@@ -27,7 +27,7 @@ The agreement between you and the Marketplace when you create an account or buy 
 
 ### 2. Who we are
 
-2.1 These terms are between you and [[LEGAL_ENTITY_NAME]] ("we", "us"), the operator of AMW Digital Marketplace, a website that sells digital products such as ebooks and other downloadable files from India.
+2.1 These terms are between you and Northbound Technologies Private Limited ("we", "us"), the operator of AMW Digital Marketplace, a website that sells digital products such as ebooks and other downloadable files from India.
 
 2.2 Today the products on the Marketplace are owned by us and we are the seller. We may later allow independent sellers to list products (see the Seller agreement). For a product sold by an independent seller, the product page names the seller, and we act as the platform that hosts the listing and processes the order.
 
@@ -137,7 +137,7 @@ The agreement between you and the Marketplace when you create an account or buy 
 
 ### 17. Contact and grievance officer
 
-17.1 Operator: [[LEGAL_ENTITY_NAME]], registered office [[REGISTERED_ADDRESS]]. CIN: [[CIN]]. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the "Marketplace").
+17.1 Operator: Northbound Technologies Private Limited, registered office [[REGISTERED_ADDRESS]]. CIN: U62013ME2026PTC477968. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the "Marketplace").
 
 17.2 Customer care: e-mail [[SUPPORT_EMAIL]], telephone [[SUPPORT_PHONE]], or the contact form in the Help centre (/help).
 
@@ -157,7 +157,7 @@ What personal data the Marketplace collects, why, who receives it and what choic
 
 ### 2. Who is responsible for your data
 
-2.1 [[LEGAL_ENTITY_NAME]] (registered office [[REGISTERED_ADDRESS]]) decides why and how your personal data is processed on the Marketplace. In the language of the Digital Personal Data Protection Act, 2023 (DPDP Act) we are the data fiduciary. Contacts are at the end of this page.
+2.1 Northbound Technologies Private Limited (registered office [[REGISTERED_ADDRESS]]) decides why and how your personal data is processed on the Marketplace. In the language of the Digital Personal Data Protection Act, 2023 (DPDP Act) we are the data fiduciary. Contacts are at the end of this page.
 
 2.2 We will comply with the DPDP Act and the rules made under it as and when their provisions apply to us, and we aim to follow its principles (clear notice, purpose limitation, data minimisation, accuracy, storage limitation and security) from the start.
 
@@ -247,7 +247,7 @@ What personal data the Marketplace collects, why, who receives it and what choic
 
 ### 12. Contact and grievance officer
 
-12.1 Operator: [[LEGAL_ENTITY_NAME]], registered office [[REGISTERED_ADDRESS]]. CIN: [[CIN]]. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the "Marketplace").
+12.1 Operator: Northbound Technologies Private Limited, registered office [[REGISTERED_ADDRESS]]. CIN: U62013ME2026PTC477968. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the "Marketplace").
 
 12.2 Customer care: e-mail [[SUPPORT_EMAIL]], telephone [[SUPPORT_PHONE]], or the contact form in the Help centre (/help).
 
@@ -320,7 +320,7 @@ When you can get your money back for a digital product, how, and how fast.
 
 ### 10. Contact and grievance officer
 
-10.1 Operator: [[LEGAL_ENTITY_NAME]], registered office [[REGISTERED_ADDRESS]]. CIN: [[CIN]]. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the "Marketplace").
+10.1 Operator: Northbound Technologies Private Limited, registered office [[REGISTERED_ADDRESS]]. CIN: U62013ME2026PTC477968. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the "Marketplace").
 
 10.2 Customer care: e-mail [[SUPPORT_EMAIL]], telephone [[SUPPORT_PHONE]], or the contact form in the Help centre (/help).
 
@@ -396,7 +396,7 @@ What you may and may not do with a product after you buy it, for personal and co
 
 ### 11. Contact and grievance officer
 
-11.1 Operator: [[LEGAL_ENTITY_NAME]], registered office [[REGISTERED_ADDRESS]]. CIN: [[CIN]]. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the "Marketplace").
+11.1 Operator: Northbound Technologies Private Limited, registered office [[REGISTERED_ADDRESS]]. CIN: U62013ME2026PTC477968. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the "Marketplace").
 
 11.2 Customer care: e-mail [[SUPPORT_EMAIL]], telephone [[SUPPORT_PHONE]], or the contact form in the Help centre (/help).
 
@@ -461,7 +461,7 @@ How to tell us a listing infringes your copyright, what happens next, and how a 
 
 ### 7. Contact and grievance officer
 
-7.1 Operator: [[LEGAL_ENTITY_NAME]], registered office [[REGISTERED_ADDRESS]]. CIN: [[CIN]]. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the "Marketplace").
+7.1 Operator: Northbound Technologies Private Limited, registered office [[REGISTERED_ADDRESS]]. CIN: U62013ME2026PTC477968. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the "Marketplace").
 
 7.2 Customer care: e-mail [[SUPPORT_EMAIL]], telephone [[SUPPORT_PHONE]], or the contact form in the Help centre (/help).
 
@@ -481,7 +481,7 @@ The terms for independent sellers. The seller programme is not open yet: you can
 
 ### 2. Scope and status
 
-2.1 This agreement will apply between [[LEGAL_ENTITY_NAME]] ("we") and any person or business that registers as a seller ("you") once the seller programme opens. Today only products owned by us are sold. Applications may be received but no listing goes live and no real-money payout is made until we announce that the programme is open.
+2.1 This agreement will apply between Northbound Technologies Private Limited ("we") and any person or business that registers as a seller ("you") once the seller programme opens. Today only products owned by us are sold. Applications may be received but no listing goes live and no real-money payout is made until we announce that the programme is open.
 
 2.2 No commission rate has been approved yet. Until it is, no sale of a seller's product can be completed. The rate that will apply is [[SELLER_COMMISSION_RATE]] (applied to the sale price after discounts), and it will be shown to you before you accept any listing.
 
@@ -553,7 +553,7 @@ The terms for independent sellers. The seller programme is not open yet: you can
 
 ### 13. Contact and grievance officer
 
-13.1 Operator: [[LEGAL_ENTITY_NAME]], registered office [[REGISTERED_ADDRESS]]. CIN: [[CIN]]. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the "Marketplace").
+13.1 Operator: Northbound Technologies Private Limited, registered office [[REGISTERED_ADDRESS]]. CIN: U62013ME2026PTC477968. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the "Marketplace").
 
 13.2 Customer care: e-mail [[SUPPORT_EMAIL]], telephone [[SUPPORT_PHONE]], or the contact form in the Help centre (/help).
 
@@ -623,7 +623,7 @@ How to get help, how complaints are handled and how we label AI-assisted product
 
 ### 8. Contact and grievance officer
 
-8.1 Operator: [[LEGAL_ENTITY_NAME]], registered office [[REGISTERED_ADDRESS]]. CIN: [[CIN]]. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the "Marketplace").
+8.1 Operator: Northbound Technologies Private Limited, registered office [[REGISTERED_ADDRESS]]. CIN: U62013ME2026PTC477968. GSTIN (if registered): [[GSTIN]]. Website: AMW Digital Marketplace (the "Marketplace").
 
 8.2 Customer care: e-mail [[SUPPORT_EMAIL]], telephone [[SUPPORT_PHONE]], or the contact form in the Help centre (/help).
 
@@ -687,9 +687,9 @@ Each appears on the site as a highlighted `[[FIELD]]`. Search the page file for 
 
 | Field | What to supply |
 |---|---|
-| `[[LEGAL_ENTITY_NAME]]` | Full legal name of the company/firm that operates the Marketplace |
+| `Northbound Technologies Private Limited` | Full legal name of the company/firm that operates the Marketplace |
 | `[[REGISTERED_ADDRESS]]` | Registered office address (also shown as the principal address, rule 4(2)(b) E-Commerce Rules) |
-| `[[CIN]]` | Corporate Identity Number (or LLP/firm registration number) if applicable |
+| `U62013ME2026PTC477968` | Corporate Identity Number (or LLP/firm registration number) if applicable |
 | `[[GSTIN]]` | GSTIN, only if the entity is registered (do not state if not registered) |
 | `[[SUPPORT_EMAIL]]` | Customer-care e-mail address |
 | `[[SUPPORT_PHONE]]` | Customer-care telephone number (rule 4(2)(d) lists landline/mobile numbers) |

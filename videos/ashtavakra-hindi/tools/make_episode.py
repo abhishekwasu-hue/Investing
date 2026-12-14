@@ -6,7 +6,7 @@ import argparse, json, os, subprocess, textwrap
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("ep", type=int); ap.add_argument("--voice", default="hf_alpha"); ap.add_argument("--speed", type=float, default=0.88)
-ap.add_argument("--steps", type=int, default=6); A = ap.parse_args()
+ap.add_argument("--steps", type=int, default=6); ap.add_argument("--burn-subs", action="store_true", help="burn subtitles (needs libass with Devanagari shaping)"); A = ap.parse_args()
 E = json.load(open(R / f"episodes/ep{A.ep:03d}.json")); W = R / f"work/ep{A.ep:03d}"; W.mkdir(parents=True, exist_ok=True)
 OUT = R / "output"; OUT.mkdir(exist_ok=True)
 def run(c): subprocess.run(c, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
@@ -92,6 +92,6 @@ drone = "aevalsrc='0.05*sin(2*PI*110*t)+0.03*sin(2*PI*165*t)+0.02*sin(2*PI*220*t
 final = OUT / f"ep{A.ep:03d}_hi.mp4"
 sub = f"subtitles={OUT / f'ep{A.ep:03d}.srt'}:force_style='FontName=Noto Sans Devanagari,FontSize=22,PrimaryColour=&H00FFFFFF,OutlineColour=&H80000000,BorderStyle=3,Outline=2,MarginV=40'"
 run(["ffmpeg", "-y", "-i", str(cur), "-i", str(narr), "-f", "lavfi", "-i", drone, "-filter_complex",
-     f"[0:v]{sub}[v];[2]volume=0.35,afade=t=in:d=3,afade=t=out:st={total-4:.2f}:d=4[bg];[1][bg]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5[a]",
+     f"[0:v]{sub if A.burn_subs else 'null'}[v];[2]volume=0.35,afade=t=in:d=3,afade=t=out:st={total-4:.2f}:d=4[bg];[1][bg]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5[a]",
      "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-c:a", "aac", "-b:a", "160k", "-shortest", str(final)])
 print(final, f"{total/60:.1f} min")

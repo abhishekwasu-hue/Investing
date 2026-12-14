@@ -132,3 +132,22 @@ for t_, x, y, col in nodes: b += box(x - 120, y - 52, 240, 104, col, t_, size=24
 b += f'<circle cx="400" cy="400" r="105" fill="{C["gold"]}"/>' + text(400, 392, "आत्मा", 36, "#FFFFFF", bold=True) + text(400, 432, "साक्षी चैतन्य", 22, "#FFFFFF")
 save("concept-map.svg", svg(W, 800, b, "मुख्य संकल्पनांचा नकाशा"))
 print("ok")
+
+# 10 cinema screen
+b = f'<rect x="60" y="70" width="680" height="380" rx="10" fill="#FFFFFF" stroke="{C["navy"]}" stroke-width="8"/>'
+b += f'<rect x="90" y="100" width="300" height="150" rx="8" fill="#FFB3A7"/>' + text(240, 185, "आग", 30, "#8A1F00", bold=True)
+b += f'<rect x="410" y="100" width="300" height="150" rx="8" fill="#9FD3F5"/>' + text(560, 185, "पूर", 30, "#004A80", bold=True)
+b += f'<rect x="90" y="270" width="620" height="150" rx="8" fill="#FFE8A3"/>' + text(400, 345, "प्रेम, युद्ध, रडणे, हसणे", 28, "#7A4A00", bold=True)
+b += text(400, 495, "पडद्यावर आग लागली तरी पडदा जळत नाही;", 26, C["navy"], bold=True)
+b += text(400, 535, "पूर आला तरी पडदा भिजत नाही.", 26, C["navy"], bold=True)
+b += box(80, 570, 640, 90, C["gold"], "पडदा = साक्षी चैतन्य (मी)\nचित्रे = विचार, भावना, घटना", color=C["navy"], size=25)
+save("cinema.svg", svg(W, 690, b, "चित्रपटाचा पडदा: साक्षीचे सोपे उदाहरण"))
+
+# 11 dream
+b = box(40, 70, 330, 300, "#2A2F45", "स्वप्न\n\nवाघ पाठलाग करतो\nभीती, धाव\nस्वप्नातला \"मी\"", color="#FFD9A0", size=24)
+b += arrow(370, 220, 430, 220, C["gold"], 6)
+b += box(430, 70, 330, 300, "#FFF3C9", "जाग आली\n\nवाघ नव्हताच\nभीती गेली\nपाहणारा तोच होता", color=C["navy"], size=24)
+b += text(400, 420, "स्वप्न पाहणारा स्वप्नातील घटनांनी बदलत नाही.", 25, C["navy"], bold=True)
+b += text(400, 460, "\"बोध उदय होताच भ्रम स्वप्नासारखा होतो\" (१८.१)", 23, C["royal"])
+save("dream.svg", svg(W, 490, b, "स्वप्न आणि जाग"))
+print("ok2")

@@ -30,3 +30,6 @@ ul,ol{padding-left:1.3em} li{margin:.25em 0}
 #TOC{break-after:page} #TOC h2{border:none} #TOC ul{list-style:none;padding-left:0} #TOC li{margin:.2em 0;border-bottom:1px dotted #E0C9A8} #TOC a{color:var(--navy);text-decoration:none}
 nav#TOC > ul > li{font-size:.95rem}
 .title-page{text-align:center;padding-top:30mm} .title-page .t{font-size:2.4rem;color:var(--saffron);font-weight:700} .title-page .s{font-size:1.1rem;color:var(--navy)}
+.example{background:#E6F7F7;border:2px dashed #138A8A;border-radius:12px;padding:.6em .9em;margin:.7em 0 1em;font-size:.98rem;break-inside:avoid}
+.example strong:first-child{color:#0E6F6F}
+.lg-example{display:inline-block;padding:0 .5em;border-radius:6px;font-weight:700;background:#E6F7F7;border:2px dashed #138A8A}

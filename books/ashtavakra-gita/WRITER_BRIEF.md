@@ -70,6 +70,18 @@ Only `ch18a.md` carries the chapter heading and introduction; `ch18b.md` starts 
 ## Highlights (owner request)
 In every verse's विवरण, mark the single most important sentence as [वाक्य]{.key} (printed as a coloured highlight), and bold key terms with **…**.
 
+## Everyday examples (owner request, binding)
+The owner stresses that these concepts are very hard for ordinary readers. For EVERY verse, add a box after the विवरण:
+
+```
+::: {.example}
+**उदाहरण:** <a concrete everyday example from ordinary Indian life, 50–110 words, that makes the verse's idea tangible: for example watching a film (screen and pictures), a dream and waking up, a clay pot and space, sky and clouds, a mirror, a rope in dim light, the sea and its waves, gold and ornaments, an actor playing a role, a cricket match seen from the stands, a mother's love, a traffic jam, an office promotion, an exam result.>
+:::
+```
+- The example illustrates the verse; it must not change or add to the verse's teaching. Label it clearly as an example.
+- Vary the examples. Do not repeat the same one throughout a chapter.
+- Where useful, end it with one short **"स्वतः करून पाहा:"** practice line.
+
 ## Length
 Target **about 230–300 Marathi words per verse** (शब्दार्थ + अर्थ + विवरण), plus the chapter introduction and summary.
 Chapter 18's verses can be a little shorter (about 200 words).

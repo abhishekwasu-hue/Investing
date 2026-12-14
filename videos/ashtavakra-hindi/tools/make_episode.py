@@ -35,7 +35,7 @@ def gen(prompt, path, seed):
         pipe = StableDiffusionPipeline.from_pretrained("stable-diffusion-v1-5/stable-diffusion-v1-5", torch_dtype=torch.float32, safety_checker=None)
         pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config)
         pipe.load_lora_weights("latent-consistency/lcm-lora-sdv1-5"); pipe.fuse_lora()
-    neg = "text, watermark, deformed, ugly, blurry, extra limbs, modern clothes"
+    neg = "border, frame, picture frame, text, watermark, deformed, ugly, blurry, extra limbs, modern clothes"
     img = pipe(prompt, negative_prompt=neg, num_inference_steps=A.steps, guidance_scale=1.5, width=768, height=432, generator=torch.manual_seed(seed)).images[0]
     img.save(path)
 def title_card(path):

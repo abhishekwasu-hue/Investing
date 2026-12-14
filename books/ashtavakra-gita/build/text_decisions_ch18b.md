@@ -32,3 +32,6 @@ Richards and Baijnath (1904) translations were used as checks on sense.
 - Speaker: the whole of chapter 18 is अष्टावक्र उवाच (marked at 18.1 in Wikisource and Jalim Singh); no speaker change in 18.51–100, so no speaker block in ch18b.
 - Translator differences recorded in the {.note} blocks of ch18b.md: 18.51, 18.52, 18.53, 18.54, 18.57, 18.59, 18.60, 18.63, 18.65, 18.66, 18.67, 18.68, 18.69, 18.70, 18.71, 18.72, 18.74, 18.78, 18.82, 18.85, 18.88, 18.92, 18.95, 18.98.
 - 18.82: Jalim Singh quotes a Sanskrit verse on the yati; its OCR is not reliably legible, so it is paraphrased, not quoted.
+
+## Added by production review (2026-12-14)
+- 18.64 सर्वारम्भेषु, 18.69 विजृम्भितं, 18.100 नारण्यमुपशान्तधीः: spelling or sandhi normalised from Wikisource; readings confirmed against GRETIL.

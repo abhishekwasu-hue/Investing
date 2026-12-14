@@ -1,8 +1,12 @@
 """Builds the Marathi Ashtavakra Gita PDF.
 usage: python3 tools/build.py  -> final/Ashtavakra_Gita_Marathi.pdf"""
-import glob, os, re, subprocess
+import argparse, glob, os, re, subprocess
 from pathlib import Path
+ap = argparse.ArgumentParser(); ap.add_argument("--only", default="", help="comma list of manuscript file stems, e.g. ch03,ch04")
+ap.add_argument("--out", default="", help="output PDF path for a partial build"); ARGS = ap.parse_args()
 B = Path(__file__).resolve().parent.parent; MS = B / "manuscript"; BUILD = B / "build"; OUT = B / "final"
+if ARGS.only:
+    BUILD = Path(ARGS.out).with_suffix("").parent / ("build_" + Path(ARGS.out).stem)
 OUT.mkdir(exist_ok=True); BUILD.mkdir(exist_ok=True)
 
 def part(title, sub):
@@ -12,9 +16,15 @@ def chapters():
     fs = sorted(glob.glob(str(MS / "ch[0-9][0-9]*.md")))
     return [Path(f).read_text() for f in fs]
 
+if ARGS.only:
+    BUILD.mkdir(parents=True, exist_ok=True)
+    only = ARGS.only.split(",")
+    _sel = lambda pat: [Path(f).read_text() for f in sorted(glob.glob(str(MS / pat))) if Path(f).stem in only]
+else:
+    _sel = None
 intro = [Path(f).read_text() for f in sorted(glob.glob(str(MS / "00*.md")))]
 end = [Path(f).read_text() for f in sorted(glob.glob(str(MS / "99*.md")))]
-md = "\n\n".join([part("भाग १: परिचय", "अष्टावक्रांची कथा, ग्रंथाची रचना आणि मुख्य संकल्पना")] + intro +
+md = "\n\n".join(_sel("*.md")) if ARGS.only else "\n\n".join([part("भाग १: परिचय", "अष्टावक्रांची कथा, ग्रंथाची रचना आणि मुख्य संकल्पना")] + intro +
                  [part("भाग २: मूळ श्लोक, अर्थ आणि विवरण", "सर्व २० प्रकरणे • २९८ श्लोक")] + chapters() +
                  ([part("भाग ३: संदर्भ", "शब्दसूची आणि स्रोत")] + end if end else []))
 md = md.replace("](diagrams/", "](" + str(B / "diagrams") + "/")
@@ -34,6 +44,26 @@ h = h.replace("<body>", f'<body>{title}<nav id="TOC"><h2>अनुक्रम�
 html.write_text(h)
 body = BUILD / "body.pdf"
 subprocess.run(["node", str(B / "tools" / "render.js"), str(html), str(body)], check=True)
+# second pass: page numbers in the contents
+from pypdf import PdfReader as _R
+def _norm(s): return re.sub(r"\s+", "", re.sub("<[^>]+>", "", s))
+def _pages():
+    texts = [_norm(p.extract_text() or "") for p in _R(str(body)).pages]
+    start = next((i for i, x in enumerate(texts) if "अनुक्रमणिका" in x), 0) + 1
+    while start < len(texts) and "अनुक्रमणिका" not in texts[start] and texts[start].count("प्रकरण") > 8: start += 1
+    res = {}; cur = start
+    for hid, ht in heads:
+        nt = _norm(ht); key = nt[:nt.index(":") + 1] if ":" in nt[:14] else nt[:10]
+        for i in range(cur, len(texts)):
+            if key and key in texts[i]: res[hid] = i + 1; cur = i; break
+    return res
+pg = _pages()
+dn = "०१२३४५६७८९"; dev = lambda n: "".join(dn[int(c)] for c in str(n))
+toc2 = "".join(f'<li><a href="#{i}"><span class="tt">{re.sub("<[^>]+>", "", t).strip()}</span><span class="pn">{dev(pg[i]) if i in pg else ""}</span></a></li>' for i, t in heads)
+h2 = html.read_text().replace(f'<ul>{toc}</ul>', f'<ul>{toc2}</ul>', 1)
+html.write_text(h2)
+subprocess.run(["node", str(B / "tools" / "render.js"), str(html), str(body)], check=True)
+if _pages() != pg: print("warning: contents page numbers shifted after second pass")
 cover = BUILD / "cover.html"
 cover.write_text(Path(B / "tools" / "cover.html").read_text())
 subprocess.run(["node", str(B / "tools" / "render.js"), str(cover), str(BUILD / "cover.pdf"), "plain"], check=True)
@@ -41,5 +71,9 @@ from pypdf import PdfWriter, PdfReader
 w = PdfWriter()
 w.append(str(BUILD / "cover.pdf")); w.append(str(body))
 w.add_metadata({"/Title": "अष्टावक्र गीता — मराठी अर्थ व विवरण", "/Subject": "Ashtavakra Gita, Marathi translation and commentary"})
-w.write(str(OUT / "Ashtavakra_Gita_Marathi.pdf"))
-print("pages", len(PdfReader(str(OUT / "Ashtavakra_Gita_Marathi.pdf")).pages))
+target = Path(ARGS.out) if ARGS.only else OUT / "Ashtavakra_Gita_Marathi.pdf"
+if ARGS.only:
+    import shutil; shutil.copy(body, target)
+else:
+    w.write(str(target))
+print("pages", len(PdfReader(str(target)).pages), target)

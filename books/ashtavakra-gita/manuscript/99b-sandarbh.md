@@ -4,15 +4,16 @@
 
 ## मूळ संस्कृत पाठ
 
-1. **अष्टावक्रगीता:** संस्कृत विकिस्रोत (sa.wikisource.org). संपूर्ण २० प्रकरणे आणि २९८ श्लोक.
-2. **Aṣṭāvakragītā:** GRETIL (Göttingen Register of Electronic Texts in Indian Languages), IAST लिप्यंतर, input by John Richards.
+1. **अष्टावक्रगीता:** संस्कृत विकिस्रोत (sa.wikisource.org). संपूर्ण २० प्रकरणे, २९८ श्लोक आणि वक्त्यांच्या ओळी. विकिस्रोत CC BY-SA परवान्याखाली; मूळ संस्कृत पाठ सार्वजनिक क्षेत्रात.
+2. **Aṣṭāvakragītā:** GRETIL (Göttingen Register of Electronic Texts in Indian Languages), IAST लिप्यंतर, input by John Richards. कोणताही कॉपीराइट दावा न करता उपलब्ध करून दिलेला पाठ.
    दोन्ही पाठ श्लोक-दर-श्लोक ताडून पाहिले आहेत. ज्या ठिकाणी फरक आढळला, तेथे व्याकरण आणि भाषांतरांच्या आधारे योग्य पाठ निवडला आहे. महत्त्वाचे फरक संबंधित श्लोकाखाली "पाठभेद" म्हणून दिले आहेत.
 
 ## भाषांतरे आणि टीका
 
-3. **John Richards, *The Ashtavakra Gita*** (इंग्रजी भाषांतर), इंग्रजी विकिस्रोत.
+3. **John Richards, *The Ashtavakra Gita*** (इंग्रजी भाषांतर), इंग्रजी विकिस्रोत (en.wikisource.org), मुक्त परवाना.
 4. **Rai Bahadur Lala Baijnath, *The Ashtavakra Gita: A Treatise on Adwaita Philosophy*** (१९०४), इंग्रजी भाषांतर व टिपा. Internet Archive, public domain mark.
-5. **रायबहादूर बाबू जालिमसिंह, *अष्टावक्र सटीक*** (१९०३), हिंदी टीका. Internet Archive (Digital Library of India).
+5. **रायबहादूर बाबू जालिमसिंह, *अष्टावक्र सटीक*** (१९०३), हिंदी टीका. Internet Archive (Digital Library of India), सार्वजनिक क्षेत्र.
+   विवरणांत काही ठिकाणी इतर ग्रंथांतील वचने किंवा प्रसंग (उदाहरणार्थ योगवासिष्ठ, छांदोग्य उपनिषद) येतात; ती जालिमसिंह यांच्या टीकेत उद्धृत केल्याप्रमाणेच दिली आहेत.
 
 ## अष्टावक्र कथा
 

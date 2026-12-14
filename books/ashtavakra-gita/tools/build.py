@@ -35,8 +35,9 @@ subprocess.run(["pandoc", str(BUILD / "book.md"), "-f", "markdown+fenced_divs+br
                 "--embed-resources", "-o", str(html)], check=True)
 h = html.read_text()
 h = re.sub(r'<header id="title-block-header">.*?</header>', "", h, flags=re.S)
-n = iter(range(1, 100000)); h = re.sub(r"<h1>", lambda _: f'<h1 id="s{next(n)}">', h)
+n = iter(range(1, 100000)); h = re.sub(r"<h1(?: [^>]*)?>", lambda m: (lambda k: f'<h1 id="s{k}"><span class="mk">ZQH{k}QZ</span>')(next(n)), h)
 heads = re.findall(r'<h1 id="([^"]+)"[^>]*>(.*?)</h1>', h, re.S)
+heads = [(i, re.sub(r'<span class="mk">[^<]*</span>', "", t)) for i, t in heads]
 toc = "".join(f'<li><a href="#{i}">{re.sub("<[^>]+>", "", t).strip()}</a></li>' for i, t in heads)
 title = ('<div class="title-page"><div class="t">अष्टावक्र गीता</div><p class="s">मूळ संस्कृत श्लोक • शब्दार्थ • मराठी अर्थ • सविस्तर विवरण</p>'
          '<p class="s">जनक–अष्टावक्र संवाद: २० प्रकरणे, २९८ श्लोक</p><p style="margin-top:20mm;font-size:.9rem;color:#5B6475">आधार: संस्कृत विकिस्रोत व GRETIL पाठ; जॉन रिचर्ड्स, लाला बैजनाथ (१९०४), बाबू जालिमसिंह (१९०३); महाभारत, वनपर्व</p></div>')
@@ -53,17 +54,21 @@ def _pages():
     while start < len(texts) and "अनुक्रमणिका" not in texts[start] and texts[start].count("प्रकरण") > 8: start += 1
     res = {}; cur = start
     for hid, ht in heads:
-        nt = _norm(ht); key = nt[:nt.index(":") + 1] if ":" in nt[:14] else nt[:10]
+        key = "ZQH" + hid[1:] + "QZ"
         for i in range(cur, len(texts)):
-            if key and key in texts[i]: res[hid] = i + 1; cur = i; break
+            if key in texts[i]: res[hid] = i + 1; cur = i; break
     return res
-pg = _pages()
 dn = "०१२३४५६७८९"; dev = lambda n: "".join(dn[int(c)] for c in str(n))
-toc2 = "".join(f'<li><a href="#{i}"><span class="tt">{re.sub("<[^>]+>", "", t).strip()}</span><span class="pn">{dev(pg[i]) if i in pg else ""}</span></a></li>' for i, t in heads)
-h2 = html.read_text().replace(f'<ul>{toc}</ul>', f'<ul>{toc2}</ul>', 1)
-html.write_text(h2)
-subprocess.run(["node", str(B / "tools" / "render.js"), str(html), str(body)], check=True)
-if _pages() != pg: print("warning: contents page numbers shifted after second pass")
+base_html = html.read_text(); pg = {}
+for _pass in range(3):
+    new = _pages()
+    if new == pg and len(pg) == len(heads): break
+    pg = {**pg, **new}
+    toc2 = "".join(f'<li><a href="#{i}"><span class="tt">{re.sub("<[^>]+>", "", t).strip()}</span><span class="pn">{dev(pg[i]) if i in pg else ""}</span></a></li>' for i, t in heads)
+    html.write_text(base_html.replace(f'<ul>{toc}</ul>', f'<ul>{toc2}</ul>', 1))
+    subprocess.run(["node", str(B / "tools" / "render.js"), str(html), str(body)], check=True)
+missing = [t for i, t in heads if i not in pg]
+if missing: print("warning: no page number for", len(missing), "headings")
 cover = BUILD / "cover.html"
 cover.write_text(Path(B / "tools" / "cover.html").read_text())
 subprocess.run(["node", str(B / "tools" / "render.js"), str(cover), str(BUILD / "cover.pdf"), "plain"], check=True)

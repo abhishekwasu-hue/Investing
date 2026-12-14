@@ -12,7 +12,7 @@ Half-lines are printed as in Wikisource, with "।" after the first half-line an
 | 20.2 | वितृष्णात्वं | वितृष्णत्वं | GRETIL "vitṛṣṇatvaṃ"; Jalim Singh padaccheda "वितृष्णत्वम्". Abstract noun from the adjective वितृष्ण + त्व. |
 | 20.3 | क्व बन्ध | क्व बन्धः | GRETIL "bandhaḥ". Nominative visarga needed; parallel "मोक्षः". |
 | 20.6 | क्व लोकं | क्व लोकः | GRETIL "lokaḥ"; Jalim Singh padaccheda and gloss "लोकः". लोक is masculine; all other items in the verse are nominative. |
-| 20.10 | दुखं | दुःखं | Jalim Singh padaccheda "दुःखम्"; standard Sanskrit form. Wikisource and GRETIL both read "dukhaṃ"; metre allows either. Orthographic correction, noted in the verse. |
+| 20.10 | दुखं | दुःखं | Jalim Singh padaccheda "दुःखम्"; standard Sanskrit form. Wikisource and GRETIL both read "dukhaṃ"; the anuṣṭubh metre requires दुःखं (दुखं would give ∪–∪ at syllables 5–7 of an odd pāda); Jalim Singh and standard spelling agree|
 
 ## Wikisource reading kept (GRETIL differs)
 

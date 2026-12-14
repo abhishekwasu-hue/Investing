@@ -39,3 +39,5 @@ nav#TOC > ul > li{font-size:.95rem}
 .words{break-inside:avoid}
 .lg-keybox{display:inline-block;padding:0 .5em;border-radius:6px;font-weight:700;background:#FFF9D6;border:2px solid var(--gold)}
 .mk{font-size:1px;color:transparent;letter-spacing:0;position:absolute}
+body.lang-en{font-family:"Noto Serif","Noto Serif Devanagari",Georgia,serif;line-height:1.6}
+body.lang-en p{text-align:left}

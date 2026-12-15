@@ -1,0 +1,193 @@
+{
+ "episode": 7,
+ "title": "अष्टावक्र गीता | भाग 7: सागर और लहर — न वृद्धि, न हानि",
+ "source": "Hindi book manuscript_hi/00d section 3, ch02 verses 2.4 (tea-foam example), 2.10 (ice example), 2.23–2.25 (village fair example), ch06 verse 6.2 (fist example), ch07 verses 7.2 (goldsmith example), 7.3, ch15 verse 15.11. Visual rules: VISUAL_BIBLE.md",
+ "version": 2,
+ "yt_title": "सब कुछ छूट जाने का डर? | लहर ने सोचा मैं मिट गई... | अष्टावक्र गीता भाग 7",
+ "thumb": {
+  "img": "a single giant ocean wave rising against a dramatic golden sunset sky, a tiny lone figure standing on the shore looking up at it, epic and mysterious",
+  "imgB": "a beautiful elegant young Indian woman, graceful face, large expressive kohl-lined eyes with a single tear looking straight at the viewer, gold jewellery, fully draped in a traditional sea-green silk saree in ancient style, soft warm rim light, dark background, centered portrait from the shoulders up",
+  "A": {
+   "l1": "लहर मिट गई...",
+   "l2": "या कभी अलग थी ही नहीं?",
+   "hl": "मिट"
+  },
+  "B": {
+   "l1": "किसी को खोने का",
+   "l2": "डर लगता है?",
+   "hl": "खोने"
+  }
+ },
+ "scenes": [
+  {
+   "emo": "sad",
+   "img": "an elderly Indian woman sitting alone on the steps of an ancient riverside ghat at dusk, holding an old brass lamp, looking at the water with quiet sorrow, warm fading light",
+   "text": "क्या आपको भी, कभी-कभी, यह डर घेर लेता है? कि एक दिन सब बदल जाएगा। जो अपने हैं, वे छूट जाएँगे। और एक दिन, मैं भी नहीं रहूँगा। अगर यह डर आपके मन में भी उठता है, तो यह वीडियो आपके लिए है। इसके अंत तक, आप एक ऐसी दृष्टि पाएँगे, जिसमें यह डर, अपनी पकड़ ढीली कर देता है।"
+  },
+  {
+   "emo": "thrill",
+   "img": "a single huge ocean wave rising high under a dramatic sky, about to crash on the shore, spray glowing in golden sunset light, epic",
+   "text": "एक लहर उठती है। ऊँची, सुंदर, गरजती हुई। फिर किनारे पर टूट जाती है। लहर ने सोचा होगा, मैं मिट गई। पर क्या वह कभी, सागर से अलग थी? आज, राजा जनक के शब्दों में, यही प्रश्न।"
+  },
+  {
+   "emo": "calm",
+   "img": "title",
+   "text": "नमस्कार। अष्टावक्र गीता की इस श्रृंखला के सातवें भाग में आपका स्वागत है। पिछले भाग में हमने रस्सी और साँप का दृष्टान्त समझा। आज का विषय है, सागर और लहर। अनेकता में, एकता।"
+  },
+  {
+   "emo": "calm",
+   "img": "a coiled rope on a village path lit by a clay oil lamp, revealed as rope, peaceful",
+   "text": "पिछले भाग में हमने देखा, कि धुंधले प्रकाश में रस्सी साँप लगती है, और दीपक आते ही, साँप ग़ायब। दिखना, होना नहीं है। आज का दृष्टान्त एक अलग पहलू दिखाता है। साँप तो कभी था ही नहीं। पर लहर? लहर तो सचमुच उठती है। तो फिर, उसका सत्य क्या है?"
+  },
+  {
+   "emo": "wonder",
+   "img": "{JANAKA} speaking with joy and wonder, hand on his chest, eyes shining, wooden palace room, oil lamps",
+   "text": "दूसरे अध्याय में, जनक को बोध होता है, और वे अपना अनुभव, दृष्टान्तों की एक शृंखला से समझाने लगते हैं। पहला दृष्टान्त, जल का है। चौथा श्लोक: यथा न तोयतो भिन्नास्तरंगाः फेनबुद्बुदाः। आत्मनो न तथा भिन्नं, विश्वमात्मविनिर्गतम्।"
+  },
+  {
+   "emo": "calm",
+   "img": "ocean waves with white foam and bubbles on a sunlit shore, close view, clear water",
+   "text": "अर्थात: लहरें, झाग और बुलबुले, जैसे जल से अलग नहीं हैं, वैसे ही, आत्मा से निकला यह विश्व, आत्मा से अलग नहीं है।"
+  },
+  {
+   "emo": "reflect",
+   "img": "waves of different sizes rolling onto a long sandy shore, some tall, some small, some foamy, golden morning light",
+   "text": "समुद्र पर लहरें उठती हैं, झाग आता है, बुलबुले बनते हैं। उनके आकार अलग, नाम अलग, आयु अलग। पर कोई भी लहर, जल के बिना नहीं। जल निकाल लीजिए, तो लहर नहीं बचती। जालिमसिंह की टीका कहती है: जल, लहरों का उपादान है, यानी वह द्रव्य, जिससे वे बनी हैं। वैसे ही, चैतन्य, पूरे विश्व में पिरोया हुआ है।"
+  },
+  {
+   "emo": "calm",
+   "img": "milk boiling in a clay pot over a wood fire in an ancient kitchen, foam and bubbles rising at the rim, warm light",
+   "text": "एक घरेलू उदाहरण। चाय उबालते समय, ऊपर झाग आता है, बुलबुले फूटते हैं, किनारे से उबाल उफनता है। हर एक का आकार अलग, आयु कुछ ही क्षण। पर झाग, बुलबुले, उबाल, ये सब चाय ही हैं। चाय अलग कर दीजिए, तो इनमें से कुछ भी नहीं बचता।"
+  },
+  {
+   "emo": "calm",
+   "img": "a potter shaping a clay pot on his wheel, broken pots and wet clay beside him, ancient Indian village, soft light",
+   "text": "दसवें श्लोक में, जनक तीन और उदाहरण देते हैं। मुझसे निकला यह विश्व, मुझमें ही लय को प्राप्त होगा। जैसे घड़ा मिट्टी में, लहर जल में, और कड़ा सोने में विलीन होता है।"
+  },
+  {
+   "emo": "wonder",
+   "img": "a goldsmith in an ancient Indian workshop melting gold bangles in a small crucible over glowing coals, golden glow",
+   "text": "घड़ा मिट्टी से बनता है। फूट जाए, तो फिर मिट्टी। कड़ा सोने से गढ़ा जाता है। पिघला दीजिए, तो फिर सोना। तीनों में एक बात समान है। जो मूल द्रव्य है, वह बनने से पहले भी था, बनने के बाद भी था, और मिटने के बाद भी रहता है। घड़ा रहते समय, मिट्टी कहीं चली नहीं गई होती।"
+  },
+  {
+   "emo": "reflect",
+   "img": "clear water in a copper bowl with pieces of ice melting into it, still life, soft daylight",
+   "text": "पुस्तक में एक आज का उदाहरण भी है। ट्रे में पानी डालिए, कुछ घंटों में बर्फ़ के टुकड़े बन जाते हैं। उनका आकार है, किनारे हैं। गिलास में डालिए, तो थोड़ी देर में वे फिर पानी हो जाते हैं। बर्फ़ पानी से आई, बर्फ़ रहते हुए भी पानी ही थी, और अंत में पानी में ही मिल गई।"
+  },
+  {
+   "emo": "tender",
+   "img": "an old Indian grandmother spinning and weaving cotton thread on a simple wooden loom in a mud house, a woven cloth beside her, warm light",
+   "text": "बीच में, दो और दृष्टान्त। पाँचवाँ श्लोक: ठीक से विचार करने पर, जैसे वस्त्र केवल धागा ही सिद्ध होता है, वैसे ही विचार करने पर, यह विश्व केवल आत्मा ही सिद्ध होता है। दादी का बुना स्वेटर। उस पर बेल-बूटे, बाँहें, गला। पर एक धागा खींचते चलिए, तो कुछ देर में, केवल ऊन का गोला बचता है। स्वेटर नाम की अलग वस्तु कभी थी ही नहीं। और ध्यान दीजिए, इसके लिए कुछ नष्ट नहीं करना पड़ा। बस, विचारपूर्वक देखना पड़ा।"
+  },
+  {
+   "emo": "calm",
+   "img": "fresh sugarcane stalks and a clay cup of golden sugarcane juice beside a heap of raw sugar, ancient Indian market stall, warm light",
+   "text": "और छठा श्लोक: गन्ने के रस से बनी शक्कर, जैसे उसी रस की मिठास से भरी रहती है, वैसे ही मुझमें कल्पित यह विश्व, मुझसे अखंड रूप से भरा है। शरबत में शक्कर घुल जाती है। दिखती नहीं, पर हर घूँट में मिठास है। ऊपर के घूँट में, तल के घूँट में, बीच के घूँट में भी।"
+  },
+  {
+   "emo": "thrill",
+   "img": "a vast endless ocean under a stormy sky, strong wind whipping up countless waves, dramatic, epic",
+   "text": "अब दूसरे अध्याय के अंत में, यह दृष्टान्त विराट हो जाता है। जनक स्वयं को, अनंत महासागर कहते हैं। तेईसवाँ श्लोक: अहो! अनंत महासागर रूप मुझमें, चित्तरूपी वायु उठते ही, जगतरूपी विविध लहरें, तत्काल उछल पड़ीं।"
+  },
+  {
+   "emo": "calm",
+   "img": "the same vast ocean now perfectly calm at dawn, glassy surface, a wrecked wooden ship's mast barely visible far away sinking, peaceful sky",
+   "text": "और चौबीसवाँ श्लोक: वह वायु शांत हो जाए, तो जीवरूपी व्यापारी का, जगतरूपी जहाज़, नष्ट हो जाता है। यानी मन की हवा चली, तो लहरें। मन की हवा थमी, तो सागर, शांत।"
+  },
+  {
+   "emo": "excite",
+   "img": "countless waves rising, colliding and playing joyfully on a sunlit ocean, spray sparkling, lively",
+   "text": "और फिर पच्चीसवाँ श्लोक, जो इस अध्याय को आश्चर्य से पूरा करता है। उद्यन्ति घ्नन्ति खेलन्ति, प्रविशन्ति स्वभावतः। अनंत महासागर रूप मुझमें, जीवरूपी लहरें, स्वभाव से ही उठती हैं, एक-दूसरे से टकराती हैं, खेलती हैं, और फिर मुझमें ही विलीन हो जाती हैं।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a mother holding a newborn, children playing, two men arguing, and an old man resting, small scenes along an ancient riverbank, painterly panorama, golden light",
+   "text": "ध्यान दीजिए, चार क्रियाओं में, पूरा जीवन आ गया। उद्यन्ति, जन्म लेती हैं। घ्नन्ति, टकराती हैं, यानी संघर्ष, प्रतिस्पर्धा। खेलन्ति, खेलती हैं, यानी रिश्ते, आनंद। और प्रविशन्ति, वापस सागर में मिल जाती हैं।"
+  },
+  {
+   "emo": "calm",
+   "img": "a vast calm ocean holding many gentle waves, seen from above, serene blue and gold light",
+   "text": "और सबसे महत्त्वपूर्ण शब्द है, स्वभावतः। स्वभाव से ही। महासागर लहरों को उठाने का प्रयास नहीं करता, उन्हें टकराने से नहीं रोकता। लहरें अपने स्वभाव से उठती और बैठती हैं। और समुद्र, उन सबका आधार होते हुए भी, अविचल रहता है।"
+  },
+  {
+   "emo": "excite",
+   "img": "a lively ancient Indian village fair with a wooden swing, stalls, crowds and colourful cloth canopies on an open ground, golden afternoon light",
+   "text": "इसका एक सुंदर उदाहरण। गाँव के मेले के दिन, मैदान में सुबह से लोग आते हैं। कोई झूले में बैठता है, कोई ख़रीदारी करता है। भीड़ में धक्का-मुक्की होती है, कहीं झगड़ा भी होता है।"
+  },
+  {
+   "emo": "calm",
+   "img": "the same open ground empty and quiet at night under a starry sky after the fair, peaceful",
+   "text": "और रात को, सब अपने-अपने घर लौट जाते हैं। मैदान ने उन्हें आने दिया, खेलने दिया, झगड़ने दिया, जाने दिया। मैदान स्वयं कुछ नहीं करता, और किसी बात से बिगड़ता नहीं। अगले वर्ष, फिर वही होगा।"
+  },
+  {
+   "emo": "wonder",
+   "img": "{JANAKA} seated in meditation with eyes closed, peaceful face, a vast calm ocean visible through the palace window behind him",
+   "text": "अब सातवें अध्याय में, जनक यही अनुभव, और स्पष्ट शब्दों में कहते हैं। दूसरा श्लोक: मुझ अनंत महासागर में, जगतरूपी लहर, स्वभाव के अनुसार उठे, या डूबे। उससे मेरी, न वृद्धि होती है, न हानि।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a gentle wave rising on a calm sea at sunrise, then another sinking, the horizon steady, serene",
+   "text": "लहर उठने से, समुद्र का पानी बढ़ता नहीं। और लहर डूबने से, घटता नहीं। इसलिए जनक, जगत को नियंत्रित करने का प्रयत्न नहीं करते। जो होता है, होने देते हैं।"
+  },
+  {
+   "emo": "calm",
+   "img": "a goldsmith weighing a gold necklace on an ancient brass balance scale, bangles and rings beside it, warm lamp light",
+   "text": "पुस्तक का उदाहरण। सुनार की दुकान में, सोने के एक ही डले से, कभी चूड़ी बनती है, कभी उसे पिघलाकर हार, कभी फिर अँगूठी। गहना जन्म लेता है, और नष्ट होता है। पर तराज़ू पर, सोने का वज़न उतना ही रहता है। चूड़ी बनी, इसलिए सोना बढ़ा नहीं। हार पिघला, इसलिए सोना घटा नहीं।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a wooden boat drifting on a calm ocean, then a wave, then the ocean alone, a dreamy sequence in one painterly scene, soft light",
+   "text": "और यहाँ एक सावधानी भी है। जालिमसिंह कहते हैं, कोई यह न समझे, कि जगत आत्मा का बदला हुआ रूप है। इसलिए अगले, तीसरे श्लोक में जनक कहते हैं: मुझ अनंत महासागर में, विश्व केवल एक कल्पना है। मैं अत्यंत शांत, और निराकार हूँ। और इसी स्वरूप में, मैं स्थित हूँ।"
+  },
+  {
+   "emo": "calm",
+   "img": "several wooden fishing boats anchored near an Indian harbour shore rocking on windy waves, the vast sea beyond, dramatic clouds",
+   "text": "सातवें अध्याय का पहला श्लोक भी सुनिए। मुझ अनंत महासागर में, विश्वरूपी नौका, अपने मनरूपी पवन से, इधर-उधर भटकती है। उससे मैं, बेचैन नहीं होता। तूफ़ानी हवा वाले दिन, किनारे की नावें डोलती हैं, दिशा बदलती हैं। पर सारे हिचकोले नावों के हैं। सागर स्वयं वहीं है, उतना ही विशाल।"
+  },
+  {
+   "emo": "wonder",
+   "img": "an ancient Indian schoolboy wiping letters off a dark wooden writing slate with a cloth, the slate clean and ready again, soft morning light",
+   "text": "और मृत्यु के डर पर, दूसरे अध्याय का ग्यारहवाँ श्लोक, सबसे सीधा है। जनक आश्चर्य से कहते हैं: अहो, मैं! मुझे ही नमस्कार! ब्रह्मा से लेकर तिनके तक, सारे जगत का नाश हो जाने पर भी, जो टिका रहता है, उस मेरा, विनाश नहीं है। स्लेट पर रोज़ अक्षर लिखे जाते हैं, और मिटाए जाते हैं। सारे अक्षर मिट जाएँ, तब भी स्लेट रहती है।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} seated in meditation under a banyan tree, serene, soft golden light",
+   "text": "और पंद्रहवें अध्याय में, गुरु अष्टावक्र, शिष्य के इसी अनुभव को, उपदेश बनाकर पक्का करते हैं। अनंत महासागररूप तुझमें, विश्वरूपी लहर, स्वभाव से ही उठे, या अस्त हो। उसमें तेरी, न वृद्धि होती है, न हानि। वहाँ, मैं था। यहाँ, तू है।"
+  },
+  {
+   "emo": "calm",
+   "img": "a close-up of an Indian hand slowly closing into a fist and opening again, soft warm light, dark background",
+   "text": "छठे अध्याय का एक उदाहरण, जो आप अभी कर सकते हैं। अपने हाथ की उँगलियाँ मोड़कर, मुट्ठी बनाइए, और फिर खोलिए। मुट्ठी बनी, तब हाथ में कुछ नया नहीं जुड़ा। मुट्ठी खुली, तब कुछ खोया नहीं। मुट्ठी, हाथ का ही एक आकार थी।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a calm ocean shore at sunrise, a person standing on the sand watching the waves, seen from behind, vast peaceful view",
+   "text": "पुस्तक इसका सार इन शब्दों में देती है। लहर, सागर का ही एक आकार है। मैं लहर हूँ, ऐसा लगे, तो जन्म-मृत्यु का भय लगता है। मैं सागर हूँ, यह समझ में आ जाए, तो लहर का उठना और मिटना, एक खेल लगता है।"
+  },
+  {
+   "emo": "tender",
+   "img": "the elderly Indian woman from the beginning, now sitting peacefully on the ghat steps at sunrise, gently floating a small leaf-boat lamp on the water, serene smile",
+   "text": "तो अब उस प्रश्न का उत्तर, जो शुरुआत में पूछा था। सब बदल जाएगा, अपने छूट जाएँगे, यह डर। जनक कहते हैं, लहरें उठती हैं, खेलती हैं, और सागर में ही लौट जाती हैं। जो बदलता है, वह लहर का आकार है। जिसमें यह सब उठता और लौटता है, उसमें, न वृद्धि होती है, न हानि।"
+  },
+  {
+   "emo": "calm",
+   "img": "golden sunlight on a calm sea, a single wave gently dissolving into the water, peaceful",
+   "text": "यह ज्ञान, प्रेम को कम नहीं करता। पिछले भाग में हमने देखा था, साक्षी होना भावनाशून्य होना नहीं है। लहरें खेलती भी हैं। बस, खेल को खेल जानकर, उसका डर, हल्का हो जाता है।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} and {JANAKA} seated facing each other in a wooden palace room, peaceful, golden lamp light",
+   "text": "आज के भाग को संक्षेप में याद करें। एक, लहरें, झाग, बुलबुले, जल से अलग नहीं। वैसे ही विश्व, आत्मा से अलग नहीं। दो, घड़ा मिट्टी में, लहर जल में, कड़ा सोने में, मूल द्रव्य तीनों समय रहता है। तीन, जीवरूपी लहरें स्वभाव से उठती हैं, टकराती हैं, खेलती हैं, और लौट जाती हैं। और चार, लहर उठे या डूबे, सागर की न वृद्धि, न हानि।"
+  },
+  {
+   "emo": "calm",
+   "img": "a calm person meditating with closed eyes by a riverbank at dawn, soft mist, peaceful",
+   "text": "आज का अभ्यास। किसी नदी, तालाब, या केवल एक बाल्टी पानी को देखिए। और खोजिए, कि लहर कहाँ समाप्त होती है, और जल कहाँ आरंभ होता है। और जब जीवन का कोई बड़ा बदलाव याद आए, तो पूछिए: क्या इसमें सचमुच, मैं घटा, या बढ़ा?"
+  },
+  {
+   "emo": "thrill",
+   "img": "a clay pot standing in an open courtyard under the vast sky, the space inside the pot and the sky above glowing with the same light, mysterious",
+   "text": "अगले भाग में... एक घड़ा। उसके भीतर भी आकाश है, और बाहर भी। घड़ा टूट जाए, तो भीतर का आकाश कहाँ जाता है? और क्या वह कभी, घड़े में बँधा था? अगले भाग में: आकाश और घट। तब तक, शांत रहिए, आनंद में रहिए। नमस्कार।"
+  }
+ ]
+}

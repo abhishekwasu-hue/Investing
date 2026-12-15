@@ -7,7 +7,7 @@ import argparse, json, os, subprocess, textwrap
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("ep", type=int); ap.add_argument("--voice", default="hf_alpha"); ap.add_argument("--speed", type=float, default=0.88)
-ap.add_argument("--tts", default="parler"); ap.add_argument("--speaker", default=""); ap.add_argument("--burn-subs", action="store_true", help="burn subtitles (needs libass with Devanagari shaping)"); A = ap.parse_args()
+ap.add_argument("--tts", default="parler"); ap.add_argument("--speaker", default=""); ap.add_argument("--music-vol", type=float, default=0.10, help="music gain (0.10 = about 20 dB under the voice)"); ap.add_argument("--burn-subs", action="store_true", help="burn subtitles (needs libass with Devanagari shaping)"); A = ap.parse_args()
 A.speaker = A.speaker or ("Divya" if A.ep % 2 else "Rani")   # owner: some episodes Divya, some Rani (odd/even split)
 E = json.load(open(R / f"episodes/ep{A.ep:03d}.json")); W = R / f"work/ep{A.ep:03d}"; W.mkdir(parents=True, exist_ok=True)
 OUT = R / "output"; OUT.mkdir(exist_ok=True)
@@ -95,9 +95,11 @@ if not music.exists():
 final = OUT / f"ep{A.ep:03d}_hi.mp4"
 sub = f"subtitles={OUT / f'ep{A.ep:03d}.srt'}:force_style='FontName=Noto Sans Devanagari,FontSize=22,PrimaryColour=&H00FFFFFF,OutlineColour=&H80000000,BorderStyle=3,Outline=2,MarginV=40'"
 run(["ffmpeg", "-y", "-i", str(cur), "-i", str(narr), "-i", str(music), "-filter_complex",
-     f"[0:v]{sub if A.burn_subs else 'null'}[v];[1]asplit[n1][n2];"
-     f"[2]atrim=0:{total:.2f},volume=0.16,afade=t=in:d=3,afade=t=out:st={total-5:.2f}:d=5[m];"
+     # narration is normalised alone; music added afterwards at a fixed low level (~20 dB under the voice) so
+     # a dynamic normaliser cannot lift the music in the pauses; a limiter only guards the peaks
+     f"[0:v]{sub if A.burn_subs else 'null'}[v];[1]loudnorm=I=-16:TP=-2:LRA=11,aresample=44100,asplit[n1][n2];"
+     f"[2]atrim=0:{total:.2f},volume={A.music_vol},afade=t=in:d=3,afade=t=out:st={total-5:.2f}:d=5[m];"
      f"[m][n1]sidechaincompress=threshold=0.02:ratio=3:attack=80:release=900[bg];"
-     f"[n2][bg]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5[a]",
+     f"[n2][bg]amix=inputs=2:normalize=0,alimiter=limit=0.89[a]",
      "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-c:a", "aac", "-b:a", "160k", "-shortest", str(final)])
 print(final, f"{total/60:.1f} min")

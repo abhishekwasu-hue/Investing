@@ -30,6 +30,12 @@ def mark(line, hl):
     return s.replace(html.escape(hl), f'<span class="hl">{html.escape(hl)}</span>', 1) if hl else s
 
 
+def fs(line, base):
+    # shrink long lines so each stays on one line inside the 760px text box
+    n = len(line)
+    return base if n <= 14 else max(70, int(base * 14 / n))
+
+
 for v in ("A", "B"):
     t = T[v]
     side = "left" if v == "A" else "right"
@@ -38,10 +44,10 @@ for v in ("A", "B"):
 html,body{{margin:0;width:1280px;height:720px;overflow:hidden;background:#000}}
 .bg{{position:absolute;inset:0;background:url('{bg.as_uri()}') center/cover}}
 .shade{{position:absolute;inset:0;background:linear-gradient(to {'right' if side=='left' else 'left'},rgba(0,0,0,.82) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,0) 75%)}}
-.txt{{position:absolute;top:50%;transform:translateY(-50%);{side}:56px;width:720px;text-align:{side};
+.txt{{position:absolute;top:50%;transform:translateY(-50%);{side}:56px;width:760px;white-space:nowrap;text-align:{side};
   font-family:'Noto Sans Devanagari';font-weight:800;color:#fff;line-height:1.18;
   text-shadow:0 0 18px #000,4px 4px 0 #000,-2px -2px 0 #000}}
-.l1{{font-size:92px}} .l2{{font-size:84px;color:#FFD23F}}
+.l1{{font-size:{fs(t['l1'],92)}px}} .l2{{font-size:{fs(t['l2'],84)}px;color:#FFD23F}}
 .hl{{color:#FF3B30}}
 .bar{{display:inline-block;width:170px;height:12px;background:#FF3B30;margin:18px 0 0;border-radius:6px}}
 </style></head><body><div class="bg"></div><div class="shade"></div>

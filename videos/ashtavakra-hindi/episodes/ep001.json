@@ -6,6 +6,11 @@
  "emotions_note": "emo = narration mood for the TTS description: calm, tender, wonder, thrill, tense, sad, excite, reflect",
  "scenes": [
   {
+   "emo": "reflect",
+   "img": "a sad young Indian man in simple draped cloth sitting alone on a step in an ancient village, villagers in the background pointing and laughing at him, evening light, emotional",
+   "text": "क्या कभी किसी ने आपको, आपकी किसी कमी से पहचाना है? आपका रंग, आपका शरीर, आपकी कोई कमज़ोरी... और धीरे-धीरे, आप भी ख़ुद को वैसा ही मानने लगे? तो एक प्रश्न: लोग जो आपके बारे में कहते हैं, क्या आप सचमुच वही हैं? इस वीडियो के अंत तक, आपको इसका उत्तर मिल जाएगा। एक ऐसे बालक की कहानी से, जिसका शरीर जन्म से ही, आठ जगह से टेढ़ा था।"
+  },
+  {
    "emo": "thrill",
    "img": "{ASHTAVAKRA} standing alone in the middle of {HALL}, rows of bearded scholars seated on both sides laughing at him, king on a wooden throne far in the background, dramatic golden light",
    "text": "एक भरी सभा। बड़े-बड़े विद्वान, मंत्री, और सिंहासन पर बैठे स्वयं राजा जनक। और उस सभा के बीच में खड़ा है... एक बारह साल का बालक। जिसका शरीर आठ जगह से टेढ़ा है। लोग उस पर हँस रहे हैं। पर कुछ ही क्षणों में, यही बालक उस पूरी सभा को निरुत्तर कर देगा।"
@@ -221,6 +226,11 @@
    "text": "अष्टावक्र के जीवन पर भी काले बादल आए। टेढ़ा शरीर, पिता का वियोग, लोगों की हँसी। पर वे बादल थे, आकाश नहीं। अगली बार मन उदास हो, तो कहिए नहीं कि मैं उदास हूँ। कहिए, उदासी का एक बादल आया है। और फ़र्क़ महसूस कीजिए।"
   },
   {
+   "emo": "tender",
+   "img": "the same young Indian man now standing calm and upright with a gentle smile in an ancient village at sunrise, peaceful",
+   "text": "तो अब उस प्रश्न का उत्तर, जो शुरुआत में पूछा था। लोग जो आपके बारे में कहते हैं, वह पर्दे पर चलता हुआ एक दृश्य है। आपका रंग, शरीर, कमियाँ, ये सब दिखने वाली चीज़ें हैं। और जो दिखता है, वह देखने वाला नहीं हो सकता। आप वह हैं, जो यह सब देख रहा है। अष्टावक्र का शरीर टेढ़ा था, पर वे स्वयं टेढ़े नहीं थे।"
+  },
+  {
    "emo": "calm",
    "img": "{ASHRAM} at sunset, peaceful river, birds flying home",
    "text": "आज की कथा को संक्षेप में याद करें। एक, पिता के शाप से अष्टावक्र आठ जगह से टेढ़े पैदा हुए। दो, उनके पिता कहोड, जनक के दरबार में बंदी से हारे। तीन, बारह वर्ष की आयु में अष्टावक्र को सच पता चला। और चार, वे श्वेतकेतु के साथ जनक के यज्ञ की ओर चल पड़े।"
@@ -240,5 +250,19 @@
    "img": "a tall muscular guard with a spear standing in front of a huge wooden gate, blocking (a thin 12-year-old Indian boy)1.4 with a shaven head and small tuft leaning on a wooden staff, dramatic low angle, evening light",
    "text": "अगले भाग में... यज्ञ के द्वार पर द्वारपाल इस बालक का रास्ता रोक देगा। और बारह साल का अष्टावक्र ऐसे उत्तर देगा, कि स्वयं राजा जनक को सिंहासन से उठकर आना पड़ेगा। तब तक, शांत रहिए, आनंद में रहिए। नमस्कार।"
   }
- ]
+ ],
+ "thumb": {
+  "img": "close portrait of a sad Indian boy with a shaven head and tears in his eyes looking straight at the viewer, dark background with warm rim light, emotional, dramatic",
+  "A": {
+   "l1": "आप वो नहीं हैं...",
+   "l2": "जो लोग कहते हैं",
+   "hl": "नहीं"
+  },
+  "B": {
+   "l1": "आपकी असली",
+   "l2": "पहचान क्या है?",
+   "hl": "असली"
+  }
+ },
+ "yt_title": "लोग आपकी कमियों से आपको पहचानते हैं? | आठ जगह से टेढ़े बालक की सच्ची कथा | अष्टावक्र गीता भाग 1"
 }

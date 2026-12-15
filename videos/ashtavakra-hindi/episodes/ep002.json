@@ -1,0 +1,247 @@
+{
+ "episode": 2,
+ "title": "अष्टावक्र गीता | भाग 2: द्वार पर बालक — अष्टावक्र और जनक की पहेलियाँ",
+ "source": "Mahabharata, Vana Parva, Section 133 (Ganguli translation and its footnotes 276:1-7, public domain; see books/ashtavakra-gita/sources/README.md). Witness examples: book 00e (mirror, actor). Visual rules: VISUAL_BIBLE.md",
+ "version": 2,
+ "scenes": [
+  {
+   "emo": "reflect",
+   "img": "a young Indian boy standing alone outside a closed huge wooden gate, looking up, adults turning away from him, evening, emotional",
+   "text": "क्या कभी आपसे कहा गया, तुम अभी छोटे हो, तुम क्या जानो? या आपकी उम्र, रूप, या हालात देखकर, किसी ने आपकी बात सुनने से पहले ही, आपको रोक दिया? ऐसे समय में क्या करें? चुप हो जाएँ, या लड़ें? इस वीडियो के अंत तक, आपको इसका उत्तर मिलेगा। एक बारह साल के बालक की कहानी से, जिसे एक राजा के द्वार पर रोक दिया गया था।"
+  },
+  {
+   "emo": "thrill",
+   "img": "a tall muscular palace guard holding a long spear across a huge carved wooden gate, blocking (a thin 12-year-old Indian boy)1.4 with a shaven head and small tuft leaning on a wooden staff, dramatic low angle, evening light",
+   "text": "यज्ञमंडप का विशाल द्वार। भाला लिए खड़ा द्वारपाल। और उसके सामने, लाठी के सहारे खड़ा, एक दुबला-पतला बालक, जिसका शरीर आठ जगह से टेढ़ा है। द्वारपाल गरजता है: बालकों को यहाँ प्रवेश नहीं है! पर यह बालक पीछे हटने वाला नहीं था।"
+  },
+  {
+   "emo": "calm",
+   "img": "title",
+   "text": "नमस्कार। अष्टावक्र गीता की इस श्रृंखला के दूसरे भाग में आपका स्वागत है। आज की कथा महाभारत के वनपर्व, अध्याय एक सौ तैंतीस से है। आज हम देखेंगे, कि कैसे एक बालक ने अपने उत्तरों से, द्वारपाल को भी, और स्वयं राजा जनक को भी, चकित कर दिया।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} and {SHVETAKETU} walking together on a long dirt road at sunrise, seen from behind, epic wide view of an ancient Indian countryside",
+   "text": "पिछले भाग में हमने देखा, कि पिता कहोड के शाप से अष्टावक्र आठ जगह से टेढ़े पैदा हुए। उनके पिता, राजा जनक के दरबार में बंदी नाम के विद्वान से हारकर, जल में डुबो दिए गए। बारह वर्ष की आयु में अष्टावक्र को यह सच पता चला। और वे अपने मामा श्वेतकेतु के साथ, जनक के यज्ञ की ओर चल पड़े।"
+  },
+  {
+   "emo": "wonder",
+   "img": "an ancient Indian timber city of Mithila with wooden walls, thatched and wooden roofs, banners, crowds of people in draped cloth, smoke of sacrificial fires rising in the distance, morning light",
+   "text": "और अब, मिथिला। राजा जनक की नगरी। चारों ओर चहल-पहल। दूर-दूर से आए विद्वान ब्राह्मण, ऋषि-मुनि, और राजा के अतिथि। आकाश में यज्ञ की अग्नि का धुआँ। महाभारत इसे राजा जनक का भव्य यज्ञ कहता है।"
+  },
+  {
+   "emo": "wonder",
+   "img": "{HALL} seen from outside, crowds of white-clad brahmins entering through a huge carved wooden gate, sacrificial smoke, grand scale",
+   "text": "यह वह यज्ञ था, जहाँ अनेक आश्चर्यजनक बातें देखने को मिलती थीं। जहाँ वेदों का पाठ गूँजता था। और जहाँ बड़े-बड़े विद्वानों के बीच शास्त्रार्थ होता था। दोनों बालक, विस्मय से यह सब देख रहे थे।"
+  },
+  {
+   "emo": "tense",
+   "img": "{ASHTAVAKRA} and {SHVETAKETU} being pushed back from a large wooden gate by palace guards with spears, crowd watching",
+   "text": "पर द्वार पर पहुँचते ही, उन्हें रोक दिया गया। प्रवेश नहीं! और तभी, उसी मार्ग पर, स्वयं राजा जनक आते दिखाई दिए।"
+  },
+  {
+   "emo": "wonder",
+   "img": "{JANAKA} wearing a garland of lotuses walking in a royal procession with attendants and priests on an ancient road, the boy {ASHTAVAKRA} standing in his path",
+   "text": "अष्टावक्र राजा के मार्ग में खड़े हो गए, और बोले: जब मार्ग में कोई ब्राह्मण न हो, तब मार्ग पर अधिकार होता है, अंधे का, बहरे का, स्त्री का, बोझ उठाने वाले का, और राजा का। पर जब मार्ग में ब्राह्मण मिले, तो मार्ग उसी का होता है।"
+  },
+  {
+   "emo": "tender",
+   "img": "close portrait of {JANAKA} with a garland of lotuses, smiling gently and kindly at someone below him, soft golden light",
+   "text": "राजा जनक ने उस बालक को देखा, और मुस्कुराए। उन्होंने कहा: मैं तुम्हें प्रवेश का अधिकार देता हूँ। जिस मार्ग से चाहो, जाओ। अग्नि कितनी भी छोटी हो, उसकी उपेक्षा नहीं करनी चाहिए। स्वयं इंद्र भी ब्राह्मणों को नमन करते हैं।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} speaking respectfully with folded hands to {JANAKA}, palace gate in background",
+   "text": "अष्टावक्र ने विनम्रता से कहा: हे राजन, हम आपका यज्ञ देखने आए हैं। हमारी जिज्ञासा बहुत बड़ी है। हम अतिथि हैं, और राजा जनक से मिलना चाहते हैं। पर आपका द्वारपाल हमें रोक रहा है, और इससे हमारा मन, ज्वर की तरह जल रहा है।"
+  },
+  {
+   "emo": "tense",
+   "img": "a stern palace guard with a spear standing firm before a carved wooden gate, arms crossed, looking down at someone, dramatic shadows",
+   "text": "द्वारपाल अड़ा रहा। उसने कहा: हम बंदी की आज्ञा का पालन करते हैं। सुनो, बालकों को यहाँ प्रवेश नहीं है। यहाँ केवल वृद्ध और विद्वान ब्राह्मण ही जा सकते हैं।"
+  },
+  {
+   "emo": "thrill",
+   "img": "{ASHTAVAKRA} standing tall and confident before the guard at the gate, eyes blazing with confidence, onlookers surprised",
+   "text": "और यहाँ से शुरू होता है, एक अद्भुत संवाद। अष्टावक्र बोले: यदि केवल वृद्धों के लिए ही द्वार खुला है, तो हमें प्रवेश का अधिकार है! क्योंकि हम वृद्ध हैं। हमने व्रतों का पालन किया है। हमारे पास वेदों के ज्ञान का तेज है।"
+  },
+  {
+   "emo": "thrill",
+   "img": "a small bright flame burning fiercely on a brick altar in the dark, sparks flying, dramatic close up",
+   "text": "हमने गुरुजनों की सेवा की है, इंद्रियों को वश में किया है, और ज्ञान में निपुणता पाई है। और याद रखो, बालकों को भी तुच्छ नहीं समझना चाहिए। क्योंकि अग्नि छोटी हो, तब भी छूने पर जलाती ही है!"
+  },
+  {
+   "emo": "tense",
+   "img": "the guard smirking and pointing a finger at the boy {ASHTAVAKRA}, testing him, crowd watching at the wooden gate",
+   "text": "द्वारपाल ने परीक्षा लेनी चाही। वह बोला: हे युवा ब्राह्मण, मैं तो तुम्हें बालक ही मानता हूँ। यदि जानते हो, तो वह श्लोक सुनाओ, जो परमात्मा के अस्तित्व को बताता है, जिसकी ऋषि भी उपासना करते हैं, और जो एक अक्षर का होकर भी अनेक रूपों वाला है। व्यर्थ डींग मत मारो। विद्वान लोग सचमुच बहुत दुर्लभ होते हैं।"
+  },
+  {
+   "emo": "wonder",
+   "img": "a slender short tree full of ripe fruits beside a huge tall tree with no fruit, ancient Indian landscape, soft light",
+   "text": "अष्टावक्र ने शांति से उत्तर दिया: शरीर बढ़ने से, वास्तविक बढ़ना नहीं होता। जैसे सेमल के पेड़ की गाँठें बढ़ने से, उसकी आयु का पता नहीं चलता। वही वृक्ष पूर्ण बढ़ा हुआ कहलाता है, जो पतला और छोटा होकर भी फल देता है। जो फल नहीं देता, उसे बढ़ा हुआ नहीं माना जाता।"
+  },
+  {
+   "emo": "tense",
+   "img": "the guard frowning, unconvinced, arguing with {ASHTAVAKRA} at the wooden gate",
+   "text": "द्वारपाल फिर बोला: बालक वृद्धों से शिक्षा पाते हैं, और समय के साथ वे भी वृद्ध होते हैं। ज्ञान थोड़े समय में नहीं मिलता। तो फिर, तुम बालक होकर, वृद्धों जैसी बातें क्यों करते हो?"
+  },
+  {
+   "emo": "excite",
+   "img": "close portrait of {ASHTAVAKRA} speaking with a radiant confident face, golden light behind him",
+   "text": "और तब अष्टावक्र ने वह बात कही, जो आज भी प्रसिद्ध है: बाल सफ़ेद होने से कोई वृद्ध नहीं होता। आयु में बालक होकर भी जो ज्ञानी है, उसी को देवता वृद्ध मानते हैं।"
+  },
+  {
+   "emo": "wonder",
+   "img": "an assembly of old sages with white beards nodding in approval, ancient wooden hall, warm light",
+   "text": "ऋषियों ने यह नियम नहीं बनाया, कि मनुष्य की महानता उसकी आयु में है, या सफ़ेद बालों में, या धन में, या मित्रों में। हमारे लिए वही महान है, जो वेदों का ज्ञाता है।"
+  },
+  {
+   "emo": "thrill",
+   "img": "{ASHTAVAKRA} pointing towards the inner hall, speaking boldly to the guard, dramatic light",
+   "text": "अष्टावक्र ने आगे कहा: हे द्वारपाल, मैं सभा में बंदी से मिलने आया हूँ। जाओ, कमल की माला पहनने वाले राजा जनक से कहो, कि मैं यहाँ हूँ। आज तुम देखोगे, कि मैं विद्वानों से शास्त्रार्थ करूँगा, और बंदी को हरा दूँगा!"
+  },
+  {
+   "emo": "wonder",
+   "img": "the guard looking at {ASHTAVAKRA} with new respect, lowering his spear slightly, at the wooden gate",
+   "text": "द्वारपाल अब सोच में पड़ गया। उसने कहा: तुम इतने छोटे हो, फिर भी उस यज्ञ में जाना चाहते हो, जहाँ केवल विद्वान ही जाते हैं? ठीक है, मैं तुम्हारे प्रवेश का कोई उपाय करूँगा। तुम भी प्रयास करो।"
+  },
+  {
+   "emo": "thrill",
+   "img": "{ASHTAVAKRA} addressing {JANAKA} seated on a carved wooden throne in {HALL}, courtiers watching",
+   "text": "और फिर अष्टावक्र सीधे राजा से बोले: हे राजन, जनक वंश में श्रेष्ठ, आप सम्राट हैं। पुराने समय में राजा ययाति यज्ञ करने वाले थे, और आज के युग में आप हैं। पर हमने सुना है, कि विद्वान बंदी, शास्त्रार्थ में लोगों को हराकर, आपके ही सेवकों से उन्हें जल में डुबवा देता है।"
+  },
+  {
+   "emo": "excite",
+   "img": "the sun rising brilliantly over a dark sky where stars are fading, epic cosmic landscape, ancient Indian painting",
+   "text": "यह सुनकर, मैं इन ब्राह्मणों के सामने, परमात्मा की एकता का सिद्धांत समझाने आया हूँ। कहाँ है बंदी? मुझे बताइए, ताकि मैं उसके पास जाऊँ, और उसे वैसे ही परास्त करूँ, जैसे सूर्य तारों को!"
+  },
+  {
+   "emo": "tense",
+   "img": "{JANAKA} on his throne looking seriously and doubtfully at the boy, raising one hand, {HALL}",
+   "text": "राजा जनक गंभीर हो गए। उन्होंने कहा: हे ब्राह्मण, तुम बंदी को हराने की आशा करते हो, क्योंकि तुम उसकी वाणी की शक्ति नहीं जानते। अनेक ब्राह्मण उसके सामने वैसे ही फीके पड़ गए, जैसे सूर्य के सामने तारे। अपनी विद्या पर गर्व करने वाले लोग, उसके सामने आकर, बिना बोले ही लौट गए।"
+  },
+  {
+   "emo": "excite",
+   "img": "a majestic lion roaring on a rock, and beside the scene an old wooden cart with broken wheels lying on a road, symbolic painting",
+   "text": "अष्टावक्र बिल्कुल नहीं डरे। वे बोले: बंदी का अब तक मेरे जैसे किसी से सामना नहीं हुआ। इसीलिए वह स्वयं को सिंह समझता है, और सिंह की तरह गरजता फिरता है। पर आज मुझसे मिलकर, वह वैसे ही गिर पड़ेगा, जैसे टूटे पहियों वाली गाड़ी राह में पड़ी रह जाती है।"
+  },
+  {
+   "emo": "wonder",
+   "img": "{JANAKA} leaning forward on his throne with a curious smile, about to ask a question, {HALL}, dramatic golden light",
+   "text": "अब राजा जनक ने स्वयं इस बालक की परीक्षा लेने का निश्चय किया। उन्होंने पहेलियाँ पूछनी शुरू कीं। ध्यान से सुनिए, और साथ-साथ सोचिए, कि आप क्या उत्तर देते।"
+  },
+  {
+   "emo": "thrill",
+   "img": "a giant cosmic wheel of time with many spokes glowing in the sky above an ancient Indian landscape, sun and moon and stars around it",
+   "text": "पहली पहेली। राजा बोले: वही सच्चा विद्वान है, जो उस वस्तु का अर्थ समझता है, जिसके तीस भाग हैं, बारह अंश हैं, चौबीस जोड़ हैं, और तीन सौ साठ आरे हैं।"
+  },
+  {
+   "emo": "calm",
+   "img": "close portrait of {ASHTAVAKRA} answering calmly with a gentle smile, a glowing wheel reflected in his eyes",
+   "text": "अष्टावक्र ने उत्तर दिया, एक आशीर्वाद के रूप में: चौबीस जोड़ों वाला, छह नाभियों वाला, बारह परिधियों वाला, और साठ आरों वाला, यह सदा घूमने वाला चक्र, आपकी रक्षा करे।"
+  },
+  {
+   "emo": "wonder",
+   "img": "the four seasons and twelve months depicted in a circle around the sun, ancient Indian painting style, symbolic",
+   "text": "यह चक्र है क्या? महाभारत के अनुवादक गांगुली की टिप्पणी कहती है, यह काल का चक्र है, जो सूर्य, चंद्र और नक्षत्रों की गति से मापा जाता है। और अष्टावक्र के उत्तर का भाव है: इस काल-चक्र के घूमते हुए, सही समय पर किए गए पुण्य कर्म, आपकी रक्षा करें।"
+  },
+  {
+   "emo": "thrill",
+   "img": "two white mares racing across a dark stormy sky like hawks, lightning and thunder, dramatic painting",
+   "text": "दूसरी पहेली। राजा बोले: देवताओं में कौन है, जो उन दो को धारण करता है, जो दो घोड़ियों की तरह साथ-साथ चलती हैं, और बाज़ की तरह झपटती हैं? और वे किसे जन्म देती हैं?"
+  },
+  {
+   "emo": "calm",
+   "img": "dark monsoon clouds driven by wind over an ancient Indian landscape, lightning flashing, dramatic sky",
+   "text": "अष्टावक्र ने कहा: हे राजन, ईश्वर करे, वे दोनों आपके घर में कभी न आएँ, न ही आपके शत्रुओं के घर में। जिसका सारथी वायु है, वह उन्हें जन्म देता है, और वे भी उसे जन्म देती हैं। गांगुली की टिप्पणी के अनुसार, वे दो हैं, गर्जना और बिजली। और जिसका सारथी वायु है, वह है, बादल।"
+  },
+  {
+   "emo": "thrill",
+   "img": "{JANAKA} raising four fingers as he asks rapid questions, intense expression, {HALL}",
+   "text": "और फिर, तीसरी पहेली। एक साथ चार प्रश्न। राजा बोले: वह कौन है, जो सोते हुए भी आँखें बंद नहीं करता? वह कौन है, जो जन्म लेकर भी हिलता नहीं? वह कौन है, जिसके हृदय नहीं है? और वह कौन है, जो अपने ही वेग से बढ़ता है?"
+  },
+  {
+   "emo": "excite",
+   "img": "four symbolic images in one painting: a fish in clear water, a bird's egg in a nest, a smooth stone, and a rushing river, ancient Indian style",
+   "text": "अष्टावक्र ने बिना रुके उत्तर दिया: मछली, जो सोते हुए भी आँखें बंद नहीं करती। अंडा, जो पैदा होकर भी हिलता नहीं। पत्थर, जिसके हृदय नहीं है। और नदी, जो अपने ही वेग से बढ़ती है।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a yogi meditating with open calm eyes beside a river, a fish visible in the clear water, serene dawn light",
+   "text": "पर रुकिए। गांगुली की टिप्पणी इन उत्तरों का एक गहरा अर्थ भी बताती है। मछली, यानी वह पुरुष, जो सदा जागृत है, चैतन्य है। अंडा, यानी ब्रह्मांड। पत्थर, यानी वह आत्मा, जिसने शरीर से संबंध त्याग दिया है। और नदी, यानी योगी का हृदय।"
+  },
+  {
+   "emo": "reflect",
+   "img": "{ASHTAVAKRA} sitting in deep calm meditation, a soft glow around him, inside a quiet wooden hall",
+   "text": "सोचिए। जो सोते हुए भी आँखें नहीं मूँदता, जो सदा जागृत है। यही तो वह साक्षी है, जिसकी बात आगे पूरी अष्टावक्र गीता करेगी। शरीर सोता है, मन सोता है, पर देखने वाली चेतना, कभी नहीं सोती।"
+  },
+  {
+   "emo": "excite",
+   "img": "{JANAKA} rising from his wooden throne with astonishment and respect, looking at {ASHTAVAKRA}, courtiers amazed, {HALL}",
+   "text": "राजा जनक चकित रह गए। उन्होंने कहा: हे दिव्य तेज वाले, ऐसा लगता है, कि तुम मनुष्य नहीं हो। मैं तुम्हें बालक नहीं, बल्कि परिपक्व पुरुष मानता हूँ। वाणी की कला में, तुम्हारी बराबरी करने वाला, कोई दूसरा नहीं है।"
+  },
+  {
+   "emo": "thrill",
+   "img": "the great wooden doors of {HALL} opening wide, golden light flooding out, {ASHTAVAKRA} stepping in, scholars turning to look",
+   "text": "इसलिए मैं तुम्हें प्रवेश देता हूँ। और फिर राजा ने सभा की ओर इशारा किया, और कहा: वह रहा, बंदी।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a small Indian boy with a crooked body standing calmly in front of huge old trees, symbolic, soft evening light",
+   "text": "आइए, आज की कथा से एक बात अपने साथ ले चलें। अष्टावक्र ने कहा था: शरीर बढ़ने से, वास्तविक बढ़ना नहीं होता। और बाल सफ़ेद होने से, कोई वृद्ध नहीं होता। लोग उनके शरीर को देख रहे थे। पर अष्टावक्र जानते थे, कि वे शरीर नहीं हैं।"
+  },
+  {
+   "emo": "reflect",
+   "img": "an ancient polished bronze mirror on a wooden stand reflecting a smiling face on one side and a crying face on the other, symbolic painting",
+   "text": "इसे समझने के लिए एक उदाहरण, दर्पण। दर्पण के सामने कोई हँसे, तो दर्पण में हँसता चेहरा दिखता है। कोई रोए, तो रोता चेहरा। पर दर्पण स्वयं न हँसता है, न रोता है। सामने से सब हट जाए, तो दर्पण फिर स्वच्छ होता है।"
+  },
+  {
+   "emo": "calm",
+   "img": "an ancient polished bronze mirror on a wooden stand, clear and empty, reflecting only soft light, calm",
+   "text": "अष्टावक्र गीता भी दर्पण की उपमा देती है। जैसे दर्पण में दिखने वाले प्रतिबिंब के भीतर और चारों ओर, दर्पण ही होता है, वैसे ही इस शरीर के भीतर और चारों ओर, चैतन्य है। यह अध्याय एक का उन्नीसवाँ श्लोक है।"
+  },
+  {
+   "emo": "wonder",
+   "img": "an ancient Indian open-air theatre stage, an actor dressed as a king on one side and the same actor dressed as a beggar on the other, torchlight, audience",
+   "text": "दूसरा उदाहरण, अभिनेता। कोई अभिनेता नाटक में राजा की भूमिका करता है, अगले दिन भिखारी की। मंच पर वह पूरे मन से अभिनय करता है, आँसू भी बहाता है। पर पर्दा गिरने पर, वह ख़ुद को राजा या भिखारी नहीं मानता।"
+  },
+  {
+   "emo": "tender",
+   "img": "the same actor, now in simple clothes, smiling peacefully backstage after the play, lamplight",
+   "text": "भूमिका ठीक से निभाना, और भूमिका में खो न जाना। यही ज्ञानी का आचरण है। हम सब भी कोई न कोई भूमिका निभा रहे हैं, माँ, पिता, कर्मचारी, विद्यार्थी। भूमिका पूरे मन से निभाइए। बस यह याद रखिए, कि आप भूमिका नहीं, उसे देखने वाले हैं।"
+  },
+  {
+   "emo": "tender",
+   "img": "{ASHTAVAKRA} standing calm and confident inside {HALL}, a gentle smile, scholars looking at him with respect",
+   "text": "तो शुरुआत के प्रश्न का उत्तर। अष्टावक्र चुप नहीं हुए। पर उन्होंने ज़िद या अपमान से नहीं, अपने ज्ञान और तर्क से उत्तर दिया। और भीतर से वे जानते थे, कि जिसे रोका जा रहा है, वह शरीर है, वे स्वयं नहीं। इसलिए किसी के कम आँकने से, वे छोटे नहीं हुए। आप भी अपनी योग्यता को बोलने दीजिए, और याद रखिए, कि कोई आपको आपकी असली पहचान से छोटा नहीं कर सकता।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} walking calmly into {HALL} as scholars watch, warm golden light",
+   "text": "आज की कथा को संक्षेप में याद करें। एक, द्वार पर अष्टावक्र को रोका गया। दो, उन्होंने कहा, बाल सफ़ेद होने से कोई वृद्ध नहीं होता, ज्ञानी ही वृद्ध है। तीन, राजा जनक ने पहेलियाँ पूछीं, और अष्टावक्र ने सबके उत्तर दिए। और चार, जनक ने उन्हें बालक नहीं, परिपक्व पुरुष माना, और प्रवेश दिया।"
+  },
+  {
+   "emo": "calm",
+   "img": "a calm person meditating with closed eyes in a quiet forest at dawn, soft mist, peaceful",
+   "text": "और आज का छोटा सा अभ्यास। आज जब कोई आपको आपकी उम्र से, रूप से, या किसी कमी से आँके, तो मन में एक क्षण रुकिए, और अपने आप से कहिए: यह शरीर की बात है। मैं वह हूँ, जो इसे देख रहा है।"
+  },
+  {
+   "emo": "thrill",
+   "img": "{ASHTAVAKRA} and {VANDIN} facing each other in the centre of {HALL}, the whole assembly watching in silence, dramatic tension",
+   "text": "अगले भाग में... बारह साल का अष्टावक्र, और महान विद्वान बंदी, आमने-सामने। एक से तेरह तक की संख्याओं पर शास्त्रार्थ। और तेरहवीं संख्या पर, कुछ ऐसा होगा, जिसकी किसी ने कल्पना भी नहीं की थी। तब तक, शांत रहिए, आनंद में रहिए। नमस्कार।"
+  }
+ ],
+ "thumb": {
+  "img": "a thin Indian boy with a shaven head standing defiantly before a giant guard holding a spear at a huge dark wooden gate, low angle, dramatic warm light",
+  "A": {
+   "l1": "छोटा समझकर रोका...",
+   "l2": "फिर जो हुआ!",
+   "hl": "रोका"
+  },
+  "B": {
+   "l1": "उम्र से",
+   "l2": "कोई बड़ा नहीं होता",
+   "hl": "बड़ा"
+  }
+ },
+ "yt_title": "लोग आपको छोटा समझते हैं? | 12 साल के बालक ने राजा को निरुत्तर किया | अष्टावक्र गीता भाग 2"
+}

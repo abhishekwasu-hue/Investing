@@ -1,0 +1,248 @@
+{
+ "episode": 4,
+ "title": "अष्टावक्र गीता | भाग 4: ग्रंथ परिचय और पहले चार श्लोक — अधुनैव, अभी",
+ "source": "Hindi book manuscript_hi/00b (note: the story is not in the Gita), 00c (granth parichay: structure, journey, features) and ch01.md verses 1.1–1.4 with their explanations and examples (doctor, mobile, eye/camera, fever). Visual rules: VISUAL_BIBLE.md",
+ "version": 2,
+ "yt_title": "ख़ुशी कब मिलेगी? | एक राजा के तीन प्रश्न और एक शब्द का उत्तर | अष्टावक्र गीता भाग 4",
+ "thumb": {
+  "img": "a lone Indian man in a white dhoti walking on an endless dusty road toward a distant golden sunrise, ancient Indian landscape, seen from behind, epic and mysterious",
+  "imgB": "a beautiful elegant young Indian woman, graceful face, large expressive kohl-lined eyes looking straight at the viewer, gold jewellery, fully draped in a traditional silk saree in ancient style, soft warm rim light, dark background, centered portrait from the shoulders up, wistful longing expression",
+  "A": {
+   "l1": "ख़ुशी का इंतज़ार...",
+   "l2": "आज ख़त्म करो",
+   "hl": "इंतज़ार"
+  },
+  "B": {
+   "l1": "सब कुछ पाकर भी",
+   "l2": "ख़ुशी क्यों नहीं?",
+   "hl": "ख़ुशी"
+  }
+ },
+ "scenes": [
+  {
+   "emo": "reflect",
+   "img": "a thoughtful young Indian man in a simple white dhoti sitting on the stone steps of an ancient village well at dusk, gazing at the distant horizon, wistful expression, warm golden light",
+   "text": "क्या आप भी यही सोचते हैं, कि ख़ुशी तब मिलेगी... जब अच्छी नौकरी लगेगी, जब अपना घर होगा, जब बच्चे सेटल हो जाएँगे? और जब वह मिल जाता है, तो मन एक नई सूची बना लेता है। अगर आपके साथ भी ऐसा होता है, तो यह वीडियो आपके लिए है। इसके अंत तक, आप एक ऐसा उत्तर सुनेंगे, जो कहता है: ख़ुशी कल नहीं, अभी।"
+  },
+  {
+   "emo": "thrill",
+   "img": "{JANAKA} seated humbly on the floor with folded hands before {ASHTAVAKRA} who sits on a low wooden seat, inside a wooden palace room, clay oil lamps, mysterious atmosphere",
+   "text": "एक राजा। जिसके पास राज्य था, महल था, विद्वानों से भरी सभा थी। वह राजा अष्टावक्र से न धन माँगता है, न विजय। वह पूछता है: मुझे ज्ञान कैसे मिलेगा? मुक्ति कैसे होगी? और उत्तर में उसे एक ऐसा शब्द मिलता है, जो सब कुछ बदल देता है।"
+  },
+  {
+   "emo": "calm",
+   "img": "title",
+   "text": "नमस्कार। अष्टावक्र गीता की इस श्रृंखला के चौथे भाग में आपका स्वागत है। पिछले तीन भागों में हमने महाभारत की कथा देखी। आज से हम ग्रंथ में प्रवेश करते हैं। आज हम जानेंगे, यह ग्रंथ क्या है, इसकी रचना कैसी है, और इसके पहले चार श्लोक।"
+  },
+  {
+   "emo": "calm",
+   "img": "(a thin 12-year-old Indian boy)1.4 with a straight body, shaven head with a small tuft, ochre dhoti, standing on a river bank at sunset, peaceful, birds flying home",
+   "text": "पिछले भाग में, अष्टावक्र ने राजा जनक की सभा में, बंदी को शास्त्रार्थ में हराया। उनके पिता कहोड लौट आए। और समंगा नदी में स्नान करते ही, अष्टावक्र का शरीर सीधा हो गया।"
+  },
+  {
+   "emo": "reflect",
+   "img": "an ancient palm-leaf manuscript lying open on a low wooden stand beside a small clay oil lamp, dark wooden room, warm light, still life",
+   "text": "पर एक बात पहले ही स्पष्ट कर दें। अष्टावक्र गीता में, यह कथा नहीं आती। ग्रंथ सीधे एक प्रश्न से शुरू होता है। यह संवाद कब हुआ, कहाँ हुआ, ग्रंथ यह नहीं बताता। इसलिए हम उतना ही कहेंगे, जितना ग्रंथ कहता है।"
+  },
+  {
+   "emo": "calm",
+   "img": "a stack of ancient palm-leaf manuscripts tied with red thread on a wooden shelf in an ancient hermitage, soft morning light",
+   "text": "अष्टावक्र गीता को, अष्टावक्र संहिता भी कहते हैं। यह राजा जनक और अष्टावक्र का संवाद है। इसमें बीस अध्याय हैं, और कुल दो सौ अट्ठानवे श्लोक। यह अद्वैत वेदान्त की परंपरा का ग्रंथ है। इसका विषय है: अपने असली स्वरूप की पहचान, साक्षीभाव, बंधन और मुक्ति, वैराग्य, और ज्ञानी की स्थिति।"
+  },
+  {
+   "emo": "wonder",
+   "img": "an old sage writing on palm leaves with a stylus under a banyan tree, ancient hermitage, soft golden light",
+   "text": "सबसे बड़ा अध्याय है, अठारहवाँ। उसमें पूरे सौ श्लोक हैं। और सबसे छोटे अध्याय, पाँचवाँ, छठा, आठवाँ और चौदहवाँ। इनमें केवल चार-चार श्लोक हैं।"
+  },
+  {
+   "emo": "wonder",
+   "img": "{JANAKA} speaking with joy and wonder, hand on his chest, eyes shining, {ASHTAVAKRA} listening calmly, wooden palace room, oil lamps",
+   "text": "इस ग्रंथ में एक बहुत अनोखी बात है। आमतौर पर गुरु बोलते हैं, और शिष्य सुनता है। पर यहाँ, शिष्य जनक, दूसरे अध्याय में ही, अपना अनुभव बताने लगते हैं। और फिर गुरु, उस अनुभव की परीक्षा लेते हैं, और उसे और गहरा करते हैं।"
+  },
+  {
+   "emo": "calm",
+   "img": "a narrow path climbing up a green mountain toward a bright summit at sunrise, ancient India landscape, mist in the valleys",
+   "text": "इस ग्रंथ की यात्रा को, छह पड़ावों में देख सकते हैं। पहला, जिज्ञासा: जनक के तीन प्रश्न। दूसरा, सीधा उपदेश: तुम शरीर नहीं, साक्षी चैतन्य हो। तीसरा, अनुभव: जनक को तत्काल बोध होता है, और वे आश्चर्य से, स्वयं को ही नमस्कार करते हैं।"
+  },
+  {
+   "emo": "calm",
+   "img": "the bright summit of a mountain above the clouds at sunrise, a lone small figure sitting in meditation on the peak, vast peaceful sky",
+   "text": "चौथा, परीक्षा: गुरु पूछते हैं, आत्मा को पहचान लिया, तो अब भी धन की आसक्ति क्यों? पाँचवाँ, स्थिरता: बंधन, मुक्ति, वासना और शांति का गहरा विवेचन। और छठा, परिपूर्णता: शांति के सौ श्लोक, और अंत में जनक के शब्द: इस विषय में और अधिक कहने से क्या लाभ? मुझसे कुछ भी उत्पन्न नहीं होता।"
+  },
+  {
+   "emo": "wonder",
+   "img": "{ASHTAVAKRA} seated in meditation under a banyan tree, serene, soft golden light, palm-leaf manuscript beside him",
+   "text": "और इस ग्रंथ की सबसे साहसी बात। यह नहीं कहता, कि धीरे-धीरे, बरसों साधना करो, फिर कभी मुक्त हो जाओगे। यह कहता है: अभी। इसी क्षण। यह शब्द आज के चौथे श्लोक में आएगा। और वही, आज के हमारे प्रश्न का उत्तर है।"
+  },
+  {
+   "emo": "wonder",
+   "img": "a coiled rope lying on a dusty village path at dusk, looking like a snake in the dim light, mysterious atmosphere",
+   "text": "यह ग्रंथ, बड़ी सुंदर प्रतिमाओं से समझाता है। रस्सी पर साँप का भ्रम। सागर और उसकी लहरें। घड़े के भीतर का आकाश। दर्पण में प्रतिबिंब। धागे और वस्त्र। गन्ने का रस और शक्कर। ये सब प्रतिमाएँ, ग्रंथ में बार-बार आती हैं, और आगे के भागों में, हम इन्हें एक-एक करके समझेंगे।"
+  },
+  {
+   "emo": "thrill",
+   "img": "{JANAKA} with folded hands, humble and earnest, looking up, wooden palace room, oil lamps, dramatic warm light",
+   "text": "अब चलते हैं ग्रंथ के पहले श्लोक पर। राजा जनक बोलते हैं।"
+  },
+  {
+   "emo": "calm",
+   "img": "{JANAKA} with folded hands, humble and earnest, close-up portrait, soft warm lamp light, dark background",
+   "text": "कथं ज्ञानमवाप्नोति, कथं मुक्तिर्भविष्यति। वैराग्यं च कथं प्राप्तं, एतद् ब्रूहि मम प्रभो।"
+  },
+  {
+   "emo": "calm",
+   "img": "{JANAKA} seated humbly on the floor with folded hands before {ASHTAVAKRA}, wooden palace room, oil lamps",
+   "text": "अर्थात: हे प्रभो, मनुष्य को ज्ञान कैसे प्राप्त होता है? मुक्ति कैसे होगी? और वैराग्य कैसे प्राप्त होता है? यह मुझे बताइए।"
+  },
+  {
+   "emo": "reflect",
+   "img": "{JANAKA} sitting alone in deep thought on a palace terrace at dusk, looking at the sky, contemplative",
+   "text": "तीन प्रश्न। ज्ञान, यानी आत्मज्ञान। मुक्ति, यानी बंधन से छुटकारा। और वैराग्य, यानी विषयों के प्रति खिंचाव का छूट जाना। जालिमसिंह की टीका कहती है, राजा ने विनम्रता से, शरण में आकर प्रश्न पूछा। इसलिए वह जिज्ञासु है, उपदेश का सच्चा अधिकारी।"
+  },
+  {
+   "emo": "reflect",
+   "img": "an ancient Indian physician (vaidya) with a white beard holding the wrist of a sick villager to feel the pulse, herbs and clay pots around, mud hut, warm light",
+   "text": "इसे एक उदाहरण से समझें। एक रोगी डॉक्टर के पास जाता है, और तीन प्रश्न पूछता है: मुझे वास्तव में रोग क्या है? मैं ठीक कैसे होऊँगा? और तब तक, क्या परहेज़ रखूँ?"
+  },
+  {
+   "emo": "calm",
+   "img": "an ancient Indian physician grinding herbs in a stone mortar, smiling gently, clay pots of medicine, mud hut, soft light",
+   "text": "अच्छा डॉक्टर पहले परहेज़ बताता है। फिर रोग का असली कारण समझाता है। और अंत में बताता है, कि कारण दूर हुआ, तो स्वास्थ्य अपने आप सुधर जाता है। अष्टावक्र ठीक इसी क्रम से उत्तर देते हैं: पहले साधन, फिर ज्ञान, फिर मुक्ति।"
+  },
+  {
+   "emo": "tender",
+   "img": "{ASHTAVAKRA} speaking gently with a loving smile, one hand raised in blessing, wooden palace room, soft lamp light",
+   "text": "और अब अष्टावक्र बोलते हैं। ध्यान दीजिए, उनका पहला ही संबोधन, कितना प्रेम भरा है।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} close-up portrait, radiant calm eyes, soft warm light, dark background",
+   "text": "मुक्तिं इच्छसि चेत्तात, विषयान् विषवत्त्यज। क्षमार्जवदयातोषसत्यं, पीयूषवद् भज।"
+  },
+  {
+   "emo": "tender",
+   "img": "{ASHTAVAKRA} speaking gently to {JANAKA}, both seated, wooden palace room, soft lamp light",
+   "text": "बेटा, यदि तुम्हें मुक्ति चाहिए, तो विषयों को विष की भाँति छोड़ दो। और क्षमा, सरलता, दया, संतोष और सत्य का, अमृत की भाँति सेवन करो। तात, यानी बेटा। गुरु एक राजा से, बेटा कहकर बात करते हैं।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a single pink lotus floating on calm dark water, golden light falling on it, ripples, peaceful",
+   "text": "यहाँ दो प्रतिमाएँ हैं। विष और अमृत। विषय, यानी इंद्रियों को खींचने वाले भोग। वे विष जैसे हैं, क्योंकि मीठे लगते हैं, पर मनुष्य को बाँध लेते हैं। और क्षमा, सरलता, दया, संतोष, सत्य, ये पाँच गुण, अमृत जैसे हैं। ये मन को शांत और निर्मल करते हैं।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a tired young Indian man sitting up on a simple cot at night in a dim room, rubbing his eyes, sleepless, moonlight through a small window",
+   "text": "आज का एक उदाहरण। रात को सोने से पहले, हम तय करते हैं: बस पाँच मिनट, मोबाइल पर वीडियो देखेंगे। और कब दो घंटे निकल जाते हैं, पता ही नहीं चलता।"
+  },
+  {
+   "emo": "calm",
+   "img": "a young Indian family sharing a simple meal of rice and dal on banana leaves, sitting on the floor of a mud house, warm smiles, soft light",
+   "text": "उस क्षण मीठा लगता है। पर अगले दिन, नींद अधूरी, सिर भारी, मन बेचैन। यही विषय का विष है। और जो परोसा गया, उसे संतोष से खाना, भूल हो जाए तो सच बोलना, किसी की भूल माफ़ करना, ये उस क्षण थोड़े कठिन लगते हैं। पर बाद में, मन हल्का और शांत रहता है। यही गुणों का अमृत है।"
+  },
+  {
+   "emo": "calm",
+   "img": "stone steps leading up from a river to an ancient temple-less hermitage at dawn, mist, soft light",
+   "text": "जनक के तीन प्रश्नों में से, वैराग्य कैसे मिलता है, इसका सीधा उत्तर, इसी श्लोक में है। विषयों का त्याग और सद्गुणों का सेवन, आगे के ज्ञान के लिए भूमि तैयार करने की सीढ़ी है।"
+  },
+  {
+   "emo": "thrill",
+   "img": "{ASHTAVAKRA} with eyes closed, a soft golden glow of dawn behind him, the palace room fading into light, dramatic",
+   "text": "और अब, वह श्लोक, जिस पर पूरी अष्टावक्र गीता खड़ी है।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} seated in meditation, serene, soft warm light, dark background",
+   "text": "न पृथ्वी न जलं नाग्निः, न वायुर्द्यौर्न वा भवान्। एषां साक्षिणमात्मानं, चिद्रूपं विद्धि मुक्तये।"
+  },
+  {
+   "emo": "wonder",
+   "img": "a vast ancient Indian landscape showing earth, a flowing river, a sacred fire burning on a brick altar, wind moving through tall grass, and a vast open sky, epic view",
+   "text": "तुम पृथ्वी नहीं हो। जल नहीं हो। अग्नि नहीं हो। वायु नहीं हो। और आकाश भी नहीं हो। मुक्ति के लिए, स्वयं को इन सबका साक्षी, चैतन्यरूप आत्मा जानो।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a calm Indian sage sitting on a riverbank watching the flowing water, seen from behind, peaceful evening light",
+   "text": "हमारा शरीर, पाँच महाभूतों से बना है। श्लोक एक-एक भूत लेकर कहता है: तुम यह नहीं हो। तो फिर तुम कौन हो? तुम इन सबके साक्षी हो। साक्षी, यानी जो देखता है, जानता है, पर देखी जाने वाली वस्तु में उलझता नहीं। और चिद्रूप, यानी चेतना ही जिसका स्वरूप है।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} seated in meditation under a banyan tree, serene, soft golden light",
+   "text": "इसे एक वाक्य में याद रखिए। जो देखा जाता है, वह मैं नहीं हूँ। जो देखता है, जो जानता है, वह साक्षी चैतन्य, मैं हूँ।"
+  },
+  {
+   "emo": "reflect",
+   "img": "extreme close-up of a calm kohl-lined Indian eye with a sunrise landscape reflected in it, detailed",
+   "text": "एक सरल उदाहरण। आँखें सारा संसार देखती हैं। पेड़, लोग, आकाश। पर आँखें, स्वयं को सीधे नहीं देख सकतीं। कैमरा हज़ारों फ़ोटो खींचता है, पर किसी भी फ़ोटो में, वह स्वयं नहीं होता। जो देखा जाता है, वह देखने वाले से अलग होता है।"
+  },
+  {
+   "emo": "calm",
+   "img": "a person sitting in meditation by a riverbank at dawn, eyes closed, soft mist, peaceful",
+   "text": "शरीर, साँस, विचार, ये सब दिखने वाले हैं। और यह श्लोक कहता है, आप उन्हें जानने वाले साक्षी हैं।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a calm Indian woman sitting by a window in an ancient house, eyes half closed, thoughts drifting like soft clouds in the sky outside, contemplative",
+   "text": "ग्रंथ में आगे, सातवें श्लोक में, यही बात और स्पष्ट होती है: तुम सबके एकमात्र द्रष्टा हो, और सदा मुक्त हो। तुम्हारा बंधन बस इतना है, कि तुम द्रष्टा को, अपने से अलग, कोई दूसरा मानकर देखते हो। तो अगली बार, कोई विचार उठे, तो स्वयं से पूछिए: इस विचार को कौन देख रहा है? विचार आता है, और जाता है। देखने वाला, वैसा ही रहता है।"
+  },
+  {
+   "emo": "thrill",
+   "img": "{JANAKA} leaning forward eagerly, eyes wide, listening intently to {ASHTAVAKRA}, wooden palace room, dramatic lamp light",
+   "text": "और अब वह श्लोक, जिसका इंतज़ार था। जनक ने पूछा था, मुक्ति कैसे होगी? अष्टावक्र का उत्तर सुनिए।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} close-up portrait, radiant calm eyes, gentle smile, golden light, dark background",
+   "text": "यदि देहं पृथक् कृत्य, चिति विश्राम्य तिष्ठसि। अधुनैव सुखी शान्तो, बन्धमुक्तो भविष्यसि।"
+  },
+  {
+   "emo": "excite",
+   "img": "the sun rising over a vast peaceful river valley, golden rays spreading across the sky, birds in flight, majestic",
+   "text": "यदि तुम, देह को स्वयं से अलग करके, चैतन्य में विश्राम करते हुए रहो, तो इसी क्षण, सुखी, शांत, और बंधमुक्त हो जाओगे।"
+  },
+  {
+   "emo": "reflect",
+   "img": "{JANAKA} sitting in meditation with eyes closed, peaceful face, palace room, soft lamp light",
+   "text": "इसमें दो क्रियाएँ हैं। पहली, देह को पृथक् करना। यानी विवेक से जानना, कि मैं देह नहीं हूँ। दूसरी, चिति में विश्राम। यानी चैतन्य के रूप में, अपने में स्थिर रहना। और ध्यान दीजिए, शब्द है विश्राम। चैतन्य में रहने के लिए, कुछ करना नहीं है। रुकना है।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a young Indian man lying awake on a simple cot at night, then drifting peacefully into sleep, moonlight through a small window, calm",
+   "text": "यही स्वर, आगे पंद्रहवें श्लोक में और तीव्र हो जाता है, जहाँ अष्टावक्र कहते हैं: तुम समाधि का अभ्यास करते हो, यही तुम्हारा बंधन है। इसे एक उदाहरण से समझिए। रात को नींद न आए, और हम ज़ोर लगाएँ, कि अब तो सोना ही है, तो नींद और दूर भाग जाती है। प्रयास छोड़ दें, तो वह अपने आप आ जाती है। कुछ बातें करने से नहीं, रुकने से घटती हैं।"
+  },
+  {
+   "emo": "wonder",
+   "img": "a calm lake at dawn perfectly still like a mirror, reflecting the mountains and sky, absolute peace",
+   "text": "और सबसे उल्लेखनीय शब्द: अधुनैव। अभी। इसी क्षण। मुक्ति को, किसी लंबी यात्रा के बाद, भविष्य में मिलने वाली वस्तु नहीं बताया गया। बंधन, यानी देह से, मैं के रूप में जुड़ जाना। वह जुड़ाव छूटा, तो बंधन भी छूट गया।"
+  },
+  {
+   "emo": "tender",
+   "img": "a young Indian woman resting on a simple wooden cot in a mud hut, eyes closed, calm face despite illness, soft window light",
+   "text": "एक उदाहरण। बुखार में बदन दुखता है, सिर भारी होता है। ऐसे समय शांत लेटकर, बस इतना देखिए: बदन दुख रहा है, और यह दर्द, मुझे पता चल रहा है। दर्द तुरंत ग़ायब नहीं होता। पर भीतर, एक शांत कोना महसूस होता है, जो नहीं दुखता। जो दर्द को जानता है, वह स्वयं नहीं दुखता।"
+  },
+  {
+   "emo": "reflect",
+   "img": "the same thoughtful young Indian man in a white dhoti now sitting peacefully on the stone steps of the ancient village well at sunrise, eyes closed, gentle smile",
+   "text": "तो अब उस प्रश्न का उत्तर, जो शुरुआत में पूछा था। ख़ुशी कब मिलेगी? नौकरी के बाद? घर के बाद? अष्टावक्र कहते हैं: अधुनैव। अभी। देह से स्वयं को अलग जानकर, जानने वाले में विश्राम कीजिए, तो इसी क्षण सुखी, शांत।"
+  },
+  {
+   "emo": "calm",
+   "img": "an Indian farmer working calmly in a green paddy field at sunrise, serene expression, ancient village in the distance",
+   "text": "और ध्यान दीजिए, यह श्लोक कर्म छोड़ने की बात नहीं कहता। वह सुख और शांति को, किसी सूची के पूरे होने पर नहीं टिकाता। वह इसी क्षण की बात करता है।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} and {JANAKA} seated facing each other in a wooden palace room, peaceful, golden lamp light",
+   "text": "आज के भाग को संक्षेप में याद करें। एक, अष्टावक्र गीता में बीस अध्याय, और दो सौ अट्ठानवे श्लोक हैं। दो, जनक ने तीन प्रश्न पूछे: ज्ञान, मुक्ति और वैराग्य। तीन, पहला उत्तर: विषयों को विष की तरह छोड़ो, सद्गुणों को अमृत की तरह अपनाओ। चार, तुम पंचमहाभूत नहीं, उनके साक्षी हो। और पाँच, देह से अलग होकर चैतन्य में विश्राम करो, तो अभी सुखी, अभी शांत।"
+  },
+  {
+   "emo": "calm",
+   "img": "a calm person meditating with closed eyes by a riverbank at dawn, soft mist, peaceful",
+   "text": "आज का छोटा सा अभ्यास। दिन में दो बार, बस एक मिनट के लिए रुकिए। शरीर में जो संवेदना महसूस हो रही है, उसे देखिए। और मन में कहिए: यह महसूस हो रहा है, पर जानने वाला मैं, इससे अलग हूँ। फिर कुछ क्षण, बस विश्राम कीजिए। और दिन में देखिए, कौन-सा विषय मन को सबसे अधिक खींचता है। उस क्षण संतोष जैसा कोई एक गुण याद कीजिए, और देखिए, क्या खिंचाव ढीला पड़ता है। और रात को सोने से पहले, स्वयं से ईमानदारी से पूछिए: मुझे वास्तव में, किससे छूटना है?"
+  },
+  {
+   "emo": "thrill",
+   "img": "an angry Indian man shouting in an ancient village street while a calm woman watches him quietly, dramatic evening light",
+   "text": "अगले भाग में... आप कहेंगे, साक्षी बनना सुनने में अच्छा है। पर रोज़ की ज़िंदगी में कैसे? ग़ुस्से में, डर में, दुख में? अगले भाग में, रोज़ के उदाहरणों से, हम साक्षीभाव को समझेंगे। तब तक, शांत रहिए, आनंद में रहिए। नमस्कार।"
+  }
+ ]
+}

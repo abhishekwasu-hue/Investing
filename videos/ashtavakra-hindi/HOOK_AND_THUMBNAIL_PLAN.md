@@ -46,6 +46,7 @@ What this does NOT show: search volumes (autocomplete gives no numbers) or click
 |---|---|---|---|
 | 1 | curse, crooked body, father lost, truth revealed | "लोग आपकी कमी से आपको पहचानते हैं?" / मैं कौन हूं | "आप वो नहीं हैं… जो लोग कहते हैं" / "आपकी असली पहचान?" |
 | 2 | gate, "grey hair ≠ old", Janaka's riddles | "तुम अभी छोटे हो, तुम क्या जानो?" — being underestimated | "छोटा समझकर रोका… फिर?" / "उम्र से कोई बड़ा नहीं होता" |
-| 3 | debate with Vandin, 13th number, father returns, Samanga | defeat / fear of failure, "दुख क्यों मिलता है" | to be fixed when the script is written |
+| 3 | debate with Vandin, 13th number, father returns, Samanga | "हालात ही किस्मत हैं?" — circumstances / defeat | "जहाँ पिता हारे… वहीं बेटा जीता" / "हालात आपकी किस्मत नहीं हैं" |
+| 4 | book introduction + verses 1.1–1.4 ("अधुनैव") | "ख़ुशी कब मिलेगी?" (query: khush kaise rahe) | "ख़ुशी का इंतज़ार… आज ख़त्म करो" / "सब कुछ पाकर भी ख़ुशी क्यों नहीं?" |
 Later verse episodes: each chapter's verses are grouped under one of the real queries above (e.g. ch1 1.11 "जैसा मानो
 वैसा होता है" → overthinking/negative thoughts; ch15 sky-and-clouds → man shant kaise kare).

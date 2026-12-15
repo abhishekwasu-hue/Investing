@@ -16,7 +16,7 @@ Owner's request (14 Dec 2026):
 | Block | Episodes | Content |
 |---|---|---|
 | A. कथा | 1–3 | 1. अष्टावक्र का जन्म और शाप; पिता की हार; सत्य का पता चलना. 2. जनक के यज्ञ के द्वार पर: द्वारपाल और जनक की पहेलियाँ. 3. बंदी से शास्त्रार्थ, पिता की वापसी, समंगा नदी |
-| B. परिचय | 4–10 | ग्रंथ परिचय; साक्षी (7 रोज़मर्रा के उदाहरण); रस्सी-साँप; सागर-लहर; आकाश-घट; बंध-मोक्ष; वासना और कर्तृत्व |
+| B. परिचय | 4–10 (ep4 = ग्रंथ परिचय + verses 1.1–1.4, because the introduction alone is too short for 15 minutes; verse episodes later continue from 1.5) | ग्रंथ परिचय; साक्षी (7 रोज़मर्रा के उदाहरण); रस्सी-साँप; सागर-लहर; आकाश-घट; बंध-मोक्ष; वासना और कर्तृत्व |
 | C. श्लोक | 11–210 | All 298 verses, about 1–2 verses per episode (chapter 18 takes about 65 episodes). Each episode has: verse recitation → meaning → explanation → everyday examples → "स्वयं करके देखें" practice → recap |
 
 ## Production stack (provisional default; owner to confirm)

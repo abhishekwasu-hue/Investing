@@ -56,13 +56,17 @@ for i, d in enumerate(durs):
          "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(c)])
 
 # 4 join clips with 1 s crossfades
-XF = 1.0; cur = W / "c000.mp4"; off = durs[0] + 1.0 - XF
-for i in range(1, len(durs)):
-    nxt = W / f"j{i:03d}.mp4"
-    if not nxt.exists():
-        run(["ffmpeg", "-y", "-i", str(cur), "-i", str(W / f"c{i:03d}.mp4"), "-filter_complex",
-             f"[0][1]xfade=transition=fade:duration={XF}:offset={off:.3f},format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(nxt)])
-    cur = nxt; off += durs[i] + 1.0 - XF
+# one ffmpeg pass (chained per-pair re-encoding was O(n^2) and took ~1 h per episode)
+XF = 1.0; cur = W / "joined.mp4"
+if not cur.exists():
+    ins = sum((["-i", str(W / f"c{i:03d}.mp4")] for i in range(len(durs))), [])
+    g, prev, off = [], "[0:v]", durs[0] + 1.0 - XF
+    for i in range(1, len(durs)):
+        lab = f"[x{i}]"
+        g.append(f"{prev}[{i}:v]xfade=transition=fade:duration={XF}:offset={off:.3f}{lab}")
+        prev = lab; off += durs[i] + 1.0 - XF
+    g.append(f"{prev}format=yuv420p[v]")
+    run(["ffmpeg", "-y", *ins, "-filter_complex", ";".join(g), "-map", "[v]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(cur)])
 
 # 5 narration track aligned with the scene starts, plus subtitles
 starts = []; t = 0.0

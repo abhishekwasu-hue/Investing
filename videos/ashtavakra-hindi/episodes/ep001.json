@@ -17,6 +17,21 @@
   },
   {
    "emo": "wonder",
+   "img": "an ancient Indian palm-leaf manuscript open on a low wooden stand beside an oil lamp, Sanskrit script, warm glow, close up",
+   "text": "पहले जान लें, अष्टावक्र गीता है क्या। यह राजा जनक और ऋषि अष्टावक्र का संवाद है। इसमें बीस अध्याय हैं, और कुल दो सौ अट्ठानवे श्लोक। इसे अष्टावक्र संहिता भी कहते हैं।"
+  },
+  {
+   "emo": "wonder",
+   "img": "{JANAKA} sitting humbly on the floor with folded hands before {ASHTAVAKRA} who sits on a low wooden seat, inside a wooden palace room, oil lamps",
+   "text": "ग्रंथ एक प्रश्न से शुरू होता है। राजा जनक पूछते हैं: हे प्रभो, मनुष्य को ज्ञान कैसे प्राप्त होता है? मुक्ति कैसे होगी? और वैराग्य कैसे प्राप्त होता है? एक राजा, और तीन प्रश्न।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} seated in meditation with a serene face, soft golden light radiating, five elements around him: earth, water, fire, wind and open sky",
+   "text": "और अष्टावक्र का उत्तर सीधा है। तुम पृथ्वी नहीं हो, जल नहीं हो, अग्नि नहीं हो, वायु नहीं हो, और आकाश भी नहीं हो। मुक्ति के लिए, स्वयं को इन सबका साक्षी, चैतन्यरूप आत्मा जानो। पर यह उपदेश देने वाला बालक कौन था? चलिए, उसकी कहानी शुरू से सुनते हैं।"
+  },
+  {
+   "emo": "wonder",
    "img": "{PANDAVAS} walking with {LOMASHA} through a deep ancient Indian forest along a river, morning mist, sunbeams through trees",
    "text": "यह कथा महाभारत के वनपर्व में आती है। पांडव वनवास में थे। महर्षि लोमश के साथ वे पवित्र तीर्थों की यात्रा कर रहे थे। घने जंगल, बहती नदियाँ, और ऋषियों के शांत आश्रम।"
   },
@@ -176,6 +191,36 @@
    "text": "और इस तरह, मामा और भांजा, जनक के भव्य यज्ञ की ओर चल पड़े। एक बारह साल का बालक, जिसका शरीर आठ जगह से टेढ़ा था... उसी दरबार की ओर जा रहा था, जहाँ उसके पिता हारे थे।"
   },
   {
+   "emo": "reflect",
+   "img": "{ASHTAVAKRA} sitting peacefully by a river at dawn, calm face, reflection on still water",
+   "text": "अब एक प्रश्न। अष्टावक्र आगे कहेंगे: तुम साक्षी हो। पर साक्षी होना, यानी क्या? यह शब्दों से तुरंत समझ नहीं आता। इसलिए दो छोटे उदाहरण देखते हैं।"
+  },
+  {
+   "emo": "wonder",
+   "img": "an ancient open-air shadow puppet show at night, a large white cloth screen lit by oil lamps, dramatic shadow figures of battle and fire on the screen, villagers watching",
+   "text": "पहला उदाहरण, सिनेमा का पर्दा। पर्दे पर आग लगती है, बाढ़ आती है, युद्ध होता है। कोई रोता है, कोई हँसता है। पर फ़िल्म ख़त्म होने पर पर्दे को देखिए। वह न जला, न भीगा, न फटा। सारे दृश्य पर्दे पर ही घटे, फिर भी पर्दे को कुछ नहीं हुआ।"
+  },
+  {
+   "emo": "calm",
+   "img": "the same large white cloth screen now empty and softly glowing in the night, calm and still, oil lamps around",
+   "text": "पर्दा है साक्षी, यानी आपका सच्चा मैं। और पर्दे के चित्र हैं, विचार, भावनाएँ, सुख और दुःख। हमारी भूल बस इतनी है, कि हम ख़ुद को पर्दा न मानकर, पर्दे का कोई पात्र मान लेते हैं। फिर उस पात्र का दुःख, हमें अपना दुःख लगता है।"
+  },
+  {
+   "emo": "wonder",
+   "img": "vast sky over an ancient Indian landscape with dark monsoon clouds and lightning on one side and clear blue sky on the other, river below",
+   "text": "दूसरा उदाहरण, आकाश और बादल। आकाश में काले बादल आते हैं, बिजलियाँ चमकती हैं, वर्षा होती है। फिर बादल चले जाते हैं। क्या आकाश कभी गीला होता है? क्या कभी काला होता है? नहीं। बादल आते-जाते हैं, पर आकाश वैसा ही रहता है।"
+  },
+  {
+   "emo": "wonder",
+   "img": "a person sleeping peacefully on a straw mat in an ancient thatched hut at night, above him a dreamlike translucent vision of a tiger chasing a man through a forest, moonlight",
+   "text": "और एक तीसरा उदाहरण, स्वप्न। स्वप्न में बाघ पीछा करता है। आप दौड़ते हैं, पसीना छूटता है, दिल धड़कता है। फिर नींद खुल जाती है। बाघ था ही नहीं। पर स्वप्न देखने वाली चेतना, आरंभ से अंत तक वहीं थी। वही चेतना, जागते हुए भी है।"
+  },
+  {
+   "emo": "tender",
+   "img": "{ASHTAVAKRA} smiling gently, looking up at a clear sky after rain, rainbow, fresh green forest",
+   "text": "अष्टावक्र के जीवन पर भी काले बादल आए। टेढ़ा शरीर, पिता का वियोग, लोगों की हँसी। पर वे बादल थे, आकाश नहीं। अगली बार मन उदास हो, तो कहिए नहीं कि मैं उदास हूँ। कहिए, उदासी का एक बादल आया है। और फ़र्क़ महसूस कीजिए।"
+  },
+  {
    "emo": "calm",
    "img": "{ASHRAM} at sunset, peaceful river, birds flying home",
    "text": "आज की कथा को संक्षेप में याद करें। एक, पिता के शाप से अष्टावक्र आठ जगह से टेढ़े पैदा हुए। दो, उनके पिता कहोड, जनक के दरबार में बंदी से हारे। तीन, बारह वर्ष की आयु में अष्टावक्र को सच पता चला। और चार, वे श्वेतकेतु के साथ जनक के यज्ञ की ओर चल पड़े।"
@@ -184,6 +229,11 @@
    "emo": "reflect",
    "img": "a single lotus blooming on calm water at dawn, soft mist",
    "text": "आज के लिए एक छोटा सा चिंतन। अष्टावक्र का शरीर टेढ़ा था, पर उनकी पहचान उनका शरीर नहीं थी। हम भी अक्सर खुद को अपने शरीर, अपनी कमियों, या दूसरों के कहे शब्दों से पहचानते हैं। आज एक बार रुककर, अपने आप से पूछिए: क्या मैं सचमुच वही हूँ, जो लोग मेरे बारे में कहते हैं?"
+  },
+  {
+   "emo": "calm",
+   "img": "a calm person meditating with closed eyes by a riverbank at dawn, leaves floating on the gently flowing water, soft mist",
+   "text": "और एक छोटा सा अभ्यास। दो मिनट आँखें बंद करके बैठिए। साँस को देखिए... शरीर की संवेदनाओं को देखिए। विचार आएँ, तो आने दीजिए। जैसे नदी किनारे बैठकर, पानी में तैरते पत्ते देखते हैं, वैसे ही उन्हें देखिए। फिर धीरे से पूछिए: यह सब कौन देख रहा है?"
   },
   {
    "emo": "thrill",

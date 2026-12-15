@@ -38,3 +38,11 @@ photo), no fixed character descriptions, SD1.5 at 768x432 produced modern photos
 - SDXL base 1.0 (openrail++) + SDXL-Lightning 8-step LoRA (openrail++), run locally on CPU.
 - Public-domain artworks from Wikimedia Commons may be used where they exist (e.g. "Ashtavakra.jpg", Patna watercolour,
   early 19th c., British Museum 1880,0.2073 — PD tag to be verified on the file page before use).
+
+## 5. Test log (ep001 samples)
+- v1 test (guidance 0, no negative): good period style, but turbans, white marble pillars, children missing,
+  a goddess figure in the "unborn child" scene.
+- v2 test (guidance 2 + negative prompt, weighted "(12-year-old Indian boy)1.4"): turbans gone, boys appear,
+  hut scene correct. Multi-person contact poses (child on a lap) still unreliable -> keep compositions simple.
+- Production: 2 candidates per scene (seeds 1000 and 2000); the better one is picked by visual review.
+- Speed on this 4-core CPU: ~60 s per 1216x688 image at guidance 2.

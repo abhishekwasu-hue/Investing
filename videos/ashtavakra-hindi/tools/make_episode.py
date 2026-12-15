@@ -1,20 +1,24 @@
 """Builds one Hindi episode video from episodes/epNNN.json.
-usage: python3 tools/make_episode.py 1 [--voice hf_alpha] [--speed 0.88]
-Steps: TTS per scene (Kokoro, Apache-2.0) -> images per scene (SD1.5+LCM on CPU, or a title card) ->
+usage: python3 tools/make_episode.py 1 [--tts parler --speaker Divya | --tts kokoro --voice hf_alpha --speed 0.88]
+Steps: TTS per scene (Indic Parler-TTS with per-scene emotion, or Kokoro; both Apache-2.0) ->
+images per scene (SDXL + Lightning, openrail++, via tools/gen_images_sdxl.py and VISUAL_BIBLE.md; or a title card) ->
 Ken Burns clips -> crossfades -> narration + soft generated drone -> burned Hindi subtitles + .srt -> MP4 1080p."""
 import argparse, json, os, subprocess, textwrap
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("ep", type=int); ap.add_argument("--voice", default="hf_alpha"); ap.add_argument("--speed", type=float, default=0.88)
-ap.add_argument("--steps", type=int, default=6); ap.add_argument("--burn-subs", action="store_true", help="burn subtitles (needs libass with Devanagari shaping)"); A = ap.parse_args()
+ap.add_argument("--tts", default="parler"); ap.add_argument("--speaker", default="Divya"); ap.add_argument("--burn-subs", action="store_true", help="burn subtitles (needs libass with Devanagari shaping)"); A = ap.parse_args()
 E = json.load(open(R / f"episodes/ep{A.ep:03d}.json")); W = R / f"work/ep{A.ep:03d}"; W.mkdir(parents=True, exist_ok=True)
 OUT = R / "output"; OUT.mkdir(exist_ok=True)
 def run(c): subprocess.run(c, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 # 1 narration
 import soundfile as sf, numpy as np
-from kokoro_onnx import Kokoro
-k = Kokoro(str(R / "voices/model.onnx"), str(R / "voices/voices-hi.npz"))
+if A.tts == "parler":
+    subprocess.run([os.environ["PARLER_PY"], str(R / "tools/tts_parler.py"), str(R / f"episodes/ep{A.ep:03d}.json"), str(W), "--speaker", A.speaker], check=True)
+else:
+    from kokoro_onnx import Kokoro
+    k = Kokoro(str(R / "voices/model.onnx"), str(R / "voices/voices-hi.npz"))
 durs = []
 for i, s in enumerate(E["scenes"]):
     wav = W / f"n{i:03d}.wav"
@@ -25,38 +29,30 @@ for i, s in enumerate(E["scenes"]):
     durs.append(sf.info(wav).duration)
 
 # 2 images
-pipe = None
-def gen(prompt, path, seed):
-    global pipe
-    import torch
-    if pipe is None:
-        from diffusers import StableDiffusionPipeline, LCMScheduler
-        torch.set_num_threads(os.cpu_count())
-        pipe = StableDiffusionPipeline.from_pretrained("stable-diffusion-v1-5/stable-diffusion-v1-5", torch_dtype=torch.float32, safety_checker=None)
-        pipe.scheduler = LCMScheduler.from_config(pipe.scheduler.config)
-        pipe.load_lora_weights("latent-consistency/lcm-lora-sdv1-5"); pipe.fuse_lora()
-    neg = "border, frame, picture frame, text, watermark, deformed, ugly, blurry, extra limbs, modern clothes"
-    img = pipe(prompt, negative_prompt=neg, num_inference_steps=A.steps, guidance_scale=1.5, width=768, height=432, generator=torch.manual_seed(seed)).images[0]
-    img.save(path)
 def title_card(path):
     html = W / "title.html"
     html.write_text(f"""<!doctype html><html><head><meta charset=utf-8><style>body{{margin:0;width:1920px;height:1080px;background:radial-gradient(circle at 50% 35%,#FFE27A,#F7A93B 35%,#B8501A 75%,#5A2A00);font-family:'Noto Sans Devanagari';color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}}
 .om{{font-family:'Noto Serif Devanagari';font-size:200px;line-height:1}}.t{{font-size:110px;font-weight:700;text-shadow:0 6px 24px #0008}}.s{{font-size:52px;margin-top:20px;max-width:1500px;text-shadow:0 4px 16px #0008}}</style></head>
 <body><div class=om>ॐ</div><div class=t>अष्टावक्र गीता</div><div class=s>{E['title'].split('|')[-1].strip()}</div></body></html>""")
     run(["node", "/home/user/Investing/digital-product-factory/tools/render.js", "png", str(html), str(path), "1920", "1080"])
+subprocess.run(["python3", str(R / "tools/gen_images_sdxl.py"), str(R / f"episodes/ep{A.ep:03d}.json"), str(W), "--seed", str(1000 * A.ep)], check=True)
 for i, s in enumerate(E["scenes"]):
     p = W / f"i{i:03d}.png"
-    if not p.exists():
-        title_card(p) if s["img"] == "title" else gen(s["img"] + ", cinematic composition, 16:9", p, 1000 * A.ep + i)
+    if not p.exists() and s["img"] == "title":
+        title_card(p)
 
 # 3 clips with slow zoom (Ken Burns), 1920x1080, 30 fps
 FPS = 30
 for i, d in enumerate(durs):
     c = W / f"c{i:03d}.mp4"
     if c.exists(): continue
-    n = int((d + 1.0) * FPS); z = "1.0+0.0006*on" if i % 2 == 0 else "1.15-0.0006*on"
+    n = int((d + 1.0) * FPS); m = i % 4
+    z, x, y = [(f"1.0+0.15*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
+               (f"1.15-0.15*on/{n}", "iw/2-(iw/zoom/2)", "ih/2-(ih/zoom/2)"),
+               ("1.12", f"(iw-iw/zoom)*on/{n}", "ih/2-(ih/zoom/2)"),
+               ("1.12", f"(iw-iw/zoom)*(1-on/{n})", "ih/2-(ih/zoom/2)")][m]
     run(["ffmpeg", "-y", "-loop", "1", "-i", str(W / f"i{i:03d}.png"), "-vf",
-         f"scale=3840:2160:flags=lanczos,zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1920x1080:fps={FPS},format=yuv420p",
+         f"scale=3840:2160:flags=lanczos,zoompan=z='{z}':x='{x}':y='{y}':d={n}:s=1920x1080:fps={FPS},format=yuv420p",
          "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(c)])
 
 # 4 join clips with 1 s crossfades

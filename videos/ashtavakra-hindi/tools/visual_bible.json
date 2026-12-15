@@ -1,17 +1,17 @@
 {
- "style": ", classical Indian oil painting in the style of Raja Ravi Varma, rich warm colours, soft chiaroscuro lighting, detailed realistic faces, ancient Vedic India, cinematic composition, masterpiece",
- "negative": "modern clothes, shirt, turban, dome, mughal arch, islamic architecture, marble palace, car, electric light, text, letters, watermark, signature, frame, border, photograph, 3d render, cartoon, anime, deformed, extra fingers, extra limbs, bad hands, blurry, lowres",
+ "style": ", classical Indian oil painting in the style of Raja Ravi Varma, rich warm colours, soft chiaroscuro lighting, detailed realistic faces, ancient Vedic India, men bare-chested in draped unstitched cloth, cinematic composition, masterpiece",
+ "negative": "turban, pagdi, dome, arch, arched doorway, mughal architecture, islamic architecture, marble, white stone pillars, stitched shirt, kurta, robe, goddess, halo, modern clothes, car, electric light, text, letters, watermark, signature, frame, border, photograph, 3d render, cartoon, anime, deformed, extra fingers, extra limbs, bad hands, blurry, lowres",
  "chars": {
-  "ASHTAVAKRA": "a 12-year-old Indian boy sage Ashtavakra with a thin body bent and crooked at the knees, back and arms, radiant calm eyes, shaven head with a small tuft, sacred thread, ochre dhoti, rudraksha beads",
+  "ASHTAVAKRA": "(a thin 12-year-old Indian boy)1.4 sage Ashtavakra with a bent crooked body leaning on a wooden staff, radiant calm eyes, shaven head with a small tuft, sacred thread, ochre dhoti, rudraksha beads",
   "JANAKA": "King Janaka, a middle-aged Indian king with a short black beard, golden crown, white silk uttariya, gold armlets and necklace, gentle wise face",
   "UDDALAKA": "sage Uddalaka, an old Indian sage with a long white beard and white matted hair bun, ochre cloth, sacred thread",
   "KAHODA": "Kahoda, a young thin Indian brahmin scholar with a short black beard, bare chest, white dhoti, sacred thread",
   "SUJATA": "Sujata, a young Indian woman in a simple ochre sari draped in ancient style, gentle face, long black hair in a bun",
-  "SHVETAKETU": "Shvetaketu, a 12-year-old Indian boy with a straight body, shaven head with a small tuft, white dhoti, sacred thread",
+  "SHVETAKETU": "(a 12-year-old Indian boy)1.4 Shvetaketu with a straight body, shaven head with a small tuft, white dhoti, sacred thread",
   "VANDIN": "Vandin, a tall proud Indian court scholar with a stern face and black beard, white and gold draped garments",
-  "PANDAVAS": "the five Pandava princes in forest exile wearing simple ochre draped garments, carrying bows",
+  "PANDAVAS": "the five Pandava princes in forest exile, bare-chested with simple ochre draped cloth, long black hair tied in a top knot, carrying bows",
   "LOMASHA": "sage Lomasha, a very old Indian sage with a long white beard and matted hair, ochre bark cloth",
   "ASHRAM": "an ancient Indian forest hermitage with thatched huts, a giant banyan tree, a river and a small square brick fire altar",
-  "HALL": "a grand ancient Indian sacrificial hall with tall carved wooden pillars, wooden roof, square brick fire altars with flames, brahmin priests in white"
+  "HALL": "a grand ancient Indian sacrificial hall with (tall carved dark wooden pillars)1.3, wooden roof, square brick fire altars with flames, brahmin priests in white"
  }
 }

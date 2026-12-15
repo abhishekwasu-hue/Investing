@@ -39,6 +39,7 @@ def main():
     ap.add_argument("--prompts", action="store_true")
     ap.add_argument("--only", default="")
     ap.add_argument("--seed", type=int, default=7)
+    ap.add_argument("--cfg", type=float, default=2.0)
     ap.add_argument("--w", type=int, default=1216); ap.add_argument("--h", type=int, default=688)
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
@@ -56,11 +57,17 @@ def main():
         if os.path.exists(dst):
             continue
         t = time.time()
-        pe, pooled = comp([expand(p), VB["negative"]])
-        pe, ne = comp.pad_conditioning_tensors_to_same_length([pe[0:1], pe[1:2]])
-        im = pipe(prompt_embeds=pe, pooled_prompt_embeds=pooled[0:1], negative_prompt_embeds=ne,
-                  negative_pooled_prompt_embeds=pooled[1:2], num_inference_steps=8, guidance_scale=0,
-                  width=a.w, height=a.h, generator=torch.Generator().manual_seed(a.seed)).images[0]
+        if a.cfg > 1:
+            pe, pp = comp(expand(p)); ne, npool = comp(VB["negative"]); ez, _ = comp("")
+            while ne.shape[1] < pe.shape[1]: ne = torch.cat([ne, ez], 1)     # pad with empty-prompt chunks (77 tokens)
+            while pe.shape[1] < ne.shape[1]: pe = torch.cat([pe, ez], 1)
+            im = pipe(prompt_embeds=pe, pooled_prompt_embeds=pp, negative_prompt_embeds=ne,
+                      negative_pooled_prompt_embeds=npool, num_inference_steps=8, guidance_scale=a.cfg,
+                      width=a.w, height=a.h, generator=torch.Generator().manual_seed(a.seed)).images[0]
+        else:
+            pe, pooled = comp(expand(p))
+            im = pipe(prompt_embeds=pe, pooled_prompt_embeds=pooled, num_inference_steps=8, guidance_scale=0,
+                      width=a.w, height=a.h, generator=torch.Generator().manual_seed(a.seed)).images[0]
         im.save(dst)
         print(name, round(time.time() - t), "s", flush=True)
 

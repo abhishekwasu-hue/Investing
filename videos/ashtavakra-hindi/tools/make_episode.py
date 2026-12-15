@@ -7,7 +7,8 @@ import argparse, json, os, subprocess, textwrap
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 ap = argparse.ArgumentParser(); ap.add_argument("ep", type=int); ap.add_argument("--voice", default="hf_alpha"); ap.add_argument("--speed", type=float, default=0.88)
-ap.add_argument("--tts", default="parler"); ap.add_argument("--speaker", default="Divya"); ap.add_argument("--burn-subs", action="store_true", help="burn subtitles (needs libass with Devanagari shaping)"); A = ap.parse_args()
+ap.add_argument("--tts", default="parler"); ap.add_argument("--speaker", default=""); ap.add_argument("--burn-subs", action="store_true", help="burn subtitles (needs libass with Devanagari shaping)"); A = ap.parse_args()
+A.speaker = A.speaker or ("Divya" if A.ep % 2 else "Rani")   # owner: some episodes Divya, some Rani (odd/even split)
 E = json.load(open(R / f"episodes/ep{A.ep:03d}.json")); W = R / f"work/ep{A.ep:03d}"; W.mkdir(parents=True, exist_ok=True)
 OUT = R / "output"; OUT.mkdir(exist_ok=True)
 def run(c): subprocess.run(c, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)

@@ -22,13 +22,15 @@ Owner's request (14 Dec 2026):
 ## Production stack (provisional default; owner to confirm)
 | Part | Provisional choice | Licence / note |
 |---|---|---|
-| Voice | Kokoro-82M (female Hindi voices hf_alpha / hf_beta), run offline | Apache-2.0: commercial use allowed. The Piper Hindi voices are CC BY-NC-SA (non-commercial), so they are not used. |
+| Voice | ai4bharat/indic-parler-tts, female speakers Divya and Rani, per-scene emotion prompts, run offline (v2). Kokoro-82M hf_alpha kept as fallback | Both Apache-2.0: commercial use allowed. The Piper Hindi voices are CC BY-NC-SA (non-commercial), so they are not used. |
 | Images | Stable Diffusion 1.5 + LCM, run on CPU: Indian painting style scenes of Ashtavakra, Janaka, the ashram and the yajna | CreativeML OpenRAIL-M: commercial use allowed, with use restrictions. Quality is limited on CPU; a paid image service is an owner cost decision. |
 | Video | ffmpeg, 1920×1080: slow pan/zoom on each image, synced to narration segments; Hindi subtitles burned in plus a separate .srt; gentle background drone | — |
 | Upload | The owner's YouTube channel | Needs the owner's account; nothing is uploaded from here |
 
 ## Open decisions (owner)
-1. Voice: **hf_alpha chosen by the owner (14 Dec 2026).**
+1. Voice: hf_alpha chosen first (14 Dec 2026); after the pilot the owner found it flat ("पुस्तक वाचल्यासारखा").
+   **v2 (15 Dec 2026): owner approved both Divya and Rani — "काही व्हिडिओ दिव्याचे, काही राणीचे".**
+   Split used (provisional, owner may change): odd episodes = Divya, even episodes = Rani.
 2. Images: the free CPU model (limited quality), or a paid image service (cost).
 3. Storage and delivery: 210 × 15 minutes ≈ 50 hours of video, about 20–40 GB. This is too large for git. Proposed: deliver the files episode by episode, or upload to the owner's Google Drive or YouTube with the owner's account.
 4. The background music source must be licence-clear. Default: a generated tanpura-style drone (no third-party music).

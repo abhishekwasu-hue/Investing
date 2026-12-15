@@ -1,0 +1,213 @@
+{
+ "episode": 3,
+ "title": "अष्टावक्र गीता | भाग 3: तेरहवीं संख्या — बंदी से शास्त्रार्थ और पिता की वापसी",
+ "source": "Mahabharata, Vana Parva, Section 134 (Ganguli translation, public domain). Verse 1.11 and witness example 7 (traffic jam) from the reviewed Hindi book (manuscript_hi/ch01.md, 00e). Visual rules: VISUAL_BIBLE.md",
+ "version": 2,
+ "yt_title": "हालात से हार गए हैं? | जहाँ पिता हारे, वहीं 12 साल का बेटा जीता | अष्टावक्र गीता भाग 3",
+ "thumb": {
+  "img": "a thin Indian boy with a shaven head standing victorious in a grand ancient wooden hall, an old defeated scholar with bowed head before him, dramatic golden light from above",
+  "imgB": "a beautiful elegant young Indian woman, graceful face, large expressive kohl-lined eyes looking straight at the viewer, gold jewellery, fully draped in a traditional silk saree in ancient style, soft warm rim light, dark background, portrait from the shoulders up, the woman placed on the left third of the frame, empty dark space on the right, determined hopeful expression",
+  "A": {
+   "l1": "जहाँ पिता हारे...",
+   "l2": "वहीं बेटा जीता",
+   "hl": "हारे"
+  },
+  "B": {
+   "l1": "हालात आपकी",
+   "l2": "किस्मत नहीं हैं",
+   "hl": "किस्मत"
+  }
+ },
+ "scenes": [
+  {
+   "emo": "reflect",
+   "img": "a tired young Indian man sitting alone by a river at dusk with his head in his hands, an ancient village behind him, melancholic warm light",
+   "text": "क्या आपको कभी लगा है, कि आपके हालात ही आपकी किस्मत हैं? ग़रीब घर, कमज़ोर शरीर, या माता-पिता जो ख़ुद ज़िंदगी में हार गए... और मन कहता है, मैं भी कुछ नहीं कर पाऊँगा। अगर ऐसा लगता है, तो यह वीडियो आपके लिए है। इसके अंत तक, आपको इसका उत्तर मिल जाएगा।"
+  },
+  {
+   "emo": "thrill",
+   "img": "{ASHTAVAKRA} and {VANDIN} facing each other in the centre of {HALL}, the whole assembly watching in silence, dramatic tension",
+   "text": "एक बालक, जिसके पिता इसी सभा में हारकर जल में डुबो दिए गए थे। जिसका शरीर आठ जगह से टेढ़ा था। आज वही बालक, उसी सभा में, उसी विद्वान के सामने खड़ा है, जिसने उसके पिता को हराया था।"
+  },
+  {
+   "emo": "calm",
+   "img": "title",
+   "text": "नमस्कार। अष्टावक्र गीता की इस श्रृंखला के तीसरे भाग में आपका स्वागत है। आज की कथा महाभारत के वनपर्व, अध्याय एक सौ चौंतीस से है। आज वह शास्त्रार्थ होगा, जिसकी चर्चा युगों तक होती रही।"
+  },
+  {
+   "emo": "calm",
+   "img": "the great wooden doors of {HALL} opening wide, golden light flooding out, {ASHTAVAKRA} stepping in, scholars turning to look",
+   "text": "पिछले भाग में, द्वार पर अष्टावक्र को रोका गया। पर उन्होंने कहा, बाल सफ़ेद होने से कोई वृद्ध नहीं होता। राजा जनक ने पहेलियाँ पूछीं, और हर उत्तर सुनकर कहा, मैं तुम्हें बालक नहीं, परिपक्व पुरुष मानता हूँ। और उन्होंने प्रवेश दे दिया।"
+  },
+  {
+   "emo": "wonder",
+   "img": "{ASHTAVAKRA} searching across a huge crowded assembly of kings and scholars in {HALL}, a white swan on a vast lake as a dreamy overlay",
+   "text": "अब अष्टावक्र सभा के बीच खड़े थे। चारों ओर राजा, मंत्री, विद्वान। उन्होंने कहा: हे राजन, शक्तिशाली राजाओं की इस सभा में, मुझे वाद-विवाद करने वालों का मुखिया बंदी दिखाई नहीं दे रहा। मैं उसे वैसे ही ढूँढ रहा हूँ, जैसे कोई विशाल जलाशय में हंस को ढूँढता है।"
+  },
+  {
+   "emo": "thrill",
+   "img": "a full blazing sacrificial fire roaring upward in a dark hall, and the shadow of a sleeping tiger nearby, symbolic dramatic painting",
+   "text": "फिर उन्होंने सीधे बंदी को ललकारा: हे बंदी, तुम स्वयं को सबसे बड़ा वाद-विवादी मानते हो। पर मेरे सामने तुम नदी की धारा की तरह बह नहीं पाओगे। मैं पूरी तरह धधकती अग्नि के समान हूँ। मेरे सामने चुप रहो, बंदी! सोए हुए बाघ को मत जगाओ!"
+  },
+  {
+   "emo": "tense",
+   "img": "a weak man striking a huge rocky mountain with his fist, his hand hurt, the mountain untouched, symbolic ancient Indian painting",
+   "text": "और उन्होंने एक उपमा दी: जो कमज़ोर मनुष्य, अपने बल के घमंड में, पर्वत पर प्रहार करता है, उसके केवल हाथ और नाखून घायल होते हैं। पर्वत पर कोई घाव नहीं होता।"
+  },
+  {
+   "emo": "thrill",
+   "img": "{VANDIN} stepping forward proudly into the centre of {HALL}, arms crossed, a confident cold smile, scholars watching",
+   "text": "सभा में सन्नाटा छा गया। और तब अष्टावक्र गरजे: तुम मेरे प्रश्नों का उत्तर दो, और मैं तुम्हारे प्रश्नों का उत्तर दूँगा! बंदी आगे आया। शास्त्रार्थ शुरू हुआ।"
+  },
+  {
+   "emo": "wonder",
+   "img": "a single sun shining over the world, one fire burning in many shapes, symbolic cosmic ancient Indian painting",
+   "text": "नियम ऐसा बना, कि दोनों बारी-बारी से एक-एक संख्या लेकर, उस संख्या से जुड़े सत्य बोलेंगे। बंदी ने एक से शुरुआत की: एक ही अग्नि अनेक रूपों में प्रज्वलित होती है। एक ही सूर्य सारे जगत को प्रकाश देता है। एक ही वीर इंद्र, शत्रुओं का नाश करता है। और एक ही यम, पितरों के स्वामी हैं।"
+  },
+  {
+   "emo": "calm",
+   "img": "close portrait of {ASHTAVAKRA} answering calmly with a gentle smile, golden light",
+   "text": "अष्टावक्र ने दो पर उत्तर दिया: इंद्र और अग्नि, दो मित्र, सदा साथ चलते हैं। दो देवर्षि हैं, नारद और पर्वत। अश्विनीकुमार जुड़वाँ हैं, यानी दो। रथ के पहिए दो होते हैं। और पति-पत्नी, विधाता के विधान से, दो मिलकर साथ रहते हैं।"
+  },
+  {
+   "emo": "wonder",
+   "img": "three Vedic priests performing a sacrifice at three fires, ancient Indian painting, warm light",
+   "text": "बंदी ने तीन पर कहा: कर्मों से तीन प्रकार के प्राणी जन्म लेते हैं। तीनों वेद मिलकर वाजपेय यज्ञ करते हैं। और तीन ही दिव्य ज्योतियाँ हैं। अष्टावक्र ने चार पर कहा: ब्राह्मणों के चार आश्रम हैं। चार दिशाएँ हैं। और गाय के पैर भी चार होते हैं।"
+  },
+  {
+   "emo": "thrill",
+   "img": "the two debaters speaking rapidly in turn in {HALL}, the assembly leaning forward, tension rising, dramatic light",
+   "text": "और फिर गति बढ़ती गई। पाँच, छह, सात। बंदी ने पाँच अग्नियाँ गिनाईं। अष्टावक्र ने छह ऋतुएँ, जो काल के चक्र की हैं, और छह इंद्रियाँ। बंदी ने सात ऋषि, और वीणा के सात तार।"
+  },
+  {
+   "emo": "thrill",
+   "img": "close up of {VANDIN} speaking with sweat on his brow, eyes narrowed, dramatic firelight",
+   "text": "आठ पर अष्टावक्र ने कहा: देवताओं में आठ वसु हैं, और यज्ञ के खंभे, यानी यूप, के आठ कोण होते हैं। नौ पर बंदी: बृहती छंद के एक चरण में नौ अक्षर होते हैं, और गणना के अंक भी नौ ही होते हैं।"
+  },
+  {
+   "emo": "thrill",
+   "img": "{ASHTAVAKRA} raising his hand while speaking with blazing confidence, the assembly spellbound, {HALL}",
+   "text": "दस पर अष्टावक्र: दस दिशाएँ हैं। दस सौ मिलकर एक हज़ार होते हैं। और स्त्री दस महीने गर्भ धारण करती है। ग्यारह पर बंदी: देवताओं में ग्यारह रुद्र हैं। और बारह पर अष्टावक्र: बारह महीने मिलकर एक वर्ष बनता है, और विद्वानों के अनुसार, आदित्य भी बारह हैं।"
+  },
+  {
+   "emo": "tense",
+   "img": "{VANDIN} beginning to speak, then faltering, his mouth half open, a deep silence in {HALL}, dramatic shadows",
+   "text": "और अब आई, तेरहवीं संख्या। बंदी बोला: त्रयोदशी तिथि को सबसे शुभ माना जाता है। पृथ्वी पर तेरह द्वीप हैं... और बस। बंदी रुक गया। श्लोक का आधा भाग ही बोल पाया। आगे शब्द नहीं निकले।"
+  },
+  {
+   "emo": "excite",
+   "img": "{ASHTAVAKRA} completing the verse with a radiant face, light around him, the assembly rising in amazement, {HALL}",
+   "text": "पूरी सभा साँस रोके देख रही थी। और तब, अष्टावक्र ने वह श्लोक पूरा कर दिया! उन्होंने कहा: तेरह यज्ञों के अधिष्ठाता केशी हैं, और तेरह को, वेद के लंबे छंद, यानी अतिछंद, अपने में समा लेते हैं।"
+  },
+  {
+   "emo": "excite",
+   "img": "{VANDIN} sitting silent and pensive with his head bowed, the whole assembly erupting in joy, brahmins with joined hands approaching {ASHTAVAKRA}, {HALL}",
+   "text": "बंदी चुप। सिर झुकाए, विचार में डूबा। और अष्टावक्र बोल रहे थे। यह देखकर, पूरी सभा में भारी कोलाहल मच गया! ब्राह्मण प्रसन्न होकर, हाथ जोड़कर, अष्टावक्र के पास आए, और उनका सम्मान करने लगे।"
+  },
+  {
+   "emo": "tense",
+   "img": "{ASHTAVAKRA} pointing sternly at {VANDIN}, guards approaching, {JANAKA} watching gravely from his throne",
+   "text": "पर अष्टावक्र भूले नहीं थे, कि यहीं उनके पिता डुबोए गए थे। उन्होंने कहा: इससे पहले यह मनुष्य, ब्राह्मणों को शास्त्रार्थ में हराकर, जल में फेंक देता था। आज बंदी की भी वही गति हो। इसे पकड़ो, और जल में डुबो दो!"
+  },
+  {
+   "emo": "wonder",
+   "img": "{VANDIN} speaking calmly with folded hands, a mysterious blue ocean light glowing behind him, {HALL}",
+   "text": "और तब, बंदी ने एक ऐसा रहस्य खोला, जिसकी किसी को कल्पना नहीं थी। उसने कहा: हे जनक, मैं राजा वरुण का पुत्र हूँ। आपके यज्ञ के साथ ही, वहाँ भी बारह वर्ष का एक यज्ञ आरंभ हुआ है। इसीलिए मैंने श्रेष्ठ ब्राह्मणों को वहाँ भेजा था। वे वरुण का यज्ञ देखने गए हैं।"
+  },
+  {
+   "emo": "excite",
+   "img": "a vast ocean with luminous blue waves, figures of many brahmins rising out of the water in divine light, mystical painting",
+   "text": "और बंदी ने कहा: देखो! वे लौट रहे हैं! मैं पूज्य अष्टावक्र को प्रणाम करता हूँ, जिनकी कृपा से आज मैं अपने पिता से मिलूँगा।"
+  },
+  {
+   "emo": "reflect",
+   "img": "{ASHTAVAKRA} standing in calm dignity in {HALL}, speaking to the assembly, soft light",
+   "text": "अष्टावक्र ने कहा: बंदी ने शब्दों से या चालाकी से, ब्राह्मणों को हराकर, समुद्र के जल में डाल दिया था। उसने झूठे तर्कों से, जिस वैदिक सत्य को दबा दिया था, उसे आज मैंने अपनी बुद्धि के बल से, फिर से बचा लिया है। अब सज्जन लोग निर्णय करें।"
+  },
+  {
+   "emo": "tender",
+   "img": "{JANAKA} rising from his throne and speaking respectfully to {ASHTAVAKRA}, gentle golden light, {HALL}",
+   "text": "राजा जनक ने कहा: तुम्हारे वचन सुनकर, मैं उन्हें श्रेष्ठ और अलौकिक मानता हूँ। तुम्हारा रूप भी अलौकिक दिखता है। तुमने आज बंदी को हराया है, इसलिए मैं उसे भी तुम्हें सौंपता हूँ।"
+  },
+  {
+   "emo": "wonder",
+   "img": "{VANDIN} walking calmly into the sea with folded hands, waves glowing, sunset, mystical",
+   "text": "बंदी बोला: मैं राजा वरुण का पुत्र हूँ। मुझे जल में डूबने का कोई भय नहीं। और इसी क्षण, अष्टावक्र अपने खोए हुए पिता, कहोड को देखेंगे।"
+  },
+  {
+   "emo": "excite",
+   "img": "many brahmins in white robes rising and walking into {HALL} with divine light behind them, {KAHODA} among them in front, everyone astonished",
+   "text": "और तब, वरुण से सम्मान पाकर, वे सब ब्राह्मण, राजा जनक के सामने उठ खड़े हुए। और उनमें थे... कहोड। अष्टावक्र के पिता। बारह वर्षों बाद।"
+  },
+  {
+   "emo": "tender",
+   "img": "{KAHODA} with tears of joy looking at {ASHTAVAKRA}, father and son face to face for the first time, warm emotional golden light, {HALL}",
+   "text": "सोचिए उस क्षण को। जिस पिता को बालक ने कभी देखा नहीं था। जिस पिता ने, क्रोध में, अपने ही अजन्मे पुत्र को शाप दिया था। आज वही पिता, अपने पुत्र के सामने खड़े थे।"
+  },
+  {
+   "emo": "tender",
+   "img": "{KAHODA} speaking proudly to {JANAKA}, his hand on the shoulder of {ASHTAVAKRA}, emotional, {HALL}",
+   "text": "कहोड ने राजा जनक से कहा: हे जनक, इसीलिए लोग पुण्य कर्म करके पुत्र की कामना करते हैं। जो मुझसे नहीं हो सका, वह मेरे पुत्र ने कर दिखाया। दुर्बल लोगों के भी बलवान पुत्र हो सकते हैं। मूर्खों के भी बुद्धिमान पुत्र, और अनपढ़ों के भी विद्वान पुत्र।"
+  },
+  {
+   "emo": "calm",
+   "img": "{VANDIN} entering the glowing waters of the sea with folded hands, {ASHTAVAKRA} bowing to {KAHODA} on the shore",
+   "text": "फिर बंदी, राजा जनक की अनुमति लेकर, समुद्र के जल में प्रवेश कर गया। अष्टावक्र ने अपने पिता को प्रणाम किया। और ब्राह्मणों ने अष्टावक्र की पूजा की।"
+  },
+  {
+   "emo": "tender",
+   "img": "{ASHTAVAKRA} and {KAHODA} and {SHVETAKETU} walking back to the {ASHRAM}, {SUJATA} waiting at the hut with tears of joy, sunset",
+   "text": "इसके बाद अष्टावक्र, अपने मामा श्वेतकेतु के साथ, अपने आश्रम लौटे। और वहाँ, माँ सुजाता के सामने, पिता कहोड ने पुत्र से कहा: पुत्र, शीघ्र ही इस समंगा नदी में प्रवेश करो।"
+  },
+  {
+   "emo": "wonder",
+   "img": "{ASHTAVAKRA} entering a sacred clear river at dawn, golden light on the water, divine glow",
+   "text": "अष्टावक्र ने नदी में प्रवेश किया। और जैसे ही उन्होंने जल में डुबकी लगाई..."
+  },
+  {
+   "emo": "excite",
+   "img": "a thin 12-year-old Indian boy with a perfectly straight body rising out of a sacred river at sunrise, water drops shining, radiant joy, divine light",
+   "text": "उनके सारे टेढ़े अंग, तुरंत सीधे हो गए! उसी दिन से वह नदी समंगा कहलाई, और पापों को धोने वाली पवित्र नदी मानी जाने लगी। लोमश ऋषि ने युधिष्ठिर से कहा: तुम भी अपने भाइयों के साथ, इस नदी में स्नान करो।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a calm river at dawn, reflections of trees, peaceful, a single lotus",
+   "text": "यहाँ एक बात ध्यान देने की है। अष्टावक्र ने बंदी को हराया, उस टेढ़े शरीर के रहते हुए। शरीर बाद में सीधा हुआ। यानी उनकी जीत, उनके शरीर पर निर्भर नहीं थी। उनकी शक्ति भीतर थी। और एक बात और। आगे गीता में यही अष्टावक्र कहेंगे, कि सारी शास्त्र-चर्चा भुलाए बिना शांति नहीं मिलती। यानी शास्त्रार्थ में जीतना एक बात है, और आत्मज्ञान, बिल्कुल दूसरी।"
+  },
+  {
+   "emo": "reflect",
+   "img": "the tired young Indian man from before, now standing up by the river at sunrise, looking at the horizon with new resolve",
+   "text": "तो अब उस प्रश्न का उत्तर, जो शुरुआत में पूछा था। क्या आपके हालात ही आपकी किस्मत हैं? कहोड ने स्वयं कहा: दुर्बल के भी बलवान पुत्र हो सकते हैं, और अनपढ़ के भी विद्वान। जहाँ पिता हारे थे, वहीं बेटा जीता। हालात शुरुआत तय करते हैं, अंत नहीं।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} seated in meditation under a banyan tree, serene, soft golden light, palm-leaf manuscript beside him",
+   "text": "और अष्टावक्र गीता इससे भी गहरी बात कहती है। पहले अध्याय का ग्यारहवाँ श्लोक: जो स्वयं को मुक्त मानता है, वह मुक्त ही है। और जो स्वयं को बद्ध मानता है, वह बद्ध ही हो जाता है। जैसी मति, वैसी गति, यह लोकोक्ति यहाँ सत्य सिद्ध होती है।"
+  },
+  {
+   "emo": "reflect",
+   "img": "two men sitting in two ox-carts stuck in a crowded ancient Indian road jam, one angry and shouting, the other calm and smiling, warm afternoon light",
+   "text": "इसे समझने के लिए एक रोज़ का उदाहरण। सड़क पर आधे घंटे से जाम है। एक व्यक्ति हॉर्न बजाता है, चिढ़ता है, अपना रक्तचाप बढ़ाता है। दूसरा वही जाम देखता है, और मन में कहता है: जाम है। मेरे मन में बेचैनी उठ रही है। और मैं उसे देख रहा हूँ।"
+  },
+  {
+   "emo": "calm",
+   "img": "the calm man in the ox-cart closing his eyes peacefully amid the crowd, soft light around him",
+   "text": "परिस्थिति दोनों के लिए एक जैसी है। पर दूसरा, परिस्थिति का साक्षी है। और पहला, उसका शिकार। हालात आपके हाथ में नहीं हो सकते। पर आप उन्हें किस भाव से देखते हैं, वह आपके हाथ में है।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} with a straight body standing on the river bank at sunset, peaceful, birds flying home",
+   "text": "आज की कथा को संक्षेप में याद करें। एक, अष्टावक्र और बंदी में, एक से तेरह तक की संख्याओं पर शास्त्रार्थ हुआ। दो, तेरहवीं संख्या पर बंदी रुक गया, और अष्टावक्र ने श्लोक पूरा किया। तीन, बंदी वरुण का पुत्र निकला, और डुबोए गए ब्राह्मण, कहोड सहित, लौट आए। और चार, समंगा नदी में अष्टावक्र का शरीर सीधा हो गया।"
+  },
+  {
+   "emo": "calm",
+   "img": "a calm person meditating with closed eyes by a riverbank at dawn, soft mist, peaceful",
+   "text": "आज का छोटा सा अभ्यास। आज जब भी मन कहे, मैं नहीं कर सकता, मेरे हालात ऐसे हैं, तो एक क्षण रुकिए। बस इतना देखिए, कि यह एक विचार है, जो मन में उठा है। और फिर अपने आप से पूछिए: मैं इस विचार को मानूँ, या इसे देखूँ?"
+  },
+  {
+   "emo": "thrill",
+   "img": "{JANAKA} seated humbly on the floor with folded hands before {ASHTAVAKRA} who sits on a low wooden seat, inside a wooden palace room, oil lamps, mysterious atmosphere",
+   "text": "अगले भाग में... कथा का यह अध्याय पूरा हुआ। पर असली कहानी अब शुरू होती है। एक सम्राट, जिसके पास सब कुछ था, अष्टावक्र के सामने बैठकर पूछता है: मुझे ज्ञान कैसे मिलेगा? मुक्ति कैसे होगी? महाभारत की कथा यहाँ पूरी होती है। अब शुरू होती है अष्टावक्र गीता, जिसमें यही अष्टावक्र और राजा जनक आमने-सामने हैं। तब तक, शांत रहिए, आनंद में रहिए। नमस्कार।"
+  }
+ ]
+}

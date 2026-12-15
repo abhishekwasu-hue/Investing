@@ -15,9 +15,10 @@ def run(c): subprocess.run(c, check=True, stdout=subprocess.DEVNULL, stderr=subp
 
 # 1 narration
 import soundfile as sf, numpy as np
-if A.tts == "parler":
+need_tts = any(not (W / f"n{i:03d}.wav").exists() for i in range(len(E["scenes"])))   # skip loading the model when all exist
+if A.tts == "parler" and need_tts:
     subprocess.run([os.environ["PARLER_PY"], str(R / "tools/tts_parler.py"), str(R / f"episodes/ep{A.ep:03d}.json"), str(W), "--speaker", A.speaker], check=True)
-else:
+elif A.tts != "parler":
     from kokoro_onnx import Kokoro
     k = Kokoro(str(R / "voices/model.onnx"), str(R / "voices/voices-hi.npz"))
 durs = []
@@ -36,7 +37,8 @@ def title_card(path):
 .om{{font-family:'Noto Serif Devanagari';font-size:200px;line-height:1}}.t{{font-size:110px;font-weight:700;text-shadow:0 6px 24px #0008}}.s{{font-size:52px;margin-top:20px;max-width:1500px;text-shadow:0 4px 16px #0008}}</style></head>
 <body><div class=om>ॐ</div><div class=t>अष्टावक्र गीता</div><div class=s>{E['title'].split('|')[-1].strip()}</div></body></html>""")
     run(["node", "/home/user/Investing/digital-product-factory/tools/render.js", "png", str(html), str(path), "1920", "1080"])
-subprocess.run(["python3", str(R / "tools/gen_images_sdxl.py"), str(R / f"episodes/ep{A.ep:03d}.json"), str(W), "--seed", str(1000 * A.ep)], check=True)
+if any(not (W / f"i{i:03d}.png").exists() for i, s in enumerate(E["scenes"]) if s["img"] != "title"):
+  subprocess.run(["python3", str(R / "tools/gen_images_sdxl.py"), str(R / f"episodes/ep{A.ep:03d}.json"), str(W), "--seed", str(1000 * A.ep)], check=True)
 for i, s in enumerate(E["scenes"]):
     p = W / f"i{i:03d}.png"
     if not p.exists() and s["img"] == "title":

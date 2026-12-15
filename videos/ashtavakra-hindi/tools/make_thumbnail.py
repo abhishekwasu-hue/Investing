@@ -17,20 +17,21 @@ T = E["thumb"]
 W = R / f"work/ep{ep:03d}"; W.mkdir(parents=True, exist_ok=True)
 OUT = R / "output"; OUT.mkdir(exist_ok=True)
 
-def background(key, prompt, seed):
+def background(key, prompt, seed, w=1280, h=720):
     bg = W / f"{key}.png"
     if not bg.exists():
         jobs = W / f"{key}_job.json"
         jobs.write_text(json.dumps([[key, prompt]], ensure_ascii=False))
         subprocess.run(["python3", str(R / "tools/gen_images_sdxl.py"), "--prompts", str(jobs), str(W),
-                        "--seed", str(seed), "--w", "1280", "--h", "720"], check=True)
+                        "--seed", str(seed), "--w", str(w), "--h", str(h)], check=True)
     return bg
 
 
 BG = {"A": background("thumb_bg", T["img"], ep * 1000 + 777)}
 # variant B may carry its own picture (owner: attractive women on thumbnails; kept within YouTube's thumbnail policy:
 # graceful, fully dressed, expression-focused, no sexualised pose or focus)
-BG["B"] = background("thumb_bgB", T["imgB"], ep * 1000 + 778) if T.get("imgB") else BG["A"]
+# portrait canvas placed on the left 60 % so the text panel on the right never covers the face
+BG["B"] = background("thumb_bgB", T["imgB"], ep * 1000 + 778, 768, 720) if T.get("imgB") else BG["A"]
 
 
 def mark(line, hl):
@@ -41,7 +42,7 @@ def mark(line, hl):
 def fs(line, base):
     # shrink long lines so each stays on one line inside the 760px text box
     n = len(line)
-    return base if n <= 14 else max(70, int(base * 14 / n))
+    return base if n <= 14 else max(64, int(base * 14 / n))
 
 
 for v in ("A", "B"):
@@ -51,9 +52,9 @@ for v in ("A", "B"):
     page = W / f"thumb_{v}.html"
     page.write_text(f"""<!doctype html><html><head><meta charset="utf-8"><style>
 html,body{{margin:0;width:1280px;height:720px;overflow:hidden;background:#000}}
-.bg{{position:absolute;inset:0;background:url('{bg.as_uri()}') center/cover}}
+.bg{{position:absolute;inset:0;{'right:470px;-webkit-mask-image:linear-gradient(to right,#000 72%,transparent);' if (v=='B' and T.get('imgB')) else ''}background:url('{bg.as_uri()}') center/cover}}
 .shade{{position:absolute;inset:0;background:linear-gradient(to {'right' if side=='left' else 'left'},rgba(0,0,0,.82) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,0) 75%)}}
-.txt{{position:absolute;top:50%;transform:translateY(-50%);{side}:56px;width:760px;white-space:nowrap;text-align:{side};
+.txt{{position:absolute;top:50%;transform:translateY(-50%);{side}:56px;width:{'760' if v=='A' else '600'}px;white-space:nowrap;text-align:{side};
   font-family:'Noto Sans Devanagari';font-weight:800;color:#fff;line-height:1.18;
   text-shadow:0 0 18px #000,4px 4px 0 #000,-2px -2px 0 #000}}
 .l1{{font-size:{fs(t['l1'],92)}px}} .l2{{font-size:{fs(t['l2'],84)}px;color:#FFD23F}}

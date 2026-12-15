@@ -46,3 +46,11 @@ photo), no fixed character descriptions, SD1.5 at 768x432 produced modern photos
   hut scene correct. Multi-person contact poses (child on a lap) still unreliable -> keep compositions simple.
 - Production: 2 candidates per scene (seeds 1000 and 2000); the better one is picked by visual review.
 - Speed on this 4-core CPU: ~60 s per 1216x688 image at guidance 2.
+
+## Owner decision (15 Dec 2026): no self-generated images, use free-resource images
+Owner feedback on the delivered ep001: the AI images had broken hands, wrong eyes and bad faces. My review had used small contact sheets and missed these defects. Decision: stop generating images; use free-licence images.
+- Sources that work from this machine: Cleveland Museum of Art Open Access (CC0), Art Institute of Chicago (CC0 public-domain works), Wikimedia Commons public-domain files (download only at the standard thumbnail sizes; the API is rate-limited here).
+- Library: tools/image_library.json (id → file URL, title, date, licence, credit). Per episode: episodes/epNNN_images.json (scene → library id, optional crop/trim).
+- tools/place_images.py builds work/epNNN/iNNN.png; tools/fit_image.py shows the whole artwork over a blurred copy of itself (no cropping of the art unless a crop is chosen).
+- Limitation: free images of this exact story are few (one public-domain Ashtavakra watercolour, British Museum). Most scenes use authentic Indian paintings of similar scenes (sages, hermitages, courts, sacrifices), not the exact event.
+- Every chosen image is checked at full size before use. Credits go into the YouTube description.

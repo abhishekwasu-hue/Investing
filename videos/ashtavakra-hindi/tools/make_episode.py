@@ -38,7 +38,8 @@ def title_card(path):
 <body><div class=om>ॐ</div><div class=t>अष्टावक्र गीता</div><div class=s>{E['title'].split('|')[-1].strip()}</div></body></html>""")
     run(["node", "/home/user/Investing/digital-product-factory/tools/render.js", "png", str(html), str(path), "1920", "1080"])
 if any(not (W / f"i{i:03d}.png").exists() for i, s in enumerate(E["scenes"]) if s["img"] != "title"):
-  subprocess.run(["python3", str(R / "tools/gen_images_sdxl.py"), str(R / f"episodes/ep{A.ep:03d}.json"), str(W), "--seed", str(1000 * A.ep)], check=True)
+  # images now come from free-licence artworks (owner decision): build them from episodes/epNNN_images.json
+  subprocess.run(["python3", str(R / "tools/place_images.py"), str(A.ep)], check=True)
 for i, s in enumerate(E["scenes"]):
     p = W / f"i{i:03d}.png"
     if not p.exists() and s["img"] == "title":

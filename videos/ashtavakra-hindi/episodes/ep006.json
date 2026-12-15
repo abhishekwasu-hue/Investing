@@ -1,0 +1,198 @@
+{
+ "episode": 6,
+ "title": "अष्टावक्र गीता | भाग 6: रस्सी और साँप — जो दिखता है, क्या वह है?",
+ "source": "Hindi book manuscript_hi/00d section 2 (adhyasa), ch01 verse 1.10 (Jalimsingh: tiger dream, mirage), ch02 verses 2.7 (coat-and-hat example) and 2.9 (shell-silver, rope-snake, mirage; train example), ch05 verse 5.3 (moon, cat-on-roof example and practice). Visual rules: VISUAL_BIBLE.md",
+ "version": 2,
+ "yt_title": "डर लगता है जो कभी हुआ ही नहीं? | अँधेरे में पड़ी एक रस्सी का रहस्य | अष्टावक्र गीता भाग 6",
+ "thumb": {
+  "img": "a coiled rope on a dark village path at dusk casting the dramatic shadow of a giant cobra on a mud wall behind it, ancient India, eerie mysterious light",
+  "imgB": "a beautiful elegant young Indian woman, graceful face, large expressive kohl-lined eyes wide with alarm looking straight at the viewer, gold jewellery, fully draped in a traditional deep blue silk saree in ancient style, holding a small clay oil lamp near her face, dark background, centered portrait from the shoulders up",
+  "A": {
+   "l1": "आपका सबसे बड़ा डर...",
+   "l2": "शायद है ही नहीं",
+   "hl": "डर"
+  },
+  "B": {
+   "l1": "डर सच्चा है?",
+   "l2": "या बस एक रस्सी?",
+   "hl": "रस्सी"
+  }
+ },
+ "scenes": [
+  {
+   "emo": "tense",
+   "img": "a frightened young Indian woman sitting up on a simple cot in a dark mud hut at night, eyes wide, listening to a sound on the roof, moonlight through a small window",
+   "text": "रात के दो बजे, छत पर कोई आवाज़ होती है, और मन तुरंत कहता है: चोर! दिल धड़कता है, नींद उड़ जाती है। क्या आपके साथ भी ऐसा होता है, कि मन किसी बात को सोच-सोचकर, इतना बड़ा कर देता है, कि डर सच्चा लगने लगता है? अगर हाँ, तो यह वीडियो आपके लिए है। इसके अंत तक, आप एक ऐसा प्रश्न सीखेंगे, जो हर डर के सामने पूछा जा सकता है।"
+  },
+  {
+   "emo": "thrill",
+   "img": "a coiled rope lying on a dusty village path at dusk, looking exactly like a snake in the dim light, a frightened villager stepping back, mysterious atmosphere",
+   "text": "शाम का धुंधला प्रकाश। रास्ते पर कुछ पड़ा है। वह हिलता नहीं, पर साँप जैसा दिखता है। आप डरकर पीछे हटते हैं। हज़ारों वर्ष पुराना यह दृश्य, अष्टावक्र गीता का सबसे प्रसिद्ध दृष्टान्त है। और आज, यही दृश्य, हमारे डर का रहस्य खोलेगा।"
+  },
+  {
+   "emo": "calm",
+   "img": "title",
+   "text": "नमस्कार। अष्टावक्र गीता की इस श्रृंखला के छठे भाग में आपका स्वागत है। पिछले भाग में हमने साक्षीभाव को सात रोज़ के उदाहरणों से समझा। आज का विषय है: रस्सी और साँप। जो दिखता है, क्या वह सचमुच है?"
+  },
+  {
+   "emo": "calm",
+   "img": "a giant white cloth screen in morning light, clean and untouched, ancient courtyard, peaceful",
+   "text": "पिछले भाग में हमने देखा, कि पर्दे पर आग लगे, बाढ़ आए, पर्दे को कुछ नहीं होता। देखने वाला, देखी गई वस्तु से नहीं बदलता। आज एक क़दम आगे। आज हम देखेंगे, कि जो दिखता है, वह कैसे दिखता है।"
+  },
+  {
+   "emo": "tense",
+   "img": "close view of a dark coiled rope on the dusty ground at dusk, its shape and shadow resembling a snake, ominous dim light",
+   "text": "संध्या के धुंधले प्रकाश में, रास्ते पर पड़ी रस्सी, साँप लगती है। डर लगता है। दिल धड़कने लगता है। आप भागते हैं, या लाठी उठाते हैं।"
+  },
+  {
+   "emo": "wonder",
+   "img": "a villager holding up a small clay oil lamp, its warm light revealing that the snake on the path is only a coiled rope, relieved smile",
+   "text": "फिर कोई दीपक लाता है। और पता चलता है: अरे, यह तो रस्सी है! अब ध्यान दीजिए। साँप वहाँ कभी था ही नहीं। उसे मारना नहीं पड़ा। भगाना नहीं पड़ा। बस, सही प्रकाश चाहिए था।"
+  },
+  {
+   "emo": "reflect",
+   "img": "an old sage with a white beard teaching young students under a banyan tree, pointing to a coiled rope on the ground, ancient hermitage",
+   "text": "एक वस्तु पर, दूसरी वस्तु के इस प्रकार दिखने को, वेदान्त में अध्यास कहते हैं। रस्सी सच्ची है। साँप, रस्सी पर दिखने वाला आभास। रस्सी को आधार कहते हैं, यानी अधिष्ठान, जिस पर आभास दिखता है।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} close-up portrait, radiant calm eyes, soft warm light, dark background",
+   "text": "अब सुनिए, पहले अध्याय का दसवाँ श्लोक। यत्र विश्वमिदं भाति, कल्पितं रज्जुसर्पवत्। आनन्दपरमानन्दः, स बोधस्त्वं सुखं भव।"
+  },
+  {
+   "emo": "wonder",
+   "img": "{ASHTAVAKRA} speaking to {JANAKA} in a wooden palace room, a soft golden glow around them, oil lamps",
+   "text": "अर्थात: जैसे रस्सी पर साँप की कल्पना हो जाती है, वैसे यह विश्व, जिस पर कल्पित होकर दिखता है, वह आनंद, परमानंदस्वरूप बोध, तुम ही हो। इसलिए, सुखी हो जाओ।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a calm Indian sage sitting on a riverbank watching the flowing water, seen from behind, peaceful evening light",
+   "text": "जालिमसिंह की टीका कहती है: रस्सी के अज्ञान से साँप दिखता है। वैसे ही, आत्मा के अज्ञान से, यह जगत, और उसके साथ जन्म और मृत्यु का भय दिखता है। और जैसे साँप के आभास से रस्सी पर कोई दाग़ नहीं पड़ता, वैसे ही, विश्व का आपके स्वरूप पर कोई प्रभाव नहीं पड़ता।"
+  },
+  {
+   "emo": "tense",
+   "img": "a man running in terror through a dark misty forest chased by a tiger, dreamlike atmosphere, dramatic moonlight",
+   "text": "टीका में ही एक उदाहरण है। नींद में मनुष्य स्वप्न देखता है, कि बाघ उसके पीछे पड़ा है। वह दौड़ता है, पसीने से तर हो जाता है, चिल्लाता है।"
+  },
+  {
+   "emo": "calm",
+   "img": "the same man waking up safe on a simple cot in a mud hut at dawn, relieved, the cloth sheet neat and untorn, soft morning light",
+   "text": "नींद खुलती है, और वह अपने बिस्तर पर सुरक्षित है। बाघ कभी था ही नहीं। वह उसके अपने मन का रचा हुआ था। और उस बाघ ने, बिस्तर का एक धागा भी नहीं फाड़ा।"
+  },
+  {
+   "emo": "wonder",
+   "img": "a vast desert at noon with shimmering heat haze that looks like a lake on the horizon, a traveller walking toward it, ancient India",
+   "text": "यहाँ एक प्रश्न उठता है। जब ज्ञान हो जाता है, तो क्या जगत दिखना बंद हो जाता है? जालिमसिंह का उत्तर बहुत सुंदर है। मरुस्थल में दूर पानी दिखता है, मृगजल। पहचान लेने के बाद भी, मृगजल दिखता रहता है। पर अब, उसके लिए कोई नहीं दौड़ता।"
+  },
+  {
+   "emo": "calm",
+   "img": "the same traveller sitting calmly under a tree in the desert, looking at the shimmering mirage with a knowing smile",
+   "text": "यानी ज्ञानी को भी जगत दिखता है। पर वह उसे सत्य मानकर, उसमें नहीं उलझता। दिखना जारी रहता है, दौड़ना रुक जाता है।"
+  },
+  {
+   "emo": "thrill",
+   "img": "{JANAKA} speaking with wonder, hand on his chest, eyes shining, wooden palace room, oil lamps",
+   "text": "और अब एक सुंदर बात। गुरु ने जो दृष्टान्त दिया, दूसरे अध्याय में शिष्य जनक, उसे अपने शब्दों में दोहराते हैं। सातवाँ श्लोक: आत्माज्ञानाज्जगद् भाति, आत्मज्ञानान्न भासते। रज्ज्वज्ञानादहिर्भाति, तज्ज्ञानाद् भासते न हि।"
+  },
+  {
+   "emo": "reflect",
+   "img": "{JANAKA} sitting in deep thought on a palace terrace at dusk, contemplative",
+   "text": "अर्थात: आत्मा के अज्ञान से जगत दिखता है, और आत्मा के ज्ञान से, वैसा नहीं दिखता। जैसे रस्सी के अज्ञान से साँप दिखता है, और रस्सी के ज्ञान से नहीं दिखता। ध्यान दीजिए, ज्ञान से जगत का सत्य और स्वतंत्र होना ग़ायब होता है। आधार, यानी आत्मा, जैसा था, वैसा ही रहता है।"
+  },
+  {
+   "emo": "tense",
+   "img": "a small Indian child in a dark mud house at night frightened, pointing at a cloth and a hat hanging on a wooden peg by the door that look like a standing man, dramatic shadows",
+   "text": "इसका एक घरेलू उदाहरण। रात को अँधेरे में, खूँटी पर टँगा कोट, और उस पर रखी टोपी देखकर, छोटे बच्चे को लगता है, कि दरवाज़े पर कोई आदमी खड़ा है। वह डरकर माँ को पुकारता है।"
+  },
+  {
+   "emo": "tender",
+   "img": "an Indian mother holding a clay oil lamp, its light revealing the cloth and hat on the peg, the child relieved and smiling in her arms",
+   "text": "माँ दीपक जलाती है, और आदमी ग़ायब हो जाता है। बचता है, केवल कोट। जब तक कोट का अज्ञान था, तब तक आदमी दिखा। कोट पहचानते ही, आदमी दिखना बंद हो गया।"
+  },
+  {
+   "emo": "wonder",
+   "img": "a glistening seashell on a sandy shore shining like silver in the sunlight, beautiful still life",
+   "text": "आगे नौवें श्लोक में, जनक तीन दृष्टान्त एक साथ देते हैं। अहो! अज्ञान से कल्पित यह विश्व, मुझमें भासता है। जैसे सीप में चाँदी, रस्सी में साँप, और सूर्य की किरणों में जल।"
+  },
+  {
+   "emo": "reflect",
+   "img": "three symbolic images side by side: a shining seashell, a coiled rope, and a desert mirage, soft golden light, painterly composition",
+   "text": "तीन दृष्टान्त, और तीनों की अलग छटा। चाँदी, मोह पैदा करती है। साँप, भय पैदा करता है। और मृगजल, प्यास बढ़ाता है। पर तीनों का मूल एक ही है: आधार का अज्ञान।"
+  },
+  {
+   "emo": "excite",
+   "img": "a barefoot ancient Indian traveller running eagerly across a sunny beach toward a shining seashell glittering like silver, golden light",
+   "text": "तीसरे अध्याय में, गुरु इसी सीप वाले दृष्टान्त से, एक और गहरी बात कहते हैं। दूसरा श्लोक: आत्मा के अज्ञान से ही, भ्रम से दिखने वाले विषयों पर प्रीति उत्पन्न होती है। जैसे सीपी को न पहचानने के कारण, वहाँ दिखने वाली चाँदी के प्रति लोभ उत्पन्न होता है।"
+  },
+  {
+   "emo": "reflect",
+   "img": "the same traveller kneeling on the beach holding an ordinary seashell in his palm, smiling at his own mistake, soft evening light",
+   "text": "समुद्र-तट पर सीपी धूप में चमकती है। जिसे पता नहीं, उसे वह चाँदी लगती है, और वह उसे उठाने दौड़ता है। पर वह चाँदी, कभी थी ही नहीं। और ध्यान दीजिए, उस लोभ को ख़त्म करने के लिए, लोभ से लड़ना नहीं पड़ा। सीपी पहचानते ही, लोभ अपने आप चला गया। ग्रंथ के अनुसार, ललक रोग नहीं, लक्षण है। मूल रोग है, अपना अज्ञान।"
+  },
+  {
+   "emo": "calm",
+   "img": "a view from a moving ancient bullock cart of trees and fields seeming to move backward, motion blur, golden light",
+   "text": "एक और उदाहरण। चलती गाड़ी की खिड़की से देखें, तो बाहर के पेड़, खंभे, घर, पीछे भागते दिखते हैं। हमें पता है, कि वे अपनी जगह पर हैं, और चल रही है गाड़ी। फिर भी, दिखता वैसा ही है।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} seated in meditation under a banyan tree, serene, soft golden light",
+   "text": "पाँचवें अध्याय में, अष्टावक्र फिर यही बात कहते हैं। प्रत्यक्षमप्यवस्तुत्वाद्, विश्वं नास्त्यमले त्वयि। रज्जुसर्प इव व्यक्तं, एवमेव लयं व्रज।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a full moon rising over ancient Indian fields, appearing small in the vast sky, peaceful night",
+   "text": "अर्थात: यह विश्व प्रत्यक्ष दिखता हो, तो भी, निर्मल तुम में, यह सचमुच नहीं है। रस्सी पर दिखे साँप की तरह, यह केवल आभास है। जालिमसिंह कहते हैं: चंद्रमा आँखों को बित्ते भर का दिखता है, पर ज्योतिषशास्त्र उसे बहुत बड़ा मानता है। दिखना, होना नहीं है।"
+  },
+  {
+   "emo": "wonder",
+   "img": "a straight wooden stick standing in a clear clay water pot, appearing bent at the water surface, close-up still life, soft daylight",
+   "text": "छठे अध्याय में, एक क़दम और आगे। तीसरा श्लोक: मैं सीपी की तरह हूँ, और विश्व की कल्पना, चाँदी की तरह। यह जानना ही ज्ञान है। फिर इसका, न त्याग करना होता है, न ग्रहण, न लय।"
+  },
+  {
+   "emo": "reflect",
+   "img": "a young Indian boy looking curiously at a stick in a water pot that appears bent, his mother smiling beside him, ancient courtyard, soft light",
+   "text": "पानी से भरे गिलास में, सीधा चम्मच रखिए। वह पानी की सतह पर, मुड़ा हुआ दिखता है। आँखों को बिल्कुल साफ़ दिखता है। पर उस मुड़े चम्मच को सीधा करने के लिए, कोई औज़ार नहीं उठाता। क्योंकि सबको पता है, कि चम्मच कभी मुड़ा ही नहीं था। जो टेढ़ापन कभी था ही नहीं, उसका त्याग कैसे करेंगे? उसे पकड़ेंगे कैसे?"
+  },
+  {
+   "emo": "tense",
+   "img": "an ancient Indian house roof of clay tiles at night, a cat leaping across it in the moonlight, dramatic shadows",
+   "text": "अब लौटते हैं, शुरुआत वाली रात पर। रात के दो बजे, छत से धप-धप की आवाज़। मन में तुरंत कल्पना: चोर है! दिल धड़कता है, नींद उड़ जाती है।"
+  },
+  {
+   "emo": "calm",
+   "img": "an Indian man holding up a burning torch toward the roof at night, revealing a cat sitting there, relieved laugh, warm light",
+   "text": "उठकर रोशनी डाली, तो दिखा, एक बिल्ली छत पर से कूद रही थी। चोर कभी था ही नहीं। पर वह प्रत्यक्ष महसूस हुआ था। और रोशनी पड़ने पर, चोर को भगाना नहीं पड़ा। क्योंकि उसका अस्तित्व ही नहीं था।"
+  },
+  {
+   "emo": "sad",
+   "img": "a huge adult elephant standing still in an ancient Indian village, one leg tied with a thin rope to a small wooden peg, resigned eyes, evening light",
+   "text": "एक और रस्सी की बात। बचपन से, पैर में रस्सी बाँधकर रखा गया हाथी का बच्चा, बहुत खींचता है, पर रस्सी नहीं टूटती। बड़ा होने पर, हाथी एक झटके में रस्सी तोड़ सकता है। पर वह प्रयास ही नहीं करता। क्योंकि, मैं बँधा हुआ हूँ, यह धारणा पक्की हो चुकी है। उसे रस्सी ने नहीं, धारणा ने बाँधा है। क्या हमारे कुछ डर भी, ऐसी ही पुरानी रस्सियाँ हैं? यह स्वयं जाँचिए।"
+  },
+  {
+   "emo": "reflect",
+   "img": "the young Indian woman from the beginning now sitting calmly on her cot holding a small clay oil lamp, peaceful face, soft warm light",
+   "text": "तो अब उस प्रश्न का उत्तर, जो शुरुआत में पूछा था। जब मन किसी बात को सोच-सोचकर इतना बड़ा कर दे, कि डर सच्चा लगने लगे, तब क्या करें? ग्रंथ लड़ना नहीं सिखाता। वह प्रकाश डालना सिखाता है।"
+  },
+  {
+   "emo": "calm",
+   "img": "a single clay oil lamp glowing brightly in a dark room, warm light spreading, peaceful",
+   "text": "जब कोई डर या चिंता, प्रत्यक्ष लगे, तब एक प्रश्न पूछिए: कहीं यह रस्सी पर दिखा साँप तो नहीं? डर की भावना सच्ची है। पर जिस बात से डर लग रहा है, क्या वह सचमुच है, या मन ने उसे रचा है? यह देखना ही, दीपक जलाना है।"
+  },
+  {
+   "emo": "calm",
+   "img": "{ASHTAVAKRA} and {JANAKA} seated facing each other in a wooden palace room, peaceful, golden lamp light",
+   "text": "आज के भाग को संक्षेप में याद करें। एक, धुंधले प्रकाश में रस्सी साँप लगती है। साँप कभी था ही नहीं, बस प्रकाश चाहिए था। दो, इसे अध्यास कहते हैं। आधार सच्चा, उस पर दिखने वाला रूप, अज्ञान से। तीन, सीप में चाँदी मोह देती है, रस्सी में साँप भय, और मृगजल प्यास। चार, ज्ञान के बाद भी जगत दिखता है, पर उसके पीछे दौड़ना रुक जाता है। और पाँच, दिखना, होना नहीं है।"
+  },
+  {
+   "emo": "calm",
+   "img": "a calm person meditating with closed eyes by a riverbank at dawn, soft mist, peaceful",
+   "text": "आज का अभ्यास। अपने जीवन में देखिए: कौन-सी बात, चाँदी बनकर खींचती है? कौन-सी, साँप बनकर डराती है? और कौन-सी, मृगजल बनकर दौड़ाती है? बस पहचानिए। और जब कोई चिंता आए, तो पूछिए: कहीं यह रस्सी तो नहीं?"
+  },
+  {
+   "emo": "thrill",
+   "img": "a vast stormy ocean with huge waves rising and falling under a dramatic sky, epic",
+   "text": "अगले भाग में... लहर उठती है, गिरती है, और सोचती है, मैं मिट गई। पर क्या लहर कभी सागर से अलग थी? जिसे हम अपना छोटा सा जीवन समझते हैं, क्या वह किसी विशाल सागर की लहर है? अगले भाग में: सागर और लहर। तब तक, शांत रहिए, आनंद में रहिए। नमस्कार।"
+  }
+ ]
+}

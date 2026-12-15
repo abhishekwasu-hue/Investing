@@ -49,5 +49,6 @@ What this does NOT show: search volumes (autocomplete gives no numbers) or click
 | 3 | debate with Vandin, 13th number, father returns, Samanga | "हालात ही किस्मत हैं?" — circumstances / defeat | "जहाँ पिता हारे… वहीं बेटा जीता" / "हालात आपकी किस्मत नहीं हैं" |
 | 4 | book introduction + verses 1.1–1.4 ("अधुनैव") | "ख़ुशी कब मिलेगी?" (query: khush kaise rahe) | "ख़ुशी का इंतज़ार… आज ख़त्म करो" / "सब कुछ पाकर भी ख़ुशी क्यों नहीं?" |
 | 5 | witness examples (book 00e) + verses 1.7, 1.8 | "ग़ुस्सा कैसे कंट्रोल करें?" (query: gussa kaise control kare) | "ग़ुस्से से मत लड़ो… बस यह करो" / "ग़ुस्सा आता है? यह आप नहीं हैं" |
+| 6 | rope-snake (adhyasa): verses 1.10, 2.7, 2.9, 3.2, 5.3, 6.3 | "डर लगता है जो कभी हुआ ही नहीं?" (queries: overthinking kaise roke, negative thoughts) | "आपका सबसे बड़ा डर… शायद है ही नहीं" / "डर सच्चा है? या बस एक रस्सी?" |
 Later verse episodes: each chapter's verses are grouped under one of the real queries above (e.g. ch1 1.11 "जैसा मानो
 वैसा होता है" → overthinking/negative thoughts; ch15 sky-and-clouds → man shant kaise kare).

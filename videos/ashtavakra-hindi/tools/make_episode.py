@@ -2,7 +2,7 @@
 usage: python3 tools/make_episode.py 1 [--tts parler --speaker Divya | --tts kokoro --voice hf_alpha --speed 0.88]
 Steps: TTS per scene (Indic Parler-TTS with per-scene emotion, or Kokoro; both Apache-2.0) ->
 images per scene (SDXL + Lightning, openrail++, via tools/gen_images_sdxl.py and VISUAL_BIBLE.md; or a title card) ->
-Ken Burns clips -> crossfades -> narration + soft generated drone -> burned Hindi subtitles + .srt -> MP4 1080p."""
+Ken Burns clips -> crossfades -> narration + original meditative music (tools/make_music.py: tanpura, singing bowl, pad; soft, ducked under the voice) -> burned Hindi subtitles + .srt -> MP4 1080p."""
 import argparse, json, os, subprocess, textwrap
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
@@ -88,11 +88,16 @@ for i, s in enumerate(E["scenes"]):
         for chunk in textwrap.wrap(p, 70) or [p]:
             cd = dur * len(chunk) / max(1, len(p)); srt.append(f"{n}\n{ts(t0)} --> {ts(t0+cd)}\n{chunk}\n"); n += 1; t0 += cd
 (OUT / f"ep{A.ep:03d}.srt").write_text("\n".join(srt))
-# 6 final mux: video + narration + soft drone (generated), burned subtitles
-drone = "aevalsrc='0.05*sin(2*PI*110*t)+0.03*sin(2*PI*165*t)+0.02*sin(2*PI*220*t)*(0.6+0.4*sin(2*PI*0.08*t))':s=44100:d=" + f"{total:.2f}"
+# 6 final mux: video + narration + meditative background music (owner: soft, useful for meditation)
+music = W / "music.wav"
+if not music.exists():
+    subprocess.run(["python3", str(R / "tools/make_music.py"), str(music), f"{total/60 + 0.5:.2f}", "--seed", str(A.ep)], check=True)
 final = OUT / f"ep{A.ep:03d}_hi.mp4"
 sub = f"subtitles={OUT / f'ep{A.ep:03d}.srt'}:force_style='FontName=Noto Sans Devanagari,FontSize=22,PrimaryColour=&H00FFFFFF,OutlineColour=&H80000000,BorderStyle=3,Outline=2,MarginV=40'"
-run(["ffmpeg", "-y", "-i", str(cur), "-i", str(narr), "-f", "lavfi", "-i", drone, "-filter_complex",
-     f"[0:v]{sub if A.burn_subs else 'null'}[v];[2]volume=0.35,afade=t=in:d=3,afade=t=out:st={total-4:.2f}:d=4[bg];[1][bg]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5[a]",
+run(["ffmpeg", "-y", "-i", str(cur), "-i", str(narr), "-i", str(music), "-filter_complex",
+     f"[0:v]{sub if A.burn_subs else 'null'}[v];[1]asplit[n1][n2];"
+     f"[2]atrim=0:{total:.2f},volume=0.16,afade=t=in:d=3,afade=t=out:st={total-5:.2f}:d=5[m];"
+     f"[m][n1]sidechaincompress=threshold=0.02:ratio=3:attack=80:release=900[bg];"
+     f"[n2][bg]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5[a]",
      "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-c:a", "aac", "-b:a", "160k", "-shortest", str(final)])
 print(final, f"{total/60:.1f} min")

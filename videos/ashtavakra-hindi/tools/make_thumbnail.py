@@ -17,12 +17,20 @@ T = E["thumb"]
 W = R / f"work/ep{ep:03d}"; W.mkdir(parents=True, exist_ok=True)
 OUT = R / "output"; OUT.mkdir(exist_ok=True)
 
-bg = W / "thumb_bg.png"
-if not bg.exists():
-    jobs = W / "thumb_job.json"
-    jobs.write_text(json.dumps([["thumb_bg", T["img"]]], ensure_ascii=False))
-    subprocess.run(["python3", str(R / "tools/gen_images_sdxl.py"), "--prompts", str(jobs), str(W),
-                    "--seed", str(ep * 1000 + 777), "--w", "1280", "--h", "720"], check=True)
+def background(key, prompt, seed):
+    bg = W / f"{key}.png"
+    if not bg.exists():
+        jobs = W / f"{key}_job.json"
+        jobs.write_text(json.dumps([[key, prompt]], ensure_ascii=False))
+        subprocess.run(["python3", str(R / "tools/gen_images_sdxl.py"), "--prompts", str(jobs), str(W),
+                        "--seed", str(seed), "--w", "1280", "--h", "720"], check=True)
+    return bg
+
+
+BG = {"A": background("thumb_bg", T["img"], ep * 1000 + 777)}
+# variant B may carry its own picture (owner: attractive women on thumbnails; kept within YouTube's thumbnail policy:
+# graceful, fully dressed, expression-focused, no sexualised pose or focus)
+BG["B"] = background("thumb_bgB", T["imgB"], ep * 1000 + 778) if T.get("imgB") else BG["A"]
 
 
 def mark(line, hl):
@@ -38,6 +46,7 @@ def fs(line, base):
 
 for v in ("A", "B"):
     t = T[v]
+    bg = BG[v]
     side = "left" if v == "A" else "right"
     page = W / f"thumb_{v}.html"
     page.write_text(f"""<!doctype html><html><head><meta charset="utf-8"><style>

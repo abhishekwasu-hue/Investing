@@ -46,15 +46,55 @@ ul {{ margin:0 0 1mm; padding-left:6mm; }} li {{ margin:0.6mm 0; }} li::marker {
 {"".join(parts)}
 </div></td></tr></tbody></table></body></html>'''
 (out / "bodh_notes.html").write_text(doc)
+COVER = """<!doctype html><html lang="mr"><head><meta charset="utf-8"><style>
+@page { size: A4; margin: 0; }
+html,body { margin:0; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+body { width:210mm; height:297mm; overflow:hidden; position:relative; font-family:'Noto Sans Devanagari'; color:#fff;
+ background: radial-gradient(circle at 50% 30%, #1a1033 0%, #07040f 55%, #000 100%); }
+.band { position:absolute; left:0; right:0; height:9mm; }
+.top { top:0; background:linear-gradient(90deg,#F44336,#FF9800,#FFEB3B,#4CAF50,#00BCD4,#3F51B5,#9C27B0); }
+.bot { bottom:0; background:linear-gradient(90deg,#9C27B0,#3F51B5,#00BCD4,#4CAF50,#FFEB3B,#FF9800,#F44336); }
+.ring { position:absolute; left:50%; top:30%; transform:translate(-50%,-50%); border-radius:50%; }
+.r1 { width:150mm; height:150mm; background:conic-gradient(#F44336,#FF9800,#FFEB3B,#4CAF50,#00BCD4,#3F51B5,#9C27B0,#F44336); opacity:.9; }
+.r2 { width:136mm; height:136mm; background:radial-gradient(circle,#1a1033 0%,#0b0718 100%); }
+.om { position:absolute; left:50%; top:30%; width:136mm; height:136mm; transform:translate(-50%,-50%); display:flex; align-items:center; justify-content:center;
+ font-family:'Noto Serif Devanagari'; font-size:150pt; line-height:1; color:#FFC107; text-shadow:0 0 6mm rgba(255,152,0,.55); padding-bottom:10mm; box-sizing:border-box; }
+.t { position:absolute; left:0; right:0; top:57%; text-align:center; }
+h1 { margin:0; font-size:48pt; line-height:1.25; }
+.s1 { font-size:22pt; color:#80DEEA; margin-top:4mm; font-weight:700; }
+.s2 { font-size:14pt; color:#C5E1A5; margin-top:3mm; }
+.chips { margin-top:7mm; display:flex; justify-content:center; gap:3mm; }
+.chips span { padding:1mm 4mm; border-radius:4mm; font-size:12pt; font-weight:700; color:#000; }
+.by { position:absolute; left:0; right:0; bottom:22mm; text-align:center; }
+.by .l { font-size:13pt; color:#B0BEC5; }
+.by .n { font-size:24pt; font-weight:700; color:#FFD54F; margin-top:1mm; }
+.by .m { font-size:16pt; color:#81C784; margin-top:1mm; }
+</style></head><body><div class="band top"></div><div class="ring r1"></div><div class="ring r2"></div><div class="om">ॐ</div>
+<div class="t"><h1><span style="color:#FFB300">अष्टावक्र</span> <span style="color:#F06292">गीता</span></h1><div class="s1">बोध आणि प्रत्यक्ष उदाहरणे</div><div class="s2">प्रकरणानुसार सारांश नोट्स · २० प्रकरणे</div>
+<div class="chips"><span style="background:#FFD54F">बोध</span><span style="background:#4FC3F7">उदाहरणे</span><span style="background:#81C784">स्वतः करून पाहा</span></div></div>
+<div class="by"><div class="l">संकलन</div><div class="n">अभिषेक वसू</div><div class="m">मोबाईल: ९४२० २३ ५९ १३</div></div>
+<div class="band bot"></div></body></html>"""
 js = out / "_pdf.js"
 js.write_text("""const { chromium } = require('playwright');
 (async () => { const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium', args: ['--no-sandbox'] });
 const p = await b.newPage(); await p.goto('file://' + process.argv[2]); await p.waitForTimeout(400);
 await p.pdf({ path: process.argv[3], format: 'A4', printBackground: true, preferCSSPageSize: true,
  displayHeaderFooter: true, headerTemplate: '<span></span>',
- footerTemplate: '<div style="width:100%;text-align:center;font-size:9pt;color:#9E9E9E;font-family:Noto Sans Devanagari">पान <span class="pageNumber"></span> / <span class="totalPages"></span></div>',
+ footerTemplate: '<div style="width:100%;display:flex;justify-content:space-between;padding:0 15mm;font-size:9pt;font-family:Noto Sans Devanagari"><span style="color:#FFD54F">संकलन: अभिषेक वसू</span><span style="color:#81C784">मोबाईल: ९४२० २३ ५९ १३</span><span style="color:#9E9E9E">पान <span class="pageNumber"></span></span></div>',
  margin: { top: '0', bottom: '0', left: '0', right: '0' } }); await b.close(); })().catch(e => { console.error(e); process.exit(1); });""")
 subprocess.run(["node", str(js), str(out / "bodh_notes.html"), str(out / "Ashtavakra_Gita_Bodh_Notes_Marathi.pdf")], check=True,
                cwd="/home/user/Investing/digital-product-factory")
-js.unlink()
-print(out / "Ashtavakra_Gita_Bodh_Notes_Marathi.pdf")
+cover = out / "cover.html"
+cover.write_text(COVER)
+cjs = out / "_cover.js"
+cjs.write_text("""const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium', args: ['--no-sandbox'] });
+const p = await b.newPage(); await p.goto('file://' + process.argv[2]); await p.waitForTimeout(400);
+await p.pdf({ path: process.argv[3], format: 'A4', printBackground: true, margin: { top: '0', bottom: '0', left: '0', right: '0' } });
+await b.close(); })().catch(e => { console.error(e); process.exit(1); });""")
+subprocess.run(["node", str(cjs), str(cover), str(out / "_cover.pdf")], check=True, cwd="/home/user/Investing/digital-product-factory")
+final = out / "Ashtavakra_Gita_Bodh_Notes_Marathi.pdf"
+body = out / "_body.pdf"; final.rename(body)
+subprocess.run(["pdfunite", str(out / "_cover.pdf"), str(body), str(final)], check=True)
+for f in (js, cjs, body, out / "_cover.pdf"): f.unlink()
+print(final)

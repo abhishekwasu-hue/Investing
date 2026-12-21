@@ -23,11 +23,11 @@ for c in chs:
         xs = f'<div class="bx">{e(ex)}</div>' if ex else ""
         return f'<li><span class="bt" style="color:{col}">{e(k)}</span>{xs}</li>'
     b = "".join(item(j, x) for j, x in enumerate(c["bodh"]))
-    ex = "".join(f'<div class="ex" style="border-color:{k}"><span class="exl" style="color:{k}">उदाहरण {str(j+1).translate(MD)}:</span> {e(x)}</div>' for j, x in enumerate(c["examples"]))
+    exs = list(f'<div class="ex" style="border-color:{k}"><span class="exl" style="color:{k}">उदाहरण {str(j+1).translate(MD)}:</span> {e(x)}</div>' for j, x in enumerate(c["examples"]))
     pr = f'<div class="pr"><span class="prl">स्वतः करून पाहा:</span> {e(c["practice"])}</div>' if c.get("practice") else ""
     parts.append(f'''<section class="ch"><h2 style="color:{k};border-color:{k}">प्रकरण {str(c["n"]).translate(MD)} · {e(c["title"])}</h2>
 <div class="lbl" style="background:{k}">बोध</div><ul>{b}</ul>
-<div class="lbl" style="background:{k}">प्रत्यक्ष जीवनातील उदाहरणे</div>{ex}{pr}</section>''')
+<div class="exg"><div class="lbl" style="background:{k}">प्रत्यक्ष जीवनातील उदाहरणे</div>{exs[0] if exs else ""}</div>{"".join(exs[1:])}{pr}</section>''')
 doc = f'''<!doctype html><html lang="mr"><head><meta charset="utf-8"><style>
 @page {{ size: A4; margin: 0; }}
 html, body {{ background:#000; margin:0; -webkit-print-color-adjust:exact; print-color-adjust:exact; }}
@@ -38,8 +38,9 @@ thead td {{ height:13mm; }} tfoot td {{ height:14mm; }}
 h1 {{ text-align:center; color:#FFD54F; font-size:22pt; margin:0 0 2mm; line-height:1.3; }}
 .sub {{ text-align:center; color:#80DEEA; font-size:13pt; margin-bottom:5mm; }}
 h2 {{ font-size:16pt; margin:5mm 0 2mm; padding-bottom:1mm; border-bottom:1.5px solid; line-height:1.35; text-align:left; break-after:avoid; }}
-.lbl {{ display:inline-block; color:#000; font-weight:700; font-size:12pt; padding:0 3mm; border-radius:2mm; margin:1.5mm 0 1mm; }}
-ul {{ margin:0 0 1mm; padding-left:6mm; }} li {{ margin:0.6mm 0; }} li::marker {{ color:#FFD54F; }}
+.exg {{ break-inside:avoid; }}
+.lbl {{ display:table; break-after:avoid; color:#000; font-weight:700; font-size:12pt; padding:0 3mm; border-radius:2mm; margin:1.5mm 0 1mm; }}
+ul {{ margin:0 0 1mm; padding-left:6mm; }} li {{ margin:0.6mm 0; break-inside:avoid; }} li::marker {{ color:#FFD54F; }}
 .bx {{ color:#CFD8DC; font-weight:400; margin:0.4mm 0 1.6mm; }}
 .bt {{ font-weight:600; }}
 .ex {{ border-left:3px solid; padding:0.5mm 0 0.5mm 3mm; margin:1.5mm 0; color:#E0E0E0; break-inside:avoid; }}

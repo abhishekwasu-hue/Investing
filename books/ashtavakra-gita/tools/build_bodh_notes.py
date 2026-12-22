@@ -23,8 +23,19 @@ for c in chs:
         xs = f'<div class="bx">{e(ex)}</div>' if ex else ""
         return f'<li><span class="bt" style="color:{col}">{e(k)}</span>{xs}</li>'
     b = "".join(item(j, x) for j, x in enumerate(c["bodh"]))
+    if "examples" not in c: c["examples"] = []
     exs = list(f'<div class="ex" style="border-color:{k}"><span class="exl" style="color:{k}">उदाहरण {str(j+1).translate(MD)}:</span> {e(x)}</div>' for j, x in enumerate(c["examples"]))
     pr = f'<div class="pr"><span class="prl">स्वतः करून पाहा:</span> {e(c["practice"])}</div>' if c.get("practice") else ""
+    if c["bodh"] and isinstance(c["bodh"][0], dict) and "e" in c["bodh"][0]:
+        pts = []
+        for j, x in enumerate(c["bodh"]):
+            col = COL[(c["n"] + j) % len(COL)] if j % 2 else "#FFFFFF"
+            pts.append(f'''<div class="pt" style="border-color:{k}"><div class="bt" style="color:{col}"><span class="bn" style="background:{k}">बोध {str(j+1).translate(MD)}</span> {e(x["k"])}</div>
+<div class="bx">{e(x["x"])}</div>
+<div class="ex" style="border-color:{k}"><span class="exl" style="color:{k}">उदाहरण:</span> {e(x["e"])}</div>
+<div class="pr"><span class="prl">जीवनात उतरवून पाहा:</span> {e(x["p"])}</div></div>''')
+        parts.append(f'''<section class="ch"><h2 style="color:{k};border-color:{k}">प्रकरण {str(c["n"]).translate(MD)} · {e(c["title"])}</h2>{"".join(pts)}</section>''')
+        continue
     parts.append(f'''<section class="ch"><h2 style="color:{k};border-color:{k}">प्रकरण {str(c["n"]).translate(MD)} · {e(c["title"])}</h2>
 <div class="lbl" style="background:{k}">बोध</div><ul>{b}</ul>
 <div class="exg"><div class="lbl" style="background:{k}">प्रत्यक्ष जीवनातील उदाहरणे</div>{exs[0] if exs else ""}</div>{"".join(exs[1:])}{pr}</section>''')
@@ -33,7 +44,7 @@ doc = f'''<!doctype html><html lang="mr"><head><meta charset="utf-8"><style>
 html, body {{ background:#000; margin:0; -webkit-print-color-adjust:exact; print-color-adjust:exact; }}
 body {{ color:#ECEFF1; font-family:'Noto Sans Devanagari'; font-size:13pt; line-height:1.45; text-align:justify; }}
 table.pg {{ width:100%; border-collapse:collapse; }}
-thead td {{ height:13mm; }} tfoot td {{ height:14mm; }}
+thead td {{ height:11mm; }} tfoot td {{ height:14mm; }}
 .wrap {{ padding:0 12mm; }}
 h1 {{ text-align:center; color:#FFD54F; font-size:22pt; margin:0 0 2mm; line-height:1.3; }}
 .sub {{ text-align:center; color:#80DEEA; font-size:13pt; margin-bottom:5mm; }}
@@ -47,6 +58,8 @@ ul {{ margin:0 0 1mm; padding-left:6mm; }} li {{ margin:0.6mm 0; break-inside:av
 .exl {{ font-weight:700; }}
 .pr {{ margin:1.5mm 0 0; color:#A5D6A7; break-inside:avoid; }} .prl {{ color:#66BB6A; font-weight:700; }}
 .ch {{ break-inside:auto; }}
+.pt {{ break-inside:avoid; margin:1.5mm 0 2mm; padding:0; }}
+.bn {{ color:#000; font-weight:700; font-size:11pt; padding:0 2mm; border-radius:1.5mm; margin-right:1mm; }}
 </style></head><body><table class="pg"><thead><tr><td></td></tr></thead><tfoot><tr><td></td></tr></tfoot><tbody><tr><td><div class="wrap">
 <h1>अष्टावक्र गीता: बोध आणि प्रत्यक्ष उदाहरणे</h1>
 <div class="sub">प्रकरणानुसार सारांश नोट्स (२० प्रकरणे)</div>
@@ -78,7 +91,7 @@ h1 { margin:0; font-size:48pt; line-height:1.25; }
 .by .m { font-size:16pt; color:#81C784; margin-top:1mm; }
 </style></head><body><div class="band top"></div><div class="ring r1"></div><div class="ring r2"></div><div class="om">ॐ</div>
 <div class="t"><h1><span style="color:#FFB300">अष्टावक्र</span> <span style="color:#F06292">गीता</span></h1><div class="s1">बोध आणि प्रत्यक्ष उदाहरणे</div><div class="s2">प्रकरणानुसार सारांश नोट्स · २० प्रकरणे</div>
-<div class="chips"><span style="background:#FFD54F">बोध</span><span style="background:#4FC3F7">उदाहरणे</span><span style="background:#81C784">स्वतः करून पाहा</span></div></div>
+<div class="chips"><span style="background:#FFD54F">बोध</span><span style="background:#4FC3F7">उदाहरणे</span><span style="background:#81C784">जीवनात उतरवून पाहा</span></div></div>
 <div class="by"><div class="l">संकलन</div><div class="n">अभिषेक वसू</div><div class="m">मोबाईल: ९४२० २३ ५९ १३</div></div>
 <div class="band bot"></div></body></html>"""
 js = out / "_pdf.js"

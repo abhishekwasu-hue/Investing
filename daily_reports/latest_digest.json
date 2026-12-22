@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T20:08:54.177174",
-  "generated_date": "2026-12-21",
+  "generated_at": "2026-12-22T17:55:00.581335",
+  "generated_date": "2026-12-22",
   "ai_commentary": "⚠️ ANTHROPIC_API_KEY सेट नाही — AI समालोचन तयार करता आलं नाही (फक्त खालचा quant डेटा उपलब्ध).",
   "sectors": [
     {
@@ -10,7 +10,7 @@
       "reversal_pct": 100.0,
       "good_regime_pct": 100.0,
       "breakout_pct": 0.0,
-      "avg_quant_score": 68.9,
+      "avg_quant_score": 67.8,
       "top_tickers": [
         {
           "ticker": "TCS.NS",
@@ -68,8 +68,8 @@
           "supertrend_direction": null
         }
       ],
-      "score_change": 0.0,
-      "reversal_pct_change": 11.1,
+      "score_change": -1.1,
+      "reversal_pct_change": 0.0,
       "trend": "FLAT"
     },
     {
@@ -175,9 +175,9 @@
           "score": 75,
           "regime": "STABLE_ACCUMULATION",
           "wyckoff_phase": "PHASE_B (Consolidation Zone)",
-          "delivery_15d": 41.9,
+          "delivery_15d": 43.2,
           "is_breakout": false,
-          "volume_ratio": 0.89,
+          "volume_ratio": 0.81,
           "supertrend_flipped": false,
           "supertrend_direction": null
         },
@@ -204,8 +204,8 @@
           "supertrend_direction": null
         }
       ],
-      "score_change": 1.0,
-      "reversal_pct_change": -10.0,
+      "score_change": 0.0,
+      "reversal_pct_change": 0.0,
       "trend": "FLAT"
     },
     {
@@ -418,7 +418,7 @@
       "reversal_pct": 50.0,
       "good_regime_pct": 60.0,
       "breakout_pct": 0.0,
-      "avg_quant_score": 52.5,
+      "avg_quant_score": 51.5,
       "top_tickers": [
         {
           "ticker": "TATAPOWER.NS",
@@ -443,17 +443,6 @@
           "supertrend_direction": null
         },
         {
-          "ticker": "ADANITRANS.NS",
-          "score": 75,
-          "regime": "STABLE_ACCUMULATION",
-          "wyckoff_phase": "PHASE_B (Consolidation Zone)",
-          "delivery_15d": 44.2,
-          "is_breakout": false,
-          "volume_ratio": 1.05,
-          "supertrend_flipped": false,
-          "supertrend_direction": null
-        },
-        {
           "ticker": "NHPC.NS",
           "score": 75,
           "regime": "STABLE_ACCUMULATION",
@@ -461,6 +450,17 @@
           "delivery_15d": 60.5,
           "is_breakout": false,
           "volume_ratio": 0.34,
+          "supertrend_flipped": false,
+          "supertrend_direction": null
+        },
+        {
+          "ticker": "ADANITRANS.NS",
+          "score": 65,
+          "regime": "STABLE_ACCUMULATION",
+          "wyckoff_phase": "PHASE_B (Consolidation Zone)",
+          "delivery_15d": 42.5,
+          "is_breakout": false,
+          "volume_ratio": 1.9,
           "supertrend_flipped": false,
           "supertrend_direction": null
         },
@@ -476,8 +476,8 @@
           "supertrend_direction": null
         }
       ],
-      "score_change": 1.0,
-      "reversal_pct_change": -10.0,
+      "score_change": -1.0,
+      "reversal_pct_change": 0.0,
       "trend": "FLAT"
     },
     {
@@ -495,7 +495,7 @@
           "wyckoff_phase": "PHASE_B (Consolidation Zone)",
           "delivery_15d": 57.1,
           "is_breakout": false,
-          "volume_ratio": 0.87,
+          "volume_ratio": 0.47,
           "supertrend_flipped": false,
           "supertrend_direction": null
         },
@@ -544,8 +544,8 @@
           "supertrend_direction": null
         }
       ],
-      "score_change": -2.0,
-      "reversal_pct_change": -20.0,
+      "score_change": 0.0,
+      "reversal_pct_change": 0.0,
       "trend": "FLAT"
     },
     {

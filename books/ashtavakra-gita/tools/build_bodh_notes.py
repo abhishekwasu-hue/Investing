@@ -42,7 +42,7 @@ for c in chs:
 doc = f'''<!doctype html><html lang="mr"><head><meta charset="utf-8"><style>
 @page {{ size: A4; margin: 0; }}
 html, body {{ background:#000; margin:0; -webkit-print-color-adjust:exact; print-color-adjust:exact; }}
-body {{ color:#ECEFF1; font-family:'Noto Sans Devanagari'; font-size:13pt; line-height:1.45; text-align:justify; }}
+body {{ color:#ECEFF1; font-family:'Noto Sans Devanagari'; font-size:13pt; line-height:1.42; text-align:justify; }}
 table.pg {{ width:100%; border-collapse:collapse; }}
 thead td {{ height:11mm; }} tfoot td {{ height:14mm; }}
 .wrap {{ padding:0 12mm; }}

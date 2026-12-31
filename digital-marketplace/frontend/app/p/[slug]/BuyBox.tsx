@@ -1,25 +1,25 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
-import { api, ApiError, discountPct, money, Product } from "@/lib/api";
+import { api, ApiError, loginUrl, discountPct, money, Product } from "@/lib/api";
 import { useLang } from "@/components/LangProvider";
+import { usePublicConfig } from "@/lib/usePublicConfig";
 
 export default function BuyBox({ product: initial }: { product: Product }) {
   const [product, setProduct] = useState(initial);
   // show the same country-specific price the checkout will charge for the signed-in buyer
   useEffect(() => { api("/api/auth/me").then((u) => api(`/api/products/${initial.slug}?country=${u.country}`)).then(setProduct).catch(() => {}); }, [initial.slug]);
-  const [cur, setCur] = useState("INR");
+  const [cur, setCur] = useState(initial.prices.some((x) => x.currency === "INR") ? "INR" : initial.prices[0]?.currency ?? "INR");
   const [lic, setLic] = useState("personal");
   const [msg, setMsg] = useState("");
-  const [cfgInfo, setCfgInfo] = useState<{ refund_summary: string; tax: { enabled: boolean; label: string } } | null>(null);
-  useEffect(() => { api("/api/public-config").then(setCfgInfo).catch(() => {}); }, []);
+  const cfgInfo = usePublicConfig();
   const router = useRouter();
   const { t, locale } = useLang();
   const currencies = [...new Set(product.prices.map((x) => x.currency))];
   const licenses = [...new Set(product.prices.filter((x) => x.currency === cur).map((x) => x.license_kind))];
   const pr = product.prices.find((x) => x.currency === cur && x.license_kind === lic);
   const act = async (fn: () => Promise<unknown>, ok: string) => {
-    try { await fn(); setMsg(ok); } catch (e) { if (e instanceof ApiError && e.status === 401) router.push("/login"); else setMsg((e as Error).message); }
+    try { await fn(); setMsg(ok); } catch (e) { if (e instanceof ApiError && e.status === 401) router.push(loginUrl()); else setMsg((e as Error).message); }
   };
   return (
     <div className="card p-4 flex flex-col gap-3">

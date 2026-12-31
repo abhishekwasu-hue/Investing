@@ -1,4 +1,4 @@
-# Status — 2026-12-01 (v0.6.0, Phase 7 launch validation) · main = PRs #1–#5 merged · PR #6 open · working branch ccr-01cd93fc-zwura6
+# Status — 2026-12-31 (v0.8.0, full audit) · newest results: docs/OPUS_FULL_AUDIT.md
 | Area | State |
 |---|---|
 | Auth, MFA (TOTP), RBAC, CSRF, rate limit (Redis-shared when `AMW_REDIS_URL` set, else per-process) | Done, tested |
@@ -11,10 +11,9 @@
 | Seller: register, KYC submit, shop, products, files, coupons, orders, analytics, settlements (sandbox), reviews | Done; browser-tested (register/KYC/shop/draft product); upload/analytics/orders UI present |
 | Admin: overview from ledger, moderation, sellers, commission (owner-approval gate), settlements(sandbox), refunds, categories, complaints, audit, health, AI jobs | Done API; UI tabs: overview, moderation, sellers, commission, categories (new), ledger, audit |
 | Factory import API/CLI (idempotent, staged versions, draft only) | Done, tested with synthetic fixture |
-| AI: deterministic keyword/category/duplicate/copyright-flag/quality + human-approval jobs | Done. LLM provider (Claude/OpenAI) interface only — NOT wired; no translation/semantic search/support assistant |
+| AI: deterministic keyword/category/duplicate/copyright-flag/quality + human-approval jobs | Done. LLM adapters written, off until the owner configures a key; no semantic search/support assistant |
 | Subscriptions, affiliate, featured-listing fees | Tables only (plans need owner approval); no logic |
-| Regional pricing by country,  | Product translations column + category names only; UI is English |
-| Celery, shadcn/ui,  password reset/email verify, bulk upload, discount campaigns | NOT done |
+| Celery, shadcn/ui | NOT used (not needed so far) |
 | Seller extras: bulk ZIP+CSV upload, shop logo/banner (API), subscription plan approval gate | Done API, tested; no UI |
 | Homepage CMS (hero copy en/hi/mr) | Done, browser-tested |
 | Password reset (signed single-use code by email; console mailer in dev, SMTP when configured — SMTP path untested) + UI | Done, tested with console mailer |
@@ -23,14 +22,14 @@
 | Admin UI: product create (+file/cover upload), orders + refund, categories, homepage, moderation/publish | Done, browser-tested (create→review→publish→public) |
 | SEO: robots.txt, sitemap.xml (published only), canonical + Product JSON-LD (no ratings unless real reviews) | Done, browser-tested. hreflang NOT done (UI language is cookie-based, not URL-based) |
 | Affiliate programme (codes, `ref` at checkout, platform-funded commission from an owner-approved `affiliate` rate, ledger-based earnings, refund reversal, no self-referral; migration 0005). Payouts disabled | Done, tested; no UI yet |
-| **Real ebook set (EB001–EB010)** imported as drafts via factory adapter (52 real files, hashes verified, covers/samples/page counts); set price ₹499 (list ₹2,000) owner-decided; author Sharayu Gaigole; publication blocked until owner clears blockers | Done on local DB; see docs/FACTORY_INTEGRATION_REPORT.md. Factory outputs live on UNMERGED branch ccr-0b0b0dcc-uue4vt |
+| **Real ebook set (EB001–EB010)** imported as drafts via factory adapter (52 real files, hashes verified, covers/samples/page counts); set price ₹499 (list ₹2,000) owner-decided; author Sharayu Gaigole; publication blocked until owner clears blockers | Done on local DB; see docs/FACTORY_INTEGRATION_REPORT.md. Factory outputs are on main (PR #9) |
 | Razorpay Checkout button + signature-verified confirm + `order.paid` mapping; setup guide | Code done, mock-tested only; needs owner test keys (docs/RAZORPAY_SETUP.md) |
 | Customer account, order/invoice page, category pages, shop page; admin Support/Coupons/System tabs | Done, browser-tested + axe a11y |
 | Container CI (`marketplace-containers`): image builds, compose stack, health, migrations, smoke, S3, Redis, backup/restore | **Green on GitHub Actions** (images built, stack run, S3/Redis/PostgreSQL, migrations, smoke, backup/restore); not run on a VPS |
 | **Phase 7:** real-book integrity tests (52 files = factory hashes), per-file download limits, premium storefront (bundle cover collage, hero with real covers, trust strip, deduped sections, tablet project), 21 more translated storefront strings in 10 languages | Done, browser-tested desktop/tablet/mobile + axe |
 | **Production package** (`docker-compose.prod.yml`, `.env.production.example`, host nginx HTTPS block, deploy/verify/backup/restore/rollback scripts, docs/PRODUCTION_DEPLOYMENT.md) | Built and exercised in CI (`production-package`); **not deployed** — needs owner approval |
-| Docker/CI/nginx/backup scripts | Written; backup/restore executed; CI executed and green on GitHub Actions; Docker images not built (no daemon available); `docker compose config` validates the compose file |
-Next: owner decisions in QUESTIONS.md; wire Razorpay test mode; Redis rate limit + Celery; admin category/CMS UI; LLM provider; then production hardening.
+| Docker/CI/nginx/backup scripts | Written; backup/restore executed; CI executed and green on GitHub Actions; Docker images built and scanned in CI |
+Next: owner items in docs/OWNER_CONFIGURATION_CHECKLIST.md.
 
 ## Phase 8 (pre-production) — 2026-12-01
 Done and tested locally: security hardening (hardened-env start-up guard, lockout, no-store API, sanitized 422s, pool-exhaustion 503, container hardening; docs/FINAL_SECURITY_AUDIT.md); ClamAV quarantine workflow (clamd INSTREAM client, clean/pending/infected/unscanned, admin review, rescan, purge; tested with a protocol-faithful fake clamd, real clamd only in CI job `clamav`); email framework (SMTP/console, verification, reset, order/payment/refund/delivery/seller/product/admin alerts, EmailLog; tested against Mailpit/fake); S3 storage path (presigned downloads, outage recovery; moto); business configuration engine + tax engine (admin UI "Business"; locked features); price-range filter, rating sort, resend receipt etc. from competitor review; load test at 10/25/50/100 users with N+1 and pool fixes (docs/PERFORMANCE_REPORT.md); factory governance blockers split (copyright / licence); legal review pack (drafts, pending professional review); Razorpay test-mode verification script (mock-tested only); private staging package (docs/STAGING_DEPLOYMENT.md; not deployed).
@@ -65,3 +64,6 @@ EB001 116 (unchanged except the imprint placeholder removed), EB002 134, EB003 1
 
 ## Operating company (2026-12-10)
 Northbound Technologies Private Limited (CIN U62013ME2026PTC477968, incorporated 8 Dec 2026) will operate the Marketplace. Name and CIN entered in the legal pages; address, GSTIN, grievance officer, support contacts and book imprint still open (docs/COMPANY_DETAILS.md).
+
+## Full audit (2026-12-31)
+All backend and frontend code audited; more than 30 confirmed defects fixed (4 critical) with regression tests, migration 0007. Results, accepted limitations and owner decisions: docs/OPUS_FULL_AUDIT.md. Nothing deployed or published; production readiness NOT declared.

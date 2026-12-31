@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { api } from "@/lib/api";
 import { LANGS } from "@/lib/i18n";
@@ -10,6 +10,8 @@ export default function Header() {
   const [user, setUser] = useState<{ email: string; role: string } | null>(null);
   const [q, setQ] = useState("");
   const router = useRouter();
+  const path = usePathname();
+  const onAuthPage = !path || path === "/" || /^\/(login|register|forgot)/.test(path);
   const { t, lang, setLang, dashboard } = useLang();
   useEffect(() => { api("/api/auth/me").then(setUser).catch(() => setUser(null)); }, []);
   const logout = async () => { await api("/api/auth/logout", { method: "POST" }); setUser(null); router.push("/"); router.refresh(); };
@@ -30,7 +32,7 @@ export default function Header() {
             {user.role === "seller" || user.role === "customer" ? <Link href="/seller">{t("sell")}</Link> : null}
             {staff && <Link href="/admin">{t("admin")}</Link>}
             <button onClick={logout} className="underline">{t("logout")}</button>
-          </> : <><Link href="/login">{t("login")}</Link><Link href="/register" className="btn">{t("signup")}</Link></>}
+          </> : <><Link href={onAuthPage ? "/login" : `/login?next=${encodeURIComponent(path ?? "/")}`}>{t("login")}</Link><Link href="/register" className="btn">{t("signup")}</Link></>}
           <Link href="/cart" className="btn btn-ghost">{t("cart")}</Link>
           {!dashboard && <select aria-label="Language" className="input !min-h-[44px] !w-auto" value={lang} onChange={(e) => setLang(e.target.value)}>{LANGS.map((l) => <option key={l.code} value={l.code}>{l.label}</option>)}</select>}
         </nav>

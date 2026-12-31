@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import ProductCard from "@/components/ProductCard";
-import { api, Product } from "@/lib/api";
+import { api, ApiError, Product } from "@/lib/api";
 
 export const dynamic = "force-dynamic";
 type Shop = { slug: string; name: string; description: string; has_logo: boolean; has_banner: boolean };
-const get = (slug: string) => api<Shop>(`/api/shops/${slug}`).catch(() => null);
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> { const s = await get((await params).slug); return s ? { title: s.name, description: s.description.slice(0, 155) } : {}; }
+const get = (slug: string) => api<Shop>(`/api/shops/${slug}`).catch((e) => { if (e instanceof ApiError && e.status === 404) return null; throw e; });
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> { const s = await get((await params).slug).catch(() => null); return s ? { title: s.name, description: s.description.slice(0, 155) } : {}; }
 export default async function ShopPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params; const s = await get(slug); if (!s) notFound();
   const { items, total } = await api<{ items: Product[]; total: number }>(`/api/products?shop=${slug}&limit=48`);

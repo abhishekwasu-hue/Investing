@@ -1,9 +1,9 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { api, ApiError, money } from "@/lib/api";
-import { LANGS } from "@/lib/i18n";
-import { BusinessTab, PriceEditor, SystemTab } from "./panels";
+import { api, ApiError, loginUrl, money } from "@/lib/api";
+import { DICT, LANGS } from "@/lib/i18n";
+import { BusinessTab, LedgerTab, PriceEditor, ReviewsPanel, SystemTab } from "./panels";
 
 const TABS = ["Overview", "Products", "Orders", "Business", "Moderation", "Sellers", "Commission", "Categories", "Homepage", "Coupons", "Support", "System", "Ledger", "Audit"] as const;
 
@@ -30,13 +30,13 @@ export default function Admin() {
       if (tab === "Commission") setD(await api("/api/admin/commission-rules"));
       if (tab === "Categories") setD(await api("/api/admin/categories"));
       if (tab === "Coupons") setD(await api("/api/admin/coupons"));
-      if (tab === "Support") { const [t, c] = await Promise.all([api("/api/admin/tickets"), api("/api/admin/copyright-complaints")]); setD({ tickets: t, complaints: c }); }
+      if (tab === "Support") { const [t, c, r] = await Promise.all([api("/api/admin/tickets"), api("/api/admin/copyright-complaints"), api("/api/admin/reviews").catch(() => null)]); setD({ tickets: t, complaints: c, reviews: r }); }
       if (tab === "System") { const [h, u, j, sc, q] = await Promise.all([api("/api/admin/health"), api("/api/admin/users").catch(() => null), api("/api/admin/ai/jobs").catch(() => []), api("/api/admin/scanner/status"), api("/api/admin/quarantine")]); setD({ health: h, users: u, jobs: j, scanner: sc, quarantine: q }); }
       if (tab === "Homepage") setD(await api("/api/home-content"));
       if (tab === "Ledger") setD(await api("/api/admin/ledger/reconciliation"));
       if (tab === "Audit") setD(await api("/api/admin/audit-logs"));
     } catch (e) {
-      if (e instanceof ApiError && e.status === 401) router.push("/login");
+      if (e instanceof ApiError && e.status === 401) router.push(loginUrl());
       else if (e instanceof ApiError && e.message.includes("MFA")) setMfa({ need: true });
       else if (e instanceof ApiError && e.status === 403) setDenied(true);
       else setMsg((e as Error).message);
@@ -77,8 +77,8 @@ export default function Admin() {
       <ul className="flex flex-col gap-2">{d.products.map((x: any) => <li key={x.id} className="card p-3"><div className="flex flex-wrap justify-between items-center gap-2"><span><b>{x.title}</b> <span className="text-xs rounded bg-[#eee8dc] px-2 py-0.5">{x.status}</span>{x.kind === "bundle" && <span className="text-xs rounded bg-[#e3ecff] px-2 py-0.5 ml-1">bundle</span>}{x.factory_product_id && <span className="text-xs text-ink/80 ml-2">factory {x.factory_product_id} v{x.version}</span>}{x.files_not_clean > 0 && <span className="text-xs rounded bg-[#fde2e2] px-2 py-0.5 ml-1">{x.files_not_clean} file(s) not scanned clean</span>}</span>
         <span className="flex gap-2"><button className="btn btn-ghost" onClick={() => setOpenPrice(openPrice === x.id ? null : x.id)} aria-expanded={openPrice === x.id}>Prices</button>
           {x.blockers.length > 0 && <button className="btn btn-ghost" onClick={() => confirm(`Clear ALL ${x.blockers.length} publication blockers for “${x.title}”? This is the owner's approval decision and is audited.`) && act(`/api/admin/products/${x.id}/blockers/clear`, { clear: x.blockers })}>Clear blockers (owner)</button>}
-          {x.status === "published" && <button className="btn btn-ghost" onClick={() => act(`/api/admin/products/${x.id}/featured`, { featured: true })}>Feature</button>}
-          {x.status === "published" && <button className="btn btn-ghost" onClick={() => act(`/api/admin/products/${x.id}/archive`)}>Archive</button>}</span></div>
+          {x.status === "published" && <button className="btn btn-ghost" onClick={() => act(`/api/admin/products/${x.id}/featured`, { featured: !x.is_featured })}>{x.is_featured ? "Unfeature" : "Feature"}</button>}
+          {x.status === "published" && <button className="btn btn-ghost" onClick={() => confirm(`Take “${x.title}” off sale? Buyers keep their downloads.`) && act(`/api/admin/products/${x.id}/archive`)}>Archive</button>}</span></div>
         {x.blockers.length > 0 && <details className="mt-2 text-sm"><summary className="cursor-pointer">Publication blocked by {x.blockers.length} item(s)</summary><ul className="list-disc ml-5 mt-1">{x.blockers.map((b: string) => <li key={b}>{b}</li>)}</ul></details>}
         {openPrice === x.id && <PriceEditor p={x} onDone={() => { setOpenPrice(null); load(); }} say={setMsg} />}</li>)}</ul></div>}
     {tab === "Orders" && d && <div className="overflow-x-auto"><table className="w-full text-sm card"><thead><tr className="text-left"><th className="p-2">Order</th><th>Status</th><th>Total</th><th></th></tr></thead><tbody>
@@ -86,10 +86,11 @@ export default function Admin() {
       {d.map((o: any) => <tr key={o.number} className="border-t"><td className="p-2">{o.number}</td><td>{o.status}</td><td>{money(o.total_minor, o.currency)}</td>
         <td>{["paid", "partially_refunded"].includes(o.status) && <button className="underline" onClick={() => { const r = prompt("Refund reason (full refund)"); if (r !== null) act(`/api/admin/orders/${o.number}/refund`, { reason: r }); }}>Refund</button>}</td></tr>)}</tbody></table></div>}
     {tab === "Moderation" && d && <ul className="flex flex-col gap-2">{d.length === 0 && <li className="card p-4">Nothing awaiting action.</li>}{d.map((x: any) => <li key={x.id} className="card p-3 flex flex-wrap justify-between items-center gap-2"><div><b>{x.title}</b> <span className="text-xs rounded bg-[#eee8dc] px-2 py-0.5">{x.status}</span><div className="text-xs text-ink/80">{x.source ?? ""} {x.shop?.name ?? "first-party"}</div></div>
-      <div className="flex gap-2">{x.status === "pending_review" && <><button className="btn" onClick={() => act(`/api/admin/products/${x.id}/approve`)}>Approve</button><button className="btn btn-ghost" onClick={() => act(`/api/admin/products/${x.id}/reject`, { reason: prompt("Reason") ?? "" })}>Reject</button></>}
+      <div className="flex gap-2">{x.status === "pending_review" && <><button className="btn" onClick={() => act(`/api/admin/products/${x.id}/approve`)}>Approve</button><button className="btn btn-ghost" onClick={() => { const r = prompt("Reason (the seller sees this)"); if (r?.trim()) act(`/api/admin/products/${x.id}/reject`, { reason: r.trim() }); }}>Reject</button></>}
         {x.status === "approved" && <button className="btn" onClick={() => confirm(`Publish “${x.title}” to the public store?`) && act(`/api/admin/products/${x.id}/publish`)}>Publish</button>}
         {x.status === "draft" && <button className="btn btn-ghost" onClick={() => act(`/api/admin/products/${x.id}/submit`)}>Submit for review</button>}</div></li>)}</ul>}
-    {tab === "Sellers" && d && <ul className="flex flex-col gap-2">{d.map((s: any) => <li key={s.id} className="card p-3 flex flex-wrap justify-between gap-2"><span><b>{s.legal_name}</b> · {s.status} · KYC {s.kyc_status}</span><span className="flex gap-2"><button className="btn" onClick={() => act(`/api/admin/sellers/${s.id}/decision`, { decision: "approve" })}>Verify &amp; activate</button><button className="btn btn-ghost" onClick={() => act(`/api/admin/sellers/${s.id}/decision`, { decision: "suspend" })}>Suspend</button></span></li>)}</ul>}
+    {tab === "Sellers" && d && <ul className="flex flex-col gap-2">{d.length === 0 && <li className="card p-4">No sellers yet.</li>}{d.map((s: any) => <li key={s.id} className="card p-3 flex flex-wrap justify-between gap-2"><span><b>{s.legal_name}</b> · {s.status} · KYC {s.kyc_status}{s.kyc_data && <span className="block text-sm text-ink/85">{Object.entries(s.kyc_data).map(([k, v]) => `${k.replace(/_/g, " ")}: ${v}`).join(" · ")}</span>}</span><span className="flex gap-2"><button className="btn" disabled={!["submitted", "verified"].includes(s.kyc_status)} title={s.kyc_status === "not_submitted" ? "Waiting for the seller's identity details" : undefined} onClick={() => act(`/api/admin/sellers/${s.id}/decision`, { decision: "approve" })}>Verify &amp; activate</button>{s.status === "pending" && <button className="btn btn-ghost" onClick={() => confirm(`Reject the application of ${s.legal_name}?`) && act(`/api/admin/sellers/${s.id}/decision`, { decision: "reject" })}>Reject</button>}
+          {s.status === "active" && <button className="btn btn-ghost" onClick={() => confirm(`Suspend ${s.legal_name}? All their products leave the store at once; buyers keep their downloads.`) && act(`/api/admin/sellers/${s.id}/decision`, { decision: "suspend" })}>Suspend</button>}</span></li>)}</ul>}
     {tab === "Commission" && d && <div className="flex flex-col gap-2"><p className="card p-3 text-sm bg-[#fff4d6]">Commission terms are inactive until approved by the owner role. No default rate is applied.</p>{d.map((r: any) => <div key={r.id} className="card p-3 flex justify-between"><span>{r.scope} · {(r.rate_bps / 100).toFixed(2)}%</span><span>{r.approved ? "Approved" : <button className="btn" onClick={() => act(`/api/admin/commission-rules/${r.id}/approve`)}>Approve (owner)</button>}</span></div>)}
       <form className="card p-3 flex flex-wrap gap-2 items-end" onSubmit={async (e) => { e.preventDefault(); const f = new FormData(e.currentTarget); await act("/api/admin/commission-rules", { scope: f.get("scope"), rate_bps: Math.round(parseFloat(String(f.get("pct"))) * 100) }); (e.target as HTMLFormElement).reset(); }}>
         <label className="text-sm">Applies to<select name="scope" className="input" aria-label="Rule scope"><option value="global">Marketplace commission (all seller sales)</option><option value="affiliate">Affiliate commission (referred orders)</option></select></label>
@@ -104,12 +105,13 @@ export default function Admin() {
         <input name="fmts" className="input sm:col-span-2" placeholder="formats e.g. pdf, epub" aria-label="Formats" /><button className="btn">Add category</button></form>
       <ul className="grid sm:grid-cols-2 gap-2">{d.map((c: any) => <li key={c.id} className="card p-3 text-sm"><b>{c.names.en}</b> <span className="text-ink/80">{c.slug}{c.parent_id ? " · sub" : ""}</span><div className="text-ink/80">{c.supported_formats.join(", ") || "any format"} · {c.attributes.length} attributes</div></li>)}</ul></div>}
     {tab === "Homepage" && d && <form className="card p-4 flex flex-col gap-3 max-w-xl" onSubmit={async (e) => { e.preventDefault(); const f = new FormData(e.currentTarget); const hero: any = {};
-      for (const l of ["en", "hi", "mr"]) { const v = { kicker: f.get(l + "_k"), title: f.get(l + "_t"), sub: f.get(l + "_s") }; if (v.kicker || v.title || v.sub) hero[l] = Object.fromEntries(Object.entries(v).filter(([, x]) => x)); }
+      Object.assign(hero, d.hero ?? {});  // keep wording saved for other languages
+      for (const l of ["en", "hi", "mr"]) { delete hero[l]; const v = { kicker: f.get(l + "_k"), title: f.get(l + "_t"), sub: f.get(l + "_s") }; if (v.kicker || v.title || v.sub) hero[l] = Object.fromEntries(Object.entries(v).filter(([, x]) => x)); }
       try { await api("/api/admin/settings/home", { method: "PUT", body: { hero } }); setMsg("Homepage saved"); } catch (x) { setMsg((x as Error).message); } }}>
-      <p className="text-sm text-ink/85">Leave blank to use built-in text. Featured products are set from the product list (feature flag).</p>
+      <p className="text-sm text-ink/85">The grey text is the built-in wording that visitors see now; type only what you want to replace. Featured products are set from the product list (feature flag).</p>
       {["en", "hi", "mr"].map((l) => <fieldset key={l} className="flex flex-col gap-2"><legend className="font-semibold uppercase">{l}</legend>
-        <input name={l + "_k"} className="input" placeholder="Kicker" defaultValue={d.hero?.[l]?.kicker} aria-label={l + " kicker"} /><input name={l + "_t"} className="input" placeholder="Headline" defaultValue={d.hero?.[l]?.title} aria-label={l + " headline"} />
-        <input name={l + "_s"} className="input" placeholder="Sub-heading" defaultValue={d.hero?.[l]?.sub} aria-label={l + " sub"} /></fieldset>)}
+        <input name={l + "_k"} className="input" placeholder={DICT[l as "en"].hero_kicker} defaultValue={d.hero?.[l]?.kicker} aria-label={l + " kicker"} /><input name={l + "_t"} className="input" placeholder={DICT[l as "en"].hero_title} defaultValue={d.hero?.[l]?.title} aria-label={l + " headline"} />
+        <input name={l + "_s"} className="input" placeholder={DICT[l as "en"].hero_sub} defaultValue={d.hero?.[l]?.sub} aria-label={l + " sub"} /></fieldset>)}
       <button className="btn">Save homepage</button></form>}
     {tab === "Coupons" && d && <div className="flex flex-col gap-3">
       <form className="card p-4 grid sm:grid-cols-5 gap-2" onSubmit={async (e) => { e.preventDefault(); const f = new FormData(e.currentTarget); const kind = String(f.get("kind"));
@@ -123,10 +125,11 @@ export default function Admin() {
       {d.tickets.map((t: any) => <li key={t.id} className="card p-3"><div className="flex flex-wrap justify-between gap-2"><b>{t.subject}</b><span className="text-xs rounded bg-[#eee8dc] px-2 py-0.5">{t.kind} · {t.status}</span></div><p className="text-sm text-ink/85">{t.email}</p><p className="mt-1 whitespace-pre-line">{t.body}</p>
         <div className="mt-2 flex gap-2">{["in_progress", "resolved"].map((s) => <button key={s} className="btn btn-ghost" onClick={() => act(`/api/admin/tickets/${t.id}/status`, { status: s })}>{s === "resolved" ? "Mark resolved" : "In progress"}</button>)}</div></li>)}</ul></section>
       <section><h2 className="font-bold mb-2">Copyright complaints</h2><ul className="flex flex-col gap-2">{d.complaints.length === 0 && <li className="card p-4">No complaints.</li>}
-      {d.complaints.map((c: any) => <li key={c.id} className="card p-3"><b>Product #{c.product_id}</b> · {c.name} · {c.status}<p className="mt-1">{c.details}</p>{c.status === "open" && <div className="mt-2 flex gap-2"><button className="btn" onClick={() => confirm("Uphold complaint and take the product down?") && act(`/api/admin/copyright-complaints/${c.id}/resolve`, { outcome: "upheld" })}>Uphold (take down)</button><button className="btn btn-ghost" onClick={() => act(`/api/admin/copyright-complaints/${c.id}/resolve`, { outcome: "dismissed" })}>Dismiss</button></div>}</li>)}</ul></section></div>}
+      {d.complaints.map((c: any) => <li key={c.id} className="card p-3"><b>Product #{c.product_id}</b> · {c.name} · {c.status}<p className="mt-1 whitespace-pre-line">{c.details}</p>{c.status === "open" && <div className="mt-2 flex gap-2"><button className="btn" onClick={() => confirm("Uphold complaint and take the product down?") && act(`/api/admin/copyright-complaints/${c.id}/resolve`, { outcome: "upheld" })}>Uphold (take down)</button><button className="btn btn-ghost" onClick={() => act(`/api/admin/copyright-complaints/${c.id}/resolve`, { outcome: "dismissed" })}>Dismiss</button></div>}</li>)}</ul></section>
+      {d.reviews && <ReviewsPanel rows={d.reviews} act={act} />}</div>}
     {tab === "System" && d && <SystemTab d={d} reload={load} say={setMsg} />}
     {tab === "Business" && d && <BusinessTab d={d} reload={load} say={setMsg} />}
-    {tab === "Ledger" && d && <p className="card p-4">{d.ok ? "✔ Ledger balanced: every transaction nets to zero and every paid order reconciles." : `✖ Discrepancies: ${JSON.stringify(d)}`}</p>}
+    {tab === "Ledger" && d && <LedgerTab d={d} say={setMsg} />}
     {tab === "Audit" && d && <div className="overflow-x-auto"><table className="w-full text-sm card"><tbody>{d.map((a: any) => <tr key={a.id} className="border-t"><td className="p-2">{new Date(a.created_at).toLocaleString()}</td><td>{a.action}</td><td>{a.target}</td><td>user {a.actor_id ?? "—"}</td></tr>)}</tbody></table></div>}
   </div>);
 }

@@ -53,7 +53,7 @@ test("seller: register → KYC → shop → draft product (admin verifies via AP
   await page.goto("/register"); await page.getByLabel("Email").fill(email); await page.getByLabel(/Password/).fill("a-strong-password-1"); await page.getByRole("button", { name: "Sign up" }).click(); await page.waitForURL("/");
   await page.goto("/seller"); await page.getByLabel(/Legal name/).fill("E2E Seller LLP"); await page.getByRole("button", { name: "Register as seller" }).click();
   await expect(page.getByText("Seller dashboard")).toBeVisible(); await expect(page.getByText(/awaiting admin verification/)).toBeVisible();
-  page.once("dialog", (d) => d.accept("1234")); await page.getByRole("button", { name: "Submit KYC details" }).click(); await expect(page.getByText("submitted", { exact: false }).first()).toBeVisible();
+  await page.getByLabel(/PAN/).fill("1234"); await page.getByLabel("Business address").fill("1 Test Street"); await page.getByRole("button", { name: "Submit KYC details" }).click(); await expect(page.getByText("submitted", { exact: false }).first()).toBeVisible();
   await page.getByPlaceholder("Shop name").fill(`E2E Shop ${tag}`); await page.getByRole("button", { name: "Create shop" }).click(); await expect(page.getByText(`E2E Shop ${tag}`)).toBeVisible();
   // staff verifies the seller through the real admin API (MFA login)
   const login = await request.post("/api/auth/login", { data: { email: "admin@example.com", password: "e2e-admin-password", otp: totp("JBSWY3DPEHPK3PXP") } });

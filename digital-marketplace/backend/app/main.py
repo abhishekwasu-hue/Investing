@@ -1,3 +1,5 @@
+import logging
+
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import text
@@ -35,6 +37,22 @@ from sqlalchemy.exc import TimeoutError as PoolTimeout  # noqa: E402
 async def pool_busy(request: Request, exc: PoolTimeout):
     """Database pool exhausted: tell the client to retry shortly instead of returning an opaque 500."""
     return JSONResponse(status_code=503, content={"detail": "The service is busy. Please retry in a moment."}, headers={"Retry-After": "2"})
+
+
+from sqlalchemy.exc import DataError, IntegrityError  # noqa: E402
+
+
+@app.exception_handler(DataError)
+async def bad_data(request: Request, exc: DataError):
+    """The database refused a value (NUL byte, text longer than its column, number out of range): a client error, not a server fault."""
+    return JSONResponse(status_code=422, content={"detail": "A submitted value is too long, out of range or contains invalid characters."})
+
+
+@app.exception_handler(IntegrityError)
+async def conflict(request: Request, exc: IntegrityError):
+    """A uniqueness/reference rule was violated (duplicate code, unknown id, concurrent identical request)."""
+    logging.getLogger("amw").warning("integrity conflict on %s %s: %s", request.method, request.url.path, type(exc.orig).__name__)
+    return JSONResponse(status_code=409, content={"detail": "This conflicts with existing data. Reload and try again."})
 
 
 @app.exception_handler(RequestValidationError)

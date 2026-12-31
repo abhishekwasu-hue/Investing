@@ -1,6 +1,7 @@
 from fastapi import APIRouter, Depends, HTTPException, Request
+from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import FileResponse
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, EmailStr, Field
 from sqlalchemy.orm import Session
 
 from .. import models as m
@@ -8,13 +9,15 @@ from ..audit import audit
 from ..config import settings
 from ..db import get_db
 from ..deps import client_ip, current_user, optional_user
-from ..money import format_money
+from ..money import apply_bps, format_money
 from ..payments import get_provider
 from ..payments.base import InvalidSignature
 from ..security import rate_limit
 from ..serializers import product_out
 from ..services import commerce
 from ..services.bizconfig import cfg
+from ..services.catalog import is_on_sale, on_sale
+from ..services.products import delivered_version
 from ..services.downloads import make_download_token, read_download_token, scan_ok, watermark_pdf
 from ..storage import get_storage
 
@@ -33,9 +36,11 @@ def get_cart(currency: str = "INR", user: m.User = Depends(current_user), db: Se
     for ci in db.query(m.CartItem).filter_by(user_id=user.id):
         p = db.get(m.Product, ci.product_id)
         pr = commerce.price_of(p, currency, ci.license_kind, user.country)
-        amt = pr.amount_minor if pr else None
+        available = is_on_sale(p)
+        # the running campaign is applied here too, so the cart shows what checkout will charge (before coupons and tax)
+        amt = pr.amount_minor - apply_bps(pr.amount_minor, commerce.campaign_bps(db, p)) if pr and available else None
         total += amt or 0
-        out.append({"product": product_out(db, p), "license_kind": ci.license_kind, "amount_minor": amt,
+        out.append({"product": product_out(db, p, country=user.country), "available": available, "license_kind": ci.license_kind, "amount_minor": amt,
                     "display": format_money(amt, currency) if amt is not None else None})
     return {"items": out, "subtotal_minor": total, "currency": currency}
 
@@ -43,7 +48,7 @@ def get_cart(currency: str = "INR", user: m.User = Depends(current_user), db: Se
 @router.post("/cart", status_code=201)
 def add_cart(body: CartIn, user: m.User = Depends(current_user), db: Session = Depends(get_db)):
     p = db.get(m.Product, body.product_id)
-    if not p or p.status != "published":
+    if not is_on_sale(p):
         raise HTTPException(404, "Product not found")
     if body.license_kind not in ("personal", "commercial"):
         raise HTTPException(400, "Unknown license")
@@ -65,12 +70,12 @@ def remove_cart(product_id: int, user: m.User = Depends(current_user), db: Sessi
 
 @router.get("/wishlist")
 def wishlist(user: m.User = Depends(current_user), db: Session = Depends(get_db)):
-    return [product_out(db, db.get(m.Product, w.product_id)) for w in db.query(m.Wishlist).filter_by(user_id=user.id)]
+    return [product_out(db, p, country=user.country) for p in db.query(m.Product).join(m.Wishlist, m.Wishlist.product_id == m.Product.id).filter(m.Wishlist.user_id == user.id, on_sale())]
 
 
 @router.put("/wishlist/{product_id}")
 def wish_add(product_id: int, user: m.User = Depends(current_user), db: Session = Depends(get_db)):
-    if not db.get(m.Product, product_id):
+    if not is_on_sale(db.get(m.Product, product_id)):
         raise HTTPException(404)
     if not db.get(m.Wishlist, (user.id, product_id)):
         db.add(m.Wishlist(user_id=user.id, product_id=product_id))
@@ -144,10 +149,23 @@ def resend_order_email(number: str, request: Request, user: m.User = Depends(cur
 # ---------------- payment webhooks ----------------
 @router.post("/payments/webhooks/{provider}")
 async def webhook(provider: str, request: Request, db: Session = Depends(get_db)):
-    raw = await request.body()
+    if provider not in ("sandbox", "razorpay"):
+        raise HTTPException(404)
+    raw = b""
+    async for chunk in request.stream():
+        raw += chunk
+        if len(raw) > 1024 * 1024:  # provider events are a few kB
+            raise HTTPException(413, "Webhook body too large")
+    return await run_in_threadpool(_handle_webhook, provider, raw, {k.lower(): v for k, v in request.headers.items()}, db)  # database work off the event loop
+
+
+def _handle_webhook(provider: str, raw: bytes, headers: dict, db: Session) -> dict:
     try:
         prov = get_provider(provider)
-        result = commerce.process_event(db, prov, raw, {k.lower(): v for k, v in request.headers.items()})
+    except RuntimeError:  # provider not configured in this environment
+        raise HTTPException(404)
+    try:
+        result = commerce.process_event(db, prov, raw, headers)
     except InvalidSignature:
         raise HTTPException(401, "Invalid signature")
     except Exception as e:
@@ -200,7 +218,7 @@ def library(user: m.User = Depends(current_user), db: Session = Depends(get_db))
     for e in db.query(m.Entitlement).filter_by(user_id=user.id).filter(m.Entitlement.revoked_at.is_(None)):
         p = db.get(m.Product, e.product_id)
         used_by_file = used_by.get(e.id, {})
-        cur = next((v for v in reversed(p.versions) if v.version == p.current_version), None)
+        cur = delivered_version(p)
         out.append({"entitlement_id": e.id, "product": product_out(db, p), "license_kind": e.license_kind, "license_key": e.license_key,
                     "downloads_remaining": max(0, e.max_downloads - e.downloads_used), "max_downloads_per_file": e.max_downloads,
                     "files": [{"id": f.id, "filename": f.filename, "size_bytes": f.size_bytes, "sha256": f.sha256,
@@ -224,7 +242,7 @@ def _check_entitlement_file(db: Session, e: m.Entitlement, file_id: int) -> m.Pr
         raise HTTPException(403, "Download not permitted (revoked or limit reached)")
     p = db.get(m.Product, e.product_id)
     v = db.get(m.ProductVersion, f.version_id) if f else None
-    if not f or v.product_id != p.id or v.version != p.current_version:
+    if not f or v.product_id != p.id or v is not delivered_version(p):
         raise HTTPException(404)
     if not scan_ok(f.scan_status):
         raise HTTPException(423, "File has not passed malware scanning")
@@ -236,6 +254,7 @@ def download(token: str, request: Request, db: Session = Depends(get_db)):
     t = read_download_token(token)
     ip = client_ip(request)
     if not t:
+        rate_limit(request, "bad_download", 30)  # guessing tokens must not fill the log table
         db.add(m.DownloadLog(result="denied_token", ip=ip))
         db.commit()
         raise HTTPException(403, "Link invalid or expired")
@@ -289,7 +308,7 @@ class ReviewIn(BaseModel):
 
 @router.post("/products/{product_id}/reviews", status_code=201)
 def post_review(product_id: int, body: ReviewIn, user: m.User = Depends(current_user), db: Session = Depends(get_db)):
-    owned = db.query(m.Entitlement).filter_by(user_id=user.id, product_id=product_id).first()
+    owned = db.query(m.Entitlement).filter_by(user_id=user.id, product_id=product_id, revoked_at=None).first()  # a refunded purchase no longer counts
     if not owned:
         raise HTTPException(403, "Only verified purchasers can review")
     if db.query(m.Review).filter_by(user_id=user.id, product_id=product_id).first():
@@ -300,9 +319,9 @@ def post_review(product_id: int, body: ReviewIn, user: m.User = Depends(current_
 
 
 class TicketIn(BaseModel):
-    email: str
-    subject: str = Field(max_length=200)
-    body: str = Field(max_length=5000)
+    email: EmailStr
+    subject: str = Field(min_length=1, max_length=200)
+    body: str = Field(min_length=1, max_length=5000)
     order_number: str | None = None
     kind: str = "support"
 
@@ -326,17 +345,17 @@ def support(body: TicketIn, request: Request, user: m.User | None = Depends(opti
 
 class ComplaintIn(BaseModel):
     product_slug: str
-    name: str
-    email: str
-    details: str = Field(max_length=5000)
+    name: str = Field(min_length=1, max_length=100)
+    email: EmailStr
+    details: str = Field(min_length=1, max_length=5000)
 
 
 @router.post("/copyright-complaints", status_code=201)
 def complaint(body: ComplaintIn, request: Request, db: Session = Depends(get_db)):
     rate_limit(request, "complaint", 10)
     p = db.query(m.Product).filter_by(slug=body.product_slug).first()
-    if not p:
-        raise HTTPException(404)
+    if not p or p.published_at is None:  # never reveals unpublished drafts
+        raise HTTPException(404, "Product not found")
     db.add(m.CopyrightComplaint(product_id=p.id, complainant_name=body.name, complainant_email=body.email, details=body.details))
     db.commit()
     from .. import emails

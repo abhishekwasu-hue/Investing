@@ -1,3 +1,5 @@
+import hashlib
+
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -20,6 +22,8 @@ class Settings(BaseSettings):
     s3_endpoint_url: str = ""
     s3_sse: str = ""  # e.g. "AES256" to request server-side encryption explicitly (AWS S3 encrypts new objects by default; some S3-compatible stores reject the header)
     max_upload_bytes: int = 200 * 1024 * 1024
+    max_concurrent_uploads: int = 1  # uploads processed at the same time per worker process (each may hold a whole file in memory)
+    upload_wait_seconds: int = 30  # how long an upload waits for its turn before a 503
     allowed_extensions: str = "pdf,epub,zip,xlsx,xls,csv,docx,png,jpg,jpeg,webp,mp3,mp4,ttf,otf,txt,json,md"
     require_clean_scan: bool = False  # production must set True (needs a running scanner; files stay quarantined otherwise)
     allow_unscanned_in_production: bool = False  # explicit risk acknowledgement; files would be distributed without antivirus scanning
@@ -73,6 +77,13 @@ class Settings(BaseSettings):
     mail_from: str = "no-reply@example.com"
     reset_token_ttl_seconds: int = 3600
     redis_url: str = ""  # set to enable shared rate limiting
+
+    @property
+    def sandbox_secret(self) -> str:
+        """Signing key of the sandbox webhook. The built-in default is public (it is in this repository), so hardened environments derive a private one."""
+        if self.hardened and self.sandbox_webhook_secret == "sandbox-webhook-secret":
+            return hashlib.sha256(f"sandbox-webhook:{self.secret_key}".encode()).hexdigest()
+        return self.sandbox_webhook_secret
 
     @property
     def is_prod(self) -> bool:

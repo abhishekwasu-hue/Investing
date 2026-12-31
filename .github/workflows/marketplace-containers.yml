@@ -47,7 +47,7 @@ jobs:
           docker compose ps
       - name: Migrations applied and taxonomy seeded
         run: |
-          docker compose exec -T db psql -U amw -d amw -tc "select version_num from alembic_version" | grep -q 0006
+          docker compose exec -T db psql -U amw -d amw -tc "select version_num from alembic_version" | grep -q 0007
           test "$(curl -fs http://localhost:8080/api/categories | python3 -c 'import sys,json;print(len(json.load(sys.stdin)))')" = "25"
       - name: Smoke - register, login, security headers
         run: |

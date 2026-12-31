@@ -1,7 +1,7 @@
 import re
 
 from fastapi import HTTPException
-from sqlalchemy import func, literal_column, or_
+from sqlalchemy import and_, func, literal_column, or_
 from sqlalchemy.orm import Session
 
 from .. import models as m
@@ -63,13 +63,22 @@ def ready_to_submit(p: m.Product) -> list[str]:
     return problems
 
 
+def on_sale():
+    """SQL condition for everything shoppers can see: published, and (for seller products) the seller's account is active."""
+    return and_(m.Product.status == "published", or_(m.Product.shop_id.is_(None), m.Product.shop.has(m.Shop.seller.has(m.Seller.status == "active"))))
+
+
+def is_on_sale(p: m.Product | None) -> bool:
+    return bool(p and p.status == "published" and (p.shop_id is None or p.shop.seller.status == "active"))
+
+
 FTS = func.to_tsvector(literal_column("'simple'"), func.coalesce(m.Product.title, "") + " " + func.coalesce(m.Product.description, "") + " " + func.coalesce(m.Product.author, ""))
 
 
 def search_products(db: Session, *, q=None, category=None, language=None, fmt=None, min_price=None, max_price=None,
                     currency="INR", sort="new", featured=None, free_sample=None, shop_id=None, kind=None, limit=24, offset=0):
     from ..serializers import product_loads
-    qs = db.query(m.Product).options(*product_loads()).filter(m.Product.status == "published")
+    qs = db.query(m.Product).options(*product_loads()).filter(on_sale())
     if q:
         toks = re.findall(r"\w+", q, flags=re.UNICODE)[:8]
         if not toks:

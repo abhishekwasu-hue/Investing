@@ -110,3 +110,13 @@ def buy(client, ch, pid, currency="INR", outcome="success", coupon=None):
         pr = client.post(f"/api/payments/sandbox/{o['payment']['provider_order_id']}/{outcome}", headers=ch)
         assert pr.status_code == 200, pr.text
     return o
+
+
+def clear_item_blockers(client, ah, db, bundle_id):
+    """TEST database only: the owner clears the blockers of every title in a set (publishing a set with a blocked title is refused)."""
+    r = client.post(f"/api/admin/products/{bundle_id}/publish", headers=ah)
+    assert r.status_code == 409 and r.json()["detail"]["publication_blocked"]
+    for b in db.query(m.BundleItem).filter_by(bundle_id=bundle_id):
+        bl = client.get(f"/api/admin/products/{b.item_id}", headers=ah).json()["attributes"].get("publication_blockers") or []
+        if bl:
+            assert client.post(f"/api/admin/products/{b.item_id}/blockers/clear", headers=ah, json={"clear": bl}).status_code == 200

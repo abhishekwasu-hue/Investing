@@ -1,4 +1,4 @@
-"""python -m app.cli <command>: init-db | create-admin EMAIL ROLE | scan-pending | import-factory DIR | import-factory-set EBOOKS_DIR"""
+"""python -m app.cli <command>: init-db | create-admin EMAIL ROLE | reset-mfa EMAIL | scan-pending | import-factory DIR | import-factory-set EBOOKS_DIR"""
 import getpass
 import json
 import sys
@@ -24,6 +24,13 @@ def main():
             db.add(m.User(email=email, password_hash=hash_password(pw), role=role))
             db.commit()
             print("created", email, role, "- enroll MFA on first login (required for privileged roles)")
+        elif cmd == "reset-mfa":  # staff member lost the authenticator: they enrol again at next login (run on the server only)
+            from .audit import audit
+            u = db.query(m.User).filter_by(email=sys.argv[2].lower()).one()
+            u.mfa_enabled, u.mfa_secret, u.token_version = False, None, u.token_version + 1
+            audit(db, None, "auth.mfa_reset_cli", "user", u.id)
+            db.commit()
+            print("MFA reset for", u.email)
         elif cmd == "import-factory":
             from .services import factory as fs
             root = sys.argv[2]

@@ -14,9 +14,10 @@ COPY . .
 RUN useradd -m app && mkdir -p /data/private_storage && chown -R app:app /data
 USER app
 EXPOSE 8000
-CMD ["sh", "-c", "alembic upgrade head && python -c \"from app.db import SessionLocal; from app.seed import *; d=SessionLocal(); seed_core(d); seed_categories(d)\" && uvicorn app.main:app --host 0.0.0.0 --port 8000 --proxy-headers --workers ${AMW_WORKERS:-2}"]
+CMD ["sh", "-c", "alembic upgrade head && python -c \"from app.db import SessionLocal; from app.seed import *; d=SessionLocal(); seed_core(d); seed_categories(d)\" && uvicorn app.main:app --host 0.0.0.0 --port 8000 --proxy-headers --forwarded-allow-ips='*' --workers ${AMW_WORKERS:-2}"]
 
-# Runtime image (production and staging)
+# Runtime image (production and staging). The API is reachable only through the internal nginx, which overwrites X-Forwarded-For itself;
+# --forwarded-allow-ips lets uvicorn use that value, so rate limits and audit logs see the real client address (not nginx's).
 FROM python:3.13-slim AS runtime
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 # 1) apply Debian security updates published since the base image was built; 2) drop pip/setuptools/wheel/ensurepip: pip vendors its own
@@ -33,4 +34,4 @@ COPY alembic.ini ./
 USER app
 EXPOSE 8000
 HEALTHCHECK --interval=15s --timeout=5s --retries=5 CMD ["python", "-c", "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=4)"]
-CMD ["sh", "-c", "alembic upgrade head && python -c \"from app.db import SessionLocal; from app.seed import *; d=SessionLocal(); seed_core(d); seed_categories(d)\" && uvicorn app.main:app --host 0.0.0.0 --port 8000 --proxy-headers --workers ${AMW_WORKERS:-2}"]
+CMD ["sh", "-c", "alembic upgrade head && python -c \"from app.db import SessionLocal; from app.seed import *; d=SessionLocal(); seed_core(d); seed_categories(d)\" && uvicorn app.main:app --host 0.0.0.0 --port 8000 --proxy-headers --forwarded-allow-ips='*' --workers ${AMW_WORKERS:-2}"]

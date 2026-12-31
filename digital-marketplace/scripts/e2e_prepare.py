@@ -3,6 +3,7 @@ Never run against a real database."""
 import io
 import os
 import sys
+from datetime import datetime, timezone
 
 os.environ["AMW_DATABASE_URL"] = os.environ.get("E2E_DATABASE_URL", "postgresql+psycopg://amw:amw@localhost:5432/amw_e2e")
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "backend"))
@@ -34,7 +35,7 @@ with SessionLocal() as db:
         prices=[ps.PriceIn(currency="INR", amount_minor=49900, compare_at_minor=69900), ps.PriceIn(currency="USD", amount_minor=599)]), None, "manual")
     ps.add_file(db, p, "fixture.pdf", buf.getvalue(), "1.0")
     ps.make_pdf_sample(db, p, 2)
-    p.status = "published"
+    p.status, p.published_at, p.live_version = "published", datetime.now(timezone.utc), p.current_version
     db.commit()
 REAL = os.environ.get("FACTORY_EBOOKS_DIR")
 if REAL:  # LOCAL THROW-AWAY DB ONLY: real factory books imported as drafts, then the set is published locally so the purchase flow can be exercised
@@ -45,8 +46,9 @@ if REAL:  # LOCAL THROW-AWAY DB ONLY: real factory books imported as drafts, the
         b = db.get(m.Product, rep["bundle"]["product_id"])
         b.attributes = {**b.attributes, "publication_blockers": []}
         b.status, b.is_featured = "published", True
-        from datetime import datetime, timezone
         b.published_at = datetime.now(timezone.utc)
+        for x in [b, *(db.get(m.Product, i.item_id) for i in db.query(m.BundleItem).filter_by(bundle_id=b.id))]:
+            x.live_version = x.current_version
         db.commit()
         print("real factory set imported; bundle published in this LOCAL test DB only:", rep["bundle"])
 print("e2e db ready")

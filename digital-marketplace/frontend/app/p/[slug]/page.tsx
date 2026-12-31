@@ -4,14 +4,17 @@ import ProductCard, { Cover } from "@/components/ProductCard";
 import BuyBox from "./BuyBox";
 import Reviews from "./Reviews";
 import { cookies } from "next/headers";
-import { api, Product } from "@/lib/api";
+import { api, ApiError, Product } from "@/lib/api";
 import { isLang, t as tr } from "@/lib/i18n";
 
 export const dynamic = "force-dynamic";
-async function get(slug: string): Promise<(Product & { related: Product[] }) | null> { try { return await api(`/api/products/${slug}`); } catch { return null; } }
+async function get(slug: string): Promise<(Product & { related: Product[] }) | null> {
+  try { return await api(`/api/products/${encodeURIComponent(slug)}`); }
+  catch (e) { if (e instanceof ApiError && e.status === 404) return null; throw e; }  // an outage must show the error page (HTTP 500), not tell search engines the product is gone
+}
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const p = await get((await params).slug);
+  const p = await get((await params).slug).catch(() => null);
   return p ? { title: p.title, description: (p.description ?? "").slice(0, 155), alternates: { canonical: `/p/${p.slug}` }, openGraph: { title: p.title, type: "website", url: `/p/${p.slug}` } } : {};
 }
 
@@ -22,10 +25,10 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   if (!p) notFound();
   const ck = (await cookies()).get("amw_lang")?.value; const lang = isLang(ck) ? ck : "en";
   const t = (k: Parameters<typeof tr>[1]) => tr(lang, k);
-  const inr = p.prices.find((x) => x.currency === "INR" && x.license_kind === "personal");
+  const main = p.prices.find((x) => x.currency === "INR" && x.license_kind === "personal") ?? p.prices[0];
   const jsonLd = { "@context": "https://schema.org", "@type": "Product", name: p.title, description: (p.description ?? "").slice(0, 300), inLanguage: p.language,
     ...(p.author ? { author: { "@type": "Person", name: p.author } } : {}),
-    ...(inr ? { offers: { "@type": "Offer", price: (inr.amount_minor / 100).toFixed(2), priceCurrency: "INR", availability: "https://schema.org/InStock" } } : {}),
+    ...(main ? { offers: { "@type": "Offer", price: (main.amount_minor / (main.currency === "JPY" ? 1 : 100)).toFixed(2), priceCurrency: main.currency, availability: "https://schema.org/InStock" } } : {}),
     // rating markup only when real verified reviews exist
     ...(p.review_count ? { aggregateRating: { "@type": "AggregateRating", ratingValue: p.avg_rating, reviewCount: p.review_count } } : {}) };
   const sample = p.previews?.find((x) => x.kind === "pdf_sample");

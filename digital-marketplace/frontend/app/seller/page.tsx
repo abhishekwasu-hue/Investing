@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { api, ApiError, money } from "@/lib/api";
+import { api, ApiError, loginUrl, money } from "@/lib/api";
 
 export default function Seller() {
   const router = useRouter();
@@ -17,7 +17,7 @@ export default function Seller() {
   const load = async () => {
     try { const m = await api("/api/seller/me"); setMe(m);
       if (m.status === "active" && m.shop) { setProducts(await api("/api/seller/products")); setAn(await api("/api/seller/analytics")); setOrders(await api("/api/seller/orders")); setReviews(await api("/api/seller/reviews")); } }
-    catch (e) { if (e instanceof ApiError && e.status === 401) router.push("/login"); else setMe(null); }
+    catch (e) { if (e instanceof ApiError && e.status === 401) router.push(loginUrl()); else setMe(null); }
   };
   useEffect(() => { load(); api("/api/categories").then(setCats); }, []);
   if (me === undefined) return <p>Loading…</p>;
@@ -30,11 +30,17 @@ export default function Seller() {
   const brand = (kind: "logo" | "banner", file?: File | null) => { if (!file) return; const fd = new FormData(); fd.append("file", file); run(() => api(`/api/seller/shop/${kind}`, { method: "POST", form: fd }), `${kind} updated`); };
   const bulk = (file?: File | null) => { if (!file) return; const fd = new FormData(); fd.append("file", file); fd.append("version", "1.0");
     run(async () => { const r = await api("/api/seller/products/bulk", { method: "POST", form: fd }); setMsg(`Bulk upload: ${r.created} created, ${r.results.filter((x: any) => x.status === "error").length} rows failed${r.results.filter((x: any) => x.error).map((x: any) => ` (row ${x.row}: ${x.error})`).join("")}`); }, ""); };
-  const upload = (id: number, file?: File | null) => { if (!file) return; const fd = new FormData(); fd.append("file", file); fd.append("version", "1.0"); run(() => api(`/api/seller/products/${id}/files`, { method: "POST", form: fd }), "File uploaded"); };
+  const upload = (id: number, version: string, file?: File | null) => { if (!file) return; const fd = new FormData(); fd.append("file", file); fd.append("version", version.trim() || "1.0");
+    run(async () => { const r = await api(`/api/seller/products/${id}/files`, { method: "POST", form: fd }); return r; }, "File uploaded. A product that was already approved or live goes back to review; existing buyers keep the current version until the new one is published."); };
   return (<div className="flex flex-col gap-6"><h1 className="text-2xl font-bold">Seller dashboard</h1>
     <div className="grid sm:grid-cols-3 gap-3 text-sm">
       <div className="card p-3">Account<b className="block text-lg capitalize">{me.status}</b></div><div className="card p-3">KYC<b className="block text-lg capitalize">{me.kyc_status.replace("_", " ")}</b></div><div className="card p-3">Shop<b className="block text-lg">{me.shop?.name ?? "Not created"}</b></div></div>
-    {me.kyc_status === "not_submitted" && <button className="btn w-fit" onClick={() => run(() => api("/api/seller/kyc", { method: "POST", body: { pan_last4: prompt("PAN last 4 characters") ?? "" } }), "KYC submitted for review")}>Submit KYC details</button>}
+    {["not_submitted", "rejected"].includes(me.kyc_status) && <form className="card p-4 grid sm:grid-cols-2 gap-3 max-w-2xl" onSubmit={(e) => { e.preventDefault(); const f = new FormData(e.currentTarget); run(() => api("/api/seller/kyc", { method: "POST", body: Object.fromEntries(f) }), "KYC submitted for review"); }}>
+      <h2 className="font-bold sm:col-span-2">Identity details (KYC){me.kyc_status === "rejected" && <span className="text-bad text-sm font-normal"> — not accepted; correct the details and submit again</span>}</h2>
+      <label className="text-sm font-semibold">PAN — last 4 characters only<input name="pan_last4" className="input mt-1" required minLength={4} maxLength={4} pattern="[A-Za-z0-9]{4}" autoComplete="off" /></label>
+      <label className="text-sm font-semibold">GSTIN (if registered)<input name="gstin" className="input mt-1" maxLength={15} pattern="[A-Za-z0-9]{15}" autoComplete="off" /></label>
+      <label className="text-sm font-semibold sm:col-span-2">Business address<input name="address" className="input mt-1" required maxLength={200} autoComplete="street-address" /></label>
+      <button className="btn w-fit">Submit KYC details</button></form>}
     {!me.shop && <form className="card p-4 flex gap-2" onSubmit={(e) => { e.preventDefault(); run(() => api("/api/seller/shop", { method: "POST", body: { name: (e.currentTarget.elements.namedItem("s") as HTMLInputElement).value } })); }}><input name="s" className="input" placeholder="Shop name" required /><button className="btn">Create shop</button></form>}
     {me.status !== "active" && <p className="card p-4">Your account is awaiting admin verification before you can list products.</p>}
     {me.status === "active" && me.shop && <>
@@ -56,7 +62,8 @@ export default function Seller() {
         <label className="btn btn-ghost cursor-pointer">Bulk upload (ZIP + manifest.csv)<input type="file" accept=".zip" className="sr-only" onChange={(e) => bulk(e.target.files?.[0])} /></label></section>
       <section><h2 className="font-bold mb-2">My products</h2><ul className="flex flex-col gap-2">{products.map((x) => <li key={x.id} className="card p-3 flex flex-wrap items-center justify-between gap-2">
         <div><b>{x.title}</b> <span className="text-xs rounded bg-[#eee8dc] px-2 py-0.5">{x.status}</span></div>
-        <div className="flex gap-2 items-center"><label className="btn btn-ghost cursor-pointer">Upload file<input type="file" className="sr-only" onChange={(e) => upload(x.id, e.target.files?.[0])} /></label>
+        <div className="flex gap-2 items-center">{!["pending_review", "archived"].includes(x.status) && <><label className="text-sm">Version <input id={`v${x.id}`} className="input !w-20" defaultValue={x.version ?? "1.0"} aria-label={`Version for ${x.title}`} /></label>
+            <label className="btn btn-ghost cursor-pointer">Upload file<input type="file" className="sr-only" onChange={(e) => upload(x.id, (document.getElementById(`v${x.id}`) as HTMLInputElement).value, e.target.files?.[0])} /></label></>}
           {["draft", "rejected"].includes(x.status) && <button className="btn" onClick={() => run(() => api(`/api/seller/products/${x.id}/submit`, { method: "POST" }), "Submitted for review")}>Submit for review</button>}</div></li>)}</ul></section>
       <section><h2 className="font-bold mb-2">Orders</h2>{orders.length === 0 ? <p className="text-ink/80">No sales yet.</p> : <div className="overflow-x-auto"><table className="w-full text-sm card"><thead><tr className="text-left"><th className="p-2">Order</th><th>Product</th><th>Net</th><th>Commission</th><th>Your share</th><th>Status</th></tr></thead>
         <tbody>{orders.map((o, i) => <tr key={i} className="border-t"><td className="p-2">{o.order_number}</td><td>{o.product}</td><td>{money(o.net_minor, o.currency)}</td><td>{money(o.commission_minor, o.currency)}</td><td>{money(o.seller_net_minor, o.currency)}</td><td>{o.status}</td></tr>)}</tbody></table></div>}</section></>}

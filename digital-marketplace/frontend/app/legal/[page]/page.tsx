@@ -452,7 +452,7 @@ const DOCS: Record<string, Doc> = {
       {
         "h": "How to file a complaint",
         "items": [
-          "E-mail the Grievance Officer at [[GRIEVANCE_OFFICER_EMAIL]] or write via the Help centre (/help), with the subject \"Copyright complaint\". Give us:",
+          "E-mail the Grievance Officer at [[GRIEVANCE_OFFICER_EMAIL]] or use the copyright form in the Help centre (/help#copyright), or write with the subject \"Copyright complaint\". Give us:",
           [
             "Your name, address, e-mail and telephone number, and, if you act for the owner, proof of authority.",
             "A description of the copyrighted work, enough to identify it, and where it is lawfully available or registered, if you wish.",

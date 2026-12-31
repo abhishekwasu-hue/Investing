@@ -36,3 +36,11 @@
 - Mandatory scanning stays on (`AMW_REQUIRE_CLEAN_SCAN=true`); the stack carries its own ClamAV with `ConcurrentDatabaseReload no` (measured: avoids a 2 GiB reload peak).
 - Decompression-bomb protection is enforced by the application before the scanner because real clamd returned "clean" for an oversized member.
 - Factory branch: inspected and reported only; not merged.
+
+## 2026-12-10
+- Northbound Technologies Private Limited owns/operates the Marketplace; it is NOT named as publisher/imprint of any book (books: author only). Bank (current account) details to follow from the owner.
+
+## 2026-12-31
+- Buyers receive `live_version`, not `current_version`: a seller's update must not reach buyers before review, and must not take the product away from existing buyers.
+- One upload at a time per API process by default: scanning is memory-heavy on a small VPS; waiting is better than failing.
+- The API trusts forwarded addresses from any peer because only the internal nginx can reach it; nginx accepts the header from private addresses only.

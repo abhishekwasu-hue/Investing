@@ -1,15 +1,15 @@
 from ..config import settings as settings_obj
 from datetime import datetime, timezone
 
-from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, UploadFile
-from pydantic import BaseModel, Field
-from sqlalchemy import func
+from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, Request, UploadFile
+from pydantic import AwareDatetime, BaseModel, Field
+from sqlalchemy import func, text
 from sqlalchemy.orm import Session
 
 from .. import models as m
 from ..audit import audit
 from ..db import get_db
-from ..deps import client_ip, require_perm
+from ..deps import read_upload, require_perm, upload_slot
 from ..serializers import category_out, product_out
 from ..services import commerce, products as ps
 from ..services.bizconfig import REGISTRY, cfg, invalidate, validate
@@ -52,6 +52,16 @@ def reconcile(user: m.User = Depends(require_perm("finance.view")), db: Session 
     return {"unbalanced_txns": unbalanced, "mismatched_orders": mismatched, "ok": not unbalanced and not mismatched}
 
 
+@router.get("/ledger/entries")
+def ledger_entries(limit: int = Query(50, ge=1, le=200), offset: int = Query(0, ge=0), order: str | None = None, user: m.User = Depends(require_perm("finance.view")), db: Session = Depends(get_db)):
+    q = db.query(m.LedgerEntry, m.Order.number).outerjoin(m.Order, m.Order.id == m.LedgerEntry.order_id)
+    if order:
+        q = q.filter(m.Order.number == order.strip().upper())
+    total = q.count()
+    return {"total": total, "items": [{"id": e.id, "created_at": e.created_at, "txn_id": e.txn_id, "type": e.entry_type, "account": e.account, "order": n, "shop_id": e.shop_id,
+                                       "currency": e.currency, "amount_minor": e.amount_minor} for e, n in q.order_by(m.LedgerEntry.id.desc()).offset(offset).limit(limit)]}
+
+
 # ---------- categories (no code changes needed) ----------
 class CatIn(BaseModel):
     slug: str
@@ -86,6 +96,19 @@ def cat_update(cid: int, body: CatIn, user: m.User = Depends(require_perm("categ
     c = db.get(m.Category, cid)
     if not c:
         raise HTTPException(404)
+    if db.query(m.Category).filter(m.Category.slug == body.slug, m.Category.id != cid).first():
+        raise HTTPException(409, "Slug exists")
+    up, seen = body.parent_id, {cid}
+    while up is not None:  # a category cannot sit inside itself or its own sub-category
+        if up in seen:
+            raise HTTPException(400, "Invalid parent category")
+        seen.add(up)
+        parent = db.get(m.Category, up)
+        if not parent:
+            raise HTTPException(400, "Unknown parent category")
+        up = parent.parent_id
+    c.attributes = []
+    db.flush()  # delete the old attribute rows before inserting the new ones (unique per category and key)
     c.slug, c.names, c.parent_id, c.supported_formats, c.sort_order, c.is_active = body.slug, body.names, body.parent_id, body.supported_formats, body.sort_order, body.is_active
     c.attributes = [m.CategoryAttribute(**{k: v for k, v in a.items() if k in ("key", "labels", "type", "options", "required", "filterable")}) for a in body.attributes]
     audit(db, user.id, "category.update", "category", cid)
@@ -114,23 +137,25 @@ def patch_product(pid: int, body: ps.ProductPatch, user: m.User = Cat, db: Sessi
 
 
 @router.post("/products/{pid}/files", status_code=201)
-async def upload(pid: int, version: str = Form("1.0"), changelog: str = Form(""), file: UploadFile = File(...),
-                 user: m.User = Cat, db: Session = Depends(get_db)):
+def upload(pid: int, version: str = Form("1.0"), changelog: str = Form(""), file: UploadFile = File(...),
+                 user: m.User = Cat, db: Session = Depends(get_db), _slot=Depends(upload_slot)):
     p = db.get(m.Product, pid)
     if not p:
         raise HTTPException(404)
-    f = ps.add_file(db, p, file.filename or "", await file.read(), version, changelog)
+    f = ps.add_file(db, p, file.filename or "", read_upload(file), version, changelog)
+    if p.status == "published" and p.shop_id is None:  # first-party file added by staff goes to buyers at once
+        p.live_version = p.current_version
     audit(db, user.id, "product.file_upload", "product", pid, sha256=f.sha256)
     db.commit()
     return {"file_id": f.id, "sha256": f.sha256, "scan_status": f.scan_status}
 
 
 @router.post("/products/{pid}/cover")
-async def cover(pid: int, file: UploadFile = File(...), user: m.User = Cat, db: Session = Depends(get_db)):
+def cover(pid: int, file: UploadFile = File(...), user: m.User = Cat, db: Session = Depends(get_db), _slot=Depends(upload_slot)):
     p = db.get(m.Product, pid)
     if not p:
         raise HTTPException(404)
-    ps.set_cover(db, p, file.filename or "", await file.read())
+    ps.set_cover(db, p, file.filename or "", read_upload(file))
     db.commit()
     return {"ok": True}
 
@@ -150,7 +175,12 @@ def bundle_items(pid: int, body: dict, user: m.User = Cat, db: Session = Depends
     p = db.get(m.Product, pid)
     if not p or p.kind != "bundle":
         raise HTTPException(400, "Not a bundle")
-    ids = [int(i) for i in body.get("item_ids", [])]
+    try:
+        ids = list(dict.fromkeys(int(i) for i in body.get("item_ids", [])))
+    except (TypeError, ValueError):
+        raise HTTPException(422, "item_ids must be a list of product ids")
+    if db.query(m.Product).filter(m.Product.id.in_(ids)).count() != len(ids):
+        raise HTTPException(400, "Unknown product in the bundle")
     if pid in ids or db.query(m.Product).filter(m.Product.id.in_(ids), m.Product.kind == "bundle").count():
         raise HTTPException(400, "Invalid bundle contents")
     db.query(m.BundleItem).filter_by(bundle_id=pid).delete()
@@ -232,6 +262,8 @@ def publish(pid: int, user: m.User = Depends(require_perm("product.publish")), d
         raise HTTPException(409, {"publication_blocked": blockers})
     from ..services.catalog import ready_to_submit
     unclean = [x for x in ready_to_submit(p) if x.startswith("files not scanned clean")]
+    if p.kind == "bundle":
+        unclean += ps.bundle_blockers(db, p)
     if unclean:
         raise HTTPException(409, {"publication_blocked": unclean})
     if p.shop_id:
@@ -239,6 +271,7 @@ def publish(pid: int, user: m.User = Depends(require_perm("product.publish")), d
         if sh.seller.status != "active":
             raise HTTPException(409, "Seller is not active")
     ps.transition(p, "published")
+    ps.go_live(db, p)
     p.published_at = datetime.now(timezone.utc)
     audit(db, user.id, "product.publish", "product", pid)
     db.commit()
@@ -308,11 +341,14 @@ def refund(number: str, body: dict, request: Request, user: m.User = Depends(req
     o = db.query(m.Order).filter_by(number=number).with_for_update().first()
     if not o:
         raise HTTPException(404)
+    amount = body.get("amount_minor")
+    if amount is not None and (isinstance(amount, bool) or not isinstance(amount, int)):
+        raise HTTPException(422, "amount_minor must be a whole number in minor units")
     window = cfg("refund.window_days")
     if window is not None and o.paid_at and (datetime.now(timezone.utc) - o.paid_at).days > window:
         if not (body.get("override_window") and db.get(m.RolePermission, (user.role, "settings.manage"))):
             raise HTTPException(409, f"Refund window of {window} days has passed; only the owner role can override")
-    r = commerce.refund_order(db, o, body.get("amount_minor"), str(body.get("reason", "")), user)
+    r = commerce.refund_order(db, o, amount, str(body.get("reason", "")), user)
     db.commit()
     return {"refund_id": r.id, "order_status": o.status, "amount_minor": r.amount_minor}
 
@@ -341,7 +377,9 @@ class RuleIn(BaseModel):
 @router.post("/commission-rules", status_code=201)
 def rule_create(body: RuleIn, user: m.User = Depends(require_perm("commission.manage")), db: Session = Depends(get_db)):
     if body.scope not in ("global", "category", "shop", "affiliate"):
-        raise HTTPException(400)
+        raise HTTPException(400, "Unknown scope")
+    if (body.scope == "category" and not db.get(m.Category, body.category_id or 0)) or (body.scope == "shop" and not db.get(m.Shop, body.shop_id or 0)):
+        raise HTTPException(400, f"A {body.scope} rule needs an existing {body.scope}_id")
     r = m.CommissionRule(scope=body.scope, rate_bps=body.rate_bps, category_id=body.category_id, shop_id=body.shop_id, approved=False)
     db.add(r)
     audit(db, user.id, "commission.propose", "rule", None, rate_bps=body.rate_bps)
@@ -367,11 +405,11 @@ def rules(user: m.User = Depends(require_perm("commission.manage")), db: Session
 
 
 class CouponIn(BaseModel):
-    code: str
+    code: str = Field(min_length=3, max_length=40)
     kind: str
     value: int = Field(gt=0)
     currency: str | None = None
-    max_uses: int | None = None
+    max_uses: int | None = Field(default=None, ge=1)
 
 
 @router.get("/coupons")
@@ -405,7 +443,9 @@ def ticket_status(tid: int, body: dict, user: m.User = Depends(require_perm("sup
 def coupon(body: CouponIn, user: m.User = Depends(require_perm("coupon.manage")), db: Session = Depends(get_db)):
     if body.kind not in ("percent", "fixed") or (body.kind == "percent" and body.value > 10000) or (body.kind == "fixed" and not body.currency):
         raise HTTPException(400, "Invalid coupon")
-    c = m.Coupon(code=body.code.upper(), kind=body.kind, value=body.value, currency=body.currency, max_uses=body.max_uses)
+    if db.query(m.Coupon).filter(func.lower(m.Coupon.code) == body.code.strip().lower()).first():
+        raise HTTPException(409, "Code taken")
+    c = m.Coupon(code=body.code.strip().upper(), kind=body.kind, value=body.value, currency=body.currency, max_uses=body.max_uses)
     db.add(c)
     db.commit()
     return {"id": c.id}
@@ -413,6 +453,8 @@ def coupon(body: CouponIn, user: m.User = Depends(require_perm("coupon.manage"))
 
 @router.put("/settings/{key}")
 def set_setting(key: str, body: dict, user: m.User = Depends(require_perm("settings.manage")), db: Session = Depends(get_db)):
+    if key.startswith("cfg."):  # business settings have validation, locks and before/after auditing in their own endpoint
+        raise HTTPException(409, "Use /api/admin/business-config for this setting")
     row = db.get(m.Setting, key) or m.Setting(key=key, value={})
     row.value = body
     db.add(row)
@@ -440,8 +482,7 @@ def resolve(cid: int, body: dict, user: m.User = Depends(require_perm("copyright
     c.status, c.resolved_by = body["outcome"], user.id
     if c.status == "upheld":
         p = db.get(m.Product, c.product_id)
-        if p.status == "published":
-            p.status = "archived"
+        p.status = "archived"  # also when it is waiting for (re-)publication
     audit(db, user.id, "copyright.resolve", "complaint", cid, outcome=c.status)
     db.commit()
     return {"status": c.status}
@@ -468,8 +509,10 @@ def users(user: m.User = Depends(require_perm("user.manage")), db: Session = Dep
 @router.post("/users/{uid}/role")
 def set_role(uid: int, body: dict, user: m.User = Depends(require_perm("user.manage")), db: Session = Depends(get_db)):
     u = db.get(m.User, uid)
-    if not u or not db.get(m.Role, body.get("role", "")):
-        raise HTTPException(400)
+    if not u or not db.get(m.Role, str(body.get("role", ""))):
+        raise HTTPException(400, "Unknown account or role")
+    if u.id == user.id:
+        raise HTTPException(409, "You cannot change your own role")  # prevents locking the last owner out
     u.role = body["role"]
     u.token_version += 1
     audit(db, user.id, "user.role_change", "user", uid, role=u.role)
@@ -477,9 +520,44 @@ def set_role(uid: int, body: dict, user: m.User = Depends(require_perm("user.man
     return {"role": u.role}
 
 
+@router.post("/users/{uid}/active")
+def set_active(uid: int, body: dict, user: m.User = Depends(require_perm("user.manage")), db: Session = Depends(get_db)):
+    """Suspend or restore an account (fraud, abuse, request by the account holder). Suspension signs the account out everywhere."""
+    u = db.get(m.User, uid)
+    if not u or not isinstance(body.get("active"), bool):
+        raise HTTPException(400, "Unknown account or missing true/false")
+    if u.id == user.id:
+        raise HTTPException(409, "You cannot deactivate your own account")
+    u.is_active = body["active"]
+    u.token_version += 1
+    audit(db, user.id, "user.active_change", "user", uid, active=u.is_active)
+    db.commit()
+    return {"is_active": u.is_active}
+
+
+@router.get("/reviews")
+def review_list(user: m.User = Depends(require_perm("product.moderate")), db: Session = Depends(get_db)):
+    rows = db.query(m.Review, m.Product.title).join(m.Product, m.Product.id == m.Review.product_id).order_by(m.Review.id.desc()).limit(200)
+    return [{"id": r.id, "product": t, "rating": r.rating, "body": r.body, "status": r.status, "seller_reply": r.seller_reply, "created_at": r.created_at} for r, t in rows]
+
+
+@router.post("/reviews/{rid}/status")
+def review_status(rid: int, body: dict, user: m.User = Depends(require_perm("product.moderate")), db: Session = Depends(get_db)):
+    """Hide an abusive or unlawful review, or show it again. The review itself is kept and the reason is audited."""
+    r, st, reason = db.get(m.Review, rid), body.get("status"), str(body.get("reason", "")).strip()
+    if not r or st not in ("visible", "hidden"):
+        raise HTTPException(400, "Unknown review or status")
+    if st == "hidden" and len(reason) < 5:
+        raise HTTPException(422, "A reason is required to hide a review")
+    r.status = st
+    audit(db, user.id, "review." + st, "review", rid, reason=reason)
+    db.commit()
+    return {"status": r.status}
+
+
 @router.get("/health")
 def health(user: m.User = Depends(require_perm("catalog.manage")), db: Session = Depends(get_db)):
-    db.execute(func.now().select()) if False else db.execute(__import__("sqlalchemy").text("select 1"))
+    db.execute(text("select 1"))
     stor = db.query(func.coalesce(func.sum(m.ProductFile.size_bytes), 0), func.count(m.ProductFile.id)).one()
     return {"database": "ok", "storage_bytes": int(stor[0]), "storage_files": stor[1],
             "unscanned_files": db.query(m.ProductFile).filter(m.ProductFile.scan_status.in_(["unscanned", "pending", "infected"])).count(), "quarantined_files": db.query(m.ProductFile).filter(m.ProductFile.scan_status != "clean").count()}
@@ -488,8 +566,8 @@ def health(user: m.User = Depends(require_perm("catalog.manage")), db: Session =
 class CampaignIn(BaseModel):
     name: str
     percent_bps: int = Field(ge=1, le=9500)
-    starts_at: datetime
-    ends_at: datetime
+    starts_at: AwareDatetime
+    ends_at: AwareDatetime
     product_ids: list[int] = []
 
 
@@ -671,7 +749,7 @@ def governance(user: m.User = Depends(require_perm("product.moderate")), db: Ses
         cur = next((v for v in reversed(p.versions) if v.version == p.current_version), None)
         files = cur.files if cur else []
         out.append({"id": p.id, "title": p.title, "kind": p.kind, "status": p.status, "source": p.source, "factory_product_id": p.factory_product_id, "author": p.author,
-                    "version": p.current_version, "price_locked": p.price_locked, "blockers": (p.attributes or {}).get("publication_blockers") or [],
+                    "version": p.current_version, "live_version": p.live_version, "is_featured": p.is_featured, "price_locked": p.price_locked, "blockers": (p.attributes or {}).get("publication_blockers") or [],
                     "files": len(files), "files_not_clean": sum(1 for f in files if f.scan_status != "clean"),
                     "prices": [{"currency": x.currency, "amount_minor": x.amount_minor, "compare_at_minor": x.compare_at_minor, "country": x.country, "license_kind": x.license_kind} for x in p.prices]})
     return out

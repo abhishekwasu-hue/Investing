@@ -6,7 +6,7 @@ import os
 from pathlib import Path
 
 import pytest
-from conftest import auth, buy, mk_user
+from conftest import clear_item_blockers, auth, buy, mk_user
 
 from app import models as m
 from app.services import factory_adapter as fa
@@ -32,6 +32,7 @@ def publish_set_locally(client, ah, db):
         assert client.post(f"/api/admin/products/{bid}/{s}", headers=ah).status_code == 200
     blockers = client.get(f"/api/admin/products/{bid}", headers=ah).json()["attributes"]["publication_blockers"]
     client.post(f"/api/admin/products/{bid}/blockers/clear", headers=ah, json={"clear": blockers})
+    clear_item_blockers(client, ah, db, bid)
     assert client.post(f"/api/admin/products/{bid}/publish", headers=ah).status_code == 200  # TEST database only
     return rep, bid
 

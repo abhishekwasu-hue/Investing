@@ -2,7 +2,7 @@
 The real-files import is documented in docs/FACTORY_INTEGRATION_REPORT.md (run locally against the factory branch)."""
 import hashlib
 import pytest
-from conftest import PDF, auth, buy, mk_user
+from conftest import clear_item_blockers, PDF, auth, buy, mk_user
 
 from app import models as m
 from app.services import factory_adapter as fa
@@ -90,6 +90,7 @@ def test_sale_unit_is_the_set_end_to_end(client, db, ah, ch, tmp_path):
         client.post(f"/api/admin/products/{bundle.id}/{s}", headers=ah)
     bl = client.get(f"/api/admin/products/{bundle.id}", headers=ah).json()["attributes"]["publication_blockers"]
     client.post(f"/api/admin/products/{bundle.id}/blockers/clear", headers=ah, json={"clear": bl})
+    clear_item_blockers(client, ah, db, bundle.id)
     assert client.post(f"/api/admin/products/{bundle.id}/publish", headers=ah).status_code == 200
     first = db.query(m.Product).filter_by(factory_product_id="EB001").one()
     assert client.post("/api/cart", headers=ch, json={"product_id": first.id}).status_code == 404  # unpublished single book can't be bought
@@ -112,6 +113,7 @@ def test_public_product_page_hides_workflow_data_and_shows_bundle_contents(clien
     bl = client.get(f"/api/admin/products/{bundle.id}", headers=ah).json()["attributes"]["publication_blockers"]
     assert bl  # staff still see the blockers
     client.post(f"/api/admin/products/{bundle.id}/blockers/clear", headers=ah, json={"clear": bl})
+    clear_item_blockers(client, ah, db, bundle.id)
     client.post(f"/api/admin/products/{bundle.id}/publish", headers=ah)
     d = client.get(f"/api/products/{bundle.slug}").json()
     assert "publication_blockers" not in d["attributes"]

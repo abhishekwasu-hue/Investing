@@ -7,26 +7,26 @@ from sqlalchemy.orm import Session
 from .. import models as m
 from ..config import settings
 from ..db import get_db
-from ..deps import current_user, require_perm
+from ..deps import current_user, read_upload, require_perm, upload_slot
 from ..services import factory as fs
 
 router = APIRouter(prefix="/api/v1/factory", tags=["factory"])
 
 
 def factory_actor(request: Request, x_factory_token: str | None = Header(default=None), db: Session = Depends(get_db)) -> int | None:
-    if settings.factory_service_token and x_factory_token and secrets.compare_digest(x_factory_token, settings.factory_service_token):
+    if settings.factory_service_token and x_factory_token and secrets.compare_digest(x_factory_token.encode(), settings.factory_service_token.encode()):
         return None
     return require_perm("factory.import")(request, current_user(request, db), db).id
 
 
 @router.post("/imports", status_code=201)
-async def import_upload(manifest: str = Form(...), files: list[UploadFile] = File(default=[]), actor: int | None = Depends(factory_actor),
-                        db: Session = Depends(get_db)):
+def import_upload(manifest: str = Form(...), files: list[UploadFile] = File(default=[]), actor: int | None = Depends(factory_actor),
+                        db: Session = Depends(get_db), _slot=Depends(upload_slot)):
     try:
         mf = json.loads(manifest)
     except json.JSONDecodeError:
         raise HTTPException(400, "manifest is not valid JSON")
-    blobs = {f.filename: await f.read() for f in files}
+    blobs = {f.filename: read_upload(f) for f in files}
 
     def load(name: str) -> bytes:
         if name not in blobs:
@@ -50,6 +50,8 @@ def promote(pid: int, version: str, user: m.User = Depends(require_perm("product
     if not p or not any(v.version == version for v in p.versions):
         raise HTTPException(404)
     p.current_version = version
+    if p.live_version:
+        p.live_version = version
     from ..audit import audit
     audit(db, user.id, "product.promote_version", "product", pid, version=version)
     db.commit()

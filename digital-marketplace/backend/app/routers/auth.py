@@ -7,7 +7,7 @@ from ..audit import audit
 from ..config import settings
 from ..db import get_db
 from ..deps import client_ip, current_user
-from ..security import (hash_password, make_token, new_totp_secret, rate_limit, verify_password, verify_totp)
+from ..security import (burn_password_check, hash_password, make_token, new_totp_secret, rate_limit, verify_password, verify_totp)
 
 router = APIRouter(prefix="/api/auth", tags=["auth"])
 
@@ -54,10 +54,14 @@ def login(body: LoginIn, request: Request, response: Response, db: Session = Dep
     if u:  # per-account brute-force lock: too many recent failures -> 429 regardless of source IP (the password is not even checked)
         from datetime import datetime, timedelta, timezone
         since = datetime.now(timezone.utc) - timedelta(minutes=settings.lockout_minutes)
-        fails = db.query(m.AuditLog).filter(m.AuditLog.action == "auth.login_failed", m.AuditLog.target_id == str(u.id), m.AuditLog.created_at >= since).count()
+        mine = db.query(m.AuditLog).filter(m.AuditLog.target_type == "user", m.AuditLog.target_id == str(u.id), m.AuditLog.created_at >= since)
+        cleared = mine.filter(m.AuditLog.action.in_(["auth.login", "auth.password_reset"])).order_by(m.AuditLog.id.desc()).first()  # a good login or a reset starts afresh
+        fails = mine.filter(m.AuditLog.action == "auth.login_failed", m.AuditLog.id > (cleared.id if cleared else 0)).count()
         if fails >= settings.lockout_threshold:
             raise HTTPException(429, "Too many failed attempts for this account. Try again later or reset your password.")
-    if not u or not u.is_active or not verify_password(body.password, u.password_hash):
+    if not u:
+        burn_password_check(body.password)
+    if not u or not verify_password(body.password, u.password_hash) or not u.is_active:
         audit(db, None, "auth.login_failed", "user", u.id if u else None, ip=client_ip(request))
         db.commit()
         raise HTTPException(401, "Invalid credentials")
@@ -65,6 +69,9 @@ def login(body: LoginIn, request: Request, response: Response, db: Session = Dep
     mfa_ok = False
     if u.mfa_enabled:
         if not body.otp or not verify_totp(u.mfa_secret, body.otp):
+            if body.otp:  # wrong codes count towards the account lock, otherwise a stolen password allows unlimited code guessing
+                audit(db, None, "auth.login_failed", "user", u.id, ip=client_ip(request), step="otp")
+                db.commit()
             raise HTTPException(401, "Valid one-time code required")
         mfa_ok = True
     token = make_token(u.id, u.token_version, mfa_ok)

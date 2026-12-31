@@ -1,19 +1,18 @@
-from datetime import datetime
-
 from fastapi import APIRouter, Depends, File, Form, HTTPException, UploadFile
-from pydantic import BaseModel, Field
+from pydantic import AwareDatetime, BaseModel, Field
 from sqlalchemy import func
 from sqlalchemy.orm import Session
 
 from .. import models as m
 from ..audit import audit
 from ..db import get_db
-from ..deps import active_shop, current_user, require_seller
+from ..deps import active_shop, current_user, read_upload, require_seller, upload_slot
 from ..serializers import product_out
 from ..services import commerce, products as ps
 from ..services.catalog import slugify
 
 router = APIRouter(prefix="/api/seller", tags=["seller"])
+IMAGE_LIMIT = 5 * 1024 * 1024
 
 
 class SellerIn(BaseModel):
@@ -45,7 +44,9 @@ def me(seller: m.Seller = Depends(require_seller)):
 
 @router.post("/kyc")
 def kyc(body: dict, seller: m.Seller = Depends(require_seller), db: Session = Depends(get_db)):
-    allowed = {k: str(v)[:200] for k, v in body.items() if k in ("pan_last4", "gstin", "address", "id_document_ref")}
+    allowed = {k: str(v).strip()[:200] for k, v in body.items() if k in ("pan_last4", "gstin", "address", "id_document_ref") and str(v or "").strip()}
+    if not allowed:
+        raise HTTPException(422, "Enter at least one identity detail")
     seller.kyc_data, seller.kyc_status = allowed, "submitted"
     db.commit()
     return {"kyc_status": seller.kyc_status}
@@ -97,19 +98,20 @@ def edit(pid: int, body: ps.ProductPatch, shop: m.Shop = Depends(active_shop), d
 
 
 @router.post("/products/{pid}/files", status_code=201)
-async def upload(pid: int, version: str = Form("1.0"), changelog: str = Form(""), file: UploadFile = File(...),
-                 shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
+def upload(pid: int, version: str = Form("1.0"), changelog: str = Form(""), file: UploadFile = File(...),
+                 shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db), _slot=Depends(upload_slot)):
     p = _own(db, shop, pid)
-    data = await file.read()
-    f = ps.add_file(db, p, file.filename or "", data, version, changelog)
+    ps.seller_content_change(p, version)
+    f = ps.add_file(db, p, file.filename or "", read_upload(file), version, changelog)
     db.commit()
-    return {"file_id": f.id, "sha256": f.sha256, "scan_status": f.scan_status, "version": version}
+    return {"file_id": f.id, "sha256": f.sha256, "scan_status": f.scan_status, "version": version, "status": p.status}
 
 
 @router.post("/products/{pid}/cover")
-async def cover(pid: int, file: UploadFile = File(...), shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
+def cover(pid: int, file: UploadFile = File(...), shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db), _slot=Depends(upload_slot)):
     p = _own(db, shop, pid)
-    ps.set_cover(db, p, file.filename or "", await file.read())
+    ps.seller_content_change(p)
+    ps.set_cover(db, p, file.filename or "", read_upload(file, IMAGE_LIMIT))
     db.commit()
     return {"ok": True}
 
@@ -146,7 +148,7 @@ def coupon(body: CouponIn, shop: m.Shop = Depends(active_shop), db: Session = De
 @router.get("/orders")
 def orders(shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
     """Only this shop's line items; no buyer email/PII is exposed."""
-    rows = (db.query(m.OrderItem, m.Order).join(m.Order).filter(m.OrderItem.shop_id == shop.id, m.Order.status != "pending")
+    rows = (db.query(m.OrderItem, m.Order).join(m.Order).filter(m.OrderItem.shop_id == shop.id, m.Order.status.in_(["paid", "partially_refunded", "refunded"]))
             .order_by(m.Order.id.desc()))
     return [{"order_number": o.number, "status": o.status, "product": i.title_snapshot, "net_minor": i.net_minor,
              "commission_minor": i.commission_minor, "seller_net_minor": i.seller_net_minor, "refunded_minor": i.refunded_minor,
@@ -212,8 +214,8 @@ def tickets(shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
 class CampaignIn(BaseModel):
     name: str = Field(min_length=2, max_length=120)
     percent_bps: int = Field(ge=1, le=9500)
-    starts_at: datetime
-    ends_at: datetime
+    starts_at: AwareDatetime
+    ends_at: AwareDatetime
     product_ids: list[int] = []  # empty = all of this shop's products
 
 
@@ -247,15 +249,15 @@ def campaign_stop(cid: int, shop: m.Shop = Depends(active_shop), db: Session = D
 
 
 # ---------------- shop branding ----------------
-async def _brand(db: Session, shop: m.Shop, file: UploadFile, field: str):
+def _brand(db: Session, shop: m.Shop, file: UploadFile, field: str):
     from ..services.products import scan_or_reject
     from ..storage import UploadError, get_storage, validate_upload
-    data = await file.read()
+    data = read_upload(file, IMAGE_LIMIT)
     try:
         _, mime = validate_upload(file.filename or "", data)
     except UploadError as e:
         raise HTTPException(422, str(e))
-    if not mime.startswith("image/") or len(data) > 5 * 1024 * 1024:
+    if not mime.startswith("image/"):
         raise HTTPException(422, "Image required (max 5 MB)")
     scan_or_reject(db, data, "shop image")
     old = getattr(shop, field)
@@ -267,13 +269,13 @@ async def _brand(db: Session, shop: m.Shop, file: UploadFile, field: str):
 
 
 @router.post("/shop/logo")
-async def shop_logo(file: UploadFile = File(...), shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
-    return await _brand(db, shop, file, "logo_key")
+def shop_logo(file: UploadFile = File(...), _slot=Depends(upload_slot), shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
+    return _brand(db, shop, file, "logo_key")
 
 
 @router.post("/shop/banner")
-async def shop_banner(file: UploadFile = File(...), shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
-    return await _brand(db, shop, file, "banner_key")
+def shop_banner(file: UploadFile = File(...), _slot=Depends(upload_slot), shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
+    return _brand(db, shop, file, "banner_key")
 
 
 # ---------------- bulk upload (zip with manifest.csv) ----------------
@@ -281,7 +283,7 @@ MAX_BULK_ENTRIES, MAX_BULK_ROWS = 200, 50
 
 
 @router.post("/products/bulk")
-async def bulk_upload(file: UploadFile = File(...), version: str = Form("1.0"), shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
+def bulk_upload(file: UploadFile = File(...), _slot=Depends(upload_slot), version: str = Form("1.0"), shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
     """ZIP containing manifest.csv (title,description,category_slug,price_inr,price_usd,filename) plus the referenced files.
     Every row becomes a DRAFT product; rows are independent and reported individually."""
     import csv
@@ -290,7 +292,7 @@ async def bulk_upload(file: UploadFile = File(...), version: str = Form("1.0"), 
     import zlib
 
     from ..config import settings
-    raw = await file.read()
+    raw = read_upload(file)
     try:
         zf = zipfile.ZipFile(io.BytesIO(raw))
     except zipfile.BadZipFile:

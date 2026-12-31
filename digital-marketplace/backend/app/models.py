@@ -132,6 +132,7 @@ class Product(Base):
     factory_product_id: Mapped[str | None] = mapped_column(String(80), unique=True)
     price_locked: Mapped[bool] = mapped_column(Boolean, default=False)  # owner-approved price/author: imports can't overwrite
     current_version: Mapped[str | None] = mapped_column(String(40))
+    live_version: Mapped[str | None] = mapped_column(String(40))  # last PUBLISHED version: what buyers download while a newer one is under review
     ai_declaration: Mapped[dict] = mapped_column(JSON, default=dict)
     published_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
     created_at: Mapped[datetime] = ts()

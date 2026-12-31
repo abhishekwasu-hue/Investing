@@ -1,7 +1,7 @@
 """Order creation, payment settlement of state, entitlements, ledger, refunds. All money in integer minor units."""
 import secrets
 import uuid
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 from fastapi import HTTPException
 from sqlalchemy import func
@@ -11,8 +11,10 @@ from .. import models as m
 from ..audit import audit
 from ..config import settings
 from .bizconfig import cfg
+from .catalog import is_on_sale
 from ..money import apply_bps
 from ..payments import get_provider
+from ..payments.base import ProviderUnavailable
 
 
 def utcnow():
@@ -68,12 +70,21 @@ def campaign_bps(db: Session, product: m.Product, at=None) -> int:
     return best
 
 
-def validate_coupon(db: Session, code: str, currency: str) -> m.Coupon:
-    c = db.query(m.Coupon).filter(func.lower(m.Coupon.code) == code.lower()).first()
+COUPON_HOLD_MINUTES = 30
+
+
+def validate_coupon(db: Session, code: str, currency: str, user_id: int) -> m.Coupon:
+    c = db.query(m.Coupon).filter(func.lower(m.Coupon.code) == code.strip().lower()).first()
+    if c and c.max_uses is not None:  # serialise buyers racing for the last use (unlimited coupons need no lock)
+        db.refresh(c, with_for_update=True)
     now = utcnow()
     bad = (not c or not c.is_active or (c.max_uses is not None and c.used_count >= c.max_uses)
            or (c.valid_from and c.valid_from > now) or (c.valid_to and c.valid_to < now)
            or (c.kind == "fixed" and c.currency != currency))
+    if not bad and c.max_uses is not None:  # other buyers who are paying right now hold their use for a short time
+        held = db.query(m.Order).filter(m.Order.coupon_id == c.id, m.Order.status == "pending", m.Order.user_id != user_id,
+                                        m.Order.created_at >= now - timedelta(minutes=COUPON_HOLD_MINUTES)).count()
+        bad = c.used_count + held >= c.max_uses
     if bad:
         raise HTTPException(400, "Coupon is not valid")
     return c
@@ -90,7 +101,9 @@ def create_order(db: Session, user: m.User, currency: str, coupon_code: str | No
         ex = db.query(m.Order).filter_by(user_id=user.id, idempotency_key=idem).first()
         if ex:
             pay = db.query(m.Payment).filter_by(order_id=ex.id).order_by(m.Payment.id.desc()).first()
-            return ex, pay, {}
+            # a retried request must still be payable: hand the browser the same payment details again
+            again = pay is not None and pay.provider != "free" and ex.status in ("pending", "failed")
+            return ex, pay, get_provider(pay.provider).client_payload(pay.provider_order_id, pay.amount_minor, pay.currency) if again else {}
     if currency not in cfg("currency.supported"):
         raise HTTPException(400, "Unsupported currency")
     cart = db.query(m.CartItem).filter_by(user_id=user.id).all()
@@ -100,7 +113,7 @@ def create_order(db: Session, user: m.User, currency: str, coupon_code: str | No
     lines = []
     for ci in cart:
         p = db.get(m.Product, ci.product_id)
-        if not p or p.status != "published":
+        if not is_on_sale(p):
             raise HTTPException(400, f"Product {ci.product_id} is not available")
         if p.id in owned:
             raise HTTPException(400, f"'{p.title}' is already in your library")
@@ -116,7 +129,7 @@ def create_order(db: Session, user: m.User, currency: str, coupon_code: str | No
     camp = [apply_bps(x[2], campaign_bps(db, x[0])) for x in lines]  # campaign discount per line
     coupon, discounts = None, [0] * len(lines)
     if coupon_code:
-        coupon = validate_coupon(db, coupon_code, currency)
+        coupon = validate_coupon(db, coupon_code, currency, user.id)
         elig = [i for i, x in enumerate(lines) if coupon.shop_id is None or x[0].shop_id == coupon.shop_id]
         base = sum(lines[i][2] - camp[i] for i in elig)
         if not elig:
@@ -156,7 +169,10 @@ def create_order(db: Session, user: m.User, currency: str, coupon_code: str | No
         fulfil_paid(db, order, pay)
         return order, pay, {}
     prov = get_provider()
-    res = prov.create_order(order_number=order.number, amount_minor=total, currency=currency)
+    try:
+        res = prov.create_order(order_number=order.number, amount_minor=total, currency=currency)
+    except ProviderUnavailable:
+        raise HTTPException(503, "The payment service is not responding. Nothing was charged; please try again in a moment.")
     pay = m.Payment(order_id=order.id, provider=prov.name, provider_order_id=res["provider_order_id"], amount_minor=total,
                     currency=currency, is_sandbox=prov.is_sandbox)
     db.add(pay)
@@ -201,8 +217,8 @@ def fulfil_paid(db: Session, order: m.Order, pay: m.Payment) -> None:
             shop = db.get(m.Shop, it.shop_id)
             db.add(m.Notification(user_id=shop.seller.user_id, kind="sale", message=f"New sale: {it.title_snapshot}"))
     if order.coupon_id:
-        db.get(m.Coupon, order.coupon_id).used_count += 1
-    db.query(m.CartItem).filter_by(user_id=order.user_id).delete()
+        db.query(m.Coupon).filter_by(id=order.coupon_id).update({"used_count": m.Coupon.used_count + 1})  # counted by the database: parallel payments cannot overwrite each other
+    db.query(m.CartItem).filter(m.CartItem.user_id == order.user_id, m.CartItem.product_id.in_([i.product_id for i in order.items])).delete()  # items added after checkout stay
     if not db.query(m.Invoice).filter_by(order_id=order.id).first():
         db.add(m.Invoice(order_id=order.id, number=order.number.replace("AMW-", "INV-"),
                          data={"currency": order.currency, "subtotal_minor": order.subtotal_minor, "discount_minor": order.discount_minor,
@@ -272,7 +288,8 @@ def refund_order(db: Session, order: m.Order, amount_minor: int | None, reason: 
     if order.status not in ("paid", "partially_refunded"):
         raise HTTPException(409, "Order is not refundable")
     pay = db.query(m.Payment).filter_by(order_id=order.id, status="succeeded").first()
-    remaining = order.total_minor - sum(i.refunded_minor for i in order.items)
+    already = sum(i.refunded_minor for i in order.items)
+    remaining = order.total_minor - already
     amount = remaining if amount_minor is None else amount_minor
     if amount <= 0 or amount > remaining:
         raise HTTPException(400, "Invalid refund amount")
@@ -289,9 +306,10 @@ def refund_order(db: Session, order: m.Order, amount_minor: int | None, reason: 
         it.refunded_minor += r
         tax_rev = (it.tax_minor * it.refunded_minor // gross) - (it.tax_minor * prior // gross) if it.tax_minor else 0  # tax share of this refund
         net_part = r - tax_rev
-        com = apply_bps(net_part, it.commission_bps) if it.shop_id else 0
-        seller = net_part - com
         net_prior, net_after = prior - (it.tax_minor * prior // gross if it.tax_minor else 0), it.refunded_minor - (it.tax_minor * it.refunded_minor // gross if it.tax_minor else 0)
+        # share of the commission returned so far, computed on the running total: several partial refunds add up to exactly the original commission
+        com = (it.commission_minor * net_after // it.net_minor) - (it.commission_minor * net_prior // it.net_minor) if it.shop_id and it.net_minor else 0
+        seller = net_part - com
         aff_rev = (it.affiliate_minor * net_after // it.net_minor) - (it.affiliate_minor * net_prior // it.net_minor) if it.affiliate_minor and it.net_minor else 0
         _ledger(db, pid, "refund", "gateway_clearing", -r, order, it, it.shop_id)
         if tax_rev:
@@ -309,7 +327,11 @@ def refund_order(db: Session, order: m.Order, amount_minor: int | None, reason: 
                 e.revoked_at = utcnow()
     prov_id = None
     if pay.provider != "free" and amount:
-        prov_id = get_provider(pay.provider).refund(provider_payment_id=pay.provider_payment_id or pay.provider_order_id, amount_minor=amount)
+        try:
+            prov_id = get_provider(pay.provider).refund(provider_payment_id=pay.provider_payment_id or pay.provider_order_id, amount_minor=amount,
+                                                        idempotency_key=f"{order.number}-{already}-{amount}")  # same refund retried = same key
+        except ProviderUnavailable:
+            raise HTTPException(503, "The payment service did not confirm the refund. Nothing was recorded; retry the same refund — it cannot be paid twice.")
     rf = m.Refund(order_id=order.id, payment_id=pay.id, amount_minor=amount, reason=reason, provider_refund_id=prov_id, created_by=actor.id)
     db.add(rf)
     order.status = "refunded" if amount == remaining else "partially_refunded"
@@ -323,8 +345,8 @@ def refund_order(db: Session, order: m.Order, amount_minor: int | None, reason: 
 def seller_balance(db: Session, shop_id: int, currency: str, before=None) -> int:
     """Unsettled amount owed to the shop = -(sum of seller_payable entries not yet settled)."""
     q = db.query(func.coalesce(func.sum(m.LedgerEntry.amount_minor), 0)).filter_by(shop_id=shop_id, account="seller_payable", currency=currency)
-    if before is not None:  # hold period: settlement entries are always counted, earnings only when old enough
-        q = q.filter((m.LedgerEntry.entry_type == "settlement") | (m.LedgerEntry.created_at <= before))
+    if before is not None:  # hold period: earnings count only when old enough; refunds and settlements always count (money already returned is never paid out)
+        q = q.filter((m.LedgerEntry.entry_type != "sale") | (m.LedgerEntry.created_at <= before))
     s = q.scalar()
     return -int(s)
 
@@ -334,7 +356,7 @@ def settle_shop(db: Session, shop_id: int, currency: str, actor: m.User) -> m.Se
         sandbox = True
     else:
         raise HTTPException(409, "Live settlements are not implemented/approved")
-    from datetime import timedelta
+    db.query(m.Shop).filter_by(id=shop_id).with_for_update().one()  # two parallel runs must not pay the same balance twice
     hold = cfg("payout.hold_days")
     bal = seller_balance(db, shop_id, currency, before=utcnow() - timedelta(days=hold) if hold else None)
     if bal <= 0 or bal < cfg("payout.min_minor"):

@@ -22,8 +22,7 @@ def analyze(pid: int, user: m.User = Depends(require_perm("ai.manage")), db: Ses
     p = db.get(m.Product, pid)
     if not p:
         raise HTTPException(404)
-    since = datetime.now(timezone.utc) - timedelta(days=1)
-    if db.query(func.count(m.AIJob.id)).filter(m.AIJob.created_at >= since).scalar() >= DAILY_JOB_LIMIT:
+    if jobs_today(db) >= DAILY_JOB_LIMIT:
         raise HTTPException(429, "Daily AI job limit reached")
     cats = [(c.slug, c.names, []) for c in db.query(m.Category)]
     others = [(x.id, x.title, x.description) for x in db.query(m.Product).filter(m.Product.id != p.id)]
@@ -66,6 +65,10 @@ PROMPTS = {
 }
 
 
+def jobs_today(db: Session) -> int:
+    return db.query(func.count(m.AIJob.id)).filter(m.AIJob.created_at >= datetime.now(timezone.utc) - timedelta(days=1)).scalar()
+
+
 def spent_today(db: Session) -> int:
     since = datetime.now(timezone.utc) - timedelta(days=1)
     return int(db.query(func.coalesce(func.sum(m.AIJob.cost_micro_usd), 0)).filter(m.AIJob.created_at >= since).scalar())
@@ -85,6 +88,8 @@ def generate(body: dict, user: m.User = Depends(require_perm("ai.manage")), db: 
         llm = get_llm()
     except AINotConfigured as e:
         raise HTTPException(409, f"AI provider not configured: {e}")
+    if jobs_today(db) >= DAILY_JOB_LIMIT:  # also protects when token prices (and therefore the money budget) are not configured
+        raise HTTPException(429, "Daily AI job limit reached")
     if spent_today(db) >= settings.ai_daily_budget_micro_usd:
         raise HTTPException(429, "Daily AI budget reached")
     prompt = PROMPTS[kind].format(title=p.title, description=p.description[:4000], lang=lang)

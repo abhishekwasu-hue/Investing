@@ -38,6 +38,14 @@ def decode_token(token: str) -> dict:
     return jwt.decode(token, settings.secret_key, algorithms=["HS256"])
 
 
+_DUMMY_HASH = _ph.hash("no-such-account")
+
+
+def burn_password_check(pw: str) -> None:
+    """Same work as a real check, so response time does not reveal whether an account exists."""
+    verify_password(pw, _DUMMY_HASH)
+
+
 # ---- TOTP (RFC 6238, SHA1, 30s, 6 digits) -------------------------------------------------
 def new_totp_secret() -> str:
     return base64.b32encode(secrets.token_bytes(20)).decode()
@@ -53,7 +61,7 @@ def totp_code(secret: str, at: float | None = None) -> str:
 
 def verify_totp(secret: str, code: str) -> bool:
     now = time.time()
-    return any(hmac.compare_digest(totp_code(secret, now + d), code) for d in (-30, 0, 30))
+    return any(hmac.compare_digest(totp_code(secret, now + d).encode(), code.strip().encode()) for d in (-30, 0, 30))
 
 
 # ---- Rate limiting (process-local sliding window; use Redis in multi-process production) --
@@ -79,9 +87,10 @@ def rate_limit(request: Request, bucket: str, limit: int | None = None):
     if r is not None:  # shared across workers; fixed 60 s window
         try:
             k = f"amw:rl:{key}"
-            n = r.incr(k)
-            if n == 1:
-                r.expire(k, 60)
+            p = r.pipeline()  # counter and expiry are set together: a crash in between can no longer leave a counter that never expires
+            p.set(k, 0, ex=60, nx=True)
+            p.incr(k)
+            n = p.execute()[1]
             if n > limit:
                 raise HTTPException(429, "Too many requests")
             return

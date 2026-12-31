@@ -1,5 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, Page } from "@playwright/test";
+import { openTab } from "./helpers";
 import { createHmac, createHash } from "crypto";
 import * as fs from "fs";
 
@@ -23,7 +24,7 @@ test("customer journey on the real ebook set: discover → buy → library → a
   await page.goto("/"); await expect(page.getByRole("heading", { level: 1 })).toBeVisible(); await noHScroll(page); await a11y(page, "home"); await shot(page, tag, "01-home");
   await page.goto("/category/digital-bundles"); await expect(page.getByRole("heading", { name: "Digital Bundles" })).toBeVisible();
   await expect(page.getByRole("heading", { name: /Business E-book Set/ })).toBeVisible(); await noHScroll(page); await a11y(page, "category"); await shot(page, tag, "02-category");
-  await page.goto("/category/ebooks"); await expect(page.getByText(/No published products in this category yet|products?$/).first()).toBeVisible(); // individual books are drafts: not public
+  await page.goto("/category/ebooks"); await expect(page.getByText(/No products here yet|products?$/).first()).toBeVisible(); // individual books are drafts: not public
   await page.goto("/search?q=business"); await expect(page.getByRole("heading", { name: /Business E-book Set/ })).toBeVisible(); await a11y(page, "search"); await shot(page, tag, "03-search");
   await page.goto("/search?q=zzzznomatch"); await expect(page.getByText(/No products match/)).toBeVisible();
   await page.goto("/search?q=business"); await page.getByRole("link", { name: /Business E-book Set/ }).first().click();
@@ -57,9 +58,9 @@ test("staff dashboards: seller and admin with the real set (drafts visible, publ
   await page.goto("/login"); await page.getByLabel("Email").fill("admin@example.com"); await page.getByLabel("Password").fill("e2e-admin-password");
   await page.getByRole("button", { name: "Log in" }).click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.getByRole("button", { name: "Log in" }).click(); await page.waitForURL("/");
   await page.goto("/admin"); await expect(page.getByRole("heading", { name: "Admin control centre" })).toBeVisible(); await a11y(page, "admin-overview"); await shot(page, tag, "10-admin-overview");
-  await page.getByRole("tab", { name: "Products", exact: true }).click(); await expect(page.getByText("AI Marketing Playbook")).toBeVisible(); await a11y(page, "admin-products"); await shot(page, tag, "11-admin-products");
-  await page.getByRole("tab", { name: "Orders" }).click(); await a11y(page, "admin-orders"); await shot(page, tag, "12-admin-orders");
-  await page.getByRole("tab", { name: "Ledger" }).click(); await expect(page.getByText(/Ledger balanced/)).toBeVisible(); await shot(page, tag, "13-admin-ledger");
+  await openTab(page, "Products"); await expect(page.getByText("AI Marketing Playbook")).toBeVisible(); await a11y(page, "admin-products"); await shot(page, tag, "11-admin-products");
+  await openTab(page, "Orders"); await a11y(page, "admin-orders"); await shot(page, tag, "12-admin-orders");
+  await openTab(page, "Ledger"); await expect(page.getByText(/Ledger balanced/)).toBeVisible(); await shot(page, tag, "13-admin-ledger");
   await page.goto("/seller"); await expect(page.getByRole("heading", { name: /Sell on AMW|Seller dashboard/ })).toBeVisible(); await a11y(page, "seller"); await shot(page, tag, "14-seller");
 });
 
@@ -70,11 +71,11 @@ test("admin support, coupons, system; customer help ticket reaches the admin que
   await expect(guest.getByText(/we received your message/)).toBeVisible(); await a11y(guest, "help"); await shot(guest, tag, "15-help"); await guestCtx.close();
   await page.goto("/login"); await page.getByLabel("Email").fill("admin@example.com"); await page.getByLabel("Password").fill("e2e-admin-password");
   await page.getByRole("button", { name: "Log in" }).click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.getByRole("button", { name: "Log in" }).click(); await page.waitForURL("/");
-  await page.goto("/admin"); await page.getByRole("tab", { name: "Support" }).click(); await expect(page.getByText(subject)).toBeVisible(); await a11y(page, "admin-support"); await shot(page, tag, "16-admin-support");
-  const li = page.locator("li", { hasText: subject }); await li.getByRole("button", { name: "Mark resolved" }).click(); await expect(page.locator("li", { hasText: subject }).getByText(/resolved/)).toBeVisible();
-  await page.getByRole("tab", { name: "Coupons" }).click(); const code = `LAUNCH${Date.now() % 100000}`;
+  await page.goto("/admin"); await openTab(page, "Support"); await expect(page.getByText(subject)).toBeVisible(); await a11y(page, "admin-support"); await shot(page, tag, "16-admin-support");
+  const li = page.locator("li", { hasText: subject }); await li.getByRole("button", { name: "Mark resolved" }).click(); await expect(page.locator("li", { hasText: subject }).getByText("Resolved", { exact: true })).toBeVisible();
+  await openTab(page, "Coupons"); const code = `LAUNCH${Date.now() % 100000}`;
   await page.getByLabel("Coupon code").fill(code); await page.getByLabel("Coupon value").fill("10"); await page.getByRole("button", { name: "Create coupon" }).click(); await expect(page.getByText(code)).toBeVisible(); await a11y(page, "admin-coupons"); await shot(page, tag, "17-admin-coupons");
-  await page.getByRole("tab", { name: "System" }).click(); await expect(page.getByText("Stored files")).toBeVisible(); await expect(page.getByText(/unscanned/i).first()).toBeVisible(); await a11y(page, "admin-system"); await shot(page, tag, "18-admin-system");
+  await openTab(page, "System"); await expect(page.getByText("Stored files")).toBeVisible(); await expect(page.getByText(/unscanned/i).first()).toBeVisible(); await a11y(page, "admin-system"); await shot(page, tag, "18-admin-system");
 });
 
 async function adminLogin(page: Page) {
@@ -85,28 +86,28 @@ async function adminLogin(page: Page) {
 test("admin business configuration, price editor, governance and scanner/quarantine panels", async ({ page }, info) => {
   const tag = info.project.name;
   await adminLogin(page); await page.goto("/admin");
-  await page.getByRole("tab", { name: "Business" }).click(); await expect(page.getByText("download.max_per_file")).toBeVisible();
+  await openTab(page, "Business"); await expect(page.getByText("Downloads per file", { exact: true })).toBeVisible();
   await expect(page.getByText(/Locked: Not available/).first()).toBeVisible();       // unapproved features are visibly locked
-  const box = page.getByLabel("download.max_per_file"); await box.fill("7"); await box.locator("xpath=following-sibling::button").click();
-  await expect(page.getByText("Saved download.max_per_file")).toBeVisible();
-  await box.fill("5"); await box.locator("xpath=following-sibling::button").click();  // restore default
+  const box = page.getByLabel("Downloads per file"); await box.fill("7"); await box.locator("xpath=ancestor::form").getByRole("button", { name: "Save" }).click();
+  await expect(page.getByText("Saved: Downloads per file")).toBeVisible();
+  await box.fill("5"); await box.locator("xpath=ancestor::form").getByRole("button", { name: "Save" }).click();  // restore default
   await a11y(page, "admin-business"); await shot(page, tag, "19-admin-business");
-  await page.getByRole("tab", { name: "Products", exact: true }).click();
+  await openTab(page, "Products");
   const bundle = page.locator("li", { hasText: "Business E-book Set" }).first();
   await expect(bundle.getByText(/bundle/)).toBeVisible(); await bundle.getByRole("button", { name: "Prices" }).click();
   await expect(bundle.getByText(/locked \(owner-approved\).*₹499\.00.*₹2,000\.00/)).toBeVisible(); // set price is protected
   const book = page.locator("li", { hasText: "AI Marketing Playbook" }).first();
   await expect(book.getByText(/Publication blocked by \d+ item/)).toBeVisible(); await expect(book.getByText("factory EB004")).toBeVisible();
   const fixture = page.locator("li", { hasText: "E2E Fixture Ebook" }).first(); await fixture.getByRole("button", { name: "Prices" }).click();
-  await expect(fixture.getByLabel("Price").first()).toHaveValue("499"); await a11y(page, "admin-products-governance"); await shot(page, tag, "20-admin-products-governance");
-  await page.getByRole("tab", { name: "System" }).click(); await expect(page.getByText("Malware scanner")).toBeVisible(); await expect(page.getByText(/No scanner configured/)).toBeVisible();
+  await expect(fixture.getByLabel("Price", { exact: true }).first()).toHaveValue("499"); await a11y(page, "admin-products-governance"); await shot(page, tag, "20-admin-products-governance");
+  await openTab(page, "System"); await expect(page.getByText("Malware scanner")).toBeVisible(); await expect(page.getByText(/No scanner configured/)).toBeVisible();
   await expect(page.getByText(/Quarantine and scan review/)).toBeVisible(); await a11y(page, "admin-system-quarantine"); await shot(page, tag, "21-admin-system-quarantine");
 });
 
 test("storefront: price filter, top-rated sort, verify-email page, library help", async ({ page }, info) => {
   const tag = info.project.name;
   await page.goto("/search"); await page.getByLabel("Sort").selectOption("rating"); await expect(page).toHaveURL(/sort=rating/);
-  await page.getByLabel("Min price").fill("100"); await page.getByLabel("Max price").fill("600"); await page.getByRole("button", { name: "Apply" }).click(); await expect(page).toHaveURL(/min_price=10000.*max_price=60000|max_price=60000.*min_price=10000/);
+  if (!(await page.getByLabel("Min price").isVisible())) await page.getByRole("button", { name: "Filters" }).click(); await page.getByLabel("Min price").fill("100"); await page.getByLabel("Max price").fill("600"); await page.getByRole("button", { name: "Apply" }).click(); await expect(page).toHaveURL(/min_price=10000.*max_price=60000|max_price=60000.*min_price=10000/);
   await expect(page.getByRole("heading", { name: /Business E-book Set/ })).toBeVisible(); await a11y(page, "search-filters"); await shot(page, tag, "22-search-price-rating");
   await page.getByLabel("Min price").fill("1000"); await page.getByRole("button", { name: "Apply" }).click(); await expect(page.getByText(/No products match/)).toBeVisible(); // price filter really filters
   await page.goto("/verify-email?token=garbage"); await expect(page.locator("p[role=alert]")).toContainText("invalid or has expired"); await a11y(page, "verify-email");

@@ -31,3 +31,6 @@ Visual review artefacts and scripts (seed, capture, build); no application code 
 
 ## 0.8.0 (full audit)
 Real client IP behind the proxy, uploads off the event loop, reviewed `live_version` for buyers (migration 0007), suspended sellers off sale, refund/settlement/coupon/cart corrections, provider-outage handling, stricter login lockout, account suspension, review moderation, ledger list, copyright form, 404/error pages, return after sign-in, complete search results and sitemap. See docs/OPUS_FULL_AUDIT.md.
+
+## 0.9.0 (UX audit)
+Storefront, seller and admin screens reworked for phones and clarity (docs/UX_AUDIT.md): compact header, foldable filters, coupon preview in the cart (`GET /api/cart?coupon=`, rate limited), payment confirmation, library with covers, own dialogs and messages, grouped admin menu with to-do counts, readable settings. New `GET /api/library/owns/{id}`; category product counts; order, complaint and audit lists carry names. No database change.

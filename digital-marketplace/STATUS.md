@@ -1,4 +1,4 @@
-# Status — 2026-12-31 (v0.8.0, full audit) · newest results: docs/OPUS_FULL_AUDIT.md
+# Status — 2026-12-31 (v0.9.0, UX audit) · newest results: docs/UX_AUDIT.md, docs/OPUS_FULL_AUDIT.md
 | Area | State |
 |---|---|
 | Auth, MFA (TOTP), RBAC, CSRF, rate limit (Redis-shared when `AMW_REDIS_URL` set, else per-process) | Done, tested |

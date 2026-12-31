@@ -28,6 +28,12 @@ def _schema():
 
 @pytest.fixture(autouse=True)
 def clean_db():
+    # wait until both mail workers are idle: an e-mail of the previous test still being logged would deadlock with TRUNCATE
+    from threading import Barrier
+    from app import mailer
+    gate = Barrier(mailer._pool._max_workers, timeout=30)
+    for f in [mailer._pool.submit(gate.wait) for _ in range(mailer._pool._max_workers)]:
+        f.result()
     with engine.begin() as c:
         names = ", ".join(f'"{t.name}"' for t in Base.metadata.sorted_tables)
         c.execute(text(f"TRUNCATE {names} RESTART IDENTITY CASCADE"))

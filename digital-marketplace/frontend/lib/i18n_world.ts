@@ -1,6 +1,6 @@
 // Machine-drafted UI dictionaries for global languages. Each needs native-speaker review before it is promoted to production (see docs/ADDING_A_LANGUAGE.md).
-import type { Key } from "./i18n";
-type D = Record<Key, string>;
+import type { BaseKey } from "./i18n";
+type D = Record<BaseKey, string>;
 
 export const es: D = {
   browse: "Explorar", login: "Iniciar sesión", signup: "Registrarse", logout: "Cerrar sesión", cart: "Carrito", library: "Biblioteca", sell: "Vender", admin: "Admin",

@@ -90,6 +90,22 @@ def validate_coupon(db: Session, code: str, currency: str, user_id: int) -> m.Co
     return c
 
 
+def coupon_shares(coupon: m.Coupon, items: list[tuple[int | None, int]]) -> list[int]:
+    """Discount per line for a valid coupon. items = (shop_id, price after campaign). Used by checkout AND the cart preview, so both always agree."""
+    out = [0] * len(items)
+    elig = [i for i, x in enumerate(items) if coupon.shop_id is None or x[0] == coupon.shop_id]
+    if not elig:
+        raise HTTPException(400, "Coupon does not apply to these items")
+    base = sum(items[i][1] for i in elig)
+    total_disc = min(base, apply_bps(base, coupon.value) if coupon.kind == "percent" else coupon.value)
+    left = total_disc
+    for n, i in enumerate(elig):  # proportional allocation, remainder on the last eligible line
+        d = left if n == len(elig) - 1 else total_disc * items[i][1] // base
+        out[i] = d
+        left -= d
+    return out
+
+
 def affiliate_bps(db: Session) -> int:
     """Approved affiliate rate (rule scope 'affiliate'); 0 when no approved terms exist."""
     r = db.query(m.CommissionRule).filter_by(scope="affiliate", approved=True).order_by(m.CommissionRule.id.desc()).first()
@@ -130,16 +146,7 @@ def create_order(db: Session, user: m.User, currency: str, coupon_code: str | No
     coupon, discounts = None, [0] * len(lines)
     if coupon_code:
         coupon = validate_coupon(db, coupon_code, currency, user.id)
-        elig = [i for i, x in enumerate(lines) if coupon.shop_id is None or x[0].shop_id == coupon.shop_id]
-        base = sum(lines[i][2] - camp[i] for i in elig)
-        if not elig:
-            raise HTTPException(400, "Coupon does not apply to these items")
-        total_disc = min(base, apply_bps(base, coupon.value) if coupon.kind == "percent" else coupon.value)
-        left = total_disc
-        for n, i in enumerate(elig):  # proportional allocation, remainder on the last eligible line
-            d = left if n == len(elig) - 1 else total_disc * (lines[i][2] - camp[i]) // base
-            discounts[i] = d
-            left -= d
+        discounts = coupon_shares(coupon, [(x[0].shop_id, x[2] - camp[i]) for i, x in enumerate(lines)])
     discounts = [d + c for d, c in zip(discounts, camp)]  # item discount = campaign + coupon share
     disc_total = sum(discounts)
     taxes = [apply_bps(x[2] - d, cfg("tax.rate_bps")) if cfg("tax.enabled") else 0 for x, d in zip(lines, discounts)]  # tax-exclusive; 0 unless the owner enabled tax

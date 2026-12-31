@@ -275,3 +275,41 @@ def test_rejected_seller_can_correct_details_and_be_approved(client, ah, ch, db)
     assert client.post("/api/seller/kyc", headers=ch, json={"pan_last4": "5678"}).status_code == 200
     db.expire_all()
     assert (s.status, s.kyc_status) == ("pending", "submitted") and decide("approve") == 200
+
+
+def test_cart_previews_coupon_and_marks_owned_items(client, ah, ch, category):
+    a, b = create_published(client, ah, category, title="Preview A"), create_published(client, ah, category, title="Preview B")
+    buy(client, ch, a)
+    client.post("/api/admin/coupons", headers=ah, json={"code": "TEN", "kind": "percent", "value": 1000})
+    client.post("/api/cart", headers=ch, json={"product_id": b})
+    c = client.get("/api/cart?coupon=ten", headers=ch).json()
+    assert c["coupon"]["error"] is None and c["coupon"]["discount_minor"] == c["subtotal_minor"] // 10
+    o = client.post("/api/checkout", headers=ch, json={"coupon_code": "TEN"}).json()
+    assert o["discount_minor"] == c["coupon"]["discount_minor"]  # the preview equals what checkout charges
+    assert client.get("/api/cart?coupon=NOPE", headers=ch).json()["coupon"]["error"] == "Coupon is not valid"
+    client.post("/api/cart", headers=ch, json={"product_id": a})
+    assert {i["product"]["id"]: i["owned"] for i in client.get("/api/cart", headers=ch).json()["items"]} == {a: True, b: False}
+    assert [client.get(f"/api/library/owns/{x}", headers=ch).json()["owned"] for x in (a, b)] == [True, False]
+
+
+def test_staff_and_seller_screens_get_the_facts_they_need(client, ah, ch, shop, category):
+    h, _ = shop
+    p = client.post("/api/seller/products", headers=h, json={"title": "Needs work", "description": "d" * 60, "category_id": category.id, "prices": [{"currency": "INR", "amount_minor": 100}]}).json()["id"]
+    client.post(f"/api/seller/products/{p}/files", headers=h, files={"file": ("a.pdf", PDF)})
+    client.post(f"/api/seller/products/{p}/submit", headers=h)
+    assert client.get("/api/admin/overview", headers=ah).json()["attention"]["to_review"] == 1
+    client.post(f"/api/admin/products/{p}/reject", headers=ah, json={"reason": "Cover missing"})
+    assert client.get("/api/seller/products", headers=h).json()[0]["rejection_reason"] == "Cover missing"
+    q = create_published(client, ah, category, title="Order facts")
+    buy(client, ch, q)
+    o = client.get("/api/admin/orders", headers=ah).json()[0]
+    assert o["items"] == ["Order facts"] and "@" in o["customer"] and o["created_at"]
+    assert {c["id"]: c["product_count"] for c in client.get("/api/categories").json()}[category.id] == 1
+    assert any(a["actor"] for a in client.get("/api/admin/audit-logs", headers=ah).json())
+
+
+def test_coupon_preview_cannot_be_used_to_guess_codes(client, ah, ch, category):
+    client.post("/api/cart", headers=ch, json={"product_id": create_published(client, ah, category)})
+    codes = [client.get(f"/api/cart?coupon=GUESS{i}", headers=ch).status_code for i in range(22)]
+    assert codes[0] == 200 and codes[-1] == 429
+    assert client.get("/api/cart", headers=ch).status_code == 200  # the cart itself still opens

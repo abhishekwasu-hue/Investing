@@ -21,8 +21,17 @@ export async function api<T = any>(path: string, opts: { method?: string; body?:
   const res = await fetch(base() + path, { method: opts.method ?? "GET", headers, credentials: "include", ...cacheOpts,
     body: opts.form ?? (opts.body !== undefined ? JSON.stringify(opts.body) : undefined) });
   const data = res.headers.get("content-type")?.includes("json") ? await res.json() : null;
-  if (!res.ok) throw new ApiError(res.status, typeof data?.detail === "string" ? data.detail : JSON.stringify(data?.detail ?? res.statusText));
+  if (!res.ok) throw new ApiError(res.status, readable(data?.detail) || (res.status >= 500 ? "Something went wrong on our side. Please try again." : res.statusText));
   return data as T;
+}
+/** Turns the server's error detail into a sentence (never raw JSON on screen). */
+export function readable(d: any): string {
+  if (!d) return "";
+  if (typeof d === "string") return d;
+  const cap = (x: string) => x.charAt(0).toUpperCase() + x.slice(1);
+  if (Array.isArray(d)) return d.map((e) => (typeof e === "string" ? e : `${cap(String(e.loc?.filter((x: unknown) => typeof x === "string" && x !== "body").pop() ?? "Input").replace(/_/g, " "))}: ${e.msg ?? "not valid"}`)).join(". ");
+  if (typeof d === "object") return Object.entries(d).map(([k, v]) => (k === "message" || k === "detail" ? readable(v) : v === true ? cap(k.replace(/_/g, " ")) : `${cap(k.replace(/_/g, " "))}: ${Array.isArray(v) ? v.map((x) => (typeof x === "string" ? x : readable(x))).join("; ") : readable(v)}`)).join(". ");
+  return String(d);
 }
 export class ApiError extends Error { constructor(public status: number, message: string) { super(message); } }
 
@@ -40,3 +49,7 @@ export function discountPct(pr?: Price): number | null {
 export const loginUrl = () => (typeof window === "undefined" ? "/login" : `/login?next=${encodeURIComponent(window.location.pathname + window.location.search)}`);
 /** Only paths inside this site are accepted as a return address ("//host", "/\\host" and full URLs are refused). */
 export const safeNext = (v: string | null | undefined): string => (v && /^\/(?![\/\\])[^\s\\]*$/.test(v) && !/^\/(login|register|forgot)(\/|\?|$)/.test(v) ? v : "/");
+
+export const fileSize = (n: number) => (n > 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
+/** Readable language / country name in the visitor's language ("en" → "English", "IN" → "India"); the code itself when unknown. */
+export const regionName = (code: string, type: "language" | "region", locale: string): string => { try { return new Intl.DisplayNames([locale], { type }).of(code) ?? code; } catch { return code; } };

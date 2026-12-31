@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 from fastapi import APIRouter, Depends, File, Form, HTTPException, Query, Request, UploadFile
 from pydantic import AwareDatetime, BaseModel, Field
 from sqlalchemy import func, text
-from sqlalchemy.orm import Session
+from sqlalchemy.orm import Session, selectinload
 
 from .. import models as m
 from ..audit import audit
@@ -35,7 +35,11 @@ def overview(user: m.User = Depends(require_perm("finance.view")), db: Session =
                                          .filter(m.Order.currency == cur).scalar()),
                     "seller_payable_unsettled_minor": -s("seller_payable")}
     counts = {st: n for st, n in db.query(m.Order.status, func.count(m.Order.id)).group_by(m.Order.status)}
-    return {"by_currency": res, "orders_by_status": counts, "customers": db.query(m.User).filter_by(role="customer").count(),
+    n = lambda model, *f: db.query(func.count(model.id)).filter(*f).scalar()
+    attention = {"to_review": n(m.Product, m.Product.status == "pending_review"), "to_publish": n(m.Product, m.Product.status == "approved"),
+                 "sellers": n(m.Seller, m.Seller.kyc_status == "submitted"), "tickets": n(m.SupportTicket, m.SupportTicket.status == "open"),
+                 "complaints": n(m.CopyrightComplaint, m.CopyrightComplaint.status == "open"), "infected_files": n(m.ProductFile, m.ProductFile.scan_status == "infected")}
+    return {"by_currency": res, "attention": attention, "orders_by_status": counts, "customers": db.query(m.User).filter_by(role="customer").count(),
             "sellers": db.query(m.Seller).count(), "products_by_status": {st: n for st, n in db.query(m.Product.status, func.count(m.Product.id)).group_by(m.Product.status)}}
 
 
@@ -333,7 +337,9 @@ def seller_decision(sid: int, body: dict, user: m.User = Depends(require_perm("s
 # ---------- orders / refunds / settlements ----------
 @router.get("/orders")
 def orders(user: m.User = Depends(require_perm("finance.view")), db: Session = Depends(get_db)):
-    return [{"number": o.number, "user_id": o.user_id, "status": o.status, "currency": o.currency, "total_minor": o.total_minor} for o in db.query(m.Order).order_by(m.Order.id.desc()).limit(200)]
+    return [{"number": o.number, "user_id": o.user_id, "status": o.status, "currency": o.currency, "total_minor": o.total_minor,
+             "created_at": o.created_at, "customer": email, "items": [i.title_snapshot for i in o.items], "refunded_minor": sum(i.refunded_minor for i in o.items)}
+            for o, email in db.query(m.Order, m.User.email).join(m.User, m.User.id == m.Order.user_id).options(selectinload(m.Order.items)).order_by(m.Order.id.desc()).limit(200)]
 
 
 @router.post("/orders/{number}/refund")
@@ -471,7 +477,8 @@ def get_settings(user: m.User = Depends(require_perm("catalog.manage")), db: Ses
 # ---------- complaints, tickets, audit, users, health ----------
 @router.get("/copyright-complaints")
 def complaints(user: m.User = Depends(require_perm("copyright.manage")), db: Session = Depends(get_db)):
-    return [{"id": c.id, "product_id": c.product_id, "name": c.complainant_name, "details": c.details, "status": c.status} for c in db.query(m.CopyrightComplaint)]
+    return [{"id": c.id, "product_id": c.product_id, "product": title, "name": c.complainant_name, "email": c.complainant_email, "details": c.details, "status": c.status, "created_at": c.created_at}
+            for c, title in db.query(m.CopyrightComplaint, m.Product.title).join(m.Product, m.Product.id == m.CopyrightComplaint.product_id).order_by(m.CopyrightComplaint.id.desc())]
 
 
 @router.post("/copyright-complaints/{cid}/resolve")
@@ -495,10 +502,10 @@ def tickets(user: m.User = Depends(require_perm("support.manage")), db: Session 
 
 @router.get("/audit-logs")
 def audit_logs(action: str | None = None, user: m.User = Depends(require_perm("audit.view")), db: Session = Depends(get_db)):
-    q = db.query(m.AuditLog)
+    q = db.query(m.AuditLog, m.User.email).outerjoin(m.User, m.User.id == m.AuditLog.actor_id)
     if action:
-        q = q.filter_by(action=action)
-    return [{"id": a.id, "actor_id": a.actor_id, "action": a.action, "target": f"{a.target_type}:{a.target_id}", "detail": a.detail, "created_at": a.created_at} for a in q.order_by(m.AuditLog.id.desc()).limit(300)]
+        q = q.filter(m.AuditLog.action == action)
+    return [{"id": a.id, "actor_id": a.actor_id, "actor": email, "action": a.action, "target": f"{a.target_type}:{a.target_id}", "detail": a.detail, "created_at": a.created_at} for a, email in q.order_by(m.AuditLog.id.desc()).limit(300)]
 
 
 @router.get("/users")

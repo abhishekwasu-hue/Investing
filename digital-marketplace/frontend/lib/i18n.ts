@@ -26,8 +26,9 @@ const en = {
   top_rated: "Top rated", min_price: "Min price", max_price: "Max price", email_me_receipt: "Email me this receipt", trouble_title: "Download trouble?", trouble_text: "Links expire after a few minutes by design — press Download again for a fresh link. If a file will not open, compare its SHA-256 with the one in your library, try another browser, or contact support with your order number.", verify_notice: "Please verify your email address — we sent you a link.", resend: "Resend link",
   load_more: "Show more", apply: "Apply",
 };
-export type Key = keyof typeof en;
-const hi: Partial<Record<Key, string>> = {
+export type BaseKey = keyof typeof en;
+export type Key = BaseKey | keyof typeof UX;
+const hi: Partial<Record<BaseKey, string>> = {
   browse: "ब्राउज़ करें", login: "लॉग इन", signup: "साइन अप", logout: "लॉग आउट", cart: "कार्ट", library: "लाइब्रेरी", sell: "बेचें", admin: "एडमिन",
   search_ph: "ई-बुक्स, टेम्पलेट, प्लानर खोजें…", hero_kicker: "डिजिटल उत्पाद, तुरंत डिलीवरी",
   hero_title: "ई-बुक्स, टेम्पलेट और टूल्स — आज ही इस्तेमाल के लिए तैयार।", hero_sub: "एक बार खरीदें, अपनी लाइब्रेरी से सुरक्षित डाउनलोड करें। हर उत्पाद पर व्यक्तिगत और व्यावसायिक लाइसेंस स्पष्ट रूप से बताए गए हैं।",
@@ -43,7 +44,7 @@ const hi: Partial<Record<Key, string>> = {
   top_rated: "सर्वोच्च रेटिंग", min_price: "न्यूनतम कीमत", max_price: "अधिकतम कीमत", email_me_receipt: "यह रसीद मुझे ईमेल करें", trouble_title: "डाउनलोड में समस्या?", trouble_text: "लिंक जानबूझकर कुछ मिनटों में समाप्त हो जाते हैं — नया लिंक पाने के लिए फिर से “डाउनलोड” दबाएँ। फ़ाइल न खुले तो उसका SHA-256 अपनी लाइब्रेरी वाले से मिलाएँ, दूसरा ब्राउज़र आज़माएँ, या ऑर्डर नंबर के साथ सहायता से संपर्क करें।", verify_notice: "कृपया अपना ईमेल सत्यापित करें — हमने आपको एक लिंक भेजा है।", resend: "लिंक दोबारा भेजें",
   load_more: "और दिखाएँ", apply: "लागू करें",
 };
-const mr: Partial<Record<Key, string>> = {
+const mr: Partial<Record<BaseKey, string>> = {
   browse: "ब्राउझ करा", login: "लॉग इन", signup: "साइन अप", logout: "लॉग आउट", cart: "कार्ट", library: "लायब्ररी", sell: "विक्री करा", admin: "अ‍ॅडमिन",
   search_ph: "ई-पुस्तके, टेम्पलेट, प्लॅनर शोधा…", hero_kicker: "डिजिटल उत्पादने, तात्काळ डिलिव्हरी",
   hero_title: "ई-पुस्तके, टेम्पलेट आणि टूल्स — आजच वापरण्यासाठी तयार.", hero_sub: "एकदा खरेदी करा, तुमच्या लायब्ररीतून सुरक्षित डाउनलोड करा. प्रत्येक उत्पादनावर वैयक्तिक आणि व्यावसायिक परवाने स्पष्टपणे नमूद केले आहेत.",
@@ -60,8 +61,10 @@ const mr: Partial<Record<Key, string>> = {
   load_more: "आणखी दाखवा", apply: "लागू करा",
 };
 import * as world from "./i18n_world";
-export const DICT: Record<Lang, Partial<Record<Key, string>>> = { en, hi, mr, ...world };
-export const t = (lang: Lang, k: Key): string => DICT[lang]?.[k] ?? en[k]; // per-key fallback to English
+import { UX, uxFor } from "./i18n_ux";
+const EN: Record<Key, string> = { ...en, ...uxFor("en") };
+export const DICT: Record<Lang, Partial<Record<Key, string>>> = Object.fromEntries(Object.entries({ en, hi, mr, ...world }).map(([k, v]) => [k, { ...v, ...uxFor(k) }]));
+export const t = (lang: Lang, k: Key): string => DICT[lang]?.[k] ?? EN[k]; // per-key fallback to English
 export const localeTag = (lang: Lang) => LANGS.find((l) => l.code === lang)?.tag ?? "en-IN";
 export const langDir = (lang: Lang): "ltr" | "rtl" => LANGS.find((l) => l.code === lang)?.dir ?? "ltr";
 export const isLang = (v: unknown): v is Lang => typeof v === "string" && LANGS.some((l) => l.code === v);

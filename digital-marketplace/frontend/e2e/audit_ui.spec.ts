@@ -1,5 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, Page } from "@playwright/test";
+import { answer, openTab } from "./helpers";
 import { createHmac } from "crypto";
 
 // Screens added or changed by the full audit (docs/OPUS_FULL_AUDIT.md). Needs the throw-away DB of scripts/e2e_prepare.py.
@@ -27,7 +28,7 @@ test("visitor: helpful 404, copyright form, and sign-in returns to the product",
   for (const u of ["/no-such-page", "/p/no-such-product"]) { const r = await page.goto(u); expect(r!.status()).toBe(404); await expect(page.getByRole("link", { name: "Browse products" })).toBeVisible(); }
   await check(page, tag, "404");
   await page.goto("/search?q=fixture"); await page.getByRole("link", { name: /E2E Fixture Ebook/ }).first().click(); await page.waitForURL(/\/p\//); const product = new URL(page.url()).pathname;
-  await page.goto("/help"); const f = page.locator("#copyright");
+  await page.goto("/help"); const f = page.locator("#copyright"); await f.getByText("Copyright complaints").click();
   await f.getByLabel("Link of the product page").fill(`http://localhost:3000${product}?x=1`); await f.getByLabel("Your name").fill("Rights Owner"); await f.getByLabel("Your email").fill("owner@example.com");
   await f.getByLabel(/original work/).fill("My Book, 2020"); await f.getByLabel("What was copied").fill("Chapter two was copied."); await check(page, tag, "help-copyright");
   await f.getByRole("button", { name: "Submit complaint" }).click(); await expect(f.getByText(/complaint was received/)).toBeVisible();
@@ -47,10 +48,10 @@ test("seller: identity form", async ({ page }, info) => {
 
 test("admin: ledger entries, built-in homepage wording, support and reviews, cancel does nothing", async ({ page }, info) => {
   const tag = info.project.name; await admin(page);
-  await page.getByRole("tab", { name: "Ledger" }).click(); await expect(page.getByRole("region", { name: "Ledger entries" }).getByText("Payment gateway").first()).toBeVisible(); await check(page, tag, "admin-ledger");
-  await page.getByRole("tab", { name: "Homepage" }).click(); await expect(page.getByLabel("en headline")).toHaveAttribute("placeholder", /Ebooks, templates/); await check(page, tag, "admin-homepage");
-  await page.getByRole("tab", { name: "Support" }).click(); await expect(page.getByRole("heading", { name: "Customer reviews" })).toBeVisible(); await check(page, tag, "admin-support");
-  await page.getByRole("tab", { name: "Sellers" }).click(); await expect(page.getByText(/Form Seller LLP/).first()).toBeVisible(); await check(page, tag, "admin-sellers");
-  const posts: string[] = []; page.on("request", (r) => { if (r.method() !== "GET") posts.push(r.url()); }); page.on("dialog", (d) => d.dismiss());
-  await page.locator("li", { hasText: "Form Seller LLP" }).first().getByRole("button", { name: "Reject" }).click(); await page.waitForTimeout(300); expect(posts).toEqual([]);
+  await openTab(page, "Ledger"); await expect(page.getByRole("region", { name: "Ledger entries" }).getByText("Payment gateway").first()).toBeVisible(); await check(page, tag, "admin-ledger");
+  await openTab(page, "Homepage"); await expect(page.getByLabel("en headline")).toHaveAttribute("placeholder", /Ebooks, templates/); await check(page, tag, "admin-homepage");
+  await openTab(page, "Support"); await expect(page.getByRole("heading", { name: "Customer reviews" })).toBeVisible(); await check(page, tag, "admin-support");
+  await openTab(page, "Sellers"); await expect(page.getByText(/Form Seller LLP/).first()).toBeVisible(); await check(page, tag, "admin-sellers");
+  const posts: string[] = []; page.on("request", (r) => { if (r.method() !== "GET") posts.push(r.url()); });
+  await page.locator("li", { hasText: "Form Seller LLP" }).first().getByRole("button", { name: "Reject" }).click(); await answer(page, "Cancel"); await page.waitForTimeout(300); expect(posts).toEqual([]);
 });

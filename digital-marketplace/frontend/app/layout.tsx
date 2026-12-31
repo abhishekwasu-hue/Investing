@@ -3,8 +3,9 @@ import type { Metadata } from "next";
 import { cookies } from "next/headers";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { Feedback } from "@/components/ui";
 import { LangProvider } from "@/components/LangProvider";
-import { isLang, t } from "@/lib/i18n";
+import { isLang, langDir, t } from "@/lib/i18n";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: { default: "AMW Digital Marketplace", template: "%s · AMW Digital Marketplace" },
@@ -15,11 +16,11 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const c = (await cookies()).get("amw_lang")?.value;
   const lang = isLang(c) ? c : "en";
   return (
-    <html lang={lang}><body><LangProvider lang={lang}>
-      <a href="#main" className="sr-only focus:not-sr-only">{t(lang, "skip")}</a>
+    <html lang={lang} dir={langDir(lang)}><body><LangProvider lang={lang}><Feedback>
+      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-white focus:p-3">{t(lang, "skip")}</a>
       <Header />
-      <main id="main" className="mx-auto max-w-6xl px-4 py-6 min-h-[70vh]">{children}</main>
+      <main id="main" className="mx-auto max-w-6xl px-4 py-6 min-h-[70vh]" tabIndex={-1}>{children}</main>
       <Footer />
-    </LangProvider></body></html>
+    </Feedback></LangProvider></body></html>
   );
 }

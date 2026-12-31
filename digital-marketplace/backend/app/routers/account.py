@@ -31,8 +31,9 @@ class CartIn(BaseModel):
 
 
 @router.get("/cart")
-def get_cart(currency: str = "INR", user: m.User = Depends(current_user), db: Session = Depends(get_db)):
-    out, total = [], 0
+def get_cart(request: Request, currency: str = "INR", coupon: str | None = None, user: m.User = Depends(current_user), db: Session = Depends(get_db)):
+    out, total, priced = [], 0, []
+    owned = {e.product_id for e in db.query(m.Entitlement).filter_by(user_id=user.id).filter(m.Entitlement.revoked_at.is_(None))}
     for ci in db.query(m.CartItem).filter_by(user_id=user.id):
         p = db.get(m.Product, ci.product_id)
         pr = commerce.price_of(p, currency, ci.license_kind, user.country)
@@ -40,9 +41,19 @@ def get_cart(currency: str = "INR", user: m.User = Depends(current_user), db: Se
         # the running campaign is applied here too, so the cart shows what checkout will charge (before coupons and tax)
         amt = pr.amount_minor - apply_bps(pr.amount_minor, commerce.campaign_bps(db, p)) if pr and available else None
         total += amt or 0
-        out.append({"product": product_out(db, p, country=user.country), "available": available, "license_kind": ci.license_kind, "amount_minor": amt,
+        if amt is not None:
+            priced.append((p.shop_id, amt))
+        out.append({"product": product_out(db, p, country=user.country), "available": available, "owned": p.id in owned, "license_kind": ci.license_kind, "amount_minor": amt,
                     "display": format_money(amt, currency) if amt is not None else None})
-    return {"items": out, "subtotal_minor": total, "currency": currency}
+    res = {"items": out, "subtotal_minor": total, "currency": currency, "coupon": None}
+    if coupon and coupon.strip() and priced:  # preview only: nothing is reserved until checkout
+        rate_limit(request, "coupon", 20)  # codes must not be guessable by trying thousands
+        try:
+            c = commerce.validate_coupon(db, coupon, currency, user.id)
+            res["coupon"] = {"code": c.code, "discount_minor": sum(commerce.coupon_shares(c, priced)), "error": None}
+        except HTTPException as e:
+            res["coupon"] = {"code": coupon.strip()[:40], "discount_minor": 0, "error": e.detail}
+    return res
 
 
 @router.post("/cart", status_code=201)
@@ -224,6 +235,12 @@ def library(user: m.User = Depends(current_user), db: Session = Depends(get_db))
                     "files": [{"id": f.id, "filename": f.filename, "size_bytes": f.size_bytes, "sha256": f.sha256,
                                "downloads_remaining": max(0, e.max_downloads - used_by_file.get(f.id, 0))} for f in (cur.files if cur else [])]})
     return out
+
+
+@router.get("/library/owns/{product_id}")
+def owns(product_id: int, user: m.User = Depends(current_user), db: Session = Depends(get_db)):
+    """Lets the product page say "already in your library" instead of failing at checkout."""
+    return {"owned": db.query(m.Entitlement.id).filter_by(user_id=user.id, product_id=product_id).filter(m.Entitlement.revoked_at.is_(None)).first() is not None}
 
 
 @router.post("/library/{entitlement_id}/files/{file_id}/link")

@@ -82,7 +82,7 @@ def _own(db: Session, shop: m.Shop, pid: int) -> m.Product:
 
 @router.get("/products")
 def my_products(shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
-    return [product_out(db, p) for p in db.query(m.Product).filter_by(shop_id=shop.id).order_by(m.Product.id.desc())]
+    return [{**product_out(db, p), "rejection_reason": p.rejection_reason if p.status == "rejected" else None} for p in db.query(m.Product).filter_by(shop_id=shop.id).order_by(m.Product.id.desc())]
 
 
 @router.post("/products", status_code=201)
@@ -189,7 +189,7 @@ def settlements(shop: m.Shop = Depends(active_shop), db: Session = Depends(get_d
 @router.get("/reviews")
 def reviews(shop: m.Shop = Depends(active_shop), db: Session = Depends(get_db)):
     rows = db.query(m.Review).join(m.Product).filter(m.Product.shop_id == shop.id).all()
-    return [{"id": r.id, "product_id": r.product_id, "rating": r.rating, "body": r.body, "seller_reply": r.seller_reply} for r in rows]
+    return [{"id": r.id, "product_id": r.product_id, "product": db.get(m.Product, r.product_id).title, "rating": r.rating, "body": r.body, "seller_reply": r.seller_reply} for r in rows]
 
 
 @router.post("/reviews/{rid}/reply")

@@ -15,7 +15,8 @@ router = APIRouter(prefix="/api", tags=["catalog"])
 @router.get("/categories")
 def categories(db: Session = Depends(get_db)):
     from sqlalchemy.orm import selectinload
-    return [category_out(c) for c in db.query(m.Category).options(selectinload(m.Category.attributes)).filter_by(is_active=True).order_by(m.Category.sort_order)]
+    counts = dict(db.query(m.Product.category_id, func.count(m.Product.id)).filter(on_sale()).group_by(m.Product.category_id).all())
+    return [{**category_out(c), "product_count": counts.get(c.id, 0)} for c in db.query(m.Category).options(selectinload(m.Category.attributes)).filter_by(is_active=True).order_by(m.Category.sort_order)]
 
 
 @router.get("/products")

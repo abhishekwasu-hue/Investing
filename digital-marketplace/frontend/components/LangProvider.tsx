@@ -17,5 +17,5 @@ export function LangProvider({ lang, children }: { lang: Lang; children: React.R
 }
 export function useLang() {
   const { lang, setLang, dashboard } = useContext(Ctx);
-  return { lang, setLang, dashboard, t: (k: Key) => tr(lang, k), locale: localeTag(lang) };
+  return { lang, setLang, dashboard, t: (k: Key) => tr(lang, k), locale: `${localeTag(lang)}-u-nu-latn` }; // one digit style (0-9) for prices, counts and dates
 }

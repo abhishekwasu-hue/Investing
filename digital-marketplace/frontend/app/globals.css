@@ -1,12 +1,36 @@
 @import "tailwindcss";
 @theme {
   --color-ink: #1b1f2a; --color-paper: #faf8f5; --color-brand: #3d2fbf; --color-brand-dark: #2c2190; --color-accent: #e8a33d;
-  --color-ok: #15803d; --color-bad: #b91c1c; --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+  --color-ok: #15803d; --color-bad: #b91c1c; --color-line: #e6e1d8; --font-sans: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
 }
-body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); }
-a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 2px; }
-.btn { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 18px; border-radius:10px; font-weight:600; background:var(--color-brand); color:#fff; cursor:pointer; }
-.btn:disabled { opacity:.5; cursor:not-allowed; }
-.btn:hover { background: var(--color-brand-dark); } .btn-ghost { background:#fff; color:var(--color-ink); border:1px solid #d9d4cb; } .btn-ghost:hover{ background:#f1ede6; }
-.card { background:#fff; border:1px solid #e6e1d8; border-radius:14px; }
-.input { min-height:44px; width:100%; border:1px solid #cfc9be; border-radius:10px; padding:0 12px; background:#fff; }
+/* These rules MUST stay inside layers: outside a layer they beat every Tailwind utility (bg-…, justify-…, w-…) used next to them. */
+@layer base {
+  *, ::before, ::after { border-color: var(--color-line); }
+  body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); }
+  :is(a, button, input, select, textarea, summary, [tabindex]):focus-visible { outline: 3px solid var(--color-accent); outline-offset: 2px; }
+  main:focus-visible { outline: none; }
+  summary { cursor: pointer; }
+  button:not(:disabled) { cursor: pointer; }
+  @media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; } }
+}
+@layer components {
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:6px 18px; border-radius:10px; font-weight:600; line-height:1.25; text-align:center; background:var(--color-brand); color:#fff; border:1px solid transparent; }
+  .btn:hover { background: var(--color-brand-dark); }
+  .btn:disabled { opacity:.5; cursor:not-allowed; }
+  .btn:focus-within { outline: 3px solid var(--color-accent); outline-offset: 2px; }  /* upload buttons: the focused input inside is invisible */
+  .btn:focus:not(:focus-visible) { outline: none; }
+  .btn-ghost { background:#fff; color:var(--color-ink); border-color:#d9d4cb; } .btn-ghost:hover { background:#f1ede6; }
+  .btn-danger { background:var(--color-bad); } .btn-danger:hover { background:#8f1616; }
+  .btn-sm { min-height:36px; padding:4px 12px; font-size:14px; }
+  .link { display:inline-flex; align-items:center; min-height:32px; text-decoration:underline; }
+  .card { background:#fff; border:1px solid var(--color-line); border-radius:14px; }
+  .input { min-height:44px; width:100%; border:1px solid #8f897d; border-radius:10px; padding:0 12px; background:#fff; font-weight:400; }
+  .badge { display:inline-block; font-size:12px; font-weight:600; line-height:1.4; padding:2px 8px; border-radius:999px; white-space:nowrap; background:#eee8dc; color:var(--color-ink); }
+  .badge-ok { background:#dcf5e4; color:#11602f; } .badge-bad { background:#fde2e2; color:#8f1616; } .badge-warn { background:#ffefc2; color:#6b4a00; } .badge-info { background:#e3ecff; color:#23408f; }
+  .skeleton { border-radius:14px; background:linear-gradient(90deg,#eee9df 25%,#f7f3ec 50%,#eee9df 75%); background-size:200% 100%; animation:sk 1.4s linear infinite; }
+  .table th { text-align:left; padding:10px 12px; font-size:13px; } .table td { padding:10px 12px; border-top:1px solid var(--color-line); vertical-align:middle; }
+  .stats { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  @media (max-width:639px) { .stats > :last-child:nth-child(odd) { grid-column:span 2; } }  /* no lonely half-width box on phones */
+  dialog::backdrop { background:rgb(27 31 42 / .55); }
+}
+@keyframes sk { to { background-position:-200% 0; } }

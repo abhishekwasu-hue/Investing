@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { answer, openTab } from "./helpers";
 import { createHmac } from "crypto";
 
 const SHOTS = "../screenshots";
@@ -44,8 +45,8 @@ test("admin: MFA login and control centre", async ({ page }, info) => {
   await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.getByRole("button", { name: "Log in" }).click(); await page.waitForURL("/");
   await page.goto("/admin"); await expect(page.getByRole("heading", { name: "Admin control centre" })).toBeVisible(); await expect(page.getByText("Customers")).toBeVisible();
   await noHScroll(page); await page.screenshot({ path: `${SHOTS}/${tag}-admin-overview.png`, fullPage: true });
-  await page.getByRole("tab", { name: "Ledger" }).click(); await expect(page.getByText(/Ledger balanced/)).toBeVisible();
-  await page.getByRole("tab", { name: "Commission" }).click(); await expect(page.getByText(/inactive until approved/).first()).toBeVisible();
+  await openTab(page, "Ledger"); await expect(page.getByText(/Ledger balanced/)).toBeVisible();
+  await openTab(page, "Commission"); await expect(page.getByText(/inactive until approved/).first()).toBeVisible();
 });
 
 test("seller: register → KYC → shop → draft product (admin verifies via API)", async ({ page, request }, info) => {
@@ -53,8 +54,8 @@ test("seller: register → KYC → shop → draft product (admin verifies via AP
   await page.goto("/register"); await page.getByLabel("Email").fill(email); await page.getByLabel(/Password/).fill("a-strong-password-1"); await page.getByRole("button", { name: "Sign up" }).click(); await page.waitForURL("/");
   await page.goto("/seller"); await page.getByLabel(/Legal name/).fill("E2E Seller LLP"); await page.getByRole("button", { name: "Register as seller" }).click();
   await expect(page.getByText("Seller dashboard")).toBeVisible(); await expect(page.getByText(/awaiting admin verification/)).toBeVisible();
-  await page.getByLabel(/PAN/).fill("1234"); await page.getByLabel("Business address").fill("1 Test Street"); await page.getByRole("button", { name: "Submit KYC details" }).click(); await expect(page.getByText("submitted", { exact: false }).first()).toBeVisible();
-  await page.getByPlaceholder("Shop name").fill(`E2E Shop ${tag}`); await page.getByRole("button", { name: "Create shop" }).click(); await expect(page.getByText(`E2E Shop ${tag}`)).toBeVisible();
+  await page.getByLabel(/PAN/).fill("1234"); await page.getByLabel("Business address").fill("1 Test Street"); await page.getByRole("button", { name: "Submit KYC details" }).click(); await expect(page.getByText("Waiting for check")).toBeVisible();
+  await page.getByLabel("Shop name").fill(`E2E Shop ${tag}`); await page.getByRole("button", { name: "Create shop" }).click(); await expect(page.getByText(`E2E Shop ${tag}`)).toBeVisible();
   // staff verifies the seller through the real admin API (MFA login)
   const login = await request.post("/api/auth/login", { data: { email: "admin@example.com", password: "e2e-admin-password", otp: totp("JBSWY3DPEHPK3PXP") } });
   const { access_token } = await login.json(); const ah = { Authorization: `Bearer ${access_token}` };
@@ -71,11 +72,12 @@ test("admin: category management UI", async ({ page }, info) => {
   const tag = info.project.name, stamp = Date.now(), slug = `e2e-${tag}-${stamp}`, cname = `E2E Cat ${tag} ${stamp}`;
   await page.goto("/login"); await page.getByLabel("Email").fill("admin@example.com"); await page.getByLabel("Password").fill("e2e-admin-password");
   await page.getByRole("button", { name: "Log in" }).click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.getByRole("button", { name: "Log in" }).click(); await page.waitForURL("/");
-  await page.goto("/admin"); await page.getByRole("tab", { name: "Categories" }).click();
+  await page.goto("/admin"); await openTab(page, "Categories");
   await page.getByLabel("Slug").fill(slug); await page.getByLabel("English name").fill(cname); await page.getByLabel("Formats").fill("pdf, zip"); await page.getByRole("button", { name: "Add category" }).click();
   await expect(page.locator("li", { hasText: cname })).toBeVisible(); await noHScroll(page); await page.screenshot({ path: `${SHOTS}/${tag}-admin-categories.png` });
-  await page.goto("/");  // categories are cached up to 30 s on the homepage; the category page itself is live
-  await expect.poll(async () => { await page.reload(); return await page.getByRole("link", { name: cname }).count(); }, { timeout: 45000, intervals: [2000] }).toBe(1); // appears with no code change
+  await page.goto("/search"); await expect(page.getByLabel("Category").locator("option", { hasText: cname })).toHaveCount(1); // available to shoppers with no code change
+  await page.goto(`/category/${slug}`); await expect(page.getByRole("heading", { name: cname })).toBeVisible(); await expect(page.getByText("No products here yet.")).toBeVisible();
+  await page.goto("/"); await expect(page.getByRole("link", { name: cname })).toHaveCount(0); // the homepage lists only categories that have something to sell
 });
 
 test("i18n: Marathi UI switch persists, product content untouched, no overflow", async ({ page }, info) => {
@@ -95,12 +97,13 @@ test("admin: homepage CMS edits the storefront hero without code changes", async
   const tag = info.project.name, headline = `Headline ${tag} ${Date.now()}`;
   await page.goto("/login"); await page.getByLabel("Email").fill("admin@example.com"); await page.getByLabel("Password").fill("e2e-admin-password");
   await page.getByRole("button", { name: "Log in" }).click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.getByRole("button", { name: "Log in" }).click(); await page.waitForURL("/");
-  await page.goto("/admin"); await page.getByRole("tab", { name: "Homepage" }).click();
+  await page.goto("/admin"); await openTab(page, "Homepage");
   await page.getByLabel("en headline").fill(headline); await page.getByRole("button", { name: "Save homepage" }).click(); await expect(page.getByText("Homepage saved")).toBeVisible();
   await page.goto("/");  // the public homepage data is cached for up to 10 s (performance) -> poll
   await expect.poll(async () => { await page.reload(); return (await page.getByRole("heading", { level: 1 }).innerText()); }, { timeout: 25000, intervals: [1500] }).toBe(headline); await noHScroll(page);
-  await page.goto("/admin"); await page.getByRole("tab", { name: "Homepage" }).click(); await page.getByLabel("en headline").fill(""); await page.getByRole("button", { name: "Save homepage" }).click(); // restore defaults
+  await page.goto("/admin"); await openTab(page, "Homepage"); await page.getByLabel("en headline").fill(""); await page.getByRole("button", { name: "Save homepage" }).click(); // restore defaults
   await expect(page.getByText("Homepage saved")).toBeVisible();
+  await page.goto("/"); await expect.poll(async () => { await page.reload(); return (await page.getByRole("heading", { level: 1 }).innerText()); }, { timeout: 25000, intervals: [1500] }).toMatch(/Ebooks, templates/); // leave the shared homepage as it was
 });
 
 test("admin: create product in UI → upload → review → publish → visible", async ({ page }, info) => {
@@ -108,16 +111,16 @@ test("admin: create product in UI → upload → review → publish → visible"
   const pdf = Buffer.from("%PDF-1.4\n" + "x".repeat(200));
   await page.goto("/login"); await page.getByLabel("Email").fill("admin@example.com"); await page.getByLabel("Password").fill("e2e-admin-password");
   await page.getByRole("button", { name: "Log in" }).click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.getByRole("button", { name: "Log in" }).click(); await page.waitForURL("/");
-  await page.goto("/admin"); await page.getByRole("tab", { name: "Products", exact: true }).click();
-  await page.getByLabel("Product title").fill(title); await page.getByLabel("Product category").selectOption({ label: "E-books" });
+  await page.goto("/admin"); await openTab(page, "Products");
+  await page.getByText("New first-party product (draft)").click(); await page.getByLabel("Product title").fill(title); await page.getByLabel("Product category").selectOption({ label: "E-books" });
   await page.getByLabel("Price INR").fill("99"); await page.getByLabel("Description").fill("Created through the admin UI for an automated test. ".repeat(3));
   await page.getByLabel("Product file").setInputFiles({ name: "ui.pdf", mimeType: "application/pdf", buffer: pdf });
   await page.getByRole("button", { name: "Create draft" }).click(); await expect(page.getByText(/Draft created/)).toBeVisible();
   await expect(page.getByText(title)).toBeVisible(); await noHScroll(page);
   await page.goto("/search?q=" + encodeURIComponent(title.split(" ").slice(0, 3).join(" "))); await expect(page.getByText(title)).toHaveCount(0); // drafts are not public
-  await page.goto("/admin"); await page.getByRole("tab", { name: "Moderation" }).click();
+  await page.goto("/admin"); await openTab(page, "Moderation");
   const row = page.locator("li", { hasText: title }); await row.getByRole("button", { name: "Submit for review" }).click();
-  await row.getByRole("button", { name: "Approve" }).click(); page.once("dialog", (d) => d.accept()); await row.getByRole("button", { name: "Publish" }).click();
+  await row.getByRole("button", { name: "Approve" }).click(); await row.getByRole("button", { name: "Publish" }).click(); await answer(page, "Publish now");
   await expect(page.locator("li", { hasText: title })).toHaveCount(0); // leaves the queue once published
   await page.goto("/search?q=" + encodeURIComponent(title.split(" ").slice(0, 3).join(" "))); await expect(page.getByRole("heading", { name: title })).toBeVisible();
   await page.screenshot({ path: `${SHOTS}/${tag}-admin-created-product-live.png` });
@@ -128,7 +131,7 @@ test("customer: wishlist and verified-purchase review gate in the UI", async ({ 
   await page.goto("/register"); await page.getByLabel("Email").fill(email); await page.getByLabel(/Password/).fill("a-strong-password-1"); await page.getByRole("button", { name: "Sign up" }).click(); await page.waitForURL("/");
   await page.goto("/search?q=fixture"); await page.getByRole("link", { name: /E2E Fixture Ebook/ }).first().click();
   await page.getByRole("button", { name: "Add to wishlist" }).click(); await expect(page.getByText("Saved to wishlist")).toBeVisible();
-  await page.getByRole("button", { name: "Submit review" }).click(); await expect(page.getByText(/Only customers who bought/)).toBeVisible(); // not purchased -> blocked
+  await expect(page.getByText(/Only customers who bought/)).toBeVisible(); await expect(page.getByRole("button", { name: "Submit review" })).toHaveCount(0); // not purchased -> no form (the server refuses it too: backend tests)
   await page.goto("/wishlist"); await expect(page.getByRole("heading", { name: /E2E Fixture Ebook/ })).toBeVisible(); await noHScroll(page);
   await page.getByRole("button", { name: "Remove" }).click(); await expect(page.getByText(/Nothing saved yet/)).toBeVisible();
 });
@@ -147,11 +150,12 @@ test("SEO: robots, sitemap (published only), product JSON-LD escaped", async ({ 
 test("dashboards are English-only even when the storefront language is Marathi", async ({ page }) => {
   await page.goto("/"); await page.getByLabel("Language").selectOption("mr"); await expect(page.locator("html")).toHaveAttribute("lang", "mr");
   await page.goto("/login"); await page.locator("input[type=email]").fill("admin@example.com"); await page.locator("input[type=password]").fill("e2e-admin-password");
-  await page.locator("form button.btn").click(); await page.getByLabel("One-time code").fill(totp("JBSWY3DPEHPK3PXP")); await page.locator("form button.btn").click(); await page.waitForURL("/");
+  await page.locator("form button.btn").click(); await page.locator("input[autocomplete=one-time-code]").fill(totp("JBSWY3DPEHPK3PXP")); await page.locator("form button.btn").click(); await page.waitForURL("/");
   await page.goto("/admin");
   await expect(page.getByRole("heading", { name: "Admin control centre" })).toBeVisible();
   await expect(page.locator("html")).toHaveAttribute("lang", "en");
   await expect(page.getByLabel("Language")).toHaveCount(0);                       // no language switcher on dashboards
+  const menu = page.getByRole("button", { name: "Menu" }); if (await menu.isVisible()) await menu.click();
   await expect(page.getByRole("link", { name: "Browse" })).toBeVisible();          // header/footer in English
   await expect(page.getByRole("link", { name: "Terms of service" })).toBeVisible();
   await page.goto("/seller"); await expect(page.locator("html")).toHaveAttribute("lang", "en"); await expect(page.getByLabel("Language")).toHaveCount(0);

@@ -48,6 +48,8 @@ def kyc(body: dict, seller: m.Seller = Depends(require_seller), db: Session = De
     if not allowed:
         raise HTTPException(422, "Enter at least one identity detail")
     seller.kyc_data, seller.kyc_status = allowed, "submitted"
+    if seller.status == "rejected":  # corrected details put the application back in the admin queue
+        seller.status = "pending"
     db.commit()
     return {"kyc_status": seller.kyc_status}
 

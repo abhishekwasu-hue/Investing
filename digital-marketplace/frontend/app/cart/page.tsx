@@ -1,8 +1,9 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { api, ApiError, money } from "@/lib/api";
+import { api, ApiError, loginUrl, money } from "@/lib/api";
 import { useLang } from "@/components/LangProvider";
+import { usePublicConfig } from "@/lib/usePublicConfig";
 
 export default function Cart() {
   const [cur, setCur] = useState("INR");
@@ -10,17 +11,18 @@ export default function Cart() {
   const [coupon, setCoupon] = useState("");
   const [order, setOrder] = useState<any>(null);
   const [msg, setMsg] = useState("");
-  const [info, setInfo] = useState<{ refund_summary: string; tax: { enabled: boolean; label: string } } | null>(null);
-  useEffect(() => { api("/api/public-config").then(setInfo).catch(() => {}); }, []);
+  const info = usePublicConfig();
   const router = useRouter();
   const { t, locale } = useLang();
-  const load = () => api(`/api/cart?currency=${cur}`).then(setCart).catch((e) => { if (e instanceof ApiError && e.status === 401) router.push("/login"); else setMsg(e.message); });
+  const load = () => api(`/api/cart?currency=${cur}`).then(setCart).catch((e) => { if (e instanceof ApiError && e.status === 401) router.push(loginUrl()); else setMsg(e.message); });
   useEffect(() => { load(); }, [cur]);
   const remove = async (id: number) => { await api(`/api/cart/${id}`, { method: "DELETE" }); load(); };
+  const [busy, setBusy] = useState(false);
   const checkout = async () => {
-    setMsg("");
+    setMsg(""); setBusy(true);  // a double click must not create two orders
     try { setOrder(await api("/api/checkout", { method: "POST", body: { currency: cur, coupon_code: coupon || null }, headers: { "Idempotency-Key": crypto.randomUUID() } })); }
     catch (e) { setMsg((e as Error).message); }
+    setBusy(false);
   };
   const openRazorpay = async (o: any) => {
     setMsg("");
@@ -45,16 +47,16 @@ export default function Cart() {
       <p role="alert" className="text-bad mt-2">{msg}</p></div>);
   return (
     <div className="max-w-3xl mx-auto"><h1 className="text-2xl font-bold mb-3">{t("your_cart")}</h1>
-      <div className="flex gap-2 mb-3">{["INR", "USD"].map((c) => <button key={c} className={`btn ${cur === c ? "" : "btn-ghost"}`} onClick={() => setCur(c)}>{c}</button>)}</div>
+      <div className="flex gap-2 mb-3">{(info?.currencies ?? ["INR", "USD"]).map((c) => <button key={c} className={`btn ${cur === c ? "" : "btn-ghost"}`} onClick={() => setCur(c)}>{c}</button>)}</div>
       {cart?.items.length === 0 && <p className="card p-6">{t("empty_cart")}</p>}
       <ul className="flex flex-col gap-2">{cart?.items.map((i: any) => <li key={i.product.id} className="card p-3 flex items-center justify-between gap-3">
         <div><b>{i.product.title}</b><div className="text-sm text-ink/80">{i.license_kind} licence</div></div>
-        <div className="flex items-center gap-3"><span>{i.amount_minor == null ? `No ${cur} price` : money(i.amount_minor, cur)}</span><button className="underline text-sm" onClick={() => remove(i.product.id)}>{t("remove")}</button></div></li>)}</ul>
+        <div className="flex items-center gap-3"><span>{!i.available ? <span className="text-bad">No longer available — remove it to continue</span> : i.amount_minor == null ? `No ${cur} price` : money(i.amount_minor, cur, locale)}</span><button className="underline text-sm" onClick={() => remove(i.product.id)}>{t("remove")}</button></div></li>)}</ul>
       {cart?.items.length > 0 && <div className="card p-4 mt-4 flex flex-col gap-3">
         <div className="flex gap-2"><input className="input" placeholder={t("coupon")} value={coupon} onChange={(e) => setCoupon(e.target.value)} aria-label="Coupon code" /></div>
         <p className="text-lg">{t("subtotal")}: <b>{money(cart.subtotal_minor, cur, locale)}</b></p>
         {info?.tax.enabled && <p className="text-sm text-ink/85">{info.tax.label} is added at checkout.</p>}
         {info?.refund_summary && <p className="text-sm text-ink/85">{info.refund_summary} <a className="underline" href="/legal/refunds">Refund policy</a></p>}
-        <button className="btn" onClick={checkout}>{t("checkout")}</button></div>}
+        <button className="btn" disabled={busy || cart.items.some((i: any) => i.amount_minor == null)} onClick={checkout}>{t("checkout")}</button></div>}
       <p role="alert" className="text-bad mt-2">{msg}</p></div>);
 }

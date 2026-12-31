@@ -264,3 +264,14 @@ def test_upload_waits_for_a_slot_then_answers_503(client, ah, category, monkeypa
 def test_wishlist_and_cart_ignore_hidden_products(client, ah, ch, category):
     draft = client.post("/api/admin/products", headers=ah, json={"title": "Secret draft", "category_id": category.id}).json()["id"]
     assert client.put(f"/api/wishlist/{draft}", headers=ch).status_code == 404  # used to reveal the title of an unpublished product
+
+
+def test_rejected_seller_can_correct_details_and_be_approved(client, ah, ch, db):
+    client.post("/api/seller/register", headers=ch, json={"legal_name": "Second Try LLP"})
+    client.post("/api/seller/kyc", headers=ch, json={"pan_last4": "1234"})
+    s = db.query(m.Seller).one()
+    decide = lambda d: client.post(f"/api/admin/sellers/{s.id}/decision", headers=ah, json={"decision": d}).status_code
+    assert decide("reject") == 200 and decide("approve") == 409
+    assert client.post("/api/seller/kyc", headers=ch, json={"pan_last4": "5678"}).status_code == 200
+    db.expire_all()
+    assert (s.status, s.kyc_status) == ("pending", "submitted") and decide("approve") == 200

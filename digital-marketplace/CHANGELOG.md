@@ -28,3 +28,6 @@ Factory content merged (`digital-product-factory/`); guarded staging installer, 
 
 ## 0.7.2
 Visual review artefacts and scripts (seed, capture, build); no application code changed.
+
+## 0.8.0 (full audit)
+Real client IP behind the proxy, uploads off the event loop, reviewed `live_version` for buyers (migration 0007), suspended sellers off sale, refund/settlement/coupon/cart corrections, provider-outage handling, stricter login lockout, account suspension, review moderation, ledger list, copyright form, 404/error pages, return after sign-in, complete search results and sitemap. See docs/OPUS_FULL_AUDIT.md.

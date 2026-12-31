@@ -35,3 +35,8 @@ export const priceOf = (p: Product, cur: string, lic = "personal") => p.prices.f
 export function discountPct(pr?: Price): number | null {
   return pr?.compare_at_minor && pr.compare_at_minor > pr.amount_minor ? Math.round((1 - pr.amount_minor / pr.compare_at_minor) * 100) : null;
 }
+
+/** Sign-in address that brings the visitor back to the page (and purchase) they came from. */
+export const loginUrl = () => (typeof window === "undefined" ? "/login" : `/login?next=${encodeURIComponent(window.location.pathname + window.location.search)}`);
+/** Only paths inside this site are accepted as a return address ("//host", "/\\host" and full URLs are refused). */
+export const safeNext = (v: string | null | undefined): string => (v && /^\/(?![\/\\])[^\s\\]*$/.test(v) && !/^\/(login|register|forgot)(\/|\?|$)/.test(v) ? v : "/");

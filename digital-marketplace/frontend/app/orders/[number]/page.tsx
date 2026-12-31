@@ -2,14 +2,14 @@
 import { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
-import { api, ApiError, money } from "@/lib/api";
+import { api, ApiError, loginUrl, money } from "@/lib/api";
 
 export default function OrderPage() {
   const { number } = useParams<{ number: string }>();
   const router = useRouter();
   const [o, setO] = useState<any>(null);
   const [err, setErr] = useState("");
-  useEffect(() => { api(`/api/orders/${number}`).then(setO).catch((e) => e instanceof ApiError && e.status === 401 ? router.push("/login") : setErr(e.status === 404 ? "Order not found." : e.message)); }, [number]);
+  useEffect(() => { api(`/api/orders/${number}`).then(setO).catch((e) => e instanceof ApiError && e.status === 401 ? router.push(loginUrl()) : setErr(e.status === 404 ? "Order not found." : e.message)); }, [number]);
   if (err) return <p role="alert" className="text-bad">{err}</p>;
   if (!o) return <p>Loading…</p>;
   return (<div className="max-w-2xl"><h1 className="text-2xl font-bold">Order {o.number}</h1>

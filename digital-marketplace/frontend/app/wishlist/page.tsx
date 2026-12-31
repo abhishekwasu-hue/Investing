@@ -2,12 +2,12 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import ProductCard from "@/components/ProductCard";
-import { api, ApiError, Product } from "@/lib/api";
+import { api, ApiError, loginUrl, Product } from "@/lib/api";
 
 export default function Wishlist() {
   const [items, setItems] = useState<Product[] | null>(null);
   const router = useRouter();
-  const load = () => api<Product[]>("/api/wishlist").then(setItems).catch((e) => e instanceof ApiError && e.status === 401 ? router.push("/login") : setItems([]));
+  const load = () => api<Product[]>("/api/wishlist").then(setItems).catch((e) => e instanceof ApiError && e.status === 401 ? router.push(loginUrl()) : setItems([]));
   useEffect(() => { load(); }, []);
   return (<div><h1 className="text-2xl font-bold mb-3">Wishlist</h1>
     {items?.length === 0 && <p className="card p-6">Nothing saved yet. Use the ♡ button on a product page.</p>}

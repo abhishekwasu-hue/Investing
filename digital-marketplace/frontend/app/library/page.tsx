@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { api, ApiError, money } from "@/lib/api";
+import { api, ApiError, loginUrl, money } from "@/lib/api";
 import { useLang } from "@/components/LangProvider";
 
 export default function Library() {
@@ -11,7 +11,7 @@ export default function Library() {
   const router = useRouter();
   const { t, locale } = useLang();
   const load = () => Promise.all([api("/api/library"), api("/api/orders")]).then(([l, o]) => { setLib(l); setOrders(o); })
-    .catch((e) => e instanceof ApiError && e.status === 401 ? router.push("/login") : setMsg(e.message));
+    .catch((e) => e instanceof ApiError && e.status === 401 ? router.push(loginUrl()) : setMsg(e.message));
   useEffect(() => { load(); }, []);
   const download = async (e: any, f: any) => {
     setMsg("");

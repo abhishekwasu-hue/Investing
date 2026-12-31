@@ -63,3 +63,6 @@ Two CI-only failures on the way (fixed, not masked): ClamAV limit of 1.5 GiB too
 
 ## Visual review capture (2026-12-01)
 222 screenshots (74 screens × desktop/tablet/mobile) from the running app; all 18 route templates + robots/sitemap covered; expected HTTP statuses; 0 uncaught JS errors; horizontal overflow measured from image widths: `/library` on tablet and mobile (finding B1). No automated test changes. Details: docs/VISUAL_REVIEW.md.
+
+## Full audit (2026-12-31)
+Backend 177 passed / 10 skipped (need real ClamAV, S3, SMTP); vitest 9; browser flows at three screen sizes all pass (details and the first-run failures: docs/OPUS_FULL_AUDIT.md section 5); npm audit 0; pip-audit 1 (Pillow, no fixed release, affected function unused).

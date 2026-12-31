@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { api, money } from "@/lib/api";
 
 type Setting = { key: string; group: string; description: string; default: unknown; value: unknown; is_default: boolean; locked_reason: string | null; editable: boolean };
@@ -84,5 +84,29 @@ export function SystemTab({ d, reload, say }: { d: any; reload: () => void; say:
           {f.scan_status !== "infected" && <button className="btn btn-ghost" onClick={() => { const r = prompt("Owner release — reason (min 10 characters)"); if (r) act(`/api/admin/files/${f.id}/release`, { reason: r }); }}>Release (owner)</button>}
           {f.scan_status === "infected" && <button className="btn" onClick={() => confirm("Delete this infected file permanently?") && act(`/api/admin/files/${f.id}/purge`)}>Purge</button>}</span></li>)}</ul></section>
     <section><h2 className="font-bold mb-2">AI jobs</h2><p className="text-sm text-ink/85">{d.jobs.length} job(s). AI is disabled unless a provider is configured; every output needs human approval.</p></section>
-    {d.users && <section><h2 className="font-bold mb-2">Accounts ({d.users.length})</h2><div className="overflow-x-auto"><table className="w-full text-sm card"><tbody>{d.users.map((u: any) => <tr key={u.id} className="border-t"><td className="p-2">{u.email}</td><td>{u.role}</td><td>{u.mfa_enabled ? "MFA on" : "MFA off"}</td></tr>)}</tbody></table></div></section>}</div>);
+    {d.users && <section><h2 className="font-bold mb-2">Accounts ({d.users.length})</h2><div className="overflow-x-auto"><table className="w-full text-sm card"><tbody>{d.users.map((u: any) => <tr key={u.id} className="border-t"><td className="p-2">{u.email}</td><td>{u.role}</td><td>{u.mfa_enabled ? "MFA on" : "MFA off"}</td><td className="p-2 text-right"><button className="underline" onClick={() => confirm(u.is_active ? `Suspend ${u.email}? They are signed out at once and cannot sign in.` : `Restore ${u.email}?`) && act(`/api/admin/users/${u.id}/active`, { active: !u.is_active })}>{u.is_active ? "Suspend" : "Restore"}</button></td></tr>)}</tbody></table></div></section>}</div>);
+}
+
+const ACCOUNT: Record<string, string> = { gateway_clearing: "Payment gateway", platform_commission: "Platform commission", direct_revenue: "Direct revenue", seller_payable: "Owed to sellers", affiliate_payable: "Owed to affiliates", tax_payable: "Tax payable", settlement_cash: "Paid to sellers" };
+
+export function LedgerTab({ d, say }: { d: any; say: (m: string) => void }) {
+  const [rows, setRows] = useState<{ total: number; items: any[] } | null>(null);
+  const [order, setOrder] = useState("");
+  const load = async (offset = 0, no = order) => { try { const r = await api(`/api/admin/ledger/entries?limit=50&offset=${offset}${no.trim() ? `&order=${encodeURIComponent(no.trim())}` : ""}`); setRows((p) => (offset && p ? { total: r.total, items: [...p.items, ...r.items] } : r)); } catch (e) { say((e as Error).message); } };
+  useEffect(() => { load(); }, []);
+  return (<div className="flex flex-col gap-3">
+    <p className={`card p-4 ${d.ok ? "text-ok" : "text-bad"}`}>{d.ok ? "✔ Ledger balanced: every transaction nets to zero and every paid order reconciles." : `✖ Discrepancies — transactions: ${d.unbalanced_txns.join(", ") || "none"}; orders: ${d.mismatched_orders.join(", ") || "none"}`}</p>
+    <form className="flex gap-2 max-w-md" onSubmit={(e) => { e.preventDefault(); load(); }}><input className="input" placeholder="Order number (AMW-…)" aria-label="Filter by order number" value={order} onChange={(e) => setOrder(e.target.value)} /><button className="btn btn-ghost">Filter</button></form>
+    <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Ledger entries"><table className="w-full text-sm card"><thead><tr className="text-left"><th className="p-2">Date</th><th className="p-2">Type</th><th className="p-2">Account</th><th className="p-2">Order</th><th className="p-2 text-right">Debit</th><th className="p-2 text-right">Credit</th></tr></thead>
+      <tbody>{rows?.items.length === 0 && <tr><td className="p-3" colSpan={6}>No entries.</td></tr>}
+        {rows?.items.map((e) => <tr key={e.id} className="border-t"><td className="p-2 whitespace-nowrap">{new Date(e.created_at).toLocaleString()}</td><td className="p-2">{e.type}</td><td className="p-2">{ACCOUNT[e.account] ?? e.account}</td><td className="p-2 whitespace-nowrap">{e.order ?? "—"}</td>
+          <td className="p-2 text-right tabular-nums">{e.amount_minor > 0 ? money(e.amount_minor, e.currency) : ""}</td><td className="p-2 text-right tabular-nums">{e.amount_minor < 0 ? money(-e.amount_minor, e.currency) : ""}</td></tr>)}</tbody></table></div>
+    {rows && rows.items.length < rows.total && <button className="btn btn-ghost w-fit" onClick={() => load(rows.items.length)}>Show more ({rows.items.length} / {rows.total})</button>}</div>);
+}
+
+export function ReviewsPanel({ rows, act }: { rows: any[]; act: (path: string, body?: unknown) => Promise<void> }) {
+  return (<section><h2 className="font-bold mb-2">Customer reviews</h2><ul className="flex flex-col gap-2">{rows.length === 0 && <li className="card p-4">No reviews.</li>}
+    {rows.map((r) => <li key={r.id} className="card p-3 flex flex-wrap justify-between gap-2"><span className="min-w-0"><b>{r.product}</b> · ★ {r.rating} · <span className={r.status === "hidden" ? "text-bad" : ""}>{r.status}</span><span className="block text-sm break-words">{r.body || "(no text)"}</span></span>
+      {r.status === "visible" ? <button className="btn btn-ghost" onClick={() => { const x = prompt("Reason for hiding (abusive, unlawful, spam…). It is recorded in the audit log."); if (x?.trim()) act(`/api/admin/reviews/${r.id}/status`, { status: "hidden", reason: x.trim() }); }}>Hide</button>
+        : <button className="btn btn-ghost" onClick={() => act(`/api/admin/reviews/${r.id}/status`, { status: "visible" })}>Show again</button>}</li>)}</ul></section>);
 }

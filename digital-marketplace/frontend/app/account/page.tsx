@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { api, ApiError, money } from "@/lib/api";
+import { api, ApiError, loginUrl, money } from "@/lib/api";
 import { useLang } from "@/components/LangProvider";
 
 const COUNTRIES = ["IN", "US", "GB", "AE", "SG", "AU", "CA", "DE", "FR", "ES", "BR", "JP", "CN", "SA"];
@@ -13,7 +13,7 @@ export default function Account() {
   const [orders, setOrders] = useState<any[]>([]);
   const [msg, setMsg] = useState("");
   const [pw, setPw] = useState({ current_password: "", new_password: "" });
-  useEffect(() => { Promise.all([api("/api/auth/me"), api("/api/orders")]).then(([m, o]) => { setMe(m); setOrders(o); }).catch((e) => e instanceof ApiError && e.status === 401 ? router.push("/login") : setMsg(e.message)); }, []);
+  useEffect(() => { Promise.all([api("/api/auth/me"), api("/api/orders")]).then(([m, o]) => { setMe(m); setOrders(o); }).catch((e) => e instanceof ApiError && e.status === 401 ? router.push(loginUrl()) : setMsg(e.message)); }, []);
   const save = async (e: React.FormEvent) => { e.preventDefault(); setMsg(""); try { setMe(await api("/api/auth/me", { method: "PATCH", body: { display_name: me.display_name, country: me.country } })); setMsg("Profile saved."); } catch (x) { setMsg((x as Error).message); } };
   const change = async (e: React.FormEvent) => { e.preventDefault(); setMsg(""); try { await api("/api/auth/change-password", { method: "POST", body: pw }); window.location.href = "/login"; } catch (x) { setMsg((x as Error).message); } };
   if (!me) return <p>{msg || "Loading…"}</p>;

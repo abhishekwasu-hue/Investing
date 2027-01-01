@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T18:33:01.648166",
-  "generated_date": "2026-12-31",
+  "generated_at": "2027-01-01T18:48:04.088231",
+  "generated_date": "2027-01-01",
   "ai_commentary": "⚠️ ANTHROPIC_API_KEY सेट नाही — AI समालोचन तयार करता आलं नाही (फक्त खालचा quant डेटा उपलब्ध).",
   "sectors": [
     {
       "sector": "IT_Giants",
-      "total_tickers_scanned": 8,
-      "reversal_pct": 100.0,
+      "total_tickers_scanned": 9,
+      "reversal_pct": 88.9,
       "good_regime_pct": 100.0,
       "breakout_pct": 0.0,
-      "avg_quant_score": 70.0,
+      "avg_quant_score": 69.4,
       "top_tickers": [
         {
           "ticker": "TCS.NS",
@@ -57,19 +57,19 @@
           "supertrend_direction": null
         },
         {
-          "ticker": "KPITTECH.NS",
+          "ticker": "LTIM.NS",
           "score": 65,
           "regime": "STABLE_ACCUMULATION",
-          "wyckoff_phase": "PHASE_C (Spring Accumulation Breakout) 🚀",
-          "delivery_15d": 60.8,
+          "wyckoff_phase": "PHASE_B (Consolidation Zone)",
+          "delivery_15d": 37.9,
           "is_breakout": false,
-          "volume_ratio": 0.25,
+          "volume_ratio": 0.23,
           "supertrend_flipped": false,
           "supertrend_direction": null
         }
       ],
-      "score_change": 0.6,
-      "reversal_pct_change": 0.0,
+      "score_change": -0.6,
+      "reversal_pct_change": -11.1,
       "trend": "FLAT"
     },
     {
@@ -142,11 +142,11 @@
     },
     {
       "sector": "Automobile_EV",
-      "total_tickers_scanned": 9,
-      "reversal_pct": 33.3,
+      "total_tickers_scanned": 10,
+      "reversal_pct": 40.0,
       "good_regime_pct": 100.0,
       "breakout_pct": 0.0,
-      "avg_quant_score": 73.3,
+      "avg_quant_score": 72.5,
       "top_tickers": [
         {
           "ticker": "MARUTI.NS",
@@ -204,8 +204,8 @@
           "supertrend_direction": null
         }
       ],
-      "score_change": -0.2,
-      "reversal_pct_change": -6.7,
+      "score_change": -0.8,
+      "reversal_pct_change": 6.7,
       "trend": "FLAT"
     },
     {
@@ -345,6 +345,74 @@
       "trend": "FLAT"
     },
     {
+      "sector": "Green_Energy_Power",
+      "total_tickers_scanned": 10,
+      "reversal_pct": 60.0,
+      "good_regime_pct": 60.0,
+      "breakout_pct": 0.0,
+      "avg_quant_score": 52.5,
+      "top_tickers": [
+        {
+          "ticker": "TATAPOWER.NS",
+          "score": 80,
+          "regime": "STABLE_ACCUMULATION",
+          "wyckoff_phase": "PHASE_C (Spring Accumulation Breakout) 🚀",
+          "delivery_15d": 65.1,
+          "is_breakout": false,
+          "volume_ratio": 2.72,
+          "supertrend_flipped": false,
+          "supertrend_direction": null
+        },
+        {
+          "ticker": "ADANIGREEN.NS",
+          "score": 75,
+          "regime": "STABLE_ACCUMULATION",
+          "wyckoff_phase": "PHASE_B (Consolidation Zone)",
+          "delivery_15d": 63.3,
+          "is_breakout": false,
+          "volume_ratio": 0.63,
+          "supertrend_flipped": false,
+          "supertrend_direction": null
+        },
+        {
+          "ticker": "NHPC.NS",
+          "score": 75,
+          "regime": "STABLE_ACCUMULATION",
+          "wyckoff_phase": "PHASE_C (Spring Accumulation Breakout) 🚀",
+          "delivery_15d": 60.5,
+          "is_breakout": false,
+          "volume_ratio": 0.34,
+          "supertrend_flipped": false,
+          "supertrend_direction": null
+        },
+        {
+          "ticker": "SJVN.NS",
+          "score": 65,
+          "regime": "STABLE_ACCUMULATION",
+          "wyckoff_phase": "PHASE_C (Spring Accumulation Breakout) 🚀",
+          "delivery_15d": 61.1,
+          "is_breakout": false,
+          "volume_ratio": 0.67,
+          "supertrend_flipped": false,
+          "supertrend_direction": null
+        },
+        {
+          "ticker": "SUZLON.NS",
+          "score": 65,
+          "regime": "STABLE_ACCUMULATION",
+          "wyckoff_phase": "PHASE_C (Spring Accumulation Breakout) 🚀",
+          "delivery_15d": 63.5,
+          "is_breakout": false,
+          "volume_ratio": 0.57,
+          "supertrend_flipped": false,
+          "supertrend_direction": null
+        }
+      ],
+      "score_change": 2.5,
+      "reversal_pct_change": 4.4,
+      "trend": "UP"
+    },
+    {
       "sector": "Energy_Macro",
       "total_tickers_scanned": 6,
       "reversal_pct": 33.3,
@@ -413,81 +481,24 @@
       "trend": "FLAT"
     },
     {
-      "sector": "Green_Energy_Power",
-      "total_tickers_scanned": 9,
-      "reversal_pct": 55.6,
-      "good_regime_pct": 55.6,
-      "breakout_pct": 0.0,
-      "avg_quant_score": 50.0,
-      "top_tickers": [
-        {
-          "ticker": "TATAPOWER.NS",
-          "score": 80,
-          "regime": "STABLE_ACCUMULATION",
-          "wyckoff_phase": "PHASE_C (Spring Accumulation Breakout) 🚀",
-          "delivery_15d": 65.1,
-          "is_breakout": false,
-          "volume_ratio": 2.72,
-          "supertrend_flipped": false,
-          "supertrend_direction": null
-        },
-        {
-          "ticker": "ADANIGREEN.NS",
-          "score": 75,
-          "regime": "STABLE_ACCUMULATION",
-          "wyckoff_phase": "PHASE_B (Consolidation Zone)",
-          "delivery_15d": 63.3,
-          "is_breakout": false,
-          "volume_ratio": 0.63,
-          "supertrend_flipped": false,
-          "supertrend_direction": null
-        },
-        {
-          "ticker": "NHPC.NS",
-          "score": 75,
-          "regime": "STABLE_ACCUMULATION",
-          "wyckoff_phase": "PHASE_C (Spring Accumulation Breakout) 🚀",
-          "delivery_15d": 60.5,
-          "is_breakout": false,
-          "volume_ratio": 0.34,
-          "supertrend_flipped": false,
-          "supertrend_direction": null
-        },
-        {
-          "ticker": "SJVN.NS",
-          "score": 65,
-          "regime": "STABLE_ACCUMULATION",
-          "wyckoff_phase": "PHASE_C (Spring Accumulation Breakout) 🚀",
-          "delivery_15d": 61.1,
-          "is_breakout": false,
-          "volume_ratio": 0.67,
-          "supertrend_flipped": false,
-          "supertrend_direction": null
-        },
-        {
-          "ticker": "JSWENERGY.NS",
-          "score": 50,
-          "regime": "STABLE_ACCUMULATION",
-          "wyckoff_phase": "PHASE_B (Consolidation Zone)",
-          "delivery_15d": 61.6,
-          "is_breakout": false,
-          "volume_ratio": 0.72,
-          "supertrend_flipped": false,
-          "supertrend_direction": null
-        }
-      ],
-      "score_change": 2.0,
-      "reversal_pct_change": 5.6,
-      "trend": "FLAT"
-    },
-    {
       "sector": "Alcoholic_Beverages",
-      "total_tickers_scanned": 4,
-      "reversal_pct": 25.0,
-      "good_regime_pct": 75.0,
+      "total_tickers_scanned": 5,
+      "reversal_pct": 20.0,
+      "good_regime_pct": 80.0,
       "breakout_pct": 0.0,
-      "avg_quant_score": 51.2,
+      "avg_quant_score": 56.0,
       "top_tickers": [
+        {
+          "ticker": "MCDOWELL-N.NS",
+          "score": 75,
+          "regime": "STABLE_ACCUMULATION",
+          "wyckoff_phase": "PHASE_B (Consolidation Zone)",
+          "delivery_15d": 51.9,
+          "is_breakout": false,
+          "volume_ratio": 0.31,
+          "supertrend_flipped": false,
+          "supertrend_direction": null
+        },
         {
           "ticker": "SULA.NS",
           "score": 65,
@@ -533,9 +544,9 @@
           "supertrend_direction": null
         }
       ],
-      "score_change": -2.8,
-      "reversal_pct_change": 5.0,
-      "trend": "DOWN"
+      "score_change": 4.8,
+      "reversal_pct_change": -5.0,
+      "trend": "UP"
     },
     {
       "sector": "Railway_Infra",

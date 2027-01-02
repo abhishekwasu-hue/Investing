@@ -1,0 +1,142 @@
+[
+ {
+  "file": "NIFTY_D_won_201801040000.png",
+  "label": "Trailing stop",
+  "tf": "Daily",
+  "date": "2018-01-04",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "NIFTY · खरेदी · 1R = 110 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 18 कँडल्सनंतर +4.6R वर बाहेर",
+  "r": 4.58
+ },
+ {
+  "file": "NIFTY_D_won_202207270000.png",
+  "label": "Trailing stop",
+  "tf": "Daily",
+  "date": "2022-07-27",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "NIFTY · खरेदी · 1R = 221 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 15 कँडल्सनंतर +5.1R वर बाहेर",
+  "r": 5.09
+ },
+ {
+  "file": "BANKNIFTY_D_won_202110040000.png",
+  "label": "Trailing stop",
+  "tf": "Daily",
+  "date": "2021-10-04",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "BANKNIFTY · खरेदी · 1R = 768 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 17 कँडल्सनंतर +3.3R वर बाहेर",
+  "r": 3.35
+ },
+ {
+  "file": "NIFTY_D_won_201907180000.png",
+  "label": "Trailing stop",
+  "tf": "Daily",
+  "date": "2019-07-18",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "NIFTY · विक्री · 1R = 117 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 16 कँडल्सनंतर +4.4R वर बाहेर",
+  "r": 4.39
+ },
+ {
+  "file": "BANKNIFTY_D_won_201801120000.png",
+  "label": "Trailing stop",
+  "tf": "Daily",
+  "date": "2018-01-12",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "BANKNIFTY · खरेदी · 1R = 241 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 12 कँडल्सनंतर +5.8R वर बाहेर",
+  "r": 5.76
+ },
+ {
+  "file": "NIFTY_D_won_202602190000.png",
+  "label": "Trailing stop",
+  "tf": "Daily",
+  "date": "2026-02-19",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "NIFTY · विक्री · 1R = 464 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 18 कँडल्सनंतर +3.9R वर बाहेर",
+  "r": 3.88
+ },
+ {
+  "file": "BANKNIFTY_15M_won_202607211345.png",
+  "label": "Trailing stop",
+  "tf": "15 Min",
+  "date": "2026-07-21",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "BANKNIFTY · विक्री · 1R = 86 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 24 कँडल्सनंतर +8.3R वर बाहेर",
+  "r": 8.35
+ },
+ {
+  "file": "NIFTY_15M_won_202608261500.png",
+  "label": "Trailing stop",
+  "tf": "15 Min",
+  "date": "2026-08-26",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "NIFTY · विक्री · 1R = 22 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 14 कँडल्सनंतर +5.1R वर बाहेर",
+  "r": 5.1
+ },
+ {
+  "file": "NIFTY_W_won_201903010000.png",
+  "label": "Trailing stop",
+  "tf": "Weekly",
+  "date": "2019-03-01",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "NIFTY · खरेदी · 1R = 306 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 10 कँडल्सनंतर +2.2R वर बाहेर",
+  "r": 2.25
+ },
+ {
+  "file": "NIFTY_D_stopped_201606150000.png",
+  "label": "Trailing stop",
+  "tf": "Daily",
+  "date": "2016-06-15",
+  "outcome": "failed",
+  "badge_mr": "स्टॉप (Stopped)",
+  "caption_mr": "NIFTY · खरेदी · 1R = 143 पॉइंट्स · गॅपमुळे (Gap) स्टॉपपलीकडे उघडले, तोटा -1.3R",
+  "r": -1.27
+ },
+ {
+  "file": "BANKNIFTY_D_stopped_202202090000.png",
+  "label": "Trailing stop",
+  "tf": "Daily",
+  "date": "2022-02-09",
+  "outcome": "failed",
+  "badge_mr": "स्टॉप (Stopped)",
+  "caption_mr": "BANKNIFTY · खरेदी · 1R = 1,379 पॉइंट्स · स्टॉप लागला, तोटा -1.0R पुरता मर्यादित; योजना पाळली",
+  "r": -1.0
+ },
+ {
+  "file": "NIFTY_D_won_201507130000.png",
+  "label": "Trailing stop",
+  "tf": "Daily",
+  "date": "2015-07-13",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "NIFTY · खरेदी · 1R = 156 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 6 कँडल्सनंतर +0.5R वर बाहेर",
+  "r": 0.53
+ },
+ {
+  "file": "BANKNIFTY_1H_won_202607311215.png",
+  "label": "Trailing stop",
+  "tf": "1 Hour",
+  "date": "2026-07-31",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "BANKNIFTY · खरेदी · 1R = 187 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 13 कँडल्सनंतर +1.7R वर बाहेर",
+  "r": 1.72
+ },
+ {
+  "file": "NIFTY_W_stopped_202511140000.png",
+  "label": "Trailing stop",
+  "tf": "Weekly",
+  "date": "2025-11-14",
+  "outcome": "failed",
+  "badge_mr": "स्टॉप (Stopped)",
+  "caption_mr": "NIFTY · खरेदी · 1R = 641 पॉइंट्स · स्टॉप एंट्रीवर सरकल्यावर लागला, फक्त -0.1R",
+  "r": -0.1
+ }
+]

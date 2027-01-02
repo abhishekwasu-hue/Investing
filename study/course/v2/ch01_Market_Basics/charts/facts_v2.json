@@ -1,0 +1,170 @@
+{
+ "kb_sebi": {
+  "lo": 91,
+  "hi": 93,
+  "period": "FY22–FY25",
+  "src": "KB K14 [evidence +]"
+ },
+ "kb_lot": {
+  "nifty_lot": 65,
+  "src": "KB K14"
+ },
+ "accumulation": {
+  "fall_vpb": 225814,
+  "range_vpb": 255531,
+  "missing": 0,
+  "climax_bar": "2020-03-13"
+ },
+ "distribution": {
+  "before_vpb": 142901,
+  "range_vpb": 226567,
+  "missing": 0,
+  "top": "2021-10-20"
+ },
+ "effort_result": [
+  {
+   "s": "2021-12-13",
+   "e": "2021-12-20",
+   "dir": -1,
+   "vpb": 208020,
+   "prev_vpb": 173528,
+   "ppb": 245.7,
+   "prev_ppb": 594.7,
+   "read": "effort without result"
+  },
+  {
+   "s": "2021-12-20",
+   "e": "2022-01-18",
+   "dir": 1,
+   "vpb": 154571,
+   "prev_vpb": 175753,
+   "ppb": 92.4,
+   "prev_ppb": 149.0,
+   "read": "in harmony"
+  },
+  {
+   "s": "2022-01-18",
+   "e": "2022-01-25",
+   "dir": -1,
+   "vpb": 242545,
+   "prev_vpb": 208020,
+   "ppb": 302.6,
+   "prev_ppb": 245.7,
+   "read": "in harmony"
+  },
+  {
+   "s": "2022-01-25",
+   "e": "2022-02-02",
+   "dir": 1,
+   "vpb": 251892,
+   "prev_vpb": 154571,
+   "ppb": 191.2,
+   "prev_ppb": 92.4,
+   "read": "in harmony"
+  },
+  {
+   "s": "2022-02-02",
+   "e": "2022-02-08",
+   "dir": -1,
+   "vpb": 217760,
+   "prev_vpb": 242545,
+   "ppb": 187.5,
+   "prev_ppb": 302.6,
+   "read": "in harmony"
+  },
+  {
+   "s": "2022-02-08",
+   "e": "2022-02-10",
+   "dir": 1,
+   "vpb": 170356,
+   "prev_vpb": 251892,
+   "ppb": 297.8,
+   "prev_ppb": 191.2,
+   "read": "result with ease"
+  },
+  {
+   "s": "2022-02-10",
+   "e": "2022-02-14",
+   "dir": -1,
+   "vpb": 248774,
+   "prev_vpb": 217760,
+   "ppb": 414.6,
+   "prev_ppb": 187.5,
+   "read": "in harmony"
+  },
+  {
+   "s": "2022-02-14",
+   "e": "2022-02-16",
+   "dir": 1,
+   "vpb": 295816,
+   "prev_vpb": 170356,
+   "ppb": 340.0,
+   "prev_ppb": 297.8,
+   "read": "in harmony"
+  },
+  {
+   "s": "2022-02-16",
+   "e": "2022-02-24",
+   "dir": -1,
+   "vpb": 246949,
+   "prev_vpb": 248774,
+   "ppb": 214.3,
+   "prev_ppb": 414.6,
+   "read": "in harmony"
+  },
+  {
+   "s": "2022-02-24",
+   "e": "2022-02-28",
+   "dir": 1,
+   "vpb": 331168,
+   "prev_vpb": 295816,
+   "ppb": 305.2,
+   "prev_ppb": 340.0,
+   "read": "effort without result"
+  },
+  {
+   "s": "2022-02-28",
+   "e": "2022-03-08",
+   "dir": -1,
+   "vpb": 320186,
+   "prev_vpb": 246949,
+   "ppb": 228.6,
+   "prev_ppb": 214.3,
+   "read": "in harmony"
+  },
+  {
+   "s": "2022-03-08",
+   "e": "2022-04-05",
+   "dir": 1,
+   "vpb": 219219,
+   "prev_vpb": 331168,
+   "ppb": 127.6,
+   "prev_ppb": 305.2,
+   "read": "in harmony"
+  }
+ ],
+ "unfilled": {
+  "base": "2025-03-03",
+  "ret": "2025-04-07",
+  "react": 2395,
+  "prox": 22195,
+  "dist": 21965
+ },
+ "gallery": {
+  "n": 13,
+  "failed": 4,
+  "candidates": 41,
+  "held": 30,
+  "failed_all": 11,
+  "labels": [
+   "Buying climax",
+   "Selling climax",
+   "Stopping volume"
+  ]
+ },
+ "fut_coverage": {
+  "first": "2018-12-03",
+  "last": "2024-03-28",
+  "spot_days_missing_fut": 1
+ }
+}

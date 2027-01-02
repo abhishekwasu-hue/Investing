@@ -1,0 +1,202 @@
+[
+ {
+  "file": "Support_BANKNIFTY_15M_20260916.png",
+  "label": "Support",
+  "tf": "15 Min",
+  "sym": "BANKNIFTY",
+  "date": "2026-09-16 12:00",
+  "outcome": "held",
+  "badge_mr": "आधार टिकला",
+  "caption_mr": "BANKNIFTY · 15 Min · 56,071 जवळ 7 वेळा खरेदीदारांनी भाव सावरला; प्रत्येक स्पर्शानंतर उलट प्रतिक्रिया"
+ },
+ {
+  "file": "Support_NIFTY_W_20240322.png",
+  "label": "Support",
+  "tf": "Weekly",
+  "sym": "NIFTY",
+  "date": "2024-03-22",
+  "outcome": "held",
+  "badge_mr": "आधार टिकला",
+  "caption_mr": "NIFTY · Weekly · 21,710 जवळ 5 वेळा खरेदीदारांनी भाव सावरला; प्रत्येक स्पर्शानंतर उलट प्रतिक्रिया"
+ },
+ {
+  "file": "Support_NIFTY_15M_20260714.png",
+  "label": "Support",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-07-14 10:15",
+  "outcome": "held",
+  "badge_mr": "आधार टिकला",
+  "caption_mr": "NIFTY · 15 Min · 24,038 जवळ 5 वेळा खरेदीदारांनी भाव सावरला; प्रत्येक स्पर्शानंतर उलट प्रतिक्रिया"
+ },
+ {
+  "file": "Resistance_BANKNIFTY_D_20150415.png",
+  "label": "Resistance",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2015-04-15",
+  "outcome": "held",
+  "badge_mr": "अडथळा टिकला",
+  "caption_mr": "BANKNIFTY · Daily · 19,038 जवळ 5 वेळा विक्रेत्यांनी भाव रोखला; प्रत्येक स्पर्शानंतर उलट प्रतिक्रिया"
+ },
+ {
+  "file": "Resistance_BANKNIFTY_1H_20260930.png",
+  "label": "Resistance",
+  "tf": "1 Hour",
+  "sym": "BANKNIFTY",
+  "date": "2026-09-30 13:15",
+  "outcome": "held",
+  "badge_mr": "अडथळा टिकला",
+  "caption_mr": "BANKNIFTY · 1 Hour · 55,136 जवळ 4 वेळा विक्रेत्यांनी भाव रोखला; प्रत्येक स्पर्शानंतर उलट प्रतिक्रिया"
+ },
+ {
+  "file": "Resistance_NIFTY_15M_20260710.png",
+  "label": "Resistance",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-07-10 10:00",
+  "outcome": "held",
+  "badge_mr": "अडथळा टिकला",
+  "caption_mr": "NIFTY · 15 Min · 24,226 जवळ 5 वेळा विक्रेत्यांनी भाव रोखला; प्रत्येक स्पर्शानंतर उलट प्रतिक्रिया"
+ },
+ {
+  "file": "Flip_BANKNIFTY_D_20160718.png",
+  "label": "Role reversal",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2016-07-18",
+  "outcome": "held",
+  "badge_mr": "भूमिका बदलली",
+  "caption_mr": "BANKNIFTY · Daily · 19,158: आधी अडथळा, क्लोजने मोडला, नंतर उलट बाजूने परत आल्यावर आधार बनला"
+ },
+ {
+  "file": "Flip_NIFTY_D_20150728.png",
+  "label": "Role reversal",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2015-07-28",
+  "outcome": "held",
+  "badge_mr": "भूमिका बदलली",
+  "caption_mr": "NIFTY · Daily · 8,322: आधी आधार, क्लोजने मोडला, नंतर उलट बाजूने परत आल्यावर अडथळा बनला"
+ },
+ {
+  "file": "Flip_BANKNIFTY_W_20240927.png",
+  "label": "Role reversal",
+  "tf": "Weekly",
+  "sym": "BANKNIFTY",
+  "date": "2024-09-27",
+  "outcome": "held",
+  "badge_mr": "भूमिका बदलली",
+  "caption_mr": "BANKNIFTY · Weekly · 54,467: आधी अडथळा, क्लोजने मोडला, नंतर उलट बाजूने परत आल्यावर आधार बनला"
+ },
+ {
+  "file": "Flip_NIFTY_15M_20260722.png",
+  "label": "Role reversal",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-07-22 10:15",
+  "outcome": "held",
+  "badge_mr": "भूमिका बदलली",
+  "caption_mr": "NIFTY · 15 Min · 23,974: आधी आधार, क्लोजने मोडला, नंतर उलट बाजूने परत आल्यावर अडथळा बनला"
+ },
+ {
+  "file": "Round_NIFTY_W_20250808.png",
+  "label": "Round number",
+  "tf": "Weekly",
+  "sym": "NIFTY",
+  "date": "2025-08-08",
+  "outcome": "held",
+  "badge_mr": "गोल आकडा",
+  "caption_mr": "NIFTY · Weekly · गोल आकडा 24,500 जवळ 7 स्विंग टोके; भाव या आकड्याभोवती वारंवार थांबला"
+ },
+ {
+  "file": "Round_BANKNIFTY_1H_20260805.png",
+  "label": "Round number",
+  "tf": "1 Hour",
+  "sym": "BANKNIFTY",
+  "date": "2026-08-05 09:15",
+  "outcome": "held",
+  "badge_mr": "गोल आकडा",
+  "caption_mr": "BANKNIFTY · 1 Hour · गोल आकडा 58,000 जवळ 4 स्विंग टोके; भाव या आकड्याभोवती वारंवार थांबला"
+ },
+ {
+  "file": "Round_NIFTY_D_20250603.png",
+  "label": "Round number",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2025-06-03",
+  "outcome": "held",
+  "badge_mr": "गोल आकडा",
+  "caption_mr": "NIFTY · Daily · गोल आकडा 24,500 जवळ 5 स्विंग टोके; भाव या आकड्याभोवती वारंवार थांबला"
+ },
+ {
+  "file": "Trendline_BANKNIFTY_W_20231027.png",
+  "label": "Trend line",
+  "tf": "Weekly",
+  "sym": "BANKNIFTY",
+  "date": "2023-10-27",
+  "outcome": "held",
+  "badge_mr": "ट्रेंड लाइन टिकली",
+  "caption_mr": "BANKNIFTY · Weekly · चढती ट्रेंड लाइन, 6 स्पर्श; समांतर चॅनेल रेषेला 2 स्पर्श"
+ },
+ {
+  "file": "Trendline_BANKNIFTY_15M_20260904.png",
+  "label": "Trend line",
+  "tf": "15 Min",
+  "sym": "BANKNIFTY",
+  "date": "2026-09-04 13:15",
+  "outcome": "held",
+  "badge_mr": "ट्रेंड लाइन टिकली",
+  "caption_mr": "BANKNIFTY · 15 Min · उतरती ट्रेंड लाइन, 5 स्पर्श"
+ },
+ {
+  "file": "Trendline_NIFTY_15M_20260916.png",
+  "label": "Trend line",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-09-16 09:45",
+  "outcome": "held",
+  "badge_mr": "ट्रेंड लाइन टिकली",
+  "caption_mr": "NIFTY · 15 Min · चढती ट्रेंड लाइन, 6 स्पर्श; समांतर चॅनेल रेषेला 3 स्पर्श"
+ },
+ {
+  "file": "Trendline_NIFTY_D_20160922.png",
+  "label": "Trend line",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2016-09-22",
+  "outcome": "held",
+  "badge_mr": "ट्रेंड लाइन टिकली",
+  "caption_mr": "NIFTY · Daily · उतरती ट्रेंड लाइन, 6 स्पर्श"
+ },
+ {
+  "file": "Failed_NIFTY_D_20160804.png",
+  "label": "Failed level",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2016-08-04",
+  "outcome": "failed",
+  "badge_mr": "मोडले (Failed)",
+  "caption_mr": "NIFTY · Daily · 8,518 ला 6 स्पर्श झाले; प्रत्येक स्पर्शाने ऑर्डर्स संपल्या आणि शेवटी क्लोजने पातळी मोडली"
+ },
+ {
+  "file": "Failed_BANKNIFTY_W_20190201.png",
+  "label": "Failed level",
+  "tf": "Weekly",
+  "sym": "BANKNIFTY",
+  "date": "2019-02-01",
+  "outcome": "failed",
+  "badge_mr": "मोडले (Failed)",
+  "caption_mr": "BANKNIFTY · Weekly · 26,442 ला 3 स्पर्श झाले; प्रत्येक स्पर्शाने ऑर्डर्स संपल्या आणि शेवटी क्लोजने पातळी मोडली"
+ },
+ {
+  "file": "Failed_BANKNIFTY_W_TL_20181012.png",
+  "label": "Failed level",
+  "tf": "Weekly",
+  "sym": "BANKNIFTY",
+  "date": "2018-10-12",
+  "outcome": "failed",
+  "badge_mr": "मोडले (Failed)",
+  "caption_mr": "BANKNIFTY · Weekly · 4 स्पर्शांची चढती ट्रेंड लाइन क्लोजने मोडली; त्यानंतर मोठी घसरण"
+ }
+]

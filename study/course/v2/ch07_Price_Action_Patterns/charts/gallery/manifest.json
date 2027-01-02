@@ -1,0 +1,242 @@
+[
+ {
+  "file": "Fault_NIFTY_D_20260922.png",
+  "label": "Fault",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2026-09-22",
+  "outcome": "held",
+  "badge_mr": "फॉल्ट (Fault)",
+  "caption_mr": "NIFTY · Daily · शिखरावर आधीच्या टोकापर्यंत नाही (23,489); मधला स्विंग 23,116 मोडला (क्लोज + स्विंग)"
+ },
+ {
+  "file": "Fault_BANKNIFTY_D_20260831.png",
+  "label": "Fault",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2026-08-31",
+  "outcome": "held",
+  "badge_mr": "फॉल्ट (Fault)",
+  "caption_mr": "BANKNIFTY · Daily · शिखरावर आधीच्या टोकापर्यंत नाही (58,025); मधला स्विंग 57,002 मोडला (क्लोज + स्विंग)"
+ },
+ {
+  "file": "Fault_BANKNIFTY_D_20260819.png",
+  "label": "Fault",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2026-08-19",
+  "outcome": "failed",
+  "badge_mr": "अयशस्वी (Failed)",
+  "caption_mr": "BANKNIFTY · Daily · तळाशी आधीच्या टोकापर्यंत नाही (57,002); मधला स्विंग मोडण्याआधी टोकापलीकडे स्वीकार: अयशस्वी"
+ },
+ {
+  "file": "Double_NIFTY_15M_20260923.png",
+  "label": "Double",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-09-23 14:30",
+  "outcome": "held",
+  "badge_mr": "डबल टॉप/बॉटम",
+  "caption_mr": "NIFTY · 15 Min · शिखरावर आधीच्या टोकावर, पलीकडे नाही (23,460); मधला स्विंग 23,418 मोडला (क्लोज + स्विंग)"
+ },
+ {
+  "file": "Double_BANKNIFTY_15M_20260925.png",
+  "label": "Double",
+  "tf": "15 Min",
+  "sym": "BANKNIFTY",
+  "date": "2026-09-25 10:00",
+  "outcome": "held",
+  "badge_mr": "डबल टॉप/बॉटम",
+  "caption_mr": "BANKNIFTY · 15 Min · शिखरावर आधीच्या टोकावर, पलीकडे नाही (55,653); मधला स्विंग 55,341 मोडला (क्लोज + स्विंग)"
+ },
+ {
+  "file": "Double_BANKNIFTY_15M_20260915.png",
+  "label": "Double",
+  "tf": "15 Min",
+  "sym": "BANKNIFTY",
+  "date": "2026-09-15 15:15",
+  "outcome": "failed",
+  "badge_mr": "अयशस्वी (Failed)",
+  "caption_mr": "BANKNIFTY · 15 Min · तळाशी आधीच्या टोकावर, पलीकडे नाही (55,795); मधला स्विंग मोडण्याआधी टोकापलीकडे स्वीकार: अयशस्वी"
+ },
+ {
+  "file": "Trap_NIFTY_W_20231027.png",
+  "label": "Trap",
+  "tf": "Weekly",
+  "sym": "NIFTY",
+  "date": "2023-10-27",
+  "outcome": "held",
+  "badge_mr": "सापळा (Trap)",
+  "caption_mr": "NIFTY · Weekly · तळाशी पलीकडे क्लोज, मग परत आत (18,838); मधला स्विंग 20,222 मोडला (क्लोज + स्विंग)"
+ },
+ {
+  "file": "Trap_BANKNIFTY_W_20190531.png",
+  "label": "Trap",
+  "tf": "Weekly",
+  "sym": "BANKNIFTY",
+  "date": "2019-05-31",
+  "outcome": "held",
+  "badge_mr": "सापळा (Trap)",
+  "caption_mr": "BANKNIFTY · Weekly · शिखरावर पलीकडे क्लोज, मग परत आत (31,784); मधला स्विंग 28,525 मोडला (क्लोज + स्विंग)"
+ },
+ {
+  "file": "Trap_BANKNIFTY_W_20231229.png",
+  "label": "Trap",
+  "tf": "Weekly",
+  "sym": "BANKNIFTY",
+  "date": "2023-12-29",
+  "outcome": "failed",
+  "badge_mr": "अयशस्वी (Failed)",
+  "caption_mr": "BANKNIFTY · Weekly · शिखरावर पलीकडे क्लोज, मग परत आत (48,636); मधला स्विंग मोडण्याआधी टोकापलीकडे स्वीकार: अयशस्वी"
+ },
+ {
+  "file": "Climax_NIFTY_D_20250304.png",
+  "label": "Climax",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2025-03-04",
+  "outcome": "held",
+  "badge_mr": "क्लायमॅक्स",
+  "caption_mr": "NIFTY · Daily · तळाशी टोकापलीकडची चाल वेगाने परत (21,965); मधला स्विंग 23,807 मोडला (क्लोज + स्विंग)"
+ },
+ {
+  "file": "Climax_BANKNIFTY_D_20260201.png",
+  "label": "Climax",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2026-02-01",
+  "outcome": "failed",
+  "badge_mr": "अयशस्वी (Failed)",
+  "caption_mr": "BANKNIFTY · Daily · तळाशी टोकापलीकडची चाल वेगाने परत (57,783); मधला स्विंग मोडण्याआधी टोकापलीकडे स्वीकार: अयशस्वी"
+ },
+ {
+  "file": "MissingLink_BANKNIFTY_W_20240816.png",
+  "label": "Missing link",
+  "tf": "Weekly",
+  "sym": "BANKNIFTY",
+  "date": "2024-08-16",
+  "outcome": "held",
+  "badge_mr": "मिसिंग लिंक",
+  "caption_mr": "BANKNIFTY · Weekly · 3 स्पर्शांची रेषा क्लोज + स्विंगने मोडली, परत-चाचणी, नवी पहिली चाल"
+ },
+ {
+  "file": "MissingLink_BANKNIFTY_15M_20260831.png",
+  "label": "Missing link",
+  "tf": "15 Min",
+  "sym": "BANKNIFTY",
+  "date": "2026-08-31 09:15",
+  "outcome": "held",
+  "badge_mr": "मिसिंग लिंक",
+  "caption_mr": "BANKNIFTY · 15 Min · 3 स्पर्शांची रेषा क्लोज + स्विंगने मोडली, परत-चाचणी, नवी पहिली चाल"
+ },
+ {
+  "file": "MissingLink_BANKNIFTY_W_20150306.png",
+  "label": "Missing link",
+  "tf": "Weekly",
+  "sym": "BANKNIFTY",
+  "date": "2015-03-06",
+  "outcome": "failed",
+  "badge_mr": "अयशस्वी (Failed)",
+  "caption_mr": "BANKNIFTY · Weekly · रेषेपलीकडे क्लोज, पण स्विंगआधी परत आत: फेकआउट, रेषा मोडली नाही"
+ },
+ {
+  "file": "Baston_BANKNIFTY_D_20220509.png",
+  "label": "Baston",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2022-05-09",
+  "outcome": "held",
+  "badge_mr": "बॅस्टन (Baston)",
+  "caption_mr": "BANKNIFTY · Daily · A 35,016 मोडून हुक, जोरदार चाल; झोनमधून पुन्हा खाली (मधे स्वीप)"
+ },
+ {
+  "file": "Baston_NIFTY_15M_20260909.png",
+  "label": "Baston",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-09-09 09:15",
+  "outcome": "held",
+  "badge_mr": "बॅस्टन (Baston)",
+  "caption_mr": "NIFTY · 15 Min · A 23,657 मोडून हुक, जोरदार चाल; झोनमधून पुन्हा खाली"
+ },
+ {
+  "file": "Baston_BANKNIFTY_D_20260618.png",
+  "label": "Baston",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2026-06-18",
+  "outcome": "failed",
+  "badge_mr": "अयशस्वी (Failed)",
+  "caption_mr": "BANKNIFTY · Daily · झोनमधून A (55,537) पलीकडे क्लोज + स्विंग: A मोडली, अयशस्वी"
+ },
+ {
+  "file": "Baston_NIFTY_15M_20261006.png",
+  "label": "Baston",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-10-06 12:45",
+  "outcome": "failed",
+  "badge_mr": "अयशस्वी (Failed)",
+  "caption_mr": "NIFTY · 15 Min · झोनमधून A (22,622) पलीकडे क्लोज + स्विंग: A मोडली, अयशस्वी"
+ },
+ {
+  "file": "Pause_NIFTY_D_20260907.png",
+  "label": "Pause candle",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2026-09-07",
+  "outcome": "held",
+  "badge_mr": "एक-कँडल विराम",
+  "caption_mr": "NIFTY · Daily · लेगमधली सर्वात मोठी कँडल 23,787 पार; एक कँडल 14% माघार; मग विरामापलीकडे क्लोज"
+ },
+ {
+  "file": "Pause_BANKNIFTY_D_20250318.png",
+  "label": "Pause candle",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2025-03-18",
+  "outcome": "held",
+  "badge_mr": "एक-कँडल विराम",
+  "caption_mr": "BANKNIFTY · Daily · लेगमधली सर्वात मोठी कँडल 48,839 पार; एक कँडल 10% माघार; मग विरामापलीकडे क्लोज"
+ },
+ {
+  "file": "Trigger_NIFTY_W_20161230.png",
+  "label": "Trigger",
+  "tf": "Weekly",
+  "sym": "NIFTY",
+  "date": "2016-12-30",
+  "outcome": "held",
+  "badge_mr": "ट्रिगर कँडल",
+  "caption_mr": "NIFTY · Weekly · 3 वेळा तपासलेल्या आधारावर एंगल्फिंग कँडल: ट्रिगर"
+ },
+ {
+  "file": "Trigger_BANKNIFTY_W_20180406.png",
+  "label": "Trigger",
+  "tf": "Weekly",
+  "sym": "BANKNIFTY",
+  "date": "2018-04-06",
+  "outcome": "held",
+  "badge_mr": "ट्रिगर कँडल",
+  "caption_mr": "BANKNIFTY · Weekly · 3 वेळा तपासलेल्या आधारावर इनसाइड कँडल: ट्रिगर"
+ },
+ {
+  "file": "Trigger_NIFTY_15M_20260923.png",
+  "label": "Trigger",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-09-23 14:30",
+  "outcome": "held",
+  "badge_mr": "ट्रिगर कँडल",
+  "caption_mr": "NIFTY · 15 Min · 4 वेळा तपासलेल्या अडथळ्यावर एंगल्फिंग कँडल: ट्रिगर"
+ },
+ {
+  "file": "EntryTypes_NIFTY_D_20250808.png",
+  "label": "Entry types",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2025-08-08",
+  "outcome": "held",
+  "badge_mr": "एंट्री प्रकार",
+  "caption_mr": "NIFTY · Daily · शेवटचे शिखर 25,246; प्रकार 1 सापळा, 2 शिखराआधी HL, 3 शिखरानंतरची पहिली माघार"
+ }
+]

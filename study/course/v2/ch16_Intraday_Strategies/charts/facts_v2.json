@@ -1,0 +1,266 @@
+{
+ "gaps": {
+  "n": 134,
+  "cls": {
+   "G1": [
+    32,
+    49
+   ],
+   "G2": [
+    21,
+    34
+   ],
+   "G3": [
+    12,
+    23
+   ],
+   "G4": [
+    9,
+    28
+   ]
+  }
+ },
+ "setups": {
+  "ORB": {
+   "n": 25,
+   "held": 14,
+   "pct": 56
+  },
+  "VWAP lose / reclaim": {
+   "n": 17,
+   "held": 9,
+   "pct": 53
+  },
+  "Flag + volume": {
+   "n": 13,
+   "held": 7,
+   "pct": 54
+  },
+  "ABCD": {
+   "n": 83,
+   "held": 34,
+   "pct": 41
+  },
+  "Prev-day level rejection": {
+   "n": 18,
+   "held": 12,
+   "pct": 67
+  }
+ },
+ "concept": {
+  "orb": {
+   "name": "NIFTY_FUT_5M",
+   "day": "2026-09-30",
+   "time": "10:10",
+   "side": 1,
+   "entry": 22870,
+   "stop": 22803,
+   "tgt": null,
+   "pts": 6,
+   "res": "held",
+   "exits": [
+    [
+     "\u0928\u0935\u093e \u092c\u093e\u0930 \u0932\u094b",
+     22876,
+     100
+    ]
+   ],
+   "hi": 22870,
+   "lo": 22803,
+   "kind": "ORB"
+  },
+  "orb_fail": {
+   "name": "NIFTY_FUT_5M",
+   "day": "2026-10-07",
+   "time": "09:35",
+   "side": -1,
+   "entry": 22661,
+   "stop": 22713,
+   "tgt": 22638,
+   "pts": -19,
+   "res": "failed",
+   "exits": [
+    [
+     "VWAP \u092a\u0932\u0940\u0915\u0921\u0947 \u0915\u094d\u0932\u094b\u091c",
+     22680,
+     100
+    ]
+   ],
+   "hi": 22713,
+   "lo": 22661,
+   "kind": "ORB"
+  },
+  "flag": {
+   "name": "NIFTY_FUT_5M",
+   "day": "2026-10-01",
+   "time": "14:50",
+   "side": 1,
+   "entry": 22468,
+   "stop": 22439,
+   "tgt": 22702,
+   "pts": 41,
+   "res": "held",
+   "exits": [
+    [
+     "\u0938\u0924\u094d\u0930 \u0938\u0902\u092a\u0932\u0947",
+     22532,
+     50
+    ],
+    [
+     "\u0928\u0935\u093e \u092c\u093e\u0930 \u0932\u094b",
+     22486,
+     50
+    ]
+   ],
+   "depth": 0.311,
+   "kind": "Flag"
+  },
+  "bflag": {
+   "name": "NIFTY_FUT_5M",
+   "day": "2026-10-08",
+   "time": "12:15",
+   "side": -1,
+   "entry": 22383,
+   "stop": 22428,
+   "tgt": 22380,
+   "pts": 18,
+   "res": "held",
+   "exits": [
+    [
+     "\u092a\u0941\u0922\u091a\u0940 \u092a\u093e\u0924\u0933\u0940",
+     22380,
+     50
+    ],
+    [
+     "\u0928\u0935\u093e \u092c\u093e\u0930 \u0939\u093e\u092f",
+     22349,
+     50
+    ]
+   ],
+   "depth": 0.372,
+   "kind": "Flag"
+  },
+  "level": {
+   "name": "NIFTY_5M",
+   "day": "2026-07-30",
+   "time": "09:30",
+   "side": -1,
+   "entry": 24274,
+   "stop": 24287,
+   "tgt": null,
+   "pts": 13,
+   "res": "held",
+   "exits": [
+    [
+     "\u0928\u0935\u093e \u092c\u093e\u0930 \u0939\u093e\u092f",
+     24262,
+     100
+    ]
+   ],
+   "lvl": 24284,
+   "lk": "PDH",
+   "kind": "Level rejection"
+  },
+  "vfb": {
+   "name": "NIFTY_FUT_5M",
+   "day": "2026-09-30",
+   "time": "10:30",
+   "side": -1,
+   "entry": 22828,
+   "stop": 22897,
+   "tgt": 22803,
+   "pts": 25,
+   "res": "held",
+   "exits": [
+    [
+     "\u092a\u0941\u0922\u091a\u0940 \u092a\u093e\u0924\u0933\u0940",
+     22803,
+     100
+    ]
+   ],
+   "kind": "VWAP false breakout"
+  },
+  "abcd": {
+   "name": "NIFTY_5M",
+   "day": "2026-08-25",
+   "time": "13:30",
+   "side": 1,
+   "entry": 24132,
+   "stop": 24122,
+   "tgt": 24190,
+   "pts": 93,
+   "res": "held",
+   "exits": [
+    [
+     "\u092a\u0941\u0922\u091a\u0940 \u092a\u093e\u0924\u0933\u0940",
+     24190,
+     50
+    ],
+    [
+     "\u0938\u0924\u094d\u0930 \u0938\u0902\u092a\u0932\u0947",
+     24260,
+     50
+    ]
+   ],
+   "pa": 24115,
+   "pb": 24190,
+   "pc": 24122,
+   "kind": "ABCD"
+  }
+ },
+ "vtrend": {
+  "day": "2026-10-06",
+  "pct": 100,
+  "touches": 4
+ },
+ "gallery": {
+  "n": 21,
+  "held": 11,
+  "failed": 10
+ },
+ "tod": {
+  "NIFTY_15M": [
+   2.55,
+   "13:15",
+   0.8
+  ],
+  "BANKNIFTY_15M": [
+   2.84,
+   "11:45",
+   0.76
+  ]
+ },
+ "mgmt": {
+  "entry": 23817.15,
+  "stop": 23845.65,
+  "R": 28.5,
+  "r2": 1.59,
+  "tot": 1.29,
+  "why": "first close beyond the prior bar",
+  "j2": "2026-09-07 11:40:00"
+ },
+ "day_levels": {
+  "day": "2026-07-13",
+  "prev": "2026-07-10",
+  "gap_pct": -0.71,
+  "filled": true,
+  "reached_pdh": true
+ },
+ "kb": {
+  "sebi": {
+   "lo": 91,
+   "hi": 93,
+   "fy_from": "FY22",
+   "fy_to": "FY25"
+  },
+  "nifty_lot": 65,
+  "osler": [
+   "60.8",
+   "56.2"
+  ]
+ },
+ "fut_sessions": {
+  "nifty": 11,
+  "banknifty": 14
+ }
+}

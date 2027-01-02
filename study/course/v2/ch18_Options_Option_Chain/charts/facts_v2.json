@@ -1,0 +1,501 @@
+{
+ "c03_atm_ce": {
+  "source": "c03 ATM CE close",
+  "value": 262
+ },
+ "c03_atm_k": {
+  "source": "c03 ATM strike",
+  "value": 19300
+ },
+ "c03_date": {
+  "source": "c03",
+  "value": "2023-07-03"
+ },
+ "c03_exp": {
+  "source": "c03",
+  "value": "2023-07-27"
+ },
+ "c03_k19000": {
+  "source": "c03 ITM strike shown (make_ch18.py k19)",
+  "value": 19000
+ },
+ "c03_k19000_ce": {
+  "source": "c03 bhav close 19000 CE",
+  "value": 483
+ },
+ "c03_k19000_intr": {
+  "source": "c03 spot-19000",
+  "value": 331
+ },
+ "c03_k19000_tv": {
+  "source": "c03 premium - intrinsic",
+  "value": 152
+ },
+ "c03_spot": {
+  "source": "c03 NIFTY close",
+  "value": 19331
+ },
+ "c05_base": {
+  "source": "c05 base value = 100",
+  "value": 100
+ },
+ "c05_d15": {
+  "source": "c05 read point",
+  "value": 15
+ },
+ "c05_d30": {
+  "source": "c05 base day",
+  "value": 30
+ },
+ "c05_d5": {
+  "source": "c05 read point",
+  "value": 5
+ },
+ "c05_lost15": {
+  "source": "c05",
+  "value": 35
+ },
+ "c05_n_exp": {
+  "source": "c05 monthly expiries",
+  "value": 64
+ },
+ "c05_v15": {
+  "source": "c05 median % left at 15 days",
+  "value": 65
+ },
+ "c05_v5": {
+  "source": "c05 median % left at 5 days",
+  "value": 37
+ },
+ "c05_years": {
+  "source": "c05 expiry span",
+  "value": [
+   "2019",
+   "2024"
+  ]
+ },
+ "c06_ce0": {
+  "source": "c06",
+  "value": 325
+ },
+ "c06_ce_end": {
+  "source": "c06",
+  "value": 835
+ },
+ "c06_exp": {
+  "source": "c06",
+  "value": "2023-11-30"
+ },
+ "c06_k": {
+  "source": "c06 strike",
+  "value": 19300
+ },
+ "c06_pe0": {
+  "source": "c06",
+  "value": 241
+ },
+ "c06_pe_end": {
+  "source": "c06",
+  "value": 0.15
+ },
+ "c06_spot_max": {
+  "source": "c06 spot high, floored to 100",
+  "value": 20100
+ },
+ "c06_start": {
+  "source": "c06 first day",
+  "value": "2023-10-23"
+ },
+ "c08_rupees": {
+  "source": "arithmetic: pay_prem × kb_nifty_lot",
+  "value": 9750
+ },
+ "c09_iv_2023_p25_p75": {
+  "source": "c09 2023 IV quartiles",
+  "value": [
+   10,
+   11
+  ]
+ },
+ "c09_iv_low2023": {
+  "source": "c09 lowest IV after 2023-01-01",
+  "value": 9
+ },
+ "c09_iv_max": {
+  "source": "c09 max ATM IV % (3-day median)",
+  "value": 93
+ },
+ "c09_iv_max_date": {
+  "source": "c09",
+  "value": "2020-03-19"
+ },
+ "c09_iv_median": {
+  "source": "c09 median ATM IV %",
+  "value": 15
+ },
+ "c09_years": {
+  "source": "c09 span",
+  "value": [
+   "2018",
+   "2024"
+  ]
+ },
+ "c10_date": {
+  "source": "c10",
+  "value": "2023-09-01"
+ },
+ "c10_exp": {
+  "source": "c10",
+  "value": "2023-09-28"
+ },
+ "c10_iv_atm": {
+  "source": "c10 IV at strike nearest futures",
+  "value": 10
+ },
+ "c10_iv_call": {
+  "source": "c10 highest strike OTM call IV %",
+  "value": 10
+ },
+ "c10_iv_low_put": {
+  "source": "c10 lowest strike OTM put IV %",
+  "value": 14
+ },
+ "c11_cwall": {
+  "source": "c11",
+  "value": 20000
+ },
+ "c11_cwall_lakh": {
+  "source": "c11",
+  "value": 78
+ },
+ "c11_date": {
+  "source": "c11",
+  "value": "2023-07-17"
+ },
+ "c11_exp": {
+  "source": "c11",
+  "value": "2023-07-20"
+ },
+ "c11_exp_close": {
+  "source": "c11 NIFTY close on expiry",
+  "value": 19970
+ },
+ "c11_pwall": {
+  "source": "c11",
+  "value": 19600
+ },
+ "c11_pwall_lakh": {
+  "source": "c11",
+  "value": 135
+ },
+ "c11_spot": {
+  "source": "c11",
+  "value": 19719
+ },
+ "c12_ce_cut": {
+  "source": "c12 lakh",
+  "value": -43
+ },
+ "c12_ce_k": {
+  "source": "c12",
+  "value": 19600
+ },
+ "c12_from": {
+  "source": "c12",
+  "value": "2023-07-17"
+ },
+ "c12_pe_add": {
+  "source": "c12 lakh",
+  "value": 95
+ },
+ "c12_pe_k": {
+  "source": "c12",
+  "value": 19800
+ },
+ "c12_spot_from": {
+  "source": "c12",
+  "value": 19719
+ },
+ "c12_spot_to": {
+  "source": "c12",
+  "value": 19847
+ },
+ "c12_to": {
+  "source": "c12",
+  "value": "2023-07-19"
+ },
+ "c13_chart_max": {
+  "source": "c13 chart tag",
+  "value": 1.78
+ },
+ "c13_chart_min": {
+  "source": "c13 chart tag",
+  "value": 0.71
+ },
+ "c13_hi": {
+  "source": "c13 95th pct 5-day PCR",
+  "value": 1.58
+ },
+ "c13_lo": {
+  "source": "c13 5th pct",
+  "value": 0.83
+ },
+ "c13_tail_pct": {
+  "source": "c13 quantile tail",
+  "value": 5
+ },
+ "c13_win": {
+  "source": "c13 rolling days",
+  "value": 5
+ },
+ "c13_years": {
+  "source": "c13 span",
+  "value": [
+   "2018",
+   "2024"
+  ]
+ },
+ "c14_lag": {
+  "source": "c14 sessions before expiry",
+  "value": 5
+ },
+ "c14_mp_100": {
+  "source": "c14 % within 100",
+  "value": 22
+ },
+ "c14_mp_200": {
+  "source": "c14 % within 200",
+  "value": 43
+ },
+ "c14_mp_300": {
+  "source": "c14 % within 300",
+  "value": 54
+ },
+ "c14_mp_500": {
+  "source": "c14 % within 500",
+  "value": 84
+ },
+ "c14_n": {
+  "source": "c14 monthly expiries",
+  "value": 63
+ },
+ "c14_spot_100": {
+  "source": "c14 % within 100",
+  "value": 16
+ },
+ "c14_spot_200": {
+  "source": "c14 % within 200",
+  "value": 40
+ },
+ "c14_spot_300": {
+  "source": "c14 % within 300",
+  "value": 62
+ },
+ "c14_spot_500": {
+  "source": "c14 % within 500",
+  "value": 84
+ },
+ "c14_t100": {
+  "source": "c14 band",
+  "value": 100
+ },
+ "c14_t200": {
+  "source": "c14 band",
+  "value": 200
+ },
+ "c14_t300": {
+  "source": "c14 band",
+  "value": 300
+ },
+ "c14_t500": {
+  "source": "c14 band",
+  "value": 500
+ },
+ "c15_2023-03-16_close": {
+  "source": "c15 expiry close",
+  "value": 17010
+ },
+ "c15_2023-03-16_cwall": {
+  "source": "c15 daily call wall",
+  "value": [
+   18000,
+   17500,
+   17500,
+   17200
+  ]
+ },
+ "c15_2023-03-16_pwall": {
+  "source": "c15 daily put wall",
+  "value": [
+   17400,
+   17000,
+   17000,
+   16800
+  ]
+ },
+ "c15_2023-07-20_close": {
+  "source": "c15 expiry close",
+  "value": 19970
+ },
+ "c15_2023-07-20_cwall": {
+  "source": "c15 daily call wall",
+  "value": [
+   20000,
+   20000,
+   20000,
+   20000
+  ]
+ },
+ "c15_2023-07-20_pwall": {
+  "source": "c15 daily put wall",
+  "value": [
+   19500,
+   19600,
+   19600,
+   19800
+  ]
+ },
+ "c17_span": {
+  "source": "c17 window",
+  "value": [
+   "2022-08-22",
+   "2022-11-04"
+  ]
+ },
+ "c18_cwall": {
+  "source": "c18",
+  "value": 20000
+ },
+ "c18_date": {
+  "source": "c18",
+  "value": "2023-07-17"
+ },
+ "c18_exp": {
+  "source": "c18",
+  "value": "2023-07-20"
+ },
+ "c18_pwall": {
+  "source": "c18",
+  "value": 19600
+ },
+ "c18_pwall_add": {
+  "source": "c18 vs previous session",
+  "value": 109
+ },
+ "c18_pwall_lakh": {
+  "source": "c18",
+  "value": 135
+ },
+ "greek_atm_delta": {
+  "source": "general: ATM delta about 0.5 (MARK-GENERAL)",
+  "value": 0.5
+ },
+ "greek_pt": {
+  "source": "one point",
+  "value": 1
+ },
+ "kb_expiry_elm_pct": {
+  "source": "KB K14 [नियम]: expiry day +2% ELM on short options",
+  "value": 2
+ },
+ "kb_hold_days": {
+  "source": "KB A1 / MP §0: about 2-day hold",
+  "value": 2
+ },
+ "kb_hold_days_hi": {
+  "source": "KB A1.4: 2–3 days",
+  "value": 3
+ },
+ "kb_itm_1p5sigma_pct": {
+  "source": "KB K14 Theta: 1.5σ ⇒ ~7%",
+  "value": 7
+ },
+ "kb_itm_1sigma_pct": {
+  "source": "KB K14 Theta: short strike 1σ ⇒ ITM chance ~16%",
+  "value": 16
+ },
+ "kb_nifty_lot": {
+  "source": "KB K14 [नियम] SEBI rule: NIFTY lot 65",
+  "value": 65
+ },
+ "kb_rr_min": {
+  "source": "KB A1.5 / A3.4 [Abhi]: R:R ≥ 1:3 on spot",
+  "value": 3
+ },
+ "kb_sebi_fy": {
+  "source": "KB K14 [पुरावा +] SEBI study years",
+  "value": "FY22–FY25"
+ },
+ "kb_sebi_lose_hi": {
+  "source": "KB K14 [पुरावा +] SEBI: 91–93%",
+  "value": 93
+ },
+ "kb_sebi_lose_lo": {
+  "source": "KB K14 [पुरावा +] SEBI: 91–93% individual F&O traders lose",
+  "value": 91
+ },
+ "kb_sigma_1": {
+  "source": "KB K14 Theta: 1σ",
+  "value": 1
+ },
+ "kb_sigma_1p5": {
+  "source": "KB K14 Theta: 1.5σ",
+  "value": 1.5
+ },
+ "kb_sigma_days_den": {
+  "source": "KB K14: expected move 1σ = spot × IV × √(days/365)",
+  "value": 365
+ },
+ "kb_target_days": {
+  "source": "KB K14 Theta: 60–80% in 2 days realistic",
+  "value": 2
+ },
+ "kb_target_hi_pct": {
+  "source": "KB A1.4 [Abhi] / K14: target 60–80% premium",
+  "value": 80
+ },
+ "kb_target_lo_pct": {
+  "source": "KB A1.4 [Abhi] / K14: target 60–80% premium",
+  "value": 60
+ },
+ "kb_touch_mult": {
+  "source": "KB K14 Theta: touch chance ≈ 2×",
+  "value": 2
+ },
+ "n_charts": {
+  "source": "count of chart files",
+  "value": 18
+ },
+ "pay_K": {
+  "source": "schematic input c01/c02",
+  "value": 22000
+ },
+ "pay_be_CE": {
+  "source": "K +/- premium",
+  "value": 22150
+ },
+ "pay_be_PE": {
+  "source": "K +/- premium",
+  "value": 21850
+ },
+ "pay_prem": {
+  "source": "schematic input c01/c02",
+  "value": 150
+ },
+ "quiz_n": {
+  "source": "number of quiz questions",
+  "value": 5
+ },
+ "quiz_q2_itm": {
+  "source": "quiz example distance",
+  "value": 300
+ },
+ "quiz_q2_k": {
+  "source": "quiz example strike = pay_K + 300",
+  "value": 22300
+ },
+ "zero": {
+  "source": "option D zero",
+  "value": 0
+ }
+}

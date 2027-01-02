@@ -1,0 +1,202 @@
+[
+ {
+  "file": "Uptrend_BANKNIFTY_W_20210219.png",
+  "label": "Uptrend",
+  "tf": "Weekly",
+  "sym": "BANKNIFTY",
+  "date": "2021-02-19",
+  "outcome": "held",
+  "badge_mr": "तेजीचा ट्रेंड (Uptrend)",
+  "caption_mr": "BANKNIFTY · Weekly · सलग 6 उच्च शिखरे (HH) आणि उच्च तळ (HL); पहिल्या ते शेवटच्या स्विंगपर्यंत 12,246 पॉइंट्स"
+ },
+ {
+  "file": "Uptrend_NIFTY_D_20200430.png",
+  "label": "Uptrend",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2020-04-30",
+  "outcome": "held",
+  "badge_mr": "तेजीचा ट्रेंड (Uptrend)",
+  "caption_mr": "NIFTY · Daily · सलग 3 उच्च शिखरे (HH) आणि उच्च तळ (HL); पहिल्या ते शेवटच्या स्विंगपर्यंत 1,296 पॉइंट्स"
+ },
+ {
+  "file": "Uptrend_BANKNIFTY_15M_20261005.png",
+  "label": "Uptrend",
+  "tf": "15 Min",
+  "sym": "BANKNIFTY",
+  "date": "2026-10-05 09:15",
+  "outcome": "held",
+  "badge_mr": "तेजीचा ट्रेंड (Uptrend)",
+  "caption_mr": "BANKNIFTY · 15 Min · सलग 3 उच्च शिखरे (HH) आणि उच्च तळ (HL); पहिल्या ते शेवटच्या स्विंगपर्यंत 392 पॉइंट्स"
+ },
+ {
+  "file": "Downtrend_NIFTY_D_20150327.png",
+  "label": "Downtrend",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2015-03-27",
+  "outcome": "held",
+  "badge_mr": "मंदीचा ट्रेंड (Downtrend)",
+  "caption_mr": "NIFTY · Daily · सलग 3 नीच तळ (LL) आणि नीच शिखरे (LH); पहिल्या ते शेवटच्या स्विंगपर्यंत 329 पॉइंट्स"
+ },
+ {
+  "file": "Downtrend_BANKNIFTY_D_20200110.png",
+  "label": "Downtrend",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2020-01-10",
+  "outcome": "held",
+  "badge_mr": "मंदीचा ट्रेंड (Downtrend)",
+  "caption_mr": "BANKNIFTY · Daily · सलग 3 नीच तळ (LL) आणि नीच शिखरे (LH); पहिल्या ते शेवटच्या स्विंगपर्यंत 10,380 पॉइंट्स"
+ },
+ {
+  "file": "Downtrend_NIFTY_1H_20260902.png",
+  "label": "Downtrend",
+  "tf": "1 Hour",
+  "sym": "NIFTY",
+  "date": "2026-09-02 09:15",
+  "outcome": "held",
+  "badge_mr": "मंदीचा ट्रेंड (Downtrend)",
+  "caption_mr": "NIFTY · 1 Hour · सलग 5 नीच तळ (LL) आणि नीच शिखरे (LH); पहिल्या ते शेवटच्या स्विंगपर्यंत 1,165 पॉइंट्स"
+ },
+ {
+  "file": "Range_BANKNIFTY_D_20231026.png",
+  "label": "Range",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2023-10-26",
+  "outcome": "held",
+  "badge_mr": "रेंज (Range)",
+  "caption_mr": "BANKNIFTY · Daily · कडा 42,105–48,636; दोन्ही बाजूला नवे टोक नाही; शेवटी वर क्लोज + स्विंग: रेंज संपली"
+ },
+ {
+  "file": "Range_NIFTY_15M_20260826.png",
+  "label": "Range",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-08-26 09:45",
+  "outcome": "held",
+  "badge_mr": "रेंज (Range)",
+  "caption_mr": "NIFTY · 15 Min · कडा 23,994–24,379; दोन्ही बाजूला नवे टोक नाही; शेवटी खाली क्लोज + स्विंग: रेंज संपली"
+ },
+ {
+  "file": "Range_BANKNIFTY_1H_20260903.png",
+  "label": "Range",
+  "tf": "1 Hour",
+  "sym": "BANKNIFTY",
+  "date": "2026-09-03 09:15",
+  "outcome": "held",
+  "badge_mr": "रेंज (Range)",
+  "caption_mr": "BANKNIFTY · 1 Hour · कडा 55,699–57,754; दोन्ही बाजूला नवे टोक नाही; शेवटी खाली क्लोज + स्विंग: रेंज संपली"
+ },
+ {
+  "file": "BOS_NIFTY_W_20231201.png",
+  "label": "BOS",
+  "tf": "Weekly",
+  "sym": "NIFTY",
+  "date": "2023-12-01",
+  "outcome": "held",
+  "badge_mr": "BOS: ट्रेंड पुढे",
+  "caption_mr": "NIFTY · Weekly · शेवटच्या शिखराच्या (20,222) पलीकडे क्लोज: ट्रेंड पुढे; नंतर पलीकडे स्विंग तयार: खरा ब्रेक"
+ },
+ {
+  "file": "BOS_BANKNIFTY_D_20251006.png",
+  "label": "BOS",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2025-10-06",
+  "outcome": "held",
+  "badge_mr": "BOS: ट्रेंड पुढे",
+  "caption_mr": "BANKNIFTY · Daily · शेवटच्या शिखराच्या (55,835) पलीकडे क्लोज: ट्रेंड पुढे; नंतर पलीकडे स्विंग तयार: खरा ब्रेक"
+ },
+ {
+  "file": "BOS_NIFTY_15M_20260915.png",
+  "label": "BOS",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-09-15 14:00",
+  "outcome": "held",
+  "badge_mr": "BOS: ट्रेंड पुढे",
+  "caption_mr": "NIFTY · 15 Min · शेवटच्या तळाच्या (23,231) पलीकडे क्लोज: ट्रेंड पुढे; नंतर पलीकडे स्विंग तयार: खरा ब्रेक"
+ },
+ {
+  "file": "CHoCH_NIFTY_D_20210325.png",
+  "label": "CHoCH",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2021-03-25",
+  "outcome": "held",
+  "badge_mr": "CHoCH: इशारा",
+  "caption_mr": "NIFTY · Daily · संरक्षक तळ (14,469) क्लोजने मोडले: इशारा, उलटफेर नाही; नंतर स्विंग तयार होण्याआधी परत आत: स्वीप"
+ },
+ {
+  "file": "CHoCH_BANKNIFTY_W_20210205.png",
+  "label": "CHoCH",
+  "tf": "Weekly",
+  "sym": "BANKNIFTY",
+  "date": "2021-02-05",
+  "outcome": "held",
+  "badge_mr": "CHoCH: इशारा",
+  "caption_mr": "BANKNIFTY · Weekly · संरक्षक शिखर (32,613) क्लोजने मोडले: इशारा, उलटफेर नाही; नंतर पलीकडे स्विंग तयार: खरा ब्रेक"
+ },
+ {
+  "file": "CHoCH_NIFTY_15M_20260917.png",
+  "label": "CHoCH",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-09-17 09:45",
+  "outcome": "held",
+  "badge_mr": "CHoCH: इशारा",
+  "caption_mr": "NIFTY · 15 Min · संरक्षक शिखर (23,281) क्लोजने मोडले: इशारा, उलटफेर नाही; नंतर पलीकडे स्विंग तयार: खरा ब्रेक"
+ },
+ {
+  "file": "CHoCH_BANKNIFTY_1H_20260901.png",
+  "label": "CHoCH",
+  "tf": "1 Hour",
+  "sym": "BANKNIFTY",
+  "date": "2026-09-01 13:15",
+  "outcome": "held",
+  "badge_mr": "CHoCH: इशारा",
+  "caption_mr": "BANKNIFTY · 1 Hour · संरक्षक तळ (57,187) क्लोजने मोडले: इशारा, उलटफेर नाही; नंतर स्विंग तयार होण्याआधी परत आत: स्वीप"
+ },
+ {
+  "file": "Failed_break_BANKNIFTY_15M_20260911.png",
+  "label": "Failed break",
+  "tf": "15 Min",
+  "sym": "BANKNIFTY",
+  "date": "2026-09-11 14:30",
+  "outcome": "failed",
+  "badge_mr": "फसवा ब्रेक (Sweep)",
+  "caption_mr": "BANKNIFTY · 15 Min · 56,553 वर क्लोज झाला, पण पलीकडे स्विंग तयार होण्याआधी क्लोज परत आत: फसवा ब्रेक; पातळीची भूमिका कायम"
+ },
+ {
+  "file": "Failed_break_NIFTY_15M_20260917.png",
+  "label": "Failed break",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-09-17 12:00",
+  "outcome": "failed",
+  "badge_mr": "फसवा ब्रेक (Sweep)",
+  "caption_mr": "NIFTY · 15 Min · 23,325 वर क्लोज झाला, पण पलीकडे स्विंग तयार होण्याआधी क्लोज परत आत: फसवा ब्रेक; पातळीची भूमिका कायम"
+ },
+ {
+  "file": "Failed_break_NIFTY_W_20260102.png",
+  "label": "Failed break",
+  "tf": "Weekly",
+  "sym": "NIFTY",
+  "date": "2026-01-02",
+  "outcome": "failed",
+  "badge_mr": "फसवा ब्रेक (Sweep)",
+  "caption_mr": "NIFTY · Weekly · 26,277 वर क्लोज झाला, पण पलीकडे स्विंग तयार होण्याआधी क्लोज परत आत: फसवा ब्रेक; पातळीची भूमिका कायम"
+ },
+ {
+  "file": "Failed_break_NIFTY_D_20260803.png",
+  "label": "Failed break",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2026-08-03",
+  "outcome": "failed",
+  "badge_mr": "फसवा ब्रेक (Sweep)",
+  "caption_mr": "NIFTY · Daily · 24,531 वर क्लोज झाला, पण पलीकडे स्विंग तयार होण्याआधी क्लोज परत आत: फसवा ब्रेक; पातळीची भूमिका कायम"
+ }
+]

@@ -1,0 +1,121 @@
+{
+ "depth": {
+  "n": 403,
+  "n_all": 855,
+  "bins": [
+   15,
+   9,
+   13,
+   17,
+   15,
+   31
+  ],
+  "near": 24,
+  "rand": 27,
+  "n_inside": 280
+ },
+ "trade": {
+  "A": 42105,
+  "B": 44421,
+  "C": 43231,
+  "depth": 0.514,
+  "inner": 43791,
+  "entry": 43881,
+  "entry_date": "2023-11-28",
+  "stop": 42105,
+  "t1": 45051,
+  "t2": 45852,
+  "hit_B": "2023-11-29",
+  "hit_t1": "2023-12-04",
+  "hit_t2": "2023-12-04",
+  "stopped_before": false,
+  "regime": "normal",
+  "risk": 1776
+ },
+ "gallery": {
+  "n": 16,
+  "failed": 4,
+  "by": {
+   "≤38.2% strong": 3,
+   "50-61.8% normal": 4,
+   "61.8-80% deep": 4,
+   "80-100% weak": 1,
+   "Failed": 4
+  },
+  "with_area": 1
+ },
+ "swings": {
+  "all": 855,
+  "valid": 403
+ },
+ "concept_swings": {
+  "retr": {
+   "depth": 0.609,
+   "valid": true,
+   "regime": "normal",
+   "area": {
+    "0.382": false,
+    "0.5": false,
+    "0.618": false,
+    "0.786": false
+   },
+   "near": [
+    "0.618"
+   ]
+  },
+  "wick": {
+   "depth": 0.515,
+   "valid": true,
+   "regime": "normal",
+   "area": {
+    "0.382": false,
+    "0.5": false,
+    "0.618": false,
+    "0.786": false
+   },
+   "near": [
+    "0.5"
+   ]
+  },
+  "ext": {
+   "depth": 0.502,
+   "valid": false,
+   "regime": "normal",
+   "area": {
+    "0.382": false,
+    "0.5": false,
+    "0.618": false,
+    "0.786": false
+   },
+   "near": [
+    "0.5"
+   ]
+  },
+  "invalid": {
+   "depth": 1.043,
+   "valid": true,
+   "regime": "not_pullback",
+   "area": {
+    "0.382": false,
+    "0.5": false,
+    "0.618": false,
+    "0.786": false
+   },
+   "near": []
+  },
+  "trade": {
+   "depth": 0.514,
+   "valid": false,
+   "regime": "normal",
+   "area": {
+    "0.382": false,
+    "0.5": false,
+    "0.618": false,
+    "0.786": false
+   },
+   "near": [
+    "0.5"
+   ]
+  }
+ }
+}

@@ -1,0 +1,191 @@
+[
+ {
+  "file": "ORB_NIFTY_20261015_0930.png",
+  "label": "ORB",
+  "tf": "5 Min",
+  "date": "2026-10-15 09:30",
+  "outcome": "held",
+  "badge_mr": "निकाल + (Profit)",
+  "caption_mr": "NIFTY futures · पहिल्या 15 मिनिटांची रेंज तुटली (पुस्तकाची एंट्री), स्टॉप VWAP · बाहेर: 100% पुढची पातळी (22,817) · निकाल +44 पॉइंट्स"
+ },
+ {
+  "file": "ORB_BANKNIFTY_20261006_0935.png",
+  "label": "ORB",
+  "tf": "5 Min",
+  "date": "2026-10-06 09:35",
+  "outcome": "failed",
+  "badge_mr": "निकाल − (Loss)",
+  "caption_mr": "BANKNIFTY futures · पहिल्या 15 मिनिटांची रेंज तुटली (पुस्तकाची एंट्री), स्टॉप VWAP · बाहेर: 100% VWAP पलीकडे क्लोज (55,160) · निकाल -40 पॉइंट्स"
+ },
+ {
+  "file": "ORB_NIFTY_20261013_0930.png",
+  "label": "ORB",
+  "tf": "5 Min",
+  "date": "2026-10-13 09:30",
+  "outcome": "held",
+  "badge_mr": "निकाल + (Profit)",
+  "caption_mr": "NIFTY futures · पहिल्या 15 मिनिटांची रेंज तुटली (पुस्तकाची एंट्री), स्टॉप VWAP · बाहेर: 100% VWAP पलीकडे क्लोज (22,578) · निकाल +12 पॉइंट्स"
+ },
+ {
+  "file": "ORB_BANKNIFTY_20261007_0935.png",
+  "label": "ORB",
+  "tf": "5 Min",
+  "date": "2026-10-07 09:35",
+  "outcome": "failed",
+  "badge_mr": "निकाल − (Loss)",
+  "caption_mr": "BANKNIFTY futures · पहिल्या 15 मिनिटांची रेंज तुटली (पुस्तकाची एंट्री), स्टॉप VWAP · बाहेर: 100% नवा बार हाय (54,971) · निकाल -48 पॉइंट्स"
+ },
+ {
+  "file": "VWAP_BANKNIFTY_20261001_1105.png",
+  "label": "VWAP",
+  "tf": "5 Min",
+  "date": "2026-10-01 11:05",
+  "outcome": "held",
+  "badge_mr": "निकाल + (Profit)",
+  "caption_mr": "BANKNIFTY futures · VWAP खाली क्लोज (False breakout) · बाहेर: 100% पुढची पातळी (54,811) · निकाल +329 पॉइंट्स"
+ },
+ {
+  "file": "VWAP_BANKNIFTY_20261006_1000.png",
+  "label": "VWAP",
+  "tf": "5 Min",
+  "date": "2026-10-06 10:00",
+  "outcome": "failed",
+  "badge_mr": "निकाल − (Loss)",
+  "caption_mr": "BANKNIFTY futures · VWAP खाली क्लोज (False breakout) · बाहेर: 100% स्टॉप (55,299) · निकाल -139 पॉइंट्स"
+ },
+ {
+  "file": "VWAP_BANKNIFTY_20261007_0955.png",
+  "label": "VWAP",
+  "tf": "5 Min",
+  "date": "2026-10-07 09:55",
+  "outcome": "held",
+  "badge_mr": "निकाल + (Profit)",
+  "caption_mr": "BANKNIFTY futures · VWAP वर क्लोज (Reclaim) · बाहेर: 100% पुढची पातळी (55,053) · निकाल +59 पॉइंट्स"
+ },
+ {
+  "file": "VWAP_BANKNIFTY_20261005_1350.png",
+  "label": "VWAP",
+  "tf": "5 Min",
+  "date": "2026-10-05 13:50",
+  "outcome": "failed",
+  "badge_mr": "निकाल − (Loss)",
+  "caption_mr": "BANKNIFTY futures · VWAP वर क्लोज (Reclaim) · बाहेर: 100% सत्र संपले (54,926) · निकाल -244 पॉइंट्स"
+ },
+ {
+  "file": "FLAG_NIFTY_20261013_1510.png",
+  "label": "Flag",
+  "tf": "5 Min",
+  "date": "2026-10-13 15:10",
+  "outcome": "held",
+  "badge_mr": "निकाल + (Profit)",
+  "caption_mr": "NIFTY futures · बुल फ्लॅग, खोली पोलच्या 37%, ब्रेकवर जास्त व्हॉल्यूम · बाहेर: 50% पुढची पातळी (22,820) + 50% सत्र संपले (22,848) · निकाल +31 पॉइंट्स"
+ },
+ {
+  "file": "FLAG_BANKNIFTY_20261014_1330.png",
+  "label": "Flag",
+  "tf": "5 Min",
+  "date": "2026-10-14 13:30",
+  "outcome": "failed",
+  "badge_mr": "निकाल − (Loss)",
+  "caption_mr": "BANKNIFTY futures · बेअर फ्लॅग, खोली पोलच्या 30%, ब्रेकवर जास्त व्हॉल्यूम · बाहेर: 50% स्टॉप (55,450) + 50% नवा बार हाय (55,432) · निकाल -61 पॉइंट्स"
+ },
+ {
+  "file": "FLAG_BANKNIFTY_20261001_1450.png",
+  "label": "Flag",
+  "tf": "5 Min",
+  "date": "2026-10-01 14:50",
+  "outcome": "held",
+  "badge_mr": "निकाल + (Profit)",
+  "caption_mr": "BANKNIFTY futures · बुल फ्लॅग, खोली पोलच्या 34%, ब्रेकवर जास्त व्हॉल्यूम · बाहेर: 50% सत्र संपले (54,800) + 50% नवा बार लो (54,725) · निकाल +88 पॉइंट्स"
+ },
+ {
+  "file": "FLAG_BANKNIFTY_20261001_1000.png",
+  "label": "Flag",
+  "tf": "5 Min",
+  "date": "2026-10-01 10:00",
+  "outcome": "failed",
+  "badge_mr": "निकाल − (Loss)",
+  "caption_mr": "BANKNIFTY futures · बुल फ्लॅग, खोली पोलच्या 33%, ब्रेकवर जास्त व्हॉल्यूम · बाहेर: 50% पुढची पातळी (55,243) + 50% नवा बार लो (55,175) · निकाल -20 पॉइंट्स"
+ },
+ {
+  "file": "FLAG_NIFTY_20261009_1010.png",
+  "label": "Flag",
+  "tf": "5 Min",
+  "date": "2026-10-09 10:10",
+  "outcome": "held",
+  "badge_mr": "निकाल + (Profit)",
+  "caption_mr": "NIFTY futures · बुल फ्लॅग, खोली पोलच्या 36%, ब्रेकवर जास्त व्हॉल्यूम · बाहेर: 50% पुढची पातळी (22,565) + 50% नवा बार लो (22,558) · निकाल +1 पॉइंट्स"
+ },
+ {
+  "file": "ABCD_NIFTY_5M_20260916_1205.png",
+  "label": "ABCD",
+  "tf": "5 Min",
+  "date": "2026-09-16 12:05",
+  "outcome": "held",
+  "badge_mr": "निकाल + (Profit)",
+  "caption_mr": "NIFTY · ABCD: C वर उच्च लो टिकला, C जवळ एंट्री, स्टॉप C पलीकडे · बाहेर: 50% पुढची पातळी (23,279) + 50% नवा बार लो (23,257) · निकाल +45 पॉइंट्स"
+ },
+ {
+  "file": "ABCD_NIFTY_5M_20260908_1115.png",
+  "label": "ABCD",
+  "tf": "5 Min",
+  "date": "2026-09-08 11:15",
+  "outcome": "failed",
+  "badge_mr": "निकाल − (Loss)",
+  "caption_mr": "NIFTY · ABCD: C वर उच्च लो टिकला, C जवळ एंट्री, स्टॉप C पलीकडे · बाहेर: 50% स्टॉप (23,662) + 50% नवा बार लो (23,671) · निकाल -18 पॉइंट्स"
+ },
+ {
+  "file": "ABCD_NIFTY_5M_20260916_1015.png",
+  "label": "ABCD",
+  "tf": "5 Min",
+  "date": "2026-09-16 10:15",
+  "outcome": "held",
+  "badge_mr": "निकाल + (Profit)",
+  "caption_mr": "NIFTY · ABCD: C वर उच्च लो टिकला, C जवळ एंट्री, स्टॉप C पलीकडे · बाहेर: 50% पुढची पातळी (23,236) + 50% नवा बार लो (23,247) · निकाल +48 पॉइंट्स"
+ },
+ {
+  "file": "ABCD_NIFTY_5M_20260910_1420.png",
+  "label": "ABCD",
+  "tf": "5 Min",
+  "date": "2026-09-10 14:20",
+  "outcome": "failed",
+  "badge_mr": "निकाल − (Loss)",
+  "caption_mr": "NIFTY · ABCD: C वर उच्च लो टिकला, C जवळ एंट्री, स्टॉप C पलीकडे · बाहेर: 50% स्टॉप (23,406) + 50% स्टॉप (23,406) · निकाल -19 पॉइंट्स"
+ },
+ {
+  "file": "LVL_BANKNIFTY_15M_20260812_1115.png",
+  "label": "Level rejection",
+  "tf": "15 Min",
+  "date": "2026-08-12 11:15",
+  "outcome": "held",
+  "badge_mr": "निकाल + (Profit)",
+  "caption_mr": "BANKNIFTY · मागील दिवसाच्या हाय पलीकडे लांब वात, आत क्लोज · बाहेर: 100% नवा बार हाय (57,523) · निकाल +31 पॉइंट्स"
+ },
+ {
+  "file": "LVL_NIFTY_5M_20261007_1400.png",
+  "label": "Level rejection",
+  "tf": "5 Min",
+  "date": "2026-10-07 14:00",
+  "outcome": "failed",
+  "badge_mr": "निकाल − (Loss)",
+  "caption_mr": "NIFTY · मागील दिवसाच्या लो पलीकडे लांब वात, आत क्लोज · बाहेर: 100% नवा बार लो (22,566) · निकाल -5 पॉइंट्स"
+ },
+ {
+  "file": "LVL_BANKNIFTY_15M_20260730_1415.png",
+  "label": "Level rejection",
+  "tf": "15 Min",
+  "date": "2026-07-30 14:15",
+  "outcome": "held",
+  "badge_mr": "निकाल + (Profit)",
+  "caption_mr": "BANKNIFTY · मागील दिवसाच्या लो पलीकडे लांब वात, आत क्लोज · बाहेर: 100% सत्र संपले (57,103) · निकाल +144 पॉइंट्स"
+ },
+ {
+  "file": "LVL_NIFTY_5M_20260825_1110.png",
+  "label": "Level rejection",
+  "tf": "5 Min",
+  "date": "2026-08-25 11:10",
+  "outcome": "failed",
+  "badge_mr": "निकाल − (Loss)",
+  "caption_mr": "NIFTY · मागील दिवसाच्या लो पलीकडे लांब वात, आत क्लोज · बाहेर: 100% नवा बार लो (24,147) · निकाल -1 पॉइंट्स"
+ }
+]

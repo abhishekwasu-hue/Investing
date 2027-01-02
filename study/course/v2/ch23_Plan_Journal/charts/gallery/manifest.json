@@ -1,0 +1,122 @@
+[
+ {
+  "file": "NIFTY_D_won_202306270000.png",
+  "label": "Journal entry",
+  "tf": "Daily",
+  "date": "2023-06-27",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "NIFTY · खरेदी · 1R = 183 पॉइंट्स · +4.7R · नोंद: सेटअप, स्टॉप, बाहेर पडण्याचे कारण आणि टॅग",
+  "r": 4.75
+ },
+ {
+  "file": "BANKNIFTY_D_won_202110040000.png",
+  "label": "Journal entry",
+  "tf": "Daily",
+  "date": "2021-10-04",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "BANKNIFTY · खरेदी · 1R = 768 पॉइंट्स · +2.4R · नोंद: सेटअप, स्टॉप, बाहेर पडण्याचे कारण आणि टॅग",
+  "r": 2.41
+ },
+ {
+  "file": "NIFTY_D_won_201907180000.png",
+  "label": "Journal entry",
+  "tf": "Daily",
+  "date": "2019-07-18",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "NIFTY · विक्री · 1R = 117 पॉइंट्स · +4.4R · नोंद: सेटअप, स्टॉप, बाहेर पडण्याचे कारण आणि टॅग",
+  "r": 4.39
+ },
+ {
+  "file": "BANKNIFTY_D_lost_202202090000.png",
+  "label": "Journal entry",
+  "tf": "Daily",
+  "date": "2022-02-09",
+  "outcome": "failed",
+  "badge_mr": "तोटा (Lost)",
+  "caption_mr": "BANKNIFTY · खरेदी · 1R = 1,379 पॉइंट्स · तोटा -1.0R · नियम पाळले, तोटा स्वीकारला",
+  "r": -1.0
+ },
+ {
+  "file": "NIFTY_D_lost_201606150000.png",
+  "label": "Journal entry",
+  "tf": "Daily",
+  "date": "2016-06-15",
+  "outcome": "failed",
+  "badge_mr": "तोटा (Lost)",
+  "caption_mr": "NIFTY · खरेदी · 1R = 143 पॉइंट्स · तोटा -1.3R · टॅग: गॅपमुळे स्टॉपपलीकडे",
+  "r": -1.27
+ },
+ {
+  "file": "NIFTY_W_won_201903010000.png",
+  "label": "Journal entry",
+  "tf": "Weekly",
+  "date": "2019-03-01",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "NIFTY · खरेदी · 1R = 306 पॉइंट्स · +2.2R · नोंद: सेटअप, स्टॉप, बाहेर पडण्याचे कारण आणि टॅग",
+  "r": 2.25
+ },
+ {
+  "file": "BANKNIFTY_1H_won_202607311215.png",
+  "label": "Journal entry",
+  "tf": "1 Hour",
+  "date": "2026-07-31",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "BANKNIFTY · खरेदी · 1R = 187 पॉइंट्स · +1.7R · नोंद: सेटअप, स्टॉप, बाहेर पडण्याचे कारण आणि टॅग",
+  "r": 1.72
+ },
+ {
+  "file": "NIFTY_15M_won_202608261500.png",
+  "label": "Journal entry",
+  "tf": "15 Min",
+  "date": "2026-08-26",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "NIFTY · विक्री · 1R = 22 पॉइंट्स · +5.1R · नोंद: सेटअप, स्टॉप, बाहेर पडण्याचे कारण आणि टॅग",
+  "r": 5.1
+ },
+ {
+  "file": "BANKNIFTY_15M_won_202607211345.png",
+  "label": "Journal entry",
+  "tf": "15 Min",
+  "date": "2026-07-21",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "BANKNIFTY · विक्री · 1R = 86 पॉइंट्स · +15.3R · नोंद: सेटअप, स्टॉप, बाहेर पडण्याचे कारण आणि टॅग",
+  "r": 15.33
+ },
+ {
+  "file": "NIFTY_D_won_201507130000.png",
+  "label": "Journal entry",
+  "tf": "Daily",
+  "date": "2015-07-13",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "NIFTY · खरेदी · 1R = 156 पॉइंट्स · +0.3R · नोंद: सेटअप, स्टॉप, बाहेर पडण्याचे कारण आणि टॅग",
+  "r": 0.33
+ },
+ {
+  "file": "BANKNIFTY_D_won_201801120000.png",
+  "label": "Journal entry",
+  "tf": "Daily",
+  "date": "2018-01-12",
+  "outcome": "held",
+  "badge_mr": "नफा (Won)",
+  "caption_mr": "BANKNIFTY · खरेदी · 1R = 241 पॉइंट्स · +5.8R · नोंद: सेटअप, स्टॉप, बाहेर पडण्याचे कारण आणि टॅग",
+  "r": 5.76
+ },
+ {
+  "file": "NIFTY_W_scratch_202511140000.png",
+  "label": "Journal entry",
+  "tf": "Weekly",
+  "date": "2025-11-14",
+  "outcome": "held",
+  "badge_mr": "शून्य (Scratch)",
+  "caption_mr": "NIFTY · खरेदी · 1R = 641 पॉइंट्स · जवळजवळ शून्य (-0.1R) · स्टॉप एंट्रीजवळ सरकल्यानंतर लागला",
+  "r": -0.1
+ }
+]

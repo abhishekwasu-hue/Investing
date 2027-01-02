@@ -1,0 +1,175 @@
+[
+ {
+  "file": "NIFTY_S_held_20160223.png",
+  "label": "Short (विक्री)",
+  "tf": "Weekly → Daily",
+  "date": "2016-02-23",
+  "outcome": "held",
+  "caption_mr": "साप्ताहिक कल खाली; दैनिक DBD zone + फिबोनाची (मोजपट्टी) क्षेत्रात परतावा; ट्रिगर कँडल बंद झाल्यावर एंट्री (उदाहरण detector, parameters आपले); टार्गेट गाठले, +225 पॉइंट्स (+1.0R)",
+  "entry": 7095,
+  "sl": 7330,
+  "target": 6870,
+  "tools": [
+   "DBD zone",
+   "Fib retracement"
+  ]
+ },
+ {
+  "file": "NIFTY_L_held_20160805.png",
+  "label": "Long (खरेदी)",
+  "tf": "Weekly → Daily",
+  "date": "2016-08-05",
+  "outcome": "held",
+  "caption_mr": "साप्ताहिक कल वर; दैनिक DBR zone क्षेत्रात परतावा; ट्रिगर कँडल बंद झाल्यावर एंट्री (उदाहरण detector, parameters आपले); टार्गेट गाठले, +166 पॉइंट्स (+0.8R)",
+  "entry": 8679,
+  "sl": 8482,
+  "target": 8845,
+  "tools": [
+   "DBR zone"
+  ]
+ },
+ {
+  "file": "NIFTY_L_held_20240321.png",
+  "label": "Long (खरेदी)",
+  "tf": "Weekly → Daily",
+  "date": "2024-03-21",
+  "outcome": "held",
+  "caption_mr": "साप्ताहिक कल वर; दैनिक DBR zone क्षेत्रात परतावा; ट्रिगर कँडल बंद झाल्यावर एंट्री (उदाहरण detector, parameters आपले); टार्गेट गाठले, +512 पॉइंट्स (+1.0R)",
+  "entry": 22015,
+  "sl": 21508,
+  "target": 22527,
+  "tools": [
+   "DBR zone"
+  ]
+ },
+ {
+  "file": "NIFTY_L_held_20240910.png",
+  "label": "Long (खरेदी)",
+  "tf": "Weekly → Daily",
+  "date": "2024-09-10",
+  "outcome": "held",
+  "caption_mr": "साप्ताहिक कल वर; दैनिक फिबोनाची (मोजपट्टी) क्षेत्रात परतावा; ट्रिगर कँडल बंद झाल्यावर एंट्री (उदाहरण detector, parameters आपले); टार्गेट गाठले, +293 पॉइंट्स (+0.9R)",
+  "entry": 25041,
+  "sl": 24728,
+  "target": 25334,
+  "tools": [
+   "Fib retracement"
+  ]
+ },
+ {
+  "file": "BANKNIFTY_S_held_20241230.png",
+  "label": "Short (विक्री)",
+  "tf": "Weekly → Daily",
+  "date": "2024-12-30",
+  "outcome": "held",
+  "caption_mr": "साप्ताहिक कल खाली; दैनिक DBD zone क्षेत्रात परतावा; ट्रिगर कँडल बंद झाल्यावर एंट्री (उदाहरण detector, parameters आपले); टार्गेट गाठले, +1,166 पॉइंट्स (+1.3R)",
+  "entry": 50953,
+  "sl": 51841,
+  "target": 49787,
+  "tools": [
+   "DBD zone"
+  ]
+ },
+ {
+  "file": "BANKNIFTY_L_held_20180524.png",
+  "label": "Long (खरेदी)",
+  "tf": "Weekly → Daily",
+  "date": "2018-05-24",
+  "outcome": "held",
+  "caption_mr": "साप्ताहिक कल वर; दैनिक फिबोनाची (मोजपट्टी) क्षेत्रात परतावा; ट्रिगर कँडल बंद झाल्यावर एंट्री (उदाहरण detector, parameters आपले); टार्गेट गाठले, +955 पॉइंट्स (+2.3R)",
+  "entry": 26017,
+  "sl": 25596,
+  "target": 26972,
+  "tools": [
+   "Fib retracement"
+  ]
+ },
+ {
+  "file": "BANKNIFTY_L_held_20190412.png",
+  "label": "Long (खरेदी)",
+  "tf": "Weekly → Daily",
+  "date": "2019-04-12",
+  "outcome": "held",
+  "caption_mr": "साप्ताहिक कल वर; दैनिक फिबोनाची (मोजपट्टी) क्षेत्रात परतावा; ट्रिगर कँडल बंद झाल्यावर एंट्री (उदाहरण detector, parameters आपले); टार्गेट गाठले, +709 पॉइंट्स (+2.2R)",
+  "entry": 29939,
+  "sl": 29610,
+  "target": 30648,
+  "tools": [
+   "Fib retracement"
+  ]
+ },
+ {
+  "file": "BANKNIFTY_S_held_20160128.png",
+  "label": "Short (विक्री)",
+  "tf": "Weekly → Daily",
+  "date": "2016-01-28",
+  "outcome": "held",
+  "caption_mr": "साप्ताहिक कल खाली; दैनिक फिबोनाची (मोजपट्टी) क्षेत्रात परतावा; ट्रिगर कँडल बंद झाल्यावर एंट्री (उदाहरण detector, parameters आपले); टार्गेट गाठले, +626 पॉइंट्स (+2.0R)",
+  "entry": 15381,
+  "sl": 15698,
+  "target": 14755,
+  "tools": [
+   "Fib retracement"
+  ]
+ },
+ {
+  "file": "BANKNIFTY_L_held_20201014.png",
+  "label": "Long (खरेदी)",
+  "tf": "Weekly → Daily",
+  "date": "2020-10-14",
+  "outcome": "held",
+  "caption_mr": "साप्ताहिक कल वर; दैनिक RBR zone क्षेत्रात परतावा; ट्रिगर कँडल बंद झाल्यावर एंट्री (उदाहरण detector, parameters आपले); टार्गेट गाठले, +1,358 पॉइंट्स (+0.8R)",
+  "entry": 23875,
+  "sl": 22223,
+  "target": 25233,
+  "tools": [
+   "RBR zone"
+  ]
+ },
+ {
+  "file": "NIFTY_S_failed_20200522.png",
+  "label": "Short (विक्री)",
+  "tf": "Weekly → Daily",
+  "date": "2020-05-22",
+  "outcome": "failed",
+  "caption_mr": "साप्ताहिक कल खाली; दैनिक DBD zone + फिबोनाची (मोजपट्टी) क्षेत्रात परतावा; ट्रिगर कँडल बंद झाल्यावर एंट्री (उदाहरण detector, parameters आपले); स्टॉप लागला, -238 पॉइंट्स (−1R): नियोजित तोटा",
+  "entry": 9052,
+  "sl": 9290,
+  "target": 8823,
+  "tools": [
+   "DBD zone",
+   "Fib retracement"
+  ]
+ },
+ {
+  "file": "NIFTY_S_failed_20220524.png",
+  "label": "Short (विक्री)",
+  "tf": "Weekly → Daily",
+  "date": "2022-05-24",
+  "outcome": "failed",
+  "caption_mr": "साप्ताहिक कल खाली; दैनिक फिबोनाची (मोजपट्टी) क्षेत्रात परतावा; ट्रिगर कँडल बंद झाल्यावर एंट्री (उदाहरण detector, parameters आपले); स्टॉप लागला, -290 पॉइंट्स (−1R): नियोजित तोटा",
+  "entry": 16140,
+  "sl": 16430,
+  "target": 15737,
+  "tools": [
+   "Fib retracement"
+  ]
+ },
+ {
+  "file": "BANKNIFTY_S_failed_20261005.png",
+  "label": "Short (विक्री)",
+  "tf": "Daily → 15M",
+  "date": "2026-10-05",
+  "outcome": "failed",
+  "badge_mr": "मोडले: घाईची एंट्री",
+  "caption_mr": "दैनिक क्षेत्राआधीच 1H झोनवर विक्री; +557 नंतर भाव उलटला, स्टॉप लागला (−302, −1R). धडा: आधी HTF क्षेत्र, मग LTF ट्रिगर",
+  "entry": 54928,
+  "move": 557,
+  "loss": -302,
+  "sl": 55230,
+  "target": 54100,
+  "tools": [
+   "1H zone only"
+  ]
+ }
+]

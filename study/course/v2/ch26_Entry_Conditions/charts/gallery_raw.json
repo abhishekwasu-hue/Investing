@@ -1,0 +1,1214 @@
+[
+ {
+  "file": "G01_NIFTY_20260730_1115.png",
+  "sym": "NIFTY",
+  "tf": "5M",
+  "side": "supply",
+  "visit": "2026-07-30 11:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "NO TRADE: set incomplete",
+  "raw": "visit ended (moved away without the full set)",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "DOWN vs seller area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "only outside the base"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "no FUT data"
+   ],
+   [
+    "5M CHoCH by close",
+    true,
+    "30 Jul 14:20"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 21,
+  "cat": "near-miss"
+ },
+ {
+  "file": "G02_NIFTY_20260806_0915.png",
+  "sym": "NIFTY",
+  "tf": "5M",
+  "side": "supply",
+  "visit": "2026-08-06 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "NO ENTRY: FUT volume missing",
+  "raw": "no entry: FUT volume missing (data problem)",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "DOWN vs seller area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone, then absorption"
+   ],
+   [
+    "Commitment candle",
+    true,
+    "engulfing, into base"
+   ],
+   [
+    "FUT volume vs comparison",
+    false,
+    "missing (data)"
+   ],
+   [
+    "5M CHoCH by close",
+    true,
+    "07 Aug 09:25"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 25,
+  "cat": "near-miss"
+ },
+ {
+  "file": "G03_NIFTY_20260827_1115.png",
+  "sym": "NIFTY",
+  "tf": "5M",
+  "side": "demand",
+  "visit": "2026-08-27 11:15:00",
+  "trend": "UP",
+  "trend_ok": true,
+  "verdict": "NO TRADE: set incomplete",
+  "raw": "visit ended (moved away without the full set)",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "UP vs buyer area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "only outside the base"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "no FUT data"
+   ],
+   [
+    "5M CHoCH by close",
+    true,
+    "27 Aug 12:35"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 42,
+  "cat": "near-miss"
+ },
+ {
+  "file": "G04_NIFTY_20261013_1450.png",
+  "sym": "NIFTY",
+  "tf": "5M",
+  "side": "supply",
+  "visit": "2026-10-13 14:50:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "NO TRADE: 5M still against",
+  "raw": "no trade: 5M still against the trade",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "DOWN vs seller area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    true,
+    "fast form"
+   ],
+   [
+    "Commitment candle",
+    true,
+    "engulfing, into base"
+   ],
+   [
+    "FUT volume vs comparison",
+    true,
+    "167,635 vs avg 27,105"
+   ],
+   [
+    "5M CHoCH by close",
+    false,
+    "not seen"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 58,
+  "cat": "near-miss"
+ },
+ {
+  "file": "G05_BANKNIFTY_20261008_0915.png",
+  "sym": "BANKNIFTY",
+  "tf": "5M",
+  "side": "demand",
+  "visit": "2026-10-08 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "NO TRADE: Daily DOWN, not trend side",
+  "raw": "ENTER",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    false,
+    "DOWN vs buyer area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone, then absorption"
+   ],
+   [
+    "Commitment candle",
+    true,
+    "strong close, into base"
+   ],
+   [
+    "FUT volume vs comparison",
+    true,
+    "27,330 vs avg 8,365"
+   ],
+   [
+    "5M CHoCH by close",
+    true,
+    "09 Oct 09:25"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 71,
+  "cat": "near-miss"
+ },
+ {
+  "file": "G06_NIFTY_20260803_0915.png",
+  "sym": "NIFTY",
+  "tf": "15M",
+  "side": "supply",
+  "visit": "2026-08-03 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "NO TRADE: area broken",
+  "raw": "area broken",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "DOWN vs seller area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "none"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "no FUT data"
+   ],
+   [
+    "5M CHoCH by close",
+    false,
+    "not seen"
+   ]
+  ],
+  "broken": true,
+  "scan_idx": 1,
+  "cat": "broken"
+ },
+ {
+  "file": "G07_NIFTY_20260818_0915.png",
+  "sym": "NIFTY",
+  "tf": "15M",
+  "side": "demand",
+  "visit": "2026-08-18 09:15:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "NO TRADE: Daily RANGE, not trend side",
+  "raw": "area broken",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    false,
+    "RANGE vs buyer area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "none"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "no FUT data"
+   ],
+   [
+    "5M CHoCH by close",
+    false,
+    "not seen"
+   ]
+  ],
+  "broken": true,
+  "scan_idx": 37,
+  "cat": "broken"
+ },
+ {
+  "file": "G08_NIFTY_20261008_1125.png",
+  "sym": "NIFTY",
+  "tf": "5M",
+  "side": "demand",
+  "visit": "2026-10-08 11:25:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "NO TRADE: Daily DOWN, not trend side",
+  "raw": "area broken",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    false,
+    "DOWN vs buyer area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "only outside the base"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "not reached"
+   ],
+   [
+    "5M CHoCH by close",
+    false,
+    "not seen"
+   ]
+  ],
+  "broken": true,
+  "scan_idx": 57,
+  "cat": "broken"
+ },
+ {
+  "file": "G09_BANKNIFTY_20261006_0915.png",
+  "sym": "BANKNIFTY",
+  "tf": "5M",
+  "side": "supply",
+  "visit": "2026-10-06 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "NO TRADE: area broken",
+  "raw": "area broken",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "DOWN vs seller area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    true,
+    "fast form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "only outside the base"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "not reached"
+   ],
+   [
+    "5M CHoCH by close",
+    true,
+    "07 Oct 09:15"
+   ]
+  ],
+  "broken": true,
+  "scan_idx": 63,
+  "cat": "broken"
+ },
+ {
+  "file": "G10_BANKNIFTY_20261009_1000.png",
+  "sym": "BANKNIFTY",
+  "tf": "5M",
+  "side": "demand",
+  "visit": "2026-10-09 10:00:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "NO TRADE: Daily DOWN, not trend side",
+  "raw": "area broken",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    false,
+    "DOWN vs buyer area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    false,
+    "no"
+   ],
+   [
+    "Handover",
+    true,
+    "fast form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "none"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "not reached"
+   ],
+   [
+    "5M CHoCH by close",
+    false,
+    "not seen"
+   ]
+  ],
+  "broken": true,
+  "scan_idx": 73,
+  "cat": "broken"
+ },
+ {
+  "file": "G11_NIFTY_20260713_1210.png",
+  "sym": "NIFTY",
+  "tf": "5M",
+  "side": "supply",
+  "visit": "2026-07-13 12:10:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "NO TRADE: Daily RANGE, not trend side",
+  "raw": "visit ended (moved away without the full set)",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    false,
+    "RANGE vs seller area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "only outside the base"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "no FUT data"
+   ],
+   [
+    "5M CHoCH by close",
+    true,
+    "14 Jul 09:35"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 3,
+  "cat": "no trade"
+ },
+ {
+  "file": "G12_NIFTY_20260723_0915.png",
+  "sym": "NIFTY",
+  "tf": "5M",
+  "side": "demand",
+  "visit": "2026-07-23 09:15:00",
+  "trend": "UP",
+  "trend_ok": true,
+  "verdict": "NO TRADE: set incomplete",
+  "raw": "visit ended (moved away without the full set)",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "UP vs buyer area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    false,
+    "no"
+   ],
+   [
+    "Handover",
+    true,
+    "fast form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "only outside the base"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "no FUT data"
+   ],
+   [
+    "5M CHoCH by close",
+    false,
+    "not seen"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 2,
+  "cat": "no trade"
+ },
+ {
+  "file": "G13_NIFTY_20260805_0915.png",
+  "sym": "NIFTY",
+  "tf": "5M",
+  "side": "supply",
+  "visit": "2026-08-05 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "NO ENTRY: FUT volume missing",
+  "raw": "no entry: FUT volume missing (data problem)",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "DOWN vs seller area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    true,
+    "strong close, into base"
+   ],
+   [
+    "FUT volume vs comparison",
+    false,
+    "missing (data)"
+   ],
+   [
+    "5M CHoCH by close",
+    false,
+    "not seen"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 24,
+  "cat": "no trade"
+ },
+ {
+  "file": "G14_NIFTY_20260807_0915.png",
+  "sym": "NIFTY",
+  "tf": "5M",
+  "side": "demand",
+  "visit": "2026-08-07 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "NO TRADE: Daily DOWN, not trend side",
+  "raw": "visit ended (moved away without the full set)",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    false,
+    "DOWN vs buyer area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    false,
+    "no"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "none"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "no FUT data"
+   ],
+   [
+    "5M CHoCH by close",
+    false,
+    "not seen"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 31,
+  "cat": "no trade"
+ },
+ {
+  "file": "G15_NIFTY_20260923_0915.png",
+  "sym": "NIFTY",
+  "tf": "15M",
+  "side": "supply",
+  "visit": "2026-09-23 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "NO TRADE: absorption",
+  "raw": "no trade: absorption",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "DOWN vs seller area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    false,
+    "opposite gone, then absorption"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "none"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "no FUT data"
+   ],
+   [
+    "5M CHoCH by close",
+    false,
+    "not seen"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 50,
+  "cat": "no trade"
+ },
+ {
+  "file": "G16_NIFTY_20260923_1205.png",
+  "sym": "NIFTY",
+  "tf": "5M",
+  "side": "supply",
+  "visit": "2026-09-23 12:05:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "NO TRADE: no handover",
+  "raw": "wait: no handover",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "DOWN vs seller area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    true,
+    "engulfing, into base"
+   ],
+   [
+    "FUT volume vs comparison",
+    false,
+    "missing (data)"
+   ],
+   [
+    "5M CHoCH by close",
+    false,
+    "not seen"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 52,
+  "cat": "no trade"
+ },
+ {
+  "file": "G17_BANKNIFTY_20261001_1020.png",
+  "sym": "BANKNIFTY",
+  "tf": "5M",
+  "side": "supply",
+  "visit": "2026-10-01 10:20:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "NO TRADE: set incomplete",
+  "raw": "visit ended (moved away without the full set)",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "DOWN vs seller area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    false,
+    "no"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "only outside the base"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "not reached"
+   ],
+   [
+    "5M CHoCH by close",
+    true,
+    "01 Oct 12:45"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 61,
+  "cat": "no trade"
+ },
+ {
+  "file": "G18_BANKNIFTY_20261001_1400.png",
+  "sym": "BANKNIFTY",
+  "tf": "5M",
+  "side": "demand",
+  "visit": "2026-10-01 14:00:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "NO TRADE: Daily DOWN, not trend side",
+  "raw": "wait: no handover",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    false,
+    "DOWN vs buyer area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    true,
+    "strong close, into base"
+   ],
+   [
+    "FUT volume vs comparison",
+    false,
+    "missing (data)"
+   ],
+   [
+    "5M CHoCH by close",
+    true,
+    "01 Oct 15:05"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 60,
+  "cat": "no trade"
+ },
+ {
+  "file": "G19_BANKNIFTY_20261005_0915.png",
+  "sym": "BANKNIFTY",
+  "tf": "5M",
+  "side": "supply",
+  "visit": "2026-10-05 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "NO TRADE: set incomplete",
+  "raw": "visit ended (moved away without the full set)",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "DOWN vs seller area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    true,
+    "yes"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "none"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "not reached"
+   ],
+   [
+    "5M CHoCH by close",
+    false,
+    "not seen"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 62,
+  "cat": "no trade"
+ },
+ {
+  "file": "G20_BANKNIFTY_20261005_1200.png",
+  "sym": "BANKNIFTY",
+  "tf": "5M",
+  "side": "demand",
+  "visit": "2026-10-05 12:00:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "NO TRADE: Daily DOWN, not trend side",
+  "raw": "visit ended (moved away without the full set)",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    false,
+    "DOWN vs buyer area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    false,
+    "no"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "only outside the base"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "not reached"
+   ],
+   [
+    "5M CHoCH by close",
+    false,
+    "not seen"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 64,
+  "cat": "no trade"
+ },
+ {
+  "file": "G21_BANKNIFTY_20261007_1300.png",
+  "sym": "BANKNIFTY",
+  "tf": "5M",
+  "side": "demand",
+  "visit": "2026-10-07 13:00:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "NO TRADE: Daily DOWN, not trend side",
+  "raw": "visit ended (moved away without the full set)",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    false,
+    "DOWN vs buyer area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    false,
+    "no"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "only outside the base"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "not reached"
+   ],
+   [
+    "5M CHoCH by close",
+    false,
+    "not seen"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 70,
+  "cat": "no trade"
+ },
+ {
+  "file": "G22_BANKNIFTY_20261008_1045.png",
+  "sym": "BANKNIFTY",
+  "tf": "5M",
+  "side": "supply",
+  "visit": "2026-10-08 10:45:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "NO TRADE: set incomplete",
+  "raw": "visit ended (moved away without the full set)",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "DOWN vs seller area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Refined base reached",
+    false,
+    "no"
+   ],
+   [
+    "Handover",
+    true,
+    "opposite gone form"
+   ],
+   [
+    "Commitment candle",
+    false,
+    "only outside the base"
+   ],
+   [
+    "FUT volume vs comparison",
+    null,
+    "not reached"
+   ],
+   [
+    "5M CHoCH by close",
+    true,
+    "08 Oct 11:25"
+   ]
+  ],
+  "broken": false,
+  "scan_idx": 74,
+  "cat": "no trade"
+ },
+ {
+  "file": "G23_BANKNIFTY_20260713_1315.png",
+  "sym": "BANKNIFTY",
+  "tf": "15M",
+  "side": "demand",
+  "visit": "2026-07-13 13:15:00",
+  "trend": "UP",
+  "trend_ok": true,
+  "verdict": "NO ENTRY: 5M + FUT volume missing",
+  "raw": "moved away",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "UP vs buyer area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Handover (15M context)",
+    true,
+    "opposite gone"
+   ],
+   [
+    "5M trigger candles",
+    null,
+    "no 5M spot data"
+   ],
+   [
+    "FUT volume",
+    null,
+    "no FUT data"
+   ],
+   [
+    "5M CHoCH by close",
+    null,
+    "cannot be read"
+   ]
+  ],
+  "broken": false,
+  "cat": "no trade"
+ },
+ {
+  "file": "G24_BANKNIFTY_20260722_0915.png",
+  "sym": "BANKNIFTY",
+  "tf": "15M",
+  "side": "demand",
+  "visit": "2026-07-22 09:15:00",
+  "trend": "UP",
+  "trend_ok": true,
+  "verdict": "NO ENTRY: 5M + FUT volume missing",
+  "raw": "area broken",
+  "lines": [
+   [
+    "Trend side (Daily)",
+    true,
+    "UP vs buyer area"
+   ],
+   [
+    "Area armed (1H)",
+    true,
+    "yes, ahead of price"
+   ],
+   [
+    "Handover (15M context)",
+    true,
+    "slow"
+   ],
+   [
+    "5M trigger candles",
+    null,
+    "no 5M spot data"
+   ],
+   [
+    "FUT volume",
+    null,
+    "no FUT data"
+   ],
+   [
+    "5M CHoCH by close",
+    null,
+    "cannot be read"
+   ]
+  ],
+  "broken": true,
+  "cat": "broken"
+ }
+]

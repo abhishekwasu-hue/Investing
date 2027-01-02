@@ -1,0 +1,222 @@
+[
+ {
+  "file": "Support_NIFTY_W_201612300000.png",
+  "label": "Support",
+  "tf": "Weekly",
+  "sym": "NIFTY",
+  "date": "2016-12-30",
+  "outcome": "held",
+  "badge_mr": "आधार (Support)",
+  "caption_mr": "NIFTY · Weekly · पट्टा 7,894–7,965; 1 चाचण्या, त्यापैकी 1 नंतर पट्ट्यापासून दूर नवा स्विंग"
+ },
+ {
+  "file": "Support_BANKNIFTY_15M_202608251315.png",
+  "label": "Support",
+  "tf": "15 Min",
+  "sym": "BANKNIFTY",
+  "date": "2026-08-25 13:15",
+  "outcome": "held",
+  "badge_mr": "आधार (Support)",
+  "caption_mr": "BANKNIFTY · 15 Min · पट्टा 57,252–57,285; 5 चाचण्या, त्यापैकी 5 नंतर पट्ट्यापासून दूर नवा स्विंग"
+ },
+ {
+  "file": "Support_NIFTY_15M_202608251015.png",
+  "label": "Support",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-08-25 10:15",
+  "outcome": "held",
+  "badge_mr": "आधार (Support)",
+  "caption_mr": "NIFTY · 15 Min · पट्टा 24,115–24,126; 3 चाचण्या, त्यापैकी 2 नंतर पट्ट्यापासून दूर नवा स्विंग"
+ },
+ {
+  "file": "Resistance_NIFTY_15M_202609160915.png",
+  "label": "Resistance",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-09-16 09:15",
+  "outcome": "held",
+  "badge_mr": "अडथळा (Resistance)",
+  "caption_mr": "NIFTY · 15 Min · पट्टा 23,204–23,281; 3 चाचण्या, त्यापैकी 2 नंतर पट्ट्यापासून दूर नवा स्विंग"
+ },
+ {
+  "file": "Resistance_BANKNIFTY_1H_202609301315.png",
+  "label": "Resistance",
+  "tf": "1 Hour",
+  "sym": "BANKNIFTY",
+  "date": "2026-09-30 13:15",
+  "outcome": "held",
+  "badge_mr": "अडथळा (Resistance)",
+  "caption_mr": "BANKNIFTY · 1 Hour · पट्टा 55,056–55,136; 5 चाचण्या, त्यापैकी 4 नंतर पट्ट्यापासून दूर नवा स्विंग"
+ },
+ {
+  "file": "Resistance_BANKNIFTY_D_202201180000.png",
+  "label": "Resistance",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2022-01-18",
+  "outcome": "held",
+  "badge_mr": "अडथळा (Resistance)",
+  "caption_mr": "BANKNIFTY · Daily · पट्टा 38,337–38,856; 5 चाचण्या, त्यापैकी 4 नंतर पट्ट्यापासून दूर नवा स्विंग"
+ },
+ {
+  "file": "Support_BANKNIFTY_D_201503270000.png",
+  "label": "Support",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2015-03-27",
+  "outcome": "held",
+  "badge_mr": "आधार (Support)",
+  "caption_mr": "BANKNIFTY · Daily · पट्टा 17,720–17,832; 3 चाचण्या, त्यापैकी 2 नंतर पट्ट्यापासून दूर नवा स्विंग"
+ },
+ {
+  "file": "Resistance_NIFTY_W_201808310000.png",
+  "label": "Resistance",
+  "tf": "Weekly",
+  "sym": "NIFTY",
+  "date": "2018-08-31",
+  "outcome": "held",
+  "badge_mr": "अडथळा (Resistance)",
+  "caption_mr": "NIFTY · Weekly · पट्टा 11,675–11,760; 4 चाचण्या, त्यापैकी 3 नंतर पट्ट्यापासून दूर नवा स्विंग"
+ },
+ {
+  "file": "Flip_NIFTY_D_202602010000.png",
+  "label": "Flip",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2026-02-01",
+  "outcome": "held",
+  "badge_mr": "भूमिका बदल (Flipped)",
+  "caption_mr": "NIFTY · Daily · आधार पट्टा 24,572–24,825 पलीकडच्या स्विंगपलीकडे मोडला: भूमिका उलट; पुलबॅक 2026-04-21"
+ },
+ {
+  "file": "Flip_BANKNIFTY_D_202602010000.png",
+  "label": "Flip",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2026-02-01",
+  "outcome": "held",
+  "badge_mr": "भूमिका बदल (Flipped)",
+  "caption_mr": "BANKNIFTY · Daily · आधार पट्टा 57,783–58,417 पलीकडच्या स्विंगपलीकडे मोडला: भूमिका उलट; पुलबॅक 2026-06-15"
+ },
+ {
+  "file": "Flip_BANKNIFTY_W_202409270000.png",
+  "label": "Flip",
+  "tf": "Weekly",
+  "sym": "BANKNIFTY",
+  "date": "2024-09-27",
+  "outcome": "held",
+  "badge_mr": "भूमिका बदल (Flipped)",
+  "caption_mr": "BANKNIFTY · Weekly · अडथळा पट्टा 53,918–54,467 पलीकडच्या स्विंगपलीकडे मोडला: भूमिका उलट; पुलबॅक 2026-03-13"
+ },
+ {
+  "file": "Flip_NIFTY_15M_202610071000.png",
+  "label": "Flip",
+  "tf": "15 Min",
+  "sym": "NIFTY",
+  "date": "2026-10-07 10:00",
+  "outcome": "held",
+  "badge_mr": "भूमिका बदल (Flipped)",
+  "caption_mr": "NIFTY · 15 Min · आधार पट्टा 22,578–22,610 पलीकडच्या स्विंगपलीकडे मोडला: भूमिका उलट; पुलबॅक 2026-10-09"
+ },
+ {
+  "file": "Round_NIFTY_W_20190607.png",
+  "label": "Round",
+  "tf": "Weekly",
+  "sym": "NIFTY",
+  "date": "2019-06-07",
+  "outcome": "held",
+  "badge_mr": "गोल आकडा + पातळी",
+  "caption_mr": "NIFTY · Weekly · गोल आकडा 12,000 स्विंग पट्ट्यात (11,954–12,102): फक्त एकत्रीकरणाचा पुरावा"
+ },
+ {
+  "file": "Round_NIFTY_D_20260707.png",
+  "label": "Round",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2026-07-07",
+  "outcome": "held",
+  "badge_mr": "गोल आकडा + पातळी",
+  "caption_mr": "NIFTY · Daily · गोल आकडा 24,500 स्विंग पट्ट्यात (24,464–24,531): फक्त एकत्रीकरणाचा पुरावा"
+ },
+ {
+  "file": "Round_BANKNIFTY_D_20260201.png",
+  "label": "Round",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2026-02-01",
+  "outcome": "held",
+  "badge_mr": "गोल आकडा + पातळी",
+  "caption_mr": "BANKNIFTY · Daily · गोल आकडा 58,000 स्विंग पट्ट्यात (57,783–58,417): फक्त एकत्रीकरणाचा पुरावा"
+ },
+ {
+  "file": "Trendline_NIFTY_D_202404190000.png",
+  "label": "Trendline",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2024-04-19",
+  "outcome": "held",
+  "badge_mr": "ट्रेंड लाइन",
+  "caption_mr": "NIFTY · Daily · दोन वेगळ्या प्रतिक्रियांतून रेषा; 3 स्पर्श (विक रेषेपर्यंत, बॉडी त्याच बाजूला)"
+ },
+ {
+  "file": "Trendline_BANKNIFTY_D_202403200000.png",
+  "label": "Trendline",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2024-03-20",
+  "outcome": "held",
+  "badge_mr": "ट्रेंड लाइन",
+  "caption_mr": "BANKNIFTY · Daily · दोन वेगळ्या प्रतिक्रियांतून रेषा; 3 स्पर्श (विक रेषेपर्यंत, बॉडी त्याच बाजूला)"
+ },
+ {
+  "file": "Trendline_BANKNIFTY_D_201912300000.png",
+  "label": "Trendline",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2019-12-30",
+  "outcome": "held",
+  "badge_mr": "ट्रेंड लाइन",
+  "caption_mr": "BANKNIFTY · Daily · दोन वेगळ्या प्रतिक्रियांतून रेषा; 3 स्पर्श (विक रेषेपर्यंत, बॉडी त्याच बाजूला)"
+ },
+ {
+  "file": "Trendline_BANKNIFTY_D_202310260000.png",
+  "label": "Trendline",
+  "tf": "Daily",
+  "sym": "BANKNIFTY",
+  "date": "2023-10-26",
+  "outcome": "held",
+  "badge_mr": "ट्रेंड लाइन",
+  "caption_mr": "BANKNIFTY · Daily · दोन वेगळ्या प्रतिक्रियांतून रेषा; 4 स्पर्श (विक रेषेपर्यंत, बॉडी त्याच बाजूला)"
+ },
+ {
+  "file": "Failed_NIFTY_D_201508250000.png",
+  "label": "Failed",
+  "tf": "Daily",
+  "sym": "NIFTY",
+  "date": "2015-08-25",
+  "outcome": "failed",
+  "badge_mr": "मोडली (Broken)",
+  "caption_mr": "NIFTY · Daily · 5 चाचण्यांनंतर पट्टा 7,668–7,897 मोडला: क्लोज पलीकडे आणि पलीकडे स्विंग"
+ },
+ {
+  "file": "Failed_BANKNIFTY_W_201905310000.png",
+  "label": "Failed",
+  "tf": "Weekly",
+  "sym": "BANKNIFTY",
+  "date": "2019-05-31",
+  "outcome": "failed",
+  "badge_mr": "मोडली (Broken)",
+  "caption_mr": "BANKNIFTY · Weekly · 3 चाचण्यांनंतर पट्टा 31,375–31,784 मोडला: क्लोज पलीकडे आणि पलीकडे स्विंग"
+ },
+ {
+  "file": "Failed_BANKNIFTY_15M_202608251315.png",
+  "label": "Failed",
+  "tf": "15 Min",
+  "sym": "BANKNIFTY",
+  "date": "2026-08-25 13:15",
+  "outcome": "failed",
+  "badge_mr": "मोडली (Broken)",
+  "caption_mr": "BANKNIFTY · 15 Min · 5 चाचण्यांनंतर पट्टा 57,252–57,285 मोडला: क्लोज पलीकडे आणि पलीकडे स्विंग"
+ }
+]

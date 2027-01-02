@@ -1,0 +1,191 @@
+[
+ {
+  "file": "ORB_NIFTY_5M_20260805.png",
+  "label": "ORB",
+  "tf": "5 Min",
+  "date": "2026-08-05 09:30",
+  "outcome": "held",
+  "badge_mr": null,
+  "caption_mr": "NIFTY · पहिल्या रेंजबाहेर पहिला क्लोज, स्टॉप रेंजच्या दुसऱ्या टोकाला · आधी +1.5R गाठले"
+ },
+ {
+  "file": "ORB_NIFTY_5M_20261009.png",
+  "label": "ORB",
+  "tf": "5 Min",
+  "date": "2026-10-09 09:30",
+  "outcome": "held",
+  "badge_mr": null,
+  "caption_mr": "NIFTY · पहिल्या रेंजबाहेर पहिला क्लोज, स्टॉप रेंजच्या दुसऱ्या टोकाला · आधी +1.5R गाठले"
+ },
+ {
+  "file": "ORB_BANKNIFTY_15M_20260911.png",
+  "label": "ORB",
+  "tf": "15 Min",
+  "date": "2026-09-11 10:00",
+  "outcome": "held",
+  "badge_mr": null,
+  "caption_mr": "BANKNIFTY · पहिल्या रेंजबाहेर पहिला क्लोज, स्टॉप रेंजच्या दुसऱ्या टोकाला · आधी +1.5R गाठले"
+ },
+ {
+  "file": "ORB_NIFTY_5M_20260724.png",
+  "label": "ORB",
+  "tf": "5 Min",
+  "date": "2026-07-24 09:55",
+  "outcome": "failed",
+  "badge_mr": null,
+  "caption_mr": "NIFTY · पहिल्या रेंजबाहेर पहिला क्लोज, स्टॉप रेंजच्या दुसऱ्या टोकाला · आधी स्टॉप लागला"
+ },
+ {
+  "file": "VWAP_NIFTY_20261005.png",
+  "label": "VWAP",
+  "tf": "5 Min",
+  "date": "2026-10-05 10:00",
+  "outcome": "held",
+  "badge_mr": null,
+  "caption_mr": "NIFTY futures · VWAP च्या वर टिकलेला भाव VWAP खाली बंद (False breakout) · आधी +1.5R गाठले"
+ },
+ {
+  "file": "VWAP_BANKNIFTY_20261001.png",
+  "label": "VWAP",
+  "tf": "5 Min",
+  "date": "2026-10-01 11:05",
+  "outcome": "held",
+  "badge_mr": null,
+  "caption_mr": "BANKNIFTY futures · VWAP च्या वर टिकलेला भाव VWAP खाली बंद (False breakout) · आधी +1.5R गाठले"
+ },
+ {
+  "file": "VWAP_NIFTY_20260930.png",
+  "label": "VWAP",
+  "tf": "5 Min",
+  "date": "2026-09-30 10:30",
+  "outcome": "failed",
+  "badge_mr": null,
+  "caption_mr": "NIFTY futures · VWAP च्या वर टिकलेला भाव VWAP खाली बंद (False breakout) · आधी स्टॉप लागला"
+ },
+ {
+  "file": "VWAP_BANKNIFTY_20261006.png",
+  "label": "VWAP",
+  "tf": "5 Min",
+  "date": "2026-10-06 10:00",
+  "outcome": "failed",
+  "badge_mr": null,
+  "caption_mr": "BANKNIFTY futures · VWAP च्या वर टिकलेला भाव VWAP खाली बंद (False breakout) · आधी स्टॉप लागला"
+ },
+ {
+  "file": "FLAG_NIFTY_5M_20260907_1045.png",
+  "label": "Flag",
+  "tf": "5 Min",
+  "date": "2026-09-07 10:45",
+  "outcome": "held",
+  "badge_mr": null,
+  "caption_mr": "NIFTY · बेअर फ्लॅग: जोरदार पोल, उथळ विराम, फ्लॅगबाहेर क्लोज · आधी +1.5R गाठले"
+ },
+ {
+  "file": "FLAG_NIFTY_5M_20260921_1130.png",
+  "label": "Flag",
+  "tf": "5 Min",
+  "date": "2026-09-21 11:30",
+  "outcome": "held",
+  "badge_mr": null,
+  "caption_mr": "NIFTY · बुल फ्लॅग: जोरदार पोल, उथळ विराम, फ्लॅगबाहेर क्लोज · आधी +1.5R गाठले"
+ },
+ {
+  "file": "FLAG_NIFTY_15M_20260922_1145.png",
+  "label": "Flag",
+  "tf": "15 Min",
+  "date": "2026-09-22 11:45",
+  "outcome": "held",
+  "badge_mr": null,
+  "caption_mr": "NIFTY · बेअर फ्लॅग: जोरदार पोल, उथळ विराम, फ्लॅगबाहेर क्लोज · आधी +1.5R गाठले"
+ },
+ {
+  "file": "FLAG_BANKNIFTY_15M_20260804_1115.png",
+  "label": "Flag",
+  "tf": "15 Min",
+  "date": "2026-08-04 11:15",
+  "outcome": "held",
+  "badge_mr": null,
+  "caption_mr": "BANKNIFTY · बेअर फ्लॅग: जोरदार पोल, उथळ विराम, फ्लॅगबाहेर क्लोज · आधी +1.5R गाठले"
+ },
+ {
+  "file": "FLAG_NIFTY_5M_20260929_1130.png",
+  "label": "Flag",
+  "tf": "5 Min",
+  "date": "2026-09-29 11:30",
+  "outcome": "failed",
+  "badge_mr": null,
+  "caption_mr": "NIFTY · बुल फ्लॅग: जोरदार पोल, उथळ विराम, फ्लॅगबाहेर क्लोज · आधी स्टॉप लागला"
+ },
+ {
+  "file": "ABCD_NIFTY_20260825_held.png",
+  "label": "ABCD",
+  "tf": "5 Min",
+  "date": "2026-08-25 14:30",
+  "outcome": "held",
+  "badge_mr": null,
+  "caption_mr": "NIFTY · ABCD: C वर उच्च लो, B मोडल्यावर एंट्री, स्टॉप C खाली · आधी +1.5R गाठले"
+ },
+ {
+  "file": "ABCD_NIFTY_20260731_held.png",
+  "label": "ABCD",
+  "tf": "5 Min",
+  "date": "2026-07-31 11:20",
+  "outcome": "held",
+  "badge_mr": null,
+  "caption_mr": "NIFTY · ABCD: C वर उच्च लो, B मोडल्यावर एंट्री, स्टॉप C खाली · आधी +1.5R गाठले"
+ },
+ {
+  "file": "ABCD_NIFTY_20260824_held.png",
+  "label": "ABCD",
+  "tf": "5 Min",
+  "date": "2026-08-24 10:55",
+  "outcome": "held",
+  "badge_mr": null,
+  "caption_mr": "NIFTY · रिव्हर्स ABCD: C वर उच्च लो, B मोडल्यावर एंट्री, स्टॉप C खाली · आधी +1.5R गाठले"
+ },
+ {
+  "file": "ABCD_NIFTY_20260924_failed.png",
+  "label": "ABCD",
+  "tf": "5 Min",
+  "date": "2026-09-24 11:15",
+  "outcome": "failed",
+  "badge_mr": null,
+  "caption_mr": "NIFTY · ABCD: C वर उच्च लो, B मोडल्यावर एंट्री, स्टॉप C खाली · आधी स्टॉप लागला"
+ },
+ {
+  "file": "LVL_NIFTY_5M_20260825.png",
+  "label": "Level rejection",
+  "tf": "5 Min",
+  "date": "2026-08-25 11:10",
+  "outcome": "held",
+  "badge_mr": null,
+  "caption_mr": "NIFTY · मागील दिवसाच्या लो पलीकडे शेपूट, आत क्लोज · आधी +1.5R गाठले"
+ },
+ {
+  "file": "LVL_BANKNIFTY_15M_20261005.png",
+  "label": "Level rejection",
+  "tf": "15 Min",
+  "date": "2026-10-05 09:45",
+  "outcome": "held",
+  "badge_mr": null,
+  "caption_mr": "BANKNIFTY · मागील दिवसाच्या हाय पलीकडे शेपूट, आत क्लोज · आधी +1.5R गाठले"
+ },
+ {
+  "file": "LVL_BANKNIFTY_15M_20260812.png",
+  "label": "Level rejection",
+  "tf": "15 Min",
+  "date": "2026-08-12 11:15",
+  "outcome": "failed",
+  "badge_mr": null,
+  "caption_mr": "BANKNIFTY · मागील दिवसाच्या हाय पलीकडे शेपूट, आत क्लोज · आधी स्टॉप लागला"
+ },
+ {
+  "file": "LVL_NIFTY_5M_20260804.png",
+  "label": "Level rejection",
+  "tf": "5 Min",
+  "date": "2026-08-04 12:00",
+  "outcome": "failed",
+  "badge_mr": null,
+  "caption_mr": "NIFTY · मागील दिवसाच्या लो पलीकडे शेपूट, आत क्लोज · आधी स्टॉप लागला"
+ }
+]

@@ -1,0 +1,480 @@
+{
+ "a_a_e": {
+  "source": "c11",
+  "value": 25356
+ },
+ "a_a_risk": {
+  "source": "c11",
+  "value": 64
+ },
+ "a_add_date": {
+  "source": "c11",
+  "value": "2024-09-13"
+ },
+ "a_brk": {
+  "source": "c11",
+  "value": "2024-09-12"
+ },
+ "a_cands": {
+  "source": "c11 NIFTY D long winners with a retest add",
+  "value": 4
+ },
+ "a_date": {
+  "source": "c11",
+  "value": "2024-09-10"
+ },
+ "a_lvl": {
+  "source": "c11",
+  "value": 25334
+ },
+ "a_u1": {
+  "source": "c11",
+  "value": 3
+ },
+ "a_u2": {
+  "source": "c11",
+  "value": -64
+ },
+ "a_u2R": {
+  "source": "c11 unit 2 result in its own R",
+  "value": -1.0
+ },
+ "all_fixed_avg": {
+  "source": "c13 avg R",
+  "value": 0.02
+ },
+ "all_fixed_avgnb": {
+  "source": "c13 avg R without the best trade",
+  "value": -0.02
+ },
+ "all_fixed_best": {
+  "source": "c13 best R",
+  "value": 6.1
+ },
+ "all_fixed_scratch": {
+  "source": "c13 %",
+  "value": 2
+ },
+ "all_fixed_streak": {
+  "source": "c13 max losing streak",
+  "value": 6
+ },
+ "all_fixed_win": {
+  "source": "c13 %",
+  "value": 52
+ },
+ "all_n": {
+  "source": "c13",
+  "value": 158
+ },
+ "all_nbar_avg": {
+  "source": "c13 avg R",
+  "value": 0.2
+ },
+ "all_nbar_avgnb": {
+  "source": "c13 avg R without the best trade",
+  "value": 0.07
+ },
+ "all_nbar_best": {
+  "source": "c13 best R",
+  "value": 21.4
+ },
+ "all_nbar_scratch": {
+  "source": "c13 %",
+  "value": 2
+ },
+ "all_nbar_streak": {
+  "source": "c13 max losing streak",
+  "value": 6
+ },
+ "all_nbar_win": {
+  "source": "c13 %",
+  "value": 35
+ },
+ "all_partial_avg": {
+  "source": "c13 avg R",
+  "value": -0.01
+ },
+ "all_partial_avgnb": {
+  "source": "c13 avg R without the best trade",
+  "value": -0.03
+ },
+ "all_partial_best": {
+  "source": "c13 best R",
+  "value": 3.8
+ },
+ "all_partial_scratch": {
+  "source": "c13 %",
+  "value": 1
+ },
+ "all_partial_streak": {
+  "source": "c13 max losing streak",
+  "value": 6
+ },
+ "all_partial_win": {
+  "source": "c13 %",
+  "value": 50
+ },
+ "all_swing_avg": {
+  "source": "c13 avg R",
+  "value": 0.11
+ },
+ "all_swing_avgnb": {
+  "source": "c13 avg R without the best trade",
+  "value": -0.02
+ },
+ "all_swing_best": {
+  "source": "c13 best R",
+  "value": 20.7
+ },
+ "all_swing_scratch": {
+  "source": "c13 %",
+  "value": 2
+ },
+ "all_swing_streak": {
+  "source": "c13 max losing streak",
+  "value": 8
+ },
+ "all_swing_win": {
+  "source": "c13 %",
+  "value": 32
+ },
+ "all_tgt_imp": {
+  "source": "c13",
+  "value": 45
+ },
+ "all_tgt_zone": {
+  "source": "c13",
+  "value": 113
+ },
+ "all_tight_avg": {
+  "source": "c13 avg R",
+  "value": 0.1
+ },
+ "all_tight_avgnb": {
+  "source": "c13 avg R without the best trade",
+  "value": 0.06
+ },
+ "all_tight_best": {
+  "source": "c13 best R",
+  "value": 6.4
+ },
+ "all_tight_scratch": {
+  "source": "c13 %",
+  "value": 1
+ },
+ "all_tight_streak": {
+  "source": "c13 max losing streak",
+  "value": 6
+ },
+ "all_tight_win": {
+  "source": "c13 %",
+  "value": 42
+ },
+ "arith": {
+  "source": "quiz arithmetic",
+  "value": [
+   0.5,
+   1,
+   3,
+   2.0,
+   1.5
+  ]
+ },
+ "be_first_tgt": {
+  "source": "c04 first target price (+1R, R25 rule 21 / AZ 5.6 first target)",
+  "value": 19002
+ },
+ "g_exit": {
+  "source": "c10 stagnation-illustration exit R",
+  "value": 0.5
+ },
+ "g_hold": {
+  "source": "c10 holding to the stop R",
+  "value": -1.4
+ },
+ "gal_BANKNIFTY_15M_won_202607211345.png": {
+  "source": "gallery caption",
+  "value": "BANKNIFTY · विक्री · 1R = 86 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 52 कँडल्सनंतर +15.3R वर बाहेर 15.33"
+ },
+ "gal_BANKNIFTY_1H_won_202607311215.png": {
+  "source": "gallery caption",
+  "value": "BANKNIFTY · खरेदी · 1R = 187 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 13 कँडल्सनंतर +1.7R वर बाहेर 1.72"
+ },
+ "gal_BANKNIFTY_D_stopped_202202090000.png": {
+  "source": "gallery caption",
+  "value": "BANKNIFTY · खरेदी · 1R = 1,379 पॉइंट्स · स्टॉप लागला, तोटा -1.0R पुरता मर्यादित; योजना पाळली -1.0"
+ },
+ "gal_BANKNIFTY_D_won_201801120000.png": {
+  "source": "gallery caption",
+  "value": "BANKNIFTY · खरेदी · 1R = 241 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 12 कँडल्सनंतर +5.8R वर बाहेर 5.76"
+ },
+ "gal_BANKNIFTY_D_won_202110040000.png": {
+  "source": "gallery caption",
+  "value": "BANKNIFTY · खरेदी · 1R = 768 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 17 कँडल्सनंतर +2.4R वर बाहेर 2.41"
+ },
+ "gal_NIFTY_15M_won_202608261500.png": {
+  "source": "gallery caption",
+  "value": "NIFTY · विक्री · 1R = 22 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 14 कँडल्सनंतर +5.1R वर बाहेर 5.1"
+ },
+ "gal_NIFTY_D_stopped_201606150000.png": {
+  "source": "gallery caption",
+  "value": "NIFTY · खरेदी · 1R = 143 पॉइंट्स · गॅपमुळे (Gap) स्टॉपपलीकडे उघडले, तोटा -1.3R -1.27"
+ },
+ "gal_NIFTY_D_won_201507130000.png": {
+  "source": "gallery caption",
+  "value": "NIFTY · खरेदी · 1R = 156 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 7 कँडल्सनंतर +0.3R वर बाहेर 0.33"
+ },
+ "gal_NIFTY_D_won_201801040000.png": {
+  "source": "gallery caption",
+  "value": "NIFTY · खरेदी · 1R = 110 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 18 कँडल्सनंतर +4.6R वर बाहेर 4.58"
+ },
+ "gal_NIFTY_D_won_201907180000.png": {
+  "source": "gallery caption",
+  "value": "NIFTY · विक्री · 1R = 117 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 16 कँडल्सनंतर +4.4R वर बाहेर 4.39"
+ },
+ "gal_NIFTY_D_won_202207270000.png": {
+  "source": "gallery caption",
+  "value": "NIFTY · खरेदी · 1R = 221 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 15 कँडल्सनंतर +5.1R वर बाहेर 5.09"
+ },
+ "gal_NIFTY_D_won_202602190000.png": {
+  "source": "gallery caption",
+  "value": "NIFTY · विक्री · 1R = 464 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 18 कँडल्सनंतर +3.5R वर बाहेर 3.5"
+ },
+ "gal_NIFTY_W_stopped_202511140000.png": {
+  "source": "gallery caption",
+  "value": "NIFTY · खरेदी · 1R = 641 पॉइंट्स · स्टॉप एंट्रीवर सरकल्यावर लागला, फक्त -0.1R -0.1"
+ },
+ "gal_NIFTY_W_won_201903010000.png": {
+  "source": "gallery caption",
+  "value": "NIFTY · खरेदी · 1R = 306 पॉइंट्स · स्टॉप टप्प्याटप्प्याने पुढे सरकला, 10 कँडल्सनंतर +2.2R वर बाहेर 2.25"
+ },
+ "gal_fail": {
+  "source": "gallery",
+  "value": 3
+ },
+ "gal_n": {
+  "source": "gallery",
+  "value": 14
+ },
+ "half": {
+  "source": "half position = 50%",
+  "value": 50
+ },
+ "k_piv": {
+  "source": "swing pivot confirmed by 2 bars each side (KB conventions k 2-3)",
+  "value": 2
+ },
+ "kb_sebi_fy": {
+  "source": "KB K14 [पुरावा +] SEBI study years",
+  "value": "FY22–FY25"
+ },
+ "kb_sebi_lose_hi": {
+  "source": "KB K14 [पुरावा +] SEBI: 91–93%",
+  "value": 93
+ },
+ "kb_sebi_lose_lo": {
+  "source": "KB K14 [पुरावा +] SEBI: 91–93% individual F&O traders lose",
+  "value": 91
+ },
+ "kb_target_hi_pct": {
+  "source": "KB A1.4 [Abhi] / K14: target 60–80% premium",
+  "value": 80
+ },
+ "kb_target_lo_pct": {
+  "source": "KB A1.4 [Abhi] / K14: target 60–80% premium",
+  "value": 60
+ },
+ "l_R": {
+  "source": "c09 1R pts (15M)",
+  "value": 22
+ },
+ "l_nbar": {
+  "source": "c09 3-bar trail R",
+  "value": 5.3
+ },
+ "l_tk": {
+  "source": "c09 target kind",
+  "value": "impulse end"
+ },
+ "l_xr": {
+  "source": "c09 5-min exit R",
+  "value": 5.2
+ },
+ "m_R": {
+  "source": "MAIN 1R pts",
+  "value": 183
+ },
+ "m_date": {
+  "source": "MAIN entry date",
+  "value": "2023-06-27"
+ },
+ "m_entry": {
+  "source": "MAIN entry",
+  "value": 18819
+ },
+ "m_pbl": {
+  "source": "MAIN pullback low",
+  "value": 18647
+ },
+ "m_stop": {
+  "source": "MAIN stop",
+  "value": 18635
+ },
+ "m_tgt": {
+  "source": "MAIN target",
+  "value": 18886
+ },
+ "m_tgt_R": {
+  "source": "MAIN target distance in R",
+  "value": 0.37
+ },
+ "m_tgt_kind": {
+  "source": "MAIN target kind",
+  "value": "impulse end"
+ },
+ "maxbars": {
+  "source": "test window (bars) of manage2 - parameter ours",
+  "value": 60
+ },
+ "min_half": {
+  "source": "arithmetic 0.5 × 1R",
+  "value": 0.5
+ },
+ "n_bars": {
+  "source": "c06 bars",
+  "value": 18
+ },
+ "n_exit": {
+  "source": "c06 exit price",
+  "value": 19690
+ },
+ "n_exit_date": {
+  "source": "c06 exit date",
+  "value": "2023-07-24"
+ },
+ "n_jobs": {
+  "source": "four jobs",
+  "value": 4
+ },
+ "n_methods": {
+  "source": "methods compared",
+  "value": 5
+ },
+ "n_res": {
+  "source": "c06 3-bar trail result R",
+  "value": 4.7
+ },
+ "nb": {
+  "source": "3-bar trail",
+  "value": 3
+ },
+ "one_fixed": {
+  "source": "c12 Opposing-area target",
+  "value": 0.4
+ },
+ "one_fixed_bars": {
+  "source": "c12 bars",
+  "value": 1
+ },
+ "one_nbar": {
+  "source": "c12 3-bar trail",
+  "value": 4.7
+ },
+ "one_nbar_bars": {
+  "source": "c12 bars",
+  "value": 18
+ },
+ "one_partial": {
+  "source": "c12 Half at 1R + rest at target",
+  "value": 2.9
+ },
+ "one_partial_bars": {
+  "source": "c12 bars",
+  "value": 60
+ },
+ "one_swing": {
+  "source": "c12 Swing trail",
+  "value": 4.0
+ },
+ "one_swing_bars": {
+  "source": "c12 bars",
+  "value": 25
+ },
+ "one_tight": {
+  "source": "c12 Tightening trail",
+  "value": 3.0
+ },
+ "one_tight_bars": {
+  "source": "c12 bars",
+  "value": 7
+ },
+ "p_bars": {
+  "source": "c05 bars held",
+  "value": 60
+ },
+ "p_reason": {
+  "source": "c05",
+  "value": "time/open"
+ },
+ "p_res": {
+  "source": "c05 partial result R",
+  "value": 2.9
+ },
+ "quiz_opts": {
+  "source": "quiz options (arithmetic)",
+  "value": [
+   1.5,
+   2.0,
+   3.0,
+   4.0
+  ]
+ },
+ "round_eg": {
+  "source": "example round number",
+  "value": 19000
+ },
+ "s_bars": {
+  "source": "c07 bars",
+  "value": 25
+ },
+ "s_res": {
+  "source": "c07 swing trail R",
+  "value": 4.0
+ },
+ "t_bars": {
+  "source": "c08 bars",
+  "value": 7
+ },
+ "t_res": {
+  "source": "c08 tightening R",
+  "value": 3.0
+ },
+ "tf_pair": {
+  "source": "example timeframes (minutes)",
+  "value": [
+   15,
+   5
+  ]
+ },
+ "w_adv": {
+  "source": "c03 adverse move in R",
+  "value": 8.6
+ },
+ "w_loss": {
+  "source": "c03 loss R",
+  "value": -1.0
+ },
+ "z_gap": {
+  "source": "c02 high stayed below distal",
+  "value": 32
+ },
+ "z_mv": {
+  "source": "c02 move after entry",
+  "value": 1762
+ },
+ "z_mvR": {
+  "source": "c02 move in R",
+  "value": 5.1
+ }
+}

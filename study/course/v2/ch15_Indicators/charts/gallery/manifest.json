@@ -1,0 +1,164 @@
+[
+ {
+  "file": "RSIdiv_15M_NIFTY_20261013.png",
+  "label": "RSI divergence",
+  "tf": "15 Min",
+  "date": "2026-10-13",
+  "outcome": "held",
+  "caption_mr": "NIFTY · तेजीचे (Bullish) RSI डायव्हर्जन्स (लागोपाठचे दोन पुश) · नंतर भावाने दोन पुशमधील टोक बंदाने तोडले: रचना वळली",
+  "badge_mr": "रचना वळली (Turned)"
+ },
+ {
+  "file": "RSIdiv_W_NIFTY_20260109.png",
+  "label": "RSI divergence",
+  "tf": "Weekly",
+  "date": "2026-01-09",
+  "outcome": "held",
+  "caption_mr": "NIFTY · मंदीचे (Bearish) RSI डायव्हर्जन्स (लागोपाठचे दोन पुश) · नंतर भावाने दोन पुशमधील टोक बंदाने तोडले: रचना वळली",
+  "badge_mr": "रचना वळली (Turned)"
+ },
+ {
+  "file": "RSIdiv_D_BANKNIFTY_20260825.png",
+  "label": "RSI divergence",
+  "tf": "Daily",
+  "date": "2026-08-25",
+  "outcome": "failed",
+  "caption_mr": "BANKNIFTY · तेजीचे (Bullish) RSI डायव्हर्जन्स (लागोपाठचे दोन पुश) · नंतर भाव पुश 2 च्या पलीकडे गेला: डायव्हर्जन्सने चाल थांबली नाही",
+  "badge_mr": "पुढे गेला (Overrun)"
+ },
+ {
+  "file": "RSIdiv_D_NIFTY_20260625.png",
+  "label": "RSI divergence",
+  "tf": "Daily",
+  "date": "2026-06-25",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · मंदीचे (Bearish) RSI डायव्हर्जन्स (लागोपाठचे दोन पुश) · नंतर भाव पुश 2 च्या पलीकडे गेला: डायव्हर्जन्सने चाल थांबली नाही",
+  "badge_mr": "पुढे गेला (Overrun)"
+ },
+ {
+  "file": "RSIdiv_15M_BANKNIFTY_20261007.png",
+  "label": "RSI divergence",
+  "tf": "15 Min",
+  "date": "2026-10-07",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · तेजीचे (Bullish) RSI डायव्हर्जन्स (लागोपाठचे दोन पुश) · नंतर भावाने दोन पुशमधील टोक बंदाने तोडले: रचना वळली",
+  "badge_mr": "रचना वळली (Turned)"
+ },
+ {
+  "file": "RSIdiv_W_BANKNIFTY_20260206.png",
+  "label": "RSI divergence",
+  "tf": "Weekly",
+  "date": "2026-02-06",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · मंदीचे (Bearish) RSI डायव्हर्जन्स (लागोपाठचे दोन पुश) · नंतर भावाने दोन पुशमधील टोक बंदाने तोडले: रचना वळली",
+  "badge_mr": "रचना वळली (Turned)"
+ },
+ {
+  "file": "RSIdiv_1H_BANKNIFTY_20260922.png",
+  "label": "RSI divergence",
+  "tf": "1 Hour",
+  "date": "2026-09-22",
+  "outcome": "failed",
+  "caption_mr": "BANKNIFTY · तेजीचे (Bullish) RSI डायव्हर्जन्स (लागोपाठचे दोन पुश) · नंतर भाव पुश 2 च्या पलीकडे गेला: डायव्हर्जन्सने चाल थांबली नाही",
+  "badge_mr": "पुढे गेला (Overrun)"
+ },
+ {
+  "file": "RSIdiv_15M_BANKNIFTY_20261009.png",
+  "label": "RSI divergence",
+  "tf": "15 Min",
+  "date": "2026-10-09",
+  "outcome": "failed",
+  "caption_mr": "BANKNIFTY · मंदीचे (Bearish) RSI डायव्हर्जन्स (लागोपाठचे दोन पुश) · नंतर भाव पुश 2 च्या पलीकडे गेला: डायव्हर्जन्सने चाल थांबली नाही",
+  "badge_mr": "पुढे गेला (Overrun)"
+ },
+ {
+  "file": "RSIdiv_W_NIFTY_20250411.png",
+  "label": "RSI divergence",
+  "tf": "Weekly",
+  "date": "2025-04-11",
+  "outcome": "held",
+  "caption_mr": "NIFTY · तेजीचे (Bullish) RSI डायव्हर्जन्स (लागोपाठचे दोन पुश) · नंतर भावाने दोन पुशमधील टोक बंदाने तोडले: रचना वळली",
+  "badge_mr": "रचना वळली (Turned)"
+ },
+ {
+  "file": "RSIdiv_1H_BANKNIFTY_20261001.png",
+  "label": "RSI divergence",
+  "tf": "1 Hour",
+  "date": "2026-10-01",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · मंदीचे (Bearish) RSI डायव्हर्जन्स (लागोपाठचे दोन पुश) · नंतर भावाने दोन पुशमधील टोक बंदाने तोडले: रचना वळली",
+  "badge_mr": "रचना वळली (Turned)"
+ },
+ {
+  "file": "MACD_D_NIFTY_20170901.png",
+  "label": "MACD zero line",
+  "tf": "Daily",
+  "date": "2017-09-01",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · MACD शून्यरेषेतून वर + रेझिस्टन्स ब्रेक · पुस्तकाच्या बाहेर पडण्याच्या नियमाने (MACD सिग्नल रेषेखाली) भाव एंट्रीपेक्षा खाली",
+  "badge_mr": "एंट्रीपेक्षा खाली (Below entry)"
+ },
+ {
+  "file": "MACD_D_NIFTY_20230906.png",
+  "label": "MACD zero line",
+  "tf": "Daily",
+  "date": "2023-09-06",
+  "outcome": "held",
+  "caption_mr": "NIFTY · MACD शून्यरेषेतून वर + रेझिस्टन्स ब्रेक · पुस्तकाच्या बाहेर पडण्याच्या नियमाने (MACD सिग्नल रेषेखाली) भाव एंट्रीपेक्षा वर",
+  "badge_mr": "एंट्रीपेक्षा वर (Above entry)"
+ },
+ {
+  "file": "MACD_D_BANKNIFTY_20161110.png",
+  "label": "MACD zero line",
+  "tf": "Daily",
+  "date": "2016-11-10",
+  "outcome": "failed",
+  "caption_mr": "BANKNIFTY · MACD शून्यरेषेतून वर + रेझिस्टन्स ब्रेक · पुस्तकाच्या बाहेर पडण्याच्या नियमाने (MACD सिग्नल रेषेखाली) भाव एंट्रीपेक्षा खाली",
+  "badge_mr": "एंट्रीपेक्षा खाली (Below entry)"
+ },
+ {
+  "file": "BB_D_NIFTY_20150716.png",
+  "label": "Bollinger squeeze",
+  "tf": "Daily",
+  "date": "2015-07-16",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · बँड आकुंचन (Squeeze) नंतर बँडबाहेर क्लोज · मधल्या EMA खाली क्लोज (पुस्तकाचा नियम) झाला तेव्हा भाव एंट्रीपेक्षा खाली",
+  "badge_mr": "एंट्रीपेक्षा खाली (Below entry)"
+ },
+ {
+  "file": "BB_D_NIFTY_20230526.png",
+  "label": "Bollinger squeeze",
+  "tf": "Daily",
+  "date": "2023-05-26",
+  "outcome": "held",
+  "caption_mr": "NIFTY · बँड आकुंचन (Squeeze) नंतर बँडबाहेर क्लोज · मधल्या EMA खाली क्लोज (पुस्तकाचा नियम) झाला तेव्हा भाव एंट्रीपेक्षा वर",
+  "badge_mr": "एंट्रीपेक्षा वर (Above entry)"
+ },
+ {
+  "file": "BB_D_BANKNIFTY_20190109.png",
+  "label": "Bollinger squeeze",
+  "tf": "Daily",
+  "date": "2019-01-09",
+  "outcome": "failed",
+  "caption_mr": "BANKNIFTY · बँड आकुंचन (Squeeze) नंतर बँडबाहेर क्लोज · मधल्या EMA खाली क्लोज (पुस्तकाचा नियम) झाला तेव्हा भाव एंट्रीपेक्षा खाली",
+  "badge_mr": "एंट्रीपेक्षा खाली (Below entry)"
+ },
+ {
+  "file": "STOCH_15M_NIFTY_20260812.png",
+  "label": "Stochastic",
+  "tf": "15 Min",
+  "date": "2026-08-12",
+  "outcome": "held",
+  "caption_mr": "NIFTY · रेंजमध्ये स्टोकॅस्टिक ओव्हरसोल्डमधून बाहेर (पुस्तक: रेंजमध्ये ऑसिलेटर) · पुस्तकाच्या बाहेर पडण्याच्या नियमाने भाव एंट्रीपेक्षा वर",
+  "badge_mr": "एंट्रीपेक्षा वर (Above entry)"
+ },
+ {
+  "file": "STOCH_1H_BANKNIFTY_20260724.png",
+  "label": "Stochastic",
+  "tf": "1 Hour",
+  "date": "2026-07-24",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · रेंजमध्ये स्टोकॅस्टिक ओव्हरसोल्डमधून बाहेर (पुस्तक: रेंजमध्ये ऑसिलेटर) · पुस्तकाच्या बाहेर पडण्याच्या नियमाने भाव एंट्रीपेक्षा वर",
+  "badge_mr": "एंट्रीपेक्षा वर (Above entry)"
+ }
+]

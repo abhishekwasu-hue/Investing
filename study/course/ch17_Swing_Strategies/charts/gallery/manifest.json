@@ -1,0 +1,154 @@
+[
+ {
+  "file": "SD_BANKNIFTY_D_20180725.png",
+  "label": "Supply / Demand",
+  "tf": "Daily",
+  "date": "2018-07-25",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · DBR क्षेत्रात पहिला परतावा, कलाच्या दिशेने · आधी +2R गाठले"
+ },
+ {
+  "file": "SD_NIFTY_D_20250520.png",
+  "label": "Supply / Demand",
+  "tf": "Daily",
+  "date": "2025-05-20",
+  "outcome": "held",
+  "caption_mr": "NIFTY · DBR क्षेत्रात पहिला परतावा, कलाच्या दिशेने · आधी +2R गाठले"
+ },
+ {
+  "file": "SD_BANKNIFTY_W_20211001.png",
+  "label": "Supply / Demand",
+  "tf": "Weekly",
+  "date": "2021-10-01",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · RBR क्षेत्रात पहिला परतावा, कलाच्या दिशेने · आधी +2R गाठले"
+ },
+ {
+  "file": "SD_NIFTY_D_20240429.png",
+  "label": "Supply / Demand",
+  "tf": "Daily",
+  "date": "2024-04-29",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · RBR क्षेत्रात पहिला परतावा, कलाच्या दिशेने · आधी स्टॉप लागला"
+ },
+ {
+  "file": "SPRING_BANKNIFTY_D_20231009.png",
+  "label": "Spring",
+  "tf": "Daily",
+  "date": "2023-10-09",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · रेंजखाली खोटा ब्रेक, परत आत क्लोज (Spring) · आधी +2R गाठले"
+ },
+ {
+  "file": "SPRING_NIFTY_D_20220930.png",
+  "label": "Spring",
+  "tf": "Daily",
+  "date": "2022-09-30",
+  "outcome": "held",
+  "caption_mr": "NIFTY · रेंजखाली खोटा ब्रेक, परत आत क्लोज (Spring) · आधी +2R गाठले"
+ },
+ {
+  "file": "SPRING_BANKNIFTY_W_20190823.png",
+  "label": "Spring",
+  "tf": "Weekly",
+  "date": "2019-08-23",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · रेंजखाली खोटा ब्रेक, परत आत क्लोज (Spring) · आधी +2R गाठले"
+ },
+ {
+  "file": "SPRING_NIFTY_D_20220511.png",
+  "label": "Spring",
+  "tf": "Daily",
+  "date": "2022-05-11",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · रेंजखाली खोटा ब्रेक, परत आत क्लोज (Spring) · आधी स्टॉप लागला"
+ },
+ {
+  "file": "W3_NIFTY_W_20230630.png",
+  "label": "Wave 3",
+  "tf": "Weekly",
+  "date": "2023-06-30",
+  "outcome": "held",
+  "caption_mr": "NIFTY · वेव्ह 2 नंतर वेव्ह 1 चे टोक मोडले (Wave-3 entry) · आधी +2R गाठले"
+ },
+ {
+  "file": "W3_BANKNIFTY_D_20171025.png",
+  "label": "Wave 3",
+  "tf": "Daily",
+  "date": "2017-10-25",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · वेव्ह 2 नंतर वेव्ह 1 चे टोक मोडले (Wave-3 entry) · आधी +2R गाठले"
+ },
+ {
+  "file": "W3_NIFTY_D_20240603.png",
+  "label": "Wave 3",
+  "tf": "Daily",
+  "date": "2024-06-03",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · वेव्ह 2 नंतर वेव्ह 1 चे टोक मोडले (Wave-3 entry) · आधी स्टॉप लागला"
+ },
+ {
+  "file": "CW_BANKNIFTY_D_20171006.png",
+  "label": "C-wave",
+  "tf": "Daily",
+  "date": "2017-10-06",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · A-B-C करेक्शनचा शेवट, C ≈ A, कमिटमेंट कँडल · आधी +2R गाठले"
+ },
+ {
+  "file": "CW_NIFTY_W_20220701.png",
+  "label": "C-wave",
+  "tf": "Weekly",
+  "date": "2022-07-01",
+  "outcome": "held",
+  "caption_mr": "NIFTY · A-B-C करेक्शनचा शेवट, C ≈ A, कमिटमेंट कँडल · आधी +2R गाठले"
+ },
+ {
+  "file": "CW_NIFTY_D_20181012.png",
+  "label": "C-wave",
+  "tf": "Daily",
+  "date": "2018-10-12",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · A-B-C करेक्शनचा शेवट, C ≈ A, कमिटमेंट कँडल · आधी स्टॉप लागला"
+ },
+ {
+  "file": "PB_BANKNIFTY_D_20230907.png",
+  "label": "Pullback + commitment",
+  "tf": "Daily",
+  "date": "2023-09-07",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · कल → क्षेत्र → करेक्शन → कमिटमेंट कँडल · आधी +2R गाठले"
+ },
+ {
+  "file": "PB_NIFTY_W_20231110.png",
+  "label": "Pullback + commitment",
+  "tf": "Weekly",
+  "date": "2023-11-10",
+  "outcome": "held",
+  "caption_mr": "NIFTY · कल → क्षेत्र → करेक्शन → कमिटमेंट कँडल · आधी +2R गाठले"
+ },
+ {
+  "file": "PB_NIFTY_D_20241209.png",
+  "label": "Pullback + commitment",
+  "tf": "Daily",
+  "date": "2024-12-09",
+  "outcome": "held",
+  "caption_mr": "NIFTY · कल → क्षेत्र → करेक्शन → कमिटमेंट कँडल · आधी +2R गाठले"
+ },
+ {
+  "file": "PB_BANKNIFTY_W_20250207.png",
+  "label": "Pullback + commitment",
+  "tf": "Weekly",
+  "date": "2025-02-07",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · कल → क्षेत्र → करेक्शन → कमिटमेंट कँडल · आधी +2R गाठले"
+ },
+ {
+  "file": "PB_BANKNIFTY_D_20251222.png",
+  "label": "Pullback + commitment",
+  "tf": "Daily",
+  "date": "2025-12-22",
+  "outcome": "failed",
+  "caption_mr": "BANKNIFTY · कल → क्षेत्र → करेक्शन → कमिटमेंट कँडल · आधी स्टॉप लागला"
+ }
+]

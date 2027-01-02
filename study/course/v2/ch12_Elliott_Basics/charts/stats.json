@@ -1,0 +1,20 @@
+{
+ "n_impulses": 27,
+ "r2_median": 0.67,
+ "r4_median": 0.347,
+ "x3_median": 2.129,
+ "r2_in_50_786": 0.556,
+ "r4_in_236_50": 0.852,
+ "r4_in_236_382": 0.519,
+ "r4_in_382_618": 0.444,
+ "starts": 109,
+ "completed": 27,
+ "overlap": 68,
+ "completed_pct": 0.248,
+ "overlap_pct": 0.624,
+ "swing_source": "swings2 D1/D2 calibration (k from swings2/settings.py, sigma = own median bar range)",
+ "by_degree": {
+  "1": 18,
+  "2": 9
+ }
+}

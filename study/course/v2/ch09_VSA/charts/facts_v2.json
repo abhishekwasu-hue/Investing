@@ -1,0 +1,306 @@
+{
+ "stats_nifty_fut_daily": {
+  "No demand": {
+   "confirmed": 46,
+   "failed": 139
+  },
+  "Test": {
+   "confirmed": 35,
+   "failed": 32
+  },
+  "Effort no result (down)": {
+   "confirmed": 16,
+   "failed": 23
+  },
+  "Effort no result (up)": {
+   "confirmed": 7,
+   "failed": 22
+  },
+  "Falling pressure": {
+   "confirmed": 10,
+   "failed": 16
+  },
+  "No supply": {
+   "confirmed": 7,
+   "failed": 11
+  },
+  "Absorption": {
+   "confirmed": 7,
+   "failed": 4
+  },
+  "Reverse up-thrust": {
+   "confirmed": 6,
+   "failed": 5
+  },
+  "Up-thrust": {
+   "confirmed": 2,
+   "failed": 7
+  },
+  "Stopping volume": {
+   "confirmed": 4,
+   "failed": 4
+  },
+  "Shake-out": {
+   "confirmed": 5,
+   "failed": 3
+  },
+  "Selling climax": {
+   "confirmed": 1,
+   "failed": 6
+  },
+  "Buying climax": {
+   "confirmed": 1,
+   "failed": 2
+  }
+ },
+ "stats_range": [
+  "2018-12-03",
+  "2024-03-28"
+ ],
+ "setting": {
+  "swing_scale": {
+   "NIFTY_FUT_D": 2.0,
+   "NIFTY_FUT_5M": 2.0,
+   "BANKNIFTY_FUT_5M_v": 2.0
+  },
+  "outcome_bars": 10,
+  "outcome_atr": 1.0
+ },
+ "muhurat_dropped": [
+  "2019-10-27",
+  "2020-02-01",
+  "2020-11-14",
+  "2023-11-12",
+  "2024-01-20",
+  "2024-03-02"
+ ],
+ "concept": {
+  "background": {
+   "sig": "Up-thrust",
+   "ds": "NIFTY_FUT_D",
+   "date": "2022-09-15 00:00",
+   "outcome": "held",
+   "bars": 1,
+   "spread": "wide",
+   "volume": "high",
+   "close": "low",
+   "cl": 0.11,
+   "high": 18099,
+   "low": 17866,
+   "close_px": 17892,
+   "vol": 215633,
+   "lowv2": false,
+   "no_demand_before": "2022-09-12"
+  },
+  "nd": {
+   "sig": "No demand",
+   "ds": "NIFTY_FUT_D",
+   "date": "2024-01-15 00:00",
+   "outcome": "held",
+   "bars": 2,
+   "spread": "narrow",
+   "volume": "low",
+   "close": "high",
+   "cl": 0.89,
+   "high": 22150,
+   "low": 21995,
+   "close_px": 22133,
+   "vol": 103458,
+   "lowv2": true
+  },
+  "ns": {
+   "sig": "No supply",
+   "ds": "NIFTY_FUT_D",
+   "date": "2024-01-25 00:00",
+   "outcome": "held",
+   "bars": 1,
+   "spread": "narrow",
+   "volume": "low",
+   "close": "low",
+   "cl": 0.36,
+   "high": 21474,
+   "low": 21243,
+   "close_px": 21325,
+   "vol": 145154,
+   "lowv2": true
+  },
+  "test": {
+   "sig": "Test",
+   "ds": "NIFTY_FUT_D",
+   "date": "2024-03-26 00:00",
+   "outcome": "held",
+   "bars": 2,
+   "spread": "wide",
+   "volume": "low",
+   "close": "high",
+   "cl": 0.8,
+   "high": 22150,
+   "low": 21850,
+   "close_px": 22089,
+   "vol": 131913,
+   "lowv2": true
+  },
+  "ut": {
+   "sig": "Up-thrust",
+   "ds": "NIFTY_FUT_D",
+   "date": "2022-09-15 00:00",
+   "outcome": "held",
+   "bars": 1,
+   "spread": "wide",
+   "volume": "high",
+   "close": "low",
+   "cl": 0.11,
+   "high": 18099,
+   "low": 17866,
+   "close_px": 17892,
+   "vol": 215633,
+   "lowv2": false
+  },
+  "rut": {
+   "sig": "Reverse up-thrust",
+   "ds": "NIFTY_FUT_D",
+   "date": "2021-07-28 00:00",
+   "outcome": "held",
+   "bars": 3,
+   "spread": "ultra",
+   "volume": "ultra",
+   "close": "high",
+   "cl": 0.75,
+   "high": 15775,
+   "low": 15510,
+   "close_px": 15709,
+   "vol": 177810,
+   "lowv2": false
+  },
+  "sv": {
+   "sig": "Stopping volume",
+   "ds": "NIFTY_FUT_D",
+   "date": "2023-02-27 00:00",
+   "outcome": "held",
+   "bars": 4,
+   "spread": "narrow",
+   "volume": "ultra",
+   "close": "high",
+   "cl": 0.65,
+   "high": 17555,
+   "low": 17392,
+   "close_px": 17498,
+   "vol": 173295,
+   "lowv2": false
+  },
+  "bc": {
+   "sig": "Buying climax",
+   "ds": "NIFTY_FUT_D",
+   "date": "2023-08-24 00:00",
+   "outcome": "held",
+   "bars": 1,
+   "spread": "ultra",
+   "volume": "ultra",
+   "close": "low",
+   "cl": 0.1,
+   "high": 19575,
+   "low": 19376,
+   "close_px": 19396,
+   "vol": 124939,
+   "lowv2": false
+  },
+  "so": {
+   "sig": "Shake-out",
+   "ds": "NIFTY_FUT_D",
+   "date": "2021-02-26 00:00",
+   "outcome": "held",
+   "bars": 2,
+   "spread": "wide",
+   "volume": "ultra",
+   "close": "low",
+   "cl": 0.13,
+   "high": 14950,
+   "low": 14522,
+   "close_px": 14578,
+   "vol": 350548,
+   "lowv2": false
+  },
+  "fp": {
+   "sig": "Falling pressure",
+   "ds": "NIFTY_FUT_5M",
+   "date": "2026-10-09 13:00",
+   "outcome": "held",
+   "bars": 8,
+   "spread": "ultra",
+   "volume": "low",
+   "close": "low",
+   "cl": 0.14,
+   "high": 22598,
+   "low": 22561,
+   "close_px": 22566,
+   "vol": 13000,
+   "lowv2": true
+  },
+  "abs": {
+   "sig": "Absorption",
+   "ds": "NIFTY_FUT_D",
+   "date": "2023-06-28 00:00",
+   "outcome": "held",
+   "bars": 1,
+   "spread": "wide",
+   "volume": "high",
+   "close": "high",
+   "cl": 0.73,
+   "high": 19010,
+   "low": 18845,
+   "close_px": 18966,
+   "vol": 127163,
+   "lowv2": false
+  },
+  "evr": {
+   "sig": "Effort no result (up)",
+   "ds": "NIFTY_FUT_5M",
+   "date": "2026-10-13 09:45",
+   "outcome": "held",
+   "bars": 10,
+   "spread": "narrow",
+   "volume": "ultra",
+   "close": "low",
+   "cl": 0.39,
+   "high": 22665,
+   "low": 22627,
+   "close_px": 22642,
+   "vol": 121550,
+   "lowv2": false
+  },
+  "sc": {
+   "bar": "2020-03-13",
+   "detected": true,
+   "spread": "ultra",
+   "volume": "ultra",
+   "close": "high",
+   "cl": 0.87,
+   "low": 8299,
+   "close_px": 9898,
+   "vol": 688261,
+   "vol_max_all": true,
+   "low_0323": 7551,
+   "vol_0323_vs_0313": "lower",
+   "low_0324": 7526,
+   "vw_0323": "low"
+  }
+ },
+ "gallery": {
+  "n": 25,
+  "failed": 13,
+  "by_label": {
+   "No demand": 2,
+   "No supply": 2,
+   "Test": 2,
+   "Up-thrust": 2,
+   "Reverse up-thrust": 2,
+   "Stopping volume": 2,
+   "Selling climax": 2,
+   "Buying climax": 1,
+   "Shake-out": 2,
+   "Falling pressure": 2,
+   "Absorption": 2,
+   "Effort vs result": 4
+  }
+ }
+}

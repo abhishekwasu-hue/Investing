@@ -1,0 +1,146 @@
+[
+ {
+  "file": "RSIdiv_D_NIFTY_20190823.png",
+  "label": "RSI divergence",
+  "tf": "Daily",
+  "date": "2019-08-23",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · तेजीचे (Bullish) RSI डायव्हर्जन्स · भावाने टोक मोडले, संकेत फसला (Failed)"
+ },
+ {
+  "file": "RSIdiv_D_BANKNIFTY_20160229.png",
+  "label": "RSI divergence",
+  "tf": "Daily",
+  "date": "2016-02-29",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · तेजीचे (Bullish) RSI डायव्हर्जन्स · स्विंग पक्का झाल्यावर भाव 2 ATR पुढे गेला"
+ },
+ {
+  "file": "RSIdiv_D_NIFTY_20200120.png",
+  "label": "RSI divergence",
+  "tf": "Daily",
+  "date": "2020-01-20",
+  "outcome": "held",
+  "caption_mr": "NIFTY · मंदीचे (Bearish) RSI डायव्हर्जन्स · स्विंग पक्का झाल्यावर भाव 2 ATR पुढे गेला"
+ },
+ {
+  "file": "RSIdiv_D_BANKNIFTY_20190418.png",
+  "label": "RSI divergence",
+  "tf": "Daily",
+  "date": "2019-04-18",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · मंदीचे (Bearish) RSI डायव्हर्जन्स · स्विंग पक्का झाल्यावर भाव 2 ATR पुढे गेला"
+ },
+ {
+  "file": "RSIdiv_1H_BANKNIFTY_20260819.png",
+  "label": "RSI divergence",
+  "tf": "1 Hour",
+  "date": "2026-08-19",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · तेजीचे (Bullish) RSI डायव्हर्जन्स · स्विंग पक्का झाल्यावर भाव 2 ATR पुढे गेला"
+ },
+ {
+  "file": "RSIdiv_15M_NIFTY_20260922.png",
+  "label": "RSI divergence",
+  "tf": "15 Min",
+  "date": "2026-09-22",
+  "outcome": "held",
+  "caption_mr": "NIFTY · मंदीचे (Bearish) RSI डायव्हर्जन्स · स्विंग पक्का झाल्यावर भाव 2 ATR पुढे गेला"
+ },
+ {
+  "file": "RSIdiv_W_BANKNIFTY_20240927.png",
+  "label": "RSI divergence",
+  "tf": "Weekly",
+  "date": "2024-09-27",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · मंदीचे (Bearish) RSI डायव्हर्जन्स · स्विंग पक्का झाल्यावर भाव 2 ATR पुढे गेला"
+ },
+ {
+  "file": "RSIdiv_D_NIFTY_20160715.png",
+  "label": "RSI divergence",
+  "tf": "Daily",
+  "date": "2016-07-15",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · मंदीचे (Bearish) RSI डायव्हर्जन्स · भावाने टोक मोडले, संकेत फसला (Failed)"
+ },
+ {
+  "file": "RSIdiv_D_NIFTY_20260201.png",
+  "label": "RSI divergence",
+  "tf": "Daily",
+  "date": "2026-02-01",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · तेजीचे (Bullish) RSI डायव्हर्जन्स · भावाने टोक मोडले, संकेत फसला (Failed)"
+ },
+ {
+  "file": "RSIdiv_15M_NIFTY_20260925.png",
+  "label": "RSI divergence",
+  "tf": "15 Min",
+  "date": "2026-09-25",
+  "outcome": "held",
+  "caption_mr": "NIFTY · तेजीचे (Bullish) RSI डायव्हर्जन्स · स्विंग पक्का झाल्यावर भाव 2 ATR पुढे गेला"
+ },
+ {
+  "file": "MACD_D_NIFTY_20201006.png",
+  "label": "MACD zero line",
+  "tf": "Daily",
+  "date": "2020-10-06",
+  "outcome": "held",
+  "caption_mr": "NIFTY · MACD शून्य रेषा (Zero line) + रेंज ब्रेक · भाव 2 ATR पुढे गेला"
+ },
+ {
+  "file": "MACD_D_BANKNIFTY_20231129.png",
+  "label": "MACD zero line",
+  "tf": "Daily",
+  "date": "2023-11-29",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · MACD शून्य रेषा (Zero line) + रेंज ब्रेक · भाव 2 ATR पुढे गेला"
+ },
+ {
+  "file": "MACD_D_BANKNIFTY_20240221.png",
+  "label": "MACD zero line",
+  "tf": "Daily",
+  "date": "2024-02-21",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · MACD शून्य रेषा (Zero line) + रेंज ब्रेक · भाव 2 ATR पुढे गेला"
+ },
+ {
+  "file": "BB_D_BANKNIFTY_20170425.png",
+  "label": "Bollinger squeeze",
+  "tf": "Daily",
+  "date": "2017-04-25",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · बँड आकुंचन (Squeeze) नंतर बँडबाहेर क्लोज · भाव 2 ATR पुढे गेला"
+ },
+ {
+  "file": "BB_D_NIFTY_20230628.png",
+  "label": "Bollinger squeeze",
+  "tf": "Daily",
+  "date": "2023-06-28",
+  "outcome": "held",
+  "caption_mr": "NIFTY · बँड आकुंचन (Squeeze) नंतर बँडबाहेर क्लोज · भाव 2 ATR पुढे गेला"
+ },
+ {
+  "file": "BB_D_NIFTY_20240726.png",
+  "label": "Bollinger squeeze",
+  "tf": "Daily",
+  "date": "2024-07-26",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · बँड आकुंचन (Squeeze) नंतर बँडबाहेर क्लोज · ब्रेक फसला, भाव परत आत आला"
+ },
+ {
+  "file": "STOCH_D_NIFTY_20240321.png",
+  "label": "Stochastic",
+  "tf": "Daily",
+  "date": "2024-03-21",
+  "outcome": "held",
+  "caption_mr": "NIFTY · स्टोकॅस्टिक ओव्हरसोल्डमधून बाहेर, 50 SMA वरचा कल · भाव 2 ATR वर गेला"
+ },
+ {
+  "file": "STOCH_D_BANKNIFTY_20191212.png",
+  "label": "Stochastic",
+  "tf": "Daily",
+  "date": "2019-12-12",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · स्टोकॅस्टिक ओव्हरसोल्डमधून बाहेर, 50 SMA वरचा कल · भाव 2 ATR वर गेला"
+ }
+]

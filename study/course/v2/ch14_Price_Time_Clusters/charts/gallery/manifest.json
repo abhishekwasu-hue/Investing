@@ -1,0 +1,567 @@
+[
+ {
+  "start": "2015-08-25 00:00",
+  "start_px": 7668,
+  "end": "2015-08-28 00:00",
+  "end_px": 8092,
+  "zone": [
+   8085,
+   8176
+  ],
+  "n_levels": 3,
+  "n_sources": 3,
+  "members": [
+   [
+    8109,
+    "0.618 x leg 2"
+   ],
+   [
+    8145,
+    "50.0% of the impulse"
+   ],
+   [
+    8153,
+    "1.618 x leg 1"
+   ]
+  ],
+  "outcome": "held",
+  "time_hits": [
+   "13 bars from pivot -2"
+  ],
+  "bars": 3,
+  "file": "CL_D_20150825_0.png",
+  "label": "Cluster",
+  "tf": "Daily",
+  "date": "2015-08-25 00:00",
+  "degree": 1,
+  "sym": "NIFTY",
+  "badge_mr": "क्षेत्र टिकले (Held)",
+  "caption_mr": "NIFTY · दैनिक · 3 पातळ्या, 3 मोजमापे: क्षेत्र 8,085-8,176; स्विंग 8,092 वर क्षेत्रातच संपला; वेळेच्या 1 खुणाही जवळ (स्विंग D1)"
+ },
+ {
+  "start": "2018-02-02 00:00",
+  "start_px": 11171,
+  "end": "2018-03-23 00:00",
+  "end_px": 9952,
+  "zone": [
+   9375,
+   9590
+  ],
+  "n_levels": 2,
+  "n_sources": 2,
+  "members": [
+   [
+    9432,
+    "1.618 x leg 1"
+   ],
+   [
+    9533,
+    "50.0% of the impulse"
+   ]
+  ],
+  "outcome": "failed",
+  "time_hits": [],
+  "bars": 7,
+  "file": "CL_W_20180202_1.png",
+  "label": "Cluster",
+  "tf": "Weekly",
+  "date": "2018-02-02 00:00",
+  "degree": 1,
+  "sym": "NIFTY",
+  "badge_mr": "क्षेत्र गाठले नाही (Missed)",
+  "caption_mr": "NIFTY · साप्ताहिक · 2 पातळ्या, 2 मोजमापे: क्षेत्र 9,375-9,590; भाव क्षेत्रापर्यंत न पोहोचता 9,952 वर वळला (स्विंग D1)"
+ },
+ {
+  "start": "2026-08-14 10:30",
+  "start_px": 24297,
+  "end": "2026-08-14 14:00",
+  "end_px": 24405,
+  "zone": [
+   24383,
+   24407
+  ],
+  "n_levels": 3,
+  "n_sources": 3,
+  "members": [
+   [
+    24390,
+    "78.6% of the impulse"
+   ],
+   [
+    24399,
+    "0.618 x leg 2"
+   ],
+   [
+    24400,
+    "1.0 x leg 1"
+   ]
+  ],
+  "outcome": "held",
+  "time_hits": [
+   "13 bars from pivot -1"
+  ],
+  "bars": 14,
+  "file": "CL_15M_20260814_2.png",
+  "label": "Cluster",
+  "tf": "15 Min",
+  "date": "2026-08-14 10:30",
+  "degree": 1,
+  "sym": "NIFTY",
+  "badge_mr": "क्षेत्र टिकले (Held)",
+  "caption_mr": "NIFTY · 15 मिनिट · 3 पातळ्या, 3 मोजमापे: क्षेत्र 24,383-24,407; स्विंग 24,405 वर क्षेत्रातच संपला; वेळेच्या 1 खुणाही जवळ (स्विंग D1)"
+ },
+ {
+  "start": "2015-05-07 00:00",
+  "start_px": 7997,
+  "end": "2015-05-22 00:00",
+  "end_px": 8489,
+  "zone": [
+   8292,
+   8381
+  ],
+  "n_levels": 2,
+  "n_sources": 2,
+  "members": [
+   [
+    8321,
+    "38.2% of the impulse"
+   ],
+   [
+    8353,
+    "0.618 x leg 1"
+   ]
+  ],
+  "outcome": "failed",
+  "time_hits": [],
+  "bars": 11,
+  "file": "CL_D_20150507_3.png",
+  "label": "Cluster",
+  "tf": "Daily",
+  "date": "2015-05-07 00:00",
+  "degree": 1,
+  "sym": "NIFTY",
+  "badge_mr": "क्षेत्र तुटले (Failed)",
+  "caption_mr": "NIFTY · दैनिक · 2 पातळ्या, 2 मोजमापे: क्षेत्र 8,292-8,381; भाव क्षेत्र ओलांडून 8,489 पर्यंत गेला (स्विंग D1)"
+ },
+ {
+  "start": "2018-08-31 00:00",
+  "start_px": 28389,
+  "end": "2018-10-12 00:00",
+  "end_px": 24240,
+  "zone": [
+   24196,
+   24776
+  ],
+  "n_levels": 2,
+  "n_sources": 2,
+  "members": [
+   [
+    24342,
+    "1.0 x leg 1"
+   ],
+   [
+    24629,
+    "78.6% of the impulse"
+   ]
+  ],
+  "outcome": "held",
+  "time_hits": [],
+  "bars": 6,
+  "file": "CL_W_20180831_4.png",
+  "label": "Cluster",
+  "tf": "Weekly",
+  "date": "2018-08-31 00:00",
+  "degree": 1,
+  "sym": "BANKNIFTY",
+  "badge_mr": "क्षेत्र टिकले (Held)",
+  "caption_mr": "BANKNIFTY · साप्ताहिक · 2 पातळ्या, 2 मोजमापे: क्षेत्र 24,196-24,776; स्विंग 24,240 वर क्षेत्रातच संपला (स्विंग D1)"
+ },
+ {
+  "start": "2026-07-13 12:15",
+  "start_px": 24260,
+  "end": "2026-07-15 12:15",
+  "end_px": 24011,
+  "zone": [
+   24017,
+   24070
+  ],
+  "n_levels": 2,
+  "n_sources": 2,
+  "members": [
+   [
+    24032,
+    "1.0 x leg 1"
+   ],
+   [
+    24056,
+    "78.6% of the impulse"
+   ]
+  ],
+  "outcome": "failed",
+  "time_hits": [
+   "13 bars from pivot -1"
+  ],
+  "bars": 14,
+  "file": "CL_1H_20260713_5.png",
+  "label": "Cluster",
+  "tf": "1 Hour",
+  "date": "2026-07-13 12:15",
+  "degree": 1,
+  "sym": "NIFTY",
+  "badge_mr": "क्षेत्र तुटले (Failed)",
+  "caption_mr": "NIFTY · 1 तास · 2 पातळ्या, 2 मोजमापे: क्षेत्र 24,017-24,070; भाव क्षेत्र ओलांडून 24,011 पर्यंत गेला (स्विंग D1)"
+ },
+ {
+  "start": "2019-01-09 00:00",
+  "start_px": 27754,
+  "end": "2019-01-29 00:00",
+  "end_px": 26442,
+  "zone": [
+   26241,
+   26498
+  ],
+  "n_levels": 2,
+  "n_sources": 2,
+  "members": [
+   [
+    26316,
+    "1.0 x leg 1"
+   ],
+   [
+    26422,
+    "61.8% of the impulse"
+   ]
+  ],
+  "outcome": "held",
+  "time_hits": [
+   "13 bars from pivot -1",
+   "34 bars from pivot -2"
+  ],
+  "bars": 14,
+  "file": "CL_D_20190109_6.png",
+  "label": "Cluster",
+  "tf": "Daily",
+  "date": "2019-01-09 00:00",
+  "degree": 1,
+  "sym": "BANKNIFTY",
+  "badge_mr": "क्षेत्र टिकले (Held)",
+  "caption_mr": "BANKNIFTY · दैनिक · 2 पातळ्या, 2 मोजमापे: क्षेत्र 26,241-26,498; स्विंग 26,442 वर क्षेत्रातच संपला; वेळेच्या 2 खुणाही जवळ (स्विंग D1)"
+ },
+ {
+  "start": "2026-07-15 12:45",
+  "start_px": 24011,
+  "end": "2026-07-16 11:00",
+  "end_px": 24186,
+  "zone": [
+   24125,
+   24147
+  ],
+  "n_levels": 2,
+  "n_sources": 2,
+  "members": [
+   [
+    24132,
+    "0.618 x leg 1"
+   ],
+   [
+    24140,
+    "61.8% of the impulse"
+   ]
+  ],
+  "outcome": "failed",
+  "time_hits": [],
+  "bars": 18,
+  "file": "CL_15M_20260715_7.png",
+  "label": "Cluster",
+  "tf": "15 Min",
+  "date": "2026-07-15 12:45",
+  "degree": 1,
+  "sym": "NIFTY",
+  "badge_mr": "क्षेत्र तुटले (Failed)",
+  "caption_mr": "NIFTY · 15 मिनिट · 2 पातळ्या, 2 मोजमापे: क्षेत्र 24,125-24,147; भाव क्षेत्र ओलांडून 24,186 पर्यंत गेला (स्विंग D1)"
+ },
+ {
+  "start": "2026-10-07 11:00",
+  "start_px": 55341,
+  "end": "2026-10-07 13:00",
+  "end_px": 54801,
+  "zone": [
+   54751,
+   54812
+  ],
+  "n_levels": 2,
+  "n_sources": 2,
+  "members": [
+   [
+    54776,
+    "1.0 x leg 1"
+   ],
+   [
+    54787,
+    "78.6% of the impulse"
+   ]
+  ],
+  "outcome": "held",
+  "time_hits": [
+   "13 bars from pivot -2"
+  ],
+  "bars": 8,
+  "file": "CL_15M_20261007_8.png",
+  "label": "Cluster",
+  "tf": "15 Min",
+  "date": "2026-10-07 11:00",
+  "degree": 1,
+  "sym": "BANKNIFTY",
+  "badge_mr": "क्षेत्र टिकले (Held)",
+  "caption_mr": "BANKNIFTY · 15 मिनिट · 2 पातळ्या, 2 मोजमापे: क्षेत्र 54,751-54,812; स्विंग 54,801 वर क्षेत्रातच संपला; वेळेच्या 1 खुणाही जवळ (स्विंग D1)"
+ },
+ {
+  "start": "2019-05-31 00:00",
+  "start_px": 31784,
+  "end": "2019-08-23 00:00",
+  "end_px": 26561,
+  "zone": [
+   27446,
+   28201
+  ],
+  "n_levels": 3,
+  "n_sources": 3,
+  "members": [
+   [
+    27635,
+    "1.0 x leg 1"
+   ],
+   [
+    27737,
+    "1.0 x leg 2"
+   ],
+   [
+    28012,
+    "50.0% of the impulse"
+   ]
+  ],
+  "outcome": "failed",
+  "time_hits": [
+   "13 bars from pivot -1"
+  ],
+  "bars": 12,
+  "file": "CL_W_20190531_9.png",
+  "label": "Cluster",
+  "tf": "Weekly",
+  "date": "2019-05-31 00:00",
+  "degree": 1,
+  "sym": "BANKNIFTY",
+  "badge_mr": "क्षेत्र तुटले (Failed)",
+  "caption_mr": "BANKNIFTY · साप्ताहिक · 3 पातळ्या, 3 मोजमापे: क्षेत्र 27,446-28,201; भाव क्षेत्र ओलांडून 26,561 पर्यंत गेला (स्विंग D1)"
+ },
+ {
+  "start": "2015-05-07 00:00",
+  "start_px": 17247,
+  "end": "2015-06-01 00:00",
+  "end_px": 18832,
+  "zone": [
+   18490,
+   18751
+  ],
+  "n_levels": 3,
+  "n_sources": 3,
+  "members": [
+   [
+    18565,
+    "1.0 x leg 1"
+   ],
+   [
+    18655,
+    "78.6% of the impulse"
+   ],
+   [
+    18677,
+    "0.618 x leg 2"
+   ]
+  ],
+  "outcome": "failed",
+  "time_hits": [],
+  "bars": 17,
+  "file": "CL_D_20150507_10.png",
+  "label": "Cluster",
+  "tf": "Daily",
+  "date": "2015-05-07 00:00",
+  "degree": 1,
+  "sym": "BANKNIFTY",
+  "badge_mr": "क्षेत्र तुटले (Failed)",
+  "caption_mr": "BANKNIFTY · दैनिक · 3 पातळ्या, 3 मोजमापे: क्षेत्र 18,490-18,751; भाव क्षेत्र ओलांडून 18,832 पर्यंत गेला (स्विंग D1)"
+ },
+ {
+  "start": "2026-08-11 09:15",
+  "start_px": 57158,
+  "end": "2026-08-12 15:15",
+  "end_px": 57886,
+  "zone": [
+   57574,
+   57649
+  ],
+  "n_levels": 2,
+  "n_sources": 2,
+  "members": [
+   [
+    57606,
+    "0.618 x leg 1"
+   ],
+   [
+    57617,
+    "50.0% of the impulse"
+   ]
+  ],
+  "outcome": "failed",
+  "time_hits": [
+   "13 bars from pivot -1"
+  ],
+  "bars": 13,
+  "file": "CL_1H_20260811_11.png",
+  "label": "Cluster",
+  "tf": "1 Hour",
+  "date": "2026-08-11 09:15",
+  "degree": 1,
+  "sym": "BANKNIFTY",
+  "badge_mr": "क्षेत्र तुटले (Failed)",
+  "caption_mr": "BANKNIFTY · 1 तास · 2 पातळ्या, 2 मोजमापे: क्षेत्र 57,574-57,649; भाव क्षेत्र ओलांडून 57,886 पर्यंत गेला (स्विंग D1)"
+ },
+ {
+  "start": "2026-08-03 15:15",
+  "start_px": 58248,
+  "end": "2026-08-04 13:45",
+  "end_px": 57353,
+  "zone": [
+   57669,
+   57714
+  ],
+  "n_levels": 2,
+  "n_sources": 2,
+  "members": [
+   [
+    57683,
+    "38.2% of the impulse"
+   ],
+   [
+    57701,
+    "1.0 x leg 1"
+   ]
+  ],
+  "outcome": "failed",
+  "time_hits": [
+   "89 bars from pivot -2"
+  ],
+  "bars": 19,
+  "file": "CL_15M_20260803_12.png",
+  "label": "Cluster",
+  "tf": "15 Min",
+  "date": "2026-08-03 15:15",
+  "degree": 1,
+  "sym": "BANKNIFTY",
+  "badge_mr": "क्षेत्र तुटले (Failed)",
+  "caption_mr": "BANKNIFTY · 15 मिनिट · 2 पातळ्या, 2 मोजमापे: क्षेत्र 57,669-57,714; भाव क्षेत्र ओलांडून 57,353 पर्यंत गेला (स्विंग D1)"
+ },
+ {
+  "start": "2018-08-31 00:00",
+  "start_px": 11760,
+  "end": "2018-10-26 00:00",
+  "end_px": 10005,
+  "zone": [
+   10960,
+   11142
+  ],
+  "n_levels": 3,
+  "n_sources": 3,
+  "members": [
+   [
+    11007,
+    "0.618 x leg 1"
+   ],
+   [
+    11069,
+    "38.2% of the impulse"
+   ],
+   [
+    11096,
+    "0.618 x leg 2"
+   ]
+  ],
+  "outcome": "failed",
+  "time_hits": [],
+  "bars": 8,
+  "file": "CL_W_20180831_13.png",
+  "label": "Cluster",
+  "tf": "Weekly",
+  "date": "2018-08-31 00:00",
+  "degree": 1,
+  "sym": "NIFTY",
+  "badge_mr": "क्षेत्र तुटले (Failed)",
+  "caption_mr": "NIFTY · साप्ताहिक · 3 पातळ्या, 3 मोजमापे: क्षेत्र 10,960-11,142; भाव क्षेत्र ओलांडून 10,005 पर्यंत गेला (स्विंग D1)"
+ },
+ {
+  "start": "2019-06-07 00:00",
+  "start_px": 12102,
+  "end": "2019-08-23 00:00",
+  "end_px": 10638,
+  "zone": [
+   10288,
+   10512
+  ],
+  "n_levels": 2,
+  "n_sources": 2,
+  "members": [
+   [
+    10347,
+    "1.0 x leg 1"
+   ],
+   [
+    10454,
+    "78.6% of the impulse"
+   ]
+  ],
+  "outcome": "failed",
+  "time_hits": [],
+  "bars": 11,
+  "file": "CL_W_20190607_14.png",
+  "label": "Cluster",
+  "tf": "Weekly",
+  "date": "2019-06-07 00:00",
+  "degree": 1,
+  "sym": "NIFTY",
+  "badge_mr": "क्षेत्र गाठले नाही (Missed)",
+  "caption_mr": "NIFTY · साप्ताहिक · 2 पातळ्या, 2 मोजमापे: क्षेत्र 10,288-10,512; भाव क्षेत्रापर्यंत न पोहोचता 10,638 वर वळला (स्विंग D1)"
+ },
+ {
+  "start": "2020-01-24 00:00",
+  "start_px": 12430,
+  "end": "2020-03-27 00:00",
+  "end_px": 7512,
+  "zone": [
+   10906,
+   11082
+  ],
+  "n_levels": 2,
+  "n_sources": 2,
+  "members": [
+   [
+    10966,
+    "1.0 x leg 1"
+   ],
+   [
+    11021,
+    "78.6% of the impulse"
+   ]
+  ],
+  "outcome": "failed",
+  "time_hits": [],
+  "bars": 9,
+  "file": "CL_W_20200124_15.png",
+  "label": "Cluster",
+  "tf": "Weekly",
+  "date": "2020-01-24 00:00",
+  "degree": 1,
+  "sym": "NIFTY",
+  "badge_mr": "क्षेत्र तुटले (Failed)",
+  "caption_mr": "NIFTY · साप्ताहिक · 2 पातळ्या, 2 मोजमापे: क्षेत्र 10,906-11,082; भाव क्षेत्र ओलांडून 7,512 पर्यंत गेला (स्विंग D1)"
+ }
+]

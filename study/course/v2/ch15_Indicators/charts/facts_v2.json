@@ -1,0 +1,107 @@
+{
+ "stoch_concept": {
+  "name": "NIFTY_15M"
+ },
+ "regime": {
+  "up": 59,
+  "down": 41,
+  "range": 0
+ },
+ "bulkowski": {
+  "stocks": 994,
+  "samples": "19,294",
+  "win_lo": 50,
+  "win_hi": 55,
+  "since": 1995,
+  "since_lo": 45,
+  "since_hi": 48
+ },
+ "concept_div": {
+  "bull": {
+   "sym": "BANKNIFTY",
+   "p1": "2017-12-06",
+   "p2": "2017-12-18",
+   "px1": 24814,
+   "px2": 24617,
+   "r1": 37.8,
+   "r2": 56.9,
+   "res": "turned",
+   "equal": false
+  },
+  "bear": {
+   "sym": "NIFTY",
+   "p1": "2016-04-21",
+   "p2": "2016-04-28",
+   "px1": 7978,
+   "px2": 7992,
+   "r1": 65.5,
+   "r2": 57.5,
+   "res": "turned",
+   "equal": false
+  },
+  "fail": {
+   "sym": "BANKNIFTY",
+   "p1": "2016-07-18",
+   "p2": "2016-07-28",
+   "px1": 19158,
+   "px2": 19127,
+   "r1": 73.5,
+   "r2": 67.9,
+   "res": "overrun",
+   "equal": true
+  }
+ },
+ "div_scan": {
+  "n": 335,
+  "turned": 181,
+  "overrun": 154
+ },
+ "gallery": {
+  "n": 18,
+  "held": 10,
+  "failed": 8
+ },
+ "whipsaw": {
+  "start": "2025-08-14",
+  "end": "2026-01-16",
+  "crosses": 8
+ },
+ "rsi_trap": {
+  "days_ob": 40,
+  "n": 125,
+  "pct": 23.7
+ },
+ "vwap": [
+  {
+   "day": "2026-10-06",
+   "above_pct": 99
+  },
+  {
+   "day": "2026-10-07",
+   "above_pct": 49
+  }
+ ],
+ "windows": {
+  "ma_stack": "2023",
+  "macd": "2020",
+  "adx": "2020-21",
+  "bb": "2017",
+  "regime": "2022-2023",
+  "rsi_trap_year": "2021",
+  "whipsaw_bars": 105
+ },
+ "pivot_k": 3,
+ "kb": {
+  "sebi": {
+   "lo": 91,
+   "hi": 93,
+   "fy_from": "FY22",
+   "fy_to": "FY25"
+  },
+  "nifty_lot": 65,
+  "osler": [
+   "60.8",
+   "56.2"
+  ]
+ }
+}

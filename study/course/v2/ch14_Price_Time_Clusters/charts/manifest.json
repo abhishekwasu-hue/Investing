@@ -1,0 +1,189 @@
+[
+ {
+  "file": "chart_tools.png",
+  "swing": [
+   47703,
+   52064
+  ],
+  "pullback": 49157,
+  "pb_pct": 0.667,
+  "next_high": 57628,
+  "proj": 1.943
+ },
+ {
+  "start": "2015-08-25 00:00",
+  "start_px": 7668,
+  "end": "2015-08-28 00:00",
+  "end_px": 8092,
+  "zone": [
+   8085,
+   8176
+  ],
+  "n_levels": 3,
+  "n_sources": 3,
+  "members": [
+   [
+    8109,
+    "0.618 x leg 2"
+   ],
+   [
+    8145,
+    "50.0% of the impulse"
+   ],
+   [
+    8153,
+    "1.618 x leg 1"
+   ]
+  ],
+  "outcome": "held",
+  "time_hits": [
+   "13 bars from pivot -2"
+  ],
+  "bars": 3,
+  "file": "chart_cluster_real1.png",
+  "sym": "NIFTY",
+  "tf": "D",
+  "degree": 1
+ },
+ {
+  "start": "2020-04-30 00:00",
+  "start_px": 9889,
+  "end": "2020-05-18 00:00",
+  "end_px": 8808,
+  "zone": [
+   8739,
+   8919
+  ],
+  "n_levels": 2,
+  "n_sources": 2,
+  "members": [
+   [
+    8797,
+    "0.618 x leg 1"
+   ],
+   [
+    8862,
+    "50.0% of the impulse"
+   ]
+  ],
+  "outcome": "held",
+  "time_hits": [],
+  "bars": 11,
+  "file": "chart_cluster_real2.png",
+  "sym": "NIFTY",
+  "tf": "D",
+  "degree": 1
+ },
+ {
+  "start": "2016-11-21 00:00",
+  "start_px": 7916,
+  "end": "2016-12-09 00:00",
+  "end_px": 8275,
+  "zone": [
+   8239,
+   8302
+  ],
+  "n_levels": 2,
+  "n_sources": 2,
+  "members": [
+   [
+    8257,
+    "50.0% of the impulse"
+   ],
+   [
+    8284,
+    "0.618 x leg 1"
+   ]
+  ],
+  "outcome": "held",
+  "time_hits": [
+   "13 bars from pivot -1",
+   "21 bars from pivot -2"
+  ],
+  "bars": 14,
+  "file": "chart_box.png",
+  "sym": "NIFTY",
+  "tf": "D",
+  "degree": 1
+ },
+ {
+  "start": "2018-08-31 00:00",
+  "start_px": 11760,
+  "end": "2018-10-26 00:00",
+  "end_px": 10005,
+  "zone": [
+   10960,
+   11142
+  ],
+  "n_levels": 3,
+  "n_sources": 3,
+  "members": [
+   [
+    11007,
+    "0.618 x leg 1"
+   ],
+   [
+    11069,
+    "38.2% of the impulse"
+   ],
+   [
+    11096,
+    "0.618 x leg 2"
+   ]
+  ],
+  "outcome": "failed",
+  "time_hits": [],
+  "bars": 8,
+  "file": "chart_cluster_fail.png",
+  "sym": "NIFTY",
+  "tf": "W",
+  "degree": 1
+ },
+ {
+  "start": "2015-10-26 00:00",
+  "start_px": 8335,
+  "end": "2015-12-14 00:00",
+  "end_px": 7553,
+  "zone": [
+   7690,
+   7767
+  ],
+  "n_levels": 2,
+  "n_sources": 2,
+  "members": [
+   [
+    7710,
+    "78.6% of the impulse"
+   ],
+   [
+    7746,
+    "0.618 x leg 2"
+   ]
+  ],
+  "outcome": "failed",
+  "time_hits": [
+   "34 bars from pivot -1"
+  ],
+  "bars": 33,
+  "file": "chart_time_real.png",
+  "sym": "NIFTY",
+  "tf": "D",
+  "degree": 1
+ },
+ {
+  "file": "chart_trigger.png",
+  "sym": "NIFTY",
+  "tf": "D",
+  "side": "Sell",
+  "entry": 7971,
+  "entry_bar": "2015-08-31",
+  "stop": 8092,
+  "target": 7668,
+  "result": "target",
+  "result_bar": "2015-09-04",
+  "zone": [
+   8085,
+   8176
+  ]
+ }
+]

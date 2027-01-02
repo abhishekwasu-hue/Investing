@@ -1,0 +1,71 @@
+{
+ "kb_momentum": {
+  "markets": 58,
+  "src": "KB K1 [evidence +]"
+ },
+ "context": {
+  "t": "2026-09-08 12:15:00",
+  "htf": "up",
+  "side": "dn",
+  "res": "real"
+ },
+ "topdown": {
+  "t": "2026-08-26 09:15:00",
+  "sym": "NIFTY",
+  "side": "up",
+  "weekly_state": "up",
+  "daily_state": "up",
+  "1H": {
+   "t": "2026-08-26 09:15:00",
+   "lvl": 24313,
+   "stop_swing": 24115,
+   "close": 24343,
+   "res": "real",
+   "later_extreme": 24348,
+   "stop_place_closed_through_in_window": true
+  },
+  "15M": {
+   "t": "2026-08-26 09:15:00",
+   "lvl": 24313,
+   "stop_swing": 24115,
+   "close": 24351,
+   "res": "real",
+   "later_extreme": 24379,
+   "stop_place_closed_through_in_window": false
+  }
+ },
+ "mtf_stats": {
+  "with": {
+   "real": 38,
+   "sweep": 24,
+   "real_pct": 61
+  },
+  "range": {
+   "real": 51,
+   "sweep": 22,
+   "real_pct": 70
+  },
+  "against": {
+   "real": 32,
+   "sweep": 17,
+   "real_pct": 65
+  }
+ },
+ "gallery": {
+  "n": 12,
+  "sweeps": 5
+ },
+ "book_values": {
+  "style_chart": {
+   "scalper": "5 / 3 min",
+   "intraday": "15 / 10 min",
+   "short_term": "60 / 30 min",
+   "swing": "Daily / 120 min",
+   "positional": "Weekly",
+   "investor": "Monthly"
+  },
+  "secondary": "1-3 months",
+  "minor": "1 day - 3 weeks",
+  "src": "MK p.34 (style table); FTA deck / Decks B2 (Dow durations) - book values, recorded here so slides read them from a script output"
+ }
+}

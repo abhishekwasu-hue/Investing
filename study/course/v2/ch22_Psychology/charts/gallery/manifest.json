@@ -1,0 +1,145 @@
+[
+ {
+  "file": "NIFTY_D_201801040000.png",
+  "label": "Chase vs patient",
+  "tf": "Daily",
+  "date": "2018-01-04",
+  "outcome": "held",
+  "badge_mr": "संयम सरस (Patient)",
+  "caption_mr": "NIFTY · खरेदी · घाईच्या एंट्रीचा स्टॉप 410 पॉइंट्स विरुद्ध संयमी एंट्रीचा 110 · निकाल: घाई +1.3R, संयम +4.6R",
+  "cres": 1.3,
+  "pres": 4.58
+ },
+ {
+  "file": "NIFTY_D_201907180000.png",
+  "label": "Chase vs patient",
+  "tf": "Daily",
+  "date": "2019-07-18",
+  "outcome": "held",
+  "badge_mr": "संयम सरस (Patient)",
+  "caption_mr": "NIFTY · विक्री · घाईच्या एंट्रीचा स्टॉप 441 पॉइंट्स विरुद्ध संयमी एंट्रीचा 117 · निकाल: घाई +1.1R, संयम +4.4R",
+  "cres": 1.05,
+  "pres": 4.39
+ },
+ {
+  "file": "BANKNIFTY_D_201801120000.png",
+  "label": "Chase vs patient",
+  "tf": "Daily",
+  "date": "2018-01-12",
+  "outcome": "held",
+  "badge_mr": "संयम सरस (Patient)",
+  "caption_mr": "BANKNIFTY · खरेदी · घाईच्या एंट्रीचा स्टॉप 489 पॉइंट्स विरुद्ध संयमी एंट्रीचा 241 · निकाल: घाई +2.9R, संयम +5.8R",
+  "cres": 2.93,
+  "pres": 5.76
+ },
+ {
+  "file": "BANKNIFTY_D_202205310000.png",
+  "label": "Chase vs patient",
+  "tf": "Daily",
+  "date": "2022-05-31",
+  "outcome": "held",
+  "badge_mr": "संयम सरस (Patient)",
+  "caption_mr": "BANKNIFTY · विक्री · घाईच्या एंट्रीचा स्टॉप 3,200 पॉइंट्स विरुद्ध संयमी एंट्रीचा 673 · निकाल: घाई -0.2R, संयम +2.0R",
+  "cres": -0.17,
+  "pres": 2.02
+ },
+ {
+  "file": "NIFTY_D_202409100000.png",
+  "label": "Chase vs patient",
+  "tf": "Daily",
+  "date": "2024-09-10",
+  "outcome": "held",
+  "badge_mr": "संयम सरस (Patient)",
+  "caption_mr": "NIFTY · खरेदी · घाईच्या एंट्रीचा स्टॉप 1,195 पॉइंट्स विरुद्ध संयमी एंट्रीचा 304 · निकाल: घाई +0.5R, संयम +2.7R",
+  "cres": 0.5,
+  "pres": 2.73
+ },
+ {
+  "file": "BANKNIFTY_D_201806060000.png",
+  "label": "Chase vs patient",
+  "tf": "Daily",
+  "date": "2018-06-06",
+  "outcome": "held",
+  "badge_mr": "संयम सरस (Patient)",
+  "caption_mr": "BANKNIFTY · खरेदी · घाईच्या एंट्रीचा स्टॉप 1,014 पॉइंट्स विरुद्ध संयमी एंट्रीचा 339 · निकाल: घाई -0.2R, संयम +1.2R",
+  "cres": -0.18,
+  "pres": 1.2
+ },
+ {
+  "file": "NIFTY_W_201903010000.png",
+  "label": "Chase vs patient",
+  "tf": "Weekly",
+  "date": "2019-03-01",
+  "outcome": "held",
+  "badge_mr": "संयम सरस (Patient)",
+  "caption_mr": "NIFTY · खरेदी · घाईच्या एंट्रीचा स्टॉप 378 पॉइंट्स विरुद्ध संयमी एंट्रीचा 306 · निकाल: घाई +1.6R, संयम +2.2R",
+  "cres": 1.63,
+  "pres": 2.25
+ },
+ {
+  "file": "NIFTY_15M_202608261500.png",
+  "label": "Chase vs patient",
+  "tf": "15 Min",
+  "date": "2026-08-26",
+  "outcome": "held",
+  "badge_mr": "संयम सरस (Patient)",
+  "caption_mr": "NIFTY · विक्री · घाईच्या एंट्रीचा स्टॉप 70 पॉइंट्स विरुद्ध संयमी एंट्रीचा 22 · निकाल: घाई +1.5R, संयम +5.1R",
+  "cres": 1.47,
+  "pres": 5.1
+ },
+ {
+  "file": "BANKNIFTY_15M_202607211345.png",
+  "label": "Chase vs patient",
+  "tf": "15 Min",
+  "date": "2026-07-21",
+  "outcome": "held",
+  "badge_mr": "संयम सरस (Patient)",
+  "caption_mr": "BANKNIFTY · विक्री · घाईच्या एंट्रीचा स्टॉप 101 पॉइंट्स विरुद्ध संयमी एंट्रीचा 86 · निकाल: घाई +13.3R, संयम +15.3R",
+  "cres": 13.26,
+  "pres": 15.33
+ },
+ {
+  "file": "NIFTY_D_202012010000.png",
+  "label": "Chase vs patient",
+  "tf": "Daily",
+  "date": "2020-12-01",
+  "outcome": "failed",
+  "badge_mr": "घाई सरस (Chase)",
+  "caption_mr": "NIFTY · खरेदी · घाईच्या एंट्रीचा स्टॉप 145 पॉइंट्स विरुद्ध संयमी एंट्रीचा 324 · निकाल: घाई +4.1R, संयम +1.1R",
+  "cres": 4.06,
+  "pres": 1.08
+ },
+ {
+  "file": "NIFTY_D_201703010000.png",
+  "label": "Chase vs patient",
+  "tf": "Daily",
+  "date": "2017-03-01",
+  "outcome": "failed",
+  "badge_mr": "घाई सरस (Chase)",
+  "caption_mr": "NIFTY · खरेदी · घाईच्या एंट्रीचा स्टॉप 235 पॉइंट्स विरुद्ध संयमी एंट्रीचा 81 · निकाल: घाई -0.3R, संयम -0.9R",
+  "cres": -0.31,
+  "pres": -0.91
+ },
+ {
+  "file": "BANKNIFTY_D_202010270000.png",
+  "label": "Chase vs patient",
+  "tf": "Daily",
+  "date": "2020-10-27",
+  "outcome": "failed",
+  "badge_mr": "घाई सरस (Chase)",
+  "caption_mr": "BANKNIFTY · खरेदी · घाईच्या एंट्रीचा स्टॉप 1,728 पॉइंट्स विरुद्ध संयमी एंट्रीचा 966 · निकाल: घाई +3.3R, संयम -1.0R",
+  "cres": 3.3,
+  "pres": -1.0
+ },
+ {
+  "file": "NIFTY_D_202602190000.png",
+  "label": "Chase vs patient",
+  "tf": "Daily",
+  "date": "2026-02-19",
+  "outcome": "failed",
+  "badge_mr": "घाई सरस (Chase)",
+  "caption_mr": "NIFTY · विक्री · घाईच्या एंट्रीचा स्टॉप 363 पॉइंट्स विरुद्ध संयमी एंट्रीचा 464 · निकाल: घाई +5.1R, संयम +3.5R",
+  "cres": 5.1,
+  "pres": 3.5
+ }
+]

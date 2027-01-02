@@ -1,0 +1,122 @@
+[
+ {
+  "file": "Stoppingvolume_D_held_20190514.png",
+  "label": "Stopping volume",
+  "tf": "Daily",
+  "date": "2019-05-14",
+  "outcome": "held",
+  "badge_mr": "पुढे चालले (Held)",
+  "caption_mr": "घसरणीच्या तळाशी 1.6 पट वॉल्यूम, क्लोज रेंजच्या 51% वर; नंतर तेजी (Follow-through)",
+  "vol_x": 1.55,
+  "range_x": 1.79,
+  "close_pos": 0.52
+ },
+ {
+  "file": "Stoppingvolume_D_held_20200319.png",
+  "label": "Stopping volume",
+  "tf": "Daily",
+  "date": "2020-03-19",
+  "outcome": "held",
+  "badge_mr": "पुढे चालले (Held)",
+  "caption_mr": "घसरणीच्या तळाशी 1.9 पट वॉल्यूम, क्लोज रेंजच्या 54% वर; नंतर तेजी (Follow-through), पण लवकरच टोक पुन्हा तुटले",
+  "vol_x": 1.94,
+  "range_x": 2.01,
+  "close_pos": 0.55
+ },
+ {
+  "file": "Stoppingvolume_D_held_20220125.png",
+  "label": "Stopping volume",
+  "tf": "Daily",
+  "date": "2022-01-25",
+  "outcome": "held",
+  "badge_mr": "पुढे चालले (Held)",
+  "caption_mr": "घसरणीच्या तळाशी 1.6 पट वॉल्यूम, क्लोज रेंजच्या 94% वर; नंतर तेजी (Follow-through), पण लवकरच टोक पुन्हा तुटले",
+  "vol_x": 1.59,
+  "range_x": 2.35,
+  "close_pos": 0.94
+ },
+ {
+  "file": "Stoppingvolume_D_held_20220307.png",
+  "label": "Stopping volume",
+  "tf": "Daily",
+  "date": "2022-03-07",
+  "outcome": "held",
+  "badge_mr": "पुढे चालले (Held)",
+  "caption_mr": "घसरणीच्या तळाशी 1.5 पट वॉल्यूम, क्लोज रेंजच्या 65% वर; नंतर तेजी (Follow-through)",
+  "vol_x": 1.52,
+  "range_x": 0.85,
+  "close_pos": 0.65
+ },
+ {
+  "file": "Stoppingvolume_D_failed_20190802.png",
+  "label": "Stopping volume",
+  "tf": "Daily",
+  "date": "2019-08-02",
+  "outcome": "failed",
+  "badge_mr": "अपयशी (Failed)",
+  "caption_mr": "घसरणीच्या तळाशी 1.6 पट वॉल्यूम, क्लोज रेंजच्या 57% वर; नंतर क्लोज Low खाली: अपयशी",
+  "vol_x": 1.62,
+  "range_x": 1.81,
+  "close_pos": 0.58
+ },
+ {
+  "file": "Stoppingvolume_D_failed_20200309.png",
+  "label": "Stopping volume",
+  "tf": "Daily",
+  "date": "2020-03-09",
+  "outcome": "failed",
+  "badge_mr": "अपयशी (Failed)",
+  "caption_mr": "घसरणीच्या तळाशी 2.3 पट वॉल्यूम, क्लोज रेंजच्या 46% वर; नंतर क्लोज Low खाली: अपयशी",
+  "vol_x": 2.29,
+  "range_x": 2.8,
+  "close_pos": 0.46
+ },
+ {
+  "file": "Buyingclimax_D_held_20200831.png",
+  "label": "Buying climax",
+  "tf": "Daily",
+  "date": "2020-08-31",
+  "outcome": "held",
+  "badge_mr": "पुढे चालले (Held)",
+  "caption_mr": "तेजीच्या टोकावर 2.2 पट वॉल्यूम, क्लोज रेंजच्या 11% वर; नंतर घसरण (Follow-through)",
+  "vol_x": 2.18,
+  "range_x": 3.67,
+  "close_pos": 0.12
+ },
+ {
+  "file": "Buyingclimax_D_held_20210917.png",
+  "label": "Buying climax",
+  "tf": "Daily",
+  "date": "2021-09-17",
+  "outcome": "held",
+  "badge_mr": "पुढे चालले (Held)",
+  "caption_mr": "तेजीच्या टोकावर 1.8 पट वॉल्यूम, क्लोज रेंजच्या 18% वर; नंतर घसरण (Follow-through), पण लवकरच टोक पुन्हा तुटले",
+  "vol_x": 1.81,
+  "range_x": 1.71,
+  "close_pos": 0.19
+ },
+ {
+  "file": "Buyingclimax_D_failed_20190523.png",
+  "label": "Buying climax",
+  "tf": "Daily",
+  "date": "2019-05-23",
+  "outcome": "failed",
+  "badge_mr": "अपयशी (Failed)",
+  "caption_mr": "तेजीच्या टोकावर 2.6 पट वॉल्यूम, क्लोज रेंजच्या 12% वर; नंतर क्लोज High वर: अपयशी",
+  "vol_x": 2.58,
+  "range_x": 3.01,
+  "close_pos": 0.12
+ },
+ {
+  "file": "Buyingclimax_D_failed_20201125.png",
+  "label": "Buying climax",
+  "tf": "Daily",
+  "date": "2020-11-25",
+  "outcome": "failed",
+  "badge_mr": "अपयशी (Failed)",
+  "caption_mr": "तेजीच्या टोकावर 1.6 पट वॉल्यूम, क्लोज रेंजच्या 5% वर; नंतर क्लोज High वर: अपयशी",
+  "vol_x": 1.56,
+  "range_x": 1.91,
+  "close_pos": 0.05
+ }
+]

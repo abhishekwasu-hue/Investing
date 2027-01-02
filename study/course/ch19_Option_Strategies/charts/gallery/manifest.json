@@ -1,0 +1,410 @@
+[
+ {
+  "file": "bull_put_D_held_20190301.png",
+  "label": "Bull put",
+  "tf": "Daily",
+  "date": "2019-03-01",
+  "outcome": "held",
+  "badge_mr": "नफा (Profit)",
+  "caption_mr": "Bull put 10500/10300 PE · क्रेडिट 24 पॉइंट्स · एक्सपायरी 11,582 · निकाल +24 पॉइंट्स (₹1,576/लॉट)",
+  "credit": 24.2,
+  "pnl": 24.2,
+  "expiry": "2019-03-28",
+  "legs": [
+   {
+    "name": "bull_put",
+    "short": 10500.0,
+    "long": 10300.0,
+    "cp": "PE",
+    "short_px": 61.0,
+    "long_px": 36.75,
+    "credit": 24.25,
+    "value": 0.0,
+    "pnl": 24.25
+   }
+  ]
+ },
+ {
+  "file": "bull_put_D_held_20200106.png",
+  "label": "Bull put",
+  "tf": "Daily",
+  "date": "2020-01-06",
+  "outcome": "held",
+  "badge_mr": "नफा (Profit)",
+  "caption_mr": "Bull put 11900/11700 PE · क्रेडिट 47 पॉइंट्स · एक्सपायरी 12,024 · निकाल +47 पॉइंट्स (₹3,084/लॉट)",
+  "credit": 47.4,
+  "pnl": 47.4,
+  "expiry": "2020-01-30",
+  "legs": [
+   {
+    "name": "bull_put",
+    "short": 11900.0,
+    "long": 11700.0,
+    "cp": "PE",
+    "short_px": 113.0,
+    "long_px": 65.55,
+    "credit": 47.45,
+    "value": 0.0,
+    "pnl": 47.45
+   }
+  ]
+ },
+ {
+  "file": "bull_put_D_held_20200504.png",
+  "label": "Bull put",
+  "tf": "Daily",
+  "date": "2020-05-04",
+  "outcome": "held",
+  "badge_mr": "नफा (Profit)",
+  "caption_mr": "Bull put 8800/8600 PE · क्रेडिट 50 पॉइंट्स · एक्सपायरी 9,488 · निकाल +50 पॉइंट्स (₹3,218/लॉट)",
+  "credit": 49.5,
+  "pnl": 49.5,
+  "expiry": "2020-05-28",
+  "legs": [
+   {
+    "name": "bull_put",
+    "short": 8800.0,
+    "long": 8600.0,
+    "cp": "PE",
+    "short_px": 217.55,
+    "long_px": 168.05,
+    "credit": 49.5,
+    "value": 0.0,
+    "pnl": 49.5
+   }
+  ]
+ },
+ {
+  "file": "bull_put_D_held_20211004.png",
+  "label": "Bull put",
+  "tf": "Daily",
+  "date": "2021-10-04",
+  "outcome": "held",
+  "badge_mr": "नफा (Profit)",
+  "caption_mr": "Bull put 17300/17100 PE · क्रेडिट 40 पॉइंट्स · एक्सपायरी 17,863 · निकाल +40 पॉइंट्स (₹2,603/लॉट)",
+  "credit": 40.0,
+  "pnl": 40.0,
+  "expiry": "2021-10-28",
+  "legs": [
+   {
+    "name": "bull_put",
+    "short": 17300.0,
+    "long": 17100.0,
+    "cp": "PE",
+    "short_px": 123.2,
+    "long_px": 83.15,
+    "credit": 40.05,
+    "value": 0.0,
+    "pnl": 40.05
+   }
+  ]
+ },
+ {
+  "file": "bull_put_D_held_20240304.png",
+  "label": "Bull put",
+  "tf": "Daily",
+  "date": "2024-03-04",
+  "outcome": "held",
+  "badge_mr": "नफा (Profit)",
+  "caption_mr": "Bull put 21800/21600 PE · क्रेडिट 32 पॉइंट्स · एक्सपायरी 22,327 · निकाल +32 पॉइंट्स (₹2,086/लॉट)",
+  "credit": 32.1,
+  "pnl": 32.1,
+  "expiry": "2024-03-28",
+  "legs": [
+   {
+    "name": "bull_put",
+    "short": 21800.0,
+    "long": 21600.0,
+    "cp": "PE",
+    "short_px": 100.75,
+    "long_px": 68.65,
+    "credit": 32.099999999999994,
+    "value": 0.0,
+    "pnl": 32.099999999999994
+   }
+  ]
+ },
+ {
+  "file": "bull_put_D_failed_20200831.png",
+  "label": "Bull put",
+  "tf": "Daily",
+  "date": "2020-08-31",
+  "outcome": "failed",
+  "badge_mr": "तोटा (Loss)",
+  "caption_mr": "Bull put 11100/10900 PE · क्रेडिट 45 · भाव स्ट्राइकपलीकडे गेला · निकाल -155 पॉइंट्स (₹-10,059/लॉट)",
+  "credit": 45.3,
+  "pnl": -154.8,
+  "expiry": "2020-09-24",
+  "legs": [
+   {
+    "name": "bull_put",
+    "short": 11100.0,
+    "long": 10900.0,
+    "cp": "PE",
+    "short_px": 139.05,
+    "long_px": 93.8,
+    "credit": 45.250000000000014,
+    "value": 200.0,
+    "pnl": -154.75
+   }
+  ]
+ },
+ {
+  "file": "bull_put_D_failed_20220606.png",
+  "label": "Bull put",
+  "tf": "Daily",
+  "date": "2022-06-06",
+  "outcome": "failed",
+  "badge_mr": "तोटा (Loss)",
+  "caption_mr": "Bull put 15900/15700 PE · क्रेडिट 32 · भाव स्ट्राइकपलीकडे गेला · निकाल -132 पॉइंट्स (₹-8,577/लॉट)",
+  "credit": 32.1,
+  "pnl": -132.0,
+  "expiry": "2022-06-30",
+  "legs": [
+   {
+    "name": "bull_put",
+    "short": 15900.0,
+    "long": 15700.0,
+    "cp": "PE",
+    "short_px": 110.3,
+    "long_px": 78.15,
+    "credit": 32.14999999999999,
+    "value": 164.10000000000036,
+    "pnl": -131.9500000000004
+   }
+  ]
+ },
+ {
+  "file": "bear_call_D_held_20201005.png",
+  "label": "Bear call",
+  "tf": "Daily",
+  "date": "2020-10-05",
+  "outcome": "held",
+  "badge_mr": "नफा (Profit)",
+  "caption_mr": "Bear call 11700/11900 CE · क्रेडिट 63 पॉइंट्स · एक्सपायरी 11,671 · निकाल +63 पॉइंट्स (₹4,095/लॉट)",
+  "credit": 63.0,
+  "pnl": 63.0,
+  "expiry": "2020-10-29",
+  "legs": [
+   {
+    "name": "bear_call",
+    "short": 11700.0,
+    "long": 11900.0,
+    "cp": "CE",
+    "short_px": 114.95,
+    "long_px": 51.95,
+    "credit": 63.0,
+    "value": 0.0,
+    "pnl": 63.0
+   }
+  ]
+ },
+ {
+  "file": "bear_call_D_held_20210405.png",
+  "label": "Bear call",
+  "tf": "Daily",
+  "date": "2021-04-05",
+  "outcome": "held",
+  "badge_mr": "नफा (Profit)",
+  "caption_mr": "Bear call 14900/15100 CE · क्रेडिट 78 पॉइंट्स · एक्सपायरी 14,889 · निकाल +78 पॉइंट्स (₹5,051/लॉट)",
+  "credit": 77.7,
+  "pnl": 77.7,
+  "expiry": "2021-04-29",
+  "legs": [
+   {
+    "name": "bear_call",
+    "short": 14900.0,
+    "long": 15100.0,
+    "cp": "CE",
+    "short_px": 214.3,
+    "long_px": 136.6,
+    "credit": 77.70000000000002,
+    "value": 0.0,
+    "pnl": 77.70000000000002
+   }
+  ]
+ },
+ {
+  "file": "bear_call_D_held_20221230.png",
+  "label": "Bear call",
+  "tf": "Daily",
+  "date": "2022-12-30",
+  "outcome": "held",
+  "badge_mr": "नफा (Profit)",
+  "caption_mr": "Bear call 18500/18700 CE · क्रेडिट 59 पॉइंट्स · एक्सपायरी 17,910 · निकाल +59 पॉइंट्स (₹3,851/लॉट)",
+  "credit": 59.2,
+  "pnl": 59.2,
+  "expiry": "2023-01-25",
+  "legs": [
+   {
+    "name": "bear_call",
+    "short": 18500.0,
+    "long": 18700.0,
+    "cp": "CE",
+    "short_px": 131.25,
+    "long_px": 72.0,
+    "credit": 59.25,
+    "value": 0.0,
+    "pnl": 59.25
+   }
+  ]
+ },
+ {
+  "file": "bear_call_D_held_20230904.png",
+  "label": "Bear call",
+  "tf": "Daily",
+  "date": "2023-09-04",
+  "outcome": "held",
+  "badge_mr": "नफा (Profit)",
+  "caption_mr": "Bear call 19600/19800 CE · क्रेडिट 95 पॉइंट्स · एक्सपायरी 19,553 · निकाल +95 पॉइंट्स (₹6,182/लॉट)",
+  "credit": 95.1,
+  "pnl": 95.1,
+  "expiry": "2023-09-28",
+  "legs": [
+   {
+    "name": "bear_call",
+    "short": 19600.0,
+    "long": 19800.0,
+    "cp": "CE",
+    "short_px": 189.75,
+    "long_px": 94.65,
+    "credit": 95.1,
+    "value": 0.0,
+    "pnl": 95.1
+   }
+  ]
+ },
+ {
+  "file": "bear_call_D_failed_20210802.png",
+  "label": "Bear call",
+  "tf": "Daily",
+  "date": "2021-08-02",
+  "outcome": "failed",
+  "badge_mr": "तोटा (Loss)",
+  "caption_mr": "Bear call 15900/16100 CE · क्रेडिट 93 · भाव स्ट्राइकपलीकडे गेला · निकाल -107 पॉइंट्स (₹-6,948/लॉट)",
+  "credit": 93.1,
+  "pnl": -106.9,
+  "expiry": "2021-08-26",
+  "legs": [
+   {
+    "name": "bear_call",
+    "short": 15900.0,
+    "long": 16100.0,
+    "cp": "CE",
+    "short_px": 185.65,
+    "long_px": 92.55,
+    "credit": 93.10000000000001,
+    "value": 200.0,
+    "pnl": -106.89999999999999
+   }
+  ]
+ },
+ {
+  "file": "iron_condor_D_held_20220404.png",
+  "label": "Iron condor",
+  "tf": "Daily",
+  "date": "2022-04-04",
+  "outcome": "held",
+  "badge_mr": "नफा (Profit)",
+  "caption_mr": "Iron condor 17000/16800 PE + 18100/18300 CE · क्रेडिट 114 पॉइंट्स · एक्सपायरी 17,231 · निकाल +114 पॉइंट्स (₹7,407/लॉट)",
+  "credit": 114.0,
+  "pnl": 114.0,
+  "expiry": "2022-04-28",
+  "legs": [
+   {
+    "name": "bull_put",
+    "short": 17000.0,
+    "long": 16800.0,
+    "cp": "PE",
+    "short_px": 57.3,
+    "long_px": 42.0,
+    "credit": 15.299999999999997,
+    "value": 0.0,
+    "pnl": 15.299999999999997
+   },
+   {
+    "name": "bear_call",
+    "short": 18100.0,
+    "long": 18300.0,
+    "cp": "CE",
+    "short_px": 302.8,
+    "long_px": 204.15,
+    "credit": 98.65,
+    "value": 0.0,
+    "pnl": 98.65
+   }
+  ]
+ },
+ {
+  "file": "iron_condor_D_held_20240205.png",
+  "label": "Iron condor",
+  "tf": "Daily",
+  "date": "2024-02-05",
+  "outcome": "held",
+  "badge_mr": "नफा (Profit)",
+  "caption_mr": "Iron condor 21100/20900 PE + 22200/22400 CE · क्रेडिट 84 पॉइंट्स · एक्सपायरी 22,042 · निकाल +84 पॉइंट्स (₹5,434/लॉट)",
+  "credit": 83.6,
+  "pnl": 83.6,
+  "expiry": "2024-02-29",
+  "legs": [
+   {
+    "name": "bull_put",
+    "short": 21100.0,
+    "long": 20900.0,
+    "cp": "PE",
+    "short_px": 103.4,
+    "long_px": 72.85,
+    "credit": 30.55000000000001,
+    "value": 0.0,
+    "pnl": 30.55000000000001
+   },
+   {
+    "name": "bear_call",
+    "short": 22200.0,
+    "long": 22400.0,
+    "cp": "CE",
+    "short_px": 152.9,
+    "long_px": 99.85,
+    "credit": 53.05000000000001,
+    "value": 0.0,
+    "pnl": 53.05000000000001
+   }
+  ]
+ },
+ {
+  "file": "iron_condor_D_failed_20231106.png",
+  "label": "Iron condor",
+  "tf": "Daily",
+  "date": "2023-11-06",
+  "outcome": "failed",
+  "badge_mr": "तोटा (Loss)",
+  "caption_mr": "Iron condor 18800/18600 PE + 19900/20100 CE · क्रेडिट 37 · भाव स्ट्राइकपलीकडे गेला · निकाल -163 पॉइंट्स (₹-10,579/लॉट)",
+  "credit": 37.2,
+  "pnl": -162.8,
+  "expiry": "2023-11-30",
+  "legs": [
+   {
+    "name": "bull_put",
+    "short": 18800.0,
+    "long": 18600.0,
+    "cp": "PE",
+    "short_px": 31.8,
+    "long_px": 20.45,
+    "credit": 11.350000000000001,
+    "value": 0.0,
+    "pnl": 11.350000000000001
+   },
+   {
+    "name": "bear_call",
+    "short": 19900.0,
+    "long": 20100.0,
+    "cp": "CE",
+    "short_px": 42.55,
+    "long_px": 16.65,
+    "credit": 25.9,
+    "value": 200.0,
+    "pnl": -174.1
+   }
+  ]
+ }
+]

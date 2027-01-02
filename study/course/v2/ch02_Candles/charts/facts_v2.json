@@ -1,0 +1,196 @@
+{
+ "kb_bulkowski": {
+  "hammer": 60,
+  "doji": "50–52",
+  "hanging_man_cont": 59,
+  "inverted_hammer_cont": 65,
+  "bearish_engulfing": 79,
+  "morning_star": 78,
+  "evening_star": 72,
+  "bullish_engulfing": 63,
+  "harami": "53–57",
+  "src": "KB K9, US daily, reference only"
+ },
+ "kb_studies": {
+  "caginalp_net": "0.56–0.76",
+  "nifty_merge_pbo": "0.62",
+  "hold_days": "2",
+  "src": "KB K9"
+ },
+ "real_patterns": {
+  "chart_hammer.png": {
+   "sym": "BANKNIFTY",
+   "tf": "D",
+   "date": "2023-02-23 00:00:00",
+   "form": "Hammer",
+   "d": 1,
+   "rel": "with",
+   "outcome": "held",
+   "band": [
+    39420,
+    39856
+   ],
+   "move": 1670
+  },
+  "chart_star.png": {
+   "sym": "NIFTY",
+   "tf": "D",
+   "date": "2024-02-02 00:00:00",
+   "form": "Shooting star",
+   "d": -1,
+   "rel": "with",
+   "outcome": "held",
+   "band": [
+    22080,
+    22124
+   ],
+   "move": 323
+  },
+  "chart_engulf.png": {
+   "sym": "NIFTY",
+   "tf": "D",
+   "date": "2022-09-30 00:00:00",
+   "form": "Bullish engulfing",
+   "d": 1,
+   "rel": "with",
+   "outcome": "held",
+   "band": [
+    17168,
+    17189
+   ],
+   "move": 321
+  },
+  "chart_inside.png": {
+   "sym": "BANKNIFTY",
+   "tf": "1H",
+   "date": "2026-08-17 11:15:00",
+   "form": "Inside bar",
+   "d": 1,
+   "rel": "with",
+   "outcome": "held",
+   "band": [
+    57158,
+    57215
+   ],
+   "move": 537
+  },
+  "chart_outside.png": {
+   "sym": "BANKNIFTY",
+   "tf": "W",
+   "date": "2021-01-22 00:00:00",
+   "form": "Outside bar",
+   "d": -1,
+   "rel": "with",
+   "outcome": "held",
+   "band": [
+    31375,
+    31784
+   ],
+   "move": 1480
+  },
+  "chart_twobar.png": {
+   "sym": "BANKNIFTY",
+   "tf": "D",
+   "date": "2024-04-12 00:00:00",
+   "form": "Two-bar reversal",
+   "d": -1,
+   "rel": "with",
+   "outcome": "held",
+   "band": [
+    48509,
+    48636
+   ],
+   "move": 1986
+  },
+  "chart_doji.png": {
+   "sym": "NIFTY",
+   "tf": "D",
+   "date": "2025-01-14 00:00:00",
+   "form": "Doji",
+   "d": 1,
+   "rel": "with",
+   "outcome": "held",
+   "band": [
+    23263,
+    23350
+   ],
+   "move": 631
+  },
+  "chart_failure.png": {
+   "sym": "NIFTY",
+   "tf": "D",
+   "date": "2022-06-13 00:00:00",
+   "form": "Hammer",
+   "d": 1,
+   "rel": "with",
+   "outcome": "failed",
+   "band": [
+    15672,
+    15748
+   ]
+  }
+ },
+ "context": {
+  "at": "2023-02-27",
+  "off": "2026-08-17"
+ },
+ "stats": [
+  {
+   "form": "Hammer",
+   "held": 65,
+   "failed": 29,
+   "held_pct": 69
+  },
+  {
+   "form": "Shooting star",
+   "held": 108,
+   "failed": 43,
+   "held_pct": 72
+  },
+  {
+   "form": "Doji",
+   "held": 228,
+   "failed": 150,
+   "held_pct": 60
+  },
+  {
+   "form": "Bullish engulfing",
+   "held": 24,
+   "failed": 8,
+   "held_pct": 75
+  },
+  {
+   "form": "Bearish engulfing",
+   "held": 72,
+   "failed": 20,
+   "held_pct": 78
+  },
+  {
+   "form": "Inside bar",
+   "held": 169,
+   "failed": 104,
+   "held_pct": 62
+  },
+  {
+   "form": "Outside bar",
+   "held": 97,
+   "failed": 26,
+   "held_pct": 79
+  },
+  {
+   "form": "Two-bar reversal",
+   "held": 161,
+   "failed": 40,
+   "held_pct": 80
+  }
+ ],
+ "stats_total": {
+  "held": 924,
+  "failed": 420,
+  "held_pct": 69
+ },
+ "gallery": {
+  "n": 17,
+  "failed": 4
+ }
+}

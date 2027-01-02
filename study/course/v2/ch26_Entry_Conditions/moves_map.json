@@ -1,0 +1,518 @@
+[
+ {
+  "chapter": "ch01_Market_Basics",
+  "slide": "S18",
+  "point": "(part of the stored order) stage 6 confirmation, stage 7 risk / R:R, CRM §2 e 5M trigger",
+  "ch26_slide": "S04"
+ },
+ {
+  "chapter": "ch02_Candles",
+  "slide": "S18",
+  "point": "(method version) commitment \"closes beyond the previous candle's close in the trade direction\"; doji / inside bar on the area ⇒ wait",
+  "ch26_slide": "S13"
+ },
+ {
+  "chapter": "ch02_Candles",
+  "slide": "S19",
+  "point": "(method version) no entry once a candle closes beyond the area's far edge / invalidation",
+  "ch26_slide": "S10"
+ },
+ {
+  "chapter": "ch02_Candles",
+  "slide": "new",
+  "point": "A single opposite candle is never an exit; exit only on a real break",
+  "ch26_slide": "S19"
+ },
+ {
+  "chapter": "ch03_Timeframes",
+  "slide": "S11",
+  "point": "(KB rule) parent direction decides the trade direction; grandparent = evidence only, not a ban; exceptions S4 flip retest, G7, G10",
+  "ch26_slide": "S08"
+ },
+ {
+  "chapter": "ch03_Timeframes",
+  "slide": "S13",
+  "point": "(KB adds) 5M step: change of character by close and the trigger candle, only near an area",
+  "ch26_slide": "S16"
+ },
+ {
+  "chapter": "ch03_Timeframes",
+  "slide": "S16",
+  "point": "Entry = 20-candle low break; stop = 5-candle high; outcome = 2x avg range",
+  "ch26_slide": "S21"
+ },
+ {
+  "chapter": "ch03_Timeframes",
+  "slide": "new",
+  "point": "Trade degree / parent / grandparent mapping (15M correction, 1H parent, Daily / Weekly grandparent) and the parent-direction rule",
+  "ch26_slide": "S08"
+ },
+ {
+  "chapter": "ch04_Market_Structure",
+  "slide": "C4_13",
+  "point": "(KB) acceptance beyond the impulse origin (> 100%) = definitional veto, no entry",
+  "ch26_slide": "S22"
+ },
+ {
+  "chapter": "ch05_Support_Resistance",
+  "slide": "new",
+  "point": "The 3rd touch is the trade location, never an entry by itself (handover + commitment needed)",
+  "ch26_slide": "S09"
+ },
+ {
+  "chapter": "ch05_Support_Resistance",
+  "slide": "new (C5_20)",
+  "point": "Middle of a range = MAGNET; no trade there",
+  "ch26_slide": "S09"
+ },
+ {
+  "chapter": "ch07_Price_Action_Patterns",
+  "slide": "C7_09",
+  "point": "... but do not hurry (no counter-trade at once)",
+  "ch26_slide": "S22"
+ },
+ {
+  "chapter": "ch07_Price_Action_Patterns",
+  "slide": "C7_22",
+  "point": "Reading order trend → area → pullback pattern → commitment candle",
+  "ch26_slide": "S04"
+ },
+ {
+  "chapter": "ch07_Price_Action_Patterns",
+  "slide": "C7_22",
+  "point": "Trend = HH-HL / LH-LL on the higher TF",
+  "ch26_slide": "S07"
+ },
+ {
+  "chapter": "ch07_Price_Action_Patterns",
+  "slide": "C7_22",
+  "point": "Area = S/R / flip / demand-supply zone",
+  "ch26_slide": "S09"
+ },
+ {
+  "chapter": "ch07_Price_Action_Patterns",
+  "slide": "C7_22",
+  "point": "Pullback tires in the area: hook, pause, fault, trap",
+  "ch26_slide": "S12"
+ },
+ {
+  "chapter": "ch07_Price_Action_Patterns",
+  "slide": "C7_22",
+  "point": "Commitment candle = closed trigger: inside / engulfing",
+  "ch26_slide": "S13"
+ },
+ {
+  "chapter": "ch07_Price_Action_Patterns",
+  "slide": "C7_22",
+  "point": "Invalidation = pattern extreme; stop / target per your plan",
+  "ch26_slide": "S19"
+ },
+ {
+  "chapter": "ch07_Price_Action_Patterns",
+  "slide": "C7_23",
+  "point": "Trigger: fails when its other end breaks",
+  "ch26_slide": "S19"
+ },
+ {
+  "chapter": "ch07_Price_Action_Patterns",
+  "slide": "C7_24",
+  "point": "Counter-trade immediately after a climax",
+  "ch26_slide": "S22"
+ },
+ {
+  "chapter": "ch07_Price_Action_Patterns",
+  "slide": "C7_28",
+  "point": "Glossary: commitment candle = candle that fixes the direction",
+  "ch26_slide": "S34"
+ },
+ {
+  "chapter": "ch08_Chart_Patterns",
+  "slide": "S16",
+  "point": "Stop below both bottoms",
+  "ch26_slide": "S19"
+ },
+ {
+  "chapter": "ch08_Chart_Patterns",
+  "slide": "S25",
+  "point": "Lots and exit per your settings",
+  "ch26_slide": "S20"
+ },
+ {
+  "chapter": "ch09_VSA",
+  "slide": "S12",
+  "point": "Stop below the signal candle low",
+  "ch26_slide": "S19"
+ },
+ {
+  "chapter": "ch09_VSA",
+  "slide": "S22b",
+  "point": "Order trend → area → VSA signal → confirmation candle → stop",
+  "ch26_slide": "S04"
+ },
+ {
+  "chapter": "ch09_VSA",
+  "slide": "S22b",
+  "point": "Stop beyond signal candle or zone; rest per settings",
+  "ch26_slide": "S19"
+ },
+ {
+  "chapter": "ch10_Wyckoff",
+  "slide": "W25",
+  "point": "R:R and lots per your rules",
+  "ch26_slide": "S20"
+ },
+ {
+  "chapter": "ch11_Fibonacci",
+  "slide": "F19",
+  "point": "Order trend → zone → pullback structure → confirmation → stop / target",
+  "ch26_slide": "S04"
+ },
+ {
+  "chapter": "ch11_Fibonacci",
+  "slide": "F19",
+  "point": "Zone = Fib band + S/R / cluster",
+  "ch26_slide": "S09"
+ },
+ {
+  "chapter": "ch11_Fibonacci",
+  "slide": "F19",
+  "point": "Momentum of the pullback weakening in the zone",
+  "ch26_slide": "S12"
+ },
+ {
+  "chapter": "ch11_Fibonacci",
+  "slide": "F19",
+  "point": "Strong close out of the zone in the trend direction",
+  "ch26_slide": "S13"
+ },
+ {
+  "chapter": "ch11_Fibonacci",
+  "slide": "F19",
+  "point": "Stop beyond A / 78.6 %",
+  "ch26_slide": "S19"
+ },
+ {
+  "chapter": "ch11_Fibonacci",
+  "slide": "F23",
+  "point": "Near 38.2 %: confirmation, stop beyond 50 % or the candle, target B then 127.2 %",
+  "ch26_slide": "S19"
+ },
+ {
+  "chapter": "ch11_Fibonacci",
+  "slide": "F23",
+  "point": "50–61.8 % band: stop beyond 78.6 %, targets B / 127.2 / 161.8",
+  "ch26_slide": "S19"
+ },
+ {
+  "chapter": "ch11_Fibonacci",
+  "slide": "F23",
+  "point": "Near 78.6 %: only with strong confirmation, stop beyond A, careful",
+  "ch26_slide": "S19"
+ },
+ {
+  "chapter": "ch11_Fibonacci",
+  "slide": "F26",
+  "point": "Strong candle in the zone, then entry",
+  "ch26_slide": "S13"
+ },
+ {
+  "chapter": "ch11_Fibonacci",
+  "slide": "F29",
+  "point": "Commitment candle = strong close from the zone toward the trend",
+  "ch26_slide": "S13"
+ },
+ {
+  "chapter": "ch12_Elliott_Basics",
+  "slide": "S24",
+  "point": "Smaller size where confidence is low",
+  "ch26_slide": "S20"
+ },
+ {
+  "chapter": "ch13_Elliott_Advanced",
+  "slide": "S19",
+  "point": "Wave-3 setup (entry close above W1, stop W2 low, 1.618 target)",
+  "ch26_slide": "S23"
+ },
+ {
+  "chapter": "ch13_Elliott_Advanced",
+  "slide": "S20",
+  "point": "Wave-5 setup (entry on break of last W4 swing, stop W4 low)",
+  "ch26_slide": "S23"
+ },
+ {
+  "chapter": "ch13_Elliott_Advanced",
+  "slide": "S23",
+  "point": "Wave 3 row: entry on break of W1 top; stop W2 low; void below W1 start",
+  "ch26_slide": "S23"
+ },
+ {
+  "chapter": "ch13_Elliott_Advanced",
+  "slide": "S23",
+  "point": "Wave 5 row: entry when last W4 swing breaks; stop W4 low; void in W1 zone",
+  "ch26_slide": "S23"
+ },
+ {
+  "chapter": "ch15_Indicators",
+  "slide": "P02",
+  "point": "Trade reason = trend + area + correction + commitment candle",
+  "ch26_slide": "S04"
+ },
+ {
+  "chapter": "ch15_Indicators",
+  "slide": "P05",
+  "point": "Entry from structure",
+  "ch26_slide": "S04"
+ },
+ {
+  "chapter": "ch15_Indicators",
+  "slide": "P10",
+  "point": "Location: in an area, else information only",
+  "ch26_slide": "S05"
+ },
+ {
+  "chapter": "ch15_Indicators",
+  "slide": "P13",
+  "point": "So fix stop and area first",
+  "ch26_slide": "S05"
+ },
+ {
+  "chapter": "ch15_Indicators",
+  "slide": "P21",
+  "point": "Evidence 1: area = prior swing low as buyers' area",
+  "ch26_slide": "S09"
+ },
+ {
+  "chapter": "ch15_Indicators",
+  "slide": "P21",
+  "point": "Evidence 2: divergence inside the area",
+  "ch26_slide": "S05"
+ },
+ {
+  "chapter": "ch15_Indicators",
+  "slide": "P21",
+  "point": "Evidence 3: commitment candle (above prior high, close in upper part)",
+  "ch26_slide": "S13"
+ },
+ {
+  "chapter": "ch15_Indicators",
+  "slide": "P22",
+  "point": "Checklist: commitment candle in the area",
+  "ch26_slide": "S13"
+ },
+ {
+  "chapter": "ch15_Indicators",
+  "slide": "P26",
+  "point": "Summary: divergence only in an area",
+  "ch26_slide": "S05"
+ },
+ {
+  "chapter": "ch15_Indicators",
+  "slide": "P29",
+  "point": "Glossary: commitment candle",
+  "ch26_slide": "S34"
+ },
+ {
+  "chapter": "ch17_Swing_Strategies",
+  "slide": "S01",
+  "point": "Subtitle: one frame trend => area => correction => commitment",
+  "ch26_slide": "S04"
+ },
+ {
+  "chapter": "ch17_Swing_Strategies",
+  "slide": "P03",
+  "point": "One swing framework (trend HH / HL, area, correction with fading momentum, stop beyond / target opposing area)",
+  "ch26_slide": "S04"
+ },
+ {
+  "chapter": "ch17_Swing_Strategies",
+  "slide": "P03",
+  "point": "Commitment candle: firm close from the area in trend direction",
+  "ch26_slide": "S13"
+ },
+ {
+  "chapter": "ch17_Swing_Strategies",
+  "slide": "P10",
+  "point": "Wave-3 entry real example (close above W1, stop W2 low, W2 38-79%)",
+  "ch26_slide": "S23"
+ },
+ {
+  "chapter": "ch17_Swing_Strategies",
+  "slide": "P12",
+  "point": "What a commitment candle is (location, direction, top-third close above prior high, meaning)",
+  "ch26_slide": "S13"
+ },
+ {
+  "chapter": "ch17_Swing_Strategies",
+  "slide": "P13",
+  "point": "Pullback + commitment real example (old high as support, lower highs into area, 50 SMA rising, 2R)",
+  "ch26_slide": "S04"
+ },
+ {
+  "chapter": "ch17_Swing_Strategies",
+  "slide": "P18",
+  "point": "Same checklist, failed trade (\"all four parts present\")",
+  "ch26_slide": "S04"
+ },
+ {
+  "chapter": "ch17_Swing_Strategies",
+  "slide": "P19",
+  "point": "Correction into the area, slowing; \"not deep\"",
+  "ch26_slide": "S12"
+ },
+ {
+  "chapter": "ch17_Swing_Strategies",
+  "slide": "P19",
+  "point": "Commitment: firm close in the area; not before",
+  "ch26_slide": "S13"
+ },
+ {
+  "chapter": "ch17_Swing_Strategies",
+  "slide": "P22",
+  "point": "Summary: trend => area => correction => commitment",
+  "ch26_slide": "S04"
+ },
+ {
+  "chapter": "ch17_Swing_Strategies",
+  "slide": "P23/P24",
+  "point": "Quiz Q2: wave-3 trade stop at the wave-2 low",
+  "ch26_slide": "S32"
+ },
+ {
+  "chapter": "ch17_Swing_Strategies",
+  "slide": "P23/P24",
+  "point": "Quiz Q3: bullish commitment = in the area, close in the top third",
+  "ch26_slide": "S32"
+ },
+ {
+  "chapter": "ch17_Swing_Strategies",
+  "slide": "P25",
+  "point": "Glossary: commitment candle",
+  "ch26_slide": "S34"
+ },
+ {
+  "chapter": "ch19_Option_Strategies",
+  "slide": "C19_02",
+  "point": "Strike choice from chart structure",
+  "ch26_slide": "S25"
+ },
+ {
+  "chapter": "ch19_Option_Strategies",
+  "slide": "C19_13",
+  "point": "3 Sold leg beyond the level, next round strike",
+  "ch26_slide": "S25"
+ },
+ {
+  "chapter": "ch19_Option_Strategies",
+  "slide": "C19_26",
+  "point": "Sold strike beyond the level?",
+  "ch26_slide": "S25"
+ },
+ {
+  "chapter": "ch19_Option_Strategies",
+  "slide": "C19_29",
+  "point": "Sold leg beyond the level",
+  "ch26_slide": "S25"
+ },
+ {
+  "chapter": "ch21_Trade_Management",
+  "slide": "S04",
+  "point": "Commitment candle: bull candle closes above prior high",
+  "ch26_slide": "S13"
+ },
+ {
+  "chapter": "ch21_Trade_Management",
+  "slide": "S21",
+  "point": "New pullback + new commitment candle",
+  "ch26_slide": "S26"
+ },
+ {
+  "chapter": "ch23_Plan_Journal",
+  "slide": "J04",
+  "point": "Setup: trend → pullback → commitment candle",
+  "ch26_slide": "S04"
+ },
+ {
+  "chapter": "ch23_Plan_Journal",
+  "slide": "J05",
+  "point": "Entry on commitment-candle close, in a zone or after a pullback",
+  "ch26_slide": "S13"
+ },
+ {
+  "chapter": "ch23_Plan_Journal",
+  "slide": "J08",
+  "point": "Checklist 1-4: trend, zone, correction, commitment candle",
+  "ch26_slide": "S04"
+ },
+ {
+  "chapter": "ch24_Top_Down_Analysis",
+  "slide": "S02",
+  "point": "Six steps: trend, area, correction, trigger, plan, management",
+  "ch26_slide": "S04"
+ },
+ {
+  "chapter": "ch24_Top_Down_Analysis",
+  "slide": "S09",
+  "point": "Close above last 2-3 highs",
+  "ch26_slide": "S13"
+ },
+ {
+  "chapter": "ch24_Top_Down_Analysis",
+  "slide": "S10",
+  "point": "Entry: commitment-candle close",
+  "ch26_slide": "S13"
+ },
+ {
+  "chapter": "ch24_Top_Down_Analysis",
+  "slide": "S12",
+  "point": "15M: commitment candle closed?",
+  "ch26_slide": "S06"
+ },
+ {
+  "chapter": "ch24_Top_Down_Analysis",
+  "slide": "T2E",
+  "point": "Review: Weekly range + little room",
+  "ch26_slide": "S20"
+ },
+ {
+  "chapter": "ch24_Top_Down_Analysis",
+  "slide": "S38",
+  "point": "Trading with less than 1R room to target",
+  "ch26_slide": "S20"
+ },
+ {
+  "chapter": "ch25_Glossary_Final_Exam",
+  "slide": "PQ3/PA3",
+  "point": "Commitment candle answer: candle 4 (\"close above all post-gap highs\")",
+  "ch26_slide": "S32"
+ },
+ {
+  "chapter": "ch25_Glossary_Final_Exam",
+  "slide": "PQ8/PA8",
+  "point": "Entry 23,163 on commitment close",
+  "ch26_slide": "S32"
+ },
+ {
+  "chapter": "ch25_Glossary_Final_Exam",
+  "slide": "PQ10/PA10",
+  "point": "Sell 56000 CE above the area",
+  "ch26_slide": "S32"
+ },
+ {
+  "chapter": "ch_supply_demand",
+  "slide": "new",
+  "point": "In-zone study: handover (fast / slow form), opposite side disappearing, absorption ⇒ no trade",
+  "ch26_slide": "S12"
+ },
+ {
+  "chapter": "ch_supply_demand",
+  "slide": "new",
+  "point": "Commitment volume: higher than the average of the approach leg's candles and the visit's opposite-side candles; the largest candle never decides",
+  "ch26_slide": "S15"
+ },
+ {
+  "chapter": "ch_supply_demand",
+  "slide": "new",
+  "point": "MK's R:R filter (> 2:1) — not on the slides by design",
+  "ch26_slide": "S20"
+ }
+]

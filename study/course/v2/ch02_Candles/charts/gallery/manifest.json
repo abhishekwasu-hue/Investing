@@ -1,0 +1,172 @@
+[
+ {
+  "file": "Hammer_BANKNIFTY_D_held_201804020000.png",
+  "label": "Hammer",
+  "tf": "Daily",
+  "date": "2018-04-02 00:00",
+  "outcome": "held",
+  "badge_mr": "चालले (Worked)",
+  "caption_mr": "BANKNIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (आधारावर); नंतर दिशेने नवा स्विंग, 1,098 पॉइंट्स",
+  "symbol": "BANKNIFTY"
+ },
+ {
+  "file": "Hammer_BANKNIFTY_1H_held_202608190915.png",
+  "label": "Hammer",
+  "tf": "1 Hour",
+  "date": "2026-08-19 09:15",
+  "outcome": "held",
+  "badge_mr": "चालले (Worked)",
+  "caption_mr": "BANKNIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (आधारावर); नंतर दिशेने नवा स्विंग, 663 पॉइंट्स",
+  "symbol": "BANKNIFTY"
+ },
+ {
+  "file": "Hammer_NIFTY_D_failed_201712040000.png",
+  "label": "Hammer",
+  "tf": "Daily",
+  "date": "2017-12-04 00:00",
+  "outcome": "failed",
+  "badge_mr": "अपयशी (Failed)",
+  "caption_mr": "NIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (आधारावर); नंतर टोकापलीकडे क्लोज आणि स्विंग: अपयशी",
+  "symbol": "NIFTY"
+ },
+ {
+  "file": "Shootingstar_NIFTY_D_held_201608020000.png",
+  "label": "Shooting star",
+  "tf": "Daily",
+  "date": "2016-08-02 00:00",
+  "outcome": "held",
+  "badge_mr": "चालले (Worked)",
+  "caption_mr": "NIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (अडथळ्यावर); नंतर दिशेने नवा स्विंग, 109 पॉइंट्स",
+  "symbol": "NIFTY"
+ },
+ {
+  "file": "Shootingstar_BANKNIFTY_D_held_201606100000.png",
+  "label": "Shooting star",
+  "tf": "Daily",
+  "date": "2016-06-10 00:00",
+  "outcome": "held",
+  "badge_mr": "चालले (Worked)",
+  "caption_mr": "BANKNIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (अडथळ्यावर); नंतर दिशेने नवा स्विंग, 301 पॉइंट्स",
+  "symbol": "BANKNIFTY"
+ },
+ {
+  "file": "Shootingstar_NIFTY_D_failed_201607010000.png",
+  "label": "Shooting star",
+  "tf": "Daily",
+  "date": "2016-07-01 00:00",
+  "outcome": "failed",
+  "badge_mr": "अपयशी (Failed)",
+  "caption_mr": "NIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (अडथळ्यावर); नंतर टोकापलीकडे क्लोज आणि स्विंग: अपयशी",
+  "symbol": "NIFTY"
+ },
+ {
+  "file": "Bullishengulfing_NIFTY_D_held_202209300000.png",
+  "label": "Bullish engulfing",
+  "tf": "Daily",
+  "date": "2022-09-30 00:00",
+  "outcome": "held",
+  "badge_mr": "चालले (Worked)",
+  "caption_mr": "NIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (आधारावर); नंतर दिशेने नवा स्विंग, 321 पॉइंट्स",
+  "symbol": "NIFTY"
+ },
+ {
+  "file": "Bullishengulfing_BANKNIFTY_D_failed_202609230000.png",
+  "label": "Bullish engulfing",
+  "tf": "Daily",
+  "date": "2026-09-23 00:00",
+  "outcome": "failed",
+  "badge_mr": "अपयशी (Failed)",
+  "caption_mr": "BANKNIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (आधारावर); नंतर टोकापलीकडे क्लोज आणि स्विंग: अपयशी",
+  "symbol": "BANKNIFTY"
+ },
+ {
+  "file": "Bearishengulfing_BANKNIFTY_W_held_201809070000.png",
+  "label": "Bearish engulfing",
+  "tf": "Weekly",
+  "date": "2018-09-07 00:00",
+  "outcome": "held",
+  "badge_mr": "चालले (Worked)",
+  "caption_mr": "BANKNIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (अडथळ्यावर); नंतर दिशेने नवा स्विंग, 3,241 पॉइंट्स",
+  "symbol": "BANKNIFTY"
+ },
+ {
+  "file": "Insidebar_NIFTY_W_held_201905030000.png",
+  "label": "Inside bar",
+  "tf": "Weekly",
+  "date": "2019-05-03 00:00",
+  "outcome": "held",
+  "badge_mr": "चालले (Worked)",
+  "caption_mr": "NIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (अडथळ्यावर); नंतर दिशेने नवा स्विंग, 601 पॉइंट्स",
+  "symbol": "NIFTY"
+ },
+ {
+  "file": "Insidebar_NIFTY_D_failed_201601080000.png",
+  "label": "Inside bar",
+  "tf": "Daily",
+  "date": "2016-01-08 00:00",
+  "outcome": "failed",
+  "badge_mr": "अपयशी (Failed)",
+  "caption_mr": "NIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (आधारावर); नंतर टोकापलीकडे क्लोज आणि स्विंग: अपयशी",
+  "symbol": "NIFTY"
+ },
+ {
+  "file": "Outsidebar_BANKNIFTY_W_held_202101220000.png",
+  "label": "Outside bar",
+  "tf": "Weekly",
+  "date": "2021-01-22 00:00",
+  "outcome": "held",
+  "badge_mr": "चालले (Worked)",
+  "caption_mr": "BANKNIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (अडथळ्यावर); नंतर दिशेने नवा स्विंग, 1,480 पॉइंट्स",
+  "symbol": "BANKNIFTY"
+ },
+ {
+  "file": "Two-barreversal_BANKNIFTY_D_held_201607210000.png",
+  "label": "Two-bar reversal",
+  "tf": "Daily",
+  "date": "2016-07-21 00:00",
+  "outcome": "held",
+  "badge_mr": "चालले (Worked)",
+  "caption_mr": "BANKNIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (अडथळ्यावर); नंतर दिशेने नवा स्विंग, 123 पॉइंट्स",
+  "symbol": "BANKNIFTY"
+ },
+ {
+  "file": "Two-barreversal_NIFTY_D_held_201611250000.png",
+  "label": "Two-bar reversal",
+  "tf": "Daily",
+  "date": "2016-11-25 00:00",
+  "outcome": "held",
+  "badge_mr": "चालले (Worked)",
+  "caption_mr": "NIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (आधारावर); नंतर दिशेने नवा स्विंग, 141 पॉइंट्स",
+  "symbol": "NIFTY"
+ },
+ {
+  "file": "Doji_NIFTY_D_held_201608010000.png",
+  "label": "Doji",
+  "tf": "Daily",
+  "date": "2016-08-01 00:00",
+  "outcome": "held",
+  "badge_mr": "चालले (Worked)",
+  "caption_mr": "NIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (अडथळ्यावर); नंतर दिशेने नवा स्विंग, 129 पॉइंट्स",
+  "symbol": "NIFTY"
+ },
+ {
+  "file": "Doji_BANKNIFTY_D_held_201607280000.png",
+  "label": "Doji",
+  "tf": "Daily",
+  "date": "2016-07-28 00:00",
+  "outcome": "held",
+  "badge_mr": "चालले (Worked)",
+  "caption_mr": "BANKNIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (अडथळ्यावर); नंतर दिशेने नवा स्विंग, 633 पॉइंट्स",
+  "symbol": "BANKNIFTY"
+ },
+ {
+  "file": "Bearishengulfing_NIFTY_15M_held_202608041000.png",
+  "label": "Bearish engulfing",
+  "tf": "15 Min",
+  "date": "2026-08-04 10:00",
+  "outcome": "held",
+  "badge_mr": "चालले (Worked)",
+  "caption_mr": "NIFTY · आधी ओळखलेल्या स्विंग पट्ट्यावर (अडथळ्यावर); नंतर दिशेने नवा स्विंग, 188 पॉइंट्स",
+  "symbol": "NIFTY"
+ }
+]

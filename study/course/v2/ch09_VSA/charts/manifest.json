@@ -1,0 +1,77 @@
+{
+ "concept": [
+  {
+   "file": "chart_no_demand.png",
+   "signal": "No demand",
+   "date": "2022-01-17 00:00",
+   "spread_x": 0.62,
+   "volume_x": 0.53,
+   "close_pos": 0.88,
+   "outcome": "held"
+  },
+  {
+   "file": "chart_upthrust.png",
+   "signal": "Up-thrust",
+   "date": "2022-01-18 00:00",
+   "spread_x": 1.56,
+   "volume_x": 1.37,
+   "close_pos": 0.09,
+   "outcome": "held"
+  },
+  {
+   "file": "chart_selling_climax.png",
+   "signal": "Selling climax",
+   "date": "2020-03-13 00:00",
+   "spread_x": 9.18,
+   "volume_x": 3.25,
+   "close_pos": 0.87,
+   "outcome": "failed"
+  }
+ ],
+ "stats_nifty_fut_daily": {
+  "No demand": {
+   "confirmed": 22,
+   "failed": 72
+  },
+  "Reverse up-thrust": {
+   "confirmed": 10,
+   "failed": 5
+  },
+  "Up-thrust": {
+   "confirmed": 3,
+   "failed": 10
+  },
+  "No supply": {
+   "confirmed": 3,
+   "failed": 7
+  },
+  "Test": {
+   "confirmed": 1,
+   "failed": 2
+  },
+  "Selling climax": {
+   "confirmed": 0,
+   "failed": 2
+  },
+  "Falling pressure": {
+   "confirmed": 1,
+   "failed": 1
+  },
+  "Buying climax": {
+   "confirmed": 1,
+   "failed": 1
+  },
+  "Absorption": {
+   "confirmed": 2,
+   "failed": 0
+  },
+  "Stopping volume": {
+   "confirmed": 0,
+   "failed": 1
+  },
+  "Shake-out": {
+   "confirmed": 1,
+   "failed": 0
+  }
+ }
+}

@@ -1,0 +1,218 @@
+[
+ {
+  "file": "G01_NIFTY_20260730_1115.png",
+  "label": "NIFTY",
+  "tf": "5M",
+  "date": "2026-07-30",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "NIFTY · विक्रेता क्षेत्र · एक अट कमी · Commitment candle refined base बाहेरच ⇒ संच अपूर्ण, trade नाही"
+ },
+ {
+  "file": "G02_NIFTY_20260806_0915.png",
+  "label": "NIFTY",
+  "tf": "5M",
+  "date": "2026-08-06",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "NIFTY · विक्रेता क्षेत्र · एक अट कमी · Commitment candle refined base मध्ये आली, पण FUT volume नाही (data problem) ⇒ entry नाही"
+ },
+ {
+  "file": "G03_NIFTY_20260827_1115.png",
+  "label": "NIFTY",
+  "tf": "5M",
+  "date": "2026-08-27",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "NIFTY · खरेदीदार क्षेत्र · एक अट कमी · Commitment candle refined base बाहेरच ⇒ संच अपूर्ण, trade नाही"
+ },
+ {
+  "file": "G04_NIFTY_20261013_1450.png",
+  "label": "NIFTY",
+  "tf": "5M",
+  "date": "2026-10-13",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "NIFTY · विक्रेता क्षेत्र · एक अट कमी · Commitment candle आणि FUT volume (167,635 वि. सरासरी 27,105) होते, पण 5M CHoCH नाही ⇒ trade नाही"
+ },
+ {
+  "file": "G05_BANKNIFTY_20261008_0915.png",
+  "label": "BANKNIFTY",
+  "tf": "5M",
+  "date": "2026-10-08",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "BANKNIFTY · खरेदीदार क्षेत्र · एक अट कमी · बाकी सर्व अटी पूर्ण, पण Daily DOWN: हे trend च्या बाजूचे क्षेत्र नाही ⇒ trade नाही"
+ },
+ {
+  "file": "G06_NIFTY_20260803_0915.png",
+  "label": "NIFTY",
+  "tf": "15M",
+  "date": "2026-08-03",
+  "outcome": "failed",
+  "badge_mr": "क्षेत्र मोडले",
+  "caption_mr": "NIFTY · विक्रेता क्षेत्र · पूर्ण संच होण्याआधी क्षेत्र मोडले (close + पलीकडे swing) ⇒ trade नाही"
+ },
+ {
+  "file": "G07_NIFTY_20260818_0915.png",
+  "label": "NIFTY",
+  "tf": "15M",
+  "date": "2026-08-18",
+  "outcome": "failed",
+  "badge_mr": "क्षेत्र मोडले",
+  "caption_mr": "NIFTY · खरेदीदार क्षेत्र · Daily RANGE: हे trend च्या बाजूचे क्षेत्र नाही ⇒ trade नाही"
+ },
+ {
+  "file": "G08_NIFTY_20261008_1125.png",
+  "label": "NIFTY",
+  "tf": "5M",
+  "date": "2026-10-08",
+  "outcome": "failed",
+  "badge_mr": "क्षेत्र मोडले",
+  "caption_mr": "NIFTY · खरेदीदार क्षेत्र · Daily DOWN: हे trend च्या बाजूचे क्षेत्र नाही ⇒ trade नाही"
+ },
+ {
+  "file": "G09_BANKNIFTY_20261006_0915.png",
+  "label": "BANKNIFTY",
+  "tf": "5M",
+  "date": "2026-10-06",
+  "outcome": "failed",
+  "badge_mr": "क्षेत्र मोडले",
+  "caption_mr": "BANKNIFTY · विक्रेता क्षेत्र · पूर्ण संच होण्याआधी क्षेत्र मोडले (close + पलीकडे swing) ⇒ trade नाही"
+ },
+ {
+  "file": "G10_BANKNIFTY_20261009_1000.png",
+  "label": "BANKNIFTY",
+  "tf": "5M",
+  "date": "2026-10-09",
+  "outcome": "failed",
+  "badge_mr": "क्षेत्र मोडले",
+  "caption_mr": "BANKNIFTY · खरेदीदार क्षेत्र · Daily DOWN: हे trend च्या बाजूचे क्षेत्र नाही ⇒ trade नाही"
+ },
+ {
+  "file": "G11_NIFTY_20260713_1210.png",
+  "label": "NIFTY",
+  "tf": "5M",
+  "date": "2026-07-13",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "NIFTY · विक्रेता क्षेत्र · Daily RANGE: हे trend च्या बाजूचे क्षेत्र नाही ⇒ trade नाही"
+ },
+ {
+  "file": "G12_NIFTY_20260723_0915.png",
+  "label": "NIFTY",
+  "tf": "5M",
+  "date": "2026-07-23",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "NIFTY · खरेदीदार क्षेत्र · Commitment candle refined base बाहेरच ⇒ संच अपूर्ण, trade नाही"
+ },
+ {
+  "file": "G13_NIFTY_20260805_0915.png",
+  "label": "NIFTY",
+  "tf": "5M",
+  "date": "2026-08-05",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "NIFTY · विक्रेता क्षेत्र · Commitment candle refined base मध्ये आली, पण FUT volume नाही (data problem) ⇒ entry नाही"
+ },
+ {
+  "file": "G14_NIFTY_20260807_0915.png",
+  "label": "NIFTY",
+  "tf": "5M",
+  "date": "2026-08-07",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "NIFTY · खरेदीदार क्षेत्र · Daily DOWN: हे trend च्या बाजूचे क्षेत्र नाही ⇒ trade नाही"
+ },
+ {
+  "file": "G15_NIFTY_20260923_0915.png",
+  "label": "NIFTY",
+  "tf": "15M",
+  "date": "2026-09-23",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "NIFTY · विक्रेता क्षेत्र · क्षेत्रात absorption: विरुद्ध बाजू येत राहिली ⇒ trade नाही"
+ },
+ {
+  "file": "G16_NIFTY_20260923_1205.png",
+  "label": "NIFTY",
+  "tf": "5M",
+  "date": "2026-09-23",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "NIFTY · विक्रेता क्षेत्र · NO TRADE: no handover"
+ },
+ {
+  "file": "G17_BANKNIFTY_20261001_1020.png",
+  "label": "BANKNIFTY",
+  "tf": "5M",
+  "date": "2026-10-01",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "BANKNIFTY · विक्रेता क्षेत्र · Commitment candle refined base बाहेरच ⇒ संच अपूर्ण, trade नाही"
+ },
+ {
+  "file": "G18_BANKNIFTY_20261001_1400.png",
+  "label": "BANKNIFTY",
+  "tf": "5M",
+  "date": "2026-10-01",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "BANKNIFTY · खरेदीदार क्षेत्र · Daily DOWN: हे trend च्या बाजूचे क्षेत्र नाही ⇒ trade नाही"
+ },
+ {
+  "file": "G19_BANKNIFTY_20261005_0915.png",
+  "label": "BANKNIFTY",
+  "tf": "5M",
+  "date": "2026-10-05",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "BANKNIFTY · विक्रेता क्षेत्र · Dominant commitment candle आली नाही ⇒ संच अपूर्ण, trade नाही"
+ },
+ {
+  "file": "G20_BANKNIFTY_20261005_1200.png",
+  "label": "BANKNIFTY",
+  "tf": "5M",
+  "date": "2026-10-05",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "BANKNIFTY · खरेदीदार क्षेत्र · Daily DOWN: हे trend च्या बाजूचे क्षेत्र नाही ⇒ trade नाही"
+ },
+ {
+  "file": "G21_BANKNIFTY_20261007_1300.png",
+  "label": "BANKNIFTY",
+  "tf": "5M",
+  "date": "2026-10-07",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "BANKNIFTY · खरेदीदार क्षेत्र · Daily DOWN: हे trend च्या बाजूचे क्षेत्र नाही ⇒ trade नाही"
+ },
+ {
+  "file": "G22_BANKNIFTY_20261008_1045.png",
+  "label": "BANKNIFTY",
+  "tf": "5M",
+  "date": "2026-10-08",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "BANKNIFTY · विक्रेता क्षेत्र · Commitment candle refined base बाहेरच ⇒ संच अपूर्ण, trade नाही"
+ },
+ {
+  "file": "G23_BANKNIFTY_20260713_1315.png",
+  "label": "BANKNIFTY",
+  "tf": "15M",
+  "date": "2026-07-13",
+  "outcome": "held",
+  "badge_mr": "भाव दूर गेला",
+  "caption_mr": "BANKNIFTY · खरेदीदार क्षेत्र · 15M वर क्षेत्र दिसते, पण 5M trigger आणि FUT volume data नाही ⇒ entry नाही"
+ },
+ {
+  "file": "G24_BANKNIFTY_20260722_0915.png",
+  "label": "BANKNIFTY",
+  "tf": "15M",
+  "date": "2026-07-22",
+  "outcome": "failed",
+  "badge_mr": "क्षेत्र मोडले",
+  "caption_mr": "BANKNIFTY · खरेदीदार क्षेत्र · 15M वर क्षेत्र दिसते, पण 5M trigger आणि FUT volume data नाही ⇒ entry नाही"
+ }
+]

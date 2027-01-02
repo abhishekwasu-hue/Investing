@@ -1,0 +1,132 @@
+{
+ "uptrend": {
+  "sym": "BANKNIFTY",
+  "tf": "D",
+  "start": "2024-03-20",
+  "end": "2024-06-03",
+  "swings": 6,
+  "move": 5304
+ },
+ "downtrend": {
+  "sym": "NIFTY",
+  "tf": "D",
+  "start": "2020-02-03",
+  "end": "2020-03-24",
+  "swings": 7,
+  "move": -4104
+ },
+ "range": {
+  "sym": "BANKNIFTY",
+  "tf": "D",
+  "start": "2020-03-16",
+  "known": "2020-06-01",
+  "end": "2020-09-01",
+  "top": 24074,
+  "bot": 16116,
+  "exit": "up",
+  "n_ranges_D": 16
+ },
+ "dow": {
+  "start": "2016-03-04",
+  "start_p": 6826,
+  "high": "2016-09-09",
+  "high_p": 8969,
+  "low": "2016-12-30",
+  "low_p": 7894,
+  "retrace_pct": 50
+ },
+ "bos": {
+  "date": "2018-08-03",
+  "lvl": 27652
+ },
+ "choch": {
+  "date": "2019-08-01",
+  "lvl": 28525,
+  "outcome": "real"
+ },
+ "failed_break": {
+  "date": "2016-08-19",
+  "lvl": 19229,
+  "back": "2016-08-26"
+ },
+ "real_break": {
+  "date": "2023-03-13",
+  "lvl": 39600,
+  "swing": 38613
+ },
+ "sweep": {
+  "date": "2023-02-27",
+  "lvl": 17354
+ },
+ "trend_change": {
+  "top": "2020-01-20",
+  "choch": "2020-02-01",
+  "lh": "2020-02-14",
+  "post_low": 11616,
+  "confirm": "2020-02-28"
+ },
+ "mtf": {
+  "daily_from": "2023-02-06",
+  "daily_to": "2023-04-10"
+ },
+ "ext_int": {
+  "leg_from": "2026-09-23 12:15",
+  "leg_to": "2026-09-29 09:30",
+  "internal_swings": 4
+ },
+ "kb_nifty_15m_pullbacks": {
+  "as_fast_pct": 57,
+  "displacement_pct": 62,
+  "deeper_than": "0.75",
+  "deeper_pct": 31,
+  "src": "KB K2 / I1 P4 [Abhi] - our test figures"
+ },
+ "owner_depth_band": {
+  "lo": 38.2,
+  "hi": 80,
+  "weak_beyond": 80,
+  "not_pullback_beyond": 100,
+  "src": "KB Part G [Abhi]; MP 1"
+ },
+ "dow_band": {
+  "lo": "1/3",
+  "hi": "2/3",
+  "src": "FTA deck (book)"
+ },
+ "gallery": {
+  "n": 20,
+  "failed": 4
+ },
+ "break_stats": {
+  "NIFTY_W": {
+   "breaks": 11,
+   "sweep": 5,
+   "real": 6
+  },
+  "NIFTY_D": {
+   "breaks": 73,
+   "sweep": 26,
+   "real": 47
+  },
+  "NIFTY_15M": {
+   "breaks": 23,
+   "sweep": 6,
+   "real": 17
+  },
+  "BANKNIFTY_W": {
+   "breaks": 12,
+   "sweep": 5,
+   "real": 7
+  },
+  "BANKNIFTY_D": {
+   "breaks": 58,
+   "sweep": 22,
+   "real": 36
+  },
+  "BANKNIFTY_15M": {
+   "breaks": 20,
+   "sweep": 6,
+   "real": 14
+  }
+ }
+}

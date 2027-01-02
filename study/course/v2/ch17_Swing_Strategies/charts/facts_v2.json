@@ -1,0 +1,105 @@
+{
+ "mtf": {
+  "date": "2018-05-22"
+ },
+ "stats": {
+  "sd": {
+   "n": 645,
+   "held": 248,
+   "pct": 38,
+   "room": 1.84,
+   "breakeven": 35
+  },
+  "spring": {
+   "n": 2,
+   "held": 0,
+   "pct": 0,
+   "room": 4.34,
+   "breakeven": 19
+  },
+  "cw": {
+   "n": 7,
+   "held": 7,
+   "pct": 100,
+   "room": 0.24,
+   "breakeven": 81
+  }
+ },
+ "concept": {
+  "sd": {
+   "name": "NIFTY_D",
+   "date": "2015-07-08",
+   "side": 1,
+   "entry": 8372,
+   "stop": 8299,
+   "tgt": 8616,
+   "res": "held",
+   "room": 3.37,
+   "tgt_kind": "zone",
+   "prox": 8372,
+   "dist": 8299
+  },
+  "spring": {
+   "name": "BANKNIFTY_D",
+   "date": "2015-03-30",
+   "side": 1,
+   "entry": 18362,
+   "stop": 17720,
+   "tgt": 20908,
+   "res": "failed",
+   "room": 3.97,
+   "lo": 18211.5,
+   "hi": 20907.55
+  },
+  "cw": {
+   "name": "BANKNIFTY_D",
+   "date": "2022-07-21",
+   "side": 1,
+   "entry": 36201,
+   "stop": 32291,
+   "tgt": 38028,
+   "res": "held",
+   "room": 0.47,
+   "ratio": 0.66,
+   "trig_kind": "B",
+   "tgt_kind": "zone",
+   "pa": 33001.75,
+   "pb": 36083.7,
+   "pc": 32290.55
+  },
+  "targets": {
+   "name": "BANKNIFTY_D",
+   "date": "2015-07-27",
+   "side": 1,
+   "entry": 18296,
+   "stop": 18087,
+   "tgt": 18778,
+   "res": "held",
+   "room": 2.3,
+   "tgt_kind": "zone",
+   "prox": 18296,
+   "dist": 18087
+  }
+ },
+ "gallery": {
+  "n": 19,
+  "held": 12,
+  "failed": 7,
+  "sd": 10,
+  "spring": 2,
+  "cw": 7
+ },
+ "kb": {
+  "sebi": {
+   "lo": 91,
+   "hi": 93,
+   "fy_from": "FY22",
+   "fy_to": "FY25"
+  },
+  "nifty_lot": 65,
+  "osler": [
+   "60.8",
+   "56.2"
+  ]
+ }
+}

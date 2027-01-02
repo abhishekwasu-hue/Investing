@@ -1,0 +1,119 @@
+[
+ {
+  "file": "Stoppingvolume_D_held_20181211.png",
+  "label": "Stopping volume",
+  "tf": "Daily",
+  "date": "2018-12-11",
+  "outcome": "held",
+  "badge_mr": "लेग संपला (Held)",
+  "caption_mr": "घसरणीच्या लेगमधील सर्वात मोठा वॉल्यूम, मोठी रेंज आणि लेगचे टोक याच कँडलवर; नंतर याच टोकावर स्विंग: लेग संपला"
+ },
+ {
+  "file": "Stoppingvolume_D_held_20190823.png",
+  "label": "Stopping volume",
+  "tf": "Daily",
+  "date": "2019-08-23",
+  "outcome": "held",
+  "badge_mr": "लेग संपला (Held)",
+  "caption_mr": "घसरणीच्या लेगमधील सर्वात मोठा वॉल्यूम, मोठी रेंज आणि लेगचे टोक याच कँडलवर; नंतर याच टोकावर स्विंग: लेग संपला"
+ },
+ {
+  "file": "Stoppingvolume_D_held_20200612.png",
+  "label": "Stopping volume",
+  "tf": "Daily",
+  "date": "2020-06-12",
+  "outcome": "held",
+  "badge_mr": "लेग संपला (Held)",
+  "caption_mr": "घसरणीच्या लेगमधील सर्वात मोठा वॉल्यूम, मोठी रेंज आणि लेगचे टोक याच कँडलवर; नंतर याच टोकावर स्विंग: लेग संपला"
+ },
+ {
+  "file": "Sellingclimax_D_held_20190619.png",
+  "label": "Selling climax",
+  "tf": "Daily",
+  "date": "2019-06-19",
+  "outcome": "held",
+  "badge_mr": "लेग संपला (Held)",
+  "caption_mr": "घसरणीच्या लेगमधील सर्वात मोठा वॉल्यूम, मोठी रेंज आणि लेगचे टोक याच कँडलवर; नंतर याच टोकावर स्विंग: लेग संपला"
+ },
+ {
+  "file": "Sellingclimax_D_held_20210222.png",
+  "label": "Selling climax",
+  "tf": "Daily",
+  "date": "2021-02-22",
+  "outcome": "held",
+  "badge_mr": "लेग संपला (Held)",
+  "caption_mr": "घसरणीच्या लेगमधील सर्वात मोठा वॉल्यूम, मोठी रेंज आणि लेगचे टोक याच कँडलवर; नंतर याच टोकावर स्विंग: लेग संपला"
+ },
+ {
+  "file": "Sellingclimax_D_held_20220419.png",
+  "label": "Selling climax",
+  "tf": "Daily",
+  "date": "2022-04-19",
+  "outcome": "held",
+  "badge_mr": "लेग संपला (Held)",
+  "caption_mr": "घसरणीच्या लेगमधील सर्वात मोठा वॉल्यूम, मोठी रेंज आणि लेगचे टोक याच कँडलवर; नंतर याच टोकावर स्विंग: लेग संपला"
+ },
+ {
+  "file": "Sellingclimax_D_failed_20190125.png",
+  "label": "Selling climax",
+  "tf": "Daily",
+  "date": "2019-01-25",
+  "outcome": "failed",
+  "badge_mr": "अपयशी (Failed)",
+  "caption_mr": "घसरणीच्या लेगमधील सर्वात मोठा वॉल्यूम, मोठी रेंज आणि लेगचे टोक याच कँडलवर; नंतर टोकापलीकडे क्लोज आणि स्विंग: अपयशी"
+ },
+ {
+  "file": "Sellingclimax_D_failed_20201028.png",
+  "label": "Selling climax",
+  "tf": "Daily",
+  "date": "2020-10-28",
+  "outcome": "failed",
+  "badge_mr": "अपयशी (Failed)",
+  "caption_mr": "घसरणीच्या लेगमधील सर्वात मोठा वॉल्यूम, मोठी रेंज आणि लेगचे टोक याच कँडलवर; नंतर टोकापलीकडे क्लोज आणि स्विंग: अपयशी"
+ },
+ {
+  "file": "Buyingclimax_D_held_20190523.png",
+  "label": "Buying climax",
+  "tf": "Daily",
+  "date": "2019-05-23",
+  "outcome": "held",
+  "badge_mr": "लेग संपला (Held)",
+  "caption_mr": "तेजीच्या लेगमधील सर्वात मोठा वॉल्यूम, मोठी रेंज आणि लेगचे टोक याच कँडलवर; नंतर याच टोकावर स्विंग: लेग संपला"
+ },
+ {
+  "file": "Buyingclimax_D_held_20201125.png",
+  "label": "Buying climax",
+  "tf": "Daily",
+  "date": "2020-11-25",
+  "outcome": "held",
+  "badge_mr": "लेग संपला (Held)",
+  "caption_mr": "तेजीच्या लेगमधील सर्वात मोठा वॉल्यूम, मोठी रेंज आणि लेगचे टोक याच कँडलवर; नंतर याच टोकावर स्विंग: लेग संपला"
+ },
+ {
+  "file": "Buyingclimax_D_held_20210917.png",
+  "label": "Buying climax",
+  "tf": "Daily",
+  "date": "2021-09-17",
+  "outcome": "held",
+  "badge_mr": "लेग संपला (Held)",
+  "caption_mr": "तेजीच्या लेगमधील सर्वात मोठा वॉल्यूम, मोठी रेंज आणि लेगचे टोक याच कँडलवर; नंतर याच टोकावर स्विंग: लेग संपला"
+ },
+ {
+  "file": "Buyingclimax_D_failed_20210803.png",
+  "label": "Buying climax",
+  "tf": "Daily",
+  "date": "2021-08-03",
+  "outcome": "failed",
+  "badge_mr": "अपयशी (Failed)",
+  "caption_mr": "तेजीच्या लेगमधील सर्वात मोठा वॉल्यूम, मोठी रेंज आणि लेगचे टोक याच कँडलवर; नंतर टोकापलीकडे क्लोज आणि स्विंग: अपयशी"
+ },
+ {
+  "file": "Buyingclimax_D_failed_20230907.png",
+  "label": "Buying climax",
+  "tf": "Daily",
+  "date": "2023-09-07",
+  "outcome": "failed",
+  "badge_mr": "अपयशी (Failed)",
+  "caption_mr": "तेजीच्या लेगमधील सर्वात मोठा वॉल्यूम, मोठी रेंज आणि लेगचे टोक याच कँडलवर; नंतर टोकापलीकडे क्लोज आणि स्विंग: अपयशी"
+ }
+]

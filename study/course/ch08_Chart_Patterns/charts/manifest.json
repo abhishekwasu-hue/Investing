@@ -1,0 +1,134 @@
+[
+ {
+  "file": "chart_bull_flag.png",
+  "kind": "bull_flag",
+  "symbol": "BANKNIFTY",
+  "tf": "15 Min",
+  "breakout_date": "2026-07-24 14:00",
+  "outcome": "held",
+  "target": 57328.1,
+  "stop": 56557.5,
+  "bars_to_result": 6
+ },
+ {
+  "file": "chart_bear_flag.png",
+  "kind": "bear_flag",
+  "symbol": "NIFTY",
+  "tf": "5 Min",
+  "breakout_date": "2026-09-01 13:35",
+  "outcome": "held",
+  "target": 23973.8,
+  "stop": 24062.5,
+  "bars_to_result": 6
+ },
+ {
+  "file": "chart_abcd.png",
+  "kind": "abcd",
+  "symbol": "BANKNIFTY",
+  "tf": "Daily",
+  "breakout_date": "2017-03-29 00:00",
+  "outcome": "held",
+  "target": 21666.6,
+  "stop": 20753.9,
+  "bars_to_result": 1
+ },
+ {
+  "file": "chart_rev_abcd.png",
+  "kind": "rev_abcd",
+  "symbol": "NIFTY",
+  "tf": "Daily",
+  "breakout_date": "2022-02-14 00:00",
+  "outcome": "held",
+  "target": 16281.0,
+  "stop": 17793.8,
+  "bars_to_result": 8
+ },
+ {
+  "file": "chart_hs.png",
+  "kind": "hs_top",
+  "symbol": "NIFTY",
+  "tf": "Daily",
+  "breakout_date": "2021-11-22 00:00",
+  "outcome": "held",
+  "target": 16679.5,
+  "stop": 18209.6,
+  "bars_to_result": 20
+ },
+ {
+  "file": "chart_inv_hs.png",
+  "kind": "inv_hs",
+  "symbol": "BANKNIFTY",
+  "tf": "Daily",
+  "breakout_date": "2025-10-06 00:00",
+  "outcome": "held",
+  "target": 58108.8,
+  "stop": 54226.6,
+  "bars_to_result": 10
+ },
+ {
+  "file": "chart_double_top.png",
+  "kind": "double_top",
+  "symbol": "NIFTY",
+  "tf": "Daily",
+  "breakout_date": "2026-01-09 00:00",
+  "outcome": "held",
+  "target": 25060.7,
+  "stop": 26373.2,
+  "bars_to_result": 7
+ },
+ {
+  "file": "chart_double_bottom.png",
+  "kind": "double_bottom",
+  "symbol": "BANKNIFTY",
+  "tf": "Daily",
+  "breakout_date": "2019-03-07 00:00",
+  "outcome": "held",
+  "target": 29100.8,
+  "stop": 26408.2,
+  "bars_to_result": 6
+ },
+ {
+  "file": "chart_cup.png",
+  "kind": "cup_handle",
+  "symbol": "NIFTY",
+  "tf": "Weekly",
+  "breakout_date": "2022-11-04 00:00",
+  "outcome": "held",
+  "target": 21005.0,
+  "stop": 16748.7,
+  "bars_to_result": 57
+ },
+ {
+  "file": "chart_triangle.png",
+  "kind": "triangle",
+  "symbol": "NIFTY",
+  "tf": "Daily",
+  "breakout_date": "2016-05-25 00:00",
+  "outcome": "held",
+  "target": 8264.5,
+  "stop": 7718.9,
+  "bars_to_result": 9
+ },
+ {
+  "file": "chart_failure.png",
+  "kind": "triangle",
+  "symbol": "NIFTY",
+  "tf": "Daily",
+  "breakout_date": "2019-09-17 00:00",
+  "outcome": "failed",
+  "target": 10159.0,
+  "stop": 11090.2,
+  "bars_to_result": 3
+ },
+ {
+  "file": "chart_trade.png",
+  "kind": "bull_flag",
+  "symbol": "BANKNIFTY",
+  "tf": "Daily",
+  "breakout_date": "2017-02-01 00:00",
+  "outcome": "held",
+  "target": 20867.1,
+  "stop": 19435.5,
+  "bars_to_result": 12
+ }
+]

@@ -1,0 +1,232 @@
+[
+ {
+  "file": "chart_candle_anatomy.png",
+  "slide": "S04",
+  "tf": "schematic",
+  "dates": [],
+  "formation": null,
+  "proximal": null,
+  "distal": null,
+  "state": null,
+  "caption_en": "Parts of a candle (high, low, open, close, body, wicks, range) and the three zones of the close inside its range."
+ },
+ {
+  "file": "chart_erc_nrc.png",
+  "slide": "S05",
+  "tf": "Daily",
+  "dates": [
+   "2025-11-26",
+   "2025-11-27",
+   "2025-11-28",
+   "2025-12-01"
+  ],
+  "formation": "RBD (illustration of candle types)",
+  "proximal": null,
+  "distal": null,
+  "state": null,
+  "caption_en": "Two explosive leg candles (ERC) around two small base candles (NRC), with body % and range vs the 20-candle average measured from the data.",
+  "body_pct": [
+   97,
+   38,
+   2,
+   72
+  ],
+  "range_x_avg": [
+   1.65,
+   0.72,
+   0.63,
+   1.24
+  ]
+ },
+ {
+  "file": "chart_schematics.png",
+  "slide": "S07",
+  "tf": "schematic",
+  "dates": [],
+  "formation": "DBR, RBR, RBD, DBD",
+  "proximal": null,
+  "distal": null,
+  "state": null,
+  "caption_en": "Clean schematics of the four formations: Leg-in, Base, Leg-out, with the proximal and distal lines of each zone."
+ },
+ {
+  "file": "chart_DBR.png",
+  "slide": "S08",
+  "tf": "Daily",
+  "dates": [
+   "2024-02-28",
+   "2024-02-29",
+   "2024-03-01",
+   "2024-03-15"
+  ],
+  "formation": "DBR",
+  "proximal": 46330,
+  "distal": 45662,
+  "state": "tested - held on first return",
+  "caption_en": "Drop, one small base candle, explosive rally: the demand zone held when price first returned.",
+  "reaction_pts": 2631
+ },
+ {
+  "file": "chart_RBR.png",
+  "slide": "S09",
+  "tf": "Daily",
+  "dates": [
+   "2025-03-19",
+   "2025-03-20",
+   "2025-03-21",
+   "2025-04-07"
+  ],
+  "formation": "RBR",
+  "proximal": 50155,
+  "distal": 49772,
+  "state": "tested - held on first return",
+  "caption_en": "Rally, small base, rally again: price returned to the demand zone and the close held above the distal line.",
+  "reaction_pts": 5943
+ },
+ {
+  "file": "chart_RBD.png",
+  "slide": "S10",
+  "tf": "Daily",
+  "dates": [
+   "2021-02-24",
+   "2021-02-25",
+   "2021-02-26",
+   "2021-03-12"
+  ],
+  "formation": "RBD",
+  "proximal": 36494,
+  "distal": 37232,
+  "state": "tested - held on first return",
+  "caption_en": "Rally, one base candle, sharp drop: the supply zone rejected price on the first return.",
+  "reaction_pts": 4164
+ },
+ {
+  "file": "chart_DBD.png",
+  "slide": "S11",
+  "tf": "Daily",
+  "dates": [
+   "2024-12-18",
+   "2024-12-19",
+   "2024-12-20",
+   "2024-12-23"
+  ],
+  "formation": "DBD",
+  "proximal": 51264,
+  "distal": 51790,
+  "state": "tested - held on first return",
+  "caption_en": "Drop, base, drop again: the supply zone capped price on the first return before the next leg down.",
+  "reaction_pts": 3365
+ },
+ {
+  "file": "chart_prox_dist.png",
+  "slide": "S12",
+  "tf": "Daily",
+  "dates": [
+   "2024-02-28",
+   "2024-02-29",
+   "2024-03-01"
+  ],
+  "formation": "DBR",
+  "proximal": 46330,
+  "distal": 45662,
+  "state": "fresh at formation (zoom)",
+  "caption_en": "Proximal is the edge price reaches first; distal is the far edge where the zone fails."
+ },
+ {
+  "file": "chart_fresh.png",
+  "slide": "S13",
+  "tf": "Daily",
+  "dates": [
+   "2024-09-12",
+   "2024-09-18",
+   "2024-10-03"
+  ],
+  "formation": "RBR",
+  "proximal": 52285,
+  "distal": 51644,
+  "state": "fresh",
+  "caption_en": "A fresh zone: price has left and has not traded back into it, so all the orders are still waiting."
+ },
+ {
+  "file": "chart_tested.png",
+  "slide": "S13",
+  "tf": "Daily",
+  "dates": [
+   "2022-01-03",
+   "2022-01-05",
+   "2022-01-24"
+  ],
+  "formation": "RBR",
+  "proximal": 36888,
+  "distal": 36374,
+  "state": "tested",
+  "caption_en": "A tested zone: price returned, touched the zone and bounced; some orders are used up."
+ },
+ {
+  "file": "chart_violated.png",
+  "slide": "S13",
+  "tf": "Daily",
+  "dates": [
+   "2022-09-08",
+   "2022-09-14",
+   "2022-09-16",
+   "2022-09-23"
+  ],
+  "formation": "RBR",
+  "proximal": 40904,
+  "distal": 40280,
+  "state": "violated",
+  "caption_en": "A violated zone: a daily close beyond the distal line means the zone has failed."
+ },
+ {
+  "file": "chart_mtf.png",
+  "slide": "S17",
+  "tf": "1 Hour (zone from Daily)",
+  "dates": [
+   "2026-09-24",
+   "2026-09-28",
+   "2026-10-09 14:15"
+  ],
+  "formation": "DBD (Daily)",
+  "proximal": 55374,
+  "distal": 55763,
+  "state": "tested - first 1H return in progress",
+  "caption_en": "A Daily supply zone drawn on the 1H chart, built only from closed Daily bars; price is now returning into it."
+ },
+ {
+  "file": "chart_swap.png",
+  "slide": "S18",
+  "tf": "Daily",
+  "dates": [
+   "2021-01-19",
+   "2021-01-21",
+   "2021-02-01",
+   "2021-03-25"
+  ],
+  "formation": "RBD (supply) -> support",
+  "proximal": 32323,
+  "distal": 32842,
+  "state": "violated, then acts as swap support",
+  "caption_en": "Once a supply zone is broken by a close above it, price often returns and uses the old zone as support."
+ },
+ {
+  "file": "chart_trade.png",
+  "slide": "S19",
+  "tf": "Daily",
+  "dates": [
+   "2021-11-26",
+   "2021-12-08",
+   "2021-12-20"
+  ],
+  "formation": "RBD (short)",
+  "proximal": 37118,
+  "distal": 37892,
+  "state": "held; target reached",
+  "caption_en": "Short entry at the proximal line, stop just beyond the distal line (+10% of zone height), target at the opposing demand zone: R = 2.7.",
+  "entry": 37118,
+  "stop": 37969,
+  "target": 34862,
+  "R": 2.65,
+  "opposing_zone_formed": "2021-08-03"
+ }
+]

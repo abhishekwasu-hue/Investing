@@ -1,0 +1,402 @@
+{
+ "q5_pivots_k2_k3": {
+  "2": {
+   "consecutive": true
+  },
+  "3": {
+   "consecutive": true
+  }
+ },
+ "price_check": [
+  {
+   "chart": "Q2",
+   "y": 37385,
+   "in_data": true
+  },
+  {
+   "chart": "Q3",
+   "y": 21978,
+   "in_data": true
+  },
+  {
+   "chart": "Q3",
+   "y": 21931,
+   "in_data": true
+  },
+  {
+   "chart": "Q3",
+   "y": 22081,
+   "in_data": true
+  },
+  {
+   "chart": "Q3",
+   "y": 21530,
+   "in_data": true
+  },
+  {
+   "chart": "Q3",
+   "y": 21728,
+   "in_data": true
+  },
+  {
+   "chart": "Q4",
+   "y": 48839,
+   "in_data": true
+  },
+  {
+   "chart": "Q5",
+   "y": 57996,
+   "in_data": true
+  },
+  {
+   "chart": "Q5",
+   "y": 58012,
+   "in_data": true
+  },
+  {
+   "chart": "Q8",
+   "y": 22787,
+   "in_data": true
+  },
+  {
+   "chart": "Q8",
+   "y": 22643,
+   "in_data": true
+  },
+  {
+   "chart": "Q8",
+   "y": 22821,
+   "in_data": true
+  },
+  {
+   "chart": "Q9",
+   "y": 58597,
+   "in_data": true
+  },
+  {
+   "chart": "Q10",
+   "y": 55374,
+   "in_data": true
+  },
+  {
+   "chart": "Q10",
+   "y": 55763,
+   "in_data": true
+  },
+  {
+   "chart": "A1",
+   "y": 52578,
+   "in_data": true
+  },
+  {
+   "chart": "A1",
+   "y": 50382,
+   "in_data": true
+  },
+  {
+   "chart": "A1",
+   "y": 52355,
+   "in_data": true
+  },
+  {
+   "chart": "A1",
+   "y": 50865,
+   "in_data": true
+  },
+  {
+   "chart": "A1",
+   "y": 52494,
+   "in_data": true
+  },
+  {
+   "chart": "A1",
+   "y": 49787,
+   "in_data": true
+  },
+  {
+   "chart": "A1",
+   "y": 51694,
+   "in_data": true
+  },
+  {
+   "chart": "A1",
+   "y": 53888,
+   "in_data": true
+  },
+  {
+   "chart": "A1",
+   "y": 53739,
+   "in_data": true
+  },
+  {
+   "chart": "A1",
+   "y": 50609,
+   "in_data": true
+  },
+  {
+   "chart": "A1",
+   "y": 51980,
+   "in_data": true
+  },
+  {
+   "chart": "A1",
+   "y": 47898,
+   "in_data": true
+  },
+  {
+   "chart": "A1",
+   "y": 49651,
+   "in_data": true
+  },
+  {
+   "chart": "A1",
+   "y": 47844,
+   "in_data": true
+  },
+  {
+   "chart": "A2",
+   "y": 36648,
+   "in_data": true
+  },
+  {
+   "chart": "A2",
+   "y": 37892,
+   "in_data": true
+  },
+  {
+   "chart": "A2",
+   "y": 35904,
+   "in_data": true
+  },
+  {
+   "chart": "A2",
+   "y": 37385,
+   "in_data": true
+  },
+  {
+   "chart": "A2",
+   "y": 34018,
+   "in_data": true
+  },
+  {
+   "chart": "A2",
+   "y": 37362,
+   "in_data": true
+  },
+  {
+   "chart": "A2",
+   "y": 37892,
+   "in_data": true
+  },
+  {
+   "chart": "A3",
+   "y": 21978,
+   "in_data": true
+  },
+  {
+   "chart": "A3",
+   "y": 21931,
+   "in_data": true
+  },
+  {
+   "chart": "A3",
+   "y": 22081,
+   "in_data": true
+  },
+  {
+   "chart": "A3",
+   "y": 21530,
+   "in_data": true
+  },
+  {
+   "chart": "A3",
+   "y": 21728,
+   "in_data": true
+  },
+  {
+   "chart": "A4",
+   "y": 48839,
+   "in_data": true
+  },
+  {
+   "chart": "A4",
+   "y": 48125,
+   "in_data": true
+  },
+  {
+   "chart": "A4",
+   "y": 47703,
+   "in_data": true
+  },
+  {
+   "chart": "A5",
+   "y": 57996,
+   "in_data": true
+  },
+  {
+   "chart": "A5",
+   "y": 58012,
+   "in_data": true
+  },
+  {
+   "chart": "A5",
+   "y": 57238,
+   "in_data": true
+  },
+  {
+   "chart": "A6",
+   "y": 21281,
+   "in_data": true
+  },
+  {
+   "chart": "A6",
+   "y": 21884,
+   "in_data": true
+  },
+  {
+   "chart": "A6",
+   "y": 24087,
+   "in_data": true
+  },
+  {
+   "chart": "A6",
+   "y": 21821,
+   "in_data": true
+  },
+  {
+   "chart": "A8",
+   "y": 23426,
+   "in_data": true
+  },
+  {
+   "chart": "A8",
+   "y": 23547,
+   "in_data": true
+  },
+  {
+   "chart": "A8",
+   "y": 22620,
+   "in_data": true
+  },
+  {
+   "chart": "A8",
+   "y": 23426,
+   "in_data": true
+  },
+  {
+   "chart": "A8",
+   "y": 22643,
+   "in_data": true
+  },
+  {
+   "chart": "A8",
+   "y": 22821,
+   "in_data": true
+  },
+  {
+   "chart": "A9",
+   "y": 56971,
+   "in_data": true
+  },
+  {
+   "chart": "A9",
+   "y": 57179,
+   "in_data": true
+  },
+  {
+   "chart": "A9",
+   "y": 56024,
+   "in_data": true
+  },
+  {
+   "chart": "A9",
+   "y": 57316,
+   "in_data": true
+  },
+  {
+   "chart": "A10",
+   "y": 55763,
+   "in_data": true
+  },
+  {
+   "chart": "A10",
+   "y": 55374,
+   "in_data": true
+  },
+  {
+   "chart": "A10",
+   "y": 55763,
+   "in_data": true
+  }
+ ],
+ "not_in_data": [],
+ "q3_candles": [
+  {
+   "t": "2024-03-19",
+   "body": 136,
+   "lower_wick": 17,
+   "upper_wick": 32,
+   "pin": false,
+   "low": 21793,
+   "close": 21810
+  },
+  {
+   "t": "2024-03-20",
+   "body": 11,
+   "lower_wick": 134,
+   "upper_wick": 76,
+   "pin": true,
+   "low": 21710,
+   "close": 21855
+  },
+  {
+   "t": "2024-03-21",
+   "body": 25,
+   "lower_wick": 49,
+   "upper_wick": 66,
+   "pin": false,
+   "low": 21941,
+   "close": 22015
+  }
+ ],
+ "q3_answer": "2024-03-20",
+ "q3_zone": [
+  21530,
+  21728
+ ],
+ "q5_rsi": [
+  65.5,
+  57.8
+ ],
+ "q5_fall": 774,
+ "q2_reaction": 3344,
+ "q4_anchor": [
+  49628,
+  47841
+ ],
+ "q4_fib": {
+  "0.382": 48524,
+  "0.5": 48734,
+  "0.618": 48945
+ },
+ "q6": {
+  "range_low": 21821,
+  "low": 21281,
+  "close": 21884
+ },
+ "q8": {
+  "sl": 22620,
+  "t1": 23426,
+  "zone": [
+   22643,
+   22821
+  ]
+ },
+ "q9_ratio": 0.71,
+ "q10_area": [
+  55374,
+  55763
+ ],
+ "glossary_terms": 154,
+ "glossary_topics": 13
+}

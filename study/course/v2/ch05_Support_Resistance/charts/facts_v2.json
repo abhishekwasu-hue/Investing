@@ -1,0 +1,130 @@
+{
+ "kb_osler": {
+  "published": 60.8,
+  "random": 56.2,
+  "src": "KB K4 [evidence +] FX S/R"
+ },
+ "kb_tl": {
+  "lines": "3,172",
+  "third_touch_win": 37,
+  "better_touches": "4+",
+  "src": "KB K6 [practitioner dataset]"
+ },
+ "display_limit": {
+  "bands_each_side": 3,
+  "src": "KB K4 chart display [Abhi]; MP 2"
+ },
+ "support": {
+  "date": "2021-02-26",
+  "lo": 14469,
+  "hi": 14523,
+  "tests": 5,
+  "tests_with_swing_away": 5
+ },
+ "resistance": {
+  "date": "2026-09-17 10:00",
+  "lo": 23311,
+  "hi": 23325,
+  "tests": 4,
+  "tests_with_swing_away": 3
+ },
+ "prior_swing": {
+  "date": "2023-12-28",
+  "lo": 48509,
+  "hi": 48636,
+  "back": "2024-04-05",
+  "reaction": 1930
+ },
+ "wicks": {
+  "date": "2015-08-25",
+  "lo": 7668,
+  "hi": 7897
+ },
+ "zone": {
+  "date": "2026-09-02 09:15",
+  "lo": 56823,
+  "hi": 57006,
+  "tests": 5
+ },
+ "evidence": {
+  "date": "2018-12-26",
+  "lo": 10535,
+  "hi": 10635,
+  "tests": [
+   {
+    "test": "2019-01-04",
+    "reaction": 352
+   },
+   {
+    "test": "2019-01-28",
+    "reaction": 482
+   },
+   {
+    "test": "2019-02-15",
+    "reaction": 937
+   },
+   {
+    "test": "2020-03-09",
+    "reaction": null
+   }
+  ]
+ },
+ "flip": {
+  "date": "2024-01-16",
+  "lo": 22080,
+  "hi": 22124,
+  "tests_before": 3,
+  "close_above": "2024-03-01",
+  "far": 22298,
+  "flipped": "2024-03-28",
+  "retest": "2024-04-16"
+ },
+ "round": {
+  "R": 41000,
+  "date": "2021-10-29",
+  "lo": 40961,
+  "hi": 41830,
+  "tests": 2
+ },
+ "prev_day": {
+  "days": [
+   "2026-07-29",
+   "2026-07-30",
+   "2026-07-31"
+  ]
+ },
+ "trendline": {
+  "start": "2023-10-26",
+  "touches": 4,
+  "broken": "2024-06-05"
+ },
+ "trendline_counts": {
+  "NIFTY_D": {
+   "lines": 60,
+   "with_3rd_touch": 3
+  },
+  "NIFTY_W": {
+   "lines": 10,
+   "with_3rd_touch": 0
+  },
+  "BANKNIFTY_D": {
+   "lines": 52,
+   "with_3rd_touch": 6
+  },
+  "BANKNIFTY_W": {
+   "lines": 8,
+   "with_3rd_touch": 0
+  }
+ },
+ "confluence_found": true,
+ "confluence": {
+  "sym": "BANKNIFTY",
+  "touch": "2017-10-23",
+  "lo": 23822,
+  "hi": 24217
+ },
+ "gallery": {
+  "n": 22,
+  "failed": 3
+ }
+}

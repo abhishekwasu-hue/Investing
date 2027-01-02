@@ -1,0 +1,2351 @@
+[
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-07-01 09:15:00",
+  "born_ts": "2026-07-01 12:15:00",
+  "dist": 23895.1,
+  "prox": 23987.05,
+  "visit": "2026-07-01 15:25:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "no approach swing",
+  "end": "None",
+  "approach": null,
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-07-07 11:15:00",
+  "born_ts": "2026-07-07 13:15:00",
+  "dist": 24530.9,
+  "prox": 24504.8,
+  "visit": "2026-08-03 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "area broken",
+  "end": "2026-08-04 11:10:00",
+  "approach": {
+   "ts": "2026-07-30 14:30:00",
+   "p": 24227.25
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-07-08 14:15:00",
+  "born_ts": "2026-07-09 09:15:00",
+  "dist": 23805.2,
+  "prox": 23898.95,
+  "visit": "2026-07-23 09:15:00",
+  "trend": "UP",
+  "trend_ok": true,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-07-23 12:25:00",
+  "approach": {
+   "ts": "2026-07-22 11:30:00",
+   "p": 24050.65
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-23 09:20:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-07-23 09:15:00",
+     "into_base": false,
+     "inv": 23805.2
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-07-10 14:15:00",
+  "born_ts": "2026-07-13 09:15:00",
+  "dist": 24228.45,
+  "prox": 24187.0,
+  "visit": "2026-07-13 12:10:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-07-14 09:40:00",
+  "approach": {
+   "ts": "2026-07-13 09:15:00",
+   "p": 24000.2
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-13 13:25:00",
+     "form": "strong close",
+     "handover": "slow",
+     "push": null,
+     "into_base": false,
+     "inv": 24259.8
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-07-10 14:15:00",
+  "born_ts": "2026-07-13 09:15:00",
+  "dist": 24228.45,
+  "prox": 24187.0,
+  "visit": "2026-07-15 09:20:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "no trade: absorption",
+  "end": "2026-07-15 13:25:00",
+  "approach": {
+   "ts": "2026-07-14 10:15:00",
+   "p": 24038.1
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-15 12:55:00",
+     "form": "strong close",
+     "handover": "slow",
+     "push": null,
+     "into_base": false,
+     "inv": 24220.35
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-07-10 14:15:00",
+  "born_ts": "2026-07-13 09:15:00",
+  "dist": 24228.45,
+  "prox": 24187.0,
+  "visit": "2026-07-17 09:15:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-07-20 10:10:00",
+  "approach": {
+   "ts": "2026-07-16 13:45:00",
+   "p": 24051.65
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-07-13 09:15:00",
+  "born_ts": "2026-07-13 11:15:00",
+  "dist": 24000.2,
+  "prox": 24114.15,
+  "visit": "2026-07-14 09:15:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-07-14 12:55:00",
+  "approach": {
+   "ts": "2026-07-13 12:45:00",
+   "p": 24259.8
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-07-13 09:15:00",
+  "born_ts": "2026-07-13 11:15:00",
+  "dist": 24000.2,
+  "prox": 24114.15,
+  "visit": "2026-07-15 12:55:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "no trade: absorption",
+  "end": "2026-07-16 12:55:00",
+  "approach": {
+   "ts": "2026-07-15 10:15:00",
+   "p": 24220.35
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-07-13 09:15:00",
+  "born_ts": "2026-07-13 11:15:00",
+  "dist": 24000.2,
+  "prox": 24114.15,
+  "visit": "2026-07-16 13:15:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-07-17 13:55:00",
+  "approach": {
+   "ts": "2026-07-16 11:00:00",
+   "p": 24186.5
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-17 09:15:00",
+     "form": "strong close",
+     "handover": "opposite gone",
+     "push": null,
+     "into_base": false,
+     "inv": 24050.0
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-07-13 09:15:00",
+  "born_ts": "2026-07-13 11:15:00",
+  "dist": 24000.2,
+  "prox": 24114.15,
+  "visit": "2026-07-22 09:15:00",
+  "trend": "UP",
+  "trend_ok": true,
+  "verdict": "area broken",
+  "end": "2026-07-24 13:10:00",
+  "approach": {
+   "ts": "2026-07-20 14:00:00",
+   "p": 24266.1
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-07-13 12:15:00",
+  "born_ts": "2026-07-14 09:15:00",
+  "dist": 24259.8,
+  "prox": 24181.7,
+  "visit": "2026-07-15 09:20:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "no trade: absorption",
+  "end": "2026-07-15 13:25:00",
+  "approach": {
+   "ts": "2026-07-14 10:15:00",
+   "p": 24038.1
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-15 12:55:00",
+     "form": "strong close",
+     "handover": "slow",
+     "push": null,
+     "into_base": false,
+     "inv": 24220.35
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-07-13 12:15:00",
+  "born_ts": "2026-07-14 09:15:00",
+  "dist": 24259.8,
+  "prox": 24181.7,
+  "visit": "2026-07-16 11:00:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-07-16 14:25:00",
+  "approach": {
+   "ts": "2026-07-15 12:45:00",
+   "p": 24010.55
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-16 11:05:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-07-16 11:00:00",
+     "into_base": false,
+     "inv": 24220.35
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-16 11:10:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-07-16 11:00:00",
+     "into_base": false,
+     "inv": 24220.35
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-16 11:40:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-07-16 11:00:00",
+     "into_base": false,
+     "inv": 24220.35
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-16 12:00:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-07-16 11:00:00",
+     "into_base": false,
+     "inv": 24220.35
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-16 13:35:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-07-16 11:00:00",
+     "into_base": false,
+     "inv": 24186.5
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-07-13 12:15:00",
+  "born_ts": "2026-07-14 09:15:00",
+  "dist": 24259.8,
+  "prox": 24181.7,
+  "visit": "2026-07-17 09:15:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-07-20 10:10:00",
+  "approach": {
+   "ts": "2026-07-16 13:45:00",
+   "p": 24051.65
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-07-14 14:15:00",
+  "born_ts": "2026-07-15 09:15:00",
+  "dist": 24023.7,
+  "prox": 24066.3,
+  "visit": "2026-07-15 12:55:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-07-16 12:55:00",
+  "approach": {
+   "ts": "2026-07-15 10:15:00",
+   "p": 24220.35
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-07-14 14:15:00",
+  "born_ts": "2026-07-15 09:15:00",
+  "dist": 24023.7,
+  "prox": 24066.3,
+  "visit": "2026-07-16 13:35:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-07-17 13:55:00",
+  "approach": {
+   "ts": "2026-07-16 11:00:00",
+   "p": 24186.5
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-17 09:15:00",
+     "form": "strong close",
+     "handover": "opposite gone",
+     "push": null,
+     "into_base": false,
+     "inv": 24050.0
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-07-14 14:15:00",
+  "born_ts": "2026-07-15 09:15:00",
+  "dist": 24023.7,
+  "prox": 24066.3,
+  "visit": "2026-07-22 09:25:00",
+  "trend": "UP",
+  "trend_ok": true,
+  "verdict": "area broken",
+  "end": "2026-07-24 13:10:00",
+  "approach": {
+   "ts": "2026-07-20 14:00:00",
+   "p": 24266.1
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-07-15 10:15:00",
+  "born_ts": "2026-07-15 12:15:00",
+  "dist": 24220.35,
+  "prox": 24172.85,
+  "visit": "2026-07-16 11:00:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-07-16 14:25:00",
+  "approach": {
+   "ts": "2026-07-15 12:45:00",
+   "p": 24010.55
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-16 11:05:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-07-16 11:00:00",
+     "into_base": false,
+     "inv": 24220.35
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-16 11:10:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-07-16 11:00:00",
+     "into_base": false,
+     "inv": 24220.35
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-16 11:40:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-07-16 11:00:00",
+     "into_base": false,
+     "inv": 24220.35
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-16 12:00:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-07-16 11:00:00",
+     "into_base": false,
+     "inv": 24220.35
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-16 13:35:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-07-16 11:00:00",
+     "into_base": false,
+     "inv": 24186.5
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-07-15 10:15:00",
+  "born_ts": "2026-07-15 12:15:00",
+  "dist": 24220.35,
+  "prox": 24172.85,
+  "visit": "2026-07-17 09:15:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-07-20 10:10:00",
+  "approach": {
+   "ts": "2026-07-16 13:45:00",
+   "p": 24051.65
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-07-15 12:15:00",
+  "born_ts": "2026-07-16 09:15:00",
+  "dist": 24010.55,
+  "prox": 24193.4,
+  "visit": "2026-07-20 09:15:00",
+  "trend": "UP",
+  "trend_ok": true,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-07-21 09:25:00",
+  "approach": {
+   "ts": "2026-07-17 14:15:00",
+   "p": 24367.3
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-20 12:50:00",
+     "form": "engulfing",
+     "handover": "opposite gone",
+     "push": null,
+     "into_base": false,
+     "inv": 24050.0
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-20 13:10:00",
+     "form": "strong close",
+     "handover": "slow",
+     "push": null,
+     "into_base": false,
+     "inv": 24135.85
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-07-15 12:15:00",
+  "born_ts": "2026-07-16 09:15:00",
+  "dist": 24010.55,
+  "prox": 24193.4,
+  "visit": "2026-07-21 10:20:00",
+  "trend": "UP",
+  "trend_ok": true,
+  "verdict": "area broken",
+  "end": "2026-07-24 13:10:00",
+  "approach": {
+   "ts": "2026-07-20 14:00:00",
+   "p": 24266.1
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-07-17 14:15:00",
+  "born_ts": "2026-07-20 09:15:00",
+  "dist": 24367.3,
+  "prox": 24281.7,
+  "visit": "2026-07-29 14:55:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-07-30 09:40:00",
+  "approach": {
+   "ts": "2026-07-28 15:00:00",
+   "p": 23954.6
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-29 15:00:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-07-29 14:55:00",
+     "into_base": false,
+     "inv": 24352.65
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-07-17 14:15:00",
+  "born_ts": "2026-07-20 09:15:00",
+  "dist": 24367.3,
+  "prox": 24281.7,
+  "visit": "2026-07-30 11:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-07-30 15:10:00",
+  "approach": {
+   "ts": "2026-07-30 09:15:00",
+   "p": 24187.1
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-07-30 11:45:00",
+     "form": "strong close",
+     "handover": null,
+     "push": null,
+     "into_base": false,
+     "inv": 24283.55
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-07-21 09:15:00",
+  "born_ts": "2026-07-21 12:15:00",
+  "dist": 24262.2,
+  "prox": 24212.3,
+  "visit": "2026-07-29 09:40:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "area broken",
+  "end": "2026-08-04 11:10:00",
+  "approach": {
+   "ts": "2026-07-28 15:00:00",
+   "p": 23954.6
+  },
+  "log": [
+   [
+    "no refined base",
+    {
+     "ts": "2026-07-29 09:50:00",
+     "form": "strong close",
+     "handover": null,
+     "push": null
+    }
+   ],
+   [
+    "no refined base",
+    {
+     "ts": "2026-07-29 09:55:00",
+     "form": "strong close",
+     "handover": "opposite gone",
+     "push": null
+    }
+   ],
+   [
+    "no refined base",
+    {
+     "ts": "2026-07-30 10:10:00",
+     "form": "strong close",
+     "handover": null,
+     "push": null
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-07-24 10:15:00",
+  "born_ts": "2026-07-24 12:15:00",
+  "dist": 23606.3,
+  "prox": 23624.25,
+  "visit": "2026-09-08 13:50:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-09-11 14:10:00",
+  "approach": {
+   "ts": "2026-09-08 10:15:00",
+   "p": 23717.25
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-09-08 14:00:00",
+     "form": "strong close",
+     "handover": "opposite gone",
+     "push": null,
+     "into_base": false,
+     "inv": 23606.3
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-08-04 09:15:00",
+  "born_ts": "2026-08-04 10:15:00",
+  "dist": 24703.9,
+  "prox": 24615.5,
+  "visit": "2026-08-05 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "no entry: FUT volume missing (data problem)",
+  "end": "2026-08-05 11:10:00",
+  "approach": {
+   "ts": "2026-08-04 13:45:00",
+   "p": 24427.95
+  },
+  "log": [
+   [
+    "FUT volume missing",
+    {
+     "ts": "2026-08-05 09:50:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-08-05 09:45:00",
+     "into_base": true,
+     "inv": 24703.9,
+     "vol": null,
+     "choch": null,
+     "choch_lvl": null,
+     "choch_sw": null
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-08-04 09:15:00",
+  "born_ts": "2026-08-04 10:15:00",
+  "dist": 24703.9,
+  "prox": 24615.5,
+  "visit": "2026-08-06 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "no entry: FUT volume missing (data problem)",
+  "end": "2026-08-07 13:55:00",
+  "approach": {
+   "ts": "2026-08-05 14:15:00",
+   "p": 24497.95
+  },
+  "log": [
+   [
+    "FUT volume missing",
+    {
+     "ts": "2026-08-06 09:55:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-08-06 09:50:00",
+     "into_base": true,
+     "inv": 24665.05,
+     "vol": null,
+     "choch": null,
+     "choch_lvl": null,
+     "choch_sw": null
+    }
+   ],
+   [
+    "FUT volume missing",
+    {
+     "ts": "2026-08-06 13:20:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-08-06 09:50:00",
+     "into_base": true,
+     "inv": 24677.05,
+     "vol": null,
+     "choch": null,
+     "choch_lvl": null,
+     "choch_sw": null
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-08-04 09:15:00",
+  "born_ts": "2026-08-04 10:15:00",
+  "dist": 24703.9,
+  "prox": 24615.5,
+  "visit": "2026-08-10 09:20:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-08-10 10:25:00",
+  "approach": {
+   "ts": "2026-08-07 12:15:00",
+   "p": 24532.9
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-10 09:25:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-08-10 09:20:00",
+     "into_base": false,
+     "inv": 24630.4
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-08-04 09:15:00",
+  "born_ts": "2026-08-04 10:15:00",
+  "dist": 24703.9,
+  "prox": 24615.5,
+  "visit": "2026-08-10 12:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "no entry: FUT volume missing (data problem)",
+  "end": "2026-08-11 13:25:00",
+  "approach": {
+   "ts": "2026-08-10 09:30:00",
+   "p": 24511.1
+  },
+  "log": [
+   [
+    "FUT volume missing",
+    {
+     "ts": "2026-08-10 12:20:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-08-10 12:15:00",
+     "into_base": true,
+     "inv": 24620.95,
+     "vol": null,
+     "choch": null,
+     "choch_lvl": null,
+     "choch_sw": null
+    }
+   ],
+   [
+    "FUT volume missing",
+    {
+     "ts": "2026-08-10 12:40:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-08-10 12:15:00",
+     "into_base": true,
+     "inv": 24620.95,
+     "vol": null,
+     "choch": null,
+     "choch_lvl": null,
+     "choch_sw": null
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-10 14:45:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-08-10 12:15:00",
+     "into_base": false,
+     "inv": 24618.9
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-10 15:05:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-08-10 12:15:00",
+     "into_base": false,
+     "inv": 24618.9
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-11 09:15:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-08-10 12:15:00",
+     "into_base": false,
+     "inv": 24618.9
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-08-04 13:15:00",
+  "born_ts": "2026-08-05 09:15:00",
+  "dist": 24427.95,
+  "prox": 24481.7,
+  "visit": "2026-08-11 09:30:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-08-13 10:10:00",
+  "approach": {
+   "ts": "2026-08-10 12:15:00",
+   "p": 24618.9
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-11 09:55:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-08-11 09:50:00",
+     "into_base": false,
+     "inv": 24427.95
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-08-05 09:15:00",
+  "born_ts": "2026-08-05 12:15:00",
+  "dist": 24677.6,
+  "prox": 24621.25,
+  "visit": "2026-08-06 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "no entry: FUT volume missing (data problem)",
+  "end": "2026-08-07 09:40:00",
+  "approach": {
+   "ts": "2026-08-05 14:15:00",
+   "p": 24497.95
+  },
+  "log": [
+   [
+    "FUT volume missing",
+    {
+     "ts": "2026-08-06 09:55:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-08-06 09:50:00",
+     "into_base": true,
+     "inv": 24665.05,
+     "vol": null,
+     "choch": null,
+     "choch_lvl": null,
+     "choch_sw": null
+    }
+   ],
+   [
+    "FUT volume missing",
+    {
+     "ts": "2026-08-06 13:20:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-08-06 09:50:00",
+     "into_base": true,
+     "inv": 24677.05,
+     "vol": null,
+     "choch": null,
+     "choch_lvl": null,
+     "choch_sw": null
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-08-05 09:15:00",
+  "born_ts": "2026-08-05 12:15:00",
+  "dist": 24677.6,
+  "prox": 24621.25,
+  "visit": "2026-08-07 09:50:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-08-07 13:55:00",
+  "approach": {
+   "ts": "2026-08-07 09:15:00",
+   "p": 24529.2
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-07 10:00:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-08-07 09:55:00",
+     "into_base": false,
+     "inv": 24677.05
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-07 10:10:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-08-07 09:55:00",
+     "into_base": false,
+     "inv": 24677.05
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-07 10:15:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-08-07 09:55:00",
+     "into_base": false,
+     "inv": 24677.05
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-08-05 14:15:00",
+  "born_ts": "2026-08-06 11:15:00",
+  "dist": 24497.95,
+  "prox": 24570.2,
+  "visit": "2026-08-07 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-08-07 10:40:00",
+  "approach": {
+   "ts": "2026-08-06 11:30:00",
+   "p": 24677.05
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-08-05 14:15:00",
+  "born_ts": "2026-08-06 11:15:00",
+  "dist": 24497.95,
+  "prox": 24570.2,
+  "visit": "2026-08-07 10:55:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "no trade: absorption",
+  "end": "2026-08-10 14:40:00",
+  "approach": {
+   "ts": "2026-08-07 09:45:00",
+   "p": 24630.4
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-07 13:45:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-08-07 13:40:00",
+     "into_base": false,
+     "inv": 24529.2
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-08-12 11:15:00",
+  "born_ts": "2026-08-13 09:15:00",
+  "dist": 24265.95,
+  "prox": 24303.65,
+  "visit": "2026-08-14 10:30:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-08-14 14:55:00",
+  "approach": {
+   "ts": "2026-08-13 12:00:00",
+   "p": 24414.9
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-14 13:45:00",
+     "form": "strong close",
+     "handover": null,
+     "push": null,
+     "into_base": false,
+     "inv": 24296.8
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-08-12 11:15:00",
+  "born_ts": "2026-08-13 09:15:00",
+  "dist": 24265.95,
+  "prox": 24303.65,
+  "visit": "2026-08-17 09:15:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-08-17 13:10:00",
+  "approach": {
+   "ts": "2026-08-14 14:00:00",
+   "p": 24405.2
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-08-13 09:15:00",
+  "born_ts": "2026-08-17 09:15:00",
+  "dist": 24431.6,
+  "prox": 24343.55,
+  "visit": "2026-08-17 13:00:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-08-18 14:55:00",
+  "approach": {
+   "ts": "2026-08-17 11:15:00",
+   "p": 24226.95
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-17 13:45:00",
+     "form": "engulfing",
+     "handover": null,
+     "push": null,
+     "into_base": false,
+     "inv": 24405.2
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-17 14:10:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-08-17 14:05:00",
+     "into_base": false,
+     "inv": 24405.2
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-17 14:20:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-08-17 14:05:00",
+     "into_base": false,
+     "inv": 24405.2
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-18 09:40:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-08-17 14:05:00",
+     "into_base": false,
+     "inv": 24360.1
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-08-13 09:15:00",
+  "born_ts": "2026-08-17 09:15:00",
+  "dist": 24431.6,
+  "prox": 24343.55,
+  "visit": "2026-08-26 09:15:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-08-26 14:55:00",
+  "approach": {
+   "ts": "2026-08-25 13:15:00",
+   "p": 24122.25
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-08-17 11:15:00",
+  "born_ts": "2026-08-17 12:15:00",
+  "dist": 24226.95,
+  "prox": 24270.75,
+  "visit": "2026-08-18 09:15:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-08-20 10:10:00",
+  "approach": {
+   "ts": "2026-08-14 14:00:00",
+   "p": 24405.2
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-08-17 14:15:00",
+  "born_ts": "2026-08-18 09:15:00",
+  "dist": 24360.1,
+  "prox": 24330.7,
+  "visit": "2026-08-26 09:15:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-08-26 14:55:00",
+  "approach": {
+   "ts": "2026-08-25 13:15:00",
+   "p": 24122.25
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-08-19 14:15:00",
+  "born_ts": "2026-08-20 09:15:00",
+  "dist": 24025.65,
+  "prox": 24052.35,
+  "visit": "2026-08-31 09:15:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-08-31 15:10:00",
+  "approach": {
+   "ts": "2026-08-28 10:15:00",
+   "p": 24188.3
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-08-19 14:15:00",
+  "born_ts": "2026-08-20 09:15:00",
+  "dist": 24025.65,
+  "prox": 24052.35,
+  "visit": "2026-09-01 09:35:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-09-01 12:10:00",
+  "approach": {
+   "ts": "2026-08-31 14:45:00",
+   "p": 24114.0
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-08-24 09:15:00",
+  "born_ts": "2026-08-24 11:15:00",
+  "dist": 24313.0,
+  "prox": 24273.05,
+  "visit": "2026-08-26 09:15:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-08-26 14:10:00",
+  "approach": {
+   "ts": "2026-08-25 13:15:00",
+   "p": 24122.25
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-08-25 10:15:00",
+  "born_ts": "2026-08-25 14:15:00",
+  "dist": 24115.45,
+  "prox": 24147.55,
+  "visit": "2026-08-27 11:15:00",
+  "trend": "UP",
+  "trend_ok": true,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-08-27 13:55:00",
+  "approach": {
+   "ts": "2026-08-27 09:15:00",
+   "p": 24297.45
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-27 11:30:00",
+     "form": "strong close",
+     "handover": "opposite gone",
+     "push": null,
+     "into_base": false,
+     "inv": 24122.25
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-27 12:10:00",
+     "form": "engulfing",
+     "handover": "opposite gone",
+     "push": null,
+     "into_base": false,
+     "inv": 24122.25
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-27 12:25:00",
+     "form": "strong close",
+     "handover": "slow",
+     "push": null,
+     "into_base": false,
+     "inv": 24122.25
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-08-25 10:15:00",
+  "born_ts": "2026-08-25 14:15:00",
+  "dist": 24115.45,
+  "prox": 24147.55,
+  "visit": "2026-08-27 15:00:00",
+  "trend": "UP",
+  "trend_ok": true,
+  "verdict": "no entry: FUT volume missing (data problem)",
+  "end": "2026-08-28 11:25:00",
+  "approach": {
+   "ts": "2026-08-27 13:15:00",
+   "p": 24199.9
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-08-28 09:20:00",
+     "form": "strong close",
+     "handover": null,
+     "push": null,
+     "into_base": false,
+     "inv": 24106.55
+    }
+   ],
+   [
+    "FUT volume missing",
+    {
+     "ts": "2026-08-28 09:25:00",
+     "form": "strong close",
+     "handover": "opposite gone",
+     "push": null,
+     "into_base": true,
+     "inv": 24106.55,
+     "vol": null,
+     "choch": null,
+     "choch_lvl": null,
+     "choch_sw": null
+    }
+   ],
+   [
+    "FUT volume missing",
+    {
+     "ts": "2026-08-28 09:40:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-08-28 09:35:00",
+     "into_base": true,
+     "inv": 24106.55,
+     "vol": null,
+     "choch": null,
+     "choch_lvl": null,
+     "choch_sw": null
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-08-31 10:15:00",
+  "born_ts": "2026-09-01 11:15:00",
+  "dist": 23993.6,
+  "prox": 24018.7,
+  "visit": "2026-09-01 13:45:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-09-03 10:10:00",
+  "approach": {
+   "ts": "2026-09-01 11:30:00",
+   "p": 24143.15
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-09-02 09:15:00",
+  "born_ts": "2026-09-03 09:15:00",
+  "dist": 23786.8,
+  "prox": 23858.0,
+  "visit": "2026-09-07 09:15:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-09-11 14:10:00",
+  "approach": {
+   "ts": "2026-09-04 11:30:00",
+   "p": 24005.75
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-09-03 09:15:00",
+  "born_ts": "2026-09-03 14:15:00",
+  "dist": 24025.4,
+  "prox": 23991.15,
+  "visit": "2026-09-04 11:35:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "no entry: FUT volume missing (data problem)",
+  "end": "2026-09-07 13:55:00",
+  "approach": {
+   "ts": "2026-09-03 15:00:00",
+   "p": 23876.85
+  },
+  "log": [
+   [
+    "FUT volume missing",
+    {
+     "ts": "2026-09-04 11:40:00",
+     "form": "engulfing",
+     "handover": "opposite gone",
+     "push": null,
+     "into_base": true,
+     "inv": 24025.4,
+     "vol": null,
+     "choch": null,
+     "choch_lvl": null,
+     "choch_sw": null
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-09-04 12:00:00",
+     "form": "strong close",
+     "handover": null,
+     "push": null,
+     "into_base": false,
+     "inv": 24025.4
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-09-03 14:15:00",
+  "born_ts": "2026-09-04 11:15:00",
+  "dist": 23876.85,
+  "prox": 23913.95,
+  "visit": "2026-09-07 09:15:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-09-11 14:10:00",
+  "approach": {
+   "ts": "2026-09-04 11:30:00",
+   "p": 24005.75
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-09-11 09:15:00",
+  "born_ts": "2026-09-11 13:15:00",
+  "dist": 23231.4,
+  "prox": 23297.2,
+  "visit": "2026-09-15 13:00:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-09-17 10:10:00",
+  "approach": {
+   "ts": "2026-09-15 09:15:00",
+   "p": 23592.85
+  },
+  "log": [
+   [
+    "FUT volume missing",
+    {
+     "ts": "2026-09-17 09:15:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-09-16 15:10:00",
+     "into_base": true,
+     "inv": 23116.1,
+     "vol": null,
+     "choch": null,
+     "choch_lvl": null,
+     "choch_sw": null
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-09-15 09:15:00",
+  "born_ts": "2026-09-15 10:15:00",
+  "dist": 23592.85,
+  "prox": 23386.75,
+  "visit": "2026-09-18 14:55:00",
+  "trend": "RANGE",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-09-22 14:25:00",
+  "approach": {
+   "ts": "2026-09-18 09:30:00",
+   "p": 23286.6
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-09-18 15:00:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-09-18 14:55:00",
+     "into_base": false,
+     "inv": 23592.85
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-09-15 09:15:00",
+  "born_ts": "2026-09-15 10:15:00",
+  "dist": 23592.85,
+  "prox": 23386.75,
+  "visit": "2026-09-23 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "no trade: absorption",
+  "end": "2026-09-24 14:55:00",
+  "approach": {
+   "ts": "2026-09-22 14:00:00",
+   "p": 23285.75
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-09-16 09:15:00",
+  "born_ts": "2026-09-17 09:15:00",
+  "dist": 23116.1,
+  "prox": 23201.6,
+  "visit": "2026-09-24 10:20:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-09-30 11:10:00",
+  "approach": {
+   "ts": "2026-09-23 14:30:00",
+   "p": 23459.95
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-09-24 10:30:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-09-24 10:25:00",
+     "into_base": false,
+     "inv": 23193.65
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-09-24 11:15:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-09-24 10:25:00",
+     "into_base": false,
+     "inv": 23193.65
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-09-25 14:00:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-09-24 10:25:00",
+     "into_base": false,
+     "inv": 23020.95
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-09-22 09:15:00",
+  "born_ts": "2026-09-22 10:15:00",
+  "dist": 23489.0,
+  "prox": 23454.05,
+  "visit": "2026-09-23 12:05:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "wait: no handover",
+  "end": "2026-09-23 14:25:00",
+  "approach": {
+   "ts": "2026-09-22 14:00:00",
+   "p": 23285.75
+  },
+  "log": [
+   [
+    "no handover",
+    {
+     "ts": "2026-09-23 12:20:00",
+     "form": "engulfing",
+     "handover": null,
+     "push": null,
+     "into_base": true,
+     "inv": 23489.0
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-09-23 13:25:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-09-23 13:20:00",
+     "into_base": false,
+     "inv": 23489.0
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-09-23 13:30:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-09-23 13:20:00",
+     "into_base": false,
+     "inv": 23489.0
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-09-22 13:15:00",
+  "born_ts": "2026-09-23 09:15:00",
+  "dist": 23285.75,
+  "prox": 23382.6,
+  "visit": "2026-09-24 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-09-30 11:10:00",
+  "approach": {
+   "ts": "2026-09-23 14:30:00",
+   "p": 23459.95
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-09-29 09:15:00",
+  "born_ts": "2026-09-30 10:15:00",
+  "dist": 22569.65,
+  "prox": 22732.45,
+  "visit": "2026-09-30 12:05:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-09-30 13:40:00",
+  "approach": {
+   "ts": "2026-09-30 10:15:00",
+   "p": 22771.8
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-09-30 12:20:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-09-30 12:15:00",
+     "into_base": false,
+     "inv": 22666.05
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-09-30 12:15:00",
+  "born_ts": "2026-09-30 14:15:00",
+  "dist": 22809.35,
+  "prox": 22721.05,
+  "visit": "2026-10-06 12:40:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-10-07 10:25:00",
+  "approach": {
+   "ts": "2026-10-05 12:00:00",
+   "p": 22397.1
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-06 13:25:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-10-06 13:20:00",
+     "into_base": false,
+     "inv": 22809.35
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-06 14:25:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-10-06 13:20:00",
+     "into_base": false,
+     "inv": 22809.35
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-07 09:15:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-10-06 13:20:00",
+     "into_base": false,
+     "inv": 22809.35
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-09-30 12:15:00",
+  "born_ts": "2026-09-30 14:15:00",
+  "dist": 22809.35,
+  "prox": 22721.05,
+  "visit": "2026-10-13 15:25:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "data ended",
+  "end": "2026-10-13 15:25:00",
+  "approach": {
+   "ts": "2026-10-13 11:15:00",
+   "p": 22480.8
+  },
+  "log": []
+ },
+ {
+  "sym": "NIFTY",
+  "side": "demand",
+  "area_ts": "2026-10-01 13:15:00",
+  "born_ts": "2026-10-01 14:15:00",
+  "dist": 22217.3,
+  "prox": 22372.0,
+  "visit": "2026-10-08 11:25:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-10-09 10:10:00",
+  "approach": {
+   "ts": "2026-10-07 14:15:00",
+   "p": 22648.8
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-09 09:25:00",
+     "form": "strong close",
+     "handover": null,
+     "push": null,
+     "into_base": false,
+     "inv": 22179.9
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-10-06 13:15:00",
+  "born_ts": "2026-10-07 12:15:00",
+  "dist": 22731.85,
+  "prox": 22711.85,
+  "visit": "2026-10-13 14:50:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "no trade: 5M still against the trade",
+  "end": "2026-10-13 15:25:00",
+  "approach": {
+   "ts": "2026-10-13 11:15:00",
+   "p": 22480.8
+  },
+  "log": [
+   [
+    "5M still against the trade",
+    {
+     "ts": "2026-10-13 14:55:00",
+     "form": "engulfing",
+     "handover": "fast",
+     "push": "2026-10-13 14:50:00",
+     "into_base": true,
+     "inv": 22717.65,
+     "vol": 167635.0,
+     "vol_avg": 27105.0,
+     "n_comp": 43,
+     "choch": null,
+     "choch_lvl": null,
+     "choch_sw": null
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "NIFTY",
+  "side": "supply",
+  "area_ts": "2026-10-12 09:15:00",
+  "born_ts": "2026-10-12 10:15:00",
+  "dist": 22651.1,
+  "prox": 22486.0,
+  "visit": "2026-10-13 09:30:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "no trade: absorption",
+  "end": "2026-10-13 15:25:00",
+  "approach": {
+   "ts": "2026-10-08 15:00:00",
+   "p": 22179.9
+  },
+  "log": []
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "demand",
+  "area_ts": "2026-09-29 10:15:00",
+  "born_ts": "2026-09-29 11:15:00",
+  "dist": 53785.7,
+  "prox": 54151.55,
+  "visit": "2026-10-01 14:00:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "wait: no handover",
+  "end": "2026-10-05 10:25:00",
+  "approach": {
+   "ts": "2026-10-01 10:30:00",
+   "p": 55091.45
+  },
+  "log": [
+   [
+    "no handover",
+    {
+     "ts": "2026-10-01 14:05:00",
+     "form": "strong close",
+     "handover": null,
+     "push": null,
+     "into_base": true,
+     "inv": 53977.55
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-05 09:15:00",
+     "form": "strong close",
+     "handover": null,
+     "push": null,
+     "into_base": false,
+     "inv": 54066.6
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "supply",
+  "area_ts": "2026-09-30 13:15:00",
+  "born_ts": "2026-10-01 09:15:00",
+  "dist": 55135.5,
+  "prox": 54930.05,
+  "visit": "2026-10-01 10:20:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-10-01 14:40:00",
+  "approach": {
+   "ts": "2026-10-01 09:15:00",
+   "p": 54555.1
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-01 12:40:00",
+     "form": "strong close",
+     "handover": null,
+     "push": null,
+     "into_base": false,
+     "inv": 55091.45
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-01 12:45:00",
+     "form": "strong close",
+     "handover": null,
+     "push": null,
+     "into_base": false,
+     "inv": 55091.45
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "supply",
+  "area_ts": "2026-09-30 13:15:00",
+  "born_ts": "2026-10-01 09:15:00",
+  "dist": 55135.5,
+  "prox": 54930.05,
+  "visit": "2026-10-05 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-10-05 12:55:00",
+  "approach": {
+   "ts": "2026-10-01 14:00:00",
+   "p": 54066.6
+  },
+  "log": []
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "supply",
+  "area_ts": "2026-09-30 13:15:00",
+  "born_ts": "2026-10-01 09:15:00",
+  "dist": 55135.5,
+  "prox": 54930.05,
+  "visit": "2026-10-06 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "area broken",
+  "end": "2026-10-07 10:10:00",
+  "approach": {
+   "ts": "2026-10-05 12:00:00",
+   "p": 54370.6
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-06 09:20:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-10-06 09:15:00",
+     "into_base": false,
+     "inv": 55091.45
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-07 09:15:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-10-06 09:15:00",
+     "into_base": false,
+     "inv": 55201.0
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "demand",
+  "area_ts": "2026-10-01 13:15:00",
+  "born_ts": "2026-10-05 09:15:00",
+  "dist": 54066.6,
+  "prox": 54457.25,
+  "visit": "2026-10-05 12:00:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-10-05 15:10:00",
+  "approach": {
+   "ts": "2026-10-05 09:15:00",
+   "p": 55192.65
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-05 13:40:00",
+     "form": "strong close",
+     "handover": "slow",
+     "push": null,
+     "into_base": false,
+     "inv": 54370.6
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "demand",
+  "area_ts": "2026-10-01 13:15:00",
+  "born_ts": "2026-10-05 09:15:00",
+  "dist": 54066.6,
+  "prox": 54457.25,
+  "visit": "2026-10-08 14:00:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-10-09 15:10:00",
+  "approach": {
+   "ts": "2026-10-07 14:30:00",
+   "p": 55279.25
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-09 09:25:00",
+     "form": "strong close",
+     "handover": "slow",
+     "push": null,
+     "into_base": false,
+     "inv": 54383.15
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "supply",
+  "area_ts": "2026-10-05 09:15:00",
+  "born_ts": "2026-10-05 11:15:00",
+  "dist": 55192.65,
+  "prox": 54840.65,
+  "visit": "2026-10-05 13:45:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-10-06 09:25:00",
+  "approach": {
+   "ts": "2026-10-05 12:00:00",
+   "p": 54370.6
+  },
+  "log": []
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "supply",
+  "area_ts": "2026-10-05 09:15:00",
+  "born_ts": "2026-10-05 11:15:00",
+  "dist": 55192.65,
+  "prox": 54840.65,
+  "visit": "2026-10-07 10:00:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "area broken",
+  "end": "2026-10-07 13:10:00",
+  "approach": {
+   "ts": "2026-10-06 15:00:00",
+   "p": 54955.35
+  },
+  "log": []
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "demand",
+  "area_ts": "2026-10-05 11:15:00",
+  "born_ts": "2026-10-06 09:15:00",
+  "dist": 54370.6,
+  "prox": 54596.45,
+  "visit": "2026-10-08 13:20:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "no trade: absorption",
+  "end": "2026-10-09 15:10:00",
+  "approach": {
+   "ts": "2026-10-07 14:30:00",
+   "p": 55279.25
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-09 09:25:00",
+     "form": "strong close",
+     "handover": "slow",
+     "push": null,
+     "into_base": false,
+     "inv": 54383.15
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "supply",
+  "area_ts": "2026-10-06 12:15:00",
+  "born_ts": "2026-10-07 09:15:00",
+  "dist": 55201.0,
+  "prox": 54986.15,
+  "visit": "2026-10-07 10:15:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "area broken",
+  "end": "2026-10-07 13:10:00",
+  "approach": {
+   "ts": "2026-10-07 09:30:00",
+   "p": 54636.2
+  },
+  "log": []
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "demand",
+  "area_ts": "2026-10-07 09:15:00",
+  "born_ts": "2026-10-07 10:15:00",
+  "dist": 54636.2,
+  "prox": 54968.7,
+  "visit": "2026-10-07 13:00:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-10-07 15:10:00",
+  "approach": {
+   "ts": "2026-10-07 11:00:00",
+   "p": 55340.7
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-07 14:25:00",
+     "form": "strong close",
+     "handover": "slow",
+     "push": null,
+     "into_base": false,
+     "inv": 54800.9
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "demand",
+  "area_ts": "2026-10-07 09:15:00",
+  "born_ts": "2026-10-07 10:15:00",
+  "dist": 54636.2,
+  "prox": 54968.7,
+  "visit": "2026-10-08 09:15:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "ENTER",
+  "end": "2026-10-09 09:25:00",
+  "approach": {
+   "ts": "2026-10-07 14:30:00",
+   "p": 55279.25
+  },
+  "log": [],
+  "entry": {
+   "ts": "2026-10-09 09:25:00",
+   "form": "strong close",
+   "handover": "slow",
+   "push": null,
+   "into_base": true,
+   "inv": 54383.15,
+   "vol": 27330.0,
+   "vol_avg": 8365.384615384615,
+   "n_comp": 52,
+   "choch": "2026-10-09 09:25:00",
+   "choch_lvl": 54907.15,
+   "choch_sw": "2026-10-08 11:55:00"
+  },
+  "base": [
+   54800.9,
+   54891.15
+  ],
+  "base_ts": "2026-10-07 13:00:00",
+  "entry_px": 54981.5,
+  "inv": 54383.15,
+  "target": 55279.25,
+  "outcome": "held",
+  "outcome_ts": "2026-10-09 13:40:00"
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "supply",
+  "area_ts": "2026-10-07 10:15:00",
+  "born_ts": "2026-10-07 12:15:00",
+  "dist": 55340.7,
+  "prox": 54965.15,
+  "visit": "2026-10-07 13:35:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-10-09 09:25:00",
+  "approach": {
+   "ts": "2026-10-07 09:30:00",
+   "p": 54636.2
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-07 13:50:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-10-07 13:45:00",
+     "into_base": false,
+     "inv": 55340.7
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-08 09:15:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-10-07 13:45:00",
+     "into_base": false,
+     "inv": 55279.25
+    }
+   ]
+  ]
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "demand",
+  "area_ts": "2026-10-07 12:15:00",
+  "born_ts": "2026-10-07 14:15:00",
+  "dist": 54800.9,
+  "prox": 55135.3,
+  "visit": "2026-10-09 10:00:00",
+  "trend": "DOWN",
+  "trend_ok": false,
+  "verdict": "area broken",
+  "end": "2026-10-09 10:10:00",
+  "approach": {
+   "ts": "2026-10-07 14:30:00",
+   "p": 55279.25
+  },
+  "log": []
+ },
+ {
+  "sym": "BANKNIFTY",
+  "side": "supply",
+  "area_ts": "2026-10-07 14:15:00",
+  "born_ts": "2026-10-08 09:15:00",
+  "dist": 55279.25,
+  "prox": 54904.0,
+  "visit": "2026-10-08 10:45:00",
+  "trend": "DOWN",
+  "trend_ok": true,
+  "verdict": "visit ended (moved away without the full set)",
+  "end": "2026-10-09 09:25:00",
+  "approach": {
+   "ts": "2026-10-07 13:00:00",
+   "p": 54800.9
+  },
+  "log": [
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-08 11:20:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-10-08 11:15:00",
+     "into_base": false,
+     "inv": 55279.25
+    }
+   ],
+   [
+    "not into refined base",
+    {
+     "ts": "2026-10-08 11:25:00",
+     "form": "strong close",
+     "handover": "fast",
+     "push": "2026-10-08 11:15:00",
+     "into_base": false,
+     "inv": 55279.25
+    }
+   ]
+  ]
+ }
+]

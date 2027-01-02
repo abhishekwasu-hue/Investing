@@ -1,0 +1,765 @@
+{
+ "be_bear_call_got": {
+  "source": "r05",
+  "value": 60
+ },
+ "be_bear_call_need": {
+  "source": "r05",
+  "value": 75
+ },
+ "be_bull_put_got": {
+  "source": "r05",
+  "value": 83
+ },
+ "be_bull_put_need": {
+  "source": "r05",
+  "value": 80
+ },
+ "be_rr_0.5": {
+  "source": "arithmetic",
+  "value": 67
+ },
+ "be_rr_1": {
+  "source": "arithmetic",
+  "value": 50
+ },
+ "be_rr_2": {
+  "source": "arithmetic",
+  "value": 33
+ },
+ "be_rr_3": {
+  "source": "arithmetic",
+  "value": 25
+ },
+ "book_beg": {
+  "source": "book AZ notes Ch.7: beginners 0.5-1%",
+  "value": [
+   0.5,
+   1
+  ]
+ },
+ "book_max": {
+  "source": "book AZ notes Ch.7: never above 2%",
+  "value": 2
+ },
+ "book_month_pct": {
+  "source": "book: monthly 6% rule",
+  "value": 6
+ },
+ "book_three50": {
+  "source": "book IEW p.161: three 50% losers = -87.5%",
+  "value": 87.5
+ },
+ "c07_examples": {
+  "source": "examples reused from ch18 (premium 150) and ch19 (16700/16500 spread)",
+  "value": [
+   150,
+   9750,
+   200,
+   67.6,
+   8603
+  ]
+ },
+ "ex_capital": {
+  "source": "example input",
+  "value": 500000
+ },
+ "ex_lot_risk": {
+  "source": "arithmetic",
+  "value": 3900
+ },
+ "ex_lots_raw": {
+  "source": "arithmetic",
+  "value": 1.28
+ },
+ "ex_real_pct": {
+  "source": "arithmetic",
+  "value": 0.78
+ },
+ "ex_risk1_rs": {
+  "source": "1% of example capital",
+  "value": 5000
+ },
+ "ex_risk2_rs": {
+  "source": "2% of example capital",
+  "value": 10000
+ },
+ "ex_stop": {
+  "source": "example stop (points)",
+  "value": 60
+ },
+ "exp_loss_part": {
+  "source": "arithmetic (1 - t_win) × |t_avgl|",
+  "value": 0.58
+ },
+ "exp_rs_100": {
+  "source": "arithmetic t_exp × ₹5,000 × 100 trades",
+  "value": 100000
+ },
+ "exp_win_part": {
+  "source": "arithmetic t_win × t_avgw",
+  "value": 0.77
+ },
+ "hm_30_3": {
+  "source": "arithmetic",
+  "value": 0.2
+ },
+ "hm_80_025": {
+  "source": "arithmetic",
+  "value": 0.0
+ },
+ "hm_inputs": {
+  "source": "r04 example pairs",
+  "value": [
+   30,
+   3,
+   80,
+   0.25
+  ]
+ },
+ "kb_expiry_elm_pct": {
+  "source": "KB K14 [नियम]: expiry day +2% ELM on short options",
+  "value": 2
+ },
+ "kb_hold_days": {
+  "source": "KB A1 / MP §0: about 2-day hold",
+  "value": 2
+ },
+ "kb_hold_days_hi": {
+  "source": "KB A1.4: 2–3 days",
+  "value": 3
+ },
+ "kb_itm_1p5sigma_pct": {
+  "source": "KB K14 Theta: 1.5σ ⇒ ~7%",
+  "value": 7
+ },
+ "kb_itm_1sigma_pct": {
+  "source": "KB K14 Theta: short strike 1σ ⇒ ITM chance ~16%",
+  "value": 16
+ },
+ "kb_nifty_lot": {
+  "source": "KB K14 [नियम] SEBI rule: NIFTY lot 65",
+  "value": 65
+ },
+ "kb_rr_min": {
+  "source": "KB A1.5 / A3.4 [Abhi]: R:R ≥ 1:3 on spot",
+  "value": 3
+ },
+ "kb_sebi_fy": {
+  "source": "KB K14 [पुरावा +] SEBI study years",
+  "value": "FY22–FY25"
+ },
+ "kb_sebi_lose_hi": {
+  "source": "KB K14 [पुरावा +] SEBI: 91–93%",
+  "value": 93
+ },
+ "kb_sebi_lose_lo": {
+  "source": "KB K14 [पुरावा +] SEBI: 91–93% individual F&O traders lose",
+  "value": 91
+ },
+ "kb_sigma_1": {
+  "source": "KB K14 Theta: 1σ",
+  "value": 1
+ },
+ "kb_sigma_1p5": {
+  "source": "KB K14 Theta: 1.5σ",
+  "value": 1.5
+ },
+ "kb_sigma_days_den": {
+  "source": "KB K14: expected move 1σ = spot × IV × √(days/365)",
+  "value": 365
+ },
+ "kb_target_days": {
+  "source": "KB K14 Theta: 60–80% in 2 days realistic",
+  "value": 2
+ },
+ "kb_target_hi_pct": {
+  "source": "KB A1.4 [Abhi] / K14: target 60–80% premium",
+  "value": 80
+ },
+ "kb_target_lo_pct": {
+  "source": "KB A1.4 [Abhi] / K14: target 60–80% premium",
+  "value": 60
+ },
+ "kb_touch_mult": {
+  "source": "KB K14 Theta: touch chance ≈ 2×",
+  "value": 2
+ },
+ "n100": {
+  "source": "trades in the example",
+  "value": 100
+ },
+ "n_charts": {
+  "source": "chart count",
+  "value": 13
+ },
+ "ns": {
+  "source": "random orders",
+  "value": 1000
+ },
+ "quiz": {
+  "source": "quiz arithmetic inputs/outputs",
+  "value": [
+   40,
+   2,
+   1,
+   0.2,
+   0.8,
+   0.6,
+   50,
+   100,
+   5
+  ]
+ },
+ "quiz_opts": {
+  "source": "quiz distractors",
+  "value": [
+   75,
+   150,
+   0.2,
+   0.8
+  ]
+ },
+ "r06_dd_1": {
+  "source": "r06 real order",
+  "value": 12
+ },
+ "r06_dd_10": {
+  "source": "r06 real order",
+  "value": 81
+ },
+ "r06_dd_2": {
+  "source": "r06 real order",
+  "value": 23
+ },
+ "r06_dd_5": {
+  "source": "r06 real order",
+  "value": 49
+ },
+ "r06_end_1": {
+  "source": "r06 real order",
+  "value": 131
+ },
+ "r06_end_10": {
+  "source": "r06 real order",
+  "value": 141
+ },
+ "r06_end_2": {
+  "source": "r06 real order",
+  "value": 160
+ },
+ "r06_end_5": {
+  "source": "r06 real order",
+  "value": 207
+ },
+ "r07_dd_1": {
+  "source": "r07 median worst drawdown %",
+  "value": 14
+ },
+ "r07_dd_5": {
+  "source": "r07 median worst drawdown %",
+  "value": 57
+ },
+ "r07_end_1": {
+  "source": "r07",
+  "value": 131
+ },
+ "r07_end_5": {
+  "source": "r07",
+  "value": 207
+ },
+ "r07_f50_1": {
+  "source": "r07 % orders with 50%+ fall",
+  "value": 0
+ },
+ "r07_f50_5": {
+  "source": "r07 % orders with 50%+ fall",
+  "value": 81
+ },
+ "r07_maxdd_1": {
+  "source": "r07 worst drawdown of all orders %",
+  "value": 31
+ },
+ "r07_maxdd_5": {
+  "source": "r07 worst drawdown of all orders %",
+  "value": 89
+ },
+ "r08_0.5": {
+  "source": "r08 % of orders with 50% fall",
+  "value": 0.0
+ },
+ "r08_1": {
+  "source": "r08 % of orders with 50% fall",
+  "value": 0.0
+ },
+ "r08_10": {
+  "source": "r08 % of orders with 50% fall",
+  "value": 100.0
+ },
+ "r08_2": {
+  "source": "r08 % of orders with 50% fall",
+  "value": 0.2
+ },
+ "r08_3": {
+  "source": "r08 % of orders with 50% fall",
+  "value": 11.7
+ },
+ "r08_5": {
+  "source": "r08 % of orders with 50% fall",
+  "value": 78.6
+ },
+ "r08_7.5": {
+  "source": "r08 % of orders with 50% fall",
+  "value": 100.0
+ },
+ "r08_lv": {
+  "source": "r08 levels",
+  "value": [
+   1,
+   2,
+   3,
+   5,
+   7.5,
+   10
+  ]
+ },
+ "r08_risk_0.5": {
+  "source": "risk level",
+  "value": 0.5
+ },
+ "r08_risk_1": {
+  "source": "risk level",
+  "value": 1.0
+ },
+ "r08_risk_10": {
+  "source": "risk level",
+  "value": 10.0
+ },
+ "r08_risk_2": {
+  "source": "risk level",
+  "value": 2.0
+ },
+ "r08_risk_3": {
+  "source": "risk level",
+  "value": 3.0
+ },
+ "r08_risk_5": {
+  "source": "risk level",
+  "value": 5.0
+ },
+ "r08_risk_7.5": {
+  "source": "risk level",
+  "value": 7.5
+ },
+ "r11_hits": {
+  "source": "r11 months at or below -6%",
+  "value": 0
+ },
+ "r11_months": {
+  "source": "r11 months with trades",
+  "value": 92
+ },
+ "r11_stops": {
+  "source": "r11 months where the -6% line was reached during the month",
+  "value": 0
+ },
+ "r11_worst": {
+  "source": "r11 worst month %",
+  "value": -5.0
+ },
+ "r12_dd_fixed": {
+  "source": "r12 real order",
+  "value": 23
+ },
+ "r12_dd_rule": {
+  "source": "r12 real order",
+  "value": 17
+ },
+ "r12_end_fixed": {
+  "source": "r12 real order",
+  "value": 160
+ },
+ "r12_end_rule": {
+  "source": "r12 real order",
+  "value": 115
+ },
+ "r12_mdd_fixed": {
+  "source": "r12 random orders median",
+  "value": 28
+ },
+ "r12_mdd_rule": {
+  "source": "r12 random orders median",
+  "value": 19
+ },
+ "r12_normal": {
+  "source": "example input",
+  "value": 2
+ },
+ "r12_one": {
+  "source": "book rule",
+  "value": 1
+ },
+ "r12_two": {
+  "source": "book rule: two losers / two winners",
+  "value": 2
+ },
+ "r13_cap": {
+  "source": "risk cap %",
+  "value": 16
+ },
+ "r13_dd_dbl": {
+  "source": "r13 real order",
+  "value": -69
+ },
+ "r13_dd_fixed": {
+  "source": "r13 real order",
+  "value": -12
+ },
+ "r13_end_dbl": {
+  "source": "r13 real order end",
+  "value": 1687
+ },
+ "r13_end_fixed": {
+  "source": "r13 real order end",
+  "value": 131
+ },
+ "r13_f50_dbl": {
+  "source": "r13 random orders",
+  "value": 92
+ },
+ "r13_f50_fixed": {
+  "source": "r13 random orders",
+  "value": 0
+ },
+ "rec_10": {
+  "source": "arithmetic",
+  "value": 11
+ },
+ "rec_20": {
+  "source": "arithmetic",
+  "value": 25
+ },
+ "rec_30": {
+  "source": "arithmetic",
+  "value": 43
+ },
+ "rec_40": {
+  "source": "arithmetic",
+  "value": 67
+ },
+ "rec_5": {
+  "source": "arithmetic",
+  "value": 5
+ },
+ "rec_50": {
+  "source": "arithmetic",
+  "value": 100
+ },
+ "rec_60": {
+  "source": "arithmetic",
+  "value": 150
+ },
+ "rec_75": {
+  "source": "arithmetic",
+  "value": 300
+ },
+ "rec_90": {
+  "source": "arithmetic",
+  "value": 900
+ },
+ "rr_pts": {
+  "source": "r05 reward:risk points",
+  "value": [
+   0.5,
+   1,
+   2,
+   3
+  ]
+ },
+ "sp_al": {
+  "source": "r03",
+  "value": -0.86
+ },
+ "sp_aw": {
+  "source": "r03",
+  "value": 0.38
+ },
+ "sp_exp": {
+  "source": "r03",
+  "value": -0.06
+ },
+ "sp_n": {
+  "source": "spreads",
+  "value": 62
+ },
+ "sp_nl": {
+  "source": "r03",
+  "value": 22
+ },
+ "sp_nw": {
+  "source": "r03",
+  "value": 40
+ },
+ "st_40_10": {
+  "source": "r10 exact probability %",
+  "value": 20
+ },
+ "st_40_11": {
+  "source": "r10 exact probability %",
+  "value": 13
+ },
+ "st_40_12": {
+  "source": "r10 exact probability %",
+  "value": 8
+ },
+ "st_40_3": {
+  "source": "r10 exact probability %",
+  "value": 100
+ },
+ "st_40_4": {
+  "source": "r10 exact probability %",
+  "value": 100
+ },
+ "st_40_5": {
+  "source": "r10 exact probability %",
+  "value": 98
+ },
+ "st_40_6": {
+  "source": "r10 exact probability %",
+  "value": 87
+ },
+ "st_40_7": {
+  "source": "r10 exact probability %",
+  "value": 69
+ },
+ "st_40_8": {
+  "source": "r10 exact probability %",
+  "value": 49
+ },
+ "st_40_9": {
+  "source": "r10 exact probability %",
+  "value": 32
+ },
+ "st_50_10": {
+  "source": "r10 exact probability %",
+  "value": 4
+ },
+ "st_50_11": {
+  "source": "r10 exact probability %",
+  "value": 2
+ },
+ "st_50_12": {
+  "source": "r10 exact probability %",
+  "value": 1
+ },
+ "st_50_3": {
+  "source": "r10 exact probability %",
+  "value": 100
+ },
+ "st_50_4": {
+  "source": "r10 exact probability %",
+  "value": 97
+ },
+ "st_50_5": {
+  "source": "r10 exact probability %",
+  "value": 81
+ },
+ "st_50_6": {
+  "source": "r10 exact probability %",
+  "value": 55
+ },
+ "st_50_7": {
+  "source": "r10 exact probability %",
+  "value": 32
+ },
+ "st_50_8": {
+  "source": "r10 exact probability %",
+  "value": 17
+ },
+ "st_50_9": {
+  "source": "r10 exact probability %",
+  "value": 9
+ },
+ "st_60_10": {
+  "source": "r10 exact probability %",
+  "value": 1
+ },
+ "st_60_11": {
+  "source": "r10 exact probability %",
+  "value": 0
+ },
+ "st_60_12": {
+  "source": "r10 exact probability %",
+  "value": 0
+ },
+ "st_60_3": {
+  "source": "r10 exact probability %",
+  "value": 99
+ },
+ "st_60_4": {
+  "source": "r10 exact probability %",
+  "value": 80
+ },
+ "st_60_5": {
+  "source": "r10 exact probability %",
+  "value": 46
+ },
+ "st_60_6": {
+  "source": "r10 exact probability %",
+  "value": 21
+ },
+ "st_60_7": {
+  "source": "r10 exact probability %",
+  "value": 9
+ },
+ "st_60_8": {
+  "source": "r10 exact probability %",
+  "value": 4
+ },
+ "st_60_9": {
+  "source": "r10 exact probability %",
+  "value": 1
+ },
+ "st_80_10": {
+  "source": "r10 exact probability %",
+  "value": 0
+ },
+ "st_80_11": {
+  "source": "r10 exact probability %",
+  "value": 0
+ },
+ "st_80_12": {
+  "source": "r10 exact probability %",
+  "value": 0
+ },
+ "st_80_3": {
+  "source": "r10 exact probability %",
+  "value": 47
+ },
+ "st_80_4": {
+  "source": "r10 exact probability %",
+  "value": 12
+ },
+ "st_80_5": {
+  "source": "r10 exact probability %",
+  "value": 2
+ },
+ "st_80_6": {
+  "source": "r10 exact probability %",
+  "value": 0
+ },
+ "st_80_7": {
+  "source": "r10 exact probability %",
+  "value": 0
+ },
+ "st_80_8": {
+  "source": "r10 exact probability %",
+  "value": 0
+ },
+ "st_80_9": {
+  "source": "r10 exact probability %",
+  "value": 0
+ },
+ "t_avgl": {
+  "source": "158 real trades (entry rule ours, owner default 13), v1 ch23 journal_158_trades.csv",
+  "value": -0.94
+ },
+ "t_avgw": {
+  "source": "158 real trades (entry rule ours, owner default 13), v1 ch23 journal_158_trades.csv",
+  "value": 2.02
+ },
+ "t_exp": {
+  "source": "158 real trades (entry rule ours, owner default 13), v1 ch23 journal_158_trades.csv mean R",
+  "value": 0.2
+ },
+ "t_fracs": {
+  "source": "arithmetic win/loss fractions",
+  "value": [
+   0.38,
+   0.62
+  ]
+ },
+ "t_n": {
+  "source": "158 real trades (entry rule ours, owner default 13), v1 ch23 journal_158_trades.csv",
+  "value": 158
+ },
+ "t_win": {
+  "source": "158 real trades (entry rule ours, owner default 13), v1 ch23 journal_158_trades.csv win % (R>0.05)",
+  "value": 38
+ },
+ "t_years": {
+  "source": "158 real trades (entry rule ours, owner default 13), v1 ch23 journal_158_trades.csv",
+  "value": [
+   "2015",
+   "2026"
+  ]
+ },
+ "tab_M": {
+  "source": "r02 lots",
+  "value": [
+   [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    2,
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    5,
+    2,
+    1,
+    1,
+    0
+   ],
+   [
+    12,
+    6,
+    3,
+    2,
+    1
+   ]
+  ]
+ },
+ "tab_caps": {
+  "source": "r02 example capitals",
+  "value": [
+   200000,
+   500000,
+   1000000,
+   2500000
+  ]
+ },
+ "tab_risks": {
+  "source": "r02 example risk per lot",
+  "value": [
+   2000,
+   3900,
+   6500,
+   8600,
+   13000
+  ]
+ },
+ "vg_a": {
+  "source": "book VG p.15 worked case: 70% at 1:1 -> +0.4R",
+  "value": [
+   70,
+   1,
+   0.4
+  ]
+ },
+ "vg_b": {
+  "source": "book VG p.15 worked case: 40% at 3:1 -> +0.6R",
+  "value": [
+   40,
+   3,
+   0.6
+  ]
+ }
+}

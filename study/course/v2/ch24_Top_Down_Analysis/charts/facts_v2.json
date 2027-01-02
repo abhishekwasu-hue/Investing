@@ -1,0 +1,1018 @@
+{
+ "zone_check": [
+  {
+   "chart": "t1_D",
+   "value": 56443,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": null,
+   "fib": [
+    "t1_D"
+   ]
+  },
+  {
+   "chart": "t1_D",
+   "value": 56549,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-08 00:00:00",
+    "low"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t1_1H",
+   "value": 56443,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": null,
+   "fib": [
+    "t1_D"
+   ]
+  },
+  {
+   "chart": "t1_1H",
+   "value": 56549,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-08 00:00:00",
+    "low"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t1_15M",
+   "value": 56443,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": null,
+   "fib": [
+    "t1_D"
+   ]
+  },
+  {
+   "chart": "t1_15M",
+   "value": 56549,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-08 00:00:00",
+    "low"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t2_W",
+   "value": 24660,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-03-02 00:00:00",
+    "open"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t2_W",
+   "value": 25180,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2025-06-24 00:00:00",
+    "open"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t2_D",
+   "value": 23892,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-27 00:00:00",
+    "low"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t2_D",
+   "value": 24041,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-28 00:00:00",
+    "high"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t2_1H",
+   "value": 23892,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-27 00:00:00",
+    "low"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t2_1H",
+   "value": 24041,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-28 00:00:00",
+    "high"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t2_15M",
+   "value": 23892,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-27 00:00:00",
+    "low"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t2_15M",
+   "value": 24041,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-28 00:00:00",
+    "high"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t3_D",
+   "value": 23418,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "1H",
+    "2026-09-21 12:15:00",
+    "open"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t3_D",
+   "value": 23606,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-24 00:00:00",
+    "low"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t3_1H",
+   "value": 23418,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "1H",
+    "2026-09-21 12:15:00",
+    "open"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t3_1H",
+   "value": 23606,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-24 00:00:00",
+    "low"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t3_15M",
+   "value": 23418,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "1H",
+    "2026-09-23 13:15:00",
+    "low"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t3_15M",
+   "value": 23606,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-24 00:00:00",
+    "low"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t4_D",
+   "value": 56550,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-08 00:00:00",
+    "low"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t4_D",
+   "value": 56996,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-09-15 00:00:00",
+    "high"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t4_1H",
+   "value": 56550,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-08 00:00:00",
+    "low"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t4_1H",
+   "value": 56996,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-09-15 00:00:00",
+    "high"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t4_15M",
+   "value": 56550,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-07-08 00:00:00",
+    "low"
+   ],
+   "fib": []
+  },
+  {
+   "chart": "t4_15M",
+   "value": 56996,
+   "kind": "zone edge",
+   "in_data": true,
+   "source": [
+    "D",
+    "2026-09-15 00:00:00",
+    "high"
+   ],
+   "fib": []
+  }
+ ],
+ "zone_not_in_data": [],
+ "named": {
+  "t1_D_close_back_inside": 56755,
+  "t1_D_low": 56024
+ },
+ "trades": [
+  {
+   "n": 1,
+   "sym": "BANKNIFTY",
+   "side": "long",
+   "entry": 56694,
+   "sl": 55960,
+   "risk": 734,
+   "targets": [
+    57800
+   ],
+   "legs": [
+    [
+     "2026-08-03 09:45:00",
+     57800,
+     "target"
+    ]
+   ],
+   "pts": [
+    1106
+   ],
+   "R": 1.51,
+   "lots": 1,
+   "lot": null,
+   "risk_rs": null,
+   "risk_rs_all_lots": null,
+   "result_rs": null,
+   "trigger_form": "close-confirmed trigger",
+   "trigger_bar": "2026-07-24 12:15"
+  },
+  {
+   "n": 2,
+   "sym": "NIFTY",
+   "side": "long",
+   "entry": 24222,
+   "sl": 23870,
+   "risk": 352,
+   "targets": [
+    24590
+   ],
+   "legs": [
+    [
+     "2026-09-02 09:15:00",
+     23858,
+     "stop"
+    ]
+   ],
+   "pts": [
+    -364
+   ],
+   "R": -1.03,
+   "lots": 1,
+   "lot": 65,
+   "risk_rs": 22880,
+   "risk_rs_all_lots": 22880,
+   "result_rs": -23660.0,
+   "trigger_form": "close-confirmed trigger",
+   "trigger_bar": "2026-08-20 10:00"
+  },
+  {
+   "n": 3,
+   "sym": "NIFTY",
+   "side": "short",
+   "entry": 23383,
+   "sl": 23620,
+   "risk": 237,
+   "targets": [
+    23130,
+    22717
+   ],
+   "legs": [
+    [
+     "2026-09-24 13:30:00",
+     23130,
+     "target"
+    ],
+    [
+     "2026-09-29 09:15:00",
+     22717,
+     "target"
+    ]
+   ],
+   "pts": [
+    253,
+    666
+   ],
+   "R": 1.94,
+   "lots": 2,
+   "lot": 65,
+   "risk_rs": 15405,
+   "risk_rs_all_lots": 30810,
+   "result_rs": 59735.0,
+   "trigger_form": "close-confirmed trigger",
+   "trigger_bar": "2026-09-22 10:30"
+  },
+  {
+   "n": 4,
+   "sym": "BANKNIFTY",
+   "side": "short",
+   "entry": 56514,
+   "sl": 57030,
+   "risk": 516,
+   "targets": [
+    55750,
+    54728
+   ],
+   "legs": [
+    [
+     "2026-09-24 09:15:00",
+     55711,
+     "target"
+    ],
+    [
+     "2026-09-28 09:30:00",
+     54728,
+     "target"
+    ]
+   ],
+   "pts": [
+    803,
+    1786
+   ],
+   "R": 2.51,
+   "lots": 2,
+   "lot": null,
+   "risk_rs": null,
+   "risk_rs_all_lots": null,
+   "result_rs": null,
+   "trigger_form": "close-confirmed trigger",
+   "trigger_bar": "2026-09-23 14:45"
+  }
+ ],
+ "total_R": 4.93,
+ "tag_check": [
+  {
+   "chart": "t1_W",
+   "t": "2026-02-06 00:00:00",
+   "y": 61765,
+   "text": "Swing high 61,765",
+   "match": "high"
+  },
+  {
+   "chart": "t1_W",
+   "t": "2026-04-03 00:00:00",
+   "y": 49955,
+   "text": "Crash low 49,955",
+   "match": "low"
+  },
+  {
+   "chart": "t1_W",
+   "t": "2026-05-22 00:00:00",
+   "y": 52783,
+   "text": "HL 52,783",
+   "match": "low"
+  },
+  {
+   "chart": "t1_W",
+   "t": "2026-06-26 00:00:00",
+   "y": 58706,
+   "text": "HH 58,706",
+   "match": "high"
+  },
+  {
+   "chart": "t1_W",
+   "t": "2026-07-24 00:00:00",
+   "y": 56024,
+   "text": "This week: pullback",
+   "match": "low"
+  },
+  {
+   "chart": "t1_D",
+   "t": "2026-07-08 00:00:00",
+   "y": 56549,
+   "text": "Range low 56,549",
+   "match": "low"
+  },
+  {
+   "chart": "t1_D",
+   "t": "2026-07-24 00:00:00",
+   "y": 56024,
+   "text": "False break 56,024 close back inside",
+   "match": "low"
+  },
+  {
+   "chart": "t1_D",
+   "t": "2026-06-25 00:00:00",
+   "y": 58706,
+   "text": "Range high",
+   "match": "high"
+  },
+  {
+   "chart": "t1_D",
+   "t": "2026-07-17 00:00:00",
+   "y": 58597,
+   "text": "Equal high",
+   "match": "high"
+  },
+  {
+   "chart": "t1_1H",
+   "t": "2026-07-22 09:15:00",
+   "y": 57249,
+   "text": "Wide drop candles",
+   "match": "low"
+  },
+  {
+   "chart": "t1_1H",
+   "t": "2026-07-24 09:15:00",
+   "y": 56024,
+   "text": "Low 56,024",
+   "match": "low"
+  },
+  {
+   "chart": "t1_15M",
+   "t": "2026-07-24 12:15:00",
+   "y": 56733,
+   "text": "Trigger candle closes (book: close-confirmed)",
+   "match": "high"
+  },
+  {
+   "chart": "t1_15M",
+   "t": "2026-07-24 09:45:00",
+   "y": 56024,
+   "text": "Narrow bars, sellers tire",
+   "match": "low"
+  },
+  {
+   "chart": "t1_15M",
+   "t": "2026-07-23 13:00:00",
+   "y": 56375,
+   "text": "Low 1",
+   "match": "low"
+  },
+  {
+   "chart": "t1_out",
+   "t": "2026-08-03 09:15:00",
+   "y": 57800,
+   "text": "Target hit: +1,106 pts (+1.5R)",
+   "match": null
+  },
+  {
+   "chart": "t1_out",
+   "t": "2026-07-28 12:15:00",
+   "y": 56672,
+   "text": "Sideways days: hold, plan unchanged",
+   "match": null
+  },
+  {
+   "chart": "t2_W",
+   "t": "2026-01-09 00:00:00",
+   "y": 26373,
+   "text": "High 26,373",
+   "match": "high"
+  },
+  {
+   "chart": "t2_W",
+   "t": "2026-04-03 00:00:00",
+   "y": 22183,
+   "text": "Low 22,183",
+   "match": "low"
+  },
+  {
+   "chart": "t2_W",
+   "t": "2026-08-07 00:00:00",
+   "y": 24704,
+   "text": "24,704 into supply",
+   "match": "high"
+  },
+  {
+   "chart": "t2_W",
+   "t": "2026-07-24 00:00:00",
+   "y": 23606,
+   "text": "HL 23,606",
+   "match": "low"
+  },
+  {
+   "chart": "t2_D",
+   "t": "2026-07-24 00:00:00",
+   "y": 23606,
+   "text": "HL 23,606",
+   "match": "low"
+  },
+  {
+   "chart": "t2_D",
+   "t": "2026-08-04 00:00:00",
+   "y": 24704,
+   "text": "HH 24,704",
+   "match": "open"
+  },
+  {
+   "chart": "t2_D",
+   "t": "2026-08-19 00:00:00",
+   "y": 24026,
+   "text": "Touch 24,026",
+   "match": "low"
+  },
+  {
+   "chart": "t2_1H",
+   "t": "2026-08-19 12:15:00",
+   "y": 24045,
+   "text": "Bars shrink at the area",
+   "match": "low"
+  },
+  {
+   "chart": "t2_1H",
+   "t": "2026-08-12 11:15:00",
+   "y": 24266,
+   "text": "Lower highs",
+   "match": "low"
+  },
+  {
+   "chart": "t2_15M",
+   "t": "2026-08-20 10:00:00",
+   "y": 24222,
+   "text": "Trigger candle closes (book: close-confirmed)",
+   "match": "high"
+  },
+  {
+   "chart": "t2_15M",
+   "t": "2026-08-19 13:30:00",
+   "y": 24038,
+   "text": "Narrow bars at 24,030-24,060",
+   "match": "low"
+  },
+  {
+   "chart": "t2_out",
+   "t": "2026-08-26 00:00:00",
+   "y": 24379,
+   "text": "Lower high 24,379",
+   "match": "high"
+  },
+  {
+   "chart": "t2_out",
+   "t": "2026-09-02 00:00:00",
+   "y": 23787,
+   "text": "Gap below SL: filled 23,858 = -364 pts (-1.03R)",
+   "match": "low"
+  },
+  {
+   "chart": "t3_W",
+   "t": "2026-01-09 00:00:00",
+   "y": 26373,
+   "text": "High 26,373",
+   "match": "high"
+  },
+  {
+   "chart": "t3_W",
+   "t": "2026-08-07 00:00:00",
+   "y": 24704,
+   "text": "Lower high 24,704",
+   "match": "high"
+  },
+  {
+   "chart": "t3_W",
+   "t": "2026-09-11 00:00:00",
+   "y": 23231,
+   "text": "Break below",
+   "match": "low"
+  },
+  {
+   "chart": "t3_D",
+   "t": "2026-08-04 00:00:00",
+   "y": 24704,
+   "text": "High",
+   "match": "open"
+  },
+  {
+   "chart": "t3_D",
+   "t": "2026-08-26 00:00:00",
+   "y": 24379,
+   "text": "LH 24,379",
+   "match": "high"
+  },
+  {
+   "chart": "t3_D",
+   "t": "2026-09-02 00:00:00",
+   "y": 23787,
+   "text": "LL",
+   "match": "low"
+  },
+  {
+   "chart": "t3_D",
+   "t": "2026-09-16 00:00:00",
+   "y": 23116,
+   "text": "LL 23,116",
+   "match": "low"
+  },
+  {
+   "chart": "t3_D",
+   "t": "2026-09-15 00:00:00",
+   "y": 23593,
+   "text": "Rejection 23,593",
+   "match": "high"
+  },
+  {
+   "chart": "t3_1H",
+   "t": "2026-09-15 10:15:00",
+   "y": 23500,
+   "text": "Fast drop",
+   "match": null
+  },
+  {
+   "chart": "t3_1H",
+   "t": "2026-09-18 12:15:00",
+   "y": 23306,
+   "text": "Slow, overlapping bars",
+   "match": "low"
+  },
+  {
+   "chart": "t3_15M",
+   "t": "2026-09-22 10:30:00",
+   "y": 23368,
+   "text": "Trigger candle closes (book form)",
+   "match": "low"
+  },
+  {
+   "chart": "t3_15M",
+   "t": "2026-09-21 13:45:00",
+   "y": 23467,
+   "text": "High 1",
+   "match": "high"
+  },
+  {
+   "chart": "t3_15M",
+   "t": "2026-09-22 09:15:00",
+   "y": 23489,
+   "text": "High 2 (higher)",
+   "match": "high"
+  },
+  {
+   "chart": "t3_out",
+   "t": "2026-09-24 13:15:00",
+   "y": 23130,
+   "text": "T1 hit: +253",
+   "match": null
+  },
+  {
+   "chart": "t3_out",
+   "t": "2026-09-29 09:15:00",
+   "y": 22717,
+   "text": "T2 hit: +666",
+   "match": null
+  },
+  {
+   "chart": "t3_out",
+   "t": "2026-09-23 12:15:00",
+   "y": 23467,
+   "text": "Lower high: hold",
+   "match": "high"
+  },
+  {
+   "chart": "t4_W",
+   "t": "2026-02-06 00:00:00",
+   "y": 61765,
+   "text": "High 61,765",
+   "match": "high"
+  },
+  {
+   "chart": "t4_W",
+   "t": "2026-06-26 00:00:00",
+   "y": 58706,
+   "text": "Falling highs",
+   "match": "high"
+  },
+  {
+   "chart": "t4_W",
+   "t": "2026-09-11 00:00:00",
+   "y": 55699,
+   "text": "Break below",
+   "match": "low"
+  },
+  {
+   "chart": "t4_D",
+   "t": "2026-08-03 00:00:00",
+   "y": 58248,
+   "text": "High",
+   "match": "high"
+  },
+  {
+   "chart": "t4_D",
+   "t": "2026-08-31 00:00:00",
+   "y": 58025,
+   "text": "LH 58,025",
+   "match": "high"
+  },
+  {
+   "chart": "t4_D",
+   "t": "2026-09-11 00:00:00",
+   "y": 55699,
+   "text": "LL 55,699",
+   "match": "low"
+  },
+  {
+   "chart": "t4_D",
+   "t": "2026-09-15 00:00:00",
+   "y": 56996,
+   "text": "Fast drop from 56,996",
+   "match": "high"
+  },
+  {
+   "chart": "t4_1H",
+   "t": "2026-09-22 09:15:00",
+   "y": 56671,
+   "text": "Push 1: high 56,671",
+   "match": "high"
+  },
+  {
+   "chart": "t4_1H",
+   "t": "2026-09-23 10:15:00",
+   "y": 56624,
+   "text": "Push 2: equal high (into push-1 wick-body band)",
+   "match": "high"
+  },
+  {
+   "chart": "t4_1H",
+   "t": "2026-09-17 12:15:00",
+   "y": 56038,
+   "text": "Overlapping bars",
+   "match": null
+  },
+  {
+   "chart": "t4_15M",
+   "t": "2026-09-23 14:45:00",
+   "y": 56498,
+   "text": "Trigger candle closes (book form)",
+   "match": "low"
+  },
+  {
+   "chart": "t4_15M",
+   "t": "2026-09-22 10:30:00",
+   "y": 56339,
+   "text": "First rejection",
+   "match": "low"
+  },
+  {
+   "chart": "t4_15M",
+   "t": "2026-09-24 09:15:00",
+   "y": 55621,
+   "text": "Gap through T1",
+   "match": "low"
+  },
+  {
+   "chart": "t4_out",
+   "t": "2026-09-24 09:15:00",
+   "y": 55711,
+   "text": "T1 filled at open 55,711: +803",
+   "match": "open"
+  },
+  {
+   "chart": "t4_out",
+   "t": "2026-09-28 09:15:00",
+   "y": 54728,
+   "text": "T2 hit: +1,786",
+   "match": null
+  }
+ ],
+ "tag_mismatch": [
+  {
+   "chart": "t1_out",
+   "t": "2026-08-03 09:15:00",
+   "y": 57800,
+   "text": "Target hit: +1,106 pts (+1.5R)",
+   "match": null
+  },
+  {
+   "chart": "t1_out",
+   "t": "2026-07-28 12:15:00",
+   "y": 56672,
+   "text": "Sideways days: hold, plan unchanged",
+   "match": null
+  },
+  {
+   "chart": "t3_1H",
+   "t": "2026-09-15 10:15:00",
+   "y": 23500,
+   "text": "Fast drop",
+   "match": null
+  },
+  {
+   "chart": "t3_out",
+   "t": "2026-09-24 13:15:00",
+   "y": 23130,
+   "text": "T1 hit: +253",
+   "match": null
+  },
+  {
+   "chart": "t3_out",
+   "t": "2026-09-29 09:15:00",
+   "y": 22717,
+   "text": "T2 hit: +666",
+   "match": null
+  },
+  {
+   "chart": "t4_1H",
+   "t": "2026-09-17 12:15:00",
+   "y": 56038,
+   "text": "Overlapping bars",
+   "match": null
+  },
+  {
+   "chart": "t4_out",
+   "t": "2026-09-28 09:15:00",
+   "y": 54728,
+   "text": "T2 hit: +1,786",
+   "match": null
+  }
+ ],
+ "fib": {
+  "t1_D": {
+   "0.382": 56443,
+   "0.5": 55744
+  },
+  "t2_D": {
+   "0.5": 24155,
+   "0.618": 24025
+  },
+  "t3_D": {
+   "0.618": 23411,
+   "0.786": 23491
+  },
+  "t4_D": {
+   "0.618": 56537,
+   "0.786": 56739
+  }
+ },
+ "ext161": {
+  "3": {
+   "leg": 477,
+   "from_high": 23489,
+   "t2": 22717
+  },
+  "4": {
+   "leg": 1201,
+   "from_high": 56671,
+   "t2": 54728
+  }
+ },
+ "rsi": {
+  "t1_1H": [
+   [
+    "2026-07-23 12:15",
+    21.2
+   ],
+   [
+    "2026-07-24 09:15",
+    21.3
+   ]
+  ],
+  "t1_15M": [
+   [
+    "2026-07-23 13:00",
+    19.9
+   ],
+   [
+    "2026-07-24 09:45",
+    22.7
+   ]
+  ],
+  "t3_15M": [
+   [
+    "2026-09-21 13:45",
+    72.5
+   ],
+   [
+    "2026-09-22 10:00",
+    66.7
+   ]
+  ],
+  "t4_1H": [
+   [
+    "2026-09-22 09:15",
+    59.1
+   ],
+   [
+    "2026-09-23 10:15",
+    58.2
+   ]
+  ]
+ },
+ "t4_1H_divergence": {
+  "push1_high": 56671,
+  "push1_body_top": 56599,
+  "push2_high": 56624,
+  "equal_high": true,
+  "rsi1": 59.1,
+  "rsi2": 58.2,
+  "bearish_divergence": true
+ },
+ "t2_1H_rsi_range": [
+  {
+   "t": "2026-08-18 14:15:00",
+   "low": 24165,
+   "rsi": 33.4
+  },
+  {
+   "t": "2026-08-19 14:15:00",
+   "low": 24026,
+   "rsi": 26.8
+  },
+  {
+   "bullish_divergence": false
+  }
+ ],
+ "t2_room_R": 1.05
+}

@@ -1,0 +1,154 @@
+[
+ {
+  "file": "SD_NIFTY_D_20150317.png",
+  "label": "Supply / Demand",
+  "tf": "Daily",
+  "date": "2015-03-17",
+  "outcome": "held",
+  "caption_mr": "NIFTY · सप्लाय क्षेत्रात पहिला परतावा (पुस्तकाची टच एंट्री), स्टॉप डिस्टलवर · आधी विरुद्ध क्षेत्र (टार्गेट) गाठले"
+ },
+ {
+  "file": "SD_NIFTY_D_20150406.png",
+  "label": "Supply / Demand",
+  "tf": "Daily",
+  "date": "2015-04-06",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · सप्लाय क्षेत्रात पहिला परतावा (पुस्तकाची टच एंट्री), स्टॉप डिस्टलवर · आधी स्टॉप लागला"
+ },
+ {
+  "file": "SD_NIFTY_D_20180510.png",
+  "label": "Supply / Demand",
+  "tf": "Daily",
+  "date": "2018-05-10",
+  "outcome": "held",
+  "caption_mr": "NIFTY · डिमांड क्षेत्रात पहिला परतावा (पुस्तकाची टच एंट्री), स्टॉप डिस्टलवर · आधी विरुद्ध क्षेत्र (टार्गेट) गाठले"
+ },
+ {
+  "file": "SD_NIFTY_D_20171023.png",
+  "label": "Supply / Demand",
+  "tf": "Daily",
+  "date": "2017-10-23",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · सप्लाय क्षेत्रात पहिला परतावा (पुस्तकाची टच एंट्री), स्टॉप डिस्टलवर · आधी स्टॉप लागला"
+ },
+ {
+  "file": "SD_NIFTY_D_20200828.png",
+  "label": "Supply / Demand",
+  "tf": "Daily",
+  "date": "2020-08-28",
+  "outcome": "held",
+  "caption_mr": "NIFTY · सप्लाय क्षेत्रात पहिला परतावा (पुस्तकाची टच एंट्री), स्टॉप डिस्टलवर · आधी विरुद्ध क्षेत्र (टार्गेट) गाठले"
+ },
+ {
+  "file": "SD_NIFTY_D_20200330.png",
+  "label": "Supply / Demand",
+  "tf": "Daily",
+  "date": "2020-03-30",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · सप्लाय क्षेत्रात पहिला परतावा (पुस्तकाची टच एंट्री), स्टॉप डिस्टलवर · आधी स्टॉप लागला"
+ },
+ {
+  "file": "SD_NIFTY_D_20241018.png",
+  "label": "Supply / Demand",
+  "tf": "Daily",
+  "date": "2024-10-18",
+  "outcome": "held",
+  "caption_mr": "NIFTY · सप्लाय क्षेत्रात पहिला परतावा (पुस्तकाची टच एंट्री), स्टॉप डिस्टलवर · आधी विरुद्ध क्षेत्र (टार्गेट) गाठले"
+ },
+ {
+  "file": "SD_NIFTY_D_20230303.png",
+  "label": "Supply / Demand",
+  "tf": "Daily",
+  "date": "2023-03-03",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · सप्लाय क्षेत्रात पहिला परतावा (पुस्तकाची टच एंट्री), स्टॉप डिस्टलवर · आधी स्टॉप लागला"
+ },
+ {
+  "file": "SD_NIFTY_W_20160805.png",
+  "label": "Supply / Demand",
+  "tf": "Weekly",
+  "date": "2016-08-05",
+  "outcome": "held",
+  "caption_mr": "NIFTY · डिमांड क्षेत्रात पहिला परतावा (पुस्तकाची टच एंट्री), स्टॉप डिस्टलवर · आधी विरुद्ध क्षेत्र (टार्गेट) गाठले"
+ },
+ {
+  "file": "SD_NIFTY_W_20161111.png",
+  "label": "Supply / Demand",
+  "tf": "Weekly",
+  "date": "2016-11-11",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · डिमांड क्षेत्रात पहिला परतावा (पुस्तकाची टच एंट्री), स्टॉप डिस्टलवर · आधी स्टॉप लागला"
+ },
+ {
+  "file": "SPRING_BANKNIFTY_D_20150330.png",
+  "label": "Spring",
+  "tf": "Daily",
+  "date": "2015-03-30",
+  "outcome": "failed",
+  "caption_mr": "BANKNIFTY · रचनेच्या रेंजखाली खोटा ब्रेक, परत आत क्लोज (Spring); टार्गेट रेंजची वरची कड · आधी स्टॉप लागला"
+ },
+ {
+  "file": "SPRING_BANKNIFTY_D_20150401.png",
+  "label": "Spring",
+  "tf": "Daily",
+  "date": "2015-04-01",
+  "outcome": "failed",
+  "caption_mr": "BANKNIFTY · रचनेच्या रेंजखाली खोटा ब्रेक, परत आत क्लोज (Spring); टार्गेट रेंजची वरची कड · आधी स्टॉप लागला"
+ },
+ {
+  "file": "CW_NIFTY_D_20171219.png",
+  "label": "C-wave",
+  "tf": "Daily",
+  "date": "2017-12-19",
+  "outcome": "held",
+  "caption_mr": "NIFTY · A-B-C चा शेवट, B पलीकडे क्लोज (पुस्तकाची एंट्री), स्टॉप C पलीकडे · आधी विरुद्ध क्षेत्र (टार्गेट) गाठले"
+ },
+ {
+  "file": "CW_NIFTY_D_20201006.png",
+  "label": "C-wave",
+  "tf": "Daily",
+  "date": "2020-10-06",
+  "outcome": "held",
+  "caption_mr": "NIFTY · A-B-C चा शेवट, B पलीकडे क्लोज (पुस्तकाची एंट्री), स्टॉप C पलीकडे · आधी विरुद्ध क्षेत्र (टार्गेट) गाठले"
+ },
+ {
+  "file": "CW_NIFTY_D_20210527.png",
+  "label": "C-wave",
+  "tf": "Daily",
+  "date": "2021-05-27",
+  "outcome": "held",
+  "caption_mr": "NIFTY · A-B-C चा शेवट, B पलीकडे क्लोज (पुस्तकाची एंट्री), स्टॉप C पलीकडे · आधी विरुद्ध क्षेत्र (टार्गेट) गाठले"
+ },
+ {
+  "file": "CW_NIFTY_D_20230502.png",
+  "label": "C-wave",
+  "tf": "Daily",
+  "date": "2023-05-02",
+  "outcome": "held",
+  "caption_mr": "NIFTY · A-B-C चा शेवट, B पलीकडे क्लोज (पुस्तकाची एंट्री), स्टॉप C पलीकडे · आधी विरुद्ध क्षेत्र (टार्गेट) गाठले"
+ },
+ {
+  "file": "CW_BANKNIFTY_D_20161118.png",
+  "label": "C-wave",
+  "tf": "Daily",
+  "date": "2016-11-18",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · A-B-C चा शेवट, B पलीकडे क्लोज (पुस्तकाची एंट्री), स्टॉप C पलीकडे · आधी विरुद्ध क्षेत्र (टार्गेट) गाठले"
+ },
+ {
+  "file": "CW_BANKNIFTY_D_20220224.png",
+  "label": "C-wave",
+  "tf": "Daily",
+  "date": "2022-02-24",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · A-B-C चा शेवट, B पलीकडे क्लोज (पुस्तकाची एंट्री), स्टॉप C पलीकडे · आधी विरुद्ध क्षेत्र (टार्गेट) गाठले"
+ },
+ {
+  "file": "CW_BANKNIFTY_D_20220721.png",
+  "label": "C-wave",
+  "tf": "Daily",
+  "date": "2022-07-21",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · A-B-C चा शेवट, B पलीकडे क्लोज (पुस्तकाची एंट्री), स्टॉप C पलीकडे · आधी विरुद्ध क्षेत्र (टार्गेट) गाठले"
+ }
+]

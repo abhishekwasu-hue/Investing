@@ -1,0 +1,31 @@
+{
+ "n": 334,
+ "nofib": 368,
+ "lvl_hit": 0.284,
+ "lvl_chance": 0.277,
+ "cl_n": 306,
+ "cl_hit": 0.065,
+ "cl_chance": 0.068,
+ "tn": 702,
+ "t_hit": 0.395,
+ "t_chance": 0.431,
+ "t_sens": {
+  "0": [
+   0.14,
+   0.169
+  ],
+  "1": [
+   0.395,
+   0.431
+  ],
+  "2": [
+   0.584,
+   0.602
+  ]
+ },
+ "band": "+-0.25 MR",
+ "anchor": "last confirmed BOS impulse >= 4 MR",
+ "cluster": "2+ levels, 2+ measures",
+ "swings": "D1/D2",
+ "n_depth": 591
+}

@@ -1,0 +1,285 @@
+[
+ {
+  "file": "chart_tools.png",
+  "swing": [
+   47703,
+   52064
+  ],
+  "pullback": 49157,
+  "pb_pct": 0.667,
+  "next_high": 56099,
+  "proj": 1.592
+ },
+ {
+  "start": "2016-10-17 00:00",
+  "start_px": 8506,
+  "end": "2016-10-24 00:00",
+  "end_px": 8736,
+  "zone": [
+   8605,
+   8793
+  ],
+  "n_levels": 10,
+  "n_sources": 5,
+  "members": [
+   [
+    8654,
+    "38.2% of swing 2"
+   ],
+   [
+    8656,
+    "50.0% of swing 1"
+   ],
+   [
+    8661,
+    "0.618 x leg 1"
+   ],
+   [
+    8683,
+    "38.2% of swing 3"
+   ],
+   [
+    8692,
+    "61.8% of swing 1"
+   ],
+   [
+    8699,
+    "50.0% of swing 2"
+   ],
+   [
+    8710,
+    "1.0 x leg 2"
+   ],
+   [
+    8738,
+    "50.0% of swing 3"
+   ],
+   [
+    8742,
+    "78.6% of swing 1"
+   ],
+   [
+    8745,
+    "61.8% of swing 2"
+   ]
+  ],
+  "outcome": "held",
+  "time_hits": [
+   "0.618 x previous leg time",
+   "1.0 x previous leg time"
+  ],
+  "bars": 5,
+  "file": "chart_cluster_real1.png",
+  "sym": "NIFTY",
+  "tf": "D"
+ },
+ {
+  "start": "2019-02-07 00:00",
+  "start_px": 27590,
+  "end": "2019-02-18 00:00",
+  "end_px": 26618,
+  "zone": [
+   26427,
+   27047
+  ],
+  "n_levels": 6,
+  "n_sources": 4,
+  "members": [
+   [
+    26594,
+    "50.0% of swing 2"
+   ],
+   [
+    26687,
+    "78.6% of swing 1"
+   ],
+   [
+    26701,
+    "0.618 x leg 2"
+   ],
+   [
+    26778,
+    "0.618 x leg 1"
+   ],
+   [
+    26829,
+    "38.2% of swing 2"
+   ],
+   [
+    26880,
+    "61.8% of swing 1"
+   ]
+  ],
+  "outcome": "held",
+  "time_hits": [
+   "13 bars from pivot -2",
+   "1.0 x previous leg time"
+  ],
+  "bars": 7,
+  "file": "chart_cluster_real2.png",
+  "sym": "BANKNIFTY",
+  "tf": "D"
+ },
+ {
+  "start": "2016-11-21 00:00",
+  "start_px": 7916,
+  "end": "2016-12-09 00:00",
+  "end_px": 8275,
+  "zone": [
+   8154,
+   8437
+  ],
+  "n_levels": 8,
+  "n_sources": 5,
+  "members": [
+   [
+    8230,
+    "38.2% of swing 2"
+   ],
+   [
+    8256,
+    "38.2% of swing 3"
+   ],
+   [
+    8257,
+    "50.0% of swing 1"
+   ],
+   [
+    8284,
+    "0.618 x leg 1"
+   ],
+   [
+    8289,
+    "1.618 x leg 2"
+   ],
+   [
+    8326,
+    "50.0% of swing 2"
+   ],
+   [
+    8338,
+    "61.8% of swing 1"
+   ],
+   [
+    8361,
+    "50.0% of swing 3"
+   ]
+  ],
+  "outcome": "held",
+  "time_hits": [
+   "13 bars from pivot -1",
+   "21 bars from pivot -2"
+  ],
+  "bars": 14,
+  "file": "chart_box.png",
+  "sym": "NIFTY",
+  "tf": "D"
+ },
+ {
+  "start": "2020-01-24 00:00",
+  "start_px": 12430,
+  "end": "2020-03-27 00:00",
+  "end_px": 7512,
+  "zone": [
+   11206,
+   11651
+  ],
+  "n_levels": 5,
+  "n_sources": 4,
+  "members": [
+   [
+    11323,
+    "61.8% of swing 1"
+   ],
+   [
+    11391,
+    "78.6% of swing 2"
+   ],
+   [
+    11504,
+    "38.2% of swing 3"
+   ],
+   [
+    11526,
+    "0.618 x leg 1"
+   ],
+   [
+    11534,
+    "50.0% of swing 1"
+   ]
+  ],
+  "outcome": "failed",
+  "time_hits": [],
+  "bars": 9,
+  "file": "chart_cluster_fail.png",
+  "sym": "NIFTY",
+  "tf": "W"
+ },
+ {
+  "start": "2015-09-08 00:00",
+  "start_px": 7540,
+  "end": "2015-09-18 00:00",
+  "end_px": 8055,
+  "zone": [
+   7744,
+   8120
+  ],
+  "n_levels": 7,
+  "n_sources": 5,
+  "members": [
+   [
+    7840,
+    "1.0 x leg 2"
+   ],
+   [
+    7881,
+    "61.8% of swing 1"
+   ],
+   [
+    7953,
+    "38.2% of swing 2"
+   ],
+   [
+    7964,
+    "1.0 x leg 1"
+   ],
+   [
+    7966,
+    "38.2% of swing 3"
+   ],
+   [
+    7974,
+    "78.6% of swing 1"
+   ],
+   [
+    8025,
+    "1.618 x leg 2"
+   ]
+  ],
+  "outcome": "held",
+  "time_hits": [
+   "13 bars from pivot -2",
+   "1.0 x previous leg time"
+  ],
+  "bars": 7,
+  "file": "chart_time_real.png",
+  "sym": "NIFTY",
+  "tf": "D"
+ },
+ {
+  "file": "chart_trigger.png",
+  "sym": "BANKNIFTY",
+  "tf": "D",
+  "side": "Buy",
+  "entry": 26685,
+  "entry_bar": "2019-02-19",
+  "stop": 26618,
+  "target": 27590,
+  "result": "target",
+  "result_bar": "2019-03-06",
+  "zone": [
+   26427,
+   27047
+  ]
+ }
+]

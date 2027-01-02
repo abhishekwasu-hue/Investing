@@ -1,0 +1,328 @@
+[
+ {
+  "file": "strong_D_NIFTY_20250407.png",
+  "label": "≤38.2% strong",
+  "tf": "Daily",
+  "date": "2025-04-07",
+  "outcome": "held",
+  "caption_mr": "NIFTY · Daily · पुलबॅक 22%: उथळ: मजबूत कल; नंतर B पलीकडे · क्षेत्रावर पातळी: नाही",
+  "depth": 0.215,
+  "regime": "strong",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [],
+  "a": 21743.65,
+  "b": 25222.4,
+  "c": 24473.0
+ },
+ {
+  "file": "strong_D_BANKNIFTY_20250929.png",
+  "label": "≤38.2% strong",
+  "tf": "Daily",
+  "date": "2025-09-29",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · Daily · पुलबॅक 23%: उथळ: मजबूत कल; नंतर B पलीकडे · क्षेत्रावर पातळी: नाही",
+  "depth": 0.234,
+  "regime": "strong",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [],
+  "a": 54226.6,
+  "b": 60114.3,
+  "c": 58737.6
+ },
+ {
+  "file": "strong_W_NIFTY_20200327.png",
+  "label": "≤38.2% strong",
+  "tf": "Weekly",
+  "date": "2020-03-27",
+  "outcome": "held",
+  "caption_mr": "NIFTY · Weekly · पुलबॅक 20%: उथळ: मजबूत कल; नंतर B पलीकडे · क्षेत्रावर पातळी: नाही",
+  "depth": 0.198,
+  "regime": "strong",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [],
+  "a": 7512.25,
+  "b": 18602.35,
+  "c": 16410.4
+ },
+ {
+  "file": "normal_D_BANKNIFTY_20250509.png",
+  "label": "50-61.8% normal",
+  "tf": "Daily",
+  "date": "2025-05-09",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · Daily · पुलबॅक 53%: सामान्य पुलबॅक; नंतर B पलीकडे · क्षेत्रावर पातळी: नाही",
+  "depth": 0.533,
+  "regime": "normal",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [
+   "0.5"
+  ],
+  "a": 53483.05,
+  "b": 57049.5,
+  "c": 55149.3
+ },
+ {
+  "file": "normal_W_NIFTY_20231027.png",
+  "label": "50-61.8% normal",
+  "tf": "Weekly",
+  "date": "2023-10-27",
+  "outcome": "held",
+  "caption_mr": "NIFTY · Weekly · पुलबॅक 58%: सामान्य पुलबॅक; नंतर B पलीकडे · क्षेत्रावर पातळी: नाही",
+  "depth": 0.58,
+  "regime": "normal",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [],
+  "a": 18837.85,
+  "b": 26277.35,
+  "c": 21964.6
+ },
+ {
+  "file": "normal_W_BANKNIFTY_20230317.png",
+  "label": "50-61.8% normal",
+  "tf": "Weekly",
+  "date": "2023-03-17",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · Weekly · पुलबॅक 55%: सामान्य पुलबॅक; नंतर B पलीकडे · क्षेत्रावर पातळी: नाही",
+  "depth": 0.55,
+  "regime": "normal",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [],
+  "a": 38613.15,
+  "b": 46369.5,
+  "c": 42105.4
+ },
+ {
+  "file": "normal_1H_BANKNIFTY_20260717.png",
+  "label": "50-61.8% normal",
+  "tf": "1 Hour",
+  "date": "2026-07-17",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · 1 Hour · पुलबॅक 51%: सामान्य पुलबॅक; नंतर B पलीकडे · क्षेत्रावर पातळी: नाही",
+  "depth": 0.508,
+  "regime": "normal",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [
+   "0.5"
+  ],
+  "a": 58596.85,
+  "b": 56023.6,
+  "c": 57330.05
+ },
+ {
+  "file": "deep_W_NIFTY_20181026.png",
+  "label": "61.8-80% deep",
+  "tf": "Weekly",
+  "date": "2018-10-26",
+  "outcome": "held",
+  "caption_mr": "NIFTY · Weekly · पुलबॅक 70%: खोल पण वैध (तिथे क्षेत्र / स्वीप हवा); नंतर B पलीकडे · क्षेत्रावर पातळी: नाही",
+  "depth": 0.698,
+  "regime": "deep",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [],
+  "a": 10004.8,
+  "b": 12102.05,
+  "c": 10637.75
+ },
+ {
+  "file": "deep_W_BANKNIFTY_20240126.png",
+  "label": "61.8-80% deep",
+  "tf": "Weekly",
+  "date": "2024-01-26",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · Weekly · पुलबॅक 67%: खोल पण वैध (तिथे क्षेत्र / स्वीप हवा); नंतर B पलीकडे · क्षेत्रावर पातळी: नाही",
+  "depth": 0.674,
+  "regime": "deep",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [],
+  "a": 44429.0,
+  "b": 54467.35,
+  "c": 47702.9
+ },
+ {
+  "file": "deep_1H_BANKNIFTY_20261001.png",
+  "label": "61.8-80% deep",
+  "tf": "1 Hour",
+  "date": "2026-10-01",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · 1 Hour · पुलबॅक 75%: खोल पण वैध (तिथे क्षेत्र / स्वीप हवा); नंतर B पलीकडे · क्षेत्रावर पातळी: नाही",
+  "depth": 0.752,
+  "regime": "deep",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [
+   "0.786"
+  ],
+  "a": 54066.6,
+  "b": 55340.7,
+  "c": 54383.15
+ },
+ {
+  "file": "deep_15M_NIFTY_20260930.png",
+  "label": "61.8-80% deep",
+  "tf": "15 Min",
+  "date": "2026-09-30",
+  "outcome": "held",
+  "caption_mr": "NIFTY · 15 Min · पुलबॅक 68%: खोल पण वैध (तिथे क्षेत्र / स्वीप हवा); नंतर B पलीकडे · क्षेत्रावर पातळी: नाही",
+  "depth": 0.683,
+  "regime": "deep",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [],
+  "a": 22809.35,
+  "b": 22217.3,
+  "c": 22621.8
+ },
+ {
+  "file": "weak_W_BANKNIFTY_20180323.png",
+  "label": "80-100% weak",
+  "tf": "Weekly",
+  "date": "2018-03-23",
+  "outcome": "held",
+  "caption_mr": "BANKNIFTY · Weekly · पुलबॅक 87%: कमकुवत कल; नंतर B पलीकडे · क्षेत्रावर पातळी: नाही",
+  "depth": 0.867,
+  "regime": "weak",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [],
+  "a": 23605.6,
+  "b": 28388.65,
+  "c": 24240.05
+ },
+ {
+  "file": "not_pullback_1H_BANKNIFTY_20260831.png",
+  "label": "Failed",
+  "tf": "1 Hour",
+  "date": "2026-08-31",
+  "outcome": "failed",
+  "caption_mr": "BANKNIFTY · 1 Hour · पुलबॅक A च्या पलीकडे गेला: पुलबॅक नाही, फिबोनाची नकाशा रद्द · क्षेत्रावर पातळी: नाही",
+  "depth": 1.435,
+  "regime": "not_pullback",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [],
+  "a": 57187.35,
+  "b": 58024.95,
+  "c": 56823.2
+ },
+ {
+  "file": "not_pullback_15M_NIFTY_20260916.png",
+  "label": "Failed",
+  "tf": "15 Min",
+  "date": "2026-09-16",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · 15 Min · पुलबॅक A च्या पलीकडे गेला: पुलबॅक नाही, फिबोनाची नकाशा रद्द · क्षेत्रावर पातळी: 61.8%, 78.6%",
+  "depth": 1.268,
+  "regime": "not_pullback",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": true,
+   "0.786": true
+  },
+  "near": [],
+  "a": 23281.15,
+  "b": 23116.1,
+  "c": 23325.4
+ },
+ {
+  "file": "not_pullback_15M_BANKNIFTY_20261001.png",
+  "label": "Failed",
+  "tf": "15 Min",
+  "date": "2026-10-01",
+  "outcome": "failed",
+  "caption_mr": "BANKNIFTY · 15 Min · पुलबॅक A च्या पलीकडे गेला: पुलबॅक नाही, फिबोनाची नकाशा रद्द · क्षेत्रावर पातळी: नाही",
+  "depth": 1.099,
+  "regime": "not_pullback",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [],
+  "a": 55091.45,
+  "b": 54066.6,
+  "c": 55192.65
+ },
+ {
+  "file": "not_pullback_5M_NIFTY_20261012.png",
+  "label": "Failed",
+  "tf": "5 Min",
+  "date": "2026-10-12",
+  "outcome": "failed",
+  "caption_mr": "NIFTY · 5 Min · पुलबॅक A च्या पलीकडे गेला: पुलबॅक नाही, फिबोनाची नकाशा रद्द · क्षेत्रावर पातळी: नाही",
+  "depth": 2.383,
+  "regime": "not_pullback",
+  "area": {
+   "0.382": false,
+   "0.5": false,
+   "0.618": false,
+   "0.786": false
+  },
+  "near": [],
+  "a": 22411.3,
+  "b": 22288.45,
+  "c": 22581.15
+ }
+]

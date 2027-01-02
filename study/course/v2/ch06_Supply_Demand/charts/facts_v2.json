@@ -1,0 +1,223 @@
+{
+ "formations": {
+  "DBR": {
+   "form": "DBR",
+   "tf": "D",
+   "date": "2021-12-27 00:00:00",
+   "prox": 35350,
+   "dist": 34390,
+   "nbase": 4,
+   "first_return": "2021-12-28 00:00:00",
+   "outcome": "held",
+   "reaction": 3505,
+   "broken": "2022-03-09 00:00:00"
+  },
+  "RBR": {
+   "form": "RBR",
+   "tf": "D",
+   "date": "2021-04-28 00:00:00",
+   "prox": 32735,
+   "dist": 31377,
+   "nbase": 3,
+   "first_return": "2021-04-30 00:00:00",
+   "outcome": "held",
+   "reaction": 3076,
+   "broken": null
+  },
+  "RBD": {
+   "form": "RBD",
+   "tf": "D",
+   "date": "2026-02-19 00:00:00",
+   "prox": 60821,
+   "dist": 61597,
+   "nbase": 2,
+   "first_return": "2026-02-20 00:00:00",
+   "outcome": "held",
+   "reaction": 5551,
+   "broken": null
+  },
+  "DBD": {
+   "form": "DBD",
+   "tf": "D",
+   "date": "2023-10-09 00:00:00",
+   "prox": 43964,
+   "dist": 44501,
+   "nbase": 3,
+   "first_return": "2023-10-10 00:00:00",
+   "outcome": "held",
+   "reaction": 1859,
+   "broken": "2023-12-07 00:00:00"
+  }
+ },
+ "prox_dist": {
+  "date": "2019-01-31",
+  "prox": 26826,
+  "dist": 26442,
+  "height": 384,
+  "nbase": 2,
+  "book_distal_with_leg": 26442
+ },
+ "erc_nrc": {
+  "date": "2026-02-19",
+  "form": "RBD",
+  "nbase": 2
+ },
+ "book_states": {
+  "fresh": {
+   "form": "RBD",
+   "tf": "D",
+   "date": "2026-05-08 00:00:00",
+   "prox": 56047,
+   "dist": 56334,
+   "nbase": 1,
+   "first_return": null,
+   "outcome": null,
+   "reaction": null,
+   "broken": "2026-07-08 00:00:00"
+  },
+  "tested": {
+   "form": "RBD",
+   "tf": "D",
+   "date": "2024-02-02 00:00:00",
+   "prox": 46165,
+   "dist": 46307,
+   "nbase": 1,
+   "first_return": "2024-02-08 00:00:00",
+   "outcome": "held",
+   "reaction": 1531,
+   "broken": "2024-02-28 00:00:00"
+  },
+  "violated": {
+   "form": "DBD",
+   "tf": "D",
+   "date": "2021-04-12 00:00:00",
+   "prox": 32448,
+   "dist": 33307,
+   "nbase": 4,
+   "first_return": "2021-04-26 00:00:00",
+   "outcome": "failed",
+   "reaction": null,
+   "broken": "2021-04-30 00:00:00"
+  }
+ },
+ "life_states": {
+  "sweep": {
+   "form": "RBR",
+   "side": "demand",
+   "date": "2019-03-15",
+   "lo": 28820,
+   "hi": 29029,
+   "close_beyond": "2019-05-13",
+   "back_inside": "2019-05-14",
+   "reaction": 2676
+  },
+  "broken": {
+   "form": "DBR",
+   "side": "demand",
+   "date": "2020-08-18",
+   "lo": 21403,
+   "hi": 21907,
+   "close_beyond": "2020-09-21",
+   "swing_beyond": 20405
+  },
+  "flipped": {
+   "form": "RBD",
+   "side": "supply",
+   "date": "2019-01-23",
+   "lo": 27248,
+   "hi": 27754,
+   "close_beyond": "2019-03-07",
+   "swing_beyond": 30008,
+   "flip_visit": "2019-08-05",
+   "far": 28389,
+   "flipped": "2019-03-26"
+  }
+ },
+ "life_counts_D": {
+  "zones": 330,
+  "sweep_any": 118,
+  "broken": 298,
+  "flipped": 280,
+  "dead": 233
+ },
+ "mtf_found": true,
+ "trade": {
+  "form": "RBD",
+  "tf": "D",
+  "date": "2021-01-18 00:00:00",
+  "prox": 32247,
+  "dist": 32719,
+  "nbase": 3,
+  "first_return": "2021-01-19 00:00:00",
+  "outcome": "held",
+  "reaction": 2559,
+  "broken": "2021-02-19 00:00:00",
+  "target": 29729,
+  "target_zone_date": "2020-12-04",
+  "risk_pts": 472,
+  "reward_pts": 2518
+ },
+ "gallery": {
+  "n": 21,
+  "failed": 5,
+  "tfs": [
+   "1 Hour",
+   "15 Min",
+   "Daily",
+   "Weekly"
+  ]
+ },
+ "daily_counts": {
+  "zones": 330,
+  "with_visit": 319,
+  "held": 227,
+  "failed": 92,
+  "by_form": {
+   "DBR": {
+    "held": 53,
+    "failed": 23
+   },
+   "RBR": {
+    "held": 57,
+    "failed": 16
+   },
+   "RBD": {
+    "held": 62,
+    "failed": 32
+   },
+   "DBD": {
+    "held": 55,
+    "failed": 21
+   }
+  },
+  "nbase_max": 20,
+  "nbase_ge6": 50
+ },
+ "book_values": {
+  "MK_leg_body_pct": 75,
+  "MK_base_body_pct": 50,
+  "MK_base_candles_lt": 6,
+  "MK_rr_gt": 2,
+  "example_capital": 500000,
+  "example_risk_pct": 1,
+  "example_stop_pts": 100,
+  "example_lot": 30,
+  "src": "MK p.13-16, p.30-31, p.35-36; Aziz ch.7 (book values, not ours)"
+ },
+ "mtf": {
+  "daily": {
+   "date": "2026-06-23",
+   "lo": 57199,
+   "hi": 58021,
+   "born_as": "supply",
+   "role": "supply",
+   "flipped": null
+  },
+  "h1": {
+   "date": "2026-08-13 09:15:00",
+   "lo": 57771,
+   "hi": 57886,
+   "side": "supply"
+  }
+ }
+}
